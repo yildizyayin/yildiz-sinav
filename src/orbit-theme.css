@@ -1,0 +1,147 @@
+/*
+ * ANUNEX evreni temaları (owner, 30 Nov 2026). Only `.app-shell.orbit` (institution, teacher and guidance panels);
+ * student, parent and super-admin screens never get this class. Yörünge is the default, Nibiru Gecesi the night mode,
+ * Nebula and Atmosfer can be chosen. Motion stops for "reduce motion".
+ */
+.app-shell.orbit{
+  --o-bg:#f5f7fc;--o-bg-grad:radial-gradient(1100px 620px at 100% -8%,#e2e8fd 0,transparent 62%),radial-gradient(900px 600px at -10% 110%,#e4f7fa 0,transparent 60%),#f5f7fc;
+  --o-surface:#ffffff;--o-surface2:#f7f8fd;--o-line:#e3e8f3;--o-ink:#121a33;--o-soft:#5d6785;--o-accent:#3346d3;--o-accent2:#00b3c7;
+  --o-good:#1f9d6b;--o-warn:#c27c00;--o-bad:#d6364f;--o-on:#eef1ff;--o-side:#ffffff;--o-side-ink:#121a33;--o-side-soft:#5d6785;
+  --o-glow:0 10px 30px rgba(51,70,211,.08);--o-star:0;--o-orbit:rgba(51,70,211,.11);--o-input:#ffffff;--o-head:#ffffffd9;
+  --o-planet:radial-gradient(circle at 30% 25%,#ffffff 0 5%,#c9d3ff 14%,#6f80ff 34%,#3346d3 60%,#1b2580);
+  /* existing tokens follow the theme */
+  --primary:var(--o-accent);--blue:var(--o-accent);--blue2:color-mix(in srgb,var(--o-accent) 85%,#000);--line:var(--o-line);--muted:var(--o-soft);
+  --inst-accent:var(--o-accent);--inst-ink:var(--o-ink);--inst-line:var(--o-line);--inst-muted:var(--o-soft);
+  background:var(--o-bg-grad)!important;color:var(--o-ink);position:relative;isolation:isolate;transition:background .4s,color .4s;
+}
+.app-shell.orbit[data-orbit="nibiru"]{
+  --o-bg:#060b1f;--o-bg-grad:radial-gradient(1200px 700px at 90% -10%,#10245a 0,transparent 60%),radial-gradient(900px 600px at -10% 110%,rgba(124,92,255,.2),transparent 60%),#060b1f;
+  --o-surface:rgba(16,28,66,.78);--o-surface2:rgba(22,36,82,.7);--o-line:rgba(120,170,255,.18);--o-ink:#e8efff;--o-soft:#9db0d6;--o-accent:#4ad9ff;--o-accent2:#7c5cff;
+  --o-good:#3ddc97;--o-warn:#ffb547;--o-bad:#ff6b81;--o-on:rgba(74,217,255,.14);--o-side:rgba(8,14,38,.9);--o-side-ink:#e8efff;--o-side-soft:#93a4c8;
+  --o-glow:0 0 28px rgba(74,217,255,.12);--o-star:1;--o-orbit:rgba(120,170,255,.16);--o-input:rgba(8,16,44,.8);--o-head:rgba(8,14,38,.78);
+  --o-planet:radial-gradient(circle at 30% 25%,#f8ffff 0 5%,#b9f4ff 12%,#4ad9ff 28%,#1978df 52%,#0d3c9b 76%,#061947);
+}
+.app-shell.orbit[data-orbit="nebula"]{
+  --o-bg:#12061f;--o-bg-grad:radial-gradient(900px 600px at 85% 0%,#5b1a7a 0,transparent 60%),radial-gradient(800px 600px at 0% 100%,#2a1166 0,transparent 60%),#12061f;
+  --o-surface:rgba(255,255,255,.07);--o-surface2:rgba(255,255,255,.05);--o-line:rgba(255,255,255,.14);--o-ink:#fbf2ff;--o-soft:#cdb8e0;--o-accent:#ff5fd2;--o-accent2:#8b5cff;
+  --o-good:#5cf2b8;--o-warn:#ffc65c;--o-bad:#ff6b8a;--o-on:rgba(255,95,210,.16);--o-side:rgba(22,8,38,.7);--o-side-ink:#fbf2ff;--o-side-soft:#c9b3dd;
+  --o-glow:0 0 32px rgba(255,95,210,.14);--o-star:1;--o-orbit:rgba(255,160,240,.18);--o-input:rgba(30,10,50,.8);--o-head:rgba(22,8,38,.7);
+  --o-planet:radial-gradient(circle at 30% 25%,#fff4fd 0 5%,#ffc2ef 13%,#ff5fd2 32%,#8b2fd8 58%,#2a0a4d);
+}
+.app-shell.orbit[data-orbit="atmosfer"]{
+  --o-bg:#fff8f1;--o-bg-grad:linear-gradient(180deg,#ffe6cf 0,#fff4e8 280px,#fff8f1 560px);
+  --o-surface:rgba(255,255,255,.9);--o-surface2:#fffaf4;--o-line:#f1dcc7;--o-ink:#2a1a12;--o-soft:#7d6253;--o-accent:#e8590c;--o-accent2:#7048e8;
+  --o-good:#2b8a3e;--o-warn:#d97706;--o-bad:#c92a2a;--o-on:#fff0e3;--o-side:rgba(255,255,255,.82);--o-side-ink:#2a1a12;--o-side-soft:#7d6253;
+  --o-glow:0 12px 30px rgba(232,89,12,.09);--o-star:0;--o-orbit:rgba(232,89,12,.14);--o-input:#ffffff;--o-head:rgba(255,248,241,.85);
+  --o-planet:radial-gradient(circle at 30% 25%,#fffaf0 0 6%,#ffd8a8 16%,#ff922b 36%,#e8590c 60%,#7a2a07);
+}
+
+/* ---------- universe layer: stars (dark themes) and two slow orbits ---------- */
+.app-shell.orbit::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:var(--o-star);transition:opacity .4s;
+  background-image:radial-gradient(1.3px 1.3px at 12% 18%,#fff 50%,transparent),radial-gradient(1px 1px at 32% 72%,#cfe6ff 50%,transparent),radial-gradient(1.4px 1.4px at 58% 22%,#fff 50%,transparent),radial-gradient(1px 1px at 76% 64%,#e8d9ff 50%,transparent),radial-gradient(1.2px 1.2px at 88% 30%,#fff 50%,transparent),radial-gradient(1px 1px at 44% 46%,#fff 50%,transparent),radial-gradient(1px 1px at 6% 82%,#cfe6ff 50%,transparent),radial-gradient(1.3px 1.3px at 66% 90%,#fff 50%,transparent),radial-gradient(1px 1px at 22% 40%,#fff 50%,transparent),radial-gradient(1.1px 1.1px at 94% 82%,#fff 50%,transparent);
+  background-size:620px 620px;animation:orbit-twinkle 6s ease-in-out infinite,orbit-drift 160s linear infinite}
+.app-shell.orbit::after{content:"";position:fixed;z-index:-1;pointer-events:none;width:1100px;height:1100px;right:-460px;top:-640px;border-radius:50%;border:1px dashed var(--o-orbit);box-shadow:0 0 0 220px transparent,inset 0 0 0 220px transparent;animation:orbit-spin 240s linear infinite}
+.app-shell.orbit .main-area{position:relative}
+.app-shell.orbit .main-area::before{content:"";position:fixed;z-index:-1;pointer-events:none;width:1500px;height:1500px;right:-700px;top:-900px;border-radius:50%;border:1px dashed var(--o-orbit);opacity:.7}
+@keyframes orbit-twinkle{50%{filter:brightness(.45)}}
+@keyframes orbit-drift{to{background-position:620px 310px}}
+@keyframes orbit-spin{to{transform:rotate(360deg)}}
+@keyframes orbit-breathe{50%{transform:scale(1.06);filter:brightness(1.1)}}
+@keyframes orbit-moon{from{transform:rotate(0) translateX(var(--r,28px)) rotate(0)}to{transform:rotate(360deg) translateX(var(--r,28px)) rotate(-360deg)}}
+
+/* ---------- sidebar ---------- */
+.app-shell.orbit .sidebar{background:var(--o-side)!important;color:var(--o-side-ink)!important;border-right:1px solid var(--o-line)!important;backdrop-filter:blur(16px);box-shadow:none!important}
+.app-shell.orbit .sidebar .brand span,.app-shell.orbit .sidebar .brand small,.app-shell.orbit .sidebar .user-card small{color:var(--o-side-soft)!important}
+.app-shell.orbit .sidebar .brand strong,.app-shell.orbit .sidebar .user-card strong{color:var(--o-side-ink)!important}
+.app-shell.orbit .sidebar .user-card{background:var(--o-surface2)!important;border:1px solid var(--o-line)!important;border-radius:16px!important}
+.app-shell.orbit .sidebar .nav-item,.app-shell.orbit .sidebar .nav-group-toggle{color:var(--o-side-soft)!important;background:transparent!important;border-radius:12px!important}
+.app-shell.orbit .sidebar .nav-group-toggle span{color:inherit!important}
+.app-shell.orbit .sidebar .nav-item svg{color:inherit!important;opacity:.85}
+.app-shell.orbit .sidebar .nav-item:hover,.app-shell.orbit .sidebar .nav-group-toggle:hover{background:var(--o-on)!important;color:var(--o-side-ink)!important}
+.app-shell.orbit .sidebar .nav-item.active,.app-shell.orbit .sidebar .nav-group.open>.nav-group-toggle{color:var(--o-side-ink)!important;background:var(--o-on)!important;font-weight:700}
+.app-shell.orbit .sidebar .nav-item.active{box-shadow:inset 3px 0 0 var(--o-accent)!important}
+.app-shell.orbit .sidebar .nav-group-toggle::before{background:var(--o-accent)!important;box-shadow:0 0 10px var(--o-accent)}
+.app-shell.orbit .sidebar .sidebar-footer{border-top-color:var(--o-line)!important}
+.app-shell.orbit .sidebar .nibiru-sidebar-card{background:var(--o-surface2)!important;border:1px solid var(--o-line)!important;color:var(--o-side-ink)!important}
+.app-shell.orbit .sidebar .nibiru-sidebar-card span{color:var(--o-side-soft)!important}
+.app-shell.orbit .sidebar .sidebar-logout{color:var(--o-side-soft)!important}
+/* the brand mark becomes a small planet with a moon on its orbit */
+.app-shell.orbit .inst-brand-initials,.app-shell.orbit .inst-brand-logo{position:relative;background:var(--o-planet)!important;color:#fff!important;box-shadow:inset -5px 4px 9px rgba(0,0,0,.28),inset 3px -3px 7px rgba(255,255,255,.35),0 0 18px color-mix(in srgb,var(--o-accent) 40%,transparent)!important;border-radius:50%!important;animation:orbit-breathe 4.8s ease-in-out infinite;overflow:visible!important}
+.app-shell.orbit img.inst-brand-logo{background:#fff!important}
+.app-shell.orbit .inst-brand-text strong{color:var(--o-side-ink)!important}
+.app-shell.orbit .inst-brand-initials::after,.app-shell.orbit .inst-brand-logo::after{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:var(--o-accent2);box-shadow:0 0 8px var(--o-accent2);top:50%;left:50%;margin:-3.5px;--r:30px;animation:orbit-moon 6s linear infinite}
+
+/* ---------- top bar and theme picker ---------- */
+.app-shell.orbit .topbar{background:var(--o-head)!important;border-bottom:1px solid var(--o-line)!important;color:var(--o-ink)!important;backdrop-filter:blur(14px)}
+.app-shell.orbit .topbar .eyebrow,.app-shell.orbit .eyebrow{color:var(--o-soft)!important}
+.app-shell.orbit .topbar strong{color:var(--o-ink)!important}
+.app-shell.orbit .topbar-icon,.app-shell.orbit .nibiru-topbar{background:var(--o-surface)!important;border:1px solid var(--o-line)!important;color:var(--o-ink)!important}
+.orbit-picker{position:relative}
+.orbit-picker-btn{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px 0 8px;border-radius:999px;border:1px solid var(--o-line,#e3e8f3);background:var(--o-surface,#fff);color:var(--o-ink,#121a33);font-weight:700;font-size:13px}
+.orbit-picker-btn i,.orbit-picker-pop i{width:22px;height:22px;border-radius:50%;flex:0 0 22px;box-shadow:inset -3px 2px 5px rgba(0,0,0,.25)}
+.orbit-picker-pop{position:absolute;right:0;top:46px;z-index:60;width:270px;padding:6px;border-radius:16px;background:var(--o-surface,#fff);border:1px solid var(--o-line,#e3e8f3);box-shadow:0 18px 44px rgba(10,20,50,.22);backdrop-filter:blur(18px);display:flex;flex-direction:column;gap:2px}
+.app-shell.orbit-dark .orbit-picker-pop{background:color-mix(in srgb,var(--o-bg) 92%,#fff 8%)}
+.orbit-picker-pop button{display:flex;align-items:center;gap:10px;text-align:left;padding:9px 10px;border:0;border-radius:12px;background:transparent;color:var(--o-ink,#121a33)}
+.orbit-picker-pop button:hover,.orbit-picker-pop button.on{background:var(--o-on,#eef1ff)}
+.orbit-picker-pop span{flex:1;display:flex;flex-direction:column}.orbit-picker-pop strong{font-size:14px}.orbit-picker-pop small{font-size:12px;color:var(--o-soft,#5d6785)}
+
+/* ---------- page, cards, controls ---------- */
+.app-shell.orbit .main-area,.app-shell.orbit .page-wrap{background:transparent!important;color:var(--o-ink)}
+.app-shell.orbit .page-head h1{color:var(--o-ink)!important;letter-spacing:-.6px;font-weight:800}
+.app-shell.orbit .page-head h1::after{content:"";display:block;width:56px;height:4px;margin-top:10px;border-radius:4px;background:linear-gradient(90deg,var(--o-accent),var(--o-accent2))}
+.app-shell.orbit .page-head p,.app-shell.orbit .muted{color:var(--o-soft)!important}
+.app-shell.orbit :is(.panel,.table-card,.kpi-card,.list-card,.quick-card,.exam-card,.worksheet-card,.summary,.outcome-card,.card,.inst-card,.inst-stat,.sr-card,.sr-stat,.sr-filters,.rhub-more,.bulk-import){background:var(--o-surface)!important;border-color:var(--o-line)!important;color:var(--o-ink);box-shadow:var(--o-glow)!important;backdrop-filter:blur(10px);border-radius:20px}
+.app-shell.orbit :is(.panel,.table-card,.card,.inst-card,.sr-card) :is(h2,h3,strong){color:var(--o-ink)}
+.app-shell.orbit :is(.kpi-card,.inst-stat,.sr-stat){position:relative;overflow:hidden}
+.app-shell.orbit :is(.kpi-card,.inst-stat,.sr-stat)::after{content:"";position:absolute;right:-30px;top:-30px;width:92px;height:92px;border-radius:50%;border:1px dashed var(--o-orbit);pointer-events:none}
+.app-shell.orbit :is(.kpi-card,.inst-stat,.sr-stat)::before{content:"";position:absolute;width:7px;height:7px;border-radius:50%;background:var(--o-accent);box-shadow:0 0 8px var(--o-accent);right:13px;top:13px;margin:-3.5px;--r:46px;animation:orbit-moon 9s linear infinite;transform-origin:center;pointer-events:none;opacity:.9}
+.app-shell.orbit .primary,.app-shell.orbit .inst-btn.primary,.app-shell.orbit .sr-print{background:linear-gradient(90deg,var(--o-accent),color-mix(in srgb,var(--o-accent) 55%,var(--o-accent2)))!important;color:#fff!important;border:0!important;box-shadow:0 8px 22px color-mix(in srgb,var(--o-accent) 28%,transparent)}
+.app-shell.orbit .primary:hover{filter:brightness(1.06)}
+.app-shell.orbit .secondary,.app-shell.orbit .inst-btn:not(.primary){background:var(--o-on)!important;color:var(--o-ink)!important;border-color:var(--o-line)!important}
+.app-shell.orbit :is(input,select,textarea){background:var(--o-input)!important;color:var(--o-ink)!important;border-color:var(--o-line)!important}
+.app-shell.orbit :is(input,select,textarea):focus{border-color:var(--o-accent)!important;box-shadow:0 0 0 3px color-mix(in srgb,var(--o-accent) 18%,transparent)!important}
+.app-shell.orbit label{color:var(--o-soft)}
+.app-shell.orbit .table-card th,.app-shell.orbit .sr-table thead th{background:transparent!important;color:var(--o-soft)!important}
+.app-shell.orbit .table-card td{border-top-color:var(--o-line)!important;color:var(--o-ink)}
+.app-shell.orbit .tabs button,.app-shell.orbit .rhub-tabs button,.app-shell.orbit .inst-seg button,.app-shell.orbit .sr-seg button,.app-shell.orbit .level-filter-tab{background:var(--o-surface)!important;border-color:var(--o-line)!important;color:var(--o-soft)!important}
+.app-shell.orbit .tabs button.active,.app-shell.orbit .rhub-tabs button.on,.app-shell.orbit .inst-seg button.active,.app-shell.orbit .sr-seg button.on,.app-shell.orbit .level-filter-tab.active{background:linear-gradient(90deg,var(--o-accent),color-mix(in srgb,var(--o-accent) 55%,var(--o-accent2)))!important;border-color:transparent!important;color:#fff!important}
+.app-shell.orbit .rhub-tabs button.on small{color:rgba(255,255,255,.85)!important}
+.app-shell.orbit .sr-seg{background:var(--o-surface2)!important}
+.app-shell.orbit a.peek-link,.app-shell.orbit .peek-link,.app-shell.orbit .sr-link,.app-shell.orbit .link-button{color:var(--o-accent)!important}
+/* class map tiles: a slowly turning ring shows the state */
+.app-shell.orbit .inst-class{background:var(--o-surface2)!important;border-color:var(--o-line)!important;color:var(--o-ink)!important;transition:transform .2s,box-shadow .2s}
+.app-shell.orbit .inst-class:hover{transform:translateY(-2px);box-shadow:var(--o-glow)}
+.app-shell.orbit .inst-dot{width:16px!important;height:16px!important;border-radius:50%!important;background:transparent!important;border:3px solid var(--o-good);border-right-color:transparent!important;animation:orbit-spin 3s linear infinite}
+.app-shell.orbit .inst-dot.warn{border-color:var(--o-warn)}
+/* home screen pieces */
+.app-shell.orbit .inst-home-head h1{color:var(--o-ink)!important;font-weight:800;letter-spacing:-.6px}
+.app-shell.orbit :is(.inst-home-date,.inst-home-head p,.inst-task small,.inst-exam small,.inst-class small){color:var(--o-soft)!important}
+.app-shell.orbit .inst-task{background:var(--o-surface2)!important;border-color:var(--o-line)!important;color:var(--o-ink)!important}
+.app-shell.orbit .inst-task strong,.app-shell.orbit .inst-exam strong,.app-shell.orbit .inst-class strong,.app-shell.orbit .inst-class em{color:var(--o-ink)!important}
+.app-shell.orbit .inst-exam{border-bottom-color:var(--o-line)!important}
+.app-shell.orbit .inst-exam-date{background:var(--o-on)!important;color:var(--o-ink)!important}
+.app-shell.orbit .inst-class.warn{background:color-mix(in srgb,var(--o-warn) 10%,var(--o-surface2))!important}
+.app-shell.orbit .nibiru-sidebar-card strong{color:var(--o-side-ink)!important}
+/* dark themes: soften the remaining light surfaces of the newer screens */
+.app-shell.orbit-dark :is(.alert.info){background:color-mix(in srgb,var(--o-accent) 14%,transparent)!important;color:var(--o-ink)!important;border-color:var(--o-line)!important}
+.app-shell.orbit-dark .pk{background:color-mix(in srgb,var(--o-bg) 94%,#fff 6%)!important;color:var(--o-ink)!important}
+.app-shell.orbit-dark .pk :is(.pk-bar-top,.pk-sec,.pk-stats>div,.pk-spark){background:var(--o-surface)!important;border-color:var(--o-line)!important;color:var(--o-ink)!important}
+.app-shell.orbit-dark .pk :is(.pk-kind,.pk-title p,.pk-stats small,.pk-stats em,.pk-sec h3 small,.pk-list small){color:var(--o-soft)!important}
+.app-shell.orbit-dark .pk-icon{background:var(--o-surface2)!important;color:var(--o-ink)!important}
+.app-shell.orbit-dark .sr-table td.none,.app-shell.orbit-dark .sr-source{color:var(--o-soft)!important}
+.app-shell.orbit-dark .sr-bar,.app-shell.orbit-dark .pk-bar{background:rgba(255,255,255,.1)!important}
+.app-shell.orbit-dark :is(.sr-stat strong,.sr-head h2,.sr-o-text span,.sr-bar span,.sr-tb .v,.sr-table caption,.sr-table tbody th,.sr-select){color:var(--o-ink)!important}
+.app-shell.orbit-dark :is(.sr-stat small,.sr-stat>span,.sr-head p,.sr-legend,.sr-o-text small,.sr-tb small){color:var(--o-soft)!important}
+
+@media (prefers-reduced-motion:reduce){
+  .app-shell.orbit::before,.app-shell.orbit::after,.app-shell.orbit *,.app-shell.orbit *::before,.app-shell.orbit *::after{animation:none!important}
+}
+@media print{.app-shell.orbit::before,.app-shell.orbit::after,.app-shell.orbit .main-area::before{display:none}}
+/* filters and heat cells (30 Nov 2026 preview fixes) */
+.app-shell.orbit :is(.level-filter-levels,.level-filter-grades){background:var(--o-surface2)!important;border-color:var(--o-line)!important}
+.app-shell.orbit .sr-select span{white-space:nowrap}
+.app-shell.orbit .inst-brand-initials{text-shadow:0 1px 3px rgba(0,0,0,.45)}
+.app-shell.orbit-dark .sr-table td.good{background:color-mix(in srgb,var(--o-good) 18%,transparent)!important;color:var(--o-good)!important}
+.app-shell.orbit-dark .sr-table td.mid{background:color-mix(in srgb,var(--o-warn) 18%,transparent)!important;color:var(--o-warn)!important}
+.app-shell.orbit-dark .sr-table td.low{background:color-mix(in srgb,var(--o-bad) 20%,transparent)!important;color:var(--o-bad)!important}
+.app-shell.orbit-dark :is(.pk-chip.good,.pk-chip.mid,.pk-chip.low){background:rgba(255,255,255,.08)!important}

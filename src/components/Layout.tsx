@@ -22,6 +22,7 @@ import { ParentDock, StudentDock } from './StudentDock';
 import { NibiruFloat } from './NibiruFloat';
 import '../student-panel-design.css';
 import { PeekHost } from './PeekCard';
+import { ORBIT_ROLES, OrbitThemePicker, isDarkOrbit, useOrbitTheme } from './OrbitTheme';
 
 type NavItem={to:string;label:string;icon:any;feature?:string;children?:NavItem[]};
 type NavGroup={label:string;items:NavItem[]};
@@ -223,11 +224,13 @@ export function Layout() {
       <div className="nav-subitems">{children.map((child,childIndex)=>renderGroupedItem(child,childIndex,`${groupLabel}-${item.to}`))}</div>
     </div>;
   };
+  const [orbitChoice,orbitTheme,setOrbitChoice]=useOrbitTheme(user?.id);
   if (!user) return null;
   const allowedThemeKeys=(panelExperience?.allowedThemes||[]).map((theme:any)=>String(theme.theme_key));
   void themeRevision; // re-read after the appearance page saves
   const activeTheme=activePanelTheme(readPanelTheme(user.id),allowedThemeKeys,panelExperience?.specialDay?.theme_key,panelExperience?.defaultTheme||'ANUNEX_STANDARD');
-  return <div className={`app-shell role-${user.role.toLowerCase()} ${mobileNavOpen?'nav-open':''}`} data-panel-theme={activeTheme} data-panel-module={moduleView}>
+  const orbitOn=ORBIT_ROLES.includes(user.role);
+  return <div className={`app-shell role-${user.role.toLowerCase()} ${mobileNavOpen?'nav-open':''}${orbitOn?` orbit${isDarkOrbit(orbitTheme)?' orbit-dark':''}`:''}`} data-panel-theme={activeTheme} data-panel-module={moduleView} data-orbit={orbitOn?orbitTheme:undefined}>
     <button className="nav-scrim" aria-label="Menüyü kapat" onClick={()=>setMobileNavOpen(false)}/>
     {typeof window!=='undefined'&&window.location.hostname==='tanitim.anunex.com'&&<div className="tanitim-ribbon" role="note">TANITIM ORTAMI · örnek veriler</div>}
     <aside className="sidebar" aria-label="Ana menü">
@@ -252,7 +255,7 @@ export function Layout() {
 
     </aside>
     <main className="main-area">
-      <header className="topbar"><button className="mobile-menu-button" aria-label="Menüyü aç" aria-expanded={mobileNavOpen} onClick={()=>setMobileNavOpen(true)}><Menu size={22}/></button><div className="topbar-context"><span className="eyebrow">{schoolYearLabel(institution?.academic_year)} Eğitim Dönemi</span><strong>{institution?.name || (user.role==='SUPER_ADMIN'?'Anunex Platform Yönetimi':'')}</strong></div><div className="topbar-actions"><div className="status neutral"><Sparkles size={15}/> Çalışma alanı</div><NavLink to="/notifications" className="topbar-icon" aria-label="Bildirimler"><Bell size={19}/><i/></NavLink><NavLink to="/nibiru" className="nibiru-topbar"><NibiruMark size={23} state="active" title="Nibiru AI Akademik Zekâ"/><span>Nibiru AI</span></NavLink></div></header>
+      <header className="topbar"><button className="mobile-menu-button" aria-label="Menüyü aç" aria-expanded={mobileNavOpen} onClick={()=>setMobileNavOpen(true)}><Menu size={22}/></button><div className="topbar-context"><span className="eyebrow">{schoolYearLabel(institution?.academic_year)} Eğitim Dönemi</span><strong>{institution?.name || (user.role==='SUPER_ADMIN'?'Anunex Platform Yönetimi':'')}</strong></div><div className="topbar-actions">{ORBIT_ROLES.includes(user.role)?<OrbitThemePicker choice={orbitChoice} onChange={setOrbitChoice}/>:<div className="status neutral"><Sparkles size={15}/> Çalışma alanı</div>}<NavLink to="/notifications" className="topbar-icon" aria-label="Bildirimler"><Bell size={19}/><i/></NavLink><NavLink to="/nibiru" className="nibiru-topbar"><NibiruMark size={23} state="active" title="Nibiru AI Akademik Zekâ"/><span>Nibiru AI</span></NavLink></div></header>
       {panelExperience?.specialDay&&<div className="special-day-banner" style={{background:`linear-gradient(90deg,${panelExperience.specialDay.accent_color},${panelExperience.specialDay.accent_color}dd)`}}><Sparkles size={20}/><div><strong>{panelExperience.specialDay.title}</strong><span>{panelExperience.specialDay.short_message}</span></div></div>}
       <div className="page-wrap"><PrivacyNoticeGate/>{logoutError&&<div className="alert error" role="alert">{logoutError}</div>}<LicenseBoundary><PageLoader routeKey={location.pathname+location.search}><Outlet/></PageLoader></LicenseBoundary><PeekHost/></div>
     </main>
