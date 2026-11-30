@@ -1,12 +1,24 @@
 import { useEffect, useMemo, useState } from 'react';
 import { api, post, qs } from '../api';
 import { useAuth, type Role } from '../auth';
+import { Download, FileUp } from 'lucide-react';
+import { SPREADSHEET_ACCEPT, downloadTemplate, spreadsheetText } from '../lib/spreadsheetFile';
 
 const roleLabels: Record<string, string> = {
   INSTITUTION_MANAGER: 'Kurum Yöneticisi',
   TEACHER: 'Branş Öğretmeni',
   GUIDANCE_TEACHER: 'Rehber Öğretmeni',
 };
+
+// Toplu kayıt (owner, 30 Nov 2026): Excel lists say "Öğretmen", not TEACHER.
+function roleFromText(value?: string) {
+  const v = String(value || '').trim().toLocaleLowerCase('tr-TR');
+  if (/rehber/.test(v)) return 'GUIDANCE_TEACHER';
+  if (/yönetici|müdür|yonetici|mudur/.test(v)) return 'INSTITUTION_MANAGER';
+  if (/öğretmen|ogretmen/.test(v)) return 'TEACHER';
+  return String(value || '').trim().toUpperCase();
+}
+export const STAFF_TEMPLATE = ['rol;ad soyad;email;kullanıcı adı;telefon;şifre', 'Öğretmen;Örnek Öğretmen;ornek.ogretmen@example.com;ornek.ogretmen;;', 'Rehber öğretmen;Deneme Rehber;;deneme.rehber;;'];
 
 function parseBulkUsers(value: string): any[] {
   const lines = value.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
@@ -17,7 +29,7 @@ function parseBulkUsers(value: string): any[] {
     const values = line.split(delimiter).map((item) => item.trim().replace(/^"|"$/g, ''));
     const row: Record<string, string> = {};
     headers.forEach((header, index) => { row[header] = values[index] || ''; });
-    return { role: row.role || row.rol, displayName: row.displayname || row.adsoyad || row['ad soyad'], email: row.email, username: row.username || row.kullaniciadi || row['kullanıcı adı'], phone: row.phone || row.telefon, password: row.password || row.sifre || row['geçici şifre'] };
+    return { role: roleFromText(row.role || row.rol), displayName: row.displayname || row.adsoyad || row['ad soyad'], email: row.email, username: row.username || row.kullaniciadi || row['kullanıcı adı'], phone: row.phone || row.telefon, password: row.password || row.sifre || row['geçici şifre'] };
   });
 }
 
@@ -106,7 +118,7 @@ export function UsersPage() {
     <div className="page-head"><div><span className="eyebrow">Yetki ve erişim</span><h1>Kullanıcılar</h1><p>Kurum yöneticisi, branş öğretmeni ve rehber öğretmeni hesaplarını manuel veya toplu oluşturun.</p></div></div>
     {user?.role === 'SUPER_ADMIN' && <div className="card"><label>Kurum<select value={institutionId} onChange={(e) => setInstitutionId(e.target.value)}><option value="">Kurum seçin</option>{institutions.map((i) => <option key={i.id} value={i.id}>{i.name}</option>)}</select></label></div>}
     {error && <div className="alert error">{error}</div>}{success && <div className="alert success">{success}</div>}
-    <div className="tabs"><button className={mode === 'MANUAL' ? 'active' : ''} onClick={() => setMode('MANUAL')}>Tek tek kayıt</button><button className={mode === 'BULK' ? 'active' : ''} onClick={() => setMode('BULK')}>Toplu CSV</button></div>
+    <div className="tabs"><button className={mode === 'MANUAL' ? 'active' : ''} onClick={() => setMode('MANUAL')}>Tek tek kayıt</button><button className={mode === 'BULK' ? 'active' : ''} onClick={() => setMode('BULK')}>Toplu kayıt (Excel / CSV)</button></div>
     <div className="grid-2">
       {mode === 'MANUAL' ? <form className="card" onSubmit={create}>
         <div className="section-head"><div><span className="eyebrow">Yeni kullanıcı</span><h2>Personel hesabı oluştur</h2></div></div>
@@ -121,7 +133,8 @@ export function UsersPage() {
         <button className="primary" disabled={!canCreate}>Kullanıcı Oluştur</button>
       </form> : <form className="card" onSubmit={createBulk}>
         <div className="section-head"><div><span className="eyebrow">Toplu hesap açma</span><h2>CSV satırlarını aktar</h2></div></div>
-        <p className="muted">Başlıklar: role, displayName, email, username, phone, password. Şifre boşsa sistem geçici şifre üretir.</p>
+        <p className="muted">Şablonu indirin, öğretmen listesini doldurun ve dosyayı seçin; satırlar aşağıya gelir, kontrol edip oluşturun. Rol için "Öğretmen", "Rehber öğretmen" ya da "Kurum yöneticisi" yazın. Şifre boşsa sistem geçici şifre üretir.</p>
+        <div className="bulk-file-row"><button type="button" className="secondary" onClick={() => downloadTemplate('ogretmen-sablonu.csv', STAFF_TEMPLATE)}><Download size={16} /> Şablonu indir</button><label className="secondary file-button"><FileUp size={16} /> Dosya seç (Excel veya CSV)<input type="file" accept={SPREADSHEET_ACCEPT} hidden onChange={async (e) => { const f = e.target.files?.[0]; if (!f) return; try { setBulkText(await spreadsheetText(f)); setError(''); } catch { setError('Dosya okunamadı.'); } e.target.value = ''; }} /></label></div>
         <textarea rows={12} value={bulkText} onChange={(e) => setBulkText(e.target.value)} />
         <DeliveryChoices channels={notifyChannels} provider={provider} onToggle={toggleChannel} />
         <button className="primary" disabled={loading || !institutionId}>Toplu Kullanıcı Oluştur</button>
