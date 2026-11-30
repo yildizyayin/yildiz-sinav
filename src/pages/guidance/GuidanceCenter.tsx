@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { api } from '../../api';
 import { AREA, KIND, MEETING_STATUS, MESSAGE_CATEGORY, MESSAGE_STATUS, SENDER, SIGNAL, TOPIC, TOPIC_AREA, dateTr, nowLocal, properCase, timeTr } from './labels';
 import './guidance.css';
+import { PeekLink } from '../../components/PeekCard';
 
 /**
  * Rehberlik merkezi R1 (owner, 11–12 Nov 2026): Bugün, Öğrenciler, öğrenci rehberlik dosyası, Görüşmeler, Erken Uyarı.
@@ -131,7 +132,7 @@ export function GuidanceStudents() {
     {data && !data.students.length && <div className="empty">Size atanmış rehberlik sınıfı yok. Kurum yöneticiniz rehberlik atamasını yapınca öğrencileriniz burada görünür.</div>}
     {rows.length > 0 && <div className="gd-card gd-scroll"><table className="gd-table"><thead><tr><th>Öğrenci</th><th>Sınıf</th><th>Uyarılar</th><th>Son görüşme</th><th>Destek planı</th></tr></thead><tbody>
       {rows.map((s: any) => <tr key={s.id} className="click" onClick={() => navigate(`/rehberlik/ogrenciler/${encodeURIComponent(s.id)}`)}>
-        <td><strong>{properCase(s.name)}</strong><br /><small className="muted">{s.number}</small></td><td>{s.className}</td>
+        <td><strong><PeekLink kind="student" id={s.id}>{properCase(s.name)}</PeekLink></strong><br /><small className="muted">{s.number}</small></td><td>{s.className}</td>
         <td>{s.warnings.length ? <div className="gd-actions">{s.warnings.map((w: any) => <WarningChip key={w.key} w={w} />)}</div> : <span className="muted">—</span>}</td>
         <td>{s.lastMeeting ? dateTr(s.lastMeeting.slice(0, 10)) : <span className="muted">—</span>}</td>
         <td>{s.planStatus === 'ACTIVE' ? <span className="gd-chip ok">Aktif</span> : s.planStatus === 'CLOSED' ? <span className="gd-chip">Kapandı</span> : <span className="muted">—</span>}</td></tr>)}

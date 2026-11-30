@@ -3,6 +3,7 @@ import { api, post, qs } from '../api';
 import { useAuth, type Role } from '../auth';
 import { Download, FileUp } from 'lucide-react';
 import { SPREADSHEET_ACCEPT, downloadTemplate, spreadsheetText } from '../lib/spreadsheetFile';
+import { PeekLink } from '../components/PeekCard';
 
 const roleLabels: Record<string, string> = {
   INSTITUTION_MANAGER: 'Kurum Yöneticisi',
@@ -143,7 +144,7 @@ export function UsersPage() {
       <div className="table-card">
         <div className="section-head"><div><span className="eyebrow">Kurum kullanıcıları</span><h2>Mevcut hesaplar</h2></div></div>
         <table><thead><tr><th>Kullanıcı</th><th>Rol</th><th>Giriş</th><th>Durum</th><th></th></tr></thead><tbody>
-          {rows.map((r) => <tr key={r.id}><td><strong>{r.display_name}</strong></td><td>{roleLabels[r.role] || r.role}</td><td>{r.email || r.username || '—'}</td><td>{r.active ? 'Aktif' : 'Pasif'}</td><td>{r.id !== user?.id && <button className="ghost" onClick={() => void changeStatus(r.id, !r.active)}>{r.active ? 'Pasife Al' : 'Aktif Et'}</button>}</td></tr>)}
+          {rows.map((r) => <tr key={r.id}><td><strong>{['TEACHER','GUIDANCE_TEACHER'].includes(r.role)?<PeekLink kind="teacher" id={r.id}>{r.display_name}</PeekLink>:r.display_name}</strong></td><td>{roleLabels[r.role] || r.role}</td><td>{r.email || r.username || '—'}</td><td>{r.active ? 'Aktif' : 'Pasif'}</td><td>{r.id !== user?.id && <button className="ghost" onClick={() => void changeStatus(r.id, !r.active)}>{r.active ? 'Pasife Al' : 'Aktif Et'}</button>}</td></tr>)}
         </tbody></table>{!rows.length && <div className="empty">{loading ? 'Yükleniyor…' : 'Bu kurumda yönetilebilir kullanıcı bulunmuyor.'}</div>}
       </div>
     </div>

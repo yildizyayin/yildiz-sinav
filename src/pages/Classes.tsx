@@ -3,6 +3,7 @@ import { BarChart3, ClipboardCheck, GraduationCap, Target, Users } from 'lucide-
 import { Link } from 'react-router-dom';
 import { api } from '../api';
 import { useAuth } from '../auth';
+import { PeekLink } from '../components/PeekCard';
 
 export function Classes(){
   const {user}=useAuth();
@@ -13,8 +14,9 @@ export function Classes(){
   return <>
     <div className="page-head"><div><span className="eyebrow">Yetki filtreli sınıf paneli</span><h1>Sınıflarım</h1><p>{guidance?'Rehber öğretmeni yalnız atandığı sınıfların tüm akademik verilerini görür.':'Branş öğretmeni yalnız atandığı sınıflarda kendi branşıyla ilgili akademik verileri görür.'}</p></div></div>
     {error&&<div className="alert error">{error}</div>}
+    {user?.id&&<p style={{margin:'0 0 16px'}}><PeekLink kind="teacher" id={user.id}>Benim özetim: şubelerimdeki gidişat ve öneriler</PeekLink></p>}
     <div className="kpi-grid" style={{marginBottom:20}}><div className="kpi-card"><span>Atanmış sınıf</span><strong>{rows.length}</strong></div><div className="kpi-card"><span>Aktif öğrenci</span><strong>{rows.reduce((a,r)=>a+Number(r.student_count||0),0)}</strong></div></div>
-    <div className="cards-list">{rows.map(r=><div className="list-card" key={r.id}><div className="quick-icon"><Users/></div><div><strong>{r.name}</strong><span>{r.student_count} aktif öğrenci{guidance?' · tüm dersler':' · branş kapsamı'}</span></div><Link className="secondary" to="/reports"><BarChart3 size={15}/> Gelişim</Link></div>)}{!rows.length&&<div className="empty">Henüz atanmış sınıf bulunmuyor.</div>}</div>
+    <div className="cards-list">{rows.map(r=><div className="list-card" key={r.id}><div className="quick-icon"><Users/></div><div><strong><PeekLink kind="class" id={r.id}>{r.name}</PeekLink></strong><span>{r.student_count} aktif öğrenci{guidance?' · tüm dersler':' · branş kapsamı'}</span></div><Link className="secondary" to="/reports"><BarChart3 size={15}/> Gelişim</Link></div>)}{!rows.length&&<div className="empty">Henüz atanmış sınıf bulunmuyor.</div>}</div>
     <div className="section-head"><div><h2>Sınıf işlemleri</h2><p>Yetki kapsamınız her sayfada otomatik uygulanır.</p></div></div>
     <div className="action-grid">
       <Link className="quick-card" to="/exams"><div className="quick-icon"><ClipboardCheck/></div><div><h3>Sınavlar</h3><p>Yetkili sınıfların sınavlarını inceleyin.</p></div></Link>

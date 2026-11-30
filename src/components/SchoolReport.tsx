@@ -4,6 +4,7 @@ import { AlertTriangle, ArrowDownRight, ArrowUpRight, Printer, Target, TrendingU
 import { api } from '../api';
 import { LevelFilter, useLevelChoice, matchesLevel } from './LevelFilter';
 import './school-report.css';
+import { PeekLink } from './PeekCard';
 
 /**
  * Okulun geneli (owner, 30 Nov 2026: "rapor ekranı kötü … anlayacağımız şekilde hazırla"). Opens ready with each grade's
@@ -98,9 +99,9 @@ export function SchoolReport() {
         <header className="sr-head"><div><h2 id="sr-classes">Şubeler yan yana</h2><p>Aynı sınıf düzeyindeki şubelerin ders başarıları. Şubeler sıralanmaz, karşılaştırılır.</p></div>
           <div className="sr-legend" aria-label="Renk anlamı"><i className="good" />%70 ve üstü iyi <i className="mid" />%50–70 orta <i className="low" />%50 altı destek</div></header>
         {grades.map((g) => { const rows = classes.filter((c) => c.gradeLevel === g); return <div className="sr-table-wrap" key={String(g)}>
-          <table className="sr-table"><caption>{g ? `${g}. sınıflar` : 'Sınıf düzeyi belirsiz'}</caption>
+          <table className="sr-table"><caption>{g ? <PeekLink kind="grade" id={String(g)}>{g}. sınıflar</PeekLink> : 'Sınıf düzeyi belirsiz'}</caption>
             <thead><tr><th scope="col">Şube</th><th scope="col">Katılan</th><th scope="col">Genel</th>{subjectNames.map((n) => <th scope="col" key={n}>{n}</th>)}<th scope="col">Değişim</th></tr></thead>
-            <tbody>{rows.map((c) => <tr key={c.id}><th scope="row">{c.name}</th><td>{c.participants}</td>
+            <tbody>{rows.map((c) => <tr key={c.id}><th scope="row"><PeekLink kind="class" id={c.id}>{c.name}</PeekLink></th><td>{c.participants}</td>
               <td className={`cell ${band(c.success).cls}`} title={band(c.success).word}>{pct(c.success)}</td>
               {subjectNames.map((n) => { const v = c.subjects?.[n] ?? null; return <td key={n} className={`cell ${band(v).cls}`} title={band(v).word}>{pct(v)}</td>; })}
               <td>{c.change == null ? '—' : <span className={c.change >= 0 ? 'up' : 'down'}>{c.change > 0 ? '+' : ''}{Number(c.change).toLocaleString('tr-TR')}</span>}</td></tr>)}</tbody>
@@ -121,9 +122,9 @@ export function SchoolReport() {
         <section className="sr-card" aria-labelledby="sr-attention">
           <header className="sr-head"><div><h2 id="sr-attention"><AlertTriangle size={18} /> Dikkat</h2><p>Son sınavda düşen şubeler ve sınava girmeyen öğrenciler.</p></div></header>
           {!dropped.length && !absent.count && <p className="muted">Şu an dikkat gerektiren bir durum yok.</p>}
-          {dropped.length > 0 && <ul className="sr-attn">{dropped.map((c) => <li key={c.id} className="down"><strong>{c.name}</strong> öncekine göre {Number(c.change).toLocaleString('tr-TR')} puan düştü</li>)}</ul>}
+          {dropped.length > 0 && <ul className="sr-attn">{dropped.map((c) => <li key={c.id} className="down"><PeekLink kind="class" id={c.id}>{c.name}</PeekLink> öncekine göre {Number(c.change).toLocaleString('tr-TR')} puan düştü</li>)}</ul>}
           {absent.count > 0 && <details className="sr-absent"><summary><strong>{absent.count} öğrenci</strong> son sınava girmedi</summary>
-            <ul>{(absent.students || []).map((x: any) => <li key={x.id}>{x.name} <small>{x.className}</small></li>)}</ul>
+            <ul>{(absent.students || []).map((x: any) => <li key={x.id}><PeekLink kind="student" id={x.id}>{x.name}</PeekLink> <small>{x.className}</small></li>)}</ul>
             {absent.count > (absent.students || []).length && <p className="muted">İlk {(absent.students || []).length} öğrenci gösteriliyor.</p>}
           </details>}
         </section>
