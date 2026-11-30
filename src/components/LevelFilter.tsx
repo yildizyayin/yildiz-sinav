@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import './level-filter.css';
 
 /**
  * Kademe filtresi (owner, 30 Nov 2026: "ilkokul, ortaokul, lise … ayrım net olmalı, filtreler iyi çalışmalı").

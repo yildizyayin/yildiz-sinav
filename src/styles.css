@@ -45,4 +45,3 @@ button[data-busy="true"]::after{content:"";display:inline-block;width:.85em;heig
   #print-root tr{break-inside:avoid}
   #print-root section:not(.rx-page){margin:0;border:0;box-shadow:none}
 }
-.level-filter{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin:0 0 14px}.level-filter-levels{display:inline-flex;gap:4px;background:#f1f4f6;border-radius:12px;padding:4px}.level-filter-grades{display:inline-flex;flex-wrap:wrap;gap:6px}.level-filter-tab{min-height:40px;padding:0 16px;border-radius:9px;border:1px solid transparent;background:transparent;font-weight:700;font-size:14px;color:#5d6675;cursor:pointer}.level-filter-levels .level-filter-tab.active{background:#fff;color:#1b2230;box-shadow:0 1px 2px rgba(0,0,0,.08)}.level-filter-grades .level-filter-tab{border-color:#e1e4e9;background:#fff;color:#3b4453}.level-filter-grades .level-filter-tab.active{background:var(--primary,#0e5e6f);border-color:var(--primary,#0e5e6f);color:#fff}
