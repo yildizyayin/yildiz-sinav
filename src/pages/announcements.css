@@ -46,3 +46,5 @@
 .ann-status{font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:#f1f2f4;color:#3b4453}
 .ann-status.sent{background:#e8f4ec;color:#1f5e3a}.ann-status.scheduled{background:#e8effa;color:#1d4a8c}.ann-status.failed{background:#fbe4e2;color:#8a2620}.ann-status.cancelled{background:#f1f2f4;color:#5d6675}
 .ann-empty{margin:0;color:var(--ann-muted)}
+
+.ann-hint{margin:0;font-size:13px;color:#5d6675;line-height:1.5}

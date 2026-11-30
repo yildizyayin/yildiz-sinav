@@ -274,7 +274,7 @@ export const istanbulHour = (now = Date.now()) => new Date(now + 3 * 3600_000).g
 export const quietNow = (now = Date.now()) => { const h = istanbulHour(now); return h >= 22 || h < 8; };
 
 /** Phones ring now, except between 22:00 and 08:00: then they wait until morning (urgent guidance never waits). */
-async function notifyPhones(env: Env, people: Set<string>, urgent: Set<string>) {
+export async function notifyPhones(env: Env, people: Set<string>, urgent: Set<string>) {
   let pushed = 0;
   const quiet = quietNow();
   for (const uid of people) {
