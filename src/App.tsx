@@ -33,7 +33,8 @@ const Classes=lazy(()=>import('./pages/Classes').then(module=>({default:module.C
 const Outcomes=lazy(()=>import('./pages/Outcomes').then(module=>({default:module.Outcomes})));
 const Worksheets=lazy(()=>import('./pages/Worksheets').then(module=>({default:module.Worksheets})));
 const WorksheetAdmin=lazy(()=>import('./pages/WorksheetAdmin').then(module=>({default:module.WorksheetAdmin})));
-const Reports=lazy(()=>import('./pages/Reports').then(module=>({default:module.Reports})));
+// owner (30 Nov 2026): the reports route opens ReportsHub — Kurum / Öğretmen / Öğrenci for the institution manager, the same page for everyone else
+const Reports=lazy(()=>import('./pages/ReportsHub').then(module=>({default:module.ReportsHub})));
 const Children=lazy(()=>import('./pages/Children').then(module=>({default:module.Children})));
 const Transfers=lazy(()=>import('./pages/Transfers').then(module=>({default:module.Transfers})));
 const OpticalPrepare=lazy(()=>import('./pages/OpticalPrepare').then(module=>({default:module.OpticalPrepare})));

@@ -1,0 +1,7 @@
+.rhub{display:flex;flex-direction:column;gap:18px}
+.rhub-tabs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.rhub-tabs button{display:flex;align-items:center;gap:12px;text-align:left;min-height:64px;padding:12px 16px;border-radius:16px;border:1px solid #e1e4e9;background:#fff;color:#1b2230;font:inherit;cursor:pointer}
+.rhub-tabs button span{display:flex;flex-direction:column;gap:2px}.rhub-tabs button strong{font-size:16px}.rhub-tabs button small{font-size:12px;color:#5d6675}
+.rhub-tabs button.on{background:var(--primary,#0e5e6f);border-color:var(--primary,#0e5e6f);color:#fff}.rhub-tabs button.on small{color:#e3f0f2}
+.rhub-panel{display:flex;flex-direction:column;gap:16px}
+.rhub-table td a{font-weight:700}
