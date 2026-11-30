@@ -316,6 +316,25 @@ async function setAccessUserStatus(request: Request, env: Env, actor: AuthUser, 
   return Response.json({ ok: true, active: body.active });
 }
 
+/**
+ * Şifre sıfırlama (owner, 30 Nov 2026: "unuttuklarında nasıl şifre yenileme yapacaklar"). SMS is not used (paid), so
+ * the school gives a new temporary password: shown once to the manager, must be changed at the next sign-in; every
+ * open session of that person is closed. Only students and parents of the manager's own institution.
+ */
+async function resetAccessPassword(env: Env, actor: AuthUser, userId: string): Promise<Response> {
+  const target = await one<any>(env.DB.prepare(`SELECT id,institution_id,role,display_name,username,email,active FROM users WHERE id=? AND role IN ('STUDENT','PARENT')`).bind(userId));
+  if (!target?.institution_id || !(await ensureInstitution(env, actor, target.institution_id))) return error(404, 'ACCESS_USER_NOT_FOUND', 'Öğrenci/veli hesabı bulunamadı.');
+  const password = generateTemporaryPassword();
+  const p = await hashPassword(password);
+  await env.DB.batch([
+    env.DB.prepare(`UPDATE users SET password_hash=?,password_salt=?,password_iterations=?,password_algo='PBKDF2-SHA256-v1',must_change_password=1,active=1,updated_at=CURRENT_TIMESTAMP WHERE id=?`).bind(p.hash, p.salt, p.iterations, userId),
+    env.DB.prepare('UPDATE sessions SET revoked_at=CURRENT_TIMESTAMP WHERE user_id=? AND revoked_at IS NULL').bind(userId),
+  ]);
+  await audit(env.DB, actor.id, target.institution_id, 'ACCESS_PASSWORD_RESET', 'user', userId, { role: target.role });
+  const institution = await one<any>(env.DB.prepare('SELECT name FROM institutions WHERE id=?').bind(target.institution_id));
+  return Response.json({ ok: true, userId, role: target.role, name: target.display_name, username: target.username || target.email || null, password, institution: institution?.name || null });
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
@@ -371,6 +390,12 @@ export default {
       return unlinkParentStudent(env, actor, parentUnlinkMatch[1], parentUnlinkMatch[2]);
     }
 
+    const resetMatch = url.pathname.match(/^\/api\/access-users\/([^/]+)\/reset-password$/);
+    if (resetMatch && request.method === 'POST') {
+      const actor = await requireActor(env, request);
+      if (actor instanceof Response) return actor;
+      return resetAccessPassword(env, actor, decodeURIComponent(resetMatch[1]));
+    }
     const accessStatusMatch = url.pathname.match(/^\/api\/access-users\/([^/]+)\/status$/);
     if (accessStatusMatch && request.method === 'PATCH') {
       const actor = await requireActor(env, request);
