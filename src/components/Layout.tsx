@@ -17,6 +17,7 @@ import { activePanelTheme, readPanelTheme } from '../lib/panelTheme';
 import { LicenseBoundary } from './LicenseBoundary';
 import { NibiruMark,NibiruNavIcon } from './NibiruMark';
 import { AnunexBrand } from './AnunexBrand';
+import { InstitutionSidebarBrand } from './InstitutionSidebarBrand';
 import { ParentDock, StudentDock } from './StudentDock';
 import { NibiruFloat } from './NibiruFloat';
 import '../student-panel-design.css';
@@ -101,37 +102,40 @@ const groupedNav: Record<GroupedRole, NavGroup[]> = {
   // owner (30 Nov 2026, Faz 1): the institution runs its school, not the platform — optical printing,
   // print templates, printer calibration, optical test, Nibiru administration, enterprise,
   // outcome videos, Dejavu, Evren tasks and the super-admin question bank screen are not on this menu.
+  // owner (30 Nov 2026, Faz 2): eight headings instead of 34 items; everything else is a sub-item.
   INSTITUTION_MANAGER: [
-    { label:'GENEL', items:[{to:'/',label:'Ana Sayfa',icon:Home},{to:'/calendar',label:'Takvim Merkezi',icon:CalendarDays}]},
-    { label:'SINAV MERKEZİ', items:[
-      {to:'/exam-center',label:'Sınav Merkezi',icon:ClipboardCheck,children:[
+    { label:'GENEL', items:[
+      {to:'/',label:'Bugün',icon:Home},
+      {to:'/students',label:'Sınıflar ve Öğrenciler',icon:Users,children:[
+        {to:'/attendance',label:'Yoklama',icon:UserCheck},
+        {to:'/access-accounts',label:'Öğrenci / Veli Erişimi',icon:KeyRound},
+        {to:'/transfers',label:'Veri Dosyaları',icon:FileUp},
+      ]},
+      {to:'/users',label:'Kadro',icon:UserCog,children:[
+        {to:'/teacher-assignments',label:'Öğretmen Yetkileri',icon:ShieldCheck},
+      ]},
+      {to:'/exam-center',label:'Sınavlar',icon:ClipboardCheck,children:[
+        {to:'/exams',label:'Sınav Listesi',icon:ClipboardCheck},
         {to:'/opticals',label:'Optik Form Ağacı',icon:ScanLine},
       ]},
-      {to:'/exams',label:'Sınavlar',icon:ClipboardCheck},
-      {to:'/reports',label:'Raporlar',icon:BarChart3},{to:'/kazanim-destek',label:'Kazanım Desteği',icon:LifeBuoy},
+      {to:'/reports',label:'Raporlar',icon:BarChart3},
+      {to:'/kazanim-destek',label:'Destek',icon:LifeBuoy},
+      {to:'/worksheets',label:'İçerik',icon:Layers3,children:[
+        {to:'/soru-havuzu',label:'Soru Havuzu',icon:Layers3,feature:'STUDIO'},
+        {to:'/quick-tests',label:'Hızlı Test',icon:Scissors,feature:'STUDIO'},
+        {to:'/assignments',label:'Ödev Merkezi',icon:BookOpenCheck,feature:'ASSIGNMENTS'},
+        {to:'/worksheet-calendar',label:'Föy Takvimi',icon:CalendarDays},
+        {to:'/written-scenarios',label:'Ortak Yazılı Senaryoları',icon:FileText},
+        {to:'/written-papers',label:'Yazılı Kâğıtları',icon:FileText},
+      ]},
+      {to:'/announcements',label:'İletişim',icon:Megaphone,children:[
+        {to:'/calendar',label:'Takvim',icon:CalendarDays},
+        {to:'/nibiru',label:'Nibiru',icon:NibiruNavIcon},
+        {to:'/notifications',label:'Bildirimler',icon:Bell},
+      ]},
     ]},
-    { label:'İÇERİK VE BELGELER', items:[
-      {to:'/soru-havuzu',label:'Soru Havuzu',icon:Layers3,feature:'STUDIO'},
-      {to:'/quick-tests',label:'Hızlı Test',icon:Scissors,feature:'STUDIO'},
-      {to:'/worksheet-calendar',label:'Föy Takvimi',icon:CalendarDays},
-      {to:'/worksheets',label:'Föy Merkezi',icon:BookOpenCheck},
-      {to:'/written-scenarios',label:'Ortak Yazılı Senaryoları',icon:FileText},
-      {to:'/written-papers',label:'Yazılı Kâğıtları',icon:FileText},
-    ]},
-    { label:'KURUM VE ERİŞİM', items:[
-      {to:'/students',label:'Öğrenciler',icon:Users},
-      {to:'/users',label:'Kullanıcılar',icon:UserCog},
-      {to:'/access-accounts',label:'Öğrenci / Veli Erişimi',icon:KeyRound},
-      {to:'/teacher-assignments',label:'Öğretmen Yetkileri',icon:ShieldCheck},
-      {to:'/attendance',label:'Yoklama',icon:UserCheck},
-      {to:'/transfers',label:'Veri Dosyaları',icon:FileUp},
-    ]},
-    { label:'PLATFORM', items:[
-      {to:'/nibiru',label:'Nibiru',icon:NibiruNavIcon},
-      {to:'/announcements',label:'Duyuru Merkezi',icon:Megaphone},
-      {to:'/assignments',label:'Ödev Merkezi',icon:BookOpenCheck,feature:'ASSIGNMENTS'},
-      {to:'/settings',label:'Ayarlar',icon:Palette},
-      {to:'/notifications',label:'Bildirimler',icon:Bell},
+    { label:'HESAP', items:[
+      {to:'/settings',label:'Ayarlar ve Logo',icon:Palette},
       {to:'/profile',label:'Profil',icon:UserRound},
     ]},
   ],
@@ -199,7 +203,8 @@ export function Layout() {
   const moduleView=location.pathname.startsWith('/calendar')?'planning-center':location.pathname.startsWith('/exam-center')||location.pathname.startsWith('/exam-channels')||location.pathname.startsWith('/exams')||location.pathname.startsWith('/exam-definitions')||location.pathname.startsWith('/exams/')?'exam-center':location.pathname.startsWith('/optical-prepare')||location.pathname.startsWith('/optical-design')||location.pathname.startsWith('/calibration')?'deimos-printing':location.pathname.startsWith('/opticals')?'phobos-optical':location.pathname.startsWith('/optical-')||location.pathname.startsWith('/camera-test')?'optical-operations':location.pathname.startsWith('/question-team')||location.pathname.startsWith('/content-center')||location.pathname.startsWith('/worksheet')||location.pathname.startsWith('/outcomes')?'content-center':location.pathname.startsWith('/guidance')?'guidance-center':location.pathname.startsWith('/attendance')||location.pathname.startsWith('/assignments')||location.pathname.startsWith('/worksheet-calendar')?'planning-center':location.pathname.startsWith('/reports')||location.pathname.startsWith('/result-network')?'results-center':location.pathname.startsWith('/nibiru')||location.pathname.startsWith('/agent-center')?'ai-center':'general';
   const groupedItems=useMemo(()=>{
     if(!user || (user.role!=='SUPER_ADMIN' && user.role!=='INSTITUTION_MANAGER')) return null;
-    return groupedNav[user.role].map(group=>({...group,items:group.items.filter(item=>!item.feature||user.role==='SUPER_ADMIN'||enabledFeatures.has(item.feature))}));
+    const allowed=(item:NavItem)=>!item.feature||user.role==='SUPER_ADMIN'||enabledFeatures.has(item.feature);
+    return groupedNav[user.role].map(group=>({...group,items:group.items.filter(allowed).map(item=>item.children?{...item,children:item.children.filter(allowed)}:item)}));
   },[user,enabledFeatures]);
   const [openGroups,setOpenGroups]=useState<Record<string,boolean>>({});
   const isRouteActive=(to:string)=>{
@@ -225,7 +230,7 @@ export function Layout() {
     <button className="nav-scrim" aria-label="Menüyü kapat" onClick={()=>setMobileNavOpen(false)}/>
     {typeof window!=='undefined'&&window.location.hostname==='tanitim.anunex.com'&&<div className="tanitim-ribbon" role="note">TANITIM ORTAMI · örnek veriler</div>}
     <aside className="sidebar" aria-label="Ana menü">
-      <div className="brand"><AnunexBrand compact inverse tagline/><button className="mobile-nav-close" aria-label="Menüyü kapat" onClick={()=>setMobileNavOpen(false)}><X size={20}/></button></div>
+      <div className="brand">{user.role==='INSTITUTION_MANAGER'?<InstitutionSidebarBrand fallbackName={institution?.name}/>:<AnunexBrand compact inverse tagline/>}<button className="mobile-nav-close" aria-label="Menüyü kapat" onClick={()=>setMobileNavOpen(false)}><X size={20}/></button></div>
       {user.role==='SUPER_ADMIN' && activeTheme==='ANUNEX_STANDARD' ? <ApprovedAdminNavigation items={[...visibleNav,...(groupedItems?.flatMap(group=>group.items)||[])]} displayName={user.display_name} onNavigate={()=>setMobileNavOpen(false)} onLogout={async()=>{try{await logout();navigate('/login')}catch(e:any){setLogoutError(e.message)}}}/> : <>
       <div className="user-card sidebar-workspace"><div className="avatar">{user.display_name.charAt(0)}</div><div><strong>{user.display_name}</strong><small>{roleName(user.role)}{institution?.name ? ` · ${institution.name}` : ''}</small></div></div>
       <nav className={groupedItems ? 'grouped-sidebar-nav' : undefined}>
