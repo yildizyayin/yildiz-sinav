@@ -2,6 +2,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowDownRight, ArrowLeft, ArrowRight, ArrowUpRight, Minus, Printer, Sparkles, X } from 'lucide-react';
 import { api } from '../api';
+import { printAccessCard } from '../lib/printAccessCard';
 import './peek-card.css';
 
 /**
@@ -47,6 +48,39 @@ function Spark({ points }: { points: Array<{ success: number | null; title?: str
   return <div className="pk-spark" aria-label="Son sınavlar">{points.map((p, i) => <span key={i} title={`${p.title || ''} ${pct(p.success)}`}><i className={tone(p.success)} style={{ height: `${Math.max(8, Math.min(100, ((p.success || 0) - 20) / 80 * 100))}%` }} /><small>{shortDate(p.date)}</small></span>)}</div>;
 }
 
+/** Giriş bilgileri: the manager resets a password or opens the account; the new temporary password is shown once. */
+function AccessBox({ d }: { d: any }) {
+  const [shown, setShown] = useState<any>(null); const [busy, setBusy] = useState(''); const [err, setErr] = useState('');
+  const [acc, setAcc] = useState(d.access);
+  const reset = async (userId: string, name: string, role: string) => {
+    if (!window.confirm(`${name} için yeni geçici şifre verilsin mi? Eski şifre artık çalışmaz.`)) return;
+    setBusy(userId); setErr('');
+    try { const r = await api<any>(`/api/access-users/${encodeURIComponent(userId)}/reset-password`, { method: 'POST', body: '{}' }); setShown({ name: r.name || name, role, username: r.username, password: r.password, institution: r.institution }); }
+    catch (e: any) { setErr(e?.message || 'Şifre yenilenemedi.'); } finally { setBusy(''); }
+  };
+  const open = async () => {
+    setBusy('new'); setErr('');
+    try { const r = await api<any>('/api/students/access-accounts/auto', { method: 'POST', body: JSON.stringify({ studentIds: [d.student.id] }) });
+      const c = r.created?.[0]; if (!c) { setErr(r.skipped?.[0]?.reason || 'Hesap açılamadı.'); return; }
+      setShown({ name: c.name, role: 'STUDENT', username: c.username, password: c.password, institution: r.institution?.name }); setAcc({ ...acc, student: { userId: 'new', username: c.username, active: true } }); }
+    catch (e: any) { setErr(e?.message || 'Hesap açılamadı.'); } finally { setBusy(''); }
+  };
+  return <section className="pk-sec pk-access"><h3>Giriş bilgileri</h3>
+    <ul className="pk-acc">
+      <li><span><strong>Öğrenci</strong><small>{acc.student ? acc.student.username || '—' : 'Hesap yok'}</small></span>
+        {acc.student ? (acc.student.userId !== 'new' && <button type="button" className="pk-btn ghost" disabled={!!busy} onClick={() => void reset(acc.student.userId, d.student.name, 'STUDENT')}>{busy === acc.student.userId ? '…' : 'Şifreyi sıfırla'}</button>)
+          : <button type="button" className="pk-btn" disabled={!!busy} onClick={() => void open()}>{busy === 'new' ? 'Açılıyor…' : 'Hesap aç'}</button>}</li>
+      {acc.parents.map((p: any) => <li key={p.userId}><span><strong>{p.name}</strong><small>veli · {p.username || '—'}</small></span>
+        <button type="button" className="pk-btn ghost" disabled={!!busy} onClick={() => void reset(p.userId, p.name, 'PARENT')}>{busy === p.userId ? '…' : 'Şifreyi sıfırla'}</button></li>)}
+      {!acc.parents.length && <li><span><strong>Veli</strong><small>Bağlı veli hesabı yok</small></span><Link className="pk-btn ghost" to="/access-accounts" onClick={closePeek}>Veli ekle</Link></li>}
+    </ul>
+    {err && <div className="alert error" role="alert">{err}</div>}
+    {shown && <div className="pk-newpass" role="status"><p><strong>{shown.name}</strong> için yeni bilgiler. Şifre yalnız şimdi görünür; ilk girişte değiştirilecek.</p>
+      <dl><dt>Kullanıcı adı</dt><dd>{shown.username}</dd><dt>Geçici şifre</dt><dd>{shown.password}</dd></dl>
+      <button type="button" className="pk-btn" onClick={() => printAccessCard(shown)}><Printer size={15} /> Kartı yazdır</button></div>}
+  </section>;
+}
+
 function StudentBody({ d }: { d: any }) {
   const last = d.exams[d.exams.length - 1];
   const t = d.trend ? TREND[d.trend] : null;
@@ -69,6 +103,7 @@ function StudentBody({ d }: { d: any }) {
       <ul className="pk-rows">{d.subjects.map((s: any) => <li key={s.name}><span>{s.name}</span><Bar value={s.success} avg={s.schoolAvg} /><strong>{pct(s.success)}</strong>{s.previous != null && s.success != null ? <em className={s.success >= s.previous ? 'up' : 'down'}>{signed(Math.round((s.success - s.previous) * 10) / 10)}</em> : <em />}</li>)}</ul></section>}
     {d.outcomes.length > 0 && <section className="pk-sec"><h3>Destek gereken kazanımlar</h3>
       <ul className="pk-list">{d.outcomes.map((o: any) => <li key={o.id}><strong>{o.code}</strong> {o.title}<small>{o.subject} · {pct(o.success)}</small></li>)}</ul></section>}
+    {d.access && <AccessBox key={d.student.id} d={d} />}
     {d.guidance?.to && <section className="pk-sec pk-guid"><h3>Rehberlik</h3>
       <p>{d.guidance.meetings} görüşme{d.guidance.nextMeeting ? ` · sıradaki ${shortDate(d.guidance.nextMeeting)}` : ''}{d.guidance.followUp ? ` · takip ${shortDate(d.guidance.followUp)}` : ''}</p>
       <Link className="pk-btn" to={d.guidance.to} onClick={closePeek}>Rehberlik dosyasını aç</Link></section>}

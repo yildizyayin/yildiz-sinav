@@ -89,6 +89,12 @@ async function studentCard(env: Env, user: AuthUser, id: string) {
     const following = Boolean(Number(g?.done || 0) || g?.next || g?.follow);
     guidance = view.guidance === 'FULL' ? { following, meetings: Number(g?.done || 0), nextMeeting: g?.next || null, followUp: g?.follow || null, to: `/rehberlik/ogrenciler/${id}` } : { following };
   }
+  // Giriş bilgileri (30 Nov 2026): the manager sees the student's and parents' user names to reset a password or open an account
+  const access = view.manager ? {
+    student: await one<any>(env.DB.prepare(`SELECT id,username,email,active FROM users WHERE student_id=? AND role='STUDENT' LIMIT 1`).bind(id)).then((u) => u ? { userId: u.id, username: u.username || u.email || null, active: Boolean(u.active) } : null).catch(() => null),
+    parents: (await all<any>(env.DB.prepare(`SELECT u.id,u.display_name,u.username,u.email,u.active FROM parent_student_links l JOIN users u ON u.id=l.parent_user_id WHERE l.student_id=? AND l.active=1 ORDER BY u.display_name`).bind(id)).catch(() => [] as any[]))
+      .map((u) => ({ userId: u.id, name: u.display_name, username: u.username || u.email || null, active: Boolean(u.active) })),
+  } : null;
   const trend = trendOf(exams.map((e) => e.success));
   const absent = Number(att?.absent || 0);
   const tips: Suggestion[] = [];
@@ -114,7 +120,7 @@ async function studentCard(env: Env, user: AuthUser, id: string) {
     exams: exams.map((e) => ({ id: e.exam_id, title: e.title, date: e.d, success: e.success, classAvg: e.classAvg })), trend,
     subjects, outcomes, attendance: { absent30: absent, late30: Number(att?.late || 0) },
     flags: { studentAccount: Boolean(studentAcc), parentAccount: Boolean(parentAcc), supportGroups: groups.map((g) => g.title) },
-    guidance, suggestions: tips.slice(0, 3),
+    guidance, access, suggestions: tips.slice(0, 3),
   });
 }
 async function subjectNames(env: Env, ids: string[]) {

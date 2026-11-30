@@ -50,3 +50,11 @@
 .pk-actions{display:flex;flex-wrap:wrap;gap:8px}
 .pk-btn{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:10px;background:var(--primary,#0e5e6f);color:#fff!important;font-weight:700;font-size:14px;text-decoration:none!important;border:0;cursor:pointer}
 .pk-btn.ghost{background:#fff;color:var(--primary,#0e5e6f)!important;border:1px solid #cfd8dc}
+
+.pk-acc{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.pk-acc li{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.pk-acc li>span{display:flex;flex-direction:column;font-size:14px}.pk-acc small{color:#5d6675;font-family:ui-monospace,monospace;font-size:12px}
+.pk-acc .pk-btn{height:34px;font-size:13px}
+.pk-newpass{margin-top:10px;padding:12px;border-radius:12px;background:#fff8e6;border:1px solid #f1d38a}
+.pk-newpass p{margin:0 0 8px;font-size:13px}.pk-newpass dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0 0 10px}
+.pk-newpass dt{color:#5d6675;font-size:13px}.pk-newpass dd{margin:0;font-weight:800;font-family:ui-monospace,monospace;font-size:16px}
