@@ -22,6 +22,7 @@ import './pages/optical-design.css';
 import './theme-experience.css';
 import './astra-panel.css';
 import './access-and-live.css';
+import './orbit-theme.css';
 
 createRoot(document.getElementById('root')!).render(<StrictMode><BrowserRouter><AuthProvider><App/></AuthProvider></BrowserRouter></StrictMode>);
 
