@@ -7,6 +7,7 @@ import { Reports } from './Reports';
 import { InstitutionFrozenReport } from '../components/InstitutionFrozenReport';
 import { RubricArchiveDirectory } from '../components/RubricArchiveDirectory';
 import { SchoolReport } from '../components/SchoolReport';
+import { PeekLink } from '../components/PeekCard';
 import './reports-hub.css';
 
 /**
@@ -40,15 +41,31 @@ export function ReportsHub() {
 
 /** Öğretmen raporu: what each teacher gave students and how far they got. Support, not ranking. */
 export function TeacherReport() {
-  const [rows, setRows] = useState<any[] | null>(null); const [error, setError] = useState('');
-  useEffect(() => { void api<any>('/api/teacher-tests').then((r) => setRows(teacherRows(r.tests || [], r.quickTests || []))).catch((e) => { setError(e.message); setRows([]); }); }, []);
+  const [rows, setRows] = useState<any[] | null>(null); const [error, setError] = useState(''); const [studioOff, setStudioOff] = useState(false);
+  const [staff, setStaff] = useState<any[]>([]);
+  useEffect(() => {
+    void api<any>('/api/teacher-tests').then((r) => setRows(teacherRows(r.tests || [], r.quickTests || [])))
+      .catch((e) => { if (e?.code === 'FEATURE_DISABLED' || /etkin değil/.test(String(e?.message || ''))) setStudioOff(true); else setError(e.message); setRows([]); });
+    // 30 Nov 2026: every teacher is listed and opens the teacher summary, even when the test studio is off
+    void api<any>('/api/users').then((r) => setStaff(Array.isArray(r?.users) ? r.users.filter((u: any) => ['TEACHER', 'GUIDANCE_TEACHER'].includes(u.role) && u.active !== 0) : [])).catch(() => setStaff([]));
+  }, []);
+  const all = rows ? mergeTeachers(rows, staff) : null;
   return <div className="rhub-panel">
-    <div className="page-head"><div><span className="eyebrow">Öğretmen raporu</span><h1>Öğretmenlerin öğrencilere verdikleri</h1><p>Ödev, online sınav, yazdırılan ve hızlı testler; ödevlerde kaç öğrencinin tamamladığı. Öğretmenleri sıralamak için değil, desteğin nereye gerektiğini görmek içindir.</p></div></div>
+    <div className="page-head"><div><span className="eyebrow">Öğretmen raporu</span><h1>Öğretmenlerin öğrencilere verdikleri</h1><p>Ödev, online sınav, yazdırılan ve hızlı testler; ödevlerde kaç öğrencinin tamamladığı. Öğretmenleri sıralamak için değil, desteğin nereye gerektiğini görmek içindir. Bir öğretmenin adına basınca özeti açılır.</p></div></div>
     {error && <div className="alert error" role="alert">{error}</div>}
-    {rows === null ? <p className="muted">Yükleniyor…</p> : !rows.length ? <div className="panel"><p className="muted" style={{ margin: 0 }}>Henüz öğretmenlerin öğrencilere verdiği bir test yok.</p></div> :
+    {studioOff && <div className="panel"><p className="muted" style={{ margin: 0 }}>Test ve ödev sayıları, kurumunuzda Test Stüdyosu açılınca burada görünür. Öğretmen özetleri (şubelerindeki gidişat, destek grupları) şimdiden açılabilir.</p></div>}
+    {all === null ? <p className="muted">Yükleniyor…</p> : !all.length ? <div className="panel"><p className="muted" style={{ margin: 0 }}>Henüz öğretmenlerin öğrencilere verdiği bir test yok.</p></div> :
       <div className="table-card rhub-table"><table><thead><tr><th>Öğretmen</th><th>Ödev</th><th>Tamamlanan</th><th>Online sınav</th><th>Yazdırılan</th><th>Hızlı test</th><th></th></tr></thead>
-        <tbody>{rows.map((r) => <tr key={r.id}><td><strong>{r.name}</strong></td><td>{r.homework}</td><td>{r.total ? `${r.done} / ${r.total} (%${Math.round((r.done / r.total) * 100)})` : '—'}</td><td>{r.online}</td><td>{r.printed}</td><td>{r.quick}</td><td><Link to="/soru-havuzu/testlerim">Testleri</Link></td></tr>)}</tbody></table></div>}
+        <tbody>{all.map((r) => <tr key={r.id}><td><strong><PeekLink kind="teacher" id={r.id}>{r.name}</PeekLink></strong></td><td>{studioOff ? '—' : r.homework}</td><td>{r.total ? `${r.done} / ${r.total} (%${Math.round((r.done / r.total) * 100)})` : '—'}</td><td>{studioOff ? '—' : r.online}</td><td>{studioOff ? '—' : r.printed}</td><td>{studioOff ? '—' : r.quick}</td><td>{studioOff ? null : <Link to="/soru-havuzu/testlerim">Testleri</Link>}</td></tr>)}</tbody></table></div>}
   </div>;
+}
+
+/** Teachers who gave work first (as before), then the rest of the staff with nothing yet. */
+export function mergeTeachers(rows: any[], staff: any[]) {
+  const seen = new Set(rows.map((r) => r.id));
+  const rest = staff.filter((u) => !seen.has(u.id)).map((u) => ({ id: u.id, name: u.display_name || u.name || '', homework: 0, done: 0, total: 0, online: 0, printed: 0, quick: 0 }))
+    .sort((a, b) => a.name.localeCompare(b.name, 'tr'));
+  return [...rows, ...rest];
 }
 
 export function teacherRows(tests: any[], quick: any[]) {
