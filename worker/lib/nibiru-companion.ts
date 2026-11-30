@@ -102,6 +102,27 @@ async function history(env: Env, user: AuthUser, url: URL) {
   return json({ ok: true, studentId, messages: rows.map(asMessage) });
 }
 
+/**
+ * Sohbeti silme (owner, 30 Nov 2026: "gerekirse konuşmaları silsin, yanlış bir kelime kullandı WhatsApp gibi silsin").
+ * One message or the whole conversation (for a parent: the one about the chosen child). Nibiru's model memory goes too,
+ * so a deleted message is not used in later answers. Only the person's own messages; audit counts keep no text.
+ */
+async function forget(env: Env, user: AuthUser, url: URL, id: string | null) {
+  if (id) {
+    const row = await one<any>(env.DB.prepare(`SELECT id,text FROM nibiru_messages WHERE id=? AND user_id=?`).bind(id, user.id));
+    if (!row) return json({ ok: false, error: { code: 'NOT_FOUND', message: 'Mesaj bulunamadı.' } }, 404);
+    await env.DB.batch([
+      env.DB.prepare(`DELETE FROM nibiru_messages WHERE id=? AND user_id=?`).bind(id, user.id),
+      env.DB.prepare(`DELETE FROM nibiru_chat_turns WHERE user_id=? AND substr(text,1,300)=substr(?,1,300)`).bind(user.id, String(row.text || '')),
+    ]);
+    return json({ ok: true, deleted: 1 });
+  }
+  const studentId = await conversationStudent(env, user, url.searchParams.get('studentId'));
+  const r = await env.DB.prepare(`DELETE FROM nibiru_messages WHERE user_id=? AND coalesce(student_id,'')=coalesce(?,'')`).bind(user.id, studentId).run();
+  await env.DB.prepare(`DELETE FROM nibiru_chat_turns WHERE user_id=?`).bind(user.id).run();
+  return json({ ok: true, deleted: Number(r.meta?.changes || 0) });
+}
+
 /** POST /api/nibiru/chat passes through here: the question and the answer are kept, cards are added. */
 async function chat(request: Request, env: Env, user: AuthUser, inner: (r: Request) => Promise<Response>) {
   const body = await request.clone().json().catch(() => ({})) as any;
@@ -113,10 +134,10 @@ async function chat(request: Request, env: Env, user: AuthUser, inner: (r: Reque
   try {
     const studentId = await conversationStudent(env, user, body?.studentId || payload.studentId);
     const cards = await buildCards(env, user, studentId, message, payload.intent).catch(() => []);
-    await saveMessage(env, user.id, studentId, 'USER', message);
+    const userMessageId = await saveMessage(env, user.id, studentId, 'USER', message);
     const extra = { cards: cards.length ? cards : undefined, actions: payload.actions, suggestions: payload.suggestions, specialist: payload.orchestration?.label || payload.orchestration?.specialistLabel };
     const messageId = await saveMessage(env, user.id, studentId, 'NIBIRU', payload.answer.replace(/^\s*Nibiru\s*:\s*/, ''), extra);
-    return json({ ...payload, messageId, cards: extra.cards }, response.status);
+    return json({ ...payload, messageId, userMessageId, cards: extra.cards }, response.status);
   } catch (error) {
     console.error(JSON.stringify({ event: 'nibiru_history_save_failed', error: String(error) }));
     return response;
@@ -406,12 +427,14 @@ export function nibiruAfterWrite(request: Request, env: Env, ctx: { waitUntil(p:
 // ---------------------------------------------------------------------------------------------------- routes
 export async function handleNibiruCompanion(request: Request, env: Env, inner: (r: Request) => Promise<Response>): Promise<Response | null> {
   const url = new URL(request.url); const p = url.pathname;
-  const mine = p === '/api/nibiru/chat' || p === '/api/nibiru/history' || p === '/api/nibiru/unread' || p === '/api/nibiru/notify-prefs' || p.startsWith('/api/nibiru/feedback') || p.startsWith('/api/nibiru/push/');
+  const mine = p === '/api/nibiru/chat' || p === '/api/nibiru/history' || p.startsWith('/api/nibiru/history/') || p === '/api/nibiru/unread' || p === '/api/nibiru/notify-prefs' || p.startsWith('/api/nibiru/feedback') || p.startsWith('/api/nibiru/push/');
   if (!mine) return null;
   const user = await getAuthUser(env, request);
   if (!user) return p === '/api/nibiru/chat' ? null : json({ ok: false, error: { code: 'UNAUTHORIZED', message: 'Oturum açmanız gerekiyor.' } }, 401);
   if (p === '/api/nibiru/chat' && request.method === 'POST') return chat(request, env, user, inner);
   if (p === '/api/nibiru/history' && request.method === 'GET') return history(env, user, url);
+  if (p === '/api/nibiru/history' && request.method === 'DELETE') return forget(env, user, url, null);
+  if (p.startsWith('/api/nibiru/history/') && request.method === 'DELETE') return forget(env, user, url, decodeURIComponent(p.slice('/api/nibiru/history/'.length)));
   if (p === '/api/nibiru/unread' && request.method === 'GET') return unread(env, user);
   if (p === '/api/nibiru/feedback' && request.method === 'POST') return feedback(request, env, user);
   if (p === '/api/nibiru/feedback/summary' && request.method === 'GET') return user.role === 'SUPER_ADMIN' ? feedbackSummary(env) : json({ ok: false, error: { code: 'FORBIDDEN', message: 'Yetkiniz yok.' } }, 403);
