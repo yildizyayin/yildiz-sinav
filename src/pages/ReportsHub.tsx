@@ -6,6 +6,7 @@ import { useAuth } from '../auth';
 import { Reports } from './Reports';
 import { InstitutionFrozenReport } from '../components/InstitutionFrozenReport';
 import { RubricArchiveDirectory } from '../components/RubricArchiveDirectory';
+import { SchoolReport } from '../components/SchoolReport';
 import './reports-hub.css';
 
 /**
@@ -24,9 +25,13 @@ export function ReportsHub() {
   return <div className="rhub">
     <div className="rhub-tabs" role="tablist" aria-label="Rapor türü">{REPORT_TABS.map(([k, label, hint]) => { const Icon = ICONS[k]; return <button key={k} type="button" role="tab" aria-selected={tab === k} className={tab === k ? 'on' : ''} onClick={() => go(k)}><Icon size={20} aria-hidden="true" /><span><strong>{label}</strong><small>{hint}</small></span></button>; })}</div>
     {tab === 'kurum' && <div className="rhub-panel">
-      <div className="page-head"><div><span className="eyebrow">Kurum raporu</span><h1>Okulun geneli</h1><p>Sınavları seçin; şube ve kazanım bazında okulun durumu ve yazılı/rubrik arşivi.</p></div></div>
-      <InstitutionFrozenReport institutionId={user.institution_id || ''} />
-      <div className="approved-report-auxiliary"><RubricArchiveDirectory institutionId={user.institution_id || ''} userId={user.id} superAdmin={false} /></div>
+      <div className="page-head"><div><span className="eyebrow">Kurum raporu</span><h1>Okulun geneli</h1><p>Her sınıf düzeyinin son sınavı kendiliğinden açılır. Kademe, şube ya da sınav seçince rapor yenilenir.</p></div></div>
+      <SchoolReport />
+      {/* 30 Nov 2026: the hand-picked exam report and the written/rubric archive stay, folded away below */}
+      <details className="rhub-more"><summary>Gelişmiş: sınavları kendim seçeyim</summary>
+        <InstitutionFrozenReport institutionId={user.institution_id || ''} />
+        <div className="approved-report-auxiliary"><RubricArchiveDirectory institutionId={user.institution_id || ''} userId={user.id} superAdmin={false} /></div>
+      </details>
     </div>}
     {tab === 'ogretmen' && <TeacherReport />}
     {tab === 'ogrenci' && <Reports studentOnly />}
