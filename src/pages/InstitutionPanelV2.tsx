@@ -37,7 +37,8 @@ export function InstitutionPanelV2() {
   useEffect(() => { void api<any>('/api/v2/institution-dashboard').then(setData).catch((e) => setError(e.message)); }, []);
   const classes: any[] = data?.classMap || [];
   const levels = LEVELS.filter((l) => classes.some((c) => c.gradeLevel >= l.min && c.gradeLevel <= l.max));
-  const activeLevel = levels.find((l) => l.id === level) || levels[0];
+  const busiest = levels.slice().sort((a, b) => classes.filter((c) => c.gradeLevel >= b.min && c.gradeLevel <= b.max).length - classes.filter((c) => c.gradeLevel >= a.min && c.gradeLevel <= a.max).length)[0];
+  const activeLevel = levels.find((l) => l.id === level) || busiest;
   const shown = useMemo(() => (activeLevel ? classes.filter((c) => c.gradeLevel >= activeLevel.min && c.gradeLevel <= activeLevel.max) : classes), [classes, activeLevel]);
   if (error) return <div className="alert error">{error}</div>;
   const now = new Date();

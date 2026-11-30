@@ -49,3 +49,7 @@
 .inst-brand-text{display:flex;flex-direction:column;gap:2px;min-width:0}
 .inst-brand-text strong{font-size:15px;font-weight:700;line-height:1.2;overflow:hidden;text-overflow:ellipsis}
 .inst-brand-text small{font-size:12px;opacity:.75}
+.inst-brand-initials{text-transform:none!important;letter-spacing:.5px!important;font-size:16px!important;color:#fff!important;font-weight:800!important;font-feature-settings:normal!important;font-variant-caps:normal!important;font-family:Inter,system-ui,sans-serif!important}
+.inst-brand-text strong{color:#1b2230;opacity:1;text-transform:none;letter-spacing:0;font-size:15px}
+.inst-brand-text small{text-transform:none;letter-spacing:0}
+.role-institution_manager .grouped-sidebar-nav .nav-item-parent:not(.has-active-child):not(:has(> .nav-item.active)) .nav-subitems{display:none}
