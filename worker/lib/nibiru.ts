@@ -1,3 +1,4 @@
+import { claimsAction, honestFallback, howToAnswer } from './nibiru-honesty';
 import type { AuthUser, Env } from '../types';
 import { centralOpenToAllSql } from './exam-audience';
 import {checkNibiruAnswer,NIBIRU_SAFE_ANSWER} from './nibiru-answer-policy';
@@ -383,15 +384,17 @@ export async function runNibiru(env: Env, user: AuthUser, message: string, chann
   // Nibiru güvenlik bağlantısı (owner, 12 Nov 2026): words of harm or bullying from a student → safe answer + the guidance teacher is told (no text)
   const safety = user.role === 'STUDENT' && isPersonalHarm(message) ? (await flagSafetyFromNibiru(env, user).catch(() => false), NIBIRU_SAFETY_ANSWER) : null;
   // 13 Nov 2026 (kişisel veri göndermeyen mod): a low mood gets a real conversation, not a stock line, when a model is there
-  const moodByModel = !safety && social === 'LOW_MOOD' && Boolean(env.AI) ? await knowledgeAnswer(env,user,message,channelKey,context,{ ...decision, specialist:'GUIDANCE_COUNSELOR' } as any).catch(() => null) : null;
-  const fixed = safety || moodByModel?.answer || socialReply?.answer || deterministic(intent,context);
+  // dürüstlük kilidi (30 Nov 2026): staff "nasıl yaparım / yapar mısın" → fixed, correct how-to; no model is asked
+  const howTo = safety ? null : howToAnswer(message, user.role);
+  const moodByModel = !safety && !howTo && social === 'LOW_MOOD' && Boolean(env.AI) ? await knowledgeAnswer(env,user,message,channelKey,context,{ ...decision, specialist:'GUIDANCE_COUNSELOR' } as any).catch(() => null) : null;
+  const fixed = safety || howTo?.answer || moodByModel?.answer || socialReply?.answer || deterministic(intent,context);
   const planSummary = coachPlan?.available ? coachPlanSummary(coachPlan) : null;
   const planAnswer = planSummary
     ? AI_PREFIX + ' Bugün için doğrulanmış kısa çalışma planın hazır:\n' + planSummary + '\nGörevleri tamamladıktan sonra mini test ile pekiştirme yapabilirsin.'
     : null;
   // Nibiru 2.0 (owner, 13 Nov 2026): free Gemini talks first — everything but the safety answer and the quick social
   // replies; a missing key, the free quota or an error falls back to the rule-based path below.
-  const gem = safety || (socialReply && ['GREETING','THANKS','BYE'].includes(String(social))) || context?.disambiguation?.length || context?.noStudent ? null
+  const gem = safety || howTo || (socialReply && ['GREETING','THANKS','BYE'].includes(String(social))) || context?.disambiguation?.length || context?.noStudent ? null
     : await geminiNibiru(env,user,message,channelKey,context,coachPlan).catch(() => null);
   if (gem) {
     try {
@@ -419,9 +422,10 @@ export async function runNibiru(env: Env, user: AuthUser, message: string, chann
   const noModel = !(fixed || planAnswer || ai?.text || local);
   const plain = !noModel ? null : intent === 'GREETING' ? conversationAnswer('GREETING',talk) : intent === 'HELP' ? conversationAnswer('CAPABILITIES',talk)
     : intent === 'UNKNOWN' || intent === 'OUT_OF_SCOPE' ? clarifyAnswer(talk,intent === 'OUT_OF_SCOPE') : null;
-  const answer = fixed || planAnswer || ai?.text || local?.answer || plain?.answer || fallbackAnswer(intent,context);
-  const suggestions = (moodByModel?.suggestions?.length ? moodByModel.suggestions : null) || (local?.suggestions?.length ? local.suggestions : null) || socialReply?.suggestions || plain?.suggestions;
-  const actions = moodActions || (local?.actions?.length ? local.actions : null);
+  const rawAnswer = fixed || planAnswer || ai?.text || local?.answer || plain?.answer || fallbackAnswer(intent,context);
+  const answer = claimsAction(rawAnswer) ? honestFallback(message, user.role).answer : rawAnswer;
+  const suggestions = (howTo?.suggestions?.length ? howTo.suggestions : null) || (moodByModel?.suggestions?.length ? moodByModel.suggestions : null) || (local?.suggestions?.length ? local.suggestions : null) || socialReply?.suggestions || plain?.suggestions;
+  const actions = (howTo?.actions?.length ? howTo.actions : null) || moodActions || (local?.actions?.length ? local.actions : null);
   const inference = ai?.inference || null;
   const orchestration = {
     specialist:decision.specialist,

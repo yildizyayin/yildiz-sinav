@@ -17,12 +17,13 @@ import { all, one, uuid } from './db';
 import { outcomeClip } from './outcome-videos';
 import { SERVABLE_VIDEO_SQL } from './video-links';
 import { externalPersonalDataGate } from './privacy-external-gate';
+import { HONESTY_RULE, claimsAction, honestFallback, honestHistory } from './nibiru-honesty';
 
 export const DAILY_CAP = 900, USER_CAP = 60, HISTORY_TURNS = 8;
 const today = () => new Date(Date.now() + 3 * 3600_000).toISOString().slice(0, 10);
 const num = (v: unknown, d = 2) => (v == null || v === '' || !Number.isFinite(Number(v)) ? null : Number(Number(v).toFixed(d)));
 
-export type NibiruAction = { type: 'VIDEO' | 'WRITE_COUNSELOR' | 'PLAN' | 'RESULTS'; label: string; to?: string; url?: string; title?: string; start?: number; end?: number | null };
+export type NibiruAction = { type: 'VIDEO' | 'WRITE_COUNSELOR' | 'PLAN' | 'RESULTS' | 'GUIDE'; label: string; to?: string; url?: string; title?: string; start?: number; end?: number | null };
 export type GeminiReply = { answer: string; suggestions: string[]; actions: NibiruAction[] };
 
 /** The academic summary the model may see — no names, numbers or contact data. */
@@ -62,6 +63,7 @@ Kurallar:
 - Kişisel bilgi (ad, telefon, adres, şifre) isteme. Kullanıcının adını kullanmak istersen yalnız {ad} yaz.
 - Kapsam dışı konularda (siyaset, tartışmalı dinî konular, flört, şiddet, sınav kopyası) nazikçe derse dön.
 - Veliye ve öğretmene çocuğu "başarısız" diye etiketleme; gelişim alanı de.
+${HONESTY_RULE}
 Yanıtı yalnız şu JSON olarak ver:
 {"answer":"...","suggestions":["en fazla 3 kısa takip sorusu, kullanıcının ağzından"],"actions":[{"type":"VIDEO","outcome":"<gelisimAlanlari.kod>"} | {"type":"WRITE_COUNSELOR"} | {"type":"PLAN"} | {"type":"RESULTS"}]}
 actions boş olabilir; VIDEO yalnız bağlamdaki bir kazanım kodu için.`;
@@ -140,7 +142,7 @@ export async function geminiNibiru(env: Env, user: AuthUser, message: string, ch
   // KVKK: in production only after the Super Admin approved Google Gemini in the processor/transfer registry
   if (!(await externalPersonalDataGate(env, 'GOOGLE_GEMINI').catch(() => ({ ok: false }))).ok) return null;
   if (!(await usageOk(env, user.id).catch(() => false))) return null;
-  const history = await chatHistory(env, user.id, channelKey).catch(() => []);
+  const history = honestHistory(await chatHistory(env, user.id, channelKey).catch(() => []));
   const contents = [
     ...history.map((h: any) => ({ role: h.speaker === 'USER' ? 'user' : 'model', parts: [{ text: h.speaker === 'USER' ? h.text : JSON.stringify({ answer: h.text }) }] })),
     { role: 'user', parts: [{ text: `BAĞLAM: ${JSON.stringify(modelContext(user.role, context, plan))}\n\nMESAJ: ${message.slice(0, 1500)}` }] },
@@ -151,6 +153,8 @@ export async function geminiNibiru(env: Env, user: AuthUser, message: string, ch
   if (!text) return null;
   const first = user.role === 'STUDENT' ? titleName(context?.student?.first_name) : titleName(user.display_name);
   const answer = text.replace(/\{ad\}/g, first || '').replace(/\s+([,.!?])/g, '$1').slice(0, 4000);
+  // dürüstlük kilidi: an answer claiming it saved/sent something is replaced and not kept in the history
+  if (claimsAction(answer)) { console.warn(JSON.stringify({ event: 'nibiru_action_claim_blocked', engine: 'GEMINI', role: user.role })); return honestFallback(message, user.role) as GeminiReply; }
   const suggestions = (Array.isArray(out.suggestions) ? out.suggestions : []).filter((s: any) => typeof s === 'string' && s.trim()).map((s: string) => s.trim().slice(0, 80)).slice(0, 3);
   const actions = await backActions(env, user, out.actions, context).catch(() => []);
   await saveTurns(env, user.id, channelKey, message, answer).catch(() => undefined);

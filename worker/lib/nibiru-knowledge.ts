@@ -18,6 +18,7 @@ import { one } from './db';
 import { redactDirectIdentifiers } from './privacy-minimization';
 import { runNibiruInference, type chooseNibiruModelDecision } from './nibiru-model-router';
 import { chatHistory, saveTurns, backActions, titleName, type NibiruAction } from './nibiru-gemini';
+import { HONESTY_RULE, claimsAction, honestFallback, honestHistory } from './nibiru-honesty';
 import type { NibiruSpecialist } from './nibiru-specialists';
 
 const lower = (s: string) => String(s || '').toLocaleLowerCase('tr-TR');
@@ -93,6 +94,7 @@ Kurallar:
 - Konu anlatımında en fazla ~180 kelime, sonunda tek bir kısa kontrol sorusu.
 - Duygu paylaşılırsa önce anlayış göster. Tıbbi/psikolojik teşhis koyma. Kendine ya da başkasına zarar söz konusuysa okuldaki rehber öğretmene ve 112'ye yönlendir.
 - Kişisel bilgi (ad, telefon, adres, şifre) isteme. Kapsam dışı konularda (siyaset, tartışmalı dinî konular, flört, şiddet, kopya) nazikçe derse dön.
+${HONESTY_RULE}
 Cevabın sonuna, yeni bir satırda, kullanıcının sorabileceği en fazla 2 kısa takip sorusunu şöyle yaz: "ÖNERİ: ...".`;
 }
 
@@ -114,7 +116,7 @@ export async function knowledgeAnswer(env: Env, user: AuthUser, message: string,
   if (settings && !settings.enabled) return null;
   const names = knownNames(user, context);
   const grade = context?.student?.grade_level ?? (context?.classes?.[0]?.grade_level ?? null);
-  const history = (await chatHistory(env, user.id, `${channelKey}:bilgi`).catch(() => [])).slice(-6);
+  const history = honestHistory(await chatHistory(env, user.id, `${channelKey}:bilgi`).catch(() => [])).slice(-6);
   const messages = [
     { role: 'system' as const, content: knowledgePrompt(user.role, decision.specialist, grade ? Number(grade) : null) },
     ...history.map((h: any) => ({ role: (h.speaker === 'USER' ? 'user' : 'assistant') as 'user' | 'assistant', content: clean(h.text, names).slice(0, 1200) })),
@@ -144,6 +146,7 @@ export async function knowledgeAnswer(env: Env, user: AuthUser, message: string,
   const suggestions = lines.filter((l) => /^\s*ÖNERİ\s*:/i.test(l)).map((l) => l.replace(/^\s*ÖNERİ\s*:\s*/i, '').replace(/^["“]|["”]$/g, '').trim()).filter(Boolean).slice(0, 3);
   const answer = lines.filter((l) => !/^\s*ÖNERİ\s*:/i.test(l)).join('\n').replace(/^Nibiru\s*[:·-]\s*/i, '').trim();
   if (!answer) return null;
+  if (claimsAction(answer)) { console.warn(JSON.stringify({ event: 'nibiru_action_claim_blocked', engine: 'WORKERS_AI', role: user.role })); const h = honestFallback(message, user.role); return { answer: h.answer, suggestions: h.suggestions }; }
   await saveTurns(env, user.id, `${channelKey}:bilgi`, message, answer).catch(() => undefined);
   return { answer, suggestions };
 }
