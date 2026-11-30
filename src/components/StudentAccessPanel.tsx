@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { KeyRound } from 'lucide-react';
 import { api, qs } from '../api';
 import { StudentAccessCards } from './StudentAccessCards';
+import { ParentBulkAccounts } from './ParentBulkAccounts';
 
 /**
  * Giriş hesapları (owner, 30 Nov 2026: "bu öğrencilere şifre vesaire nasıl atayacağız?"). On the Students page itself:
@@ -19,10 +20,11 @@ export function StudentAccessPanel({ institutionId, superAdmin, refresh, openNow
   const waiting = students.filter((s) => !s.student_user_id).length;
   return <details className="card access-panel" open={open} onToggle={(e) => setOpen((e.target as HTMLDetailsElement).open)} style={{ marginBottom: 16, padding: '4px 18px' }}>
     <summary style={{ cursor: 'pointer', padding: '14px 0', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 8 }}>
-      <KeyRound size={18} /> Giriş hesapları ve şifre kartları
+      <KeyRound size={18} /> Öğrenci ve veli giriş hesapları
       <span className="muted" style={{ fontWeight: 500 }}>{waiting ? `· ${waiting} öğrencinin hesabı yok` : '· bütün öğrencilerin hesabı açık'}</span>
     </summary>
     <p className="muted" style={{ marginTop: 0 }}>Kullanıcı adı kurum kodu ile öğrenci numarasından oluşur; geçici şifre ilk girişte değiştirilir. Şifresini unutan öğrenci ya da veli için öğrencinin adına basın → <strong>Şifreyi sıfırla</strong>.</p>
     <StudentAccessCards institutionId={institutionId || ''} students={students} sendInstitution={superAdmin} onDone={() => void load()} />
+    <ParentBulkAccounts institutionId={institutionId} superAdmin={superAdmin} />
   </details>;
 }
