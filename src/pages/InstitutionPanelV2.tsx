@@ -1,70 +1,103 @@
-import { useEffect,useState } from 'react';
-import { BarChart3,Bell,BookOpenCheck,BrainCircuit,ClipboardCheck,KeyRound,Layers3,Printer,ShieldCheck,Sparkles,Users } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../api';
 import { useAuth } from '../auth';
-import { useFeatures } from '../lib/useFeatures';
-import { UniverseStaffSummary } from '../components/UniverseStaffSummary';
-// same words as the exam center (ExamCenterHub)
-const EXAM_STATUS:Record<string,string>={DRAFT:'Taslak',ACTIVE:'Hazır',CLOSED:'Kapandı',ARCHIVED:'Arşivde'};
-import './teacher-today.css';
+import { LogoUpload, useBrand } from '../components/InstitutionLogo';
+import './institution-home.css';
 
-/** Owner (9 Nov): "iş odaklı sade" — the institution home leads with today's work, in the existing look. */
-function InstitutionToday({today}:{today:any}){
- if(!today)return null;
- const missing=today.attendanceMissing||[],teacherless=today.classesWithoutTeacher||[];
- return <section className="teacher-today" aria-labelledby="inst-today-title">
-  <div className="section-head"><div><span className="eyebrow">Bugün</span><h2 id="inst-today-title">Yapılacaklar</h2></div></div>
-  <div className="teacher-today-grid">
-   <div className="panel teacher-today-card">
-    <div className="teacher-today-head"><h3>Yoklama</h3><Link className="link-button" to="/attendance">Yoklamaya git →</Link></div>
-    {missing.length?<><p><strong>{missing.length}</strong> sınıfta bugünün yoklaması girilmedi.</p><ul className="teacher-today-list">{missing.slice(0,6).map((c:any)=><li key={c.id}><span>{c.name}</span><small>{c.student_count} öğrenci</small></li>)}</ul>{missing.length>6&&<small className="muted">ve {missing.length-6} sınıf daha</small>}</>:<p className="ok-text">Bugünün yoklaması tüm sınıflarda girildi.</p>}
-   </div>
-   <div className="panel teacher-today-card">
-    <div className="teacher-today-head"><h3>Öğrenci hesapları</h3><Link className="link-button" to="/access-accounts">Erişim →</Link></div>
-    {today.studentsWithoutAccount?<p><strong>{today.studentsWithoutAccount}</strong> öğrencinin giriş hesabı yok. Toplu açıp kartlarını yazdırabilirsiniz.</p>:<p className="ok-text">Tüm öğrencilerin giriş hesabı açık.</p>}
-    {today.studentsWithoutNumber>0&&<p className="muted"><strong>{today.studentsWithoutNumber}</strong> öğrencinin numarası eksik; numarası olmayan öğrenciye hesap açılamaz.</p>}
-   </div>
-   <div className="panel teacher-today-card">
-    <div className="teacher-today-head"><h3>Öğretmen atamaları</h3><Link className="link-button" to="/teacher-assignments">Yetkiler →</Link></div>
-    {teacherless.length?<><p><strong>{teacherless.length}</strong> sınıfa henüz öğretmen atanmadı.</p><ul className="teacher-today-list">{teacherless.slice(0,6).map((c:any)=><li key={c.id}><span>{c.name}</span></li>)}</ul></>:<p className="ok-text">Her sınıfın atanmış öğretmeni var.</p>}
-   </div>
-   <UniverseStaffSummary mode="MANAGER"/>
-  </div>
- </section>
+// same words as the exam center (ExamCenterHub)
+const EXAM_STATUS: Record<string, string> = {DRAFT:'Taslak',ACTIVE:'Hazır',CLOSED:'Kapandı',ARCHIVED:'Arşivde'};
+const LEVELS = [{ id: 'ILKOKUL', label: 'İlkokul', min: 1, max: 4 }, { id: 'ORTAOKUL', label: 'Ortaokul', min: 5, max: 8 }, { id: 'LISE', label: 'Lise', min: 9, max: 12 }];
+const DAYS = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
+const MONTHS = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+
+type Task = { tone: 'bad' | 'warn' | 'ok'; title: string; detail: string; action: string; to: string };
+
+/** What the manager should do today, each with the one button that does it (owner, 30 Nov 2026: "Bugün"). */
+export function todayTasks(today: any, cards: any[] = []): Task[] {
+  if (!today) return [];
+  const tasks: Task[] = [];
+  const missing = today.attendanceMissing || [], teacherless = today.classesWithoutTeacher || [];
+  if (missing.length) tasks.push({ tone: 'bad', title: `${missing.length} şubenin bugünkü yoklaması alınmadı`, detail: missing.slice(0, 5).map((c: any) => c.name).join(', ') + (missing.length > 5 ? ` ve ${missing.length - 5} şube daha` : ''), action: 'Yoklamaya git', to: '/attendance' });
+  if (teacherless.length) tasks.push({ tone: 'warn', title: `${teacherless.length} şubeye öğretmen atanmadı`, detail: teacherless.slice(0, 5).map((c: any) => c.name).join(', '), action: 'Öğretmen ata', to: '/teacher-assignments' });
+  if (today.studentsWithoutAccount) tasks.push({ tone: 'warn', title: `${today.studentsWithoutAccount} öğrencinin giriş hesabı yok`, detail: 'Toplu açıp kartlarını yazdırabilirsiniz.', action: 'Hesap aç', to: '/access-accounts' });
+  if (today.studentsWithoutNumber) tasks.push({ tone: 'warn', title: `${today.studentsWithoutNumber} öğrencinin numarası eksik`, detail: 'Numarası olmayan öğrenciye hesap açılamaz.', action: 'Öğrencilere git', to: '/students' });
+  const pending = Number(cards.find((c: any) => c.label === 'Bekleyen Optik')?.value || 0);
+  if (pending) tasks.push({ tone: 'ok', title: `${pending} optik okuma değerlendirme bekliyor`, detail: 'Okunan kâğıtları kontrol edip sonuçları hazırlayın.', action: 'Değerlendir', to: '/exam-center' });
+  return tasks;
 }
 
-export function InstitutionPanelV2(){
- const{institution}=useAuth();const features=useFeatures();const[data,setData]=useState<any>(null);const[error,setError]=useState('');
- useEffect(()=>{void api<any>('/api/v2/institution-dashboard').then(setData).catch(e=>setError(e.message))},[]);
- if(error)return <div className="alert error">{error}</div>;
- return <div className="role-dashboard institution-dashboard">
-  <section className="role-welcome"><div><span className="eyebrow">ANUNEX · Kurum Yönetimi</span><h1>{institution?.name||'Kurum Yönetimi'}</h1><p>Sınav, öğrenci, optik, içerik, föy, Nibiru analizi ve rapor süreçlerini tek kontrol merkezinden yönetin.</p></div><div className="role-welcome-icon"><ShieldCheck/></div></section>
-  <div className="kpi-grid">{(data?.cards||[]).map((c:any)=><div className="kpi-card" key={c.label}><span>{c.label}</span><strong>{c.value}</strong></div>)}</div>
-  <InstitutionToday today={data?.today}/>
+function greeting(now: Date) { const h = now.getHours(); return h < 11 ? 'Günaydın' : h < 18 ? 'İyi günler' : 'İyi akşamlar'; }
 
-  <div className="section-head"><div><span className="eyebrow">Nibiru AI</span><h2>Kurum ölçme ve gelişim zekâsı</h2><p>Nibiru yalnız yetkiniz kapsamındaki ANUNEX verilerini kullanır; eksik veri varsa tahmin üretmez.</p></div><Link className="link-button" to="/nibiru">Nibiru’yu Aç</Link></div>
-  <div className="action-grid">
-   <Link className="quick-card" to="/nibiru"><div className="quick-icon"><BrainCircuit/></div><div><h3>Kurum Analizi</h3><p>“Bu ay hangi sınıflar geriledi, neden ve ne yapmalıyız?” gibi soruları gerçek sınav ve kazanım verisiyle analiz edin.</p></div></Link>
-   <Link className="quick-card" to="/reports"><div className="quick-icon"><Sparkles/></div><div><h3>Risk & Gelişim</h3><p>Sınıf, ders ve kazanım düzeyindeki gelişim sinyallerini raporlarla doğrulayın; Nibiru ile aksiyona dönüştürün.</p></div></Link>
-   <Link className="quick-card" to="/worksheet-calendar"><div className="quick-icon"><BookOpenCheck/></div><div><h3>Föy Aksiyonu</h3><p>Zayıf kazanımları haftalık föy planı ve ölç–iyileştir–yeniden ölç döngüsüne bağlayın.</p></div></Link>
-  </div>
-
-  <div className="section-head"><div><h2>Hızlı işlemler</h2><p>Günlük ölçme ve değerlendirme operasyonlarının tamamı burada başlar.</p></div></div>
-  <div className="action-grid">
-   <Link className="quick-card" to="/exam-definitions"><div className="quick-icon"><ClipboardCheck/></div><div><h3>Sınav Oluştur</h3><p>Sınavı, kitapçıkları ve cevap anahtarını tanımlayın.</p></div></Link>
-   <Link className="quick-card" to="/exams"><div className="quick-icon"><ClipboardCheck/></div><div><h3>Sınav Değerlendir</h3><p>Kamera, TXT/DAT ve kayıtlı optiklerden değerlendirme yapın.</p></div></Link>
-   <Link className="quick-card" to="/students"><div className="quick-icon"><Users/></div><div><h3>Öğrenciler</h3><p>Aktif ve misafir öğrencileri yönetin.</p></div></Link>
-   <Link className="quick-card" to="/attendance"><div className="quick-icon"><Users/></div><div><h3>Yoklama</h3><p>Sınıf yoklamasını web veya mobil üzerinden kaydedin.</p></div></Link>
-   {features.has('ASSIGNMENTS')&&<Link className="quick-card" to="/assignments"><div className="quick-icon"><BookOpenCheck/></div><div><h3>Ödev Merkezi</h3><p>Fiziksel ve dijital kitap çalışmalarını atayın, takip edin.</p></div></Link>}
-   <Link className="quick-card" to="/soru-havuzu"><div className="quick-icon"><Layers3/></div><div><h3>Soru Havuzu</h3><p>Onaylı sorulardan test hazırlayın; öğretmenlerin hazırladığı testleri görün.</p></div></Link>
-   <Link className="quick-card" to="/worksheets"><div className="quick-icon"><BookOpenCheck/></div><div><h3>Föy Merkezi</h3><p>Yayınlanmış haftalık föyleri ve video bağlantılarını kullanın.</p></div></Link>
-   <Link className="quick-card" to="/reports"><div className="quick-icon"><BarChart3/></div><div><h3>Rapor Merkezi</h3><p>Öğrenci, sınıf ve kurum gelişimini inceleyin.</p></div></Link>
-   <Link className="quick-card" to="/access-accounts"><div className="quick-icon"><KeyRound/></div><div><h3>Öğrenci / Veli Erişimi</h3><p>Hesap açma, bağlantı ve erişim durumlarını yönetin.</p></div></Link>
-   <Link className="quick-card" to="/teacher-assignments"><div className="quick-icon"><ShieldCheck/></div><div><h3>Öğretmen Yetkileri</h3><p>Branş, sınıf ve rehberlik kapsamlarını yönetin.</p></div></Link>
-   <Link className="quick-card" to="/announcements"><div className="quick-icon"><Bell/></div><div><h3>Duyuru Merkezi</h3><p>Hedef kitle ve kanala göre kurum duyurularını yönetin.</p></div></Link>
-  </div>
-  <div className="section-head"><div><h2>Son sınavlar</h2><p>Kurumunuzun son sınav hareketleri.</p></div></div>
-  <div className="cards-list">{(data?.recentExams||[]).map((e:any)=><div className="list-card" key={e.id}><div><strong>{e.title}</strong><span>{e.exam_type} · {e.exam_date||'Tarih yok'} · {EXAM_STATUS[e.status]||e.status}</span></div><Link className="link-button" to={`/exams/${e.id}/evaluate`}>Aç</Link></div>)}{!data?.recentExams?.length&&<div className="empty">Henüz sınav hareketi bulunmuyor.</div>}</div>
- </div>;
+export function InstitutionPanelV2() {
+  const { user, institution } = useAuth();
+  const { brand, reload } = useBrand();
+  const [data, setData] = useState<any>(null); const [error, setError] = useState('');
+  const [level, setLevel] = useState<string>('');
+  useEffect(() => { void api<any>('/api/v2/institution-dashboard').then(setData).catch((e) => setError(e.message)); }, []);
+  const classes: any[] = data?.classMap || [];
+  const levels = LEVELS.filter((l) => classes.some((c) => c.gradeLevel >= l.min && c.gradeLevel <= l.max));
+  const busiest = levels.slice().sort((a, b) => classes.filter((c) => c.gradeLevel >= b.min && c.gradeLevel <= b.max).length - classes.filter((c) => c.gradeLevel >= a.min && c.gradeLevel <= a.max).length)[0];
+  const activeLevel = levels.find((l) => l.id === level) || busiest;
+  const shown = useMemo(() => (activeLevel ? classes.filter((c) => c.gradeLevel >= activeLevel.min && c.gradeLevel <= activeLevel.max) : classes), [classes, activeLevel]);
+  if (error) return <div className="alert error">{error}</div>;
+  const now = new Date();
+  const cards: any[] = data?.cards || [];
+  const card = (label: string) => Number(cards.find((c) => c.label === label)?.value || 0);
+  const tasks = todayTasks(data?.today, cards);
+  const missing = (data?.today?.attendanceMissing || []).length;
+  const name = (user?.display_name || '').split(' ')[0];
+  return <div className="inst-home">
+    <header className="inst-home-head">
+      <div>
+        <span className="inst-home-date">{now.getDate()} {MONTHS[now.getMonth()]} {now.getFullYear()}, {DAYS[now.getDay()]}</span>
+        <h1>{greeting(now)}{name ? `, ${name}` : ''}</h1>
+        <p>{institution?.name || data?.institution?.name || 'Kurumunuz'} · bugün yapılacaklar ve şubelerin durumu</p>
+      </div>
+      <div className="inst-home-actions">
+        <Link className="inst-btn" to="/nibiru">Nibiru'ya sor</Link>
+        <Link className="inst-btn primary" to="/announcements">Duyuru yap</Link>
+      </div>
+    </header>
+    {brand && !brand.hasLogo && brand.canUpload && <div className="inst-logo-cta"><div><strong>Kurum logonuzu ekleyin</strong><span>Menüde, yazdırılan testlerde ve raporlarda görünür. PNG ya da JPEG, en fazla 1 MB.</span></div><LogoUpload brand={brand} onDone={() => { void reload(); window.dispatchEvent(new Event('anunex-brand-change')); }} /></div>}
+    <section className="inst-stats" aria-label="Özet">
+      <div className="inst-stat"><span>Bugünkü yoklama</span><strong>{card('Aktif Sınıf') ? `${Math.max(0, card('Aktif Sınıf') - missing)} / ${card('Aktif Sınıf')} şube` : '—'}</strong><small className={missing ? 'warn' : 'ok'}>{missing ? `${missing} şube bekliyor` : 'Tamamlandı'}</small></div>
+      <div className="inst-stat"><span>Aktif öğrenci</span><strong>{card('Aktif Öğrenci')}</strong><small>{card('Aktif Sınıf')} şube</small></div>
+      <div className="inst-stat"><span>Aktif sınav</span><strong>{card('Aktif Sınav')}</strong><small>{card('Bekleyen Optik') ? `${card('Bekleyen Optik')} okuma bekliyor` : 'Bekleyen okuma yok'}</small></div>
+      <div className="inst-stat"><span>Föy</span><strong>{card('Atanmış Föy')}</strong><small>{card('Yayınlanmış Föy')} yayınlanmış föy</small></div>
+    </section>
+    <div className="inst-row">
+      <section className="inst-card inst-tasks" aria-labelledby="inst-today-title">
+        <div className="inst-card-head"><h2 id="inst-today-title">Bugün yapılacaklar</h2><span>{tasks.length ? `${tasks.length} iş` : ''}</span></div>
+        {!data ? <p className="muted">Yükleniyor…</p> : tasks.length ? tasks.map((t) => <div className="inst-task" key={t.title}>
+          <span className={`inst-dot ${t.tone}`} aria-hidden="true" />
+          <div><strong>{t.title}</strong><small>{t.detail}</small></div>
+          <Link className="inst-btn outline" to={t.to}>{t.action}</Link>
+        </div>) : <p className="inst-empty">Bugün bekleyen iş yok. Yoklamalar alınmış, her şubenin öğretmeni ve öğrencilerin hesabı var.</p>}
+      </section>
+      <section className="inst-card inst-exams" aria-labelledby="inst-exams-title">
+        <div className="inst-card-head"><h2 id="inst-exams-title">Son sınavlar</h2><Link to="/exam-center">Tümü</Link></div>
+        {(data?.recentExams || []).slice(0, 5).map((e: any) => <Link className="inst-exam" key={e.id} to={`/exams/${e.id}/evaluate`}>
+          <span className="inst-exam-date">{e.exam_date ? String(e.exam_date).slice(5, 10).split('-').reverse().join('.') : '—'}</span>
+          <span><strong>{e.title}</strong><small>{e.grade_level ? `${e.grade_level}. sınıf · ` : ''}{EXAM_STATUS[e.status] || e.status}</small></span>
+        </Link>)}
+        {data && !(data.recentExams || []).length && <p className="inst-empty">Henüz sınav yok. <Link to="/exam-center">Sınav ekleyin</Link>.</p>}
+      </section>
+    </div>
+    <section className="inst-card" aria-labelledby="inst-map-title">
+      <div className="inst-card-head inst-map-head">
+        <div><h2 id="inst-map-title">Sınıf haritası</h2><span>Turuncu şubede yoklama ya da öğretmen eksik; dokununca ilgili sayfa açılır.</span></div>
+        {levels.length > 1 && <div className="inst-seg" role="tablist" aria-label="Kademe">{levels.map((l) => <button key={l.id} type="button" role="tab" aria-selected={activeLevel?.id === l.id} className={activeLevel?.id === l.id ? 'active' : ''} onClick={() => setLevel(l.id)}>{l.label}</button>)}</div>}
+      </div>
+      {data && !classes.length && <p className="inst-empty">Aktif dönemde şube yok. <Link to="/students">Öğrencileri toplu ekleyin</Link>; şubeler kendiliğinden açılır.</p>}
+      <div className="inst-map">{shown.map((c) => {
+        const warn = c.attendanceMissing || c.teacherMissing;
+        return <Link key={c.id} className={`inst-class ${warn ? 'warn' : 'ok'}`} to={c.attendanceMissing ? '/attendance' : c.teacherMissing ? '/teacher-assignments' : '/reports'}>
+          <span className="inst-class-top"><strong>{c.name}</strong><span className={`inst-dot ${warn ? 'warn' : 'ok'}`} aria-hidden="true" /></span>
+          <small>{c.studentCount} öğrenci · {c.teacherName || 'öğretmen yok'}</small>
+          <em>{c.attendanceMissing ? 'Yoklama alınmadı' : c.teacherMissing ? 'Öğretmen atanmadı' : 'Her şey yolunda'}</em>
+        </Link>;
+      })}</div>
+    </section>
+  </div>;
 }

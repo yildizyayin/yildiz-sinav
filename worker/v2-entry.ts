@@ -53,7 +53,14 @@ async function institutionDashboard(env:Env,user:AuthUser,url:URL):Promise<Respo
     studentsWithoutAccount:Number(withoutAccount?.c||0),studentsWithoutNumber:Number(withoutNumber?.c||0),
     classesWithoutTeacher:teacherless.map((c:any)=>({id:c.id,name:c.name})),
   };
-  return json({ok:true,institution,cards:[
+  // Owner (30 Nov 2026): "Sınıf haritası" — every active class with what the home screen colours it by.
+  const missingIds=new Set(attendanceMissing.map((c:any)=>c.id)),teacherlessIds=new Set(teacherless.map((c:any)=>c.id));
+  const classRows=await all<any>(env.DB.prepare(`SELECT c.id,c.name,c.grade_level,c.section,(SELECT count(*) FROM student_enrollments e JOIN student_entities st ON st.id=e.student_id AND st.status='ACTIVE' WHERE e.class_id=c.id AND e.status='ACTIVE') student_count,
+      (SELECT u.display_name FROM teacher_assignments ta JOIN users u ON u.id=ta.user_id WHERE ta.class_id=c.id AND ta.active=1 ORDER BY ta.id LIMIT 1) teacher_name
+      ${activeClass} ORDER BY c.grade_level,c.section LIMIT 200`).bind(institutionId)).catch(()=>[] as any[]);
+  const classMap=classRows.map((c:any)=>({id:c.id,name:c.name,gradeLevel:Number(c.grade_level)||null,section:c.section||null,studentCount:Number(c.student_count||0),teacherName:c.teacher_name||null,
+    attendanceMissing:missingIds.has(c.id),teacherMissing:teacherlessIds.has(c.id)}));
+  return json({ok:true,institution,classMap,cards:[
     {label:'Aktif Öğrenci',value:activeStudents?.c??0},
     {label:'Aktif Sınıf',value:classes?.c??0},
     {label:'Aktif Sınav',value:activeExams?.c??0},
