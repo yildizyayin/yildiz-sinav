@@ -4,6 +4,7 @@ import { api } from '../api';
 import { useAuth } from '../auth';
 import { LogoUpload, useBrand } from '../components/InstitutionLogo';
 import './institution-home.css';
+import { openPeek } from '../components/PeekCard';
 
 // same words as the exam center (ExamCenterHub)
 const EXAM_STATUS: Record<string, string> = {DRAFT:'Taslak',ACTIVE:'Hazır',CLOSED:'Kapandı',ARCHIVED:'Arşivde'};
@@ -92,11 +93,11 @@ export function InstitutionPanelV2() {
       {data && !classes.length && <p className="inst-empty">Aktif dönemde şube yok. <Link to="/students">Öğrencileri toplu ekleyin</Link>; şubeler kendiliğinden açılır.</p>}
       <div className="inst-map">{shown.map((c) => {
         const warn = c.attendanceMissing || c.teacherMissing;
-        return <Link key={c.id} className={`inst-class ${warn ? 'warn' : 'ok'}`} to={c.attendanceMissing ? '/attendance' : c.teacherMissing ? '/teacher-assignments' : '/reports'}>
+        return <button type="button" key={c.id} className={`inst-class ${warn ? 'warn' : 'ok'}`} onClick={() => openPeek({ kind: 'class', id: c.id })} aria-label={`${c.name} şube özeti`}>
           <span className="inst-class-top"><strong>{c.name}</strong><span className={`inst-dot ${warn ? 'warn' : 'ok'}`} aria-hidden="true" /></span>
           <small>{c.studentCount} öğrenci · {c.teacherName || 'öğretmen yok'}</small>
           <em>{c.attendanceMissing ? 'Yoklama alınmadı' : c.teacherMissing ? 'Öğretmen atanmadı' : 'Her şey yolunda'}</em>
-        </Link>;
+        </button>;
       })}</div>
     </section>
   </div>;
