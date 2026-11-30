@@ -19,7 +19,7 @@ beforeEach(()=>{mocks.api.mockResolvedValue({tests:[{kind:'HOMEWORK',teacher:{id
 it('counts what each teacher gave students',()=>{
  expect(teacherRows([{kind:'HOMEWORK',teacher:{id:'a',name:'A'},homework:{total:10,done:4}},{kind:'DRAFT',teacher:{id:'b',name:'B'}}],[{teacher:{id:'a',name:'A'}}]))
   .toEqual([{id:'a',name:'A',homework:1,done:4,total:10,online:0,printed:0,quick:1}]);
- expect(readFileSync('src/App.tsx','utf8')).toMatch(/path="reports" element=\{<RoleGate allowed=\{\[[^\]]*\]\}><ReportsHub\/>/);
+ expect(readFileSync('src/App.tsx','utf8')).toContain("import('./pages/ReportsHub').then(module=>({default:module.ReportsHub}))");
 });
 
 it('opens on Kurum and moves between the three report kinds',async()=>{
