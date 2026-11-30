@@ -70,7 +70,7 @@ export function ContentPackageImport({ onDone }: { onDone: (message: string) => 
     setBusy(false);
   };
   const run = async () => {
-    setBusy(true); setError(''); let added = 0, sent = 0;
+    setBusy(true); setError(''); let added = 0, sent = 0, printed = 0;
     try {
       for (const [k, r] of rows.entries()) {
         const p = await api<any>('/api/admin/content-package/preview', { method: 'POST', body: JSON.stringify(requestBody(r.o, pkg, rights)) });
@@ -86,10 +86,10 @@ export function ContentPackageImport({ onDone }: { onDone: (message: string) => 
         }
         setProgress(`${r.o.code} · sorular havuza ekleniyor`);
         const c = await api<any>('/api/admin/content-package/commit', { method: 'POST', body: JSON.stringify(requestBody(r.o, pkg, rights, true)) });
-        added += c.created || 0; patch(k, { preview: c, state: 'done' });
+        added += c.created || 0; printed += c.printed || 0; patch(k, { preview: c, state: 'done' });
       }
       setProgress('');
-      await onDone(`${added} soru incelemeye alındı; ${sent} dosya yüklendi. Onaylamadan hiçbiri öğrenciye görünmez.`);
+      await onDone(`${added} soru incelemeye alındı; ${sent} dosya yüklendi.${printed ? ` ${printed} soruya baskı görseli eklendi.` : ''} Onaylamadan hiçbiri öğrenciye görünmez.`);
     } catch (e: any) { setError(`${e.message} Yeniden başlatınca kaldığı yerden devam eder.`); }
     setBusy(false);
   };

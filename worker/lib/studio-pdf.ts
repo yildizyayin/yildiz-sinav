@@ -120,6 +120,8 @@ async function printablesFromRows(env: Env, rows: Row[]): Promise<Printable[]> {
   for (const [, [first, last]] of runs) for (let n = first; n <= last; n++) if (passages.byQuestion.get(ids[n - 1])?.groupId !== passages.byQuestion.get(ids[first - 1])?.groupId) throw new StudioPrintError('STEM_GROUP_INTEGRITY', `Soru ${first}–${last}: ortak köklü sorular art arda olmalı.`);
   const assets = await all<Asset>(env.DB.prepare(`SELECT question_id,asset_type,r2_key,external_url,placement,option_label,sort_order,alt_text FROM question_assets WHERE question_id IN (${marks}) ORDER BY question_id,sort_order,id`).bind(...ids)).catch(() => [] as Asset[]);
   const blocks = await all<Block>(env.DB.prepare(`SELECT question_id,block_type,placement,text_content,payload_json,alt_text,sort_order FROM question_content_blocks WHERE question_id IN (${marks}) ORDER BY question_id,sort_order,id`).bind(...ids)).catch(() => [] as Block[]);
+  // Baskı görseli (owner, 30 Nov 2026): a light version of a dark screen image, made for paper, replaces it in print.
+  const printImages = new Map((await all<any>(env.DB.prepare(`SELECT question_id,r2_key FROM question_print_images WHERE question_id IN (${marks})`).bind(...ids)).catch(() => [] as any[])).map((r) => [r.question_id as string, r.r2_key as string]));
   const items: Printable[] = [];
   for (let index = 0; index < rows.length; index++) {
     const row = rows[index], no = index + 1, where = `Soru ${no}`;
@@ -132,7 +134,9 @@ async function printablesFromRows(env: Env, rows: Row[]): Promise<Printable[]> {
       if (asset.asset_type !== 'IMAGE') continue; // audio/video/solution media are not part of the printed booklet
       if ((asset.placement || 'STEM') !== 'STEM') throw new StudioPrintError('PRINT_OPTION_IMAGE_UNSUPPORTED', `${where}: şık veya çözüm görseli içeren soru henüz basılamaz.`);
       if (!asset.r2_key) throw new StudioPrintError('PRINT_EXTERNAL_IMAGE_UNSUPPORTED', `${where}: dış bağlantılı görsel baskıya alınamaz; görseli platforma yükleyin.`);
-      const object = await env.FILES.get(asset.r2_key);
+      const printKey = printImages.get(row.id);
+      if (printKey) printImages.delete(row.id);                          // one print version replaces the question's (first) image
+      const object = (printKey ? await env.FILES.get(printKey) : null) || await env.FILES.get(asset.r2_key);
       if (!object) throw new StudioPrintError('PRINT_IMAGE_MISSING', `${where}: soru görseli depoda bulunamadı.`);
       const bytes = new Uint8Array(await object.arrayBuffer());
       const format = sniff(bytes);

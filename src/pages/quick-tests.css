@@ -200,3 +200,9 @@ kbd{display:inline-block;min-width:20px;padding:1px 6px;border:1px solid #c9d8ee
 .pool-sugg-actions{display:flex;flex-direction:column;gap:8px}
 .pool-sugg-actions label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600}
 .pool-sugg-actions input{min-height:40px;border-radius:10px;border:1.5px solid #D5D9EC;padding:0 10px;font:inherit}
+/* Paket düzeltmesi */
+.pkg-fix-note{margin:8px 0;color:#5A6385;font-size:14px}
+.pkg-fix-list{display:flex;flex-direction:column;gap:10px;padding-left:20px;max-height:520px;overflow:auto}
+.pkg-fix-list li{line-height:1.5}
+.pkg-fix-list p{margin:4px 0}.pkg-fix-list small{display:inline-block;min-width:64px;color:#5A6385;font-weight:700;margin-right:6px}
+.pkg-fix-list del{background:#FDECEC;color:#B42318}.pkg-fix-list ins{background:#E3F6EE;color:#08744F;text-decoration:none;font-weight:700}

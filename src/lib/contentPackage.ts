@@ -4,7 +4,7 @@
  * hashes; the server re-checks everything and hashes every file itself.
  */
 export type PkgMedia = { sha256: string; bytes: number; path: string };
-export type PkgQuestion = { id: string; outcome: string; stem: string; options: Record<string, string>; answer: string; solution: string; hint: string | null; difficulty: number; image: (PkgMedia & { alt: string }) | null; video: PkgMedia | null };
+export type PkgQuestion = { id: string; outcome: string; stem: string; options: Record<string, string>; answer: string; solution: string; hint: string | null; difficulty: number; image: (PkgMedia & { alt: string }) | null; printImage?: PkgMedia | null; video: PkgMedia | null };
 export type PkgOutcome = { code: string; grade: number; sourceLabel: string; topic: (PkgMedia & { seconds: number | null }) | null; questions: PkgQuestion[] };
 
 const med = (v: any): PkgMedia | null => (v && v.sha256 && v.dosya ? { sha256: String(v.sha256).toLowerCase(), bytes: Number(v.bayt), path: String(v.dosya) } : null);
@@ -26,7 +26,7 @@ export function outcomeFromJson(text: string): PkgOutcome {
       return {
         id: String(q.id), outcome: String(q.kazanim), stem: String(q.soru ?? ''), options: q.secenekler || {}, answer: String(q.dogru_cevap ?? ''),
         solution: String(q.yazili_cozum ?? ''), hint: q.ipucu ? String(q.ipucu) : null, difficulty: Number(q.zorluk),
-        image: image ? { ...image, alt: String(q.gorsel_aciklamasi || 'Soru görseli') } : null, video: med(q.cozum_videosu),
+        image: image ? { ...image, alt: String(q.gorsel_aciklamasi || 'Soru görseli') } : null, printImage: med(q.baski_gorseli), video: med(q.cozum_videosu),
       };
     }),
   };
@@ -52,7 +52,7 @@ export function requestBody(o: PkgOutcome, pkg: string, copyrightStatus: string,
   return {
     package: pkg, gradeLevel: o.grade, sourceLabel: o.sourceLabel, copyrightStatus,
     outcome: { code: o.code, topic: o.topic ? { ...strip(o.topic), seconds: o.topic.seconds } : null },
-    questions: o.questions.map((q) => ({ ...q, image: q.image ? { ...strip(q.image), alt: q.image.alt } : null, video: strip(q.video) })),
+    questions: o.questions.map((q) => ({ ...q, image: q.image ? { ...strip(q.image), alt: q.image.alt } : null, printImage: strip(q.printImage), video: strip(q.video) })),
     ...(confirm ? { confirm: true } : {}),
   };
 }
@@ -61,6 +61,6 @@ export function requestBody(o: PkgOutcome, pkg: string, copyrightStatus: string,
 export function mediaPaths(o: PkgOutcome) {
   const m = new Map<string, string>();
   if (o.topic) m.set(o.topic.sha256, o.topic.path);
-  for (const q of o.questions) { if (q.image) m.set(q.image.sha256, q.image.path); if (q.video) m.set(q.video.sha256, q.video.path); }
+  for (const q of o.questions) { if (q.image) m.set(q.image.sha256, q.image.path); if (q.printImage) m.set(q.printImage.sha256, q.printImage.path); if (q.video) m.set(q.video.sha256, q.video.path); }
   return m;
 }
