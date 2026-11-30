@@ -269,7 +269,8 @@ async function whatsappWebhook(request:Request,env:Env,ctx:ExecutionContext){
 }
 
 async function nibiruSettings(request:Request,env:Env,user:AuthUser){
-  if(user.role!=='SUPER_ADMIN'&&user.role!=='INSTITUTION_MANAGER')return forbidden();
+  // owner (30 Nov 2026, Faz 1): Nibiru administration is the platform's; an institution only chats with Nibiru.
+  if(user.role!=='SUPER_ADMIN')return forbidden('Nibiru yönetimi yalnız Süper Admin içindir.');
   if(request.method==='GET'){
     const row=await settings(env);
     return json({ok:true,settings:row,ai:{bindingReady:Boolean(env.AI),routing:nibiruRoutingMatrix(env)},provider:{ready:whatsappReady(env),verifyToken:Boolean(env.WHATSAPP_VERIFY_TOKEN),appSecret:Boolean(env.WHATSAPP_APP_SECRET),accessToken:Boolean(env.WHATSAPP_ACCESS_TOKEN),phoneNumberId:Boolean(env.WHATSAPP_PHONE_NUMBER_ID)}});
@@ -285,9 +286,8 @@ async function nibiruSettings(request:Request,env:Env,user:AuthUser){
 }
 
 async function nibiruUsers(env:Env,user:AuthUser,url:URL){
-  if(user.role!=='SUPER_ADMIN'&&user.role!=='INSTITUTION_MANAGER')return forbidden();
+  if(user.role!=='SUPER_ADMIN')return forbidden('Nibiru yönetimi yalnız Süper Admin içindir.');
   const institutionId=user.role==='SUPER_ADMIN'?(url.searchParams.get('institutionId')||null):user.institution_id;
-  if(user.role==='INSTITUTION_MANAGER'&&!institutionId)return forbidden();
   const rows=await all<any>(env.DB.prepare(`SELECT u.id,u.institution_id,u.role,u.display_name,u.email,u.phone,u.username,wi.phone_e164,wi.status whatsapp_status,wi.last_seen_at FROM users u LEFT JOIN nibiru_whatsapp_identities wi ON wi.user_id=u.id WHERE u.active=1 AND u.role IN ('PARENT','TEACHER','GUIDANCE_TEACHER','INSTITUTION_MANAGER') ${institutionId?'AND u.institution_id=?':''} ORDER BY u.role,u.display_name`).bind(...(institutionId?[institutionId]:[])));
   return json({ok:true,users:rows});
 }
@@ -352,7 +352,7 @@ async function licenseMutation(request:Request,env:Env,user:AuthUser,kind:'trial
 }
 
 async function nibiruAudit(env:Env,user:AuthUser,url:URL){
-  if(user.role!=='SUPER_ADMIN'&&user.role!=='INSTITUTION_MANAGER')return forbidden();
+  if(user.role!=='SUPER_ADMIN')return forbidden('Nibiru yönetimi yalnız Süper Admin içindir.');
   const institutionId=user.role==='SUPER_ADMIN'?(url.searchParams.get('institutionId')||null):user.institution_id;
   const rows=await all<any>(env.DB.prepare(`SELECT a.*,u.display_name FROM nibiru_audit_events a LEFT JOIN users u ON u.id=a.user_id ${institutionId?'WHERE a.institution_id=?':''} ORDER BY a.created_at DESC LIMIT 100`).bind(...(institutionId?[institutionId]:[])));
   return json({ok:true,events:rows});

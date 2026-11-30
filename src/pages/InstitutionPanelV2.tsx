@@ -54,13 +54,11 @@ export function InstitutionPanelV2(){
   <div className="action-grid">
    <Link className="quick-card" to="/exam-definitions"><div className="quick-icon"><ClipboardCheck/></div><div><h3>Sınav Oluştur</h3><p>Sınavı, kitapçıkları ve cevap anahtarını tanımlayın.</p></div></Link>
    <Link className="quick-card" to="/exams"><div className="quick-icon"><ClipboardCheck/></div><div><h3>Sınav Değerlendir</h3><p>Kamera, TXT/DAT ve kayıtlı optiklerden değerlendirme yapın.</p></div></Link>
-   <Link className="quick-card" to="/optical-prepare"><div className="quick-icon"><Printer/></div><div><h3>Optik Hazırla / Bas</h3><p>Öğrenci bilgileri ve kitapçık kodu işlenmiş optikleri tekil veya toplu basın.</p></div></Link>
    <Link className="quick-card" to="/students"><div className="quick-icon"><Users/></div><div><h3>Öğrenciler</h3><p>Aktif ve misafir öğrencileri yönetin.</p></div></Link>
    <Link className="quick-card" to="/attendance"><div className="quick-icon"><Users/></div><div><h3>Yoklama</h3><p>Sınıf yoklamasını web veya mobil üzerinden kaydedin.</p></div></Link>
    {features.has('ASSIGNMENTS')&&<Link className="quick-card" to="/assignments"><div className="quick-icon"><BookOpenCheck/></div><div><h3>Ödev Merkezi</h3><p>Fiziksel ve dijital kitap çalışmalarını atayın, takip edin.</p></div></Link>}
-   <Link className="quick-card" to="/content-center"><div className="quick-icon"><Layers3/></div><div><h3>Soru Havuzu & Studio</h3><p>Kurum sorularını ekleyin; inceleme akışına gönderin ve sınav/föy taslağı üretin.</p></div></Link>
+   <Link className="quick-card" to="/soru-havuzu"><div className="quick-icon"><Layers3/></div><div><h3>Soru Havuzu</h3><p>Onaylı sorulardan test hazırlayın; öğretmenlerin hazırladığı testleri görün.</p></div></Link>
    <Link className="quick-card" to="/worksheets"><div className="quick-icon"><BookOpenCheck/></div><div><h3>Föy Merkezi</h3><p>Yayınlanmış haftalık föyleri ve video bağlantılarını kullanın.</p></div></Link>
-   <Link className="quick-card" to="/bulk-operations"><div className="quick-icon"><Layers3/></div><div><h3>Toplu İşlemler</h3><p>Sınıflara toplu sınav katılımcısı veya föy atayın.</p></div></Link>
    <Link className="quick-card" to="/reports"><div className="quick-icon"><BarChart3/></div><div><h3>Rapor Merkezi</h3><p>Öğrenci, sınıf ve kurum gelişimini inceleyin.</p></div></Link>
    <Link className="quick-card" to="/access-accounts"><div className="quick-icon"><KeyRound/></div><div><h3>Öğrenci / Veli Erişimi</h3><p>Hesap açma, bağlantı ve erişim durumlarını yönetin.</p></div></Link>
    <Link className="quick-card" to="/teacher-assignments"><div className="quick-icon"><ShieldCheck/></div><div><h3>Öğretmen Yetkileri</h3><p>Branş, sınıf ve rehberlik kapsamlarını yönetin.</p></div></Link>

@@ -98,29 +98,25 @@ const groupedNav: Record<GroupedRole, NavGroup[]> = {
       {to:'/profile',label:'Profil',icon:UserRound},
     ]},
   ],
+  // owner (30 Nov 2026, Faz 1): the institution runs its school, not the platform — optical printing,
+  // print templates, printer calibration, optical test, Nibiru administration, enterprise,
+  // outcome videos, Dejavu, Evren tasks and the super-admin question bank screen are not on this menu.
   INSTITUTION_MANAGER: [
     { label:'GENEL', items:[{to:'/',label:'Ana Sayfa',icon:Home},{to:'/calendar',label:'Takvim Merkezi',icon:CalendarDays}]},
     { label:'SINAV MERKEZİ', items:[
       {to:'/exam-center',label:'Sınav Merkezi',icon:ClipboardCheck,children:[
         {to:'/opticals',label:'Optik Form Ağacı',icon:ScanLine},
-        {to:'/camera-test',label:'Optik Test Merkezi',icon:Camera},
       ]},
       {to:'/exams',label:'Sınavlar',icon:ClipboardCheck},
-      {to:'/reports',label:'Raporlar',icon:BarChart3},{to:'/kazanim-destek',label:'Kazanım Desteği',icon:LifeBuoy},{to:'/kazanim-videolari',label:'Kazanım Videoları',icon:Video},{to:'/dejavu',label:'Dejavu Kitapları',icon:BookCopy},{to:'/evren-gorevleri',label:'Evren Görevleri',icon:Orbit,feature:'LEARNING_UNIVERSE'},
-    ]},
-    { label:'OPTİK BASMA', items:[
-      {to:'/optical-prepare',label:'Optik Basma',icon:Printer},
-      {to:'/optical-design',label:'Baskı Şablonu Tasarla',icon:Printer},
-      {to:'/calibration',label:'Yazıcı Kalibrasyonu',icon:Printer},
+      {to:'/reports',label:'Raporlar',icon:BarChart3},{to:'/kazanim-destek',label:'Kazanım Desteği',icon:LifeBuoy},
     ]},
     { label:'İÇERİK VE BELGELER', items:[
-      {to:'/content-center',label:'Soru Havuzu & Studio',icon:Layers3,feature:'QUESTION_BANK'},
+      {to:'/soru-havuzu',label:'Soru Havuzu',icon:Layers3,feature:'STUDIO'},
       {to:'/quick-tests',label:'Hızlı Test',icon:Scissors,feature:'STUDIO'},
       {to:'/worksheet-calendar',label:'Föy Takvimi',icon:CalendarDays},
       {to:'/worksheets',label:'Föy Merkezi',icon:BookOpenCheck},
       {to:'/written-scenarios',label:'Ortak Yazılı Senaryoları',icon:FileText},
       {to:'/written-papers',label:'Yazılı Kâğıtları',icon:FileText},
-      {to:'/transfers',label:'Veri Dosyaları',icon:FileUp},
     ]},
     { label:'KURUM VE ERİŞİM', items:[
       {to:'/students',label:'Öğrenciler',icon:Users},
@@ -128,11 +124,10 @@ const groupedNav: Record<GroupedRole, NavGroup[]> = {
       {to:'/access-accounts',label:'Öğrenci / Veli Erişimi',icon:KeyRound},
       {to:'/teacher-assignments',label:'Öğretmen Yetkileri',icon:ShieldCheck},
       {to:'/attendance',label:'Yoklama',icon:UserCheck},
+      {to:'/transfers',label:'Veri Dosyaları',icon:FileUp},
     ]},
     { label:'PLATFORM', items:[
       {to:'/nibiru',label:'Nibiru',icon:NibiruNavIcon},
-      {to:'/nibiru-admin',label:'Nibiru Yönetimi',icon:MessageCircle}, { to: '/evren-merkezi', label: 'Evren Merkezi', icon: Orbit, feature:'LEARNING_UNIVERSE' },
-      {to:'/enterprise',label:'Enterprise / Campus',icon:Building2,feature:'ENTERPRISE'},
       {to:'/announcements',label:'Duyuru Merkezi',icon:Megaphone},
       {to:'/assignments',label:'Ödev Merkezi',icon:BookOpenCheck,feature:'ASSIGNMENTS'},
       {to:'/settings',label:'Ayarlar',icon:Palette},
@@ -160,12 +155,12 @@ const nav: Record<Role, NavItem[]> = {
     { to: '/transfers', label: 'Veri Transferi', icon: FileUp }, { to: '/reports', label: 'Raporlar', icon: BarChart3 }, { to: '/notifications', label: 'Bildirimler', icon: Bell }, { to: '/privacy-notices', label: 'KVKK Metinleri', icon: ShieldCheck }, { to: '/profile', label: 'Profil', icon: UserRound },
   ],
   INSTITUTION_MANAGER: [
-    { to: '/', label: 'Kurum Paneli V2', icon: Home }, { to: '/exam-center', label: 'Sınav Merkezi', icon: ClipboardCheck }, { to: '/nibiru', label: 'Nibiru', icon: NibiruNavIcon }, { to: '/nibiru-admin', label: 'Nibiru Yönetimi', icon: MessageCircle }, { to: '/evren-merkezi', label: 'Evren Merkezi', icon: Orbit, feature:'LEARNING_UNIVERSE' },
-    { to: '/soru-havuzu', label: 'Soru Havuzu', icon: Layers3, feature:'STUDIO' }, { to: '/enterprise', label: 'Enterprise / Campus', icon: Building2,feature:'ENTERPRISE' },
+    { to: '/', label: 'Kurum Paneli V2', icon: Home }, { to: '/exam-center', label: 'Sınav Merkezi', icon: ClipboardCheck }, { to: '/nibiru', label: 'Nibiru', icon: NibiruNavIcon }, 
+    { to: '/soru-havuzu', label: 'Soru Havuzu', icon: Layers3, feature:'STUDIO' }, 
     { to: '/announcements', label: 'Duyuru Merkezi', icon: Megaphone }, { to: '/worksheet-calendar', label: 'Föy Takvimi', icon: CalendarDays }, { to: '/exam-definitions', label: 'Sınav Ekle', icon: ClipboardCheck }, { to: '/students', label: 'Öğrenciler', icon: Users },
     { to: '/attendance', label: 'Yoklama', icon: UserCheck }, { to: '/assignments', label: 'Ödev Merkezi', icon: BookOpenCheck, feature:'ASSIGNMENTS' },
-    { to: '/activation-requests', label: 'Aktivasyon Talepleri', icon: UserCheck }, { to: '/users', label: 'Kullanıcılar', icon: UserCog }, { to: '/access-accounts', label: 'Öğrenci/Veli Erişimi', icon: KeyRound }, { to: '/teacher-assignments', label: 'Öğretmen Yetkileri', icon: ShieldCheck }, { to: '/seasons', label: 'Sezonlar', icon: CalendarRange }, { to: '/opticals', label: 'Optik Form Ağacı', icon: ScanLine }, { to: '/optical-design', label: 'Baskı Şablonu Tasarla', icon: Printer }, { to: '/optical-prepare', label: 'Optik Basma', icon: Printer },
-    { to: '/camera-test', label: 'Optik Test Merkezi', icon: Camera }, { to: '/calibration', label: 'Yazıcı Kalibrasyonu', icon: ScanLine }, { to: '/bulk-operations', label: 'Toplu İşlemler', icon: Layers3 }, { to: '/reports', label: 'Raporlar', icon: BarChart3 },
+    { to: '/activation-requests', label: 'Aktivasyon Talepleri', icon: UserCheck }, { to: '/users', label: 'Kullanıcılar', icon: UserCog }, { to: '/access-accounts', label: 'Öğrenci/Veli Erişimi', icon: KeyRound }, { to: '/teacher-assignments', label: 'Öğretmen Yetkileri', icon: ShieldCheck }, { to: '/seasons', label: 'Sezonlar', icon: CalendarRange }, { to: '/opticals', label: 'Optik Form Ağacı', icon: ScanLine }, 
+    { to: '/reports', label: 'Raporlar', icon: BarChart3 },
     { to: '/worksheets', label: 'Föy Merkezi', icon: BookOpenCheck }, { to: '/written-scenarios', label: 'Ortak Yazılı Senaryoları', icon: FileText }, { to: '/written-papers', label: 'Yazılı Kâğıtları', icon: FileText }, { to: '/transfers', label: 'Veri Transferi', icon: FileUp }, { to: '/notifications', label: 'Bildirimler', icon: Bell }, { to: '/profile', label: 'Profil', icon: UserRound },
   ],
   TEACHER: [
