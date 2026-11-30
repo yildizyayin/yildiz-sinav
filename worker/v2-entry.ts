@@ -298,6 +298,7 @@ export default {async fetch(request:Request,env:Env):Promise<Response>{
     const auth=await requireUser(env,request);if(auth instanceof Response)return auth;
     if(url.pathname==='/api/optical-prepare'&&request.method==='GET')return opticalPrepareV2(env,auth,url);
     if(url.pathname==='/api/v2/institution-dashboard'&&request.method==='GET')return institutionDashboard(env,auth,url);
+    if(url.pathname.startsWith('/api/v2/support/')){const {handleSupport}=await import('./lib/support-groups');const r=await handleSupport(request,env,auth,url);if(r)return r;}
     if(url.pathname==='/api/v2/bulk/options'&&request.method==='GET')return bulkOptions(env,auth,url);
     if(url.pathname==='/api/v2/bulk/recovery-preview'&&request.method==='POST')return bulkRecoveryPreview(request,env,auth);
     if(url.pathname==='/api/v2/bulk/execute'&&request.method==='POST')return bulkExecute(request,env,auth);
