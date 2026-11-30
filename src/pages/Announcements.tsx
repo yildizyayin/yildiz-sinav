@@ -11,6 +11,12 @@ import './announcements.css';
  */
 export const TYPES: Array<[string, string]> = [['GENERAL', 'Genel'], ['MEETING', 'Toplantı'], ['EXAM', 'Sınav'], ['RESULT', 'Sonuç'], ['WORKSHEET', 'Föy'], ['URGENT', 'Acil']];
 const TYPE_LABEL = Object.fromEntries(TYPES);
+/** What the sender is told after sending: panel for everyone, phone for those who turned notifications on. */
+export function sentNotice(r: any, fallback?: number) {
+  const n = r?.recipients ?? fallback ?? 0;
+  const phone = Number(r?.phones || 0) ? ` ${r.phones} kişinin telefonuna bildirim ${Number(r.queued || 0) && !Number(r.pushed || 0) ? 'sabah 08.00’de gidecek' : Number(r.queued || 0) ? `gitti (${r.queued} kişiye birazdan)` : 'gitti'}.` : ' Telefon bildirimini açmış alıcı yok; duyuru panellerinde görünür.';
+  return `Duyuru gönderildi: ${n} kişi.${phone}`;
+}
 const STATUS: Record<string, [string, string]> = { DRAFT: ['Taslak', 'draft'], SCHEDULED: ['Planlandı', 'scheduled'], SENT: ['Gönderildi', 'sent'], CANCELLED: ['İptal edildi', 'cancelled'], FAILED: ['Gönderilemedi', 'failed'] };
 type Target = 'ALL' | 'GRADE' | 'CLASS' | 'TEACHERS' | 'PARENTS' | 'STUDENTS';
 const TARGETS: Array<[Target, string]> = [['ALL', 'Tüm okul'], ['GRADE', 'Sınıf düzeyi'], ['CLASS', 'Şube'], ['TEACHERS', 'Öğretmenler'], ['PARENTS', 'Veliler'], ['STUDENTS', 'Öğrenciler']];
@@ -64,12 +70,12 @@ export function Announcements() {
       const r = await api<any>('/api/announcements', { method: 'POST', body: JSON.stringify({ announcementType: type, title, body, audienceType, audience, channels: ['PANEL', ...(whatsapp ? ['WHATSAPP'] : [])], smsFallback, whatsappTemplateName: template || null, scheduledAt: later && scheduledAt ? new Date(scheduledAt).toISOString() : null }) });
       if (later) setNotice(`Duyuru planlandı: ${r.recipientCount} kişiye ${when(new Date(scheduledAt).toISOString())} tarihinde gidecek.`);
       else if (draftOnly) setNotice(`Taslak kaydedildi (${r.recipientCount} alıcı). Aşağıdan gönderebilirsiniz.`);
-      else { const s = await api<any>(`/api/announcements/${r.id}/send`, { method: 'POST', body: '{}' }); setNotice(`Duyuru gönderildi: ${s.recipients ?? r.recipientCount} kişi.`); }
+      else { const s = await api<any>(`/api/announcements/${r.id}/send`, { method: 'POST', body: '{}' }); setNotice(sentNotice(s, r.recipientCount)); }
       setTitle(''); setBody(''); setScheduledAt(''); setLater(false); await load();
     } catch (e: any) { setError(e.message); }
     finally { setBusy(false); }
   };
-  const send = async (id: string) => { setBusy(true); setError(''); try { const r = await api<any>(`/api/announcements/${id}/send`, { method: 'POST', body: '{}' }); setNotice(`Duyuru gönderildi: ${r.recipients || 0} kişi.`); await load(); } catch (e: any) { setError(e.message); } finally { setBusy(false); } };
+  const send = async (id: string) => { setBusy(true); setError(''); try { const r = await api<any>(`/api/announcements/${id}/send`, { method: 'POST', body: '{}' }); setNotice(sentNotice(r)); await load(); } catch (e: any) { setError(e.message); } finally { setBusy(false); } };
   const targets = TARGETS.filter(([k]) => !teacher || k === 'CLASS');
   return <div className="ann">
     <header className="ann-head">
@@ -96,6 +102,7 @@ export function Announcements() {
           <div className="ann-chips"><button type="button" aria-pressed={!later} className={`ann-chip ${!later ? 'on' : ''}`} onClick={() => setLater(false)}>Şimdi</button><button type="button" aria-pressed={later} className={`ann-chip ${later ? 'on' : ''}`} onClick={() => setLater(true)}>İleri tarihte</button></div>
           {later && <label className="ann-label ann-inline">Gönderim zamanı<input type="datetime-local" value={scheduledAt} onChange={(e) => setScheduledAt(e.target.value)} /></label>}
         </fieldset>
+        <p className="ann-hint">Duyuru herkesin paneline düşer. Telefon bildirimini açmış olanlara bildirim de gider; gece 22.00–08.00 arası bildirimler sabah gider, <strong>Acil</strong> duyurular hemen gider.</p>
         <details className="ann-more"><summary>Kanallar: panel{whatsapp ? ' + WhatsApp' : ''}{smsFallback ? ' · SMS yedek' : ''}</summary>
           <label className="check"><input type="checkbox" checked={whatsapp} onChange={(e) => setWhatsapp(e.target.checked)} /> WhatsApp ile de gönder</label>
           {whatsapp && <label className="ann-label">Meta şablon adı<input value={template} onChange={(e) => setTemplate(e.target.value)} placeholder="school_announcement_tr" /></label>}

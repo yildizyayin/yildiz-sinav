@@ -110,6 +110,10 @@ export default {async fetch(request:Request,env:Env):Promise<Response>{
   try{
     const auth=await requireUser(env,request);if(auth instanceof Response)return auth;const passive=await rejectPassive(env,auth);if(passive)return passive;
     if(url.pathname==='/api/notifications'&&request.method==='GET')return listNotifications(env,auth);
+    // the phone asks what to show after a data-free push (owner, 30 Nov 2026): the newest unread notification of the
+    // last 12 hours — the institution's name and the announcement title only, never the text
+    if(url.pathname==='/api/notifications/push-preview'&&request.method==='GET'){const n=await one<any>(env.DB.prepare(`SELECT n.id,n.title,n.action_url,i.name institution FROM notifications n LEFT JOIN institutions i ON i.id=n.institution_id WHERE n.recipient_user_id=? AND n.read_at IS NULL AND n.created_at>=datetime('now','-12 hours') ORDER BY n.created_at DESC,n.rowid DESC LIMIT 1`).bind(auth.id));
+      return json({ok:true,notification:n?{id:n.id,title:n.institution||'ANUNEX',body:String(n.title||'Yeni duyuru').slice(0,120),url:n.action_url&&String(n.action_url).startsWith('/')?n.action_url:'/notifications'}:null});}
     const read=url.pathname.match(/^\/api\/notifications\/([^/]+)\/read$/);if(read&&request.method==='POST')return markNotificationRead(env,auth,read[1]);
     if(url.pathname==='/api/activation-requests'&&request.method==='GET')return listActivationRequests(env,auth);
     if(url.pathname==='/api/activation-requests'&&request.method==='POST')return createActivationRequest(request,env,auth);
