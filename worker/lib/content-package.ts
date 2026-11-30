@@ -26,7 +26,7 @@ export function videoCode() { const b = crypto.getRandomValues(new Uint8Array(7)
 const fail = (status: number, code: string, message: string) => json({ ok: false, error: { code, message } }, status);
 const str = (v: unknown) => (v === undefined || v === null ? '' : String(v).trim());
 type Media = { sha256: string; bytes: number };
-export type PackageQuestion = { id: string; outcome: string; stem: string; options: Record<string, string>; answer: string; solution: string; hint?: string | null; difficulty: number; image?: (Media & { alt?: string | null }) | null; video?: Media | null };
+export type PackageQuestion = { id: string; outcome: string; stem: string; options: Record<string, string>; answer: string; solution: string; hint?: string | null; difficulty: number; image?: (Media & { alt?: string | null }) | null; printImage?: Media | null; video?: Media | null };
 export type PackageOutcome = { code: string; topic?: (Media & { seconds?: number | null }) | null };
 type Body = { package?: unknown; gradeLevel?: unknown; sourceLabel?: unknown; copyrightStatus?: unknown; outcome?: PackageOutcome; questions?: PackageQuestion[]; confirm?: unknown };
 
@@ -50,8 +50,10 @@ export function checkQuestion(q: any, outcomeCode: string) {
   const solution = str(q?.solution); if (!solution) errors.push('Yazılı çözüm gerekli.');
   const difficulty = Number(q?.difficulty); if (!Number.isInteger(difficulty) || difficulty < 1 || difficulty > 6) errors.push('Zorluk 1–6 olmalı.');
   const image = media(q?.image, 'Görsel', errors), video = media(q?.video, 'Çözüm videosu', errors);
+  const printImage = media(q?.printImage, 'Baskı görseli', errors);
+  if (printImage && !image) errors.push('Baskı görseli yalnız görselli soruda olur.');
   if (!video) errors.push('Çözüm videosu gerekli.');
-  return { errors, row: { id, stem, options, answer, solution, hint: str(q?.hint) || null, difficulty, image: image ? { ...image, alt: str(q?.image?.alt) || 'Soru görseli' } : null, video } };
+  return { errors, row: { id, stem, options, answer, solution, hint: str(q?.hint) || null, difficulty, image: image ? { ...image, alt: str(q?.image?.alt) || 'Soru görseli' } : null, printImage, video } };
 }
 
 async function present(env: Env, sha: string) {
@@ -92,7 +94,12 @@ async function plan(env: Env, body: Body) {
     if (seenStem.has(stemKey)) warnings.push('Aynı kök bu kazanımda başka bir soruda da var.'); seenStem.add(stemKey);
     let status = 'READY', questionId: string | null = null;
     const done = r.id ? await one<any>(env.DB.prepare(`SELECT question_id,video_code FROM content_package_items WHERE external_id=?`).bind(r.id)) : null;
-    if (done) { status = 'EXISTS'; questionId = done.question_id; }
+    let printUpdate = false;
+    if (done) {
+      status = 'EXISTS'; questionId = done.question_id;
+      // an already imported question can still receive its print version (same package file, re-selected)
+      if (r.printImage && !errors.length) { const cur = await one<any>(env.DB.prepare(`SELECT byte_sha256 FROM question_print_images WHERE question_id=?`).bind(done.question_id)).catch(() => null); printUpdate = cur?.byte_sha256 !== r.printImage.sha256; }
+    }
     else if (top.length || outcomeError || errors.length) status = outcomeError && !errors.length ? 'HELD' : 'INVALID';
     else {
       const copy = await one<any>(env.DB.prepare(`SELECT id FROM question_bank WHERE grade_level=? AND subject_id=? AND question_type='MULTIPLE_CHOICE' AND review_status<>'ARCHIVED' AND lower(trim(stem_text))=lower(trim(?)) AND options_json=? LIMIT 1`)
@@ -100,9 +107,10 @@ async function plan(env: Env, body: Body) {
       if (copy) { status = 'DUPLICATE'; questionId = copy.id; }
     }
     const need: Array<Media & { kind: string }> = [];
-    if (status === 'READY') for (const [kind, m] of [['IMAGE', r.image], ['VIDEO', r.video]] as const) if (m && !(await present(env, m.sha256))) need.push({ kind, sha256: m.sha256, bytes: m.bytes });
+    if (status === 'READY') for (const [kind, m] of [['IMAGE', r.image], ['PRINT', r.printImage], ['VIDEO', r.video]] as const) if (m && !(await present(env, m.sha256))) need.push({ kind, sha256: m.sha256, bytes: m.bytes });
     if (status === 'READY' && need.length) status = 'NEEDS_MEDIA';
-    items.push({ id: r.id, status, errors, warnings, questionId, need, row: r });
+    if (printUpdate && r.printImage && !(await present(env, r.printImage.sha256))) need.push({ kind: 'PRINT', sha256: r.printImage.sha256, bytes: r.printImage.bytes });
+    items.push({ id: r.id, status, errors, warnings, questionId, need, row: r, printUpdate });
   }
   const topicNeed = outcome && topic && !topicDone && !(await present(env, topic.sha256)) ? [{ kind: 'TOPIC', ...topic }] : [];
   return { pkg, grade, sourceLabel, copyright, top, outcome, outcomeError, topic, topicErrors, topicDone, topicNeed, items, seconds: Number(body.outcome?.topic?.seconds) || null };
@@ -114,7 +122,7 @@ const view = (p: Awaited<ReturnType<typeof plan>>) => {
     ok: true, academicYear: PACKAGE_ACADEMIC_YEAR, errors: p.top,
     outcome: p.outcome ? { code: p.outcome.code, title: p.outcome.title } : null, outcomeError: p.outcomeError,
     topic: { status: p.topicDone ? 'EXISTS' : p.topicErrors.length ? 'INVALID' : !p.topic ? 'NONE' : p.topicNeed.length ? 'NEEDS_MEDIA' : 'READY', errors: p.topicErrors, code: p.topicDone?.video_code || null },
-    summary: { total: p.items.length, ready: count('READY'), needsMedia: count('NEEDS_MEDIA'), exists: count('EXISTS'), duplicate: count('DUPLICATE'), held: count('HELD'), invalid: count('INVALID') },
+    summary: { total: p.items.length, ready: count('READY'), needsMedia: count('NEEDS_MEDIA'), exists: count('EXISTS'), duplicate: count('DUPLICATE'), held: count('HELD'), invalid: count('INVALID'), printUpdates: p.items.filter((i) => i.printUpdate).length },
     need: [...p.topicNeed, ...p.items.flatMap((i) => i.need)].filter((m, k, a) => a.findIndex((x) => x.sha256 === m.sha256) === k),
     items: p.items.map((i) => ({ id: i.id, status: i.status, errors: i.errors, warnings: i.warnings, questionId: i.questionId })),
   };
@@ -130,6 +138,10 @@ async function uniqueCode(env: Env, used: Set<string>) {
   throw new Error('VIDEO_CODE_EXHAUSTED');
 }
 
+const printStmt = (env: Env, user: AuthUser, qid: string, m: Media) => env.DB.prepare(`INSERT INTO question_print_images(question_id,r2_key,byte_sha256,byte_size,mime_type,created_by) SELECT ?,?,?,?,?,? WHERE EXISTS(SELECT 1 FROM question_bank WHERE id=?)
+  ON CONFLICT(question_id) DO UPDATE SET r2_key=excluded.r2_key,byte_sha256=excluded.byte_sha256,byte_size=excluded.byte_size,mime_type=excluded.mime_type,created_by=excluded.created_by,created_at=CURRENT_TIMESTAMP`)
+  .bind(qid, mediaKey(m.sha256), m.sha256, m.bytes, 'image/png', user.id, qid);
+
 async function commit(env: Env, user: AuthUser, p: Awaited<ReturnType<typeof plan>>) {
   const stmts: D1PreparedStatement[] = [], created: Array<{ id: string; questionId: string; code: string }> = [], used = new Set<string>();
   for (const i of p.items.filter((x) => x.status === 'READY')) {
@@ -141,11 +153,14 @@ async function commit(env: Env, user: AuthUser, p: Awaited<ReturnType<typeof pla
     const asset = (type: string, placement: string, m: Media, mime: string, alt: string | null) => env.DB.prepare(`INSERT INTO question_assets(id,question_id,asset_type,r2_key,external_url,title,approved,placement,option_label,sort_order,alt_text,mime_type,rights_status,byte_sha256,byte_size,sealed_at)
       SELECT ?,?,?,?,NULL,NULL,1,?,NULL,0,?,?,'VERIFIED',?,?,CURRENT_TIMESTAMP WHERE EXISTS(SELECT 1 FROM question_bank WHERE id=?)`).bind(uuid('qa'), qid, type, mediaKey(m.sha256), placement, alt, mime, m.sha256, m.bytes, qid);
     if (r.image) stmts.push(asset('IMAGE', 'STEM', r.image, 'image/jpeg', r.image.alt));
+    if (r.printImage) stmts.push(printStmt(env, user, qid, r.printImage));
     stmts.push(asset('SOLUTION_VIDEO', 'SOLUTION', r.video!, 'video/mp4', `${r.id} çözüm videosu`));
     stmts.push(env.DB.prepare(`INSERT INTO content_package_items(external_id,package,question_id,outcome_id,hint,video_code,created_by) SELECT ?,?,?,?,?,?,? WHERE EXISTS(SELECT 1 FROM question_bank WHERE id=?)`)
       .bind(r.id, p.pkg, qid, o.id, r.hint, code, user.id, qid));
     created.push({ id: r.id, questionId: qid, code });
   }
+  let printed = 0;
+  for (const i of p.items.filter((x) => x.status === 'EXISTS' && x.printUpdate && x.questionId && !x.need.length)) { stmts.push(printStmt(env, user, i.questionId, i.row.printImage)); printed++; }
   let topicCode: string | null = null;
   if (p.outcome && p.topic && !p.topicDone && !p.topicNeed.length && !p.topicErrors.length) {
     const vid = uuid('lv'); topicCode = await uniqueCode(env, used);
@@ -155,14 +170,14 @@ async function commit(env: Env, user: AuthUser, p: Awaited<ReturnType<typeof pla
       SELECT ?,?,id,?,?,?,?,? FROM learning_videos WHERE provider='R2' AND url=?`).bind(p.outcome.id, p.pkg, mediaKey(p.topic.sha256), p.topic.sha256, p.topic.bytes, topicCode, user.id, `r2:${mediaKey(p.topic.sha256)}`));
   }
   if (stmts.length) await env.DB.batch(stmts);
-  return { created, topicCode };
+  return { created, topicCode, printed };
 }
 
 async function sha256(bytes: ArrayBuffer) { return [...new Uint8Array(await crypto.subtle.digest('SHA-256', bytes))].map((b) => b.toString(16).padStart(2, '0')).join(''); }
 
 export async function handleContentPackage(request: Request, env: Env): Promise<Response | null> {
   const url = new URL(request.url);
-  const m = url.pathname.match(/^\/api\/admin\/content-package\/(preview|commit|media\/([0-9a-f]{64}))$/);
+  const m = url.pathname.match(/^\/api\/admin\/content-package\/(preview|commit|corrections|media\/([0-9a-f]{64}))$/);
   if (!m) return null;
   const { getAuthUser } = await import('./auth');
   const user: AuthUser | null = await getAuthUser(env, request);
@@ -182,6 +197,7 @@ export async function handleContentPackage(request: Request, env: Env): Promise<
     return json({ ok: true, sha256: sha, stored: true });
   }
   if (request.method !== 'POST') return fail(405, 'METHOD_NOT_ALLOWED', 'Bu yöntem desteklenmiyor.');
+  if (m[1] === 'corrections') { const { packageCorrections } = await import('./content-package-correction'); return packageCorrections(request, env, user); }
   const body = (await request.json().catch(() => null)) as Body | null;
   if (!body) return fail(400, 'BODY_REQUIRED', 'Paket bilgisi okunamadı.');
   const p = await plan(env, body);
@@ -189,6 +205,6 @@ export async function handleContentPackage(request: Request, env: Env): Promise<
   if (body.confirm !== true) return fail(400, 'CONFIRMATION_REQUIRED', 'Aktarımı onaylayın.');
   if (p.top.length) return json({ ...view(p), ok: false }, 400);
   const out = await commit(env, user, p);
-  if (out.created.length || out.topicCode) await audit(env.DB, user.id, null, 'CONTENT_PACKAGE_IMPORTED', 'content_package', p.pkg, { outcome: p.outcome?.code, questions: out.created.length, topic: !!out.topicCode });
-  return json({ ...view(await plan(env, body)), created: out.created.length, topicCode: out.topicCode });
+  if (out.created.length || out.topicCode || out.printed) await audit(env.DB, user.id, null, 'CONTENT_PACKAGE_IMPORTED', 'content_package', p.pkg, { outcome: p.outcome?.code, questions: out.created.length, topic: !!out.topicCode, printImages: out.printed });
+  return json({ ...view(await plan(env, body)), created: out.created.length, topicCode: out.topicCode, printed: out.printed });
 }
