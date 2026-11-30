@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { LifeBuoy } from 'lucide-react';
 import { api } from '../api';
+import { useAuth } from '../auth';
+import { SupportCenter } from '../components/SupportCenter';
 
 /**
  * Nibiru kazanım döngüsü, staff side: students the loop handed to a teacher. Only the class's subject and guidance
@@ -16,6 +18,8 @@ const title = (v: string) => String(v || '').toLocaleLowerCase('tr-TR').replace(
 const date = (v: string | null) => v ? new Date(v.replace(' ', 'T') + (v.includes('Z') ? '' : 'Z')).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }) : '';
 
 export function OutcomeSupportQueue() {
+  const { user } = useAuth();
+  const manager = user?.role === 'INSTITUTION_MANAGER';
   const [status, setStatus] = useState<'TEACHER_REVIEW' | 'CLOSED'>('TEACHER_REVIEW');
   const [rows, setRows] = useState<any[] | null>(null);
   const [error, setError] = useState('');
@@ -31,6 +35,7 @@ export function OutcomeSupportQueue() {
     catch (e: any) { setError(e.message); } finally { setBusy(false); }
   };
   return <>
+    {manager && <SupportCenter />}
     <div className="page-head"><div><span className="eyebrow">Nibiru kazanım döngüsü</span><h1>Kazanım desteği bekleyen öğrenciler</h1>
       <p>Video, mini test ve mini oyundan sonra hâlâ zorlanan ya da ölçülecek sorusu olmayan öğrenciler. Yalnız size atanmış sınıf ve dersler.</p></div></div>
     <div className="segmented" role="tablist" aria-label="Liste" style={{ display: 'flex', gap: 8, marginBottom: 12 }}>
