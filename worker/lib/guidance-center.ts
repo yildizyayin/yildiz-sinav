@@ -245,9 +245,12 @@ async function myMessages(env: Env, user: AuthUser) {
   return json({ ok: true, messages: rows, students: children });
 }
 
+/** Ids of the messages this guidance teacher may handle (used by the teacher-referral reply). */
+export async function visibleMessageIds(env: Env, user: AuthUser) { return (await counselorMessages(env, user, null)).map((m) => m.id); }
+
 async function counselorMessages(env: Env, user: AuthUser, statusFilter: string | null) {
   const scope = await counselorScope(env, user);
-  const rows = await all<any>(env.DB.prepare(`SELECT m.id,m.class_id,m.student_id,m.sender_role,m.anonymous,m.category,m.body,m.urgent,m.status,m.created_at,c.name class_name,s.first_name||' '||s.last_name student,u.display_name sender
+  const rows = await all<any>(env.DB.prepare(`SELECT m.id,m.class_id,m.student_id,m.sender_role,m.anonymous,m.category,m.body,m.urgent,m.status,m.created_at,m.referral_topic,m.priority,m.request_kind,m.feedback,m.met_at,c.name class_name,s.first_name||' '||s.last_name student,u.display_name sender
     FROM guidance_messages m LEFT JOIN classes c ON c.id=m.class_id LEFT JOIN student_entities s ON s.id=m.student_id LEFT JOIN users u ON u.id=m.sender_user_id
     WHERE m.institution_id=? AND (? IS NULL OR m.status=?) ORDER BY m.urgent DESC,m.created_at DESC LIMIT 200`).bind(user.institution_id, statusFilter, statusFilter));
   const visible = rows.filter((m) => scope.schoolWide || (m.student_id ? scope.ids.includes(m.student_id) : !m.class_id || scope.classIds.includes(m.class_id)));
@@ -323,6 +326,7 @@ export async function handleGuidanceCenter(request: Request, env: Env): Promise<
   if (request.method !== 'GET' && request.headers.get('Origin') !== url.origin) return fail(403, 'FORBIDDEN', 'İsteği ANUNEX üzerinden başlatın.');
   const p = url.pathname.replace(/\/+$/, '');
   // the sender side: students, parents and teachers
+  if (p.startsWith('/api/guidance-center/referrals')) { const { handleReferrals } = await import('./teacher-referrals'); const r = await handleReferrals(request, env, user, p); if (r) return r; }
   if (p === '/api/guidance-center/messages' && request.method === 'POST') return sendMessage(request, env, user);
   if (p === '/api/guidance-center/my-hub' && request.method === 'GET') return myHub(env, user);
   if (p === '/api/guidance-center/messages/mine' && request.method === 'GET') {

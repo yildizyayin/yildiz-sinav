@@ -116,6 +116,7 @@ const groupedNav: Record<GroupedRole, NavGroup[]> = {
       ]},
       {to:'/users',label:'Kadro',icon:UserCog,children:[
         {to:'/teacher-assignments',label:'Öğretmen Atamaları',icon:ShieldCheck},
+        {to:'/ogretmen-bildirimleri',label:'Öğretmen Bildirimleri',icon:MessageCircle},
       ]},
       {to:'/exam-center',label:'Sınavlar',icon:ClipboardCheck,children:[
         {to:'/exams',label:'Sınav Listesi',icon:ClipboardCheck},

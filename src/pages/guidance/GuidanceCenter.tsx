@@ -3,6 +3,7 @@ import { Link, useNavigate, useParams } from 'react-router-dom';
 import { api } from '../../api';
 import { AREA, KIND, MEETING_STATUS, MESSAGE_CATEGORY, MESSAGE_STATUS, SENDER, SIGNAL, TOPIC, TOPIC_AREA, dateTr, nowLocal, properCase, timeTr } from './labels';
 import './guidance.css';
+import { PRIORITY as REF_PRIORITY, REQUEST as REF_REQUEST, TOPIC as REF_TOPIC } from './TeacherReferral';
 import { PeekLink } from '../../components/PeekCard';
 
 /**
@@ -89,8 +90,10 @@ export function GuidanceToday() {
         <ul className="gd-list">{data.messages.map((m: any) => <li key={m.id} className={`gd-item${m.urgent ? ' urgent' : ''}`}>
           <div className="row"><strong>{m.anonymous ? `İsimsiz öğrenci · ${m.class_name || 'sınıf yok'}` : `${properCase(m.student) || m.sender || ''}${m.class_name ? ` · ${m.class_name}` : ''}`}</strong>
             <span className="gd-chip">{SENDER[m.sender_role]} · {MESSAGE_CATEGORY[m.category]}</span>{m.urgent ? <span className="gd-chip high">Acil</span> : null}</div>
+          {m.referral_topic && <div className="gd-ref"><span className="gd-chip">{REF_TOPIC[m.referral_topic]}</span>{m.priority && m.priority !== 'NORMAL' ? <span className={`gd-chip${m.priority === 'URGENT' ? ' high' : ''}`}>{REF_PRIORITY[m.priority]}</span> : null}{m.request_kind ? <span className="gd-chip">İstek: {REF_REQUEST[m.request_kind]}</span> : null}</div>}
           <p>{m.body}</p>
-          <small>{dateTr(m.created_at)} · {MESSAGE_STATUS[m.status]}</small>
+          <small>{dateTr(m.created_at)} · {MESSAGE_STATUS[m.status]}{m.met_at ? ' · görüşüldü' : ''}</small>
+          {m.referral_topic && <ReferralReply m={m} onDone={reload} onError={setError} />}
           <div className="gd-actions">
             {!m.anonymous && m.student_id && <button className="primary" type="button" onClick={() => setPlanFor({ studentIds: [m.student_id], topic: m.category === 'PEER_BULLYING' ? 'PEER_BULLYING' : m.category === 'STUDY' ? 'STUDY' : m.category === 'FAMILY' ? 'FAMILY' : 'OTHER', kind: m.sender_role === 'PARENT' ? 'PARENT' : 'INDIVIDUAL', sourceMessageId: m.id })}>Görüşme planla</button>}
             {m.status === 'NEW' && <button type="button" onClick={() => setStatus(m.id, 'SEEN')}>Görüldü</button>}
@@ -268,5 +271,16 @@ export function GuidanceWarnings() {
         {w.watched ? <button type="button" onClick={() => decide(w, 'CLEAR')}>İzlemeyi bırak</button> : <button type="button" onClick={() => decide(w, 'WATCH')}>İzlemeye al</button>}
         <button type="button" onClick={() => decide(w, 'DISMISS')}>30 gün kapat</button></div>
     </li>)}</ul>
+  </div>;
+}
+
+/** Öğretmen bildirimi: a short reply the teacher will see, and "görüşüldü". The counsellor's notes stay elsewhere. */
+function ReferralReply({ m, onDone, onError }: { m: any; onDone: () => void; onError: (e: string) => void }) {
+  const [text, setText] = useState(''); const [busy, setBusy] = useState(false);
+  const send = async (met: boolean) => { setBusy(true); try { await api(`/api/guidance-center/referrals/${encodeURIComponent(m.id)}/reply`, { method: 'POST', body: JSON.stringify({ feedback: text.trim() || undefined, met }) }); setText(''); onDone(); } catch (e: any) { onError(e.message); } finally { setBusy(false); } };
+  return <div className="gd-ref-reply">
+    {m.feedback && <small>Öğretmene dönüşünüz: {m.feedback}</small>}
+    <input value={text} maxLength={600} onChange={(e) => setText(e.target.value)} placeholder="Öğretmene kısa dönüş (öğretmen görür; görüşme notunuzu buraya yazmayın)" />
+    <div className="gd-actions"><button type="button" disabled={busy || !text.trim()} onClick={() => void send(false)}>Dönüşü gönder</button>{!m.met_at && <button type="button" disabled={busy} onClick={() => void send(true)}>Görüşüldü</button>}</div>
   </div>;
 }
