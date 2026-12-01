@@ -74,6 +74,7 @@ export function NibiruIntro({ role }: { role?: string }) {
 const PREF_LABELS: Record<string, { label: string; hint: string; roles: string[] }> = {
   RESULT: { label: 'Sınav sonuçları', hint: 'Sonuç açıklanınca', roles: ['PARENT', 'STUDENT'] },
   ABSENCE: { label: 'Devamsızlık', hint: 'Okulda devamsız işaretlenince', roles: ['PARENT'] },
+  HOMEWORK: { label: 'Ödevler', hint: 'Yeni ödev, son günden bir gün önce hatırlatma, öğretmenin verdiği görev', roles: ['PARENT', 'STUDENT'] },
   GUIDANCE: { label: 'Rehber öğretmenden gelenler', hint: 'Haftalık program, ekran günlüğü, not, anket, mesajın okunması', roles: ['PARENT', 'STUDENT'] },
   MEETING: { label: 'Görüşmeler', hint: 'Planlanınca ve bir gün önce hatırlatma', roles: ['PARENT', 'STUDENT'] },
   WEEKLY: { label: 'Pazar akşamı haftalık özet', hint: 'Sınav, devamsızlık ve çalışma özeti', roles: ['PARENT'] },

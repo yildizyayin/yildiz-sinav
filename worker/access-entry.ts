@@ -316,6 +316,88 @@ async function setAccessUserStatus(request: Request, env: Env, actor: AuthUser, 
   return Response.json({ ok: true, active: body.active });
 }
 
+/**
+ * Veli yükleme (owner, 30 Nov 2026: "öğrenci yüklemek, veli yüklemek ile ilgili bir çalışma"). The school's list —
+ * student number, parent name, phone, relation — becomes parent accounts linked to the right children. A parent with
+ * the same name and phone on several rows (siblings) gets one account for all of them. User name = school code + "v" +
+ * the first child's number; a temporary password that must be changed at the first sign-in. `preview: true` only
+ * shows the plan. Students are matched by number among this institution's active enrollments; a student who already
+ * has a linked parent with the same name is skipped, so the same file can be sent twice.
+ */
+type ParentRow = { studentNumber?: string; parentName?: string; phone?: string; relationship?: string };
+export function parentPlanKey(name: string, phone: string) { return `${name.toLocaleLowerCase('tr-TR').replace(/\s+/g, ' ').trim()}|${phone.replace(/\D/g, '').slice(-10)}`; }
+async function autoParentAccounts(request: Request, env: Env, actor: AuthUser): Promise<Response> {
+  const body = await request.json<{ institutionId?: string; rows?: ParentRow[]; preview?: boolean }>().catch(() => ({} as any));
+  const institutionId = institutionFrom(actor, new URL(request.url), body.institutionId || null);
+  if (!institutionId || !(await ensureInstitution(env, actor, institutionId))) return error(403, 'FORBIDDEN', 'Bu kuruma erişim yetkiniz bulunmuyor.');
+  const rows = Array.isArray(body.rows) ? body.rows.slice(0, 2000) : [];
+  if (!rows.length) return error(400, 'ROWS_REQUIRED', 'Dosyada veli satırı bulunamadı.');
+  const institution = await one<any>(env.DB.prepare('SELECT id,name,code FROM institutions WHERE id=?').bind(institutionId));
+  const prefix = String(institution?.code || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '');
+  if (!prefix) return error(400, 'INSTITUTION_CODE_REQUIRED', 'Kurumun kodu tanımlı değil; kullanıcı adı oluşturulamaz.');
+  const students = await all<any>(env.DB.prepare(`SELECT s.id,s.first_name,s.last_name,e.student_number FROM student_entities s JOIN student_enrollments e ON e.student_id=s.id
+    JOIN institution_seasons se ON se.id=e.season_id AND se.status='ACTIVE' WHERE e.institution_id=? AND e.status='ACTIVE' AND s.status='ACTIVE'`).bind(institutionId));
+  const byNumber = new Map<string, any[]>();
+  for (const st of students) { const k = String(st.student_number || '').trim(); if (k) byNumber.set(k, [...(byNumber.get(k) || []), st]); }
+  const groups = new Map<string, { name: string; phone: string | null; relationship: string; students: any[]; rows: number[] }>();
+  const problems: Array<{ row: number; message: string }> = [];
+  for (const [i, r] of rows.entries()) {
+    const n = i + 1; const number = String(r.studentNumber || '').trim(); const name = String(r.parentName || '').replace(/\s+/g, ' ').trim(); const phone = String(r.phone || '').trim();
+    if (!number || !name) { problems.push({ row: n, message: 'Öğrenci numarası ve veli adı gerekli.' }); continue; }
+    const match = byNumber.get(number) || [];
+    if (match.length !== 1) { problems.push({ row: n, message: match.length ? `${number} numarası birden fazla öğrencide var; elle bağlayın.` : `${number} numaralı öğrenci bulunamadı.` }); continue; }
+    const key = parentPlanKey(name, phone);
+    const g = groups.get(key) || { name, phone: phone || null, relationship: String(r.relationship || 'Veli').trim() || 'Veli', students: [], rows: [] };
+    if (!g.students.some((s) => s.id === match[0].id)) g.students.push(match[0]); g.rows.push(n); groups.set(key, g);
+  }
+  const plan: Array<{ name: string; phone: string | null; relationship: string; students: Array<{ id: string; name: string; number: string }>; username: string; action: 'CREATE' | 'SKIP'; reason?: string }> = [];
+  for (const g of groups.values()) {
+    const kids = [] as any[];
+    for (const st of g.students) {
+      const has = await one<any>(env.DB.prepare(`SELECT 1 x FROM parent_student_links l JOIN users u ON u.id=l.parent_user_id WHERE l.student_id=? AND l.active=1 AND lower(u.display_name)=lower(?)`).bind(st.id, g.name));
+      if (!has) kids.push(st);
+    }
+    const first = String((g.students[0] || {}).student_number || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+    let username = `${prefix}-v${first}`;
+    for (let k = 2; k < 9 && (plan.some((p) => p.username === username) || await identifierAvailable(env, null, username)); k++) username = `${prefix}-v${first}-${k}`;
+    plan.push({ name: g.name, phone: g.phone, relationship: g.relationship, students: g.students.map((s) => ({ id: s.id, name: `${s.first_name} ${s.last_name}`.trim(), number: s.student_number })), username,
+      action: kids.length ? 'CREATE' : 'SKIP', ...(kids.length ? {} : { reason: 'Bu veli zaten bağlı.' }) });
+    (plan[plan.length - 1] as any)._kids = kids;
+  }
+  const clean = (p: any) => { const { _kids, ...rest } = p; return rest; };
+  if (body.preview) return Response.json({ ok: true, preview: true, institution: { name: institution.name }, plan: plan.map(clean), problems, toCreate: plan.filter((p) => p.action === 'CREATE').length });
+  const created: Array<{ name: string; username: string; password: string; relationship: string; students: string[] }> = [];
+  for (const p of plan.filter((x) => x.action === 'CREATE')) {
+    const kids = (p as any)._kids as any[];
+    const password = generateTemporaryPassword(); const pd = await hashPassword(password); const userId = uuid('usr');
+    const st: D1PreparedStatement[] = [env.DB.prepare(`INSERT INTO users (id,institution_id,role,display_name,email,phone,username,password_hash,password_salt,password_iterations,password_algo,must_change_password,active) VALUES (?,?,'PARENT',?,NULL,?,?,?,?,?,'PBKDF2-SHA256-v1',1,1)`).bind(userId, institutionId, p.name, p.phone, p.username, pd.hash, pd.salt, pd.iterations)];
+    for (const k of kids) st.push(env.DB.prepare(`INSERT INTO parent_student_links (id,parent_user_id,student_id,relationship,active) VALUES (?,?,?,?,1)`).bind(uuid('plink'), userId, k.id, p.relationship));
+    st.push(env.DB.prepare(`INSERT INTO audit_logs (id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES (?,?,?,'PARENT_ACCESS_CREATED','user',?,?)`).bind(uuid('aud'), actor.id, institutionId, userId, JSON.stringify({ studentIds: kids.map((k) => k.id), source: 'AUTO_LIST' })));
+    await env.DB.batch(st);
+    created.push({ name: p.name, username: p.username, password, relationship: p.relationship, students: kids.map((k) => `${k.first_name} ${k.last_name}`.trim()) });
+  }
+  return Response.json({ ok: true, institution: { name: institution.name }, created, skipped: plan.filter((p) => p.action === 'SKIP').length, problems }, { status: created.length ? 201 : 200 });
+}
+
+/**
+ * Şifre sıfırlama (owner, 30 Nov 2026: "unuttuklarında nasıl şifre yenileme yapacaklar"). SMS is not used (paid), so
+ * the school gives a new temporary password: shown once to the manager, must be changed at the next sign-in; every
+ * open session of that person is closed. Only students and parents of the manager's own institution.
+ */
+async function resetAccessPassword(env: Env, actor: AuthUser, userId: string): Promise<Response> {
+  const target = await one<any>(env.DB.prepare(`SELECT id,institution_id,role,display_name,username,email,active FROM users WHERE id=? AND role IN ('STUDENT','PARENT')`).bind(userId));
+  if (!target?.institution_id || !(await ensureInstitution(env, actor, target.institution_id))) return error(404, 'ACCESS_USER_NOT_FOUND', 'Öğrenci/veli hesabı bulunamadı.');
+  const password = generateTemporaryPassword();
+  const p = await hashPassword(password);
+  await env.DB.batch([
+    env.DB.prepare(`UPDATE users SET password_hash=?,password_salt=?,password_iterations=?,password_algo='PBKDF2-SHA256-v1',must_change_password=1,active=1,updated_at=CURRENT_TIMESTAMP WHERE id=?`).bind(p.hash, p.salt, p.iterations, userId),
+    env.DB.prepare('UPDATE sessions SET revoked_at=CURRENT_TIMESTAMP WHERE user_id=? AND revoked_at IS NULL').bind(userId),
+  ]);
+  await audit(env.DB, actor.id, target.institution_id, 'ACCESS_PASSWORD_RESET', 'user', userId, { role: target.role });
+  const institution = await one<any>(env.DB.prepare('SELECT name FROM institutions WHERE id=?').bind(target.institution_id));
+  return Response.json({ ok: true, userId, role: target.role, name: target.display_name, username: target.username || target.email || null, password, institution: institution?.name || null });
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
@@ -371,6 +453,17 @@ export default {
       return unlinkParentStudent(env, actor, parentUnlinkMatch[1], parentUnlinkMatch[2]);
     }
 
+    if (url.pathname === '/api/parent-access/auto' && request.method === 'POST') {
+      const actor = await requireActor(env, request);
+      if (actor instanceof Response) return actor;
+      return autoParentAccounts(request, env, actor);
+    }
+    const resetMatch = url.pathname.match(/^\/api\/access-users\/([^/]+)\/reset-password$/);
+    if (resetMatch && request.method === 'POST') {
+      const actor = await requireActor(env, request);
+      if (actor instanceof Response) return actor;
+      return resetAccessPassword(env, actor, decodeURIComponent(resetMatch[1]));
+    }
     const accessStatusMatch = url.pathname.match(/^\/api\/access-users\/([^/]+)\/status$/);
     if (accessStatusMatch && request.method === 'PATCH') {
       const actor = await requireActor(env, request);

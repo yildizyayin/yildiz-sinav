@@ -1,6 +1,8 @@
 import { useEffect, useState } from 'react';
 import { LifeBuoy } from 'lucide-react';
 import { api } from '../api';
+import { useAuth } from '../auth';
+import { SupportCenter } from '../components/SupportCenter';
 
 /**
  * Nibiru kazanım döngüsü, staff side: students the loop handed to a teacher. Only the class's subject and guidance
@@ -16,6 +18,8 @@ const title = (v: string) => String(v || '').toLocaleLowerCase('tr-TR').replace(
 const date = (v: string | null) => v ? new Date(v.replace(' ', 'T') + (v.includes('Z') ? '' : 'Z')).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }) : '';
 
 export function OutcomeSupportQueue() {
+  const { user } = useAuth();
+  const manager = user?.role === 'INSTITUTION_MANAGER';
   const [status, setStatus] = useState<'TEACHER_REVIEW' | 'CLOSED'>('TEACHER_REVIEW');
   const [rows, setRows] = useState<any[] | null>(null);
   const [error, setError] = useState('');
@@ -31,6 +35,7 @@ export function OutcomeSupportQueue() {
     catch (e: any) { setError(e.message); } finally { setBusy(false); }
   };
   return <>
+    {manager && <SupportCenter />}
     <div className="page-head"><div><span className="eyebrow">Nibiru kazanım döngüsü</span><h1>Kazanım desteği bekleyen öğrenciler</h1>
       <p>Video, mini test ve mini oyundan sonra hâlâ zorlanan ya da ölçülecek sorusu olmayan öğrenciler. Yalnız size atanmış sınıf ve dersler.</p></div></div>
     <div className="segmented" role="tablist" aria-label="Liste" style={{ display: 'flex', gap: 8, marginBottom: 12 }}>
@@ -45,6 +50,7 @@ export function OutcomeSupportQueue() {
           <small className="muted">{status === 'CLOSED' ? `Kapatıldı: ${date(r.closed_at)}` : `Bildirim: ${date(r.notified_at || r.created_at)}`}</small>
         </div>
         <span>{r.subject_name} · {r.outcome_code ? `${r.outcome_code} ` : ''}{r.outcome_title}</span>
+        {r.lesson && <span><span className={`badge ${r.lesson === 'MISSED' ? 'warn' : ''}`} style={{ display: 'inline-block', padding: '2px 10px', borderRadius: 999, fontSize: 12, fontWeight: 700, background: r.lesson === 'MISSED' ? '#fdf1d8' : '#e7eef9', color: r.lesson === 'MISSED' ? '#8a5a00' : '#1f4e99' }}>{r.lesson === 'MISSED' ? `Dersi kaçırdı${r.lesson_date ? ` (${new Date(`${r.lesson_date}T12:00:00`).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' })})` : ''}` : 'Derste vardı, zorlandı'}</span></span>}
         <small className="muted">{REASONS[r.teacher_reason] || 'Öğretmen desteği gerekiyor'}
           {r.mini_total ? ` · Mini test ${r.mini_correct}/${r.mini_total}` : ''}{r.game_total ? ` · Mini oyun ${r.game_correct}/${r.game_total}` : ''}</small>
         {status === 'TEACHER_REVIEW' && (open === r.id ? <div style={{ display: 'grid', gap: 8, maxWidth: 520 }}>

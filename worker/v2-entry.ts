@@ -53,7 +53,14 @@ async function institutionDashboard(env:Env,user:AuthUser,url:URL):Promise<Respo
     studentsWithoutAccount:Number(withoutAccount?.c||0),studentsWithoutNumber:Number(withoutNumber?.c||0),
     classesWithoutTeacher:teacherless.map((c:any)=>({id:c.id,name:c.name})),
   };
-  return json({ok:true,institution,cards:[
+  // Owner (30 Nov 2026): "Sınıf haritası" — every active class with what the home screen colours it by.
+  const missingIds=new Set(attendanceMissing.map((c:any)=>c.id)),teacherlessIds=new Set(teacherless.map((c:any)=>c.id));
+  const classRows=await all<any>(env.DB.prepare(`SELECT c.id,c.name,c.grade_level,c.section,(SELECT count(*) FROM student_enrollments e JOIN student_entities st ON st.id=e.student_id AND st.status='ACTIVE' WHERE e.class_id=c.id AND e.status='ACTIVE') student_count,
+      (SELECT u.display_name FROM teacher_assignments ta JOIN users u ON u.id=ta.user_id WHERE ta.class_id=c.id AND ta.active=1 ORDER BY ta.id LIMIT 1) teacher_name
+      ${activeClass} ORDER BY c.grade_level,c.section LIMIT 200`).bind(institutionId)).catch(()=>[] as any[]);
+  const classMap=classRows.map((c:any)=>({id:c.id,name:c.name,gradeLevel:Number(c.grade_level)||null,section:c.section||null,studentCount:Number(c.student_count||0),teacherName:c.teacher_name||null,
+    attendanceMissing:missingIds.has(c.id),teacherMissing:teacherlessIds.has(c.id)}));
+  return json({ok:true,institution,classMap,cards:[
     {label:'Aktif Öğrenci',value:activeStudents?.c??0},
     {label:'Aktif Sınıf',value:classes?.c??0},
     {label:'Aktif Sınav',value:activeExams?.c??0},
@@ -298,6 +305,9 @@ export default {async fetch(request:Request,env:Env):Promise<Response>{
     const auth=await requireUser(env,request);if(auth instanceof Response)return auth;
     if(url.pathname==='/api/optical-prepare'&&request.method==='GET')return opticalPrepareV2(env,auth,url);
     if(url.pathname==='/api/v2/institution-dashboard'&&request.method==='GET')return institutionDashboard(env,auth,url);
+    if(url.pathname.startsWith('/api/v2/cards/')&&request.method==='GET'){const {handlePeekCards}=await import('./lib/peek-cards');const r=await handlePeekCards(env,auth,url);if(r)return r;}
+    if(url.pathname==='/api/v2/reports/school'&&request.method==='GET'){const {handleSchoolReport}=await import('./lib/school-report');return handleSchoolReport(env,auth,url);}
+    if(url.pathname.startsWith('/api/v2/support/')){const {handleSupport}=await import('./lib/support-groups');const r=await handleSupport(request,env,auth,url);if(r)return r;}
     if(url.pathname==='/api/v2/bulk/options'&&request.method==='GET')return bulkOptions(env,auth,url);
     if(url.pathname==='/api/v2/bulk/recovery-preview'&&request.method==='POST')return bulkRecoveryPreview(request,env,auth);
     if(url.pathname==='/api/v2/bulk/execute'&&request.method==='POST')return bulkExecute(request,env,auth);

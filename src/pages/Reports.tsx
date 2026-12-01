@@ -25,7 +25,9 @@ const reportViews: Record<string,{title:string;description:string;focus:string}>
  SUPER_ADMIN:{title:'Öğrenci karne yönetimi',description:'Yetkili kurum ve öğrenciyi seçerek öğrenme kanıtlarını inceleyin.',focus:'Rapor kaynaklarını ve kapsam bilgisini birlikte kontrol edin.'},
 };
 
-export function Reports(){
+/** studentOnly (owner, 30 Nov 2026): the manager's 'Öğrenci' tab shows only the student card; the institution
+ *  reports live on the 'Kurum' tab of ReportsHub. */
+export function Reports({studentOnly=false}:{studentOnly?:boolean}={}){
  const {user}=useAuth();
  const [searchParams,setSearchParams]=useSearchParams();
  const [institutions,setInstitutions]=useState<any[]>([]);
@@ -146,9 +148,9 @@ export function Reports(){
     <div className="approved-report-auxiliary"><FrozenPracticeReport key={scopeKey} studentId={studentId} exams={report.availableExams||[]} selectedExamIds={selectedExams}/></div>
     <div className="approved-report-auxiliary"><FrozenFoyGameReport key={`${scopeKey}-foy-game`} studentId={studentId} exams={report.availableExams||[]} selectedExamIds={selectedExams}/></div>
    </>}
-    <div className="approved-report-auxiliary">{user&&['SUPER_ADMIN','INSTITUTION_MANAGER','STUDENT','PARENT'].includes(user.role)&&<RubricArchiveDirectory key={listScope} institutionId={canChooseInstitution?institutionId:(user.institution_id||'')} userId={user.id} superAdmin={user.role==='SUPER_ADMIN'}/>}</div>
+    <div className="approved-report-auxiliary">{user&&!studentOnly&&['SUPER_ADMIN','INSTITUTION_MANAGER','STUDENT','PARENT'].includes(user.role)&&<RubricArchiveDirectory key={listScope} institutionId={canChooseInstitution?institutionId:(user.institution_id||'')} userId={user.id} superAdmin={user.role==='SUPER_ADMIN'}/>}</div>
     <div className="approved-report-auxiliary">{user?.role==='GUIDANCE_TEACHER'&&<GuidanceFrozenReport key={listScope} institutionId={user.institution_id||''}/>}</div>
-    <div className="approved-report-auxiliary">{['SUPER_ADMIN','INSTITUTION_MANAGER'].includes(user?.role||'')&&<InstitutionFrozenReport key={listScope} institutionId={canChooseInstitution?institutionId:(user?.institution_id||'')}/>}</div>
+    <div className="approved-report-auxiliary">{!studentOnly&&['SUPER_ADMIN','INSTITUTION_MANAGER'].includes(user?.role||'')&&<InstitutionFrozenReport key={listScope} institutionId={canChooseInstitution?institutionId:(user?.institution_id||'')}/>}</div>
    </div>
    </div>
  </div>;

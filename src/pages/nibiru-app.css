@@ -118,3 +118,12 @@
 .nbx-pref input{appearance:none;flex:0 0 46px;width:46px;height:28px;border-radius:99px;background:#cbd5e1;position:relative;cursor:pointer;transition:background .2s}
 .nbx-pref input::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:transform .2s}
 .nbx-pref input:checked{background:#1d4ed8}.nbx-pref input:checked::after{transform:translateX(18px)}
+
+/* sohbet silme (30 Nov 2026) */
+.nbx-del{display:grid;place-items:center;width:28px;height:28px;border:0;border-radius:8px;background:transparent;color:inherit;opacity:.4;cursor:pointer}
+.nbx-del:hover,.nbx-del:focus-visible{opacity:.85}
+.nbx-msg.me .nbx-del{width:22px;height:22px;display:inline-grid;vertical-align:middle;margin-right:2px}
+.nbx-del-ask{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600}
+.nbx-del-ask button{border:0;border-radius:8px;padding:4px 10px;font:inherit;cursor:pointer;background:var(--nb-soft,#eef2f4);color:inherit}
+.nbx-del-ask button.yes{background:#b42318;color:#fff}
+.nbx-del-ask.wide{display:flex;flex-wrap:wrap;padding:10px 12px;line-height:1.4}

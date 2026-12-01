@@ -35,9 +35,13 @@ self.addEventListener('fetch',event=>{
 });
 // Nibiru bildirimleri (owner, 24 Nov 2026): the push carries no data; the phone shows a fixed, name-free line and
 // opening it goes straight to the conversation.
+// Duyuru bildirimi (owner, 30 Nov 2026): the phone asks for the newest unread announcement and shows the school's name
+// and its title; with none (or offline) the Nibiru line stays.
+const pushNote=()=>fetch('/api/notifications/push-preview',{credentials:'include',cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>d&&d.notification).catch(()=>null);
 self.addEventListener('push',event=>{
  event.waitUntil(Promise.all([
-  self.registration.showNotification('Nibiru',{body:'Yeni bir mesajınız var.',icon:'/nibiru-icon-192.png',badge:'/nibiru-icon-192.png',tag:'nibiru',renotify:true,data:{url:'/nibiru'}}),
+  pushNote().then(n=>n?self.registration.showNotification(n.title,{body:n.body,icon:'/nibiru-icon-192.png',badge:'/nibiru-icon-192.png',tag:'duyuru-'+n.id,data:{url:n.url}})
+   :self.registration.showNotification('Nibiru',{body:'Yeni bir mesajınız var.',icon:'/nibiru-icon-192.png',badge:'/nibiru-icon-192.png',tag:'nibiru',renotify:true,data:{url:'/nibiru'}})),
   (self.navigator&&self.navigator.setAppBadge?self.navigator.setAppBadge().catch(()=>{}):Promise.resolve())
  ]));
 });

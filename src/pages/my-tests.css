@@ -71,3 +71,10 @@
 .mt-reuse strong{display:block;margin-bottom:6px;font-size:14px}
 .mt-title{color:inherit!important;text-decoration:none}.mt-title:hover{text-decoration:underline}
 .mt-results{align-self:flex-start;margin-top:4px;font-weight:700;color:var(--blue)!important;text-decoration:none;min-height:32px;display:inline-flex;align-items:center}
+.mt-teachers{background:#fff;border:1px solid #e6e8ec;border-radius:16px;padding:16px 18px;margin:0 0 16px}
+.mt-teachers h2{margin:0 0 10px;font-size:17px}
+.mt-teachers-scroll{overflow-x:auto}
+.mt-teachers table{width:100%;border-collapse:collapse;font-size:14px;min-width:560px}
+.mt-teachers th{text-align:left;font-size:12px;color:#5d6675;font-weight:700;padding:8px 10px;border-bottom:1px solid #eef0f3}
+.mt-teachers td{padding:10px;border-bottom:1px solid #eef0f3}
+.mt-teacher-link{border:0;background:none;padding:0;font:inherit;font-weight:700;color:var(--primary,#0e5e6f);cursor:pointer;text-align:left;min-height:32px}

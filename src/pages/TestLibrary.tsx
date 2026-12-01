@@ -75,6 +75,7 @@ export function TestLibrary() {
       </div>
     </header>
     <div role="tablist" aria-label="Durum" className="mt-tabs">{TABS.map(([k, l]) => <button key={k} type="button" role="tab" aria-selected={tab === k} className={tab === k ? 'on' : ''} onClick={() => setTab(k)}>{l} <span>{tests ? scoped.filter((t) => inTab(t, k)).length : '…'}</span></button>)}</div>
+    {manager && !teacher && tests && <TeacherWork tests={tests} quick={quick} onPick={setTeacher} />}
     {error && <div className="alert error" role="alert">{error}</div>}
     {notice && <div className="alert success" role="status">{notice}</div>}
     {!tests && !error && <p className="mt-empty">Testler yükleniyor…</p>}
@@ -135,4 +136,28 @@ export function TestLibrary() {
     {preview && <StudioPreview document={preview} onClose={() => setPreview(null)} onChanged={() => void load()} />}
     {scan && <StudioOpticalScan document={scan} onClose={() => setScan(null)} />}
   </div>;
+}
+
+/**
+ * Öğretmenlerin atadıkları (owner, 30 Nov 2026: "ekstra sınav atayan öğretmenlerin hangi sınavlarını atadığını
+ * görebilmeli"): per teacher, what they gave students — homework (with completion), online exams, printed tests and
+ * quick tests. A row opens that teacher's tests. No ranking between teachers.
+ */
+export function TeacherWork({ tests, quick, onPick }: { tests: Test[]; quick: any[]; onPick: (id: string) => void }) {
+  const rows = new Map<string, { name: string; homework: number; done: number; total: number; online: number; printed: number; quick: number }>();
+  const row = (t?: { id: string; name: string }) => { if (!t) return null; if (!rows.has(t.id)) rows.set(t.id, { name: t.name, homework: 0, done: 0, total: 0, online: 0, printed: 0, quick: 0 }); return rows.get(t.id)!; };
+  for (const t of tests) { const r = row(t.teacher); if (!r) continue; if (t.kind === 'HOMEWORK') { r.homework++; r.done += t.homework?.done || 0; r.total += t.homework?.total || 0; } else if (t.kind === 'ONLINE') r.online++; else if (t.kind === 'PRINTED') r.printed++; }
+  for (const q of quick) { const r = row(q.teacher); if (r) r.quick++; }
+  const list = [...rows.entries()].filter(([, r]) => r.homework + r.online + r.printed + r.quick > 0).sort((a, b) => a[1].name.localeCompare(b[1].name, 'tr'));
+  if (!list.length) return null;
+  return <section className="mt-teachers" aria-labelledby="mt-teachers-h">
+    <h2 id="mt-teachers-h">Öğretmenlerin öğrencilere verdikleri</h2>
+    <div className="mt-teachers-scroll"><table>
+      <thead><tr><th>Öğretmen</th><th>Ödev</th><th>Tamamlanan</th><th>Online sınav</th><th>Yazdırılan</th><th>Hızlı test</th></tr></thead>
+      <tbody>{list.map(([id, r]) => <tr key={id}>
+        <td><button type="button" className="mt-teacher-link" onClick={() => onPick(id)}>{r.name}</button></td>
+        <td>{r.homework}</td><td>{r.total ? `${r.done} / ${r.total}` : '—'}</td><td>{r.online}</td><td>{r.printed}</td><td>{r.quick}</td>
+      </tr>)}</tbody>
+    </table></div>
+  </section>;
 }

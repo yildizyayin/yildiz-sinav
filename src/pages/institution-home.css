@@ -1,0 +1,55 @@
+/* Kurum paneli "Bugün" (owner, 30 Nov 2026): calmer and more polished than the student panel; one clear action per card. */
+.inst-home{--inst-accent:var(--primary,#0e5e6f);--inst-ink:#1b2230;--inst-muted:#5d6675;--inst-line:#e6e8ec;display:flex;flex-direction:column;gap:22px;color:var(--inst-ink)}
+.inst-home-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px}
+.inst-home-head h1{margin:4px 0 2px;font-size:30px;font-weight:700;letter-spacing:-.4px}
+.inst-home-head p{margin:0;color:var(--inst-muted);font-size:14px}
+.inst-home-date{font-size:13px;color:var(--inst-muted);font-weight:500}
+.inst-home-actions{display:flex;flex-wrap:wrap;gap:10px}
+.inst-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:12px;border:1px solid var(--inst-line);background:#fff;color:var(--inst-ink);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
+.inst-btn.primary{background:var(--inst-accent);border-color:var(--inst-accent);color:#fff}
+.inst-btn.outline{border-color:var(--inst-accent);color:var(--inst-accent);min-height:40px;padding:0 16px;border-radius:10px}
+.inst-btn:hover{filter:brightness(.96)}
+.inst-logo-cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-radius:16px;border:1px dashed #c6d3d8;background:#f5f9fa}
+.inst-logo-cta strong{display:block;font-size:15px}.inst-logo-cta span{font-size:13px;color:var(--inst-muted)}
+.inst-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px}
+.inst-stat{background:#fff;border:1px solid var(--inst-line);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:6px}
+.inst-stat span{font-size:13px;color:var(--inst-muted);font-weight:500}
+.inst-stat strong{font-size:26px;font-weight:700;letter-spacing:-.5px}
+.inst-stat small{font-size:12px;font-weight:600;color:var(--inst-muted)}.inst-stat small.warn{color:#b4561c}.inst-stat small.ok{color:#2e7a4f}
+.inst-row{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start}
+.inst-card{background:#fff;border:1px solid var(--inst-line);border-radius:20px;padding:22px 24px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.inst-tasks{flex:3 1 520px}.inst-exams{flex:2 1 300px}
+.inst-card-head{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:10px}
+.inst-card-head h2{margin:0;font-size:19px;font-weight:700}
+.inst-card-head>span,.inst-card-head div>span{font-size:13px;color:var(--inst-muted)}
+.inst-card-head a{font-size:14px;font-weight:600;color:var(--inst-accent)}
+.inst-task{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:#f8f9fa;border:1px solid #eef0f3}
+.inst-task>div{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+.inst-task strong{font-size:15px;font-weight:600}.inst-task small{font-size:13px;color:var(--inst-muted)}
+.inst-dot{width:10px;height:10px;border-radius:50%;flex:none;background:#2e8b57}.inst-dot.warn{background:#d98a1e}.inst-dot.bad{background:#c2413a}
+.inst-empty{margin:0;font-size:14px;color:var(--inst-muted)}
+.inst-exam{display:flex;gap:14px;align-items:center;padding:10px 0;border-bottom:1px solid #eef0f3;text-decoration:none;color:inherit}
+.inst-exam:last-of-type{border-bottom:0}
+.inst-exam-date{width:52px;flex:none;text-align:center;border-radius:12px;background:#f1f4f6;padding:8px 0;font-size:13px;font-weight:700}
+.inst-exam strong{display:block;font-size:14px;font-weight:600}.inst-exam small{font-size:13px;color:var(--inst-muted)}
+.inst-map-head{align-items:center}
+.inst-seg{display:inline-flex;gap:4px;background:#f1f4f6;border-radius:12px;padding:4px}
+.inst-seg button{min-height:40px;padding:0 16px;border:0;border-radius:9px;background:transparent;font:inherit;font-size:14px;font-weight:600;color:var(--inst-muted);cursor:pointer}
+.inst-seg button.active{background:#fff;color:var(--inst-ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
+.inst-map{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.inst-class{display:flex;flex-direction:column;gap:6px;min-height:100px;padding:14px;border-radius:14px;border:1px solid #d3e7da;background:#f2f8f4;text-decoration:none;color:#1f5e3a}
+.inst-class.warn{border-color:#f0ddbd;background:#fcf6ec;color:#7a4a0e}
+.inst-class-top{display:flex;justify-content:space-between;align-items:center}
+.inst-class strong{font-size:18px;font-weight:700}.inst-class small{font-size:12px;color:#3b4453}.inst-class em{font-style:normal;font-size:12px;font-weight:600}
+.inst-class:hover{filter:brightness(.98)}
+@media(max-width:640px){.inst-home-head h1{font-size:24px}.inst-task{flex-wrap:wrap}.inst-task .inst-btn{width:100%}}
+.inst-brand{display:flex;align-items:center;gap:12px;min-width:0}
+.inst-brand-logo{width:44px;height:44px;border-radius:12px;flex:none;object-fit:contain;background:#fff;padding:4px;box-sizing:border-box}
+.inst-brand-initials{display:inline-flex;align-items:center;justify-content:center;background:var(--primary,#0e5e6f);color:#fff;font-weight:800;font-size:16px;padding:0}
+.inst-brand-text{display:flex;flex-direction:column;gap:2px;min-width:0}
+.inst-brand-text strong{font-size:15px;font-weight:700;line-height:1.2;overflow:hidden;text-overflow:ellipsis}
+.inst-brand-text small{font-size:12px;opacity:.75}
+.inst-brand-initials{text-transform:none!important;letter-spacing:.5px!important;font-size:16px!important;color:#fff!important;font-weight:800!important;font-feature-settings:normal!important;font-variant-caps:normal!important;font-family:Inter,system-ui,sans-serif!important}
+.inst-brand-text strong{color:#1b2230;opacity:1;text-transform:none;letter-spacing:0;font-size:15px}
+.inst-brand-text small{text-transform:none;letter-spacing:0}
+.role-institution_manager .grouped-sidebar-nav .nav-item-parent:not(.has-active-child):not(:has(> .nav-item.active)) .nav-subitems{display:none}

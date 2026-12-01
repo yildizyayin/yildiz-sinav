@@ -267,7 +267,25 @@ async function dispatchAnnouncement(env: Env, announcement: any) {
     }
     if(announcement.sms_fallback&&!whatsappSent){const id=uuid('andel');await env.DB.prepare(`INSERT OR IGNORE INTO announcement_deliveries(id,announcement_id,recipient_user_id,channel,status,failure_code,attempted_at) VALUES(?,?,?,'SMS','PENDING','SMS_PROVIDER_NOT_CONFIGURED',CURRENT_TIMESTAMP)`).bind(id,announcement.id,recipient.id).run();}
   }
-  await env.DB.prepare(`UPDATE announcements SET status='SENT',sent_at=CURRENT_TIMESTAMP,updated_at=CURRENT_TIMESTAMP WHERE id=?`).bind(announcement.id).run();return {sent,failed,recipients:recipients.length};
+  // Toplu mesajda bildirim (owner, 30 Nov 2026: "öncelik bildirim gönderme"): every recipient who turned on phone
+  // notifications gets one. At night (22–08) it waits for the morning unless the announcement is "Acil". At most
+  // PUSH_NOW phones are woken during the request; the rest wait in the Nibiru push queue, which the scheduler empties.
+  const phones=await announcementPhones(env,recipients.map((r:any)=>r.id),announcement.announcement_type==='URGENT').catch(()=>({phones:0,pushed:0,queued:0}));
+  await env.DB.prepare(`UPDATE announcements SET status='SENT',sent_at=CURRENT_TIMESTAMP,updated_at=CURRENT_TIMESTAMP WHERE id=?`).bind(announcement.id).run();return {sent,failed,recipients:recipients.length,...phones};
+}
+
+export const PUSH_NOW=150;
+async function announcementPhones(env: Env, ids: string[], urgent: boolean){
+  const reach:string[]=[];
+  for(let i=0;i<ids.length;i+=90){const part=ids.slice(i,i+90);if(!part.length)break;
+    const rows=await all<any>(env.DB.prepare(`SELECT DISTINCT user_id FROM nibiru_push_subscriptions WHERE user_id IN (${part.map(()=>'?').join(',')})`).bind(...part));reach.push(...rows.map(r=>r.user_id));}
+  if(!reach.length)return {phones:0,pushed:0,queued:0};
+  const {notifyPhones,quietNow}=await import('./nibiru-companion');
+  const later=quietNow()&&!urgent?reach:reach.slice(PUSH_NOW);
+  for(const uid of later)await env.DB.prepare(`INSERT OR IGNORE INTO nibiru_push_queue(user_id) VALUES(?)`).bind(uid).run();
+  const now=later===reach?[]:reach.slice(0,PUSH_NOW);
+  const pushed=now.length?await notifyPhones(env,new Set(now),new Set(urgent?now:[])):0;
+  return {phones:reach.length,pushed,queued:later.length};
 }
 
 async function announcementForManager(env:Env,user:AuthUser,id:string){

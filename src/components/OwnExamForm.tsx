@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { api, ApiError } from '../api';
+import { useAuth } from '../auth';
 import { EXAM_TEMPLATES } from '../lib/guidedDefinitions';
 
 /**
@@ -110,6 +111,9 @@ export function OwnExamForm({ mode, onCreated, onCancel }: { mode: 'INSTITUTION'
  */
 export function OwnExamPublishBar({ examId, refreshKey = 0, onRemoved, onChanged }: { examId: string; refreshKey?: number; onRemoved?: () => void; onChanged?: () => void }) {
   const [state, setState] = useState<any>(null);
+  const { user } = useAuth();
+  // owner (30 Nov 2026): a school deletes only its own exam that has no results yet
+  const deleteLocked = user?.role === 'INSTITUTION_MANAGER' && Number(state?.participants || 0) > 0;
   const [busy, setBusy] = useState(false); const [error, setError] = useState(''); const [problems, setProblems] = useState<string[]>([]); const [notice, setNotice] = useState('');
   const [panel, setPanel] = useState<'' | 'OPEN' | 'FIX' | 'REMOVE'>('');
   const [keys, setKeys] = useState<Keys>({}); const [reason, setReason] = useState(''); const [confirmTitle, setConfirmTitle] = useState(''); const [progress, setProgress] = useState('');
@@ -147,7 +151,7 @@ export function OwnExamPublishBar({ examId, refreshKey = 0, onRemoved, onChanged
       {!panel && <div className="own-exam-publish-actions">
         {!published && <button type="button" className="primary" disabled={!state.participants} onClick={() => setPanel('OPEN')}>Sonuçları öğrencilere aç</button>}
         <button type="button" className="secondary" onClick={startFix}>Cevap anahtarını düzelt</button>
-        <button type="button" className="ghost" onClick={() => { setReason(''); setConfirmTitle(''); setPanel('REMOVE'); }}>Sınavı sil</button>
+        {deleteLocked ? <span className="muted own-exam-delete-note">Sonucu olan sınav silinmez.</span> : <button type="button" className="ghost" onClick={() => { setReason(''); setConfirmTitle(''); setPanel('REMOVE'); }}>Sınavı sil</button>}
       </div>}
     </div>
     {notice && <div className="alert success" role="status">{notice}</div>}
