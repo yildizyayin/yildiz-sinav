@@ -36,7 +36,8 @@ for (const job of jobs) {
   const file = join(outDir, `${job.id}.wav`);
   if (existsSync(file)) { skipped++; continue; }
   const [who, override] = job.who.split(':'); const v = spec.voices[who];
-  const body = { contents: [{ parts: [{ text: `${v.style}:\n${job.text}` }] }],
+  // only the line itself: an instruction in front of it was sometimes read aloud (1 Dec 2026), the voice gives the character
+  const body = { contents: [{ parts: [{ text: job.text }] }],
     generationConfig: { responseModalities: ['AUDIO'], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: override || v.voice } } } } };
   for (let attempt = 1; ; attempt++) {
     const res = await fetch(`${API}/models/${model}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify(body) });
@@ -44,7 +45,10 @@ for (const job of jobs) {
     const audio = data?.candidates?.[0]?.content?.parts?.find((p) => p.inlineData)?.inlineData;
     if (res.ok && audio?.data) {
       const rate = Number((audio.mimeType || '').match(/rate=(\d+)/)?.[1] || 24000);
-      writeFileSync(file, wav(Buffer.from(audio.data, 'base64'), rate)); made++; console.log('✓', job.id, model); await sleep(1500); break;
+      const pcm = Buffer.from(audio.data, 'base64'), secs = pcm.length / (rate * 2), cps = job.text.length / secs;
+      // a line read at a natural pace is 8–20 characters a second; far slower means something else was read too
+      if ((cps < 7.5 || secs > job.text.length / 7.5 + 2) && attempt < 3) { console.log(`↻ ${job.id}: ${secs.toFixed(1)} sn, ${cps.toFixed(1)} karakter/sn — yeniden`); await sleep(2000); continue; }
+      writeFileSync(file, wav(pcm, rate)); made++; console.log('✓', job.id, model, `${secs.toFixed(1)} sn`, `${cps.toFixed(1)} k/sn`); await sleep(1500); break;
     }
     const msg = data?.error?.message || res.statusText;
     if (res.status === 429) {
