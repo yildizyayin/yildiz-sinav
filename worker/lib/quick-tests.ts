@@ -326,8 +326,11 @@ export async function quickPrintCheck(env: Env, t: any) {
   // next to the cropped ones, and each pool question must still be approved and cleared for print.
   if (t.source_kind !== 'CROP' || questions.some((q) => q.question_bank_id)) {
     const bank = questions.filter((q) => q.question_bank_id).map((q) => q.question_bank_id);
-    const rows = bank.length ? await all<any>(env.DB.prepare(`SELECT id,review_status,copyright_status FROM question_bank WHERE id IN (${bank.map(() => '?').join(',')})`).bind(...bank)) : [];
-    questions.forEach((q, i) => { if (t.source_kind === 'CROP' && !q.question_bank_id) return; const r = rows.find((x) => x.id === q.question_bank_id); if (!r) blockers.push({ code: 'QUESTION_MISSING', message: `${i + 1}. soru artık havuzda yok.`, questionId: q.id, target: 'CONTENT' }); else { if (r.review_status !== 'APPROVED') blockers.push({ code: 'NOT_APPROVED', message: `${i + 1}. soru onaylı değil.`, questionId: q.id, target: 'APPROVAL' }); if (!RIGHTS_OK.includes(String(r.copyright_status))) blockers.push({ code: 'RIGHTS_NOT_CLEARED', message: `${i + 1}. sorunun kullanım hakkı baskıya uygun değil.`, questionId: q.id, target: 'RIGHTS' }); } });
+    const rows = bank.length ? await all<any>(env.DB.prepare(`SELECT id,review_status,copyright_status,owner_type,owner_id FROM question_bank WHERE id IN (${bank.map(() => '?').join(',')})`).bind(...bank)) : [];
+    // karma sınav 2 (1 Dec 2026): the creator's own written questions stand like cropped ones — declared, not reviewed
+    const own = (r: any) => r?.owner_type === 'USER' && r?.owner_id === t.created_by;
+    if (rows.some(own)) { if (!t.rights_declared_by) blockers.push({ code: 'RIGHTS_NOT_DECLARED', message: 'Yazdığınız soruları kullanma hakkınız olduğunu beyan edin.', questionId: null, target: 'RIGHTS' }); if (t.source_kind !== 'CROP') warnings.push({ code: 'NOT_EDITORIALLY_REVIEWED', message: 'Öğretmenin yazdığı sorular kuruma özeldir ve editoryal onaydan geçmemiştir.', questionId: null, target: 'APPROVAL' }); }
+    questions.forEach((q, i) => { if (t.source_kind === 'CROP' && !q.question_bank_id) return; const r = rows.find((x) => x.id === q.question_bank_id); if (!r) blockers.push({ code: 'QUESTION_MISSING', message: `${i + 1}. soru artık havuzda yok.`, questionId: q.id, target: 'CONTENT' }); else if (own(r)) { /* checked above */ } else { if (r.review_status !== 'APPROVED') blockers.push({ code: 'NOT_APPROVED', message: `${i + 1}. soru onaylı değil.`, questionId: q.id, target: 'APPROVAL' }); if (!RIGHTS_OK.includes(String(r.copyright_status))) blockers.push({ code: 'RIGHTS_NOT_CLEARED', message: `${i + 1}. sorunun kullanım hakkı baskıya uygun değil.`, questionId: q.id, target: 'RIGHTS' }); } });
   }
   for (const [i, q] of questions.entries()) if (q.kind === 'IMAGE') {
     const obj = await env.FILES.get(q.image_key);
@@ -494,6 +497,7 @@ export async function handleQuickTests(request: Request, env: Env): Promise<Resp
   if (!rest && m === 'PATCH') return updateTest(request, env, user, t);
   if (!rest && m === 'DELETE') { await env.DB.batch([env.DB.prepare(`UPDATE quick_tests SET status='ARCHIVED',updated_at=CURRENT_TIMESTAMP WHERE id=?`).bind(t.id), env.DB.prepare(`UPDATE quick_test_sessions SET status='CLOSED' WHERE test_id=?`).bind(t.id)]); return json({ ok: true }); }
   if (rest === 'questions' && m === 'POST') return addImageQuestion(request, env, user, t);
+  if (rest === 'own-questions' && m === 'POST') { const locked = await editLock(env, t); if (locked) return locked; const count = Number((await one<any>(env.DB.prepare('SELECT count(*) c FROM quick_test_questions WHERE test_id=?').bind(t.id)))?.c || 0); const { addOwnQuestion } = await import('./quick-test-pool'); return addOwnQuestion(request, env, user, t, MAX_QUESTIONS - count); }
   if (rest === 'bank-questions' && m === 'POST') { const locked = await editLock(env, t); if (locked) return locked; const count = Number((await one<any>(env.DB.prepare('SELECT count(*) c FROM quick_test_questions WHERE test_id=?').bind(t.id)))?.c || 0); const { addBankQuestions } = await import('./quick-test-pool'); return addBankQuestions(request, env, user, t, MAX_QUESTIONS - count); }
   if (rest === 'order' && m === 'PUT') return reorder(request, env, t);
   if (rest === 'copy' && m === 'POST') return copyTest(env, user, t);

@@ -12,3 +12,14 @@
 .pp-list small{color:var(--muted,#5d6675);font-size:12px}
 .pp-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px}
 @media (max-width:700px){.pp-filters{grid-template-columns:1fr}}
+/* Kendim yazayım + Benim sorularım (1 Dec 2026) */
+.own-q label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600}.own-q textarea{width:100%;font:inherit}
+.own-type,.pp-tabs{display:inline-flex;gap:4px;padding:4px;border-radius:12px;background:var(--o-surface2,#f1f3f6);align-self:flex-start}
+.own-type button,.pp-tabs button{border:0;background:transparent;border-radius:9px;padding:7px 12px;font:inherit;font-weight:700;font-size:13px;cursor:pointer;color:inherit}
+.own-type button.on,.pp-tabs button.on{background:var(--o-surface,#fff);box-shadow:0 1px 3px rgba(16,24,40,.12)}
+.own-opts{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}.own-opts legend{font-size:13px;font-weight:600;margin-bottom:4px}
+.own-opts>div{display:flex;gap:8px;align-items:center}.own-opts>div input{flex:1}
+.own-opts>div button{width:34px;height:34px;flex:0 0 34px;border-radius:50%;border:1px solid var(--line,#d9dee8);background:transparent;font-weight:800;cursor:pointer}
+.own-opts>div.on button{background:var(--o-good,#1f9d6b);border-color:transparent;color:#fff}
+.own-q .own-rights{flex-direction:row!important;align-items:center;gap:8px;font-weight:400}.own-q .own-rights input{width:18px!important;height:18px!important}
+.qt-own-row{display:flex;flex-wrap:wrap;gap:8px}
