@@ -24,3 +24,7 @@
 .sup-students legend{font-size:13px;font-weight:700;color:#5d6675;padding:0 4px}.sup-students small{color:#5d6675}
 .sup-actions{display:flex;gap:10px;flex-wrap:wrap}
 .sup-empty{display:flex;gap:8px;align-items:center;color:#5d6675;margin:0}
+/* Etüt takvimi (1 Dec 2026) */
+.sup-report{display:block;margin-top:2px;color:var(--o-accent,var(--primary,#3346d3))!important;font-weight:600}
+.sup-plan{margin-top:8px;display:flex;flex-direction:column;gap:8px}
+.sup-plan-fields{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
