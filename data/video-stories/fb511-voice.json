@@ -1,0 +1,85 @@
+{
+  "story": "fb511",
+  "voices": {
+    "N": { "name": "Nibiru", "voice": "Charon", "style": "Read aloud in Turkish as Nibiru, a warm, friendly and very clear teacher-narrator talking to 10-year-old children. Perfect Turkish diction, natural pace, smiling voice" },
+    "E": { "name": "Ela", "voice": "Leda", "style": "Read aloud in Turkish as Ela, an excited and curious 10-year-old girl, bright and youthful" },
+    "K": { "name": "Kaan", "voice": "Puck", "style": "Read aloud in Turkish as Kaan, a lively and curious 10-year-old boy, energetic and youthful" }
+  },
+  "scenes": {
+    "s1": [
+      { "at": [0, 4.5], "lines": [["N", "Merhaba! Ben Nibiru. Bugün gözlem kulübünde Ela ve Kaan’la birlikte Güneş’i inceleyeceğiz."]] },
+      { "at": [4.5, 9], "lines": [["E", "Çok heyecanlıyım! Hemen teleskopla Güneş’e bakalım mı?"]] },
+      { "at": [9, 15], "lines": [["N", "Dur Ela! Çok önemli bir kural var: Güneş’e asla çıplak gözle, dürbünle ya da teleskopla doğrudan bakılmaz. Gözlerimize kalıcı zarar verebilir."]] },
+      { "at": [15, 21], "lines": [["N", "Bunun yerine, özel filtreli bir teleskopla Güneş’in görüntüsünü beyaz bir kartona düşüreceğiz."]] },
+      { "at": [21, 24], "lines": [["K", "Peki Güneş tam olarak nedir?"]] }
+    ],
+    "s2a": [
+      { "at": [0, 4.5], "lines": [["N", "Doğru tahmin! Güneş bir yıldızdır."]] },
+      { "at": [4.5, 9], "lines": [["N", "Yıldızlar ışığını ve ısısını kendisi üretir."]] },
+      { "at": [9, 14], "lines": [["E", "Yani geceleri gördüğümüz yıldızlar da birer güneş mi?"], ["N", "Evet! Yalnızca bize çok uzaktırlar."]] }
+    ],
+    "s2b": [
+      { "at": [0, 4], "lines": [["K", "Bence Güneş bir gezegen!"], ["N", "Bakalım öyle mi?"]] },
+      { "at": [4, 10], "lines": [["N", "Gezegenler ve Ay kendi ışığını üretmez; Güneş’ten gelen ışığı yansıtır."]] },
+      { "at": [10, 16], "lines": [["N", "Güneş ise ışığı kendisi üretir. Bu yüzden Güneş bir gezegen değil, bir yıldızdır."]] }
+    ],
+    "s2c": [
+      { "at": [0, 5], "lines": [["E", "Bence Güneş kocaman, yanan bir ateş topu!"], ["N", "Bakalım öyle mi?"]] },
+      { "at": [5, 10], "lines": [["N", "Ateşin yanması için havadaki oksijen gerekir. Uzayda yanmayı sürdürecek hava yoktur."]] },
+      { "at": [10, 16], "lines": [["N", "Güneş yanan bir ateş değildir. Işığını ve ısısını kendisi üreten, sıcak gazlardan oluşan bir yıldızdır."]] }
+    ],
+    "s3": [
+      { "at": [0, 6.5], "lines": [["N", "Güneş katı değildir; çok sıcak gazlardan oluşan dev bir küredir."]] },
+      { "at": [7, 14], "lines": [["N", "Güneş’in katmanları vardır. En içteki bölümde ışık ve ısı üretilir."]] },
+      { "at": [14.3, 19], "lines": [["K", "Güneş ne kadar büyük?"], ["N", "Çok büyük!"]] },
+      { "at": [19, 24], "lines": [["N", "Güneş’in çapı, Dünya’nın çapının yaklaşık 109 katıdır.", "Güneş’in çapı, Dünya’nın çapının yaklaşık yüz dokuz katıdır."]] },
+      { "at": [24.3, 30], "lines": [["K", "Aklıma bir soru geldi: Güneş de Dünya gibi kendi etrafında döner mi?"]] }
+    ],
+    "s4b": [
+      { "at": [0, 5], "lines": [["N", "Güneş sabah doğuda, akşam batıda görünür."]] },
+      { "at": [5, 11], "lines": [["N", "Ama bu görünen hareket, Dünya’nın kendi ekseni etrafında dönmesinden kaynaklanır!"]] },
+      { "at": [11, 16], "lines": [["E", "O zaman bu gözlem, Güneş’in dönüp dönmediğini göstermez."], ["N", "Aynen öyle. Başka bir yol deneyelim."]] }
+    ],
+    "s4a": [
+      { "at": [0, 5], "lines": [["N", "Güneş’in yüzeyinde, çevresinden daha soğuk olduğu için koyu görünen bölgeler vardır: Güneş lekeleri."]] },
+      { "at": [5, 11], "lines": [["N", "Ela ile Kaan her gün aynı saatte, filtreli teleskopla lekelerin yerini çizdi."]] },
+      { "at": [11, 18], "lines": [["K", "Lekeler her gün biraz kaymış!"], ["N", "Demek ki Güneş, kendi ekseni etrafında dönüyor!"]] },
+      { "at": [18.3, 26], "lines": [["N", "Bilim insanı Galileo da yaklaşık 400 yıl önce lekeleri izleyerek aynı sonuca vardı.", "Bilim insanı Galileo da yaklaşık dört yüz yıl önce, lekeleri izleyerek aynı sonuca vardı."]] },
+      { "at": [26.3, 30], "lines": [["N", "Güneş’in orta bölgesi bir turunu yaklaşık 25 günde tamamlar.", "Güneş’in orta bölgesi bir turunu yaklaşık yirmi beş günde tamamlar."]] }
+    ],
+    "s5": [
+      { "at": [1, 3.8], "caption": false, "lines": [["N", "Neler öğrendik? Güneş bir yıldızdır; ışığını ve ısısını kendisi üretir."]] },
+      { "at": [3.8, 6.6], "caption": false, "lines": [["N", "Sıcak gazlardan oluşan, katmanlı dev bir küredir."]] },
+      { "at": [6.6, 9.4], "caption": false, "lines": [["N", "Çapı, Dünya’nın çapının yaklaşık yüz dokuz katıdır."]] },
+      { "at": [9.4, 14], "caption": false, "lines": [["N", "Kendi ekseni etrafında döner; bunu Güneş lekelerinden anlarız."]] },
+      { "at": [14, 18], "lines": [["N", "Ve unutma: Güneş’e asla doğrudan bakma! Bir sonraki hikâyede görüşmek üzere."]] }
+    ]
+  },
+  "clips": {
+    "c1": ["N", "Soru zamanı! Güneş’i incelemenin güvenli yolu hangisi?"],
+    "c2": ["N", "Şimdi sıra sende! Boşluğu doldur: Güneş, çok sıcak... hangi hâldeki maddelerden oluşan dev bir küredir?"],
+    "c3": ["N", "Harfleri sırala! Işık ve ısının üretildiği en iç bölümün adını kur."],
+    "c4": ["N", "Hadi hesaplayalım! Güneş’in çapı boyunca yan yana yaklaşık kaç Dünya dizilir? Sonucu yaz."],
+    "c5": ["N", "Cümleyi tamamla! Parçalara doğru sırayla dokun."],
+    "c6": ["N", "İşlem zamanı! Bir leke beş günde, Güneş’in çevresinin yetmiş iki derecelik kısmı kadar ilerledi. Tam bir tur üç yüz altmış derecedir. Bir tur kaç gün sürer?"],
+    "d1": ["N", "Sence Güneş nedir? Bir yıldız mı, bir gezegen mi, yoksa yanan bir ateş topu mu? Seçimini yap!"],
+    "d2": ["N", "Güneş’in kendi ekseni etrafında dönüp dönmediğini nasıl öğrenebiliriz? Sen seç!"],
+    "x-c1": ["N", "Güneş’e çıplak gözle, güneş gözlüğüyle, dürbünle ya da teleskopla doğrudan bakmak gözlere kalıcı zarar verebilir. Güvenli yol, görüntüsünü özel filtreli teleskopla beyaz karta düşürmektir."],
+    "x-c2": ["N", "Doğrusu gaz. Güneş katı ya da sıvı değildir; çok sıcak gazlardan, çoğunlukla hidrojen ve helyumdan oluşur."],
+    "x-c3": ["N", "Doğrusu çekirdek. Güneş’in en iç bölümü çekirdektir; ışık ve ısı burada üretilir."],
+    "x-c4": ["N", "Doğrusu yaklaşık yüz dokuz. Güneş’in çapı, Dünya’nın çapının yaklaşık yüz dokuz katıdır."],
+    "x-c5": ["N", "Doğrusu: Güneş kendi ekseni etrafında döner. Lekelerin her gün aynı yöne kayması bunu gösterir."],
+    "x-c6": ["N", "Üç yüz altmış bölü yetmiş iki, beş eder. Yani yetmiş iki derece, turun beşte biridir. Beşte biri beş gün sürüyorsa, tam tur beş çarpı beş, yirmi beş gün sürer."],
+    "r-right1": ["N", "Harika! Doğru bildin."],
+    "r-right2": ["N", "Süpersin, aynen öyle!"],
+    "r-right3": ["N", "Bravo! Çok iyi düşündün."],
+    "r-second": ["N", "İşte bu! Bu sefer doğru."],
+    "r-wrong": ["N", "Hmm, tam değil. Gel, bu kısmı birlikte bir daha izleyelim."],
+    "r-reveal": ["N", "Önemli değil, doğrusunu birlikte görelim."],
+    "r-end": ["N", "Tebrikler! Hikâyeyi bitirdin. Seçimlerin ve cevapların gezegenine işlendi."],
+    "try-Charon": ["N", "Merhaba! Ben Nibiru. Bugün gözlem kulübünde Ela ve Kaan’la birlikte Güneş’i inceleyeceğiz."],
+    "try-Iapetus": ["N:Iapetus", "Merhaba! Ben Nibiru. Bugün gözlem kulübünde Ela ve Kaan’la birlikte Güneş’i inceleyeceğiz."],
+    "try-Sadaltager": ["N:Sadaltager", "Merhaba! Ben Nibiru. Bugün gözlem kulübünde Ela ve Kaan’la birlikte Güneş’i inceleyeceğiz."],
+    "try-Algieba": ["N:Algieba", "Merhaba! Ben Nibiru. Bugün gözlem kulübünde Ela ve Kaan’la birlikte Güneş’i inceleyeceğiz."]
+  }
+}
