@@ -216,11 +216,12 @@ async function subscribe(request: Request, env: Env, user: AuthUser) {
 
 // ---------------------------------------------------------------------------------------------------- Nibiru writes first
 /** Which choice in "Bildirim tercihlerim" a first message belongs to. */
-export const NOTIFY_CATEGORY: Record<string, 'RESULT' | 'ABSENCE' | 'GUIDANCE' | 'MEETING' | 'WEEKLY' | 'STAFF'> = {
+export const NOTIFY_CATEGORY: Record<string, 'RESULT' | 'ABSENCE' | 'GUIDANCE' | 'MEETING' | 'WEEKLY' | 'STAFF' | 'HOMEWORK'> = {
+  HOMEWORK: 'HOMEWORK', HOMEWORK_DUE: 'HOMEWORK', EVREN_TASK: 'HOMEWORK',
   RESULT: 'RESULT', ABSENCE: 'ABSENCE', PROGRAM: 'GUIDANCE', SCREEN: 'GUIDANCE', RESOURCE: 'GUIDANCE', SURVEY: 'GUIDANCE', MESSAGE_SEEN: 'GUIDANCE',
   MEETING: 'MEETING', MEETING_SOON: 'MEETING', WEEKLY: 'WEEKLY', URGENT: 'STAFF', PILOT: 'STAFF', LICENSE: 'STAFF',
 };
-export const NOTIFY_CATEGORIES = ['RESULT', 'ABSENCE', 'GUIDANCE', 'MEETING', 'WEEKLY', 'STAFF'] as const;
+export const NOTIFY_CATEGORIES = ['RESULT', 'ABSENCE', 'GUIDANCE', 'MEETING', 'WEEKLY', 'STAFF', 'HOMEWORK'] as const;
 
 async function wants(env: Env, userId: string, kind: string) {
   const row = await one<{ enabled: number }>(env.DB.prepare(`SELECT enabled FROM nibiru_notify_prefs WHERE user_id=? AND category=?`).bind(userId, NOTIFY_CATEGORY[kind] || 'GUIDANCE')).catch(() => null);
@@ -264,6 +265,8 @@ export async function runNibiruProactive(env: Env, limit = 200) {
   }
   const urgent = new Set<string>();
   await moreEvents(env, people, urgent, limit).catch((error) => console.error(JSON.stringify({ event: 'nibiru_events_failed', error: String(error) })));
+  /* owner 1 Dec: homework given, last day tomorrow, Evren task; teachers' grading reminder */
+  await import('./homework-notices').then(async (m) => { await m.homeworkEvents(env, people, firstMessage, limit); await m.gradingReminders(env); }).catch((error) => console.error(JSON.stringify({ event: 'homework_notices_failed', error: String(error) })));
   const pushed = await notifyPhones(env, people, urgent);
   await env.DB.prepare(`DELETE FROM nibiru_messages WHERE created_at<datetime('${sqlClock()}','-${KEEP_DAYS} days')`).run().catch(() => undefined);
   return { people: people.size, pushed };
