@@ -281,7 +281,10 @@ async function today(env: Env, user: AuthUser) {
   const names = new Map((await studentRows(env, [...new Set(warnings.map((w) => w.studentId))])).map((s) => [s.id, { name: `${s.first_name} ${s.last_name}`, className: s.class_name }]));
   return json({ ok: true, date: day, studentCount: ids.length,
     messages, meetings: todays.map((m) => ({ ...m, students: JSON.parse(m.students || '[]') })), followUps: followUps.map((m) => ({ ...m, students: JSON.parse(m.students || '[]') })),
-    warnings: warnings.slice(0, 12).map((w) => ({ ...w, ...names.get(w.studentId) })), warningCount: warnings.length });
+    warnings: warnings.slice(0, 12).map((w) => ({ ...w, ...names.get(w.studentId) })), warningCount: warnings.length,
+    // owner 1 Dec: the new Bugün shows rising absence and exam drops apart, highest first
+    attention: { attendance: warnings.filter((w) => w.key === 'ATTENDANCE').sort((a, b) => (a.level === 'HIGH' ? 0 : 1) - (b.level === 'HIGH' ? 0 : 1)).slice(0, 10).map((w) => ({ ...w, ...names.get(w.studentId) })),
+      drops: warnings.filter((w) => w.key === 'NET_DROP').sort((a, b) => (a.level === 'HIGH' ? 0 : 1) - (b.level === 'HIGH' ? 0 : 1)).slice(0, 10).map((w) => ({ ...w, ...names.get(w.studentId) })) } });
 }
 
 /**
