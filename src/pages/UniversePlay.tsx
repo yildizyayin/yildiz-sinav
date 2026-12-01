@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { api } from '../api';
 import { UniversePlayer, UniverseResults } from '../components/universe/UniversePlayer';
-import { UniverseArcade, arcadeGame } from '../components/universe/UniverseArcade';
+import { UniverseArcade, arcadeGameV2 } from '../components/universe/UniverseArcade';
 import { OwnRecord } from '../components/universe/MasteryStars';
 import { Reflection } from '../components/universe/Personal';
 
@@ -36,6 +36,6 @@ export function UniversePlay() {
   return <>
     <div style={{ maxWidth: 760, margin: '0 auto 12px' }}><BreakReminder /></div>
     <div className="page-head" style={{ maxWidth: 760, margin: '0 auto' }}><div><span className="eyebrow">{style === 'mystery' ? 'Gizem Dosyası' : style === 'escape' ? 'Kaçış Odası' : data.session.template.title}{data.session.mode === 'REVIEW' ? ' · tekrar' : ''}</span><h1 style={{ fontSize: 'clamp(18px,3vw,24px)' }}>{data.session.outcome.code} · {data.session.outcome.title}</h1></div></div>
-    {arcadeGame(data, style) ? <div style={{ marginTop: 12 }}><UniverseArcade data={data} onDone={setResult} style={style} /></div> : <UniversePlayer data={data} onDone={setResult} />}
+    {arcadeGameV2(data, style) ? <div style={{ marginTop: 12 }}><UniverseArcade data={data} onDone={setResult} style={style} /></div> : <UniversePlayer data={data} onDone={setResult} />}
   </>;
 }
