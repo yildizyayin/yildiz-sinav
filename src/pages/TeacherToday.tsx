@@ -5,7 +5,7 @@ import { api } from '../api';
 import { useAuth } from '../auth';
 import { PeekLink } from '../components/PeekCard';
 import { lessonSentence } from '../components/LessonFlow';
-import './teacher-today.css';
+import './teacher-bugun.css';
 
 /**
  * Öğretmenin "Bugün" ekranı (owner, 1 Dec 2026: "bugün ekranında öğretmenin işini kolaylaştıracak işler olsun; 5/C'ye
