@@ -44,6 +44,7 @@ const Calibration=lazy(()=>import('./pages/Calibration').then(module=>({default:
 const Opticals=lazy(()=>import('./pages/Opticals').then(module=>({default:module.Opticals})));
 const UsersPage=lazy(()=>import('./pages/Users').then(module=>({default:module.UsersPage})));
 const Seasons=lazy(()=>import('./pages/Seasons').then(module=>({default:module.Seasons})));
+const CounselorToday=lazy(()=>import('./pages/guidance/CounselorToday').then(module=>({default:module.CounselorToday})));/* owner 1 Dec: rehber öğretmenin yeni Bugün ekranı */
 const TeacherAssignments=lazy(()=>import('./pages/TeacherStaffing').then(module=>({default:module.TeacherStaffing})));/* owner 1 Dec: Öğretmen Atamaları replaces the one-row-at-a-time screen */
 const AccessAccounts=lazy(()=>import('./pages/AccessAccounts').then(module=>({default:module.AccessAccounts})));
 const WrittenPapers=lazy(()=>import('./pages/WrittenPapers').then(module=>({default:module.WrittenPapers})));
@@ -83,7 +84,6 @@ const StudentGrowthCenter=lazy(()=>import('./pages/StudentGrowthCenter').then(mo
 const EnterpriseCenter=lazy(()=>import('./pages/EnterpriseCenter').then(module=>({default:module.EnterpriseCenter})));
 const GuidanceTests=lazy(()=>import('./pages/GuidanceTests').then(module=>({default:module.GuidanceTests})));
 const GuidanceAdmin=lazy(()=>import('./pages/GuidanceAdmin').then(module=>({default:module.GuidanceAdmin})));
-const GuidanceToday=lazy(()=>import('./pages/guidance/GuidanceCenter').then(module=>({default:module.GuidanceToday})));
 const GuidanceStudents=lazy(()=>import('./pages/guidance/GuidanceCenter').then(module=>({default:module.GuidanceStudents})));
 const GuidanceStudentFile=lazy(()=>import('./pages/guidance/GuidanceCenter').then(module=>({default:module.GuidanceStudentFile})));
 const GuidanceMeetings=lazy(()=>import('./pages/guidance/GuidanceCenter').then(module=>({default:module.GuidanceMeetings})));
@@ -141,7 +141,7 @@ const ALL_ROLES: Role[] = ['SUPER_ADMIN','INSTITUTION_MANAGER','TEACHER','GUIDAN
 function FeatureGate({feature,children}:{feature:string;children:React.ReactNode}){const{has,ready}=useFeatures();if(!ready)return null;if(!has(feature))return <section className="panel feature-off" role="status" style={{maxWidth:640,margin:'32px auto'}}><h2>Bu özellik kurumunda henüz açık değil</h2><p>Kurumun bu özelliği açtığında burada görünecek. Sorunun varsa öğretmenine ya da kurum yöneticine yazabilirsin.</p></section>;return <>{children}</>}
 function firstVisitOfSession(){try{if(sessionStorage.getItem('anunex.parentLanded'))return false;sessionStorage.setItem('anunex.parentLanded','1');return true}catch{return false}}
 function RoleGate({allowed,children}:{allowed:Role[];children:React.ReactNode}){const{user}=useAuth();if(!user||!allowed.includes(user.role))return <Navigate to="/" replace/>;return <>{children}</>}
-function Home(){const{user}=useAuth();if(user?.role==='SUPER_ADMIN')return <AdminCommandCenter/>;if(user?.role==='INSTITUTION_MANAGER')return <InstitutionPanelV2/>;if(user?.role==='GUIDANCE_TEACHER')return <GuidanceToday/>;if(user?.role==='TEACHER')return <TeacherToday/>;if(user?.role==='STUDENT')return <StudentStandardHome/>;if(user?.role==='PARENT')return <ParentGlassHome/>;return null}
+function Home(){const{user}=useAuth();if(user?.role==='SUPER_ADMIN')return <AdminCommandCenter/>;if(user?.role==='INSTITUTION_MANAGER')return <InstitutionPanelV2/>;if(user?.role==='GUIDANCE_TEACHER')return <CounselorToday/>;if(user?.role==='TEACHER')return <TeacherToday/>;if(user?.role==='STUDENT')return <StudentStandardHome/>;if(user?.role==='PARENT')return <ParentGlassHome/>;return null}
 
 function AppContent(){
  const{user,loading}=useAuth();const location=useLocation();

@@ -136,6 +136,7 @@ function AddFromFile({ test, count, onClose, onMoved }: { test: any; count: numb
         <li><span><Printer size={18} aria-hidden="true" /></span><div><b>Yazdır ya da online ver</b>Optik form, cevap anahtarı, kurum adı ve logosu yine hazır.</div></li>
       </ol>
       <p className="add-note">Test, şimdiki {count} sorusuyla birlikte <b>Hızlı Test</b>’e taşınır ve Testlerim’de durur. Eklediğin sorular yalnız kurumunda kalır; ortak havuza girmez.</p>
+      <p className="add-note">Orada bir <b>karma sınav</b> hazırlarsın: havuzdan seçtiğin sorular, PDF ya da fotoğraftan kırptıkların ve “Kendim yazayım” ile yazdığın sorular (çoktan seçmeli, doğru-yanlış, açık uçlu, boşluk doldurma, eşleştirme) aynı testte olur.</p>
       <label className="tcd-check"><input type="checkbox" checked={rights} onChange={(e) => setRights(e.target.checked)} />Ekleyeceğim soruları kullanma hakkım var (kendi yazdığım ya da kurumumuzun materyali).</label>
       <p className="tp-muted small">Bir yayınevinin kitabından ya da başka bir yerden alınan sorular telif hakkıyla korunur; izni olmadan çoğaltılamaz. Beyan senin sorumluluğundadır.</p>
       {error && <div className="alert error" role="alert">{error}</div>}
