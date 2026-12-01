@@ -5,6 +5,7 @@ import { api } from '../api';
 import { useAuth } from '../auth';
 import { PeekLink } from '../components/PeekCard';
 import { lessonSentence } from '../components/LessonFlow';
+import { MakeupSuggestions } from '../components/MakeupSuggestions';
 import { WhileAway } from '../components/WhileAway';
 import './teacher-bugun.css';
 
@@ -61,6 +62,8 @@ export function TeacherToday() {
         {classes.length > 0 && <div className="tt-start">{classes.map((c) => <Link key={c.classId + c.subjectId} to={attendanceLink({ classId: c.classId, periodNo: 1, subjectId: c.subjectId }, date)}>{c.className} · {c.subject}</Link>)}</div>}</div>}
       <div className="tt-lessons">{lessons.map((l) => <LessonCard key={`${l.periodNo}-${l.classId}`} l={l} date={date} />)}</div>
     </section>
+
+    <MakeupSuggestions />
 
     <div className="tt-two">
       <section className="tt-sec" aria-labelledby="tt-classes">
