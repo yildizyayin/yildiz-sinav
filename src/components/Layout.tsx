@@ -199,6 +199,7 @@ const staffGroupedNav: Record<StaffGroupedRole, NavGroup[]> = {
         {to:'/attendance',label:'Yoklama',icon:UserCheck},
         {to:'/ders-hedefleri',label:'Haftalık Ders Hedefi',icon:CalendarRange},
         {to:'/calendar',label:'Takvimim',icon:CalendarDays},
+        {to:'/etutlerim',label:'Etütlerim',icon:LifeBuoy},
         {to:'/worksheet-calendar',label:'Föy Takvimi',icon:CalendarDays},
       ]},
       {to:'/soru-havuzu',label:'Ödev ve Test',icon:Layers3,children:[

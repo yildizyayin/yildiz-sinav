@@ -7,6 +7,7 @@
  */
 import type { AuthUser, Env } from '../types';
 import { all, audit, json, one, uuid } from './db';
+import { groupReport, nextSession, readSchedule, scheduleText } from './support-schedule';
 
 const fail = (status: number, code: string, message: string) => json({ ok: false, error: { code, message } }, status);
 const KINDS = ['ETUT', 'KURS', 'EK_DERS'] as const;
@@ -29,6 +30,8 @@ export async function handleSupport(request: Request, env: Env, user: AuthUser, 
   if (p === '/api/v2/support/groups' && request.method === 'POST') return createGroup(request, env, user, inst);
   const close = p.match(/^\/api\/v2\/support\/groups\/([^/]+)\/close$/);
   if (close && request.method === 'POST') return closeGroup(env, user, inst, close[1]);
+  const sched = p.match(/^\/api\/v2\/support\/groups\/([^/]+)\/schedule$/);
+  if (sched && request.method === 'POST') return setSchedule(request, env, user, inst, sched[1]);
   return fail(404, 'NOT_FOUND', 'İşlem bulunamadı.');
 }
 
@@ -60,7 +63,9 @@ async function needs(env: Env, inst: string, url: URL) {
 async function groups(env: Env, inst: string) {
   const rows = await all<any>(env.DB.prepare(`SELECT g.*,u.display_name teacher_name,o.code outcome_code,o.title outcome_title,(SELECT count(*) FROM support_group_students s WHERE s.group_id=g.id) student_count
     FROM support_groups g LEFT JOIN users u ON u.id=g.teacher_user_id LEFT JOIN outcomes o ON o.id=g.outcome_id WHERE g.institution_id=? ORDER BY g.status,g.created_at DESC LIMIT 200`).bind(inst));
-  return json({ ok: true, groups: rows.map((g) => ({ id: g.id, title: g.title, kind: g.kind, status: g.status, schedule: g.schedule_text, teacherName: g.teacher_name || null, outcome: g.outcome_id ? { code: g.outcome_code, title: g.outcome_title } : null, studentCount: Number(g.student_count || 0), createdAt: g.created_at })) });
+  const extra = new Map<string, any>();
+  for (const g of rows.filter((x) => x.status === 'ACTIVE').slice(0, 60)) extra.set(g.id, { weekday: g.weekday, startTime: g.start_time, duration: g.duration_minutes, place: g.place, startsOn: g.starts_on, endsOn: g.ends_on, next: nextSession(g), report: await groupReport(env, g) });
+  return json({ ok: true, groups: rows.map((g) => ({ ...(extra.get(g.id) || {}), id: g.id, title: g.title, kind: g.kind, status: g.status, schedule: g.schedule_text, teacherName: g.teacher_name || null, outcome: g.outcome_id ? { code: g.outcome_code, title: g.outcome_title } : null, studentCount: Number(g.student_count || 0), createdAt: g.created_at })) });
 }
 
 async function createGroup(request: Request, env: Env, user: AuthUser, inst: string) {
@@ -70,6 +75,8 @@ async function createGroup(request: Request, env: Env, user: AuthUser, inst: str
   if (title.length < 3 || title.length > 120) return fail(400, 'TITLE_REQUIRED', 'Grubun adını yazın (3–120 karakter).');
   if (!(KINDS as readonly string[]).includes(kind)) return fail(400, 'INVALID_KIND', 'Tür etüt, kurs ya da ek ders olmalı.');
   if (schedule.length > 120) return fail(400, 'SCHEDULE_TOO_LONG', 'Gün ve saat en çok 120 karakter.');
+  const plan = readSchedule(b);
+  if (plan && 'error' in plan) return fail(400, 'INVALID_SCHEDULE', plan.error);
   const ids: string[] = Array.isArray(b.studentIds) ? [...new Set<string>(b.studentIds.map((x: unknown) => String(x)))] : [];
   if (!ids.length || ids.length > 200) return fail(400, 'STUDENTS_REQUIRED', 'Gruba 1–200 öğrenci seçin.');
   if (b.teacherUserId && !(await one(env.DB.prepare(`SELECT 1 x FROM users WHERE id=? AND institution_id=? AND active=1 AND role IN ('TEACHER','GUIDANCE_TEACHER')`).bind(b.teacherUserId, inst))))
@@ -84,11 +91,28 @@ async function createGroup(request: Request, env: Env, user: AuthUser, inst: str
   if (mine.size !== ids.length) return fail(400, 'STUDENT_NOT_IN_INSTITUTION', 'Seçilen öğrencilerden biri bu kurumun aktif öğrencisi değil.');
   const id = uuid('sgr');
   await env.DB.batch([
-    env.DB.prepare(`INSERT INTO support_groups(id,institution_id,title,kind,outcome_id,teacher_user_id,schedule_text,created_by) VALUES(?,?,?,?,?,?,?,?)`).bind(id, inst, title, kind, b.outcomeId || null, b.teacherUserId || null, schedule || null, user.id),
+    env.DB.prepare(`INSERT INTO support_groups(id,institution_id,title,kind,outcome_id,teacher_user_id,schedule_text,created_by,weekday,start_time,duration_minutes,starts_on,ends_on,place) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?)`)
+      .bind(id, inst, title, kind, b.outcomeId || null, b.teacherUserId || null, schedule || (plan ? scheduleText({ weekday: plan.weekday, start_time: plan.startTime, duration_minutes: plan.duration, place: plan.place }) : '') || null, user.id,
+        plan?.weekday ?? null, plan?.startTime ?? null, plan?.duration ?? null, plan?.startsOn ?? null, plan?.endsOn ?? null, plan?.place ?? null),
     ...ids.map((s) => env.DB.prepare('INSERT INTO support_group_students(group_id,student_id) VALUES(?,?)').bind(id, s)),
   ]);
   await audit(env.DB, user.id, inst, 'SUPPORT_GROUP_CREATED', 'support_group', id, { kind, students: ids.length, outcomeId: b.outcomeId || null });
   return json({ ok: true, id, students: ids.length }, 201);
+}
+
+/** Gives an existing group its weekly day and time (owner, 1 Dec 2026: etüt takvimi). */
+async function setSchedule(request: Request, env: Env, user: AuthUser, inst: string, id: string) {
+  const g = await one<any>(env.DB.prepare('SELECT id,status FROM support_groups WHERE id=? AND institution_id=?').bind(id, inst));
+  if (!g) return fail(404, 'NOT_FOUND', 'Grup bulunamadı.');
+  const b: any = await request.json().catch(() => ({}));
+  const plan = readSchedule(b);
+  if (!plan) return fail(400, 'INVALID_SCHEDULE', 'Gün ve saati seçin.');
+  if ('error' in plan) return fail(400, 'INVALID_SCHEDULE', plan.error);
+  if (b.teacherUserId && !(await one(env.DB.prepare(`SELECT 1 x FROM users WHERE id=? AND institution_id=? AND active=1 AND role IN ('TEACHER','GUIDANCE_TEACHER')`).bind(b.teacherUserId, inst)))) return fail(400, 'TEACHER_NOT_IN_INSTITUTION', 'Seçilen öğretmen bu kurumda değil.');
+  await env.DB.prepare(`UPDATE support_groups SET weekday=?,start_time=?,duration_minutes=?,starts_on=?,ends_on=?,place=?,schedule_text=?,teacher_user_id=coalesce(?,teacher_user_id) WHERE id=?`)
+    .bind(plan.weekday, plan.startTime, plan.duration, plan.startsOn, plan.endsOn, plan.place, scheduleText({ weekday: plan.weekday, start_time: plan.startTime, duration_minutes: plan.duration, place: plan.place }), b.teacherUserId || null, id).run();
+  await audit(env.DB, user.id, inst, 'SUPPORT_GROUP_SCHEDULED', 'support_group', id, { weekday: plan.weekday, startTime: plan.startTime });
+  return json({ ok: true });
 }
 
 async function closeGroup(env: Env, user: AuthUser, inst: string, id: string) {

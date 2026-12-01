@@ -307,6 +307,7 @@ export default {async fetch(request:Request,env:Env):Promise<Response>{
     if(url.pathname==='/api/v2/institution-dashboard'&&request.method==='GET')return institutionDashboard(env,auth,url);
     if(url.pathname.startsWith('/api/v2/cards/')&&request.method==='GET'){const {handlePeekCards}=await import('./lib/peek-cards');const r=await handlePeekCards(env,auth,url);if(r)return r;}
     if(url.pathname==='/api/v2/reports/school'&&request.method==='GET'){const {handleSchoolReport}=await import('./lib/school-report');return handleSchoolReport(env,auth,url);}
+    if(url.pathname.startsWith('/api/v2/etut/')){const {handleEtut}=await import('./lib/support-schedule');const r=await handleEtut(request,env,auth,url);if(r)return r;}
     if(url.pathname.startsWith('/api/v2/support/')){const {handleSupport}=await import('./lib/support-groups');const r=await handleSupport(request,env,auth,url);if(r)return r;}
     if(url.pathname==='/api/v2/bulk/options'&&request.method==='GET')return bulkOptions(env,auth,url);
     if(url.pathname==='/api/v2/bulk/recovery-preview'&&request.method==='POST')return bulkRecoveryPreview(request,env,auth);
