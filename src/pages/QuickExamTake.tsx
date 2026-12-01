@@ -76,6 +76,10 @@ export function QuickExamTake() {
   const choose = (qid: string, letter: string) => {
     setAnswers((a) => { const next = { ...a }; if (next[qid] === letter) delete next[qid]; else next[qid] = letter; clearTimeout(saveTimer.current); saveTimer.current = setTimeout(() => void persist(next), 300); latest.current = next; if (session) keepAnswers(session.attemptId, next); return next; });
   };
+  // Karma sınav 2b: written answers (open text, blanks, matches) are saved a little after the student stops typing.
+  const write = (qid: string, value: string | null) => {
+    setAnswers((a) => { const next = { ...a }; if (value) next[qid] = value; else delete next[qid]; clearTimeout(saveTimer.current); saveTimer.current = setTimeout(() => void persist(next), 700); latest.current = next; if (session) keepAnswers(session.attemptId, next); return next; });
+  };
   const submit = async (auto = false) => {
     if (!session || submitting.current) return; submitting.current = true; setBusy(true); setError('');
     clearTimeout(saveTimer.current);
@@ -95,7 +99,7 @@ export function QuickExamTake() {
   }, [session]); // eslint-disable-line react-hooks/exhaustive-deps
   useEffect(() => {
     if (!session) return;
-    const onKey = (e: KeyboardEvent) => { const q = session.questions[index]; if (!q) return; const k = e.key.toUpperCase(); if ('ABCDE'.slice(0, session.optionCount).includes(k) && k.length === 1) choose(q.id, k); else if (e.key === 'ArrowRight') setIndex((i) => Math.min(session.questions.length - 1, i + 1)); else if (e.key === 'ArrowLeft') setIndex((i) => Math.max(0, i - 1)); };
+    const onKey = (e: KeyboardEvent) => { const q = session.questions[index]; if (!q) return; const tag = (e.target as HTMLElement | null)?.tagName; if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return; if (q.qtype && q.qtype !== 'MC' && e.key.length === 1) return; const k = e.key.toUpperCase(); if ('ABCDE'.slice(0, session.optionCount).includes(k) && k.length === 1) choose(q.id, k); else if (e.key === 'ArrowRight') setIndex((i) => Math.min(session.questions.length - 1, i + 1)); else if (e.key === 'ArrowLeft') setIndex((i) => Math.max(0, i - 1)); };
     window.addEventListener('keydown', onKey); return () => window.removeEventListener('keydown', onKey);
   }, [session, index]); // eslint-disable-line react-hooks/exhaustive-deps
 
@@ -114,7 +118,8 @@ export function QuickExamTake() {
     <button className="qx-primary" disabled={codeInput.length < 4}>Devam</button></form></Shell>;
   if (loadError) return <Shell><div className="qx-card"><h1>Sınav bulunamadı</h1><p>{loadError}</p><button className="qx-primary" onClick={() => navigate('/sinav')}>Kodu yeniden yaz</button></div></Shell>;
   if (finished) return <Shell><div className="qx-card qx-done"><CheckCircle2 size={44} /><h1>{finished.auto ? 'Süre doldu, sınavınız teslim edildi' : 'Sınavınız teslim edildi'}</h1>
-    {finished.result ? <div className="qx-result"><div><b>{finished.result.correct}</b><span>Doğru</span></div><div><b>{finished.result.wrong}</b><span>Yanlış</span></div><div><b>{finished.result.blank}</b><span>Boş</span></div><div className="net"><b>{finished.result.net}</b><span>Net</span></div></div>
+    {finished.result?.total != null ? <div className="qx-result"><div><b>{finished.result.correct}</b><span>Tam doğru</span></div><div className="net"><b>{String(finished.result.earned).replace('.', ',')}/{String(finished.result.total).replace('.', ',')}</b><span>Puan</span></div>{finished.result.pending ? <p className="qx-muted">{finished.result.pending} sorunuzu öğretmeniniz puanlayacak; puanınız sonra değişebilir.</p> : null}</div>
+    : finished.result ? <div className="qx-result"><div><b>{finished.result.correct}</b><span>Doğru</span></div><div><b>{finished.result.wrong}</b><span>Yanlış</span></div><div><b>{finished.result.blank}</b><span>Boş</span></div><div className="net"><b>{finished.result.net}</b><span>Net</span></div></div>
       : <p>{finished.resultMode === 'AFTER_CLOSE' ? 'Sonucunuz sınav süresi bitince bu sayfada görünecek.' : 'Sonucunuzu öğretmeniniz paylaşacak.'}</p>}
     <p className="qx-muted">Bu sayfayı kapatabilirsiniz.</p></div></Shell>;
   if (!exam) return <Shell><div className="qx-card"><p>Yükleniyor…</p></div></Shell>;
@@ -141,14 +146,17 @@ export function QuickExamTake() {
       <div className={`qx-timer ${low ? 'low' : ''}`} role="timer" aria-live={low ? 'assertive' : 'off'}><Clock size={18} /> {clock(left)}</div></header>
     <main className="qx-main">
       <div className="qx-qhead"><b>Soru {index + 1} / {session.questions.length}</b><button type="button" className="qx-gridbtn" onClick={() => setShowGrid((v) => !v)} aria-expanded={showGrid}><Grid3x3 size={16} /> {session.questions.length - blanks}/{session.questions.length} cevaplandı</button></div>
-      {showGrid && <div className="qx-grid">{session.questions.map((x: any, i: number) => <button type="button" key={x.id} className={`${answers[x.id] ? 'on' : ''} ${i === index ? 'cur' : ''}`} onClick={() => { setIndex(i); setShowGrid(false); }}>{i + 1}{answers[x.id] ? <small>{answers[x.id]}</small> : null}</button>)}</div>}
+      {showGrid && <div className="qx-grid">{session.questions.map((x: any, i: number) => <button type="button" key={x.id} className={`${answers[x.id] ? 'on' : ''} ${i === index ? 'cur' : ''}`} onClick={() => { setIndex(i); setShowGrid(false); }}>{i + 1}{answers[x.id] ? <small>{!x.qtype || x.qtype === 'MC' ? answers[x.id] : '✓'}</small> : null}</button>)}</div>}
       <div className={`qx-question ${zoom ? 'zoom' : ''}`}>
         {q.kind === 'IMAGE' && <button type="button" className="qx-zoom" onClick={() => setZoom((z) => !z)}>{zoom ? 'Küçült' : 'Büyüt'}</button>}
         {q.kind === 'IMAGE' ? <img onClick={() => setZoom((z) => !z)} src={`/api/public/quick-tests/attempts/${session.attemptId}/image/${q.id}?t=${session.token}`} alt={`Soru ${index + 1}`} style={{ aspectRatio: `${q.width} / ${q.height}` }} />
-          : <div className="qx-text">{q.passage && <aside className="qx-passage" aria-label="Ortak metin"><b>{q.passage.first === q.passage.last ? `${q.passage.first}. soruyu` : `${q.passage.first}–${q.passage.last}. soruları`} aşağıdaki metne göre cevaplayınız.</b>{q.passage.title && <strong>{q.passage.title}</strong>}<p>{q.passage.text}</p></aside>}<p>{q.stem}</p><ol type="A">{(q.options || []).map((o: string, j: number) => <li key={j}>{o}</li>)}</ol></div>}
+          : <div className="qx-text">{q.passage && <aside className="qx-passage" aria-label="Ortak metin"><b>{q.passage.first === q.passage.last ? `${q.passage.first}. soruyu` : `${q.passage.first}–${q.passage.last}. soruları`} aşağıdaki metne göre cevaplayınız.</b>{q.passage.title && <strong>{q.passage.title}</strong>}<p>{q.passage.text}</p></aside>}{q.qtype === 'FILL' ? <FillStem q={q} value={answers[q.id]} onChange={(v) => write(q.id, v)} /> : <p>{q.stem}{q.points ? <span className="qx-points">({String(q.points).replace('.', ',')} puan)</span> : null}</p>}
+            {q.qtype === 'OPEN' ? <textarea className="qx-open" aria-label={`Soru ${index + 1} cevabınız`} placeholder="Cevabınızı buraya yazın" maxLength={4000} value={answers[q.id] || ''} onChange={(e) => write(q.id, e.target.value.trim() ? e.target.value : null)} />
+              : q.qtype === 'MATCH' ? <MatchAnswer q={q} value={answers[q.id]} onChange={(v) => write(q.id, v)} />
+                : q.qtype === 'FILL' ? null : <ol type="A">{(q.options || []).map((o: string, j: number) => <li key={j}>{o}</li>)}</ol>}</div>}
       </div>
-      <div className="qx-choices" role="radiogroup" aria-label={`Soru ${index + 1} cevabı`}>{letters.map((l) => <button type="button" role="radio" aria-checked={answers[q.id] === l} key={l} className={answers[q.id] === l ? 'on' : ''} onClick={() => choose(q.id, l)}>{l}</button>)}</div>
-      <small className="qx-muted qx-hint">İşaretlediğiniz şıkka tekrar dokunursanız cevap silinir.</small>
+      {(!q.qtype || q.qtype === 'MC') && <div className="qx-choices" role="radiogroup" aria-label={`Soru ${index + 1} cevabı`}>{letters.map((l) => <button type="button" role="radio" aria-checked={answers[q.id] === l} key={l} className={answers[q.id] === l ? 'on' : ''} onClick={() => choose(q.id, l)}>{l}</button>)}</div>}
+      {(!q.qtype || q.qtype === 'MC') && <small className="qx-muted qx-hint">İşaretlediğiniz şıkka tekrar dokunursanız cevap silinir.</small>}
     </main>
     <footer className="qx-nav">
       <button type="button" disabled={index === 0} onClick={() => setIndex(index - 1)}><ChevronLeft size={18} /> Önceki</button>
@@ -165,4 +173,20 @@ export function QuickExamTake() {
 
 function Shell({ children }: { children: React.ReactNode }) {
   return <div className="qx-shell"><div className="qx-brand"><AnunexSymbol className="qx-logo" /> ANUNEX <small>Online sınav</small></div>{children}</div>;
+}
+
+/** Boşluk doldurma: the stem with a box in every blank. */
+function FillStem({ q, value, onChange }: { q: any; value?: string; onChange: (v: string | null) => void }) {
+  const parts = String(q.stem || '').split(/_{3,}/);
+  let list: string[] = []; try { list = JSON.parse(value || '[]'); } catch { list = []; }
+  const set = (i: number, v: string) => { const next = Array.from({ length: parts.length - 1 }, (_, j) => (j === i ? v : list[j] || '')); onChange(next.some((x) => x.trim()) ? JSON.stringify(next) : null); };
+  return <p className="qx-fill">{parts.map((p, i) => <span key={i}>{p}{i < parts.length - 1 && <input aria-label={`${i + 1}. boşluk`} value={list[i] || ''} maxLength={200} autoComplete="off" onChange={(e) => set(i, e.target.value)} />}</span>)}{q.points ? <span className="qx-points">({String(q.points).replace('.', ',')} puan)</span> : null}</p>;
+}
+
+/** Eşleştirme: for every left item, pick its partner from the (shuffled) right list. */
+function MatchAnswer({ q, value, onChange }: { q: any; value?: string; onChange: (v: string | null) => void }) {
+  let list: (number | null)[] = []; try { list = JSON.parse(value || '[]'); } catch { list = []; }
+  const set = (i: number, v: string) => { const next = (q.left || []).map((_: string, j: number) => (j === i ? (v === '' ? null : Number(v)) : list[j] ?? null)); onChange(next.some((x: any) => x !== null) ? JSON.stringify(next) : null); };
+  return <div className="qx-match">{(q.left || []).map((l: string, i: number) => <label key={i}><span>{i + 1}) {l}</span>
+    <select value={list[i] ?? ''} onChange={(e) => set(i, e.target.value)}><option value="">Seçin…</option>{(q.right || []).map((r: string, j: number) => <option key={j} value={j}>{'abcdefgh'[j]}) {r}</option>)}</select></label>)}</div>;
 }

@@ -23,3 +23,10 @@
 .own-opts>div.on button{background:var(--o-good,#1f9d6b);border-color:transparent;color:#fff}
 .own-q .own-rights{flex-direction:row!important;align-items:center;gap:8px;font-weight:400}.own-q .own-rights input{width:18px!important;height:18px!important}
 .qt-own-row{display:flex;flex-wrap:wrap;gap:8px}
+/* Karma sınav 2b: diğer soru türleri (1 Dec 2026) */
+.own-type{flex-wrap:wrap}
+.own-blanks{display:flex;flex-direction:column;gap:6px}.own-hint{color:var(--muted,#5d6675);font-size:13px}
+.own-pairs{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:6px}.own-pairs legend{font-size:13px;font-weight:600;margin-bottom:4px}
+.own-pairs>div{display:flex;gap:6px;align-items:center}.own-pairs>div input{flex:1;min-width:0}.own-pairs>div>span:first-child{width:18px;font-weight:700;font-size:13px;text-align:right}
+.own-pairs>div button{display:grid;place-items:center;width:30px;height:30px;border:0;border-radius:8px;background:transparent;color:inherit;cursor:pointer}
+.own-small{max-width:180px}

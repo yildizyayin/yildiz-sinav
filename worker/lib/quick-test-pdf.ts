@@ -103,6 +103,30 @@ export async function layoutQuickTest(env: Env, t: any, questions: any[], brandi
       cur.page.drawText(label, { x: colX(), y: cur.y - 10, size: 10, font: fonts.bold, color: INK });
       cur.page.drawImage(img, { x: colX() + 18, y: cur.y - h, width: w, height: h });
       cur.y -= h + 14;
+    } else if ((q.qtype || 'MC') !== 'MC') {
+      // Karma sınav 2b: open-ended (ruled answer lines), fill-in (long blanks), matching (two lists and an answer line).
+      const pts = q.points ? ` (${String(q.points).replace('.', ',')} puan)` : '';
+      const stemText = normalizePrintText(String(q.stem_text || '').replace(/_{3,}/g, '______________')) + pts;
+      const lines = wrapText(fonts.regular, stemText, BODY, colW - 18);
+      let extra: string[] = []; let ruled = 0;
+      if (q.qtype === 'OPEN') ruled = Math.max(1, Math.min(20, Number(q.answer_lines) || 4));
+      if (q.qtype === 'MATCH') {
+        let m: any = {}; try { m = JSON.parse(q.options_json || '{}'); } catch { m = {}; }
+        const left: string[] = Array.isArray(m.left) ? m.left : [], right: string[] = Array.isArray(m.right) ? m.right : [];
+        extra = [...left.flatMap((l, j) => wrapText(fonts.regular, `${j + 1}) ${normalizePrintText(String(l))}`, BODY, colW - 24)), '',
+          ...right.flatMap((r, j) => wrapText(fonts.regular, `${'abcdefgh'[j]}) ${normalizePrintText(String(r))}`, BODY, colW - 24)), '',
+          ...wrapText(fonts.regular, left.map((_, j) => `${j + 1} - ____`).join('    '), BODY, colW - 24)];
+      }
+      const h = (lines.length + extra.length) * LINE + ruled * LINE * 1.7 + L.questionGap;
+      if (h > TOP - 98 - BOTTOM) overflow.push({ questionId: q.id, no: i + 1 });
+      place(h);
+      mark(q, i, h);
+      cur.page.drawText(label, { x: colX(), y: cur.y - 10, size: 10, font: fonts.bold, color: INK });
+      let y = cur.y;
+      for (const l of lines) { if (l) cur.page.drawText(l, { x: colX() + 18, y: y - BODY, size: BODY, font: fonts.regular, color: INK }); y -= LINE; }
+      for (const l of extra) { if (l) cur.page.drawText(l, { x: colX() + 24, y: y - BODY, size: BODY, font: fonts.regular, color: INK }); y -= LINE; }
+      for (let r = 0; r < ruled; r++) { y -= LINE * 1.7; cur.page.drawLine({ start: { x: colX() + 18, y: y + 2 }, end: { x: colX() + colW - 4, y: y + 2 }, thickness: 0.5, color: RULE }); }
+      cur.y = y - L.questionGap;
     } else {
       const stem = normalizePrintText(q.stem_text || '');
       let opts: string[] = []; try { const v = JSON.parse(q.options_json || '[]'); opts = Array.isArray(v) ? v.map((o: any) => typeof o === 'string' ? o : String(o?.text ?? '')) : Object.values(v || {}).map(String); } catch { opts = []; }
@@ -132,7 +156,7 @@ export async function renderQuickTestPdf(env: Env, t: any, questions: any[], bra
   return bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength) as ArrayBuffer;
 }
 
-export async function renderQuickTestAnswerKey(t: any, answers: string[], branding: Branding = { institutionName: null, logo: null }): Promise<ArrayBuffer> {
+export async function renderQuickTestAnswerKey(t: any, answers: string[], branding: Branding = { institutionName: null, logo: null }, others: Array<{ no: number; label: string; text: string }> = []): Promise<ArrayBuffer> {
   const pdf = await PDFDocument.create();
   pdf.setTitle(`${t.title} - Cevap Anahtarı`); pdf.setCreator('ANUNEX Studio · Hızlı Test');
   const fonts = await loadFonts(pdf);
@@ -146,8 +170,12 @@ export async function renderQuickTestAnswerKey(t: any, answers: string[], brandi
     const r = Math.floor(i / perRow), c = i % perRow, x = MARGIN + c * cellW, cy = y0 - r * cellH;
     page.drawRectangle({ x, y: cy - cellH, width: cellW, height: cellH, borderColor: RULE, borderWidth: 0.6 });
     page.drawText(`${i + 1}`, { x: x + 4, y: cy - 10, size: 7, font: fonts.regular, color: MUTED });
-    page.drawText(a, { x: x + cellW / 2 - 4, y: cy - 21, size: 12, font: fonts.bold, color: INK });
+    page.drawText(a, { x: x + cellW / 2 - fonts.bold.widthOfTextAtSize(a, a.length > 1 ? 9 : 12) / 2, y: cy - 21, size: a.length > 1 ? 9 : 12, font: fonts.bold, color: INK });
   });
+  // Karma sınav 2b: the keys of the other kinds, written out under the grid.
+  let oy = y0 - Math.ceil(answers.length / perRow) * cellH - 26;
+  if (others.length) { page.drawText('Açık uçlu, boşluk doldurma ve eşleştirme soruları', { x: MARGIN, y: oy, size: 10, font: fonts.bold, color: INK }); oy -= 16; }
+  for (const o of others) for (const [k, l] of wrapText(fonts.regular, normalizePrintText(`${o.no}. soru (${o.label}): ${o.text}`), 9, PAGE_W - 2 * MARGIN).entries()) { if (oy < MARGIN + 20) break; page.drawText(l, { x: MARGIN + (k ? 12 : 0), y: oy, size: 9, font: fonts.regular, color: INK }); oy -= 13; }
   const bytes = await pdf.save();
   return bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.byteLength) as ArrayBuffer;
 }
