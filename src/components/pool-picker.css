@@ -1,0 +1,14 @@
+/* Havuzdan soru ekle (1 Dec 2026) */
+.pp-open{margin-top:12px;display:inline-flex;align-items:center;gap:8px}
+.pp{margin-top:14px;border-top:1px solid var(--line,#e3e8f3);padding-top:14px;display:flex;flex-direction:column;gap:10px}
+.pp header{display:flex;gap:10px;align-items:flex-start}.pp header>div{flex:1}.pp h3{margin:0;font-size:16px}.pp header p{margin:2px 0 0;font-size:13px;color:var(--muted,#5d6675)}
+.pp-filters{display:grid;grid-template-columns:1fr 2fr;gap:10px}.pp-filters label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600}
+.pp-q{grid-column:1/-1}.pp-q span{display:flex;gap:6px}.pp-q input{flex:1}
+.pp-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;max-height:460px;overflow:auto}
+.pp-list>li{border:1px solid var(--line,#e3e8f3);border-radius:12px;padding:10px 12px}.pp-list>li.on{border-color:var(--primary,#3346d3);background:color-mix(in srgb,var(--primary,#3346d3) 6%,transparent)}
+.pp-list label{display:flex!important;flex-direction:row!important;gap:10px;align-items:flex-start;cursor:pointer;font-weight:400}
+.pp-list label input[type="checkbox"]{width:18px!important;height:18px!important;flex:0 0 18px;margin:3px 0 0!important}
+.pp-list p{margin:0 0 6px;font-size:14px;line-height:1.45;white-space:pre-wrap}.pp-list ol{margin:0 0 4px;padding-left:22px;font-size:13px}.pp-list ol li.ok{font-weight:700;color:var(--o-good,#1f9d6b)}
+.pp-list small{color:var(--muted,#5d6675);font-size:12px}
+.pp-foot{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:14px}
+@media (max-width:700px){.pp-filters{grid-template-columns:1fr}}

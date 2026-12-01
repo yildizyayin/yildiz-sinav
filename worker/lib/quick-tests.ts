@@ -483,6 +483,7 @@ export async function handleQuickTests(request: Request, env: Env): Promise<Resp
   const p = url.pathname, m = request.method;
   if (p === '/api/quick-tests' && m === 'GET') return listTests(env, user, url);
   if (p === '/api/quick-tests' && m === 'POST') return createTest(request, env, user);
+  { const { handlePoolPicker } = await import('./quick-test-pool'); const r = await handlePoolPicker(env, user, url, m); if (r) return r; }
   let x = p.match(/^\/api\/quick-tests\/from-studio\/([^/]+)$/); if (x && m === 'POST') return fromStudio(env, user, x[1], request);
   x = p.match(/^\/api\/quick-tests\/([^/]+)(?:\/(.+))?$/);
   if (!x) return fail(404, 'NOT_FOUND', 'Yol bulunamadı.');
@@ -493,6 +494,7 @@ export async function handleQuickTests(request: Request, env: Env): Promise<Resp
   if (!rest && m === 'PATCH') return updateTest(request, env, user, t);
   if (!rest && m === 'DELETE') { await env.DB.batch([env.DB.prepare(`UPDATE quick_tests SET status='ARCHIVED',updated_at=CURRENT_TIMESTAMP WHERE id=?`).bind(t.id), env.DB.prepare(`UPDATE quick_test_sessions SET status='CLOSED' WHERE test_id=?`).bind(t.id)]); return json({ ok: true }); }
   if (rest === 'questions' && m === 'POST') return addImageQuestion(request, env, user, t);
+  if (rest === 'bank-questions' && m === 'POST') { const locked = await editLock(env, t); if (locked) return locked; const count = Number((await one<any>(env.DB.prepare('SELECT count(*) c FROM quick_test_questions WHERE test_id=?').bind(t.id)))?.c || 0); const { addBankQuestions } = await import('./quick-test-pool'); return addBankQuestions(request, env, user, t, MAX_QUESTIONS - count); }
   if (rest === 'order' && m === 'PUT') return reorder(request, env, t);
   if (rest === 'copy' && m === 'POST') return copyTest(env, user, t);
   let y = rest.match(/^questions\/([^/]+)$/);
