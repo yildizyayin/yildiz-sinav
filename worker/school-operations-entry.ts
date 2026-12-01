@@ -33,6 +33,16 @@ async function attendance(request:Request,env:Env,user:AuthUser){
   return json({ok:true,classroom,session,sessionType,periodNo,students,history});
 }
 
+/** The same checks setSessionOutcomes makes, run before the attendance is written so a wrong choice saves nothing. */
+async function setSessionOutcomesCheck(env:Env,subjectId:string|null,grade:number|null,outcomeIds:unknown[]){
+  const{MAX_OUTCOMES}=await import('./lib/lesson-flow');
+  const ids=[...new Set(outcomeIds.map(String).filter(Boolean))];
+  if(ids.length>MAX_OUTCOMES)return `Bir derste en fazla ${MAX_OUTCOMES} kazanım seçilebilir.`;
+  const rows=await all<any>(env.DB.prepare(`SELECT subject_id,grade_level FROM outcomes WHERE active=1 AND id IN (${ids.map(()=>'?').join(',')})`).bind(...ids));
+  if(rows.length!==ids.length||rows.some(r=>(subjectId&&r.subject_id!==subjectId)||(grade&&Number(r.grade_level)!==Number(grade))))return 'Seçilen kazanım bu sınıfın düzeyine ve dersine ait değil.';
+  return null;
+}
+
 async function saveAttendance(request:Request,env:Env,user:AuthUser){
   const body=await request.json<any>().catch(()=>({})),classId=String(body.classId||''),date=String(body.date||''),sessionType=body.sessionType==='PERIOD'?'PERIOD':'DAILY',periodNo=sessionType==='PERIOD'?Number(body.periodNo||1):0;
   if(!classId||!validAttendanceDate(date)||!Array.isArray(body.records))return badRequest('Sınıf, tarih ve yoklama kayıtları zorunludur.');
@@ -52,8 +62,14 @@ async function saveAttendance(request:Request,env:Env,user:AuthUser){
   if(changed.length&&reason.length<5)return json({ok:false,error:{code:'CORRECTION_REASON_REQUIRED',message:'Kaydedilmiş yoklamayı değiştirmek için düzeltme gerekçesi yazın.',details:{changed:changed.length}}},400);
   const statements=[env.DB.prepare(`INSERT INTO attendance_period_sessions(id,institution_id,class_id,attendance_date,session_type,period_no,subject_id,status,created_by,completed_at,updated_at) VALUES(?,?,?,?,?,?,?,'COMPLETED',?,CURRENT_TIMESTAMP,CURRENT_TIMESTAMP) ON CONFLICT(class_id,attendance_date,session_type,period_no) DO UPDATE SET subject_id=excluded.subject_id,status='COMPLETED',completed_at=CURRENT_TIMESTAMP,updated_at=CURRENT_TIMESTAMP`).bind(sessionId,classroom.institution_id,classId,date,sessionType,periodNo,body.subjectId||null,user.id)];
   for(const record of body.records){statements.push(env.DB.prepare(`INSERT INTO attendance_period_records(session_id,student_id,attendance_status,minutes_late,note,recorded_by,change_reason,recorded_at) VALUES(?,?,?,?,?,?,?,CURRENT_TIMESTAMP) ON CONFLICT(session_id,student_id) DO UPDATE SET attendance_status=excluded.attendance_status,minutes_late=excluded.minutes_late,note=excluded.note,recorded_by=excluded.recorded_by,change_reason=excluded.change_reason,recorded_at=CURRENT_TIMESTAMP WHERE attendance_period_records.attendance_status IS NOT excluded.attendance_status OR attendance_period_records.minutes_late IS NOT excluded.minutes_late OR attendance_period_records.note IS NOT excluded.note`).bind(sessionId,record.studentId,record.status,record.status==='LATE'?Math.max(0,Math.min(180,Number(record.minutesLate||0))):0,String(record.note||'').slice(0,240)||null,user.id,changed.includes(record)?reason:null));if(record.status!=='ABSENT')statements.push(env.DB.prepare(`UPDATE attendance_notification_outbox SET status='SKIPPED',error_code='ATTENDANCE_CORRECTED' WHERE session_id=? AND student_id=? AND status='PENDING'`).bind(sessionId,record.studentId));if(record.status==='ABSENT')statements.push(env.DB.prepare(`INSERT OR IGNORE INTO attendance_notification_outbox(id,session_id,student_id,channel,template_key) VALUES(?,?,?,'WHATSAPP','ATTENDANCE_ABSENT_SECURE')`).bind(`ano_${sessionId}_${record.studentId}`,sessionId,record.studentId));}
+  // Kazanımlı ders yoklaması (1 Dec 2026): checked before anything is written
+  if(Array.isArray(body.outcomeIds)&&sessionType!=='PERIOD')return badRequest('Kazanım yalnız ders yoklamasında seçilir.');
+  const{setSessionOutcomes}=await import('./lib/lesson-flow');
+  const grade=(await one<any>(env.DB.prepare('SELECT grade_level FROM classes WHERE id=?').bind(classId)))?.grade_level??null;
+  if(Array.isArray(body.outcomeIds)&&body.outcomeIds.length){const probe=await setSessionOutcomesCheck(env,body.subjectId||null,grade,body.outcomeIds);if(probe)return badRequest(probe);}
   await env.DB.batch(statements);await audit(env.DB,user.id,classroom.institution_id,changed.length?'ATTENDANCE_CORRECTED':'ATTENDANCE_SAVED','ATTENDANCE_SESSION',sessionId,{classId,date,sessionType,periodNo,recordCount:body.records.length,corrected:changed.length,...(changed.length?{reason}:{})});
-  return json({ok:true,sessionId,recordCount:body.records.length,corrected:changed.length});
+  const outcomes=sessionType==='PERIOD'?await setSessionOutcomes(env,user,sessionId,body.subjectId||null,grade,body.outcomeIds):{ok:true,count:null};
+  return json({ok:true,sessionId,recordCount:body.records.length,corrected:changed.length,outcomeCount:'count' in outcomes?outcomes.count:null});
 }
 
 /** A061: a student sees their own attendance; a parent sees their linked children's. Teacher notes are not shown. */
@@ -77,6 +93,7 @@ export default {
  async fetch(request:Request,env:Env,ctx:ExecutionContext):Promise<Response>{
   const path=new URL(request.url).pathname;
   if(path==='/api/school/attendance/my'&&request.method==='GET'){const user=await userFor(request,env);if(!user)return unauthenticated();return myAttendance(env,user);}
+  if(path.startsWith('/api/school/lesson/')){const user=await userFor(request,env);if(!user)return unauthenticated();const{handleLessonFlow}=await import('./lib/lesson-flow');const r=await handleLessonFlow(env,user,request);if(r)return r;}
   if(path==='/api/school/attendance'){
    const user=await userFor(request,env);if(!user)return unauthenticated();
    if(request.method==='GET')return attendance(request,env,user);

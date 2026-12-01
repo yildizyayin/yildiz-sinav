@@ -1,13 +1,30 @@
-/* Teacher home "Bugün" section (owner, 9 Nov: iş odaklı sade). Uses the panel's own colour variables. */
-.teacher-today{margin:4px 0 20px}
-.teacher-today-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
-.teacher-today-card{display:flex;flex-direction:column;gap:10px;margin:0}
-.teacher-today-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-.teacher-today-head h3{margin:0;font-size:17px}
-.teacher-today-card p{margin:0}
-.teacher-today-card .muted{color:var(--muted,#59666c)}
-.teacher-today-card .ok-text{color:#166534;font-weight:600}
-.teacher-today-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
-.teacher-today-list li{display:flex;flex-direction:column;gap:2px;padding:10px 12px;border-radius:12px;background:var(--workspace-soft,#f4f7f6);border:1px solid var(--border,#e5e9e7)}
-.teacher-today-list li span{font-weight:600;font-size:14px;line-height:1.35}
-.teacher-today-list li small{color:var(--muted,#59666c);font-size:12px}
+/* Öğretmenin Bugün ekranı (1 Dec 2026) */
+.tt{display:flex;flex-direction:column;gap:20px}
+.tt-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px}
+.tt-head small{font-size:13px;color:var(--o-soft,#5d6675);font-weight:600}.tt-head h1{margin:4px 0;font-size:32px;font-weight:800;letter-spacing:-.6px;color:var(--o-ink,#121a33)}.tt-head p{margin:0;color:var(--o-soft,#5d6675)}
+.tt-quick{display:flex;flex-wrap:wrap;gap:8px}
+.tt-quick a{display:inline-flex;align-items:center;gap:7px;height:40px;padding:0 14px;border-radius:12px;background:var(--o-surface,#fff);border:1px solid var(--o-line,#e3e8f3);color:var(--o-ink,#121a33);font-weight:700;font-size:14px;text-decoration:none}
+.tt-quick a:first-child{background:linear-gradient(90deg,var(--o-accent,#3346d3),color-mix(in srgb,var(--o-accent,#3346d3) 55%,var(--o-accent2,#00b3c7)));color:#fff;border-color:transparent}
+.tt-sec{background:var(--o-surface,#fff);border:1px solid var(--o-line,#e3e8f3);border-radius:20px;padding:18px 20px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--o-glow,none)}
+.tt-sec h2{margin:0;font-size:18px;display:flex;align-items:center;gap:8px;color:var(--o-ink,#121a33)}
+.tt-lessons{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.tt-lesson{border-radius:16px;padding:14px 16px;border:1px solid var(--o-line,#e3e8f3);background:var(--o-surface2,#f7f8fd);display:flex;flex-direction:column;gap:8px}
+.tt-lesson.done{opacity:.8}
+.tt-lesson-top{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:15px}
+.tt-period{font-weight:800;padding:3px 9px;border-radius:999px;background:var(--o-on,#eef1ff);font-size:13px}
+.tt-subject{color:var(--o-soft,#5d6675);font-size:14px}.tt-badge{margin-left:auto;font-size:12px;font-weight:700;color:var(--o-good,#1f9d6b)}
+.tt-lesson p{margin:0;font-size:15px;line-height:1.45;color:var(--o-ink,#121a33)}.tt-lesson small{color:var(--o-soft,#5d6675);font-size:13px}
+.tt-go{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border-radius:10px;background:var(--o-accent,#3346d3);color:#fff!important;font-weight:700;font-size:14px;text-decoration:none}
+.tt-empty p{margin:0;line-height:1.5}.tt-start{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.tt-start a{padding:8px 12px;border-radius:10px;border:1px solid var(--o-line,#e3e8f3);font-weight:700;font-size:14px;text-decoration:none;color:var(--o-ink,#121a33)}
+.tt-two{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:16px}
+@media (max-width:980px){.tt-two{grid-template-columns:1fr}}
+.tt-classes{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.tt-classes li{display:grid;grid-template-columns:70px 1fr auto 80px;gap:10px;align-items:center;font-size:14px;padding-bottom:8px;border-bottom:1px solid var(--o-line,#eef0f3)}
+.tt-pts{display:flex;gap:4px}.tt-pts b{font-size:12px;padding:2px 7px;border-radius:7px;background:var(--o-on,#eef1ff)}
+.tt-pts b.good{background:#e5f4ec;color:#1f7a4d}.tt-pts b.mid{background:#fdf1d8;color:#8a5a00}.tt-pts b.low{background:#fde8e6;color:#b42318}
+.tt-classes em{font-style:normal;font-size:12px;font-weight:700}.tt-classes em.up{color:var(--o-good,#1f9d6b)}.tt-classes em.down{color:var(--o-bad,#d6364f)}
+.tt-nibiru{background:linear-gradient(135deg,var(--o-accent,#3346d3),color-mix(in srgb,var(--o-accent,#3346d3) 40%,var(--o-accent2,#00b3c7)))!important;color:#fff;border:0!important}
+.tt-nibiru h2{color:#fff!important}.tt-nibiru ol{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.45}
+.tt-nibiru a{margin-left:6px;padding:2px 8px;border-radius:999px;background:rgba(255,255,255,.2);color:#fff!important;font-size:12px;font-weight:700;text-decoration:none}
+.tt-nibiru small,.tt-nibiru .muted{opacity:.8;color:#fff!important}
