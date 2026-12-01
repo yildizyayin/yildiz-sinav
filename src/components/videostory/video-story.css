@@ -29,6 +29,12 @@
 .vs-cloze{font-size:clamp(17px,2.3vw,21px);line-height:2.1;margin:0 0 6px}
 .vs-cloze input,.vs-num,.vs-steps input{font:inherit;font-weight:800;color:#fff;background:rgba(77,212,230,.14);border:0;border-bottom:2px dashed #4dd4e6;border-radius:8px 8px 0 0;padding:2px 10px;width:7ch;text-align:center}
 .vs-num{font-size:24px;width:6ch}
+/* the app themes paint every input (white box, theme ink, sometimes white ink): inside the story the boxes keep their own
+   look in every theme — a light box with dark, bold text that is always readable on the dark picture */
+.vs.vs .vs-cloze input,.vs.vs input.vs-num,.vs.vs .vs-steps input{background:#f4f8ff!important;color:#14215a!important;-webkit-text-fill-color:#14215a;caret-color:#2b6fd6;
+  border:0!important;border-bottom:3px solid #4dd4e6!important;border-radius:10px 10px 4px 4px!important;box-shadow:none!important;font-weight:800;min-height:40px}
+.vs.vs .vs-cloze input:focus,.vs.vs input.vs-num:focus,.vs.vs .vs-steps input:focus{background:#fff!important;border-bottom-color:#ffd166!important;box-shadow:0 0 0 3px rgba(255,209,102,.45)!important;outline:none}
+.vs.vs .vs-cloze input::placeholder,.vs.vs input.vs-num::placeholder,.vs.vs .vs-steps input::placeholder{color:#7c88a8;-webkit-text-fill-color:#7c88a8}
 .vs-unit{font-weight:800;color:var(--soft)}
 .vs-steps{margin:0 0 6px;padding-left:22px;display:grid;gap:8px}
 .vs-steps label{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-weight:700}
