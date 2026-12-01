@@ -30,7 +30,8 @@ async function attendance(request:Request,env:Env,user:AuthUser){
   const session=await one<any>(env.DB.prepare(`SELECT id,status,session_type,period_no,subject_id,updated_at FROM attendance_period_sessions WHERE class_id=? AND attendance_date=? AND session_type=? AND period_no=?`).bind(classId,date,sessionType,periodNo));
   const students=await all<any>(env.DB.prepare(`SELECT s.id,s.first_name,s.last_name,e.student_number,coalesce(r.attendance_status,'PRESENT') attendance_status,coalesce(r.minutes_late,0) minutes_late,r.note FROM student_enrollments e JOIN student_entities s ON s.id=e.student_id LEFT JOIN attendance_period_records r ON r.student_id=s.id AND r.session_id=? WHERE e.class_id=? AND e.status='ACTIVE' AND s.status='ACTIVE' ORDER BY cast(e.student_number as integer),s.normalized_name`).bind(session?.id||'',classId));
   const history=session?await all<any>(env.DB.prepare(`SELECT h.student_id,h.previous_status,h.new_status,h.change_reason,h.changed_at,u.display_name changed_by_name FROM attendance_record_history h LEFT JOIN users u ON u.id=h.changed_by WHERE h.session_id=? ORDER BY h.id`).bind(session.id)):[];
-  return json({ok:true,classroom,session,sessionType,periodNo,students,history});
+  const approval=session?await (await import('./lib/attendance-approval')).approvalStatus(env,session.id):null;
+  return json({ok:true,classroom,session,sessionType,periodNo,students,history,approval});
 }
 
 /** The same checks setSessionOutcomes makes, run before the attendance is written so a wrong choice saves nothing. */
@@ -69,7 +70,9 @@ async function saveAttendance(request:Request,env:Env,user:AuthUser){
   if(Array.isArray(body.outcomeIds)&&body.outcomeIds.length){const probe=await setSessionOutcomesCheck(env,body.subjectId||null,grade,body.outcomeIds);if(probe)return badRequest(probe);}
   await env.DB.batch(statements);await audit(env.DB,user.id,classroom.institution_id,changed.length?'ATTENDANCE_CORRECTED':'ATTENDANCE_SAVED','ATTENDANCE_SESSION',sessionId,{classId,date,sessionType,periodNo,recordCount:body.records.length,corrected:changed.length,...(changed.length?{reason}:{})});
   const outcomes=sessionType==='PERIOD'?await setSessionOutcomes(env,user,sessionId,body.subjectId||null,grade,body.outcomeIds):{ok:true,count:null};
-  return json({ok:true,sessionId,recordCount:body.records.length,corrected:changed.length,outcomeCount:'count' in outcomes?outcomes.count:null});
+  // Yoklama onayı (1 Dec 2026): a teacher's attendance waits for the manager; a manager's is approved and parents told
+  const{submitForApproval}=await import('./lib/attendance-approval');const approval=await submitForApproval(env,user,sessionId,classroom.institution_id);
+  return json({ok:true,sessionId,recordCount:body.records.length,corrected:changed.length,outcomeCount:'count' in outcomes?outcomes.count:null,approval:approval.approval,notified:approval.notified});
 }
 
 /** A061: a student sees their own attendance; a parent sees their linked children's. Teacher notes are not shown. */
@@ -93,6 +96,7 @@ export default {
  async fetch(request:Request,env:Env,ctx:ExecutionContext):Promise<Response>{
   const path=new URL(request.url).pathname;
   if(path==='/api/school/attendance/my'&&request.method==='GET'){const user=await userFor(request,env);if(!user)return unauthenticated();return myAttendance(env,user);}
+  if(path==='/api/school/attendance/approvals'){const user=await userFor(request,env);if(!user)return unauthenticated();const{handleAttendanceApproval}=await import('./lib/attendance-approval');const r=await handleAttendanceApproval(env,user,request);if(r)return r;}
   if(path.startsWith('/api/school/lesson/')){const user=await userFor(request,env);if(!user)return unauthenticated();const{handleLessonFlow}=await import('./lib/lesson-flow');const r=await handleLessonFlow(env,user,request);if(r)return r;}
   if(path==='/api/school/attendance'){
    const user=await userFor(request,env);if(!user)return unauthenticated();

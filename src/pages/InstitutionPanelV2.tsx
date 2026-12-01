@@ -5,6 +5,7 @@ import { useAuth } from '../auth';
 import { LogoUpload, useBrand } from '../components/InstitutionLogo';
 import './institution-home.css';
 import { openPeek } from '../components/PeekCard';
+import { AttendanceApprovals } from '../components/AttendanceApprovals';
 
 // same words as the exam center (ExamCenterHub)
 const EXAM_STATUS: Record<string, string> = {DRAFT:'Taslak',ACTIVE:'Hazır',CLOSED:'Kapandı',ARCHIVED:'Arşivde'};
@@ -67,6 +68,7 @@ export function InstitutionPanelV2() {
       <div className="inst-stat"><span>Aktif sınav</span><strong>{card('Aktif Sınav')}</strong><small>{card('Bekleyen Optik') ? `${card('Bekleyen Optik')} okuma bekliyor` : 'Bekleyen okuma yok'}</small></div>
       <div className="inst-stat"><span>Föy</span><strong>{card('Atanmış Föy')}</strong><small>{card('Yayınlanmış Föy')} yayınlanmış föy</small></div>
     </section>
+    <AttendanceApprovals />
     <div className="inst-row">
       <section className="inst-card inst-tasks" aria-labelledby="inst-today-title">
         <div className="inst-card-head"><h2 id="inst-today-title">Bugün yapılacaklar</h2><span>{tasks.length ? `${tasks.length} iş` : ''}</span></div>
