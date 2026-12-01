@@ -1,0 +1,72 @@
+/* Yeni oyunlar (1 Dec 2026): Gezegen Kartları, Uzay Telsizi, Yörünge Hesabı, Kara Delik. Same deep-space stage. */
+
+/* Gezegen Kartları */
+.am-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;padding:16px;perspective:900px}
+.ua[data-band="a"] .am-cards{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.am-card{position:relative;aspect-ratio:3/4;border:0;background:none;padding:0;border-radius:18px}
+.am-in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .5s cubic-bezier(.3,1.3,.5,1)}
+.am-card.up .am-in{transform:rotateY(180deg)}
+.am-back,.am-front{position:absolute;inset:0;border-radius:18px;backface-visibility:hidden;display:grid;place-items:center;border:1px solid var(--line)}
+.am-back{background:radial-gradient(circle at 30% 25%,#3a4cc8,#151f63 70%);box-shadow:inset 0 0 0 4px rgba(255,255,255,.06)}
+.am-back i{width:46%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffd9a8,#ff8a3d 55%,#a44a12);box-shadow:0 0 18px rgba(255,170,90,.5);position:relative}
+.am-back i::after{content:"";position:absolute;inset:38% -22%;border:3px solid rgba(255,255,255,.55);border-radius:50%;transform:rotate(-18deg)}
+.am-front{transform:rotateY(180deg);background:linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.05));padding:10px;font-weight:800;font-size:15px;line-height:1.25;text-align:center;color:var(--ink)}
+.ua[data-band="a"] .am-front{font-size:17px}
+.am-front b{position:absolute;top:6px;left:8px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:var(--pc,#5aa8ff);color:#08102e}
+.am-card.paired .am-front{border-color:var(--pc,#5aa8ff);box-shadow:0 0 0 2px var(--pc,#5aa8ff),0 0 22px color-mix(in srgb,var(--pc,#5aa8ff) 55%,transparent)}
+.am-card.ok .am-front{border-color:var(--good);box-shadow:0 0 0 3px var(--good)}
+.am-card.no .am-front{border-color:var(--bad);box-shadow:0 0 0 3px var(--bad);animation:am-shake .4s}
+.am-cards.win .am-card{animation:am-bob 1.6s ease-in-out infinite}.am-cards.win .am-card:nth-child(2n){animation-delay:-.4s}
+.am-key{list-style:none;margin:0 16px;padding:10px 14px;border-radius:14px;background:var(--panel);border:1px solid var(--line);display:grid;gap:4px;font-weight:700;color:var(--soft)}
+.am-key b{color:var(--ink)}
+
+/* Uzay Telsizi */
+.am-radio{margin:16px;padding:16px 18px;border-radius:20px;background:linear-gradient(180deg,#0f1a4d,#0a1238);border:1px solid var(--line);box-shadow:inset 0 0 40px rgba(77,212,230,.08)}
+.am-wave{display:flex;align-items:center;gap:3px;height:36px;margin-bottom:10px}
+.am-wave i{flex:1;height:30%;border-radius:3px;background:#4dd4e6;opacity:.75;animation:am-wave 1s ease-in-out infinite}
+.am-radio.noisy .am-wave i{background:#ff6b7d;animation-duration:.35s}
+.am-radio.clear .am-wave i{background:var(--good);animation:none;height:18%}
+.am-msg{margin:0;font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:clamp(16px,3.4vw,20px);line-height:2.2;color:#d8f6ff}
+.ua[data-band="a"] .am-msg{font-family:var(--display);font-size:22px}
+.am-tag{display:inline-block;margin-right:8px;padding:0 8px;border-radius:6px;background:rgba(77,212,230,.15);color:#4dd4e6;font-size:12px;font-weight:800;letter-spacing:.06em;vertical-align:middle;line-height:22px}
+.am-slot{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 4px}
+.am-slot input{font:inherit;color:#fff;background:rgba(77,212,230,.12);border:0;border-bottom:2px dashed #4dd4e6;border-radius:8px 8px 0 0;padding:0 8px;min-width:4ch;text-align:center;outline:none}
+.am-slot input:focus{background:rgba(77,212,230,.25);border-bottom-style:solid}
+.am-slot.ok input{border-bottom:2px solid var(--good);color:var(--good)}
+.am-slot.no input{border-bottom:2px solid var(--bad);color:var(--bad);text-decoration:line-through}
+.am-slot small{font-size:13px;line-height:1.2;color:var(--good);font-weight:800}
+
+/* Yörünge Hesabı */
+.am-orbit-wrap{display:grid;grid-template-columns:minmax(160px,240px) 1fr;gap:12px;align-items:center;padding:12px 16px}
+@media (max-width:620px){.am-orbit-wrap{grid-template-columns:1fr}}
+.am-orbit{position:relative;aspect-ratio:1;max-width:240px;width:100%;justify-self:center}
+.am-orbit .planet{position:absolute;left:50%;top:50%;width:24%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#9bd0ff,#2b6fd6 60%,#123a7d);box-shadow:0 0 30px rgba(90,168,255,.5)}
+.am-orbit .ring{position:absolute;left:50%;top:50%;width:calc(24% + 76% * var(--k));aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:2px dashed rgba(150,180,255,.28);transition:border-color .4s}
+.am-orbit .ring.lit{border:2px solid #ffd166;box-shadow:0 0 12px rgba(255,209,102,.35)}
+.am-orbit .arm{position:absolute;inset:0;transform:rotate(calc(var(--lv) * 300deg - 60deg));transition:transform .9s cubic-bezier(.3,1.2,.5,1)}
+.am-orbit .ship{position:absolute;left:50%;top:calc(50% - 12% - 38% * var(--lv));font-size:26px;transform:translate(-50%,-50%) rotate(-45deg);transition:top .9s cubic-bezier(.3,1.2,.5,1)}
+.am-orbit.done .arm{animation:am-spin 3s linear infinite}
+.am-steps{margin:0;padding-left:0;list-style:none;display:grid;gap:8px}
+.am-steps li{padding:10px 12px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
+.am-steps li.ok{border-color:var(--good)}.am-steps li.no{border-color:var(--bad)}
+.am-steps label{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-weight:700}
+.am-steps label span{flex:1;min-width:160px;color:var(--ink)}
+.am-steps input{font:inherit;font-size:18px;width:120px;padding:6px 10px;border-radius:10px;border:1px solid var(--line);background:rgba(255,255,255,.08);color:#fff;text-align:center}
+.am-steps input:disabled{opacity:.55}
+.am-steps small{display:block;margin-top:4px;color:var(--good);font-weight:800}
+
+/* Kara Delik */
+.am-bh{display:grid;gap:4px}
+.am-bh-bar{display:flex;align-items:center;gap:10px;padding:12px 16px 0}
+.am-bh-hole{position:relative;width:46px;height:46px;flex:none;border-radius:50%;background:#000;box-shadow:0 0 calc(8px + 22px * var(--pull)) calc(2px + 6px * var(--pull)) rgba(155,123,255,.55)}
+.am-bh-hole i{position:absolute;inset:-6px;border-radius:50%;border:3px solid transparent;border-top-color:#ff8a3d;border-right-color:#b69cff;animation:am-spin 2.4s linear infinite;opacity:calc(.4 + .6 * var(--pull))}
+.am-bh-track{position:relative;flex:1;height:12px;border-radius:99px;background:rgba(255,255,255,.1)}
+.am-bh-track>i{position:absolute;inset:0 auto 0 0;border-radius:99px;background:linear-gradient(90deg,#b69cff,#5aa8ff,#3ee08f);transition:width .6s cubic-bezier(.3,1.2,.5,1)}
+.am-bh-ship{position:absolute;top:50%;transform:translate(-50%,-55%);font-size:22px;transition:left .6s cubic-bezier(.3,1.2,.5,1)}
+.am-bh-bar small{color:var(--soft);font-weight:800;white-space:nowrap}
+
+@keyframes am-wave{0%,100%{height:20%}50%{height:95%}}
+@keyframes am-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+@keyframes am-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+@keyframes am-spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.am-in,.am-orbit .ship,.am-orbit .arm,.am-bh-track>i,.am-bh-ship{transition:none}.am-wave i,.am-bh-hole i,.am-cards.win .am-card,.am-orbit.done .arm,.am-card.no .am-front{animation:none}}

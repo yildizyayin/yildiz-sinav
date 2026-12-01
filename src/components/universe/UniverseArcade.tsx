@@ -7,6 +7,7 @@ import { OwnRecord } from './MasteryStars';
 import { GoalLine, Reflection } from './Personal';
 import { MysteryGame } from './MysteryGame';
 import { EscapeGame } from './EscapeGame';
+import './arcade-more.css';
 
 /**
  * Öğrenme Evreni animasyonlu oyunlar (owner, 24–25 Nov 2026: "çok güzel olmuş bunun gibi yapalım"; Aşama 0 of the
@@ -32,6 +33,29 @@ export function arcadeGame(data: Session | null, style?: string | null): string 
   const need = game === 'meteor' ? 'QUESTION' : game === 'sky' ? 'PAIRS' : 'SEQUENCE';
   return data.items.every((it) => it.kind === need && !(game === 'sky' && it.content?.mode === 'MEMORY')) ? game : null;
 }
+/**
+ * Yeni oyunlar (owner, 1 Dec 2026: "mini oyunları yapalım, önceliğimiz bu olsun"): the four kinds that had no animated
+ * game get one — Gezegen Kartları (hafıza), Uzay Telsizi (boşluk), Yörünge Hesabı (adım adım), Kara Delik (final).
+ * `arcadeGame` keeps its old answers; this one adds the new games on top of it.
+ */
+const FINAL_KINDS = ['QUESTION', 'PAIRS', 'SEQUENCE', 'CLOZE', 'STEPS'];
+export function arcadeGameV2(data: Session | null, style?: string | null): string | null {
+  const base = arcadeGame(data, style); if (base) return base;
+  const kind = data?.session?.template?.kind, items = data?.items || [];
+  if (!items.length) return null;
+  if (kind === 'MEMORY' && items.every((it) => it.kind === 'PAIRS')) return 'cards';
+  if (kind === 'FILL' && items.every((it) => it.kind === 'CLOZE')) return 'radio';
+  if (kind === 'MATH_STEPS' && items.every((it) => it.kind === 'STEPS')) return 'orbit';
+  if (kind === 'FINAL' && items.every((it) => FINAL_KINDS.includes(it.kind))) return 'blackhole';
+  return null;
+}
+/** Display-only marking of a typed answer after the server has checked it (the server's result is what counts). */
+const norm = (v: unknown) => String(v ?? '').normalize('NFC').replace(/\s+/g, ' ').trim().replace(/^[\s"'(]+|[\s"'.,;:!?)]+$/g, '').toLocaleLowerCase('tr-TR');
+export function looksRight(rule: any, given: unknown) {
+  if (rule?.numeric) { const n = Number(String(given ?? '').replace(/\s/g, '').replace(',', '.')); if (Number.isFinite(n) && Math.abs(n - rule.numeric.value) <= Math.max(1e-9, rule.numeric.tolerance ?? 1e-9)) return true; }
+  const g = norm(given); return !!g && (rule?.accept || []).some((a: string) => norm(a) === g);
+}
+const firstAccept = (rule: any) => rule?.accept?.[0] ?? (rule?.numeric ? String(rule.numeric.value).replace('.', ',') : '');
 const bandOf = (grade: number) => (grade && grade <= 6 ? 'a' : grade && grade <= 8 ? 'b' : 'c');
 const shuffle = <T,>(a: T[]) => { const x = [...a]; for (let i = x.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [x[i], x[j]] = [x[j], x[i]]; } return x; };
 const pick = <T,>(a: T[]) => a[Math.floor(Math.random() * a.length)];
@@ -113,12 +137,12 @@ function StarField() {
 }
 
 export function UniverseArcade({ data, onDone, style }: { data: Session; onDone: (s: Session) => void; style?: string | null }) {
-  const s = data.session, items = data.items, game = arcadeGame(data, style) || 'meteor';
+  const s = data.session, items = data.items, game = arcadeGameV2(data, style) || 'meteor';
   const band = bandOf(Number(s.gradeLevel));
   const [i, setI] = useState(0);
   const [responses, setResponses] = useState<Record<number, any>>({});
   const [stats, setStats] = useState({ correct: 0, combo: 0, best: 0 });
-  const [mood, setMood] = useState<{ m: '' | 'happy' | 'oops'; text: string; n: number }>({ m: '', text: game === 'mystery' ? 'Dedektif, bir dava var! Her ipucu bir soruyla açılıyor.' : game === 'escape' ? 'Kapı kilitli! Eşyaları istediğin sırayla aç, rakamları topla.' : game === 'meteor' ? 'Meteorlar geliyor! Doğru cevabı taşıyana dokun.' : game === 'sky' ? 'Soldaki yıldızı sağdaki eşine sürükle ya da ikisine sırayla dokun.' : 'Parçaları alttan başlayarak yerleştir, sonra roketi kontrol et.', n: 0 });
+  const [mood, setMood] = useState<{ m: '' | 'happy' | 'oops'; text: string; n: number }>({ m: '', text: game === 'mystery' ? 'Dedektif, bir dava var! Her ipucu bir soruyla açılıyor.' : game === 'escape' ? 'Kapı kilitli! Eşyaları istediğin sırayla aç, rakamları topla.' : game === 'meteor' ? 'Meteorlar geliyor! Doğru cevabı taşıyana dokun.' : game === 'sky' ? 'Soldaki yıldızı sağdaki eşine sürükle ya da ikisine sırayla dokun.' : game === 'cards' ? 'Kartları çevir, birbirinin eşi olan iki kartı bul!' : game === 'radio' ? 'Telsiz mesajı kesik geldi! Eksik kelimeleri tamamla, sonra gönder.' : game === 'orbit' ? 'Roketi yörüngeye oturtalım: her adım bir kat yukarı!' : game === 'blackhole' ? 'Kara deliğin çekimi başladı! Her doğru cevap motorlara güç veriyor.' : 'Parçaları alttan başlayarak yerleştir, sonra roketi kontrol et.', n: 0 });
   const [result, setResult] = useState<Session | null>(null);
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
@@ -173,6 +197,10 @@ export function UniverseArcade({ data, onDone, style }: { data: Session; onDone:
       {game === 'meteor' && <Meteor key={item.seq} item={item} band={band} timed={s.timed ? s.secondsPerItem : null} check={check} scored={scored} next={next} last={i + 1 === items.length} busy={busy} />}
       {game === 'sky' && <Sky key={item.seq} item={item} check={check} scored={scored} say={say} next={next} last={i + 1 === items.length} busy={busy} />}
       {game === 'rocket' && <Rocket key={item.seq} item={item} check={check} scored={scored} say={say} next={next} last={i + 1 === items.length} busy={busy} />}
+      {game === 'cards' && <PlanetCards key={item.seq} item={item} check={check} scored={scored} say={say} next={next} last={i + 1 === items.length} busy={busy} />}
+      {game === 'radio' && <Radio key={item.seq} item={item} check={check} scored={scored} say={say} next={next} last={i + 1 === items.length} busy={busy} />}
+      {game === 'orbit' && <Orbit key={item.seq} item={item} check={check} scored={scored} say={say} next={next} last={i + 1 === items.length} busy={busy} />}
+      {game === 'blackhole' && <BlackHole key={item.seq} item={item} band={band} index={i} total={items.length} escaped={stats.correct} check={check} scored={scored} say={say} next={next} last={i + 1 === items.length} busy={busy} />}
     </div>}
     {result && <End result={result} best={stats.best} title={s.template?.title} outcome={s.outcome} onDetails={() => onDone(result)} />}
     {error && <div className="ua-error" role="alert">{error}{!result && i + 1 === items.length && <button type="button" className="ua-ghost" onClick={() => void finish()} disabled={busy}>Yeniden gönder</button>}</div>}
@@ -378,5 +406,164 @@ function End({ result, best, title, outcome, onDetails }: { result: Session; bes
     {outcome?.code && <p className="ua-earned">Bu oyunla çalıştığın kazanım: <b>{outcome.code}</b> {outcome.title}. Cevapların bu kazanımın kanıtı olarak karnene işlendi.</p>}
     <p className="ua-small">XP bir ödüldür; karnende yalnız doğru, yanlış ve boşların sayılır.</p>
     <div className="ua-row"><Link className="ua-next" to="/evren">Haritaya dön</Link><button type="button" className="ua-ghost" onClick={onDetails}>Cevapları gör</button></div>
+  </div>;
+}
+
+type Say = { say: (m: '' | 'happy' | 'oops', t: string) => void };
+const PLANETS = ['#ff8a3d', '#5aa8ff', '#3ee08f', '#b69cff', '#ffd166', '#ff6b7d', '#4dd4e6', '#f4a6ff'];
+
+/* ---------- Gezegen Kartları (hafıza) ---------- */
+function PlanetCards({ item, check, scored, say, next, last, busy }: GameProps & Say) {
+  const c = item.content || {};
+  const L: any[] = c.left || [], R: any[] = c.right || [];
+  const deck = useMemo(() => shuffle([...L.map((x) => ({ ...x, side: 'L' as const })), ...R.map((x) => ({ ...x, side: 'R' as const }))]), [item.seq]);
+  const [pairs, setPairs] = useState<[string, string][]>([]);
+  const [open, setOpen] = useState<any[]>([]);
+  const [res, setRes] = useState<Check | null>(null);
+  const grid = useRef<HTMLDivElement>(null);
+  const pairIndex = (cd: any) => pairs.findIndex((p) => (cd.side === 'L' ? p[0] : p[1]) === cd.id);
+  const isOpen = (cd: any) => open.some((o) => o.id === cd.id && o.side === cd.side);
+  const flip = (cd: any, el: HTMLElement) => {
+    if (res) return;
+    const k = pairIndex(cd);
+    if (k >= 0) { setPairs(pairs.filter((_, j) => j !== k)); sfx.tap(); return; }
+    if (isOpen(cd) || open.length >= 2) return;
+    sfx.tap(); const now = [...open, cd];
+    if (now.length < 2) { setOpen(now); return; }
+    const [a, b] = now;
+    if (a.side === b.side) { setOpen(now); say('oops', 'İki kart aynı türden; bir terim ve bir tanım seçmelisin.'); setTimeout(() => setOpen([]), 800); return; }
+    const l = a.side === 'L' ? a : b, r = a.side === 'L' ? b : a;
+    const nextPairs = [...pairs, [l.id, r.id] as [string, string]];
+    setPairs(nextPairs); setOpen([]);
+    const [x, y] = center(el); burst(x, y, [PLANETS[nextPairs.length % PLANETS.length], '#fff'], 14, 3, 0.04);
+    say('', nextPairs.length === L.length ? 'Bütün kartlar eşlendi. Hazırsan kontrol et!' : `${nextPairs.length}. çift yörüngede.`);
+  };
+  const submit = async () => {
+    const r = await check(item.seq, { pairs }); if (!r) return; setRes(r);
+    scored(r.correct, grid.current, true);
+    say(r.correct ? 'happy' : 'oops', r.correct ? 'Bütün gezegenler doğru eşini buldu!' : 'Kırmızı kartların eşi yanlıştı; doğru eşler aşağıda.');
+    if (r.correct) { const [x, y] = center(grid.current); burst(x, y, PLANETS, 50, 7); }
+  };
+  const key: [string, string][] = res?.key?.pairs || [];
+  const textOf = (side: 'L' | 'R', id: string) => (side === 'L' ? L : R).find((x) => x.id === id)?.text ?? '';
+  return <>
+    <p className="ua-q">{c.prompt || 'Eş kartları bul'}</p>
+    <div ref={grid} className={`am-cards${res?.correct ? ' win' : ''}`} data-n={deck.length}>
+      {deck.map((cd) => {
+        const k = pairIndex(cd), up = k >= 0 || isOpen(cd) || !!res;
+        const p = k >= 0 ? pairs[k] : null;
+        const ok = res && p ? key.some((x) => x[0] === p[0] && x[1] === p[1]) : null;
+        return <button key={`${cd.side}${cd.id}`} type="button" className={`am-card${up ? ' up' : ''}${k >= 0 ? ' paired' : ''}${ok === true ? ' ok' : ok === false ? ' no' : ''}`}
+          style={k >= 0 ? { ['--pc' as any]: PLANETS[k % PLANETS.length] } : undefined} disabled={!!res} onClick={(e) => flip(cd, e.currentTarget)}
+          aria-label={up ? `${cd.text}${k >= 0 ? `, ${k + 1}. çift` : ''}` : 'Kapalı kart'} aria-pressed={k >= 0}>
+          <span className="am-in"><span className="am-back" aria-hidden="true"><i /></span><span className="am-front">{k >= 0 && <b>{k + 1}</b>}{cd.text}</span></span>
+        </button>;
+      })}
+    </div>
+    {res && !res.correct && <ul className="am-key">{key.map(([l, r]) => <li key={l}><b>{textOf('L', l)}</b> ↔ {textOf('R', r)}</li>)}</ul>}
+    <div className="ua-feedback" aria-live="polite">
+      {res ? <><span className={res.correct ? 'good' : 'bad'}>{res.correct ? '✓ Hepsi doğru!' : `Kısmen doğru: %${Math.round((res.partial || 0) * 100)}`}</span>{res.explanation && <span className="why">{res.explanation}</span>}<NextButton last={last} busy={busy} onClick={next} label="Yeni kartlar" /></>
+        : pairs.length === L.length && L.length > 0 ? <NextButton last={false} busy={busy} onClick={() => void submit()} label="✨ Kontrol et" />
+          : <button type="button" className="ua-ghost" onClick={next} disabled={busy}>{last ? 'Boş bırak, bitir' : 'Boş bırak, geç'}</button>}
+    </div>
+  </>;
+}
+
+/* ---------- Uzay Telsizi (boşluk doldurma) ---------- */
+function Radio({ item, check, scored, say, next, last, busy }: GameProps & Say) {
+  const c = item.content || {};
+  const parts = String(c.text || '').split(/(\[[A-Za-z0-9_-]+\])/g);
+  const ids = parts.map((p) => p.match(/^\[([A-Za-z0-9_-]+)\]$/)?.[1]).filter(Boolean) as string[];
+  const [blanks, setBlanks] = useState<Record<string, string>>({});
+  const [res, setRes] = useState<Check | null>(null);
+  const box = useRef<HTMLDivElement>(null);
+  const filled = ids.every((id) => (blanks[id] || '').trim());
+  const submit = async () => {
+    const r = await check(item.seq, { blanks }); if (!r) return; setRes(r);
+    scored(r.correct, box.current, true);
+    say(r.correct ? 'happy' : 'oops', r.correct ? 'Mesaj tertemiz ulaştı! Üs seni duydu.' : 'Mesajın bir kısmı parazitli gitti; doğru kelimeler yeşil yazıldı.');
+    if (r.correct) { const [x, y] = center(box.current); burst(x, y, ['#4dd4e6', '#fff', '#3ee08f'], 40, 6); }
+  };
+  const rules = res?.key?.blanks || {};
+  return <>
+    <p className="ua-q">{c.prompt || 'Kesik mesajı tamamla'}</p>
+    <div ref={box} className={`am-radio${res ? (res.correct ? ' clear' : ' noisy') : ''}`}>
+      <div className="am-wave" aria-hidden="true">{Array.from({ length: 24 }, (_, k) => <i key={k} style={{ animationDelay: `${(k % 8) * -0.12}s` }} />)}</div>
+      <p className="am-msg"><span className="am-tag">📡 ÜS → GEMİ</span>{parts.map((p, k) => {
+        const m = p.match(/^\[([A-Za-z0-9_-]+)\]$/); if (!m) return <span key={k}>{p}</span>;
+        const id = m[1]; const ok = res ? looksRight(rules[id], blanks[id]) : null;
+        return <span key={k} className={`am-slot${ok === true ? ' ok' : ok === false ? ' no' : ''}`}>
+          <input aria-label={`Boşluk ${ids.indexOf(id) + 1}`} value={blanks[id] || ''} disabled={!!res} autoComplete="off" spellCheck={false} size={Math.max(6, (blanks[id] || '').length + 1)}
+            onChange={(e) => setBlanks({ ...blanks, [id]: e.target.value })} onKeyDown={(e) => { if (e.key === 'Enter' && filled && !res) void submit(); }} />
+          {ok === false && <small>{firstAccept(rules[id])}</small>}
+        </span>;
+      })}</p>
+    </div>
+    <div className="ua-feedback" aria-live="polite">
+      {res ? <><span className={res.correct ? 'good' : 'bad'}>{res.correct ? '✓ Mesaj ulaştı!' : `Kısmen doğru: %${Math.round((res.partial || 0) * 100)}`}</span>{res.explanation && <span className="why">{res.explanation}</span>}<NextButton last={last} busy={busy} onClick={next} label="Yeni mesaj" /></>
+        : filled ? <NextButton last={false} busy={busy} onClick={() => void submit()} label="📡 Gönder" />
+          : <button type="button" className="ua-ghost" onClick={next} disabled={busy}>{last ? 'Boş bırak, bitir' : 'Boş bırak, geç'}</button>}
+    </div>
+  </>;
+}
+
+/* ---------- Yörünge Hesabı (adım adım) ---------- */
+function Orbit({ item, check, scored, say, next, last, busy }: GameProps & Say) {
+  const c = item.content || {};
+  const steps: any[] = c.steps || [];
+  const [vals, setVals] = useState<Record<string, string>>({});
+  const [res, setRes] = useState<Check | null>(null);
+  const space = useRef<HTMLDivElement>(null);
+  const done = steps.filter((st, k) => (vals[st.id] || '').trim() && steps.slice(0, k).every((p) => (vals[p.id] || '').trim())).length;
+  const rules = res?.key?.steps || {};
+  const reached = res ? steps.findIndex((st) => !looksRight(rules[st.id], vals[st.id])) : -1;
+  const level = res ? (reached < 0 ? steps.length : reached) : done;
+  const submit = async () => {
+    const r = await check(item.seq, { steps: vals }); if (!r) return; setRes(r);
+    scored(r.correct, space.current, true);
+    say(r.correct ? 'happy' : 'oops', r.correct ? 'Yörüngeye oturduk! Bütün hesaplar doğru.' : 'Roket bir adımda takıldı; doğru değer o adımın yanında.');
+    if (r.correct) { sfx.launch(); const [x, y] = center(space.current); burst(x, y, ['#ffd166', '#5aa8ff', '#fff'], 50, 7); }
+  };
+  return <>
+    <p className="ua-q">{c.problem}</p>
+    <div className="am-orbit-wrap">
+      <div ref={space} className={`am-orbit${res?.correct ? ' done' : ''}`} style={{ ['--lv' as any]: steps.length ? level / steps.length : 0 }} aria-hidden="true">
+        {steps.map((_, k) => <i key={k} className={`ring${k < level ? ' lit' : ''}`} style={{ ['--k' as any]: (k + 1) / steps.length }} />)}
+        <span className="planet" /><span className="arm"><span className="ship">🚀</span></span>
+      </div>
+      <ol className="am-steps">{steps.map((st, k) => {
+        const open = k === 0 || (vals[steps[k - 1].id] || '').trim();
+        const ok = res ? looksRight(rules[st.id], vals[st.id]) : null;
+        return <li key={st.id} className={ok === true ? 'ok' : ok === false ? 'no' : ''}>
+          <label><span>{k + 1}. {st.prompt}</span>
+            <input inputMode="decimal" value={vals[st.id] || ''} disabled={!!res || !open} autoComplete="off" onChange={(e) => setVals({ ...vals, [st.id]: e.target.value })}
+              onKeyDown={(e) => { if (e.key === 'Enter' && !res && done === steps.length) void submit(); }} /></label>
+          {ok === false && <small>Doğrusu: {firstAccept(rules[st.id])}</small>}
+        </li>;
+      })}</ol>
+    </div>
+    <div className="ua-feedback" aria-live="polite">
+      {res ? <><span className={res.correct ? 'good' : 'bad'}>{res.correct ? '🛰 Yörüngede!' : `Kısmen doğru: %${Math.round((res.partial || 0) * 100)}`}</span>{res.explanation && <span className="why">{res.explanation}</span>}<NextButton last={last} busy={busy} onClick={next} label="Yeni görev" /></>
+        : done === steps.length && steps.length > 0 ? <NextButton last={false} busy={busy} onClick={() => void submit()} label="🚀 Hesabı kontrol et" />
+          : <button type="button" className="ua-ghost" onClick={next} disabled={busy}>{last ? 'Boş bırak, bitir' : 'Boş bırak, geç'}</button>}
+    </div>
+  </>;
+}
+
+/* ---------- Kara Delik (final): every kind in one escape ---------- */
+function BlackHole({ item, band, index, total, escaped, ...g }: GameProps & Say & { band: string; index: number; total: number; escaped: number }) {
+  const pull = total ? Math.max(0, 1 - escaped / total) : 1;
+  const inner = item.kind === 'QUESTION' ? <Meteor item={item} band={band === 'a' ? 'b' : band} timed={null} {...g} />
+    : item.kind === 'PAIRS' ? (item.content?.mode === 'MEMORY' ? <PlanetCards item={item} {...g} /> : <Sky item={item} {...g} />)
+      : item.kind === 'SEQUENCE' ? <Rocket item={item} {...g} />
+        : item.kind === 'CLOZE' ? <Radio item={item} {...g} />
+          : <Orbit item={item} {...g} />;
+  return <div className="am-bh" style={{ ['--pull' as any]: pull }}>
+    <div className="am-bh-bar" aria-label={`Kaçış: ${escaped} / ${total}`}>
+      <span className="am-bh-hole" aria-hidden="true"><i /></span>
+      <div className="am-bh-track"><i style={{ width: `${Math.round((escaped / Math.max(1, total)) * 100)}%` }} /><span className="am-bh-ship" style={{ left: `${Math.round((escaped / Math.max(1, total)) * 100)}%` }} aria-hidden="true">🛸</span></div>
+      <small>{index + 1}/{total} · {escaped} doğru</small>
+    </div>
+    {inner}
   </div>;
 }
