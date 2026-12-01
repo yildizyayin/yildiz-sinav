@@ -6,6 +6,7 @@ import { useAuth } from '../auth';
 import { PeekLink } from '../components/PeekCard';
 import { lessonSentence } from '../components/LessonFlow';
 import { MakeupSuggestions } from '../components/MakeupSuggestions';
+import { BranchCorner } from '../components/BranchCorner';
 import { WhileAway } from '../components/WhileAway';
 import './teacher-bugun.css';
 
@@ -64,6 +65,7 @@ export function TeacherToday() {
     </section>
 
     <MakeupSuggestions />
+    <BranchCorner />
 
     <div className="tt-two">
       <section className="tt-sec" aria-labelledby="tt-classes">

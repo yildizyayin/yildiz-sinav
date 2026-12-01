@@ -97,7 +97,7 @@ export default {
   const path=new URL(request.url).pathname;
   if(path==='/api/school/attendance/my'&&request.method==='GET'){const user=await userFor(request,env);if(!user)return unauthenticated();return myAttendance(env,user);}
   if(path==='/api/school/attendance/approvals'){const user=await userFor(request,env);if(!user)return unauthenticated();const{handleAttendanceApproval}=await import('./lib/attendance-approval');const r=await handleAttendanceApproval(env,user,request);if(r)return r;}
-  if(path.startsWith('/api/school/lesson/')){const user=await userFor(request,env);if(!user)return unauthenticated();{const{handleMissedOutcomes}=await import('./lib/missed-outcomes');const m=await handleMissedOutcomes(env,user,request);if(m)return m;}const{handleLessonFlow}=await import('./lib/lesson-flow');const r=await handleLessonFlow(env,user,request);if(r)return r;}
+  if(path.startsWith('/api/school/lesson/')){const user=await userFor(request,env);if(!user)return unauthenticated();{const{handleMissedOutcomes}=await import('./lib/missed-outcomes');const m=await handleMissedOutcomes(env,user,request);if(m)return m;}{const{handleBranchCorner}=await import('./lib/branch-corner');const b=await handleBranchCorner(env,user,request);if(b)return b;}const{handleLessonFlow}=await import('./lib/lesson-flow');const r=await handleLessonFlow(env,user,request);if(r)return r;}
   if(path==='/api/school/attendance'){
    const user=await userFor(request,env);if(!user)return unauthenticated();
    if(request.method==='GET')return attendance(request,env,user);
