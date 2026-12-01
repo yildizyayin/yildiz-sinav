@@ -16,9 +16,11 @@ const list = await (await fetch(`${API}/models?pageSize=200`, { headers: { 'x-go
 const tts = (list.models || []).map((m) => m.name.replace('models/', '')).filter((n) => /tts/i.test(n));
 console.log('TTS modelleri:', tts.join(', ') || '(yok)');
 const rank = (n) => (/flash/.test(n) ? 0 : 10) + (/lite/.test(n) ? 3 : 0) + (/preview/.test(n) ? 1 : 0) - (parseFloat((n.match(/(\d+(\.\d+)?)/) || [0, 0])[1]) || 0) / 100;
-const model = process.env.TTS_MODEL || tts.sort((a, b) => rank(a) - rank(b))[0];
+// each TTS model has its own free daily quota: when one is spent, the next one (same prebuilt voices) continues
+const models = process.env.TTS_MODEL ? [process.env.TTS_MODEL] : tts.sort((a, b) => rank(a) - rank(b));
+let mi = 0; let model = models[0];
 if (!model) { console.log('TTS modeli bulunamadı.'); process.exit(4); }
-console.log('Kullanılan model:', model);
+console.log('Model sırası:', models.join(' → '));
 
 const jobs = [];
 for (const [sid, segs] of Object.entries(spec.scenes)) segs.forEach((seg, i) => seg.lines.forEach(([who, text, say], j) => jobs.push({ id: `${sid}-${i}-${j}`, who, text: say || text })));
@@ -42,13 +44,16 @@ for (const job of jobs) {
     const audio = data?.candidates?.[0]?.content?.parts?.find((p) => p.inlineData)?.inlineData;
     if (res.ok && audio?.data) {
       const rate = Number((audio.mimeType || '').match(/rate=(\d+)/)?.[1] || 24000);
-      writeFileSync(file, wav(Buffer.from(audio.data, 'base64'), rate)); made++; console.log('✓', job.id); await sleep(1500); break;
+      writeFileSync(file, wav(Buffer.from(audio.data, 'base64'), rate)); made++; console.log('✓', job.id, model); await sleep(1500); break;
     }
     const msg = data?.error?.message || res.statusText;
     if (res.status === 429) {
       const retry = (data?.error?.details || []).find((d) => d.retryDelay)?.retryDelay;
       const wait = retry ? parseFloat(retry) * 1000 + 1000 : 30000;
-      if (/per day|PerDay|daily/i.test(JSON.stringify(data?.error || {})) || attempt > 6 || wait > 120000) { console.log(`Kota doldu (${made} yeni, ${jobs.length - made - skipped} kaldı): ${msg.slice(0, 200)}`); process.exit(0); }
+      if (/per day|PerDay|daily/i.test(JSON.stringify(data?.error || {})) || attempt > 6 || wait > 120000) {
+        if (mi + 1 < models.length) { model = models[++mi]; attempt = 0; console.log(`${models[mi - 1]} kotası doldu → ${model}`); continue; }
+        console.log(`Kota doldu (${made} yeni, ${jobs.length - made - skipped} kaldı): ${msg.slice(0, 200)}`); process.exit(0);
+      }
       console.log(`… bekleniyor ${Math.round(wait / 1000)} sn (${job.id})`); await sleep(wait); continue;
     }
     if (attempt < 3 && res.status >= 500) { await sleep(5000); continue; }
