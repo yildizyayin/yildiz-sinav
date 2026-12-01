@@ -108,7 +108,8 @@ function StudentBody({ d }: { d: any }) {
       <p>{d.guidance.meetings} görüşme{d.guidance.nextMeeting ? ` · sıradaki ${shortDate(d.guidance.nextMeeting)}` : ''}{d.guidance.followUp ? ` · takip ${shortDate(d.guidance.followUp)}` : ''}</p>
       <Link className="pk-btn" to={d.guidance.to} onClick={closePeek}>Rehberlik dosyasını aç</Link></section>}
     <div className="pk-actions">{d.student.classId && <PeekLink kind="class" id={d.student.classId} keep className="pk-btn ghost">{d.student.className} şubesine bak</PeekLink>}
-      <Link className="pk-btn ghost" to={`/reports?tab=ogrenci&studentId=${encodeURIComponent(d.student.id)}`} onClick={closePeek}><Printer size={15} /> Karne</Link></div>
+      <Link className="pk-btn ghost" to={`/reports?tab=ogrenci&studentId=${encodeURIComponent(d.student.id)}`} onClick={closePeek}><Printer size={15} /> Karne</Link>
+      {d.view?.canRefer && <Link className="pk-btn ghost" to={`/rehberime-yaz?ogrenci=${encodeURIComponent(d.student.id)}`} onClick={closePeek}>Rehbere bildir</Link>}</div>
   </>;
 }
 
@@ -198,3 +199,4 @@ export function PeekHost() {
     </aside>
   </div>;
 }
+

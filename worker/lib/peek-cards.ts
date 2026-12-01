@@ -116,7 +116,7 @@ async function studentCard(env: Env, user: AuthUser, id: string) {
   return json({
     ok: true, kind: 'student',
     student: { id, name: `${st.first_name || ''} ${st.last_name || ''}`.trim(), number: st.student_number || null, className: st.class_name, classId: st.class_id || null, gradeLevel: Number(st.grade_level) || null },
-    view: { restricted: !view.full, guidance: view.guidance, subjects: view.subjects ? (await subjectNames(env, view.subjects)) : null },
+    view: { restricted: !view.full, guidance: view.guidance, subjects: view.subjects ? (await subjectNames(env, view.subjects)) : null, canRefer: user.role === 'TEACHER' },
     exams: exams.map((e) => ({ id: e.exam_id, title: e.title, date: e.d, success: e.success, classAvg: e.classAvg })), trend,
     subjects, outcomes, attendance: { absent30: absent, late30: Number(att?.late || 0) },
     flags: { studentAccount: Boolean(studentAcc), parentAccount: Boolean(parentAcc), supportGroups: groups.map((g) => g.title) },
