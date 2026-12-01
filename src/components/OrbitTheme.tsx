@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { api } from '../api';
 import { Check } from 'lucide-react';
 
 /**
@@ -34,7 +35,27 @@ export function useOrbitTheme(userId: string | undefined): [OrbitChoice, OrbitId
   return [choice, resolveOrbit(choice, dark), set];
 }
 
-export function OrbitThemePicker({ choice, onChange }: { choice: OrbitChoice; onChange: (c: OrbitChoice) => void }) {
+/**
+ * Branş rengi (owner, 1 Dec 2026: "matematik, fen, sosyal öğretmenleri için farklı bir yapı olabilir mi"). Same layout
+ * for everyone; a teacher's branch only changes the accent colours and the moving motif in the background. Found from
+ * the teacher's subject assignments (cached for a day on this device); the teacher can turn it off.
+ */
+export const BRANCHES: Record<string, string> = { mat: 'Matematik', fen: 'Fen', sos: 'Sosyal', tur: 'Türkçe', dil: 'Yabancı dil' };
+const bkey = (userId: string) => `anunex.orbit.branch.v1.${userId}`;
+export function useBranchTheme(userId: string | undefined, role: string | undefined): [string | null, boolean, (on: boolean) => void] {
+  const read = () => { try { return JSON.parse(localStorage.getItem(bkey(userId || '')) || 'null'); } catch { return null; } };
+  const [state, setState] = useState<{ branch: string | null; off: boolean; at: number } | null>(() => (userId ? read() : null));
+  useEffect(() => {
+    if (!userId || role !== 'TEACHER') return;
+    const cached = read(); setState(cached);
+    if (cached && Date.now() - cached.at < 86400000) return;
+    api<any>('/api/school/lesson/my-branch').then((r) => { const next = { branch: r?.branch || null, off: Boolean(cached?.off), at: Date.now() }; setState(next); try { localStorage.setItem(bkey(userId), JSON.stringify(next)); } catch { /* private mode */ } }).catch(() => {});
+  }, [userId, role]);
+  const setOn = (on: boolean) => { const next = { branch: state?.branch || null, off: !on, at: state?.at || Date.now() }; setState(next); try { if (userId) localStorage.setItem(bkey(userId), JSON.stringify(next)); } catch { /* private mode */ } };
+  return [role === 'TEACHER' ? state?.branch || null : null, !state?.off, setOn];
+}
+
+export function OrbitThemePicker({ choice, onChange, branch, branchOn, onBranch }: { choice: OrbitChoice; onChange: (c: OrbitChoice) => void; branch?: string | null; branchOn?: boolean; onBranch?: (on: boolean) => void }) {
   const [open, setOpen] = useState(false);
   const box = useRef<HTMLDivElement | null>(null);
   useEffect(() => { if (!open) return; const f = (e: MouseEvent) => { if (box.current && !box.current.contains(e.target as Node)) setOpen(false); }; document.addEventListener('mousedown', f); return () => document.removeEventListener('mousedown', f); }, [open]);
@@ -47,6 +68,7 @@ export function OrbitThemePicker({ choice, onChange }: { choice: OrbitChoice; on
       {ORBIT_THEMES.map((t) => <button key={t.id} type="button" role="radio" aria-checked={choice === t.id} className={choice === t.id ? 'on' : ''} onClick={() => { onChange(t.id); setOpen(false); }}>
         <i style={{ background: t.swatch }} aria-hidden="true" /><span><strong>{t.label}</strong><small>{t.hint}</small></span>{choice === t.id && <Check size={16} />}
       </button>)}
+      {branch && onBranch && <label className="orbit-branch-toggle"><input type="checkbox" checked={Boolean(branchOn)} onChange={(e) => onBranch(e.target.checked)} /><span><strong>Branş rengi</strong><small>{BRANCHES[branch] || branch} rengi ve hareketli motifi</small></span></label>}
     </div>}
   </div>;
 }

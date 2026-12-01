@@ -115,10 +115,29 @@ async function myDay(env: Env, user: AuthUser, url: URL) {
     classes: classes.map((c) => ({ classId: c.id, className: c.name, gradeLevel: Number(c.grade_level) || null, subjectId: c.subject_id, subject: c.subject })) });
 }
 
+/** Branş teması (owner, 1 Dec 2026): the teacher's branch from their most-assigned subject, for the colour and motif. */
+export function branchOf(subject: string | null | undefined): string | null {
+  const s = String(subject || '').toLocaleLowerCase('tr-TR');
+  if (!s) return null;
+  if (/matematik|geometri/.test(s)) return 'mat';
+  if (/fen|fizik|kimya|biyoloji/.test(s)) return 'fen';
+  if (/sosyal|tarih|coğrafya|inkılap|felsefe|vatandaşlık/.test(s)) return 'sos';
+  if (/türkçe|edebiyat|türk dili/.test(s)) return 'tur';
+  if (/ingilizce|almanca|arapça|fransızca|yabancı dil|ispanyolca|rusça/.test(s)) return 'dil';
+  return null;
+}
+async function myBranch(env: Env, user: AuthUser) {
+  if (user.role !== 'TEACHER') return json({ ok: true, branch: null, subject: null });
+  const r = await one<any>(env.DB.prepare(`SELECT s.name,count(*) n FROM teacher_assignments ta JOIN subjects s ON s.id=ta.subject_id JOIN classes c ON c.id=ta.class_id
+    JOIN institution_seasons se ON se.id=c.season_id AND se.status='ACTIVE' WHERE ta.user_id=? AND ta.active=1 AND ta.assignment_type='SUBJECT' GROUP BY s.id ORDER BY n DESC,s.name LIMIT 1`).bind(user.id));
+  return json({ ok: true, subject: r?.name || null, branch: branchOf(r?.name) });
+}
+
 export async function handleLessonFlow(env: Env, user: AuthUser, request: Request): Promise<Response | null> {
   const url = new URL(request.url);
   if (request.method !== 'GET') return null;
   if (url.pathname === '/api/school/lesson/context') return context(env, user, url);
   if (url.pathname === '/api/school/lesson/my-day') return myDay(env, user, url);
+  if (url.pathname === '/api/school/lesson/my-branch') return myBranch(env, user);
   return null;
 }
