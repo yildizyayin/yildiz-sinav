@@ -9,6 +9,7 @@ import { MyPlanet } from '../components/universe/MyPlanet';
 import { MasteryCard, Stars } from '../components/universe/MasteryStars';
 import { DailyGoalCard } from '../components/universe/Personal';
 import { BabyNibi } from '../components/universe/BabyNibi';
+import { VideoStoryShelf } from '../components/videostory/VideoStoryShelf';
 
 /**
  * Nibiru Öğrenme Evreni — the learning map (owner, 11 Nov 2026). One page, three looks by age group:
@@ -44,6 +45,7 @@ export function UniverseHome() {
 
     {group === 'A' && <BabyNibi correct={d.planet?.total || 0} reviewDue={d.starSummary?.reviewDue || []} playsToday={d.dailyGoal?.done || 0} feedTo={feed ? `${play(feed.id, feed.game)}&mode=REVIEW` : null} />}
     {d.planet && <MyPlanet data={d.planet} group={group} />}
+    <VideoStoryShelf />
     <section className="panel" style={{ display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap' }} aria-label="Sınıf Uzay Yarışı">
       <div style={{ flex: 1, minWidth: 220 }}><strong>Sınıf Uzay Yarışı</strong><p className="muted" style={{ margin: '4px 0 0' }}>Öğretmenin tahtada yarış başlattıysa kodu gir; sınıfınla tek takım olup ortak roketi hedefe uçurun.</p></div>
       <Link className="primary" to="/evren/yaris">Sınıf yarışına katıl</Link>
