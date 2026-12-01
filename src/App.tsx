@@ -44,7 +44,7 @@ const Calibration=lazy(()=>import('./pages/Calibration').then(module=>({default:
 const Opticals=lazy(()=>import('./pages/Opticals').then(module=>({default:module.Opticals})));
 const UsersPage=lazy(()=>import('./pages/Users').then(module=>({default:module.UsersPage})));
 const Seasons=lazy(()=>import('./pages/Seasons').then(module=>({default:module.Seasons})));
-const TeacherAssignments=lazy(()=>import('./pages/TeacherAssignments').then(module=>({default:module.TeacherAssignments})));
+const TeacherAssignments=lazy(()=>import('./pages/TeacherStaffing').then(module=>({default:module.TeacherStaffing})));/* owner 1 Dec: Öğretmen Atamaları replaces the one-row-at-a-time screen */
 const AccessAccounts=lazy(()=>import('./pages/AccessAccounts').then(module=>({default:module.AccessAccounts})));
 const WrittenPapers=lazy(()=>import('./pages/WrittenPapers').then(module=>({default:module.WrittenPapers})));
 const WrittenRubrics=lazy(()=>import('./pages/WrittenRubrics').then(module=>({default:module.WrittenRubrics})));

@@ -360,6 +360,15 @@ export default {
       return responseError(405, 'METHOD_NOT_ALLOWED', 'Bu yöntem desteklenmiyor.');
     }
 
+    if (url.pathname.startsWith('/api/staffing/')) {
+      const auth = await requireUser(env, request);
+      if (auth instanceof Response) return auth;
+      const { handleStaffing } = await import('./lib/teacher-staffing');
+      const r = await handleStaffing(env, auth, request);
+      if (r) return r;
+      return responseError(404, 'NOT_FOUND', 'İşlem bulunamadı.');
+    }
+
     return secureApp.fetch(request, env);
   },
 } satisfies ExportedHandler<Env>;

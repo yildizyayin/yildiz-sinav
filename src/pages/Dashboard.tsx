@@ -44,7 +44,7 @@ function AdminDashboard({data,name}:{data:any;name:string}){
     <Section title="Erişim ve operasyon" text="Kullanıcı, sezon ve öğretmen kapsamlarını kontrol edin."/>
     <div className="action-grid">
       <Quick to="/users" icon={<UserCog/>} title="Kullanıcılar" text="Kurum yöneticisi ve sistem kullanıcılarını yönetin."/>
-      <Quick to="/teacher-assignments" icon={<ShieldCheck/>} title="Öğretmen Yetkileri" text="Branş + sınıf ve rehber sınıf kapsamlarını atayın."/>
+      <Quick to="/teacher-assignments" icon={<ShieldCheck/>} title="Öğretmen Atamaları" text="Branş + sınıf ve rehber sınıf kapsamlarını atayın."/>
       <Quick to="/access-accounts" icon={<KeyRound/>} title="Öğrenci/Veli Erişimi" text="Lisanslı öğrenciler ve bağlı veliler için erişim hesaplarını yönetin."/>
     </div>
   </>;
@@ -66,7 +66,7 @@ function ManagerDashboard({data,name,institutionName}:{data:any;name:string;inst
     <Section title="Kurum erişimleri" text="Öğretmen ve öğrenci/veli hesaplarını kurum içinde yönetin."/>
     <div className="action-grid">
       <Quick to="/users" icon={<UserCog/>} title="Kullanıcılar" text="Kurum personeli ve öğretmen kullanıcılarını yönetin."/>
-      <Quick to="/teacher-assignments" icon={<ShieldCheck/>} title="Öğretmen Yetkileri" text="Branş ve rehberlik kapsamlarını sınıf bazında atayın."/>
+      <Quick to="/teacher-assignments" icon={<ShieldCheck/>} title="Öğretmen Atamaları" text="Branş ve rehberlik kapsamlarını sınıf bazında atayın."/>
       <Quick to="/access-accounts" icon={<KeyRound/>} title="Öğrenci/Veli Erişimi" text="Aktif öğrenciler ve bağlı veliler için panel hesaplarını yönetin."/>
     </div>
     <div className="alert info" style={{marginTop:20}}>Misafir katılımcılar sınav değerlendirmesine katılabilir; öğrenci/veli paneli, föy ve birleşik rapor erişimi yalnız aktif lisanslı öğrenciye açılır.</div>
