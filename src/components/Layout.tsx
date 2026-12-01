@@ -27,6 +27,7 @@ import { ORBIT_ROLES, OrbitThemePicker, isDarkOrbit, useOrbitTheme } from './Orb
 type NavItem={to:string;label:string;icon:any;feature?:string;children?:NavItem[]};
 type NavGroup={label:string;items:NavItem[]};
 type GroupedRole='SUPER_ADMIN'|'INSTITUTION_MANAGER';
+type StaffGroupedRole='TEACHER'|'GUIDANCE_TEACHER';
 
 const groupedNav: Record<GroupedRole, NavGroup[]> = {
   SUPER_ADMIN: [
@@ -187,6 +188,95 @@ const nav: Record<Role, NavItem[]> = {
   ],
 };
 
+/** Teacher and guidance headings (owner, 1 Dec 2026); kept after the flat list so each role's menus stay apart. */
+const staffGroupedNav: Record<StaffGroupedRole, NavGroup[]> = {
+  // owner (1 Dec 2026): the branch teacher's 25 flat items in seven headings, nothing removed; the daily work first
+  TEACHER: [
+    { label:'GENEL', items:[
+      {to:'/',label:'Bugün',icon:Home},
+      {to:'/classes',label:'Sınıflarım',icon:GraduationCap,children:[
+        {to:'/attendance',label:'Yoklama',icon:UserCheck},
+        {to:'/ders-hedefleri',label:'Haftalık Ders Hedefi',icon:CalendarRange},
+        {to:'/calendar',label:'Takvimim',icon:CalendarDays},
+        {to:'/worksheet-calendar',label:'Föy Takvimi',icon:CalendarDays},
+      ]},
+      {to:'/soru-havuzu',label:'Ödev ve Test',icon:Layers3,children:[
+        {to:'/soru-havuzu/testlerim',label:'Testlerim',icon:ListChecks,feature:'STUDIO'},
+        {to:'/quick-tests',label:'Hızlı Test (PDF / fotoğraftan)',icon:Scissors,feature:'STUDIO'},
+        {to:'/assignments',label:'Ödev Merkezi',icon:BookOpenCheck,feature:'ASSIGNMENTS'},
+        {to:'/worksheets',label:'Föyler',icon:BookOpenCheck},
+        {to:'/dejavu',label:'Dejavu Kitapları',icon:BookCopy},
+        {to:'/evren-gorevleri',label:'Evren Görevleri',icon:Orbit,feature:'LEARNING_UNIVERSE'},
+      ]},
+      {to:'/exams',label:'Sınavlar',icon:ClipboardCheck,children:[
+        {to:'/written-scenarios',label:'Ortak Yazılı',icon:FileText},
+        {to:'/written-rubrics',label:'Yazılı Rubrikleri',icon:ListChecks},
+        {to:'/written-papers',label:'Yazılı Kâğıtları',icon:FileText},
+      ]},
+      {to:'/reports',label:'Gelişim',icon:BarChart3,children:[
+        {to:'/kazanim-destek',label:'Kazanım Desteği',icon:LifeBuoy},
+        {to:'/outcomes',label:'Kazanımlar',icon:Target},
+        {to:'/kazanim-videolari',label:'Kazanım Videoları',icon:Video},
+      ]},
+      {to:'/announcements',label:'İletişim',icon:Megaphone,children:[
+        {to:'/rehberime-yaz',label:'Rehbere Bildir',icon:MessageCircle},
+        {to:'/rehberlik-etkinliklerim',label:'Rehberlik Etkinlikleri',icon:Users},
+        {to:'/notifications',label:'Bildirimler',icon:Bell},
+      ]},
+      {to:'/nibiru',label:'Nibiru',icon:NibiruNavIcon},
+    ]},
+    { label:'HESAP', items:[{to:'/profile',label:'Profil',icon:UserRound}]},
+  ],
+  // owner (1 Dec 2026): guidance work first; the branch-teacher pages under "Ders işleri" for a guidance teacher who also teaches
+  GUIDANCE_TEACHER: [
+    { label:'REHBERLİK', items:[
+      {to:'/',label:'Bugün',icon:Home},
+      {to:'/rehberlik/ogrenciler',label:'Öğrenciler',icon:Users,children:[
+        {to:'/rehberlik/gorusmeler',label:'Görüşmeler',icon:MessageCircle},
+        {to:'/rehberlik/erken-uyari',label:'Erken Uyarı',icon:Activity},
+        {to:'/guidance-tests',label:'Ölçme Araçları',icon:ListChecks,feature:'GUIDANCE_TESTS'},
+      ]},
+      {to:'/rehberlik/haftalik-program',label:'Planlama',icon:CalendarRange,children:[
+        {to:'/rehberlik/yillik-plan',label:'Yıllık Plan',icon:CalendarDays},
+        {to:'/rehberlik/etkinlikler',label:'Sınıf Etkinlikleri',icon:Users},
+        {to:'/calendar',label:'Takvimim',icon:CalendarDays},
+      ]},
+      {to:'/rehberlik/kutuphane',label:'Kaynaklar',icon:BookMarked,children:[
+        {to:'/rehberlik/dijital-saglik',label:'Dijital Sağlık',icon:Activity},
+      ]},
+      {to:'/rehberlik/raporlar',label:'Raporlar',icon:BarChart3,children:[
+        {to:'/reports',label:'Öğrenci Gelişimi',icon:BarChart3},
+      ]},
+      {to:'/announcements',label:'İletişim',icon:Megaphone,children:[
+        {to:'/notifications',label:'Bildirimler',icon:Bell},
+      ]},
+      {to:'/nibiru',label:'Nibiru',icon:NibiruNavIcon},
+    ]},
+    { label:'DERS İŞLERİ', items:[
+      {to:'/classes',label:'Sınıflarım',icon:GraduationCap,children:[
+        {to:'/attendance',label:'Yoklama',icon:UserCheck},
+        {to:'/worksheet-calendar',label:'Föy Takvimi',icon:CalendarDays},
+      ]},
+      {to:'/content-center',label:'Ödev ve Test',icon:Layers3,children:[
+        {to:'/quick-tests',label:'Hızlı Test (PDF / fotoğraftan)',icon:Scissors,feature:'STUDIO'},
+        {to:'/assignments',label:'Ödev Merkezi',icon:BookOpenCheck,feature:'ASSIGNMENTS'},
+        {to:'/worksheets',label:'Föyler',icon:BookOpenCheck},
+        {to:'/dejavu',label:'Dejavu Kitapları',icon:BookCopy},
+        {to:'/evren-gorevleri',label:'Evren Görevleri',icon:Orbit,feature:'LEARNING_UNIVERSE'},
+      ]},
+      {to:'/exams',label:'Sınavlar',icon:ClipboardCheck,children:[
+        {to:'/written-scenarios',label:'Ortak Yazılı',icon:FileText},
+      ]},
+      {to:'/kazanim-destek',label:'Kazanım Desteği',icon:LifeBuoy,children:[
+        {to:'/outcomes',label:'Kazanımlar',icon:Target},
+        {to:'/kazanim-videolari',label:'Kazanım Videoları',icon:Video},
+      ]},
+    ]},
+    { label:'HESAP', items:[{to:'/profile',label:'Profil',icon:UserRound}]},
+  ],
+};
+const allGroupedNav: Record<GroupedRole|StaffGroupedRole, NavGroup[]> = { ...groupedNav, ...staffGroupedNav };
+
 export function Layout() {
   const { user, institution, logout } = useAuth();
   const navigate = useNavigate();
@@ -204,9 +294,9 @@ export function Layout() {
   const location=useLocation();
   const moduleView=location.pathname.startsWith('/calendar')?'planning-center':location.pathname.startsWith('/exam-center')||location.pathname.startsWith('/exam-channels')||location.pathname.startsWith('/exams')||location.pathname.startsWith('/exam-definitions')||location.pathname.startsWith('/exams/')?'exam-center':location.pathname.startsWith('/optical-prepare')||location.pathname.startsWith('/optical-design')||location.pathname.startsWith('/calibration')?'deimos-printing':location.pathname.startsWith('/opticals')?'phobos-optical':location.pathname.startsWith('/optical-')||location.pathname.startsWith('/camera-test')?'optical-operations':location.pathname.startsWith('/question-team')||location.pathname.startsWith('/content-center')||location.pathname.startsWith('/worksheet')||location.pathname.startsWith('/outcomes')?'content-center':location.pathname.startsWith('/guidance')?'guidance-center':location.pathname.startsWith('/attendance')||location.pathname.startsWith('/assignments')||location.pathname.startsWith('/worksheet-calendar')?'planning-center':location.pathname.startsWith('/reports')||location.pathname.startsWith('/result-network')?'results-center':location.pathname.startsWith('/nibiru')||location.pathname.startsWith('/agent-center')?'ai-center':'general';
   const groupedItems=useMemo(()=>{
-    if(!user || (user.role!=='SUPER_ADMIN' && user.role!=='INSTITUTION_MANAGER')) return null;
+    if(!user || !(user.role in allGroupedNav)) return null;
     const allowed=(item:NavItem)=>!item.feature||user.role==='SUPER_ADMIN'||enabledFeatures.has(item.feature);
-    return groupedNav[user.role].map(group=>({...group,items:group.items.filter(allowed).map(item=>item.children?{...item,children:item.children.filter(allowed)}:item)}));
+    return allGroupedNav[user.role as GroupedRole|StaffGroupedRole].map(group=>({...group,items:group.items.filter(allowed).map(item=>item.children?{...item,children:item.children.filter(allowed)}:item)}));
   },[user,enabledFeatures]);
   const [openGroups,setOpenGroups]=useState<Record<string,boolean>>({});
   const isRouteActive=(to:string)=>{
