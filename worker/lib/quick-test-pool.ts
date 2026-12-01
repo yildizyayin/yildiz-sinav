@@ -6,6 +6,11 @@
  */
 import type { AuthUser, Env } from '../types';
 import { all, json, uuid } from './db';
+import { blanksIn, keyText, MAX_BLANKS, MAX_PAIRS, normalizeFill, type QType } from './quick-test-kinds';
+
+/** The teacher's own non-multiple-choice rows: OPEN_ENDED, MATCHING, and OTHER for fill-in-the-blank. */
+const BANK_TYPE: Record<Exclude<QType, 'MC'>, string> = { OPEN: 'OPEN_ENDED', FILL: 'OTHER', MATCH: 'MATCHING' };
+export const kindOfBank = (t: unknown): QType => t === 'OPEN_ENDED' ? 'OPEN' : t === 'MATCHING' ? 'MATCH' : t === 'OTHER' ? 'FILL' : 'MC';
 
 const fail = (status: number, code: string, message: string) => json({ ok: false, error: { code, message } }, status);
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
@@ -64,7 +69,7 @@ export async function addBankQuestions(request: Request, env: Env, user: AuthUse
   const ids = [...new Set((Array.isArray(body.questionIds) ? body.questionIds : []).map(String))] as string[];
   if (!ids.length) return fail(400, 'VALIDATION_ERROR', 'Eklenecek soruları seçin.');
   if (ids.length > MAX_ADD) return fail(400, 'TOO_MANY', `Bir seferde en fazla ${MAX_ADD} soru eklenebilir.`);
-  const rows = await all<any>(env.DB.prepare(`SELECT q.id,q.correct_answer,q.subject_id,q.owner_type FROM question_bank q WHERE q.id IN (${ids.map(() => '?').join(',')}) AND ((${gate()}) OR (q.owner_type='USER' AND q.owner_id=? AND q.review_status!='ARCHIVED'))`).bind(...ids, t.institution_id, user.id));
+  const rows = await all<any>(env.DB.prepare(`SELECT q.id,q.correct_answer,q.subject_id,q.owner_type,q.question_type,q.solution_text FROM question_bank q WHERE q.id IN (${ids.map(() => '?').join(',')}) AND ((${gate()}) OR (q.owner_type='USER' AND q.owner_id=? AND q.review_status!='ARCHIVED'))`).bind(...ids, t.institution_id, user.id));
   if (rows.length !== ids.length) return fail(409, 'NOT_ELIGIBLE', 'Seçilen sorulardan biri bu teste eklenemez (onaylı, kullanım hakkı açık, çoktan seçmeli ve görselsiz olmalı).');
   const mine = await teacherSubjects(env, user);
   if (mine && rows.some((r) => r.owner_type !== 'USER' && !mine.includes(r.subject_id))) return fail(403, 'SUBJECT_FORBIDDEN', 'Branş yetkiniz olmayan bir dersin sorusu seçildi.');
@@ -75,7 +80,9 @@ export async function addBankQuestions(request: Request, env: Env, user: AuthUse
   let order = Number(last[0]?.m || 0);
   const byId = new Map(rows.map((r) => [r.id, r]));
   await env.DB.batch([
-    ...fresh.map((id) => { const a = String(byId.get(id)?.correct_answer || '').toUpperCase(); return env.DB.prepare(`INSERT INTO quick_test_questions(id,test_id,sort_order,kind,question_bank_id,correct_answer) VALUES(?,?,?,'BANK',?,?)`).bind(uuid('qtq'), t.id, ++order, id, LETTERS.includes(a) ? a : null); }),
+    ...fresh.map((id) => { const r = byId.get(id); const k = r?.owner_type === 'USER' ? kindOfBank(r?.question_type) : 'MC';
+      if (k !== 'MC') return env.DB.prepare(`INSERT INTO quick_test_questions(id,test_id,sort_order,kind,question_bank_id,correct_answer,qtype,answer_json,points) VALUES(?,?,?,'BANK',?,NULL,?,?,?)`).bind(uuid('qtq'), t.id, ++order, id, k, k === 'OPEN' ? JSON.stringify({ rubric: r?.solution_text || '' }) : r?.correct_answer || null, k === 'OPEN' ? 5 : 2);
+      const a = String(r?.correct_answer || '').toUpperCase(); return env.DB.prepare(`INSERT INTO quick_test_questions(id,test_id,sort_order,kind,question_bank_id,correct_answer) VALUES(?,?,?,'BANK',?,?)`).bind(uuid('qtq'), t.id, ++order, id, LETTERS.includes(a) ? a : null); }),
     env.DB.prepare(`UPDATE quick_tests SET updated_at=CURRENT_TIMESTAMP WHERE id=?`).bind(t.id),
     env.DB.prepare('INSERT INTO audit_logs(id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES(?,?,?,?,?,?,?)').bind(uuid('aud'), user.id, t.institution_id, 'QUICK_TEST_POOL_QUESTIONS_ADDED', 'quick_test', t.id, JSON.stringify({ added: fresh.length, skipped: ids.length - fresh.length })),
   ]);
@@ -98,9 +105,11 @@ async function mySubjects(env: Env, user: AuthUser) {
 }
 async function myQuestions(env: Env, user: AuthUser, url: URL) {
   const grade = Number(url.searchParams.get('gradeLevel')) || null;
-  const rows = await all<any>(env.DB.prepare(`SELECT q.id,q.stem_text,q.options_json,q.correct_answer,q.grade_level,s.name subject,q.created_at FROM question_bank q LEFT JOIN subjects s ON s.id=q.subject_id
+  const rows = await all<any>(env.DB.prepare(`SELECT q.id,q.stem_text,q.options_json,q.correct_answer,q.question_type,q.solution_text,q.grade_level,s.name subject,q.created_at FROM question_bank q LEFT JOIN subjects s ON s.id=q.subject_id
     WHERE q.owner_type='USER' AND q.owner_id=? AND q.review_status!='ARCHIVED'${grade ? ' AND q.grade_level=?' : ''} ORDER BY q.created_at DESC LIMIT 200`).bind(user.id, ...(grade ? [grade] : [])));
-  return json({ ok: true, questions: rows.map((r) => ({ id: r.id, stem: String(r.stem_text || '').slice(0, 600), options: optionsOf(r.options_json), correctAnswer: LETTERS.includes(String(r.correct_answer || '').toUpperCase()) ? String(r.correct_answer).toUpperCase() : null, subject: r.subject || null, own: true })) });
+  return json({ ok: true, questions: rows.map((r) => { const k = kindOfBank(r.question_type);
+    if (k !== 'MC') return { id: r.id, qtype: k, stem: String(r.stem_text || '').slice(0, 600), options: [], correctAnswer: null, keyText: keyText({ id: r.id, qtype: k, correct_answer: null, points: null, answer_json: k === 'OPEN' ? JSON.stringify({ rubric: r.solution_text || '' }) : r.correct_answer, options_json: r.options_json, stem_text: r.stem_text }), subject: r.subject || null, own: true };
+    return { id: r.id, qtype: 'MC', stem: String(r.stem_text || '').slice(0, 600), options: optionsOf(r.options_json), correctAnswer: LETTERS.includes(String(r.correct_answer || '').toUpperCase()) ? String(r.correct_answer).toUpperCase() : null, subject: r.subject || null, own: true }; }) });
 }
 
 /** Writes the teacher's own question and puts it at the end of the test. */
@@ -108,6 +117,7 @@ export async function addOwnQuestion(request: Request, env: Env, user: AuthUser,
   if (room <= 0) return fail(409, 'TOO_MANY_QUESTIONS', 'Test dolu; daha fazla soru eklenemez.');
   const b = await request.json<any>().catch(() => ({}));
   if (b.rightsDeclared !== true) return fail(400, 'RIGHTS_REQUIRED', 'Soruyu kullanma hakkınız olduğunu onaylayın (kendi yazdığınız ya da kurumunuzun materyali).');
+  if (b.type === 'OPEN' || b.type === 'FILL' || b.type === 'MATCH') return addOtherKind(env, user, t, b);
   const kind = b.type === 'TRUE_FALSE' ? 'TRUE_FALSE' : 'MULTIPLE_CHOICE';
   const stem = String(b.stem || '').trim().slice(0, 3000);
   if (stem.length < 5) return fail(400, 'STEM_REQUIRED', 'Soru metnini yazın.');
@@ -138,4 +148,61 @@ export async function handlePoolPicker(env: Env, user: AuthUser, url: URL, metho
   if (url.pathname === '/api/quick-tests/pool-outcomes') return outcomes(env, user, url);
   if (url.pathname === '/api/quick-tests/pool-search') return search(env, user, url);
   return null;
+}
+
+/**
+ * Karma sınav 2b: open-ended, fill-in-the-blank and matching questions the teacher writes. Same ownership as the
+ * multiple-choice ones (the teacher's own, never in the common pool). The key is kept with the question so it can be
+ * used again from "Benim sorularım"; points are per test.
+ */
+export function readOtherKind(b: any): { qtype: Exclude<QType, 'MC'>; stem: string; options: any; key: string | null; rubric: string | null; points: number; lines: number | null } | { error: string } {
+  const qtype = b.type as Exclude<QType, 'MC'>;
+  const stem = String(b.stem || '').trim().slice(0, 3000);
+  if (stem.length < 5) return { error: 'Soru metnini yazın.' };
+  const points = b.points === undefined || b.points === null || b.points === '' ? (qtype === 'OPEN' ? 5 : 2) : Math.round(Number(b.points) * 100) / 100;
+  if (!Number.isFinite(points) || points <= 0 || points > 100) return { error: 'Puan 0 ile 100 arasında olmalı.' };
+  if (qtype === 'OPEN') {
+    const lines = Math.round(Number(b.answerLines ?? 4));
+    if (!Number.isInteger(lines) || lines < 1 || lines > 20) return { error: 'Cevap satırı 1 ile 20 arasında olmalı.' };
+    return { qtype, stem, options: [], key: null, rubric: String(b.rubric || '').trim().slice(0, 1500) || null, points, lines };
+  }
+  if (qtype === 'FILL') {
+    const n = blanksIn(stem);
+    if (!n) return { error: 'Boşlukları soru metninde ___ (üç alt çizgi) ile gösterin.' };
+    if (n > MAX_BLANKS) return { error: `Bir soruda en fazla ${MAX_BLANKS} boşluk olabilir.` };
+    const raw: any[] = Array.isArray(b.blanks) ? b.blanks : [];
+    const key = Array.from({ length: n }, (_, i) => String(raw[i] ?? '').split('/').map((x) => x.trim().slice(0, 200)).filter((x) => normalizeFill(x)));
+    if (key.some((k) => !k.length)) return { error: 'Her boşluğun doğru cevabını yazın (birden çok doğru varsa / ile ayırın).' };
+    return { qtype, stem, options: [], key: JSON.stringify(key), rubric: null, points, lines: null };
+  }
+  const pairs: any[] = (Array.isArray(b.pairs) ? b.pairs : []).map((p: any) => ({ left: String(p?.left ?? '').trim().slice(0, 300), right: String(p?.right ?? '').trim().slice(0, 300) })).filter((p: any) => p.left || p.right);
+  if (pairs.length < 2) return { error: 'En az iki eşleştirme yazın.' };
+  if (pairs.length > MAX_PAIRS) return { error: `En fazla ${MAX_PAIRS} eşleştirme olabilir.` };
+  if (pairs.some((p) => !p.left || !p.right)) return { error: 'Her satırın iki tarafını da doldurun.' };
+  // The right column is shown shuffled; the key says where each left item's partner went.
+  const order = pairs.map((_, i) => i);
+  for (let i = order.length - 1; i > 0; i--) { const j = crypto.getRandomValues(new Uint32Array(1))[0] % (i + 1); [order[i], order[j]] = [order[j], order[i]]; }
+  if (order.every((v, i) => v === i) && order.length > 1) order.push(order.shift()!);
+  const right = order.map((i) => pairs[i].right);
+  const key = pairs.map((_, i) => order.indexOf(i));
+  return { qtype, stem, options: { left: pairs.map((p) => p.left), right }, key: JSON.stringify(key), rubric: null, points, lines: null };
+}
+
+async function addOtherKind(env: Env, user: AuthUser, t: any, b: any) {
+  const v = readOtherKind(b);
+  if ('error' in v) return fail(400, 'VALIDATION_ERROR', v.error);
+  const subjectId = String(b.subjectId || '') || null;
+  const mine = await teacherSubjects(env, user);
+  if (subjectId && mine && !mine.includes(subjectId)) return fail(403, 'SUBJECT_FORBIDDEN', 'Bu derste soru yazma yetkiniz yok.');
+  const qid = uuid('qb'); const order = Number((await all<any>(env.DB.prepare(`SELECT coalesce(max(sort_order),0) m FROM quick_test_questions WHERE test_id=?`).bind(t.id)))[0]?.m || 0) + 1;
+  const label = { OPEN: 'Öğretmenin sorusu · açık uçlu', FILL: 'Öğretmenin sorusu · boşluk doldurma', MATCH: 'Öğretmenin sorusu · eşleştirme' }[v.qtype];
+  await env.DB.batch([
+    env.DB.prepare(`INSERT INTO question_bank(id,owner_type,owner_id,grade_level,subject_id,question_type,difficulty,stem_text,options_json,correct_answer,solution_text,copyright_status,review_status,source_label,origin_kind)
+      VALUES(?,'USER',?,?,?,?,3,?,?,?,?,'USER_PROVIDED','DRAFT',?,'TEACHER_WRITTEN')`).bind(qid, user.id, t.grade_level ?? null, subjectId, BANK_TYPE[v.qtype], v.stem, JSON.stringify(v.options), v.key, v.rubric, label),
+    env.DB.prepare(`INSERT INTO quick_test_questions(id,test_id,sort_order,kind,question_bank_id,correct_answer,qtype,points,answer_json,answer_lines) VALUES(?,?,?,'BANK',?,NULL,?,?,?,?)`)
+      .bind(uuid('qtq'), t.id, order, qid, v.qtype, v.points, v.qtype === 'OPEN' ? JSON.stringify({ rubric: v.rubric || '' }) : v.key, v.lines),
+    env.DB.prepare(`UPDATE quick_tests SET rights_declared_by=coalesce(rights_declared_by,?),rights_declared_at=coalesce(rights_declared_at,CURRENT_TIMESTAMP),updated_at=CURRENT_TIMESTAMP WHERE id=?`).bind(user.id, t.id),
+    env.DB.prepare('INSERT INTO audit_logs(id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES(?,?,?,?,?,?,?)').bind(uuid('aud'), user.id, t.institution_id, 'QUICK_TEST_OWN_QUESTION_ADDED', 'quick_test', t.id, JSON.stringify({ questionId: qid, type: v.qtype })),
+  ]);
+  return json({ ok: true, questionId: qid }, 201);
 }

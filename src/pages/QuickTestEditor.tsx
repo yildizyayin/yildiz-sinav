@@ -17,6 +17,9 @@ import { OwnQuestionForm } from '../components/OwnQuestionForm';
 type Tab = 'QUESTIONS' | 'PAPER' | 'ONLINE' | 'RESULTS';
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
 const fmt = (s?: string | null) => s ? new Date(String(s).replace(' ', 'T') + (String(s).includes('Z') ? '' : 'Z')).toLocaleString('tr-TR', { dateStyle: 'short', timeStyle: 'short' }) : '–';
+/** Karma sınav 2b: multiple choice needs a letter; the other kinds carry their own key (server says ready). */
+export const isReady = (q: any) => (q.qtype && q.qtype !== 'MC' ? q.ready !== false : !!q.correctAnswer);
+const KIND_LABEL: Record<string, string> = { OPEN: 'Açık uçlu', FILL: 'Boşluk doldurma', MATCH: 'Eşleştirme' };
 const examLink = (code: string) => `${window.location.origin}/sinav/${code}`;
 
 async function download(path: string, name: string) {
@@ -37,14 +40,14 @@ export function QuickTestEditor() {
 
   if (!data) return <div className="qt-page">{error ? <div className="alert error">{error}</div> : <p>Yükleniyor…</p>}</div>;
   const t = data.test, qs: any[] = data.questions;
-  const unanswered = qs.filter((q) => !q.correctAnswer).length;
+  const unanswered = qs.filter((q) => !isReady(q)).length;
   const ready = qs.length > 0 && unanswered === 0;
   const open = (data.sessions || []).find((s: any) => s.status === 'OPEN' && new Date(String(s.closes_at).replace(' ', 'T') + 'Z').getTime() > Date.now());
   const steps: Array<[Tab, string, any, string]> = [
     ['QUESTIONS', '1 · Sorular', ListChecks, `${qs.length} soru${unanswered ? ` · ${unanswered} cevapsız` : ''}`],
     ['PAPER', '2 · Kâğıt', Printer, ready ? 'PDF + optik hazır' : 'Önce cevaplar'],
     ['ONLINE', '3 · Online sınav', Globe2, open ? `Açık · kod ${open.code}` : ready ? 'Kodla başlat' : 'Önce cevaplar'],
-    ['RESULTS', 'Sonuçlar', CheckCircle2, ''],
+    ['RESULTS', 'Sonuçlar', CheckCircle2, data.pending ? `${data.pending} öğrenci puan bekliyor` : ''],
   ];
 
   return <div className="qt-page">
@@ -77,28 +80,42 @@ function QuestionsStep({ t, qs, base, busy, run, reload, next, setNotice }: any)
   // "BDCA…": the whole key at once, in order — the fastest way when the publisher's key is at hand.
   const applyBulk = () => run(async () => {
     const seq = bulk.toLocaleUpperCase('tr-TR').replace(/[^A-EX]/g, '').split('');
-    const n = Math.min(seq.length, qs.length);
-    for (let i = 0; i < n; i++) if (qs[i].correctAnswer !== seq[i] && (letters.includes(seq[i]) || seq[i] === 'X')) await api(`${base}/questions/${qs[i].id}`, { method: 'PATCH', body: JSON.stringify({ correctAnswer: seq[i] }) });
+    const mc = qs.filter((q: any) => !q.qtype || q.qtype === 'MC');
+    const n = Math.min(seq.length, mc.length);
+    for (let i = 0; i < n; i++) if (mc[i].correctAnswer !== seq[i] && (letters.includes(seq[i]) || seq[i] === 'X')) await api(`${base}/questions/${mc[i].id}`, { method: 'PATCH', body: JSON.stringify({ correctAnswer: seq[i] }) });
     setBulk(''); await reload(); setNotice(`${n} sorunun cevabı yazıldı.`);
   });
+  const mixed = qs.some((q: any) => q.qtype && q.qtype !== 'MC');
+  const setPoints = (q: any, v: string) => run(async () => { await api(`${base}/questions/${q.id}`, { method: 'PATCH', body: JSON.stringify({ points: v === '' ? null : Number(v.replace(',', '.')) }) }); await reload(); });
+  const total = qs.reduce((n: number, q: any) => n + (q.correctAnswer === 'X' ? 0 : Number(q.points || 1)), 0);
   return <div className={`qt-questions ${t.source_kind === 'POOL' ? 'pool' : ''}`}>
     <section className="qt-crop panel">{t.source_kind !== 'POOL' && <QuickCropper optionCount={t.option_count} onCrop={onCrop} busy={busy} />}<div className="qt-own-row"><OwnQuestionForm testId={t.id} optionCount={t.option_count || 4} onAdded={(m) => { void reload(); setNotice(m); }} /></div><PoolPicker testId={t.id} gradeLevel={t.grade_level ?? null} onAdded={(m) => { void reload(); setNotice(m); }} /></section>
     <aside className="qt-tray panel" aria-label="Testteki sorular">
-      <div className="qt-tray-head"><h2>Testteki sorular <span>{qs.length}</span></h2>{qs.length > 0 && <button type="button" className="primary" disabled={qs.some((q: any) => !q.correctAnswer)} onClick={next}>Devam: Kâğıt / Online →</button>}</div>
+      <div className="qt-tray-head"><h2>Testteki sorular <span>{qs.length}</span></h2>{qs.length > 0 && <button type="button" className="primary" disabled={qs.some((q: any) => !isReady(q))} onClick={next}>Devam: Kâğıt / Online →</button>}</div>
       {qs.length > 1 && <label className="qt-bulk">Cevap anahtarını tek satırda yazın<span><input value={bulk} onChange={(e) => setBulk(e.target.value)} placeholder={`Örn. ${'BADC'.repeat(3).slice(0, Math.min(12, qs.length))}…`} spellCheck={false} /><button type="button" className="secondary" disabled={!bulk.trim() || busy} onClick={() => void applyBulk()}>Uygula</button></span></label>}
+      {mixed && <p className="qt-points-total">Toplam puan: <b>{String(Math.round(total * 100) / 100).replace('.', ',')}</b> · puanı yazılmayan soru 1 puan sayılır. Sonuç yüzde olarak hesaplanır.</p>}
       {!qs.length && <p className="qt-muted">Henüz soru yok. Soldan dosyanızı açıp ilk soruyu kırpın.</p>}
-      <ol className="qt-list">{qs.map((q: any, i: number) => <li key={q.id} className={q.correctAnswer ? '' : 'missing'}>
+      <ol className="qt-list">{qs.map((q: any, i: number) => <li key={q.id} className={isReady(q) ? '' : 'missing'}>
         <div className="qt-q-top"><b>{i + 1}.</b>
-          <div className="qt-answers" role="group" aria-label={`${i + 1}. sorunun cevabı`}>{[...letters, 'X'].map((l) => <button type="button" key={l} className={q.correctAnswer === l ? 'on' : ''} aria-pressed={q.correctAnswer === l} disabled={busy} onClick={() => void setAnswer(q, l)} title={l === 'X' ? 'İptal edilen soru' : `Doğru cevap ${l}`}>{l}</button>)}</div>
+          {q.qtype && q.qtype !== 'MC' ? <span className={`qt-kind k-${q.qtype.toLowerCase()}`}>{KIND_LABEL[q.qtype]}</span>
+            : <div className="qt-answers" role="group" aria-label={`${i + 1}. sorunun cevabı`}>{[...letters, 'X'].map((l) => <button type="button" key={l} className={q.correctAnswer === l ? 'on' : ''} aria-pressed={q.correctAnswer === l} disabled={busy} onClick={() => void setAnswer(q, l)} title={l === 'X' ? 'İptal edilen soru' : `Doğru cevap ${l}`}>{l}</button>)}</div>}
+          {mixed && q.correctAnswer !== 'X' && <label className="qt-pts" title="Bu sorunun puanı"><input inputMode="decimal" aria-label={`${i + 1}. sorunun puanı`} defaultValue={q.points ?? ''} placeholder="1" disabled={busy} onBlur={(e) => { const v = e.target.value.trim(); if (v !== String(q.points ?? '')) void setPoints(q, v); }} /> puan</label>}
           <span className="qt-q-tools"><button type="button" aria-label="Yukarı" disabled={busy || i === 0} onClick={() => void move(i, -1)}><ArrowUp size={14} /></button><button type="button" aria-label="Aşağı" disabled={busy || i === qs.length - 1} onClick={() => void move(i, 1)}><ArrowDown size={14} /></button><button type="button" aria-label="Sil" disabled={busy} onClick={() => void remove(q)}><Trash2 size={14} /></button></span></div>
-        {q.kind === 'IMAGE' ? <img src={`${base}/questions/${q.id}/image`} alt={`${i + 1}. soru`} loading="lazy" style={{ aspectRatio: `${q.width} / ${q.height}` }} /> : <div className="qt-text-q"><p>{q.stem}</p><ol type="A">{(q.options || []).map((o: string, j: number) => <li key={j}>{o}</li>)}</ol></div>}
-        {!q.correctAnswer && <small className="qt-warn">Doğru cevabı seçin</small>}
+        {q.kind === 'IMAGE' ? <img src={`${base}/questions/${q.id}/image`} alt={`${i + 1}. soru`} loading="lazy" style={{ aspectRatio: `${q.width} / ${q.height}` }} />
+          : q.qtype && q.qtype !== 'MC' ? <OtherKindView q={q} />
+            : <div className="qt-text-q"><p>{q.stem}</p><ol type="A">{(q.options || []).map((o: string, j: number) => <li key={j}>{o}</li>)}</ol></div>}
+        {!isReady(q) && <small className="qt-warn">{q.qtype && q.qtype !== 'MC' ? 'Cevap anahtarı eksik' : 'Doğru cevabı seçin'}</small>}
         {q.kind === 'IMAGE' && (q.suggestion ? <small className={`qt-sugg ${String(q.suggestion.status).toLowerCase()}`}>{q.suggestion.status === 'PENDING' ? 'Havuza önerildi · yayın ekibi inceliyor' : q.suggestion.status === 'ACCEPTED' ? 'Havuza kabul edildi · teşekkürler!' : `Havuza alınmadı${q.suggestion.note ? `: ${q.suggestion.note}` : ''}`}</small>
           : <button type="button" className="qt-sugg-btn" disabled={busy} onClick={() => setSuggest({ q, no: i + 1 })}><Send size={14} aria-hidden="true" /> Havuza öner</button>)}
       </li>)}</ol>
     </aside>
     {suggest && <SuggestDialog base={base} item={suggest} onClose={() => setSuggest(null)} onDone={async (m: string) => { setSuggest(null); await reload(); setNotice(m); }} />}
   </div>;
+}
+
+function OtherKindView({ q }: { q: any }) {
+  if (q.qtype === 'MATCH') return <div className="qt-text-q"><p>{q.stem}</p><div className="qt-match"><ol>{(q.left || []).map((l: string, j: number) => <li key={j}>{l}</li>)}</ol><ol type="a">{(q.right || []).map((r: string, j: number) => <li key={j}>{r}</li>)}</ol></div><small className="qt-key">Anahtar: {q.keyText}</small></div>;
+  return <div className="qt-text-q"><p>{q.stem}</p>{q.qtype === 'OPEN' ? <small className="qt-key">{q.answerLines || 4} cevap satırı{q.key?.rubric ? ` · Puanlama notu: ${q.key.rubric}` : ''}</small> : <small className="qt-key">Anahtar: {q.keyText}</small>}</div>;
 }
 
 /**
@@ -209,31 +226,80 @@ function OnlineStep({ t, base, ready, sessions, run, reload, openResults }: any)
 }
 
 function ResultsStep({ t, base, sessions, run }: any) {
-  const [sessionId, setSessionId] = useState(''); const [res, setRes] = useState<any>(null);
+  const [sessionId, setSessionId] = useState(''); const [res, setRes] = useState<any>(null); const [grading, setGrading] = useState(false);
   const load = useCallback(() => api<any>(`${base}/results${sessionId ? `?sessionId=${encodeURIComponent(sessionId)}` : ''}`).then(setRes).catch(() => setRes(null)), [base, sessionId]);
   useEffect(() => { void load(); const h = setInterval(() => void load(), 15000); return () => clearInterval(h); }, [load]);
   const rows = res?.attempts || [];
+  const pts = !!res?.pointsMode; const waiting = rows.filter((a: any) => Number(a.pending_count) > 0).length;
   const csv = () => {
-    const head = ['Sıra', 'Ad Soyad', 'Numara', 'Sınıf', 'Kanal', 'Doğru', 'Yanlış', 'Boş', 'Net', 'Puan', 'Teslim'];
-    const lines = rows.map((a: any, i: number) => [i + 1, a.taker_name, a.taker_number, a.taker_class || '', a.channel === 'PAPER' ? 'Kâğıt' : 'Online', a.correct_count ?? '', a.wrong_count ?? '', a.blank_count ?? '', a.net ?? '', a.score ?? '', a.submitted_at ? fmt(a.submitted_at) : 'devam ediyor']);
+    const head = ['Sıra', 'Ad Soyad', 'Numara', 'Sınıf', 'Kanal', 'Doğru', 'Yanlış', 'Boş', pts ? 'Aldığı puan' : 'Net', pts ? 'Yüzde' : 'Puan', 'Teslim'];
+    const lines = rows.map((a: any, i: number) => [i + 1, a.taker_name, a.taker_number, a.taker_class || '', a.channel === 'PAPER' ? 'Kâğıt' : 'Online', a.correct_count ?? '', a.wrong_count ?? '', a.blank_count ?? '', pts ? `${a.earned_points ?? ''}/${a.total_points ?? ''}` : a.net ?? '', a.score ?? '', a.submitted_at ? (Number(a.pending_count) ? 'puan bekliyor' : fmt(a.submitted_at)) : 'devam ediyor']);
     const cell = (v: any) => `"${String(v).replace(/"/g, '""')}"`;
     const blob = new Blob(['﻿' + [head, ...lines].map((r) => r.map(cell).join(';')).join('\n')], { type: 'text/csv;charset=utf-8' });
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `${t.title} - Sonuçlar.csv`; a.click();
   };
+  if (grading) return <GradingPanel base={base} onBack={() => { setGrading(false); void load(); }} />;
   return <section className="panel qt-card">
+    {waiting > 0 && <div className="qt-grade-cta"><TriangleAlert size={18} /><span><b>{waiting} öğrencinin</b> açık uçlu ya da kâğıttan gelen cevapları puan bekliyor. Puanlayınca sonuçları kesinleşir.</span><button type="button" className="primary" onClick={() => setGrading(true)}>Puanlamaya başla</button></div>}
+    {pts && !waiting && rows.length > 0 && <div className="qt-grade-cta calm"><span>Açık uçlu, boşluk doldurma ve eşleştirme puanlarını gözden geçirebilir, değiştirebilirsiniz.</span><button type="button" className="secondary" onClick={() => setGrading(true)}>Puanları gör</button></div>}
     <div className="qt-results-head"><h2>Sonuçlar</h2>
       <label>Oturum<select value={sessionId} onChange={(e) => setSessionId(e.target.value)}><option value="">Hepsi (online + kâğıt)</option>{sessions.map((s: any) => <option key={s.id} value={s.id}>{s.code} · {fmt(s.opens_at)}</option>)}</select></label>
       <button type="button" className="ghost" onClick={() => void load()}><RefreshCw size={14} /> Yenile</button>
       <button type="button" className="secondary" disabled={!rows.length} onClick={csv}><Download size={14} /> Excel (CSV)</button></div>
-    {res?.average != null && <p className="qt-muted">{rows.filter((a: any) => !a.inProgress).length} öğrenci · ortalama net <b>{res.average}</b></p>}
+    {res?.average != null && !pts && <p className="qt-muted">{rows.filter((a: any) => !a.inProgress).length} öğrenci · ortalama net <b>{res.average}</b></p>}
     {res?.stats?.length > 0 && rows.length > 0 && <div className="qt-stats" aria-label="Soru bazında başarı">{res.stats.map((s: any) => <span key={s.id} className={s.correctAnswer === 'X' ? 'x' : s.rate == null ? '' : s.rate >= 70 ? 'good' : s.rate >= 40 ? 'mid' : 'low'} title={`${s.no}. soru · doğru cevap ${s.correctAnswer} · ${s.correct} doğru, ${s.wrong} yanlış, ${s.blank} boş`}><b>{s.no}</b>{s.correctAnswer === 'X' ? 'iptal' : s.rate == null ? '–' : `%${s.rate}`}</span>)}</div>}
-    {!rows.length ? <p className="qt-muted">Henüz sonuç yok.</p> : <div className="qt-table-wrap"><table className="qt-table"><thead><tr><th>#</th><th>Ad Soyad</th><th>No</th><th>Sınıf</th><th>D</th><th>Y</th><th>B</th><th>Net</th><th>Puan</th><th>Durum</th><th /></tr></thead>
-      <tbody>{rows.map((a: any, i: number) => <tr key={a.id}><td>{i + 1}</td><td>{a.taker_name}</td><td>{a.taker_number}</td><td>{a.taker_class || ''}</td><td>{a.correct_count ?? ''}</td><td>{a.wrong_count ?? ''}</td><td>{a.blank_count ?? ''}</td><td><b>{a.net ?? ''}</b></td><td>{a.score ?? ''}</td><td>{a.inProgress ? <span className="qt-pill live">Çözüyor</span> : <span className="qt-pill">{a.channel === 'PAPER' ? 'Kâğıt' : 'Teslim'}</span>}</td>
+    {!rows.length ? <p className="qt-muted">Henüz sonuç yok.</p> : <div className="qt-table-wrap"><table className="qt-table"><thead><tr><th>#</th><th>Ad Soyad</th><th>No</th><th>Sınıf</th><th>D</th><th>Y</th><th>B</th><th>{pts ? 'Puan' : 'Net'}</th><th>{pts ? '%' : 'Puan'}</th><th>Durum</th><th /></tr></thead>
+      <tbody>{rows.map((a: any, i: number) => <tr key={a.id}><td>{i + 1}</td><td>{a.taker_name}</td><td>{a.taker_number}</td><td>{a.taker_class || ''}</td><td>{a.correct_count ?? ''}</td><td>{a.wrong_count ?? ''}</td><td>{a.blank_count ?? ''}</td><td><b>{pts ? (a.total_points != null ? `${a.earned_points}/${a.total_points}` : '') : a.net ?? ''}</b></td><td>{a.score ?? ''}</td><td>{a.inProgress ? <span className="qt-pill live">Çözüyor</span> : Number(a.pending_count) > 0 ? <span className="qt-pill wait">Puan bekliyor</span> : <span className="qt-pill">{a.channel === 'PAPER' ? 'Kâğıt' : 'Teslim'}</span>}</td>
         <td><button type="button" className="ghost qt-reset" title="Öğrenci yeniden girebilsin" onClick={() => { if (window.confirm(`${a.taker_name} kaydı silinsin mi? Öğrenci sınava yeniden girebilir.`)) void run(async () => { await api(`${base}/attempts/${a.id}`, { method: 'DELETE' }); await load(); }); }}>Sıfırla</button></td></tr>)}</tbody></table></div>}
   </section>;
 }
 
+/**
+ * Puanlanacaklar (karma sınav 2b): one question at a time, every student's answer under it. The system's points are
+ * filled in for fill-in and matching; open answers wait. The teacher types points (and a note if they like) and saves.
+ */
+function GradingPanel({ base, onBack }: { base: string; onBack: () => void }) {
+  const [data, setData] = useState<any>(null); const [qi, setQi] = useState(0); const [draft, setDraft] = useState<Record<string, { points: string; note: string }>>({});
+  const [busy, setBusy] = useState(''); const [error, setError] = useState(''); const [saved, setSaved] = useState('');
+  const load = useCallback(() => api<any>(`${base}/grading`).then((r) => { setData(r); setDraft({}); }).catch((e) => setError(e.message)), [base]);
+  useEffect(() => { void load(); }, [load]);
+  if (!data) return <section className="panel qt-card">{error ? <div className="alert error">{error}</div> : <p>Yükleniyor…</p>}</section>;
+  const q = data.questions[qi];
+  if (!q) return <section className="panel qt-card"><button type="button" className="ghost" onClick={onBack}><ArrowLeft size={14} /> Sonuçlar</button><p className="qt-muted">Bu testte puanlanacak soru yok.</p></section>;
+  const waitingIn = (x: any) => x.answers.filter((a: any) => a.status === 'PENDING').length;
+  const save = async (a: any, d: { points: string; note: string }) => {
+    if (d.points === '') return;
+    setBusy(a.attemptId); setError(''); setSaved('');
+    try { await api(`${base}/attempts/${a.attemptId}/grades`, { method: 'POST', body: JSON.stringify({ grades: { [q.id]: { points: Number(d.points.replace(',', '.')), note: d.note || undefined } } }) }); setSaved(`${a.name} kaydedildi.`); await load(); }
+    catch (e: any) { setError(e.message); } finally { setBusy(''); }
+  };
+  const show = (a: any) => {
+    if (a.paper) return <em className="qt-muted">Kâğıtta cevapladı · kâğıda bakıp puan verin</em>;
+    if (a.answer == null) return <em className="qt-muted">Boş bıraktı</em>;
+    if (q.qtype === 'OPEN') return <p className="qt-open-ans">{a.answer}</p>;
+    let list: any[] = []; try { list = JSON.parse(a.answer); } catch { list = []; }
+    if (q.qtype === 'FILL') return <span>{list.map((v, i) => <span key={i} className="qt-fill-ans">{i + 1}) {v || '—'}</span>)}</span>;
+    return <span>{(q.left || []).map((l: string, i: number) => <span key={i} className="qt-fill-ans">{l} → {list[i] == null ? '—' : q.right[list[i]]}</span>)}</span>;
+  };
+  return <section className="panel qt-card qt-grading">
+    <div className="qt-results-head"><button type="button" className="ghost" onClick={onBack}><ArrowLeft size={14} /> Sonuçlar</button><h2>Puanlanacaklar</h2><span className="qt-muted">{data.pendingAttempts ? `${data.pendingAttempts} öğrenci puan bekliyor` : 'Bekleyen yok'}</span></div>
+    <nav className="qt-grade-tabs" aria-label="Sorular">{data.questions.map((x: any, i: number) => <button type="button" key={x.id} className={i === qi ? 'on' : ''} onClick={() => { setQi(i); setSaved(''); }}>{x.no}. soru · {KIND_LABEL[x.qtype]}{waitingIn(x) ? <b>{waitingIn(x)}</b> : null}</button>)}</nav>
+    <div className="qt-grade-q"><p>{q.stem}</p><small>En fazla {String(q.max).replace('.', ',')} puan{q.keyText ? ` · ${q.qtype === 'OPEN' ? 'Puanlama notu' : 'Anahtar'}: ${q.keyText}` : ''}</small></div>
+    {error && <div className="alert error" role="alert">{error}</div>}{saved && <div className="alert success" role="status">{saved}</div>}
+    {!q.answers.length && <p className="qt-muted">Henüz teslim edilen cevap yok.</p>}
+    <ul className="qt-grade-list">{q.answers.map((a: any) => { const d = draft[a.attemptId] || { points: a.grade ? String(a.grade.points) : a.earned != null && a.status !== 'BLANK' ? String(a.earned) : '', note: a.grade?.note || '' };
+      return <li key={a.attemptId} className={a.status === 'PENDING' ? 'wait' : ''}>
+        <div className="qt-grade-who"><b>{a.name}</b><small>{a.number}{a.className ? ` · ${a.className}` : ''}{a.grade ? ' · sizin puanınız' : a.status === 'PENDING' ? ' · bekliyor' : ' · sistemin puanı'}</small></div>
+        <div className="qt-grade-ans">{show(a)}</div>
+        <div className="qt-grade-input"><label><input inputMode="decimal" aria-label={`${a.name} puanı`} value={d.points} onChange={(e) => setDraft({ ...draft, [a.attemptId]: { ...d, points: e.target.value.replace(/[^0-9.,]/g, '') } })} /> / {String(q.max).replace('.', ',')}</label>
+          <input className="qt-grade-note" aria-label={`${a.name} notu`} placeholder="Not (isteğe bağlı)" value={d.note} onChange={(e) => setDraft({ ...draft, [a.attemptId]: { ...d, note: e.target.value } })} />
+          <button type="button" className="primary" disabled={!!busy || d.points === ''} onClick={() => void save(a, d)}>{busy === a.attemptId ? '…' : 'Kaydet'}</button></div>
+      </li>; })}</ul>
+    {qi < data.questions.length - 1 && <div className="qt-actions"><button type="button" className="secondary" onClick={() => { setQi(qi + 1); setSaved(''); }}>Sonraki soru →</button></div>}
+  </section>;
+}
+
 function NotReady({ qs }: { qs: any[] }) {
-  return <div className="panel qt-card qt-notready"><TriangleAlert size={20} /><div><b>Önce soruların doğru cevaplarını işaretleyin.</b><p>{qs.length ? `${qs.filter((q) => !q.correctAnswer).length} sorunun cevabı eksik.` : '1 · Sorular adımında her sorunun doğru cevabını seçin; sonra kâğıdı indirebilir ya da online sınav başlatabilirsiniz.'}</p></div></div>;
+  return <div className="panel qt-card qt-notready"><TriangleAlert size={20} /><div><b>Önce soruların doğru cevaplarını işaretleyin.</b><p>{qs.length ? `${qs.filter((q) => !isReady(q)).length} sorunun cevabı eksik.` : '1 · Sorular adımında her sorunun doğru cevabını seçin; sonra kâğıdı indirebilir ya da online sınav başlatabilirsiniz.'}</p></div></div>;
 }
 

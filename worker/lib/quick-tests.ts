@@ -11,7 +11,10 @@ import { all, json, one, uuid } from './db';
  * Governance: cropped questions stay private to the institution and never enter the governed question pool; the
  * person declares that they may use the material. Pool questions come only from APPROVED Studio items.
  */
+import { QTYPE_LABEL, blanksIn, cleanAnswer, keyReady, keyText, markQuestion, matchSides, parseKey, pointsMode, qtypeOf, scorePoints, type Grade, type ScoreQ } from './quick-test-kinds';
 const LETTERS = ['A', 'B', 'C', 'D', 'E'];
+/** A paper attempt's non-multiple-choice answer: written on paper, only the teacher's points count. */
+const PAPER_MARK = '__kagit__';
 const MAX_IMAGE = 1_500_000;
 const MAX_QUESTIONS = 120;
 const fail = (status: number, code: string, message: string, details?: unknown) => json({ ok: false, error: { code, message, ...(details ? { details } : {}) } }, status);
@@ -44,7 +47,7 @@ async function ownedTest(env: Env, user: AuthUser, id: string) {
 function settingsOf(t: any) { try { const s = JSON.parse(t.layout_json || '{}'); return { columns: s.columns === 1 ? 1 : s.columns === 2 ? 2 : 0, wrongDivisor: [0, 3, 4].includes(Number(s.wrongDivisor)) ? Number(s.wrongDivisor) : 0 }; } catch { return { columns: 0, wrongDivisor: 0 }; } }
 
 async function questionsOf(env: Env, testId: string) {
-  return all<any>(env.DB.prepare(`SELECT q.id,q.sort_order,q.kind,q.image_key,q.image_width,q.image_height,q.correct_answer,q.question_bank_id,b.stem_text,b.options_json
+  return all<any>(env.DB.prepare(`SELECT q.id,q.sort_order,q.kind,q.image_key,q.image_width,q.image_height,q.correct_answer,q.question_bank_id,b.stem_text,b.options_json,q.qtype,q.points,q.answer_json,q.answer_lines
     FROM quick_test_questions q LEFT JOIN question_bank b ON b.id=q.question_bank_id WHERE q.test_id=? ORDER BY q.sort_order,q.created_at`).bind(testId));
 }
 
@@ -91,7 +94,7 @@ async function testDetail(env: Env, user: AuthUser, t: any) {
   const [questions, sessions] = await Promise.all([questionsOf(env, t.id), all<any>(env.DB.prepare(`SELECT s.*,(SELECT count(*) FROM quick_test_attempts a WHERE a.session_id=s.id) started,(SELECT count(*) FROM quick_test_attempts a WHERE a.session_id=s.id AND a.submitted_at IS NOT NULL) submitted FROM quick_test_sessions s WHERE s.test_id=? ORDER BY s.created_at DESC`).bind(t.id))]);
   const { suggestionsFor } = await import('./pool-suggestions');
   const suggested = await suggestionsFor(env, questions.filter((q) => q.kind === 'IMAGE').map((q) => q.id));
-  return json({ ok: true, test: { ...t, settings: settingsOf(t) }, questions: questions.map((q) => ({ id: q.id, kind: q.kind, correctAnswer: q.correct_answer, width: q.image_width, height: q.image_height, stem: q.kind === 'BANK' ? q.stem_text : undefined, options: q.kind === 'BANK' ? bankOptions(q.options_json) : undefined, suggestion: suggested.get(q.id) || null })), sessions });
+  return json({ ok: true, test: { ...t, settings: settingsOf(t) }, questions: questions.map((q) => ({ id: q.id, kind: q.kind, correctAnswer: q.correct_answer, width: q.image_width, height: q.image_height, stem: q.kind === 'BANK' ? q.stem_text : undefined, options: q.kind === 'BANK' && (q.qtype || 'MC') === 'MC' ? bankOptions(q.options_json) : undefined, suggestion: suggested.get(q.id) || null, ...kindView(q, true) })), sessions, pending: await pendingCount(env, t.id) });
 }
 
 async function updateTest(request: Request, env: Env, user: AuthUser, t: any) {
@@ -135,8 +138,8 @@ async function copyTest(env: Env, user: AuthUser, t: any) {
       key = `quick-tests/${t.institution_id}/${id}/${qid}.${String(q.image_key).endsWith('.png') ? 'png' : 'jpg'}`;
       await env.FILES.put(key, new Uint8Array(await obj.arrayBuffer()), { httpMetadata: { contentType: String(q.image_key).endsWith('.png') ? 'image/png' : 'image/jpeg' } });
     }
-    statements.push(env.DB.prepare(`INSERT INTO quick_test_questions(id,test_id,sort_order,kind,image_key,image_width,image_height,question_bank_id,correct_answer) VALUES(?,?,?,?,?,?,?,?,?)`)
-      .bind(qid, id, q.sort_order, q.kind, key, q.image_width, q.image_height, q.question_bank_id, q.correct_answer));
+    statements.push(env.DB.prepare(`INSERT INTO quick_test_questions(id,test_id,sort_order,kind,image_key,image_width,image_height,question_bank_id,correct_answer,qtype,points,answer_json,answer_lines) VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?)`)
+      .bind(qid, id, q.sort_order, q.kind, key, q.image_width, q.image_height, q.question_bank_id, q.correct_answer, q.qtype || 'MC', q.points ?? null, q.answer_json ?? null, q.answer_lines ?? null));
   }
   await env.DB.batch(statements);
   return json({ ok: true, id, versionOf: t.id }, 201);
@@ -171,6 +174,15 @@ async function addImageQuestion(request: Request, env: Env, user: AuthUser, t: a
 async function setAnswer(request: Request, env: Env, t: any, qid: string) {
   const locked = await editLock(env, t); if (locked) return locked;
   const b: any = await request.json().catch(() => ({}));
+  const row = await one<any>(env.DB.prepare('SELECT id,qtype FROM quick_test_questions WHERE id=? AND test_id=?').bind(qid, t.id));
+  if (!row) return fail(404, 'NOT_FOUND', 'Soru bulunamadı.');
+  if (b.points !== undefined) {
+    const pts = b.points === null || b.points === '' ? null : Math.round(Number(b.points) * 100) / 100;
+    if (pts !== null && (!Number.isFinite(pts) || pts <= 0 || pts > 100)) return fail(400, 'VALIDATION_ERROR', 'Puan 0 ile 100 arasında olmalı.');
+    await env.DB.prepare('UPDATE quick_test_questions SET points=? WHERE id=?').bind(pts, qid).run();
+    if (b.correctAnswer === undefined) { await env.DB.prepare('UPDATE quick_tests SET updated_at=CURRENT_TIMESTAMP WHERE id=?').bind(t.id).run(); return json({ ok: true }); }
+  }
+  if ((row.qtype || 'MC') !== 'MC') return fail(400, 'VALIDATION_ERROR', 'Bu sorunun cevabı şıkla seçilmez.');
   const answer = b.correctAnswer == null || b.correctAnswer === '' ? null : String(b.correctAnswer).toUpperCase();
   if (answer !== null && ![...LETTERS.slice(0, t.option_count), 'X'].includes(answer)) return fail(400, 'VALIDATION_ERROR', `Cevap ${LETTERS.slice(0, t.option_count).join(', ')} ya da iptal (X) olmalı.`);
   const r = await env.DB.prepare('UPDATE quick_test_questions SET correct_answer=? WHERE id=? AND test_id=?').bind(answer, qid, t.id).run();
@@ -303,7 +315,7 @@ async function quickRevision(env: Env, t: any, questions: any[], settings: unkno
   const { sharedPassages } = await import('./studio-booklets');
   const shared = await sharedPassages(env, bank);
   const passages = [...shared.byQuestion.entries()].sort(([x], [y]) => x.localeCompare(y)).map(([id, p]) => [id, p.groupId, p.title, p.text]);
-  return contentRevision(['quick-v1', t.title, t.option_count, settings ?? null, questions.map((q) => [q.id, q.sort_order, q.kind, q.image_key, q.image_width, q.image_height, q.correct_answer, q.question_bank_id]), rows, ...(passages.length || shared.unapproved.length ? [passages, shared.unapproved] : [])]);
+  return contentRevision(['quick-v1', t.title, t.option_count, settings ?? null, questions.map((q) => [q.id, q.sort_order, q.kind, q.image_key, q.image_width, q.image_height, q.correct_answer, q.question_bank_id, ...((q.qtype || 'MC') !== 'MC' || q.points != null ? [q.qtype, q.points, q.answer_json, q.answer_lines] : [])]), rows, ...(passages.length || shared.unapproved.length ? [passages, shared.unapproved] : [])]);
 }
 
 export async function quickPrintCheck(env: Env, t: any) {
@@ -315,8 +327,9 @@ export async function quickPrintCheck(env: Env, t: any) {
   if (!settings.ok) for (const e of settings.errors) blockers.push({ code: e.code, message: e.message, questionId: null, target: 'SETTINGS' });
   if (!questions.length) blockers.push({ code: 'EMPTY', message: 'Teste henüz soru eklenmedi.', questionId: null, target: 'CONTENT' });
   const letters = LETTERS.slice(0, t.option_count);
-  questions.forEach((q, i) => { if (!q.correct_answer || ![...letters, 'X'].includes(q.correct_answer)) blockers.push({ code: 'MISSING_ANSWER_KEY', message: `${i + 1}. sorunun doğru cevabını işaretleyin.`, questionId: q.id, target: 'ANSWER_KEY' }); });
-  if (questions.length && questions.every((q) => q.correct_answer === 'X')) blockers.push({ code: 'ALL_CANCELLED', message: 'Bütün sorular iptal; en az bir geçerli soru gerekir.', questionId: null, target: 'ANSWER_KEY' });
+  questions.forEach((q, i) => { if ((q.qtype || 'MC') === 'MC') { if (!q.correct_answer || ![...letters, 'X'].includes(q.correct_answer)) blockers.push({ code: 'MISSING_ANSWER_KEY', message: `${i + 1}. sorunun doğru cevabını işaretleyin.`, questionId: q.id, target: 'ANSWER_KEY' }); } else if (!keyReady(asScoreQ(q))) blockers.push({ code: 'MISSING_ANSWER_KEY', message: `${i + 1}. sorunun cevap anahtarı eksik.`, questionId: q.id, target: 'ANSWER_KEY' }); });
+  if (questions.some((q) => (q.qtype || 'MC') !== 'MC')) warnings.push({ code: 'OPTICAL_MC_ONLY', message: 'Optik form yalnız çoktan seçmeli soruları okur. Açık uçlu, boşluk doldurma ve eşleştirme sorularının puanını Sonuçlar › Puanlanacaklar ekranından girersiniz.', questionId: null, target: 'OPTICAL' });
+  if (questions.length && questions.every((q) => (q.qtype || 'MC') === 'MC' && q.correct_answer === 'X')) blockers.push({ code: 'ALL_CANCELLED', message: 'Bütün sorular iptal; en az bir geçerli soru gerekir.', questionId: null, target: 'ANSWER_KEY' });
   if (t.source_kind === 'CROP') {
     if (!t.rights_declared_by) blockers.push({ code: 'RIGHTS_NOT_DECLARED', message: 'Kırpılan materyali kullanma hakkınız olduğunu beyan edin.', questionId: null, target: 'RIGHTS' });
     // A rights declaration is not an editorial review: say so, never present cropped questions as approved.
@@ -367,12 +380,13 @@ async function saveQuickLayout(request: Request, env: Env, t: any) {
   return json({ ok: true, settings: parsed.value });
 }
 
-function answerKeyOf(questions: any[]): string[] { return questions.map((q) => String(q.correct_answer || '')); }
+function answerKeyOf(questions: any[]): string[] { return questions.map((q) => (q.qtype || 'MC') === 'MC' ? String(q.correct_answer || '') : ({ OPEN: 'AU', FILL: 'BD', MATCH: 'EŞ' } as any)[q.qtype] || ''); }
+function otherKeysOf(questions: any[]) { return questions.map((q, i) => ({ q, i })).filter(({ q }) => (q.qtype || 'MC') !== 'MC').map(({ q, i }) => ({ no: i + 1, label: QTYPE_LABEL[qtypeOf(q.qtype)], text: `${keyText(asScoreQ(q))}${q.points ? ` · ${q.points} puan` : ''}` })); }
 function readiness(t: any, questions: any[]) {
   if (!questions.length) return 'Teste henüz soru eklenmedi.';
-  const missing = questions.findIndex((q) => !q.correct_answer);
-  if (missing >= 0) return `${missing + 1}. sorunun doğru cevabını işaretleyin.`;
-  if (questions.every((q) => q.correct_answer === 'X')) return 'Bütün sorular iptal; en az bir geçerli soru gerekir.';
+  const missing = questions.findIndex((q) => !keyReady(asScoreQ(q)));
+  if (missing >= 0) return (questions[missing].qtype || 'MC') === 'MC' ? `${missing + 1}. sorunun doğru cevabını işaretleyin.` : `${missing + 1}. sorunun cevap anahtarı eksik.`;
+  if (questions.every((q) => (q.qtype || 'MC') === 'MC' && q.correct_answer === 'X')) return 'Bütün sorular iptal; en az bir geçerli soru gerekir.';
   return '';
 }
 
@@ -420,17 +434,39 @@ function score(order: string[], key: Map<string, string>, answers: Record<string
   return { correct, wrong, blank, net, score: valid ? Math.round((Math.max(0, net) / valid) * 10000) / 100 : 0 };
 }
 
-async function keyMap(env: Env, testId: string) { return new Map((await all<any>(env.DB.prepare('SELECT id,correct_answer FROM quick_test_questions WHERE test_id=?').bind(testId))).map((r) => [r.id, String(r.correct_answer || '')])); }
+
+/** Karma sınav 2b: one scoring for every channel. Plain multiple-choice tests keep the old net exactly. */
+function asScoreQ(q: any): ScoreQ { return { id: q.id, qtype: qtypeOf(q.qtype), correct_answer: q.correct_answer ?? null, points: q.points == null ? null : Number(q.points), answer_json: q.answer_json ?? null, options_json: q.options_json ?? null, stem_text: q.stem_text ?? null }; }
+async function scoringQuestions(env: Env, testId: string) { return (await questionsOf(env, testId)).map(asScoreQ); }
+function parseGrades(raw: unknown): Record<string, Grade> { try { const v = JSON.parse(String(raw || '{}')); return v && typeof v === 'object' ? v : {}; } catch { return {}; } }
+async function gradeAttempt(env: Env, testId: string, order: string[], answers: Record<string, string>, grades: Record<string, Grade>, wrongDivisor: number, qs?: ScoreQ[]) {
+  const list = (qs || await scoringQuestions(env, testId)).map((q) => answers[q.id] === PAPER_MARK && q.qtype !== 'MC' ? { ...q, qtype: 'OPEN' as const } : q);
+  if (!pointsMode(list)) { const s = score(order, new Map(list.map((q) => [q.id, String(q.correct_answer || '')])), answers, wrongDivisor); return { ...s, pending: 0, earned: null as number | null, total: null as number | null }; }
+  return scorePoints(order, new Map(list.map((q) => [q.id, q])), answers, grades);
+}
+const scoreSql = 'correct_count=?,wrong_count=?,blank_count=?,net=?,score=?,pending_count=?,earned_points=?,total_points=?';
+const scoreBinds = (s: any) => [s.correct, s.wrong, s.blank, s.net, s.score, s.pending, s.earned, s.total];
+async function pendingCount(env: Env, testId: string) { return Number((await one<any>(env.DB.prepare(`SELECT count(*) c FROM quick_test_attempts WHERE test_id=? AND submitted_at IS NOT NULL AND pending_count>0`).bind(testId)))?.c || 0); }
+/** What the editor (teacher=true) or the exam page needs to show a question of another kind. */
+function kindView(q: any, teacher: boolean) {
+  const qtype = qtypeOf(q.qtype); const sq = asScoreQ(q);
+  const base: any = { qtype, points: q.points == null ? null : Number(q.points), ready: keyReady(sq) };
+  if (qtype === 'FILL') base.blanks = blanksIn(q.stem_text);
+  if (qtype === 'MATCH') { const m = matchSides(q.options_json); base.left = m.left; base.right = m.right; }
+  if (qtype === 'OPEN') base.answerLines = q.answer_lines || 4;
+  if (teacher && qtype !== 'MC') { base.key = parseKey(sq); base.keyText = keyText(sq); }
+  return base;
+}
 
 /** Attempts whose time ran out are handed in with what they saved (the browser may have been closed). */
 async function finalizeExpired(env: Env, sessionId?: string) {
   const rows = await all<any>(env.DB.prepare(`SELECT a.*,t.layout_json FROM quick_test_attempts a JOIN quick_tests t ON t.id=a.test_id JOIN quick_test_sessions s ON s.id=a.session_id
     WHERE a.channel='ONLINE' AND a.submitted_at IS NULL AND (a.deadline_at<=CURRENT_TIMESTAMP OR s.status='CLOSED' OR s.closes_at<=CURRENT_TIMESTAMP) ${sessionId ? 'AND a.session_id=?' : ''} LIMIT 300`).bind(...(sessionId ? [sessionId] : [])));
-  const keys = new Map<string, Map<string, string>>();
+  const keys = new Map<string, ScoreQ[]>();
   for (const a of rows) {
-    if (!keys.has(a.test_id)) keys.set(a.test_id, await keyMap(env, a.test_id));
-    const s = score(JSON.parse(a.question_order_json), keys.get(a.test_id)!, JSON.parse(a.answers_json || '{}'), settingsOf(a).wrongDivisor);
-    await env.DB.prepare(`UPDATE quick_test_attempts SET submitted_at=MIN(COALESCE(deadline_at,CURRENT_TIMESTAMP),CURRENT_TIMESTAMP),correct_count=?,wrong_count=?,blank_count=?,net=?,score=? WHERE id=? AND submitted_at IS NULL`).bind(s.correct, s.wrong, s.blank, s.net, s.score, a.id).run();
+    if (!keys.has(a.test_id)) keys.set(a.test_id, await scoringQuestions(env, a.test_id));
+    const s = await gradeAttempt(env, a.test_id, JSON.parse(a.question_order_json), JSON.parse(a.answers_json || '{}'), parseGrades(a.grades_json), settingsOf(a).wrongDivisor, keys.get(a.test_id));
+    await env.DB.prepare(`UPDATE quick_test_attempts SET submitted_at=MIN(COALESCE(deadline_at,CURRENT_TIMESTAMP),CURRENT_TIMESTAMP),${scoreSql} WHERE id=? AND submitted_at IS NULL`).bind(...scoreBinds(s), a.id).run();
   }
   return rows.length;
 }
@@ -439,16 +475,62 @@ export { finalizeExpired as finalizeExpiredQuickTests };
 async function results(env: Env, t: any, url: URL) {
   const sessionId = url.searchParams.get('sessionId');
   await finalizeExpired(env, sessionId || undefined).catch(() => 0);
-  const attempts = await all<any>(env.DB.prepare(`SELECT id,session_id,channel,taker_name,taker_number,taker_class,started_at,submitted_at,deadline_at,correct_count,wrong_count,blank_count,net,score,answers_json,question_order_json FROM quick_test_attempts WHERE test_id=? ${sessionId ? 'AND session_id=?' : ''} ORDER BY COALESCE(net,-999) DESC,taker_name`).bind(t.id, ...(sessionId ? [sessionId] : [])));
+  const attempts = await all<any>(env.DB.prepare(`SELECT id,session_id,channel,taker_name,taker_number,taker_class,started_at,submitted_at,deadline_at,correct_count,wrong_count,blank_count,net,score,pending_count,earned_points,total_points,answers_json,question_order_json,grades_json FROM quick_test_attempts WHERE test_id=? ${sessionId ? 'AND session_id=?' : ''} ORDER BY COALESCE(net,-999) DESC,taker_name`).bind(t.id, ...(sessionId ? [sessionId] : [])));
   const questions = await questionsOf(env, t.id);
   const done = attempts.filter((a) => a.submitted_at);
   // Per question: how many answered correctly — the teacher sees which questions the class missed.
   const stats = questions.map((q, i) => {
+    if ((q.qtype || 'MC') !== 'MC') {
+      const sq = asScoreQ(q); let c = 0, w = 0, b = 0, p = 0, sum = 0, n = 0;
+      for (const a of done) { const ans = JSON.parse(a.answers_json || '{}')[q.id]; const m = markQuestion(ans === PAPER_MARK ? { ...sq, qtype: 'OPEN' } : sq, ans, parseGrades(a.grades_json)[q.id]); if (m.status === 'PENDING') { p++; continue; } n++; sum += m.max ? m.earned / m.max : 0; if (m.status === 'BLANK') b++; else if (m.status === 'CORRECT') c++; else w++; }
+      return { no: i + 1, id: q.id, qtype: q.qtype, correctAnswer: null, correct: c, wrong: w, blank: b, pending: p, picks: {}, rate: n ? Math.round((sum / n) * 100) : null };
+    }
     let c = 0, w = 0, b = 0; const picks: Record<string, number> = {};
     for (const a of done) { const ans = String(JSON.parse(a.answers_json || '{}')[q.id] || '').toUpperCase(); if (!ans) b++; else { picks[ans] = (picks[ans] || 0) + 1; if (ans === q.correct_answer) c++; else w++; } }
     return { no: i + 1, id: q.id, correctAnswer: q.correct_answer, correct: c, wrong: w, blank: b, picks, rate: done.length ? Math.round((c / done.length) * 100) : null };
   });
-  return json({ ok: true, attempts: attempts.map(({ answers_json, question_order_json, ...a }) => ({ ...a, inProgress: !a.submitted_at })), stats, average: done.length ? Math.round(done.reduce((s, a) => s + Number(a.net || 0), 0) / done.length * 100) / 100 : null });
+  return json({ ok: true, pointsMode: pointsMode(questions.map(asScoreQ)), attempts: attempts.map(({ answers_json, question_order_json, grades_json, ...a }) => ({ ...a, inProgress: !a.submitted_at })), stats, average: done.length ? Math.round(done.reduce((s, a) => s + Number(a.net || 0), 0) / done.length * 100) / 100 : null });
+}
+
+/**
+ * Puanlanacaklar (karma sınav 2b): every handed-in answer to an open, fill-in or matching question, with what the
+ * system gave. The teacher sets points and a short note; the attempt's score is worked out again at once.
+ */
+async function gradingList(env: Env, t: any) {
+  await finalizeExpired(env).catch(() => 0);
+  const questions = (await questionsOf(env, t.id)).filter((q) => (q.qtype || 'MC') !== 'MC');
+  const attempts = await all<any>(env.DB.prepare(`SELECT id,channel,taker_name,taker_number,taker_class,answers_json,grades_json,pending_count,earned_points,total_points FROM quick_test_attempts WHERE test_id=? AND submitted_at IS NOT NULL ORDER BY taker_name`).bind(t.id));
+  const order = new Map((await questionsOf(env, t.id)).map((q, i) => [q.id, i + 1]));
+  return json({ ok: true, questions: questions.map((q) => { const sq = asScoreQ(q); return {
+    id: q.id, no: order.get(q.id), qtype: sq.qtype, stem: q.stem_text, max: maxPointsOf(q), keyText: keyText(sq), ...kindView(q, true),
+    answers: attempts.map((a) => { const raw = JSON.parse(a.answers_json || '{}')[q.id]; const paper = raw === PAPER_MARK; const g = parseGrades(a.grades_json)[q.id] || null;
+      const m = markQuestion(paper ? { ...sq, qtype: 'OPEN' } : sq, raw, g);
+      return { attemptId: a.id, name: a.taker_name, number: a.taker_number, className: a.taker_class, channel: a.channel, paper, answer: paper ? null : raw ?? null, status: m.status, earned: m.status === 'PENDING' ? null : m.earned, grade: g }; }),
+  }; }), pendingAttempts: attempts.filter((a) => Number(a.pending_count) > 0).length });
+}
+const maxPointsOf = (q: any) => (q.points && Number(q.points) > 0 ? Number(q.points) : 1);
+
+async function saveGrades(request: Request, env: Env, user: AuthUser, t: any, attemptId: string) {
+  const a = await one<any>(env.DB.prepare('SELECT * FROM quick_test_attempts WHERE id=? AND test_id=? AND submitted_at IS NOT NULL').bind(attemptId, t.id));
+  if (!a) return fail(404, 'NOT_FOUND', 'Teslim edilmiş cevap bulunamadı.');
+  const b: any = await request.json().catch(() => ({}));
+  const qs = await questionsOf(env, t.id); const byId = new Map(qs.map((q) => [q.id, q]));
+  const grades = parseGrades(a.grades_json); let changed = 0;
+  for (const [qid, v] of Object.entries<any>(b.grades || {})) {
+    const q = byId.get(qid);
+    if (!q || (q.qtype || 'MC') === 'MC') return fail(400, 'VALIDATION_ERROR', 'Yalnız açık uçlu, boşluk doldurma ve eşleştirme soruları puanlanır.');
+    if (v === null) { delete grades[qid]; changed++; continue; }
+    const pts = Math.round(Number(v?.points) * 100) / 100;
+    if (!Number.isFinite(pts) || pts < 0 || pts > maxPointsOf(q)) return fail(400, 'VALIDATION_ERROR', `Puan 0 ile ${maxPointsOf(q)} arasında olmalı.`);
+    grades[qid] = { points: pts, ...(v?.note ? { note: clean(v.note, 300) } : {}), by: user.id, at: sqlTime(new Date()) }; changed++;
+  }
+  if (!changed) return fail(400, 'VALIDATION_ERROR', 'Puan girilmedi.');
+  const s = await gradeAttempt(env, t.id, JSON.parse(a.question_order_json), JSON.parse(a.answers_json || '{}'), grades, settingsOf(t).wrongDivisor, qs.map(asScoreQ));
+  await env.DB.batch([
+    env.DB.prepare(`UPDATE quick_test_attempts SET grades_json=?,${scoreSql} WHERE id=?`).bind(JSON.stringify(grades), ...scoreBinds(s), a.id),
+    env.DB.prepare('INSERT INTO audit_logs(id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES(?,?,?,?,?,?,?)').bind(uuid('aud'), user.id, t.institution_id, 'QUICK_TEST_GRADED', 'quick_test_attempt', a.id, JSON.stringify({ count: changed })),
+  ]);
+  return json({ ok: true, result: s });
 }
 
 async function deleteAttempt(env: Env, t: any, aid: string) {
@@ -465,12 +547,15 @@ async function paperResult(request: Request, env: Env, user: AuthUser, t: any) {
   const notReady = readiness(t, questions); if (notReady) return fail(409, 'TEST_NOT_READY', notReady);
   const seq = String(b.answers || '').toUpperCase();
   const answers: Record<string, string> = {};
-  questions.forEach((q, i) => { const c = seq[i]; if (c && LETTERS.slice(0, t.option_count).includes(c)) answers[q.id] = c; });
+  // Only multiple-choice rows are read from the sheet; the other kinds are written on paper and graded by the teacher.
+  questions.forEach((q, i) => { const c = seq[i]; if ((q.qtype || 'MC') === 'MC' && c && LETTERS.slice(0, t.option_count).includes(c)) answers[q.id] = c; });
+  for (const q of questions) if ((q.qtype || 'MC') !== 'MC') answers[q.id] = PAPER_MARK;
   const order = questions.map((q) => q.id);
-  const s = score(order, await keyMap(env, t.id), answers, settingsOf(t).wrongDivisor);
+  const sq = questions.map(asScoreQ);
+  const s = await gradeAttempt(env, t.id, order, answers, {}, settingsOf(t).wrongDivisor, sq);
   const id = uuid('qta');
-  await env.DB.prepare(`INSERT INTO quick_test_attempts(id,test_id,channel,taker_name,taker_number,taker_class,question_order_json,answers_json,submitted_at,correct_count,wrong_count,blank_count,net,score,created_by) VALUES(?,?,'PAPER',?,?,?,?,?,CURRENT_TIMESTAMP,?,?,?,?,?,?)`)
-    .bind(id, t.id, name, number || '-', clean(b.className, 20) || null, JSON.stringify(order), JSON.stringify(answers), s.correct, s.wrong, s.blank, s.net, s.score, user.id).run();
+  await env.DB.prepare(`INSERT INTO quick_test_attempts(id,test_id,channel,taker_name,taker_number,taker_class,question_order_json,answers_json,submitted_at,correct_count,wrong_count,blank_count,net,score,pending_count,earned_points,total_points,created_by) VALUES(?,?,'PAPER',?,?,?,?,?,CURRENT_TIMESTAMP,?,?,?,?,?,?,?,?,?)`)
+    .bind(id, t.id, name, number || '-', clean(b.className, 20) || null, JSON.stringify(order), JSON.stringify(answers), ...scoreBinds(s), user.id).run();
   return json({ ok: true, id, result: s }, 201);
 }
 
@@ -509,6 +594,8 @@ export async function handleQuickTests(request: Request, env: Env): Promise<Resp
   if (rest === 'sessions' && m === 'POST') return createSession(request, env, user, t);
   y = rest.match(/^sessions\/([^/]+)\/close$/); if (y && m === 'POST') return closeSession(env, t, y[1]);
   if (rest === 'results' && m === 'GET') return results(env, t, url);
+  if (rest === 'grading' && m === 'GET') return gradingList(env, t);
+  y = rest.match(/^attempts\/([^/]+)\/grades$/); if (y && m === 'POST') return saveGrades(request, env, user, t, y[1]);
   y = rest.match(/^attempts\/([^/]+)$/); if (y && m === 'DELETE') return deleteAttempt(env, t, y[1]);
   if (rest === 'paper' && m === 'POST') return paperResult(request, env, user, t);
   if (rest === 'check' && m === 'GET') { const { plan: _p, questions: _q, ...check } = await quickPrintCheck(env, t); return json({ ok: true, check }); }
@@ -526,7 +613,7 @@ export async function handleQuickTests(request: Request, env: Env): Promise<Resp
     if (rest === 'optical-template') return json({ ok: true, template: pdf.quickTestOpticalTemplate(t, questions.length) });
     const branding = await pdf.brandingFor(env, t.institution_id);
     const ps = await printSettingsOf(t);
-    const out = rest === 'pdf' ? await pdf.renderQuickTestPdf(env, t, questions, branding, (url.searchParams.has('columns') ? (Number(url.searchParams.get('columns')) === 1 ? 1 : Number(url.searchParams.get('columns')) === 2 ? 2 : 0) : settingsOf(t).columns) as 0 | 1 | 2, ps.ok ? ps.value : undefined) : await pdf.renderQuickTestAnswerKey(t, answerKeyOf(questions), branding);
+    const out = rest === 'pdf' ? await pdf.renderQuickTestPdf(env, t, questions, branding, (url.searchParams.has('columns') ? (Number(url.searchParams.get('columns')) === 1 ? 1 : Number(url.searchParams.get('columns')) === 2 ? 2 : 0) : settingsOf(t).columns) as 0 | 1 | 2, ps.ok ? ps.value : undefined) : await pdf.renderQuickTestAnswerKey(t, answerKeyOf(questions), branding, otherKeysOf(questions));
     const name = `${t.title}${rest === 'pdf' ? '' : ' - Cevap Anahtari'}.pdf`.replace(/[^\p{L}\p{N} ._-]/gu, '_');
     return new Response(out, { headers: { 'Content-Type': 'application/pdf', 'Content-Disposition': `attachment; filename*=UTF-8''${encodeURIComponent(name)}`, 'Cache-Control': 'no-store' } });
   }
@@ -537,7 +624,7 @@ export async function handleQuickTests(request: Request, env: Env): Promise<Resp
 // Student side (no account): code → name, number → timed exam
 // ---------------------------------------------------------------------------------------------------------------
 async function sessionByCode(env: Env, code: string) {
-  return one<any>(env.DB.prepare(`SELECT s.*,t.title,t.option_count,t.layout_json,t.status test_status,i.name institution_name,(SELECT count(*) FROM quick_test_questions q WHERE q.test_id=t.id AND q.correct_answer<>'X') question_count
+  return one<any>(env.DB.prepare(`SELECT s.*,t.title,t.option_count,t.layout_json,t.status test_status,i.name institution_name,(SELECT count(*) FROM quick_test_questions q WHERE q.test_id=t.id AND coalesce(q.correct_answer,'')<>'X') question_count
     FROM quick_test_sessions s JOIN quick_tests t ON t.id=s.test_id JOIN institutions i ON i.id=t.institution_id WHERE s.code=?`).bind(code.toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8)));
 }
 function stateOf(s: any) {
@@ -559,11 +646,11 @@ async function examPayload(env: Env, a: any) {
   const groupOfAttempt = (id: string) => { const b = qs.get(id)?.question_bank_id; return b ? shared.byQuestion.get(b) : undefined; };
   const runs = new Map<string, [number, number]>(); order.forEach((id, i) => { const p = groupOfAttempt(id); if (!p) return; const r = runs.get(p.groupId); if (r) r[1] = i + 1; else runs.set(p.groupId, [i + 1, i + 1]); });
   const passageOf = (id: string) => { const p = groupOfAttempt(id); if (!p) return undefined; const [first, last] = runs.get(p.groupId)!; return { title: p.title, text: p.text, first, last }; };
-  return order.map((id, i) => { const q = qs.get(id); const passage = passageOf(id); return q ? { id, no: i + 1, kind: q.kind, width: q.image_width, height: q.image_height, stem: q.kind === 'BANK' ? q.stem_text : undefined, options: q.kind === 'BANK' ? bankOptions(q.options_json) : undefined, ...(passage ? { passage } : {}) } : null; }).filter(Boolean);
+  return order.map((id, i) => { const q = qs.get(id); const passage = passageOf(id); return q ? { id, no: i + 1, kind: q.kind, width: q.image_width, height: q.image_height, stem: q.kind === 'BANK' ? q.stem_text : undefined, options: q.kind === 'BANK' && (q.qtype || 'MC') === 'MC' ? bankOptions(q.options_json) : undefined, ...kindView(q, false), ...(passage ? { passage } : {}) } : null; }).filter(Boolean);
 }
 function resultFor(a: any, closed: boolean) {
   const show = a.result_mode === 'AFTER_SUBMIT' || (a.result_mode === 'AFTER_CLOSE' && closed);
-  return show ? { correct: a.correct_count, wrong: a.wrong_count, blank: a.blank_count, net: a.net, score: a.score } : null;
+  return show ? { correct: a.correct_count, wrong: a.wrong_count, blank: a.blank_count, net: a.net, score: a.score, ...(a.total_points != null ? { earned: a.earned_points, total: a.total_points, pending: Number(a.pending_count || 0) } : {}) } : null;
 }
 
 async function handlePublic(request: Request, env: Env, url: URL): Promise<Response> {
@@ -639,7 +726,8 @@ async function handlePublic(request: Request, env: Env, url: URL): Promise<Respo
   const order: string[] = JSON.parse(a.question_order_json);
   const letters = LETTERS.slice(0, a.option_count);
   const answers: Record<string, string> = {};
-  for (const [qid, v] of Object.entries(b.answers || {})) { const c = String(v || '').toUpperCase(); if (order.includes(qid) && letters.includes(c)) answers[qid] = c; }
+  const kinds = new Map((await scoringQuestions(env, a.test_id)).map((q) => [q.id, q]));
+  for (const [qid, v] of Object.entries(b.answers || {})) { const q = kinds.get(qid); if (!q || !order.includes(qid)) continue; const c = cleanAnswer(q, v, letters); if (c) answers[qid] = c; }
   // The server's clock decides: 15 seconds of grace for the last save, then the attempt is handed in as saved.
   const late = Date.now() > parseTime(a.deadline_at)!.getTime() + 15000;
   if (action === 'answers' && m === 'PUT') {
@@ -649,8 +737,8 @@ async function handlePublic(request: Request, env: Env, url: URL): Promise<Respo
   }
   if (action === 'submit' && m === 'POST') {
     const final = late ? JSON.parse(a.answers_json || '{}') : answers;
-    const s = score(order, await keyMap(env, a.test_id), final, settingsOf(a).wrongDivisor);
-    await env.DB.prepare(`UPDATE quick_test_attempts SET answers_json=?,submitted_at=CURRENT_TIMESTAMP,correct_count=?,wrong_count=?,blank_count=?,net=?,score=? WHERE id=? AND submitted_at IS NULL`).bind(JSON.stringify(final), s.correct, s.wrong, s.blank, s.net, s.score, a.id).run();
+    const s = await gradeAttempt(env, a.test_id, order, final, {}, settingsOf(a).wrongDivisor, [...kinds.values()]);
+    await env.DB.prepare(`UPDATE quick_test_attempts SET answers_json=?,submitted_at=CURRENT_TIMESTAMP,${scoreSql} WHERE id=? AND submitted_at IS NULL`).bind(JSON.stringify(final), ...scoreBinds(s), a.id).run();
     const fresh = await attemptFor(env, a.id, token);
     return json({ ok: true, submitted: true, late, result: resultFor(fresh, closed), resultMode: a.result_mode });
   }
