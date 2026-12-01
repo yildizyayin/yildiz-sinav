@@ -31,7 +31,7 @@
     "s3": [
       { "at": [0, 6.5], "lines": [["N", "Güneş katı değildir; çok sıcak gazlardan oluşan dev bir küredir."]] },
       { "at": [7, 14], "lines": [["N", "Güneş’in katmanları vardır. En içteki bölümde ışık ve ısı üretilir."]] },
-      { "at": [14.3, 19], "lines": [["K", "Güneş ne kadar büyük?"], ["N", "Çok büyük!"]] },
+      { "at": [14.3, 19], "lines": [["K", "Güneş ne kadar büyük?"], ["N", "Çok büyük! Gel, birlikte bakalım."]] },
       { "at": [19, 24], "lines": [["N", "Güneş’in çapı, Dünya’nın çapının yaklaşık 109 katıdır.", "Güneş’in çapı, Dünya’nın çapının yaklaşık yüz dokuz katıdır."]] },
       { "at": [24.3, 30], "lines": [["K", "Aklıma bir soru geldi: Güneş de Dünya gibi kendi etrafında döner mi?"]] }
     ],
@@ -76,10 +76,6 @@
     "r-second": ["N", "İşte bu! Bu sefer doğru."],
     "r-wrong": ["N", "Hmm, tam değil. Gel, bu kısmı birlikte bir daha izleyelim."],
     "r-reveal": ["N", "Önemli değil, doğrusunu birlikte görelim."],
-    "r-end": ["N", "Tebrikler! Hikâyeyi bitirdin. Seçimlerin ve cevapların gezegenine işlendi."],
-    "try-Charon": ["N", "Merhaba! Ben Nibiru. Bugün gözlem kulübünde Ela ve Kaan’la birlikte Güneş’i inceleyeceğiz."],
-    "try-Iapetus": ["N:Iapetus", "Merhaba! Ben Nibiru. Bugün gözlem kulübünde Ela ve Kaan’la birlikte Güneş’i inceleyeceğiz."],
-    "try-Sadaltager": ["N:Sadaltager", "Merhaba! Ben Nibiru. Bugün gözlem kulübünde Ela ve Kaan’la birlikte Güneş’i inceleyeceğiz."],
-    "try-Algieba": ["N:Algieba", "Merhaba! Ben Nibiru. Bugün gözlem kulübünde Ela ve Kaan’la birlikte Güneş’i inceleyeceğiz."]
+    "r-end": ["N", "Tebrikler! Hikâyeyi bitirdin. Seçimlerin ve cevapların gezegenine işlendi."]
   }
 }
