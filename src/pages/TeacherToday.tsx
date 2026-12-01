@@ -5,6 +5,7 @@ import { api } from '../api';
 import { useAuth } from '../auth';
 import { PeekLink } from '../components/PeekCard';
 import { lessonSentence } from '../components/LessonFlow';
+import { WhileAway } from '../components/WhileAway';
 import './teacher-bugun.css';
 
 /**
@@ -52,6 +53,7 @@ export function TeacherToday() {
       </div>
     </header>
     {error && <div className="alert error">{error}</div>}
+    <WhileAway />
 
     <section className="tt-sec" aria-labelledby="tt-lessons">
       <h2 id="tt-lessons"><BookOpenCheck size={19} /> Bugünkü derslerim</h2>
