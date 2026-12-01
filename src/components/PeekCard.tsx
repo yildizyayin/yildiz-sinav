@@ -103,6 +103,8 @@ function StudentBody({ d }: { d: any }) {
       <ul className="pk-rows">{d.subjects.map((s: any) => <li key={s.name}><span>{s.name}</span><Bar value={s.success} avg={s.schoolAvg} /><strong>{pct(s.success)}</strong>{s.previous != null && s.success != null ? <em className={s.success >= s.previous ? 'up' : 'down'}>{signed(Math.round((s.success - s.previous) * 10) / 10)}</em> : <em />}</li>)}</ul></section>}
     {d.outcomes.length > 0 && <section className="pk-sec"><h3>Destek gereken kazanımlar</h3>
       <ul className="pk-list">{d.outcomes.map((o: any) => <li key={o.id}><strong>{o.code}</strong> {o.title}<small>{o.subject} · {pct(o.success)}</small></li>)}</ul></section>}
+    {d.missedOutcomes?.length > 0 && <section className="pk-sec"><h3>Gelmediği derslerde işlenen kazanımlar</h3>
+      <ul className="pk-list">{d.missedOutcomes.map((o: any) => <li key={o.id}><strong>{o.code}</strong> {o.title}<small>{o.subject ? `${o.subject} · ` : ''}{shortDate(o.date)} dersi{o.success != null ? ` · sonra %${Math.round(o.success)}` : ' · henüz ölçülmedi'}</small></li>)}</ul></section>}
     {d.access && <AccessBox key={d.student.id} d={d} />}
     {d.guidance?.to && <section className="pk-sec pk-guid"><h3>Rehberlik</h3>
       <p>{d.guidance.meetings} görüşme{d.guidance.nextMeeting ? ` · sıradaki ${shortDate(d.guidance.nextMeeting)}` : ''}{d.guidance.followUp ? ` · takip ${shortDate(d.guidance.followUp)}` : ''}</p>

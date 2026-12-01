@@ -50,6 +50,7 @@ export function OutcomeSupportQueue() {
           <small className="muted">{status === 'CLOSED' ? `Kapatıldı: ${date(r.closed_at)}` : `Bildirim: ${date(r.notified_at || r.created_at)}`}</small>
         </div>
         <span>{r.subject_name} · {r.outcome_code ? `${r.outcome_code} ` : ''}{r.outcome_title}</span>
+        {r.lesson && <span><span className={`badge ${r.lesson === 'MISSED' ? 'warn' : ''}`} style={{ display: 'inline-block', padding: '2px 10px', borderRadius: 999, fontSize: 12, fontWeight: 700, background: r.lesson === 'MISSED' ? '#fdf1d8' : '#e7eef9', color: r.lesson === 'MISSED' ? '#8a5a00' : '#1f4e99' }}>{r.lesson === 'MISSED' ? `Dersi kaçırdı${r.lesson_date ? ` (${new Date(`${r.lesson_date}T12:00:00`).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' })})` : ''}` : 'Derste vardı, zorlandı'}</span></span>}
         <small className="muted">{REASONS[r.teacher_reason] || 'Öğretmen desteği gerekiyor'}
           {r.mini_total ? ` · Mini test ${r.mini_correct}/${r.mini_total}` : ''}{r.game_total ? ` · Mini oyun ${r.game_correct}/${r.game_total}` : ''}</small>
         {status === 'TEACHER_REVIEW' && (open === r.id ? <div style={{ display: 'grid', gap: 8, maxWidth: 520 }}>

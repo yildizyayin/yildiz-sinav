@@ -457,7 +457,9 @@ async function outcomeSupportQueue(request:Request,env:Env,user:AuthUser,url:URL
     const rows=await all<any>(env.DB.prepare(`SELECT l.id,l.student_id,st.first_name,st.last_name,c.name class_name,o.id outcome_id,o.code outcome_code,o.title outcome_title,s.name subject_name,
         l.teacher_reason,l.notified_at,l.created_at,l.closed_at,mt.correct_count mini_correct,mt.question_count mini_total,g.correct_count game_correct,g.question_count game_total
       ${base} WHERE l.status=? AND ${scope.sql} ORDER BY COALESCE(l.closed_at,l.notified_at,l.updated_at) DESC LIMIT 200`).bind(status,...scope.binds));
-    return json({ok:true,status,loops:rows});
+    /* owner 1 Dec: "dersi kaçırdı" ya da "derste vardı, zorlandı" — from the lesson attendance */
+    const{lessonPresence}=await import('./lib/missed-outcomes');const pres=await lessonPresence(env,rows.map((r:any)=>({studentId:r.student_id,outcomeId:r.outcome_id})));
+    return json({ok:true,status,loops:rows.map((r:any)=>{const p=pres.get(`${r.student_id}|${r.outcome_id}`);return{...r,lesson:p?.lesson||null,lesson_date:p?.date||null};})});
   }
   if(request.method!=='POST'||!closeId)return apiError(405,'METHOD_NOT_ALLOWED','Bu yöntem desteklenmiyor.');
   const row=await one<any>(env.DB.prepare(`SELECT l.id,l.student_id,l.institution_id,l.outcome_id,l.status ${base} WHERE l.id=? AND ${scope.sql}`).bind(closeId,...scope.binds));
