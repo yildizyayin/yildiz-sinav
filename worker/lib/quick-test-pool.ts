@@ -64,10 +64,10 @@ export async function addBankQuestions(request: Request, env: Env, user: AuthUse
   const ids = [...new Set((Array.isArray(body.questionIds) ? body.questionIds : []).map(String))] as string[];
   if (!ids.length) return fail(400, 'VALIDATION_ERROR', 'Eklenecek soruları seçin.');
   if (ids.length > MAX_ADD) return fail(400, 'TOO_MANY', `Bir seferde en fazla ${MAX_ADD} soru eklenebilir.`);
-  const rows = await all<any>(env.DB.prepare(`SELECT q.id,q.correct_answer,q.subject_id FROM question_bank q WHERE q.id IN (${ids.map(() => '?').join(',')}) AND ${gate()}`).bind(...ids, t.institution_id));
+  const rows = await all<any>(env.DB.prepare(`SELECT q.id,q.correct_answer,q.subject_id,q.owner_type FROM question_bank q WHERE q.id IN (${ids.map(() => '?').join(',')}) AND ((${gate()}) OR (q.owner_type='USER' AND q.owner_id=? AND q.review_status!='ARCHIVED'))`).bind(...ids, t.institution_id, user.id));
   if (rows.length !== ids.length) return fail(409, 'NOT_ELIGIBLE', 'Seçilen sorulardan biri bu teste eklenemez (onaylı, kullanım hakkı açık, çoktan seçmeli ve görselsiz olmalı).');
   const mine = await teacherSubjects(env, user);
-  if (mine && rows.some((r) => !mine.includes(r.subject_id))) return fail(403, 'SUBJECT_FORBIDDEN', 'Branş yetkiniz olmayan bir dersin sorusu seçildi.');
+  if (mine && rows.some((r) => r.owner_type !== 'USER' && !mine.includes(r.subject_id))) return fail(403, 'SUBJECT_FORBIDDEN', 'Branş yetkiniz olmayan bir dersin sorusu seçildi.');
   const present = new Set((await all<any>(env.DB.prepare(`SELECT question_bank_id FROM quick_test_questions WHERE test_id=? AND question_bank_id IS NOT NULL`).bind(t.id))).map((r) => r.question_bank_id));
   const fresh = ids.filter((id) => !present.has(id));
   if (fresh.length > room) return fail(409, 'TOO_MANY_QUESTIONS', room > 0 ? `Bu teste en fazla ${room} soru daha eklenebilir.` : 'Test dolu; daha fazla soru eklenemez.');
@@ -82,9 +82,59 @@ export async function addBankQuestions(request: Request, env: Env, user: AuthUse
   return json({ ok: true, added: fresh.length, skipped: ids.length - fresh.length });
 }
 
+/**
+ * Kendi sorum (owner, 1 Dec 2026, karma sınav 2): a teacher writes a multiple-choice or true/false question into the
+ * test. It is kept as the teacher's own pool row (owner USER, review DRAFT, rights USER_PROVIDED): it never reaches the
+ * common pool, but print, optical form, online exam and scoring use it like any pool question. The teacher declares
+ * the right to use it (as for cropped questions); the test then carries the "not editorially reviewed" warning.
+ * "Benim sorularım" lists them again for later tests.
+ */
+export const TF_OPTIONS = ['Doğru', 'Yanlış'];
+async function mySubjects(env: Env, user: AuthUser) {
+  const mine = await teacherSubjects(env, user);
+  const rows = mine ? (mine.length ? await all<any>(env.DB.prepare(`SELECT id,name FROM subjects WHERE id IN (${mine.map(() => '?').join(',')}) ORDER BY name`).bind(...mine)) : [])
+    : await all<any>(env.DB.prepare(`SELECT id,name FROM subjects WHERE active=1 ORDER BY name LIMIT 200`));
+  return json({ ok: true, subjects: rows });
+}
+async function myQuestions(env: Env, user: AuthUser, url: URL) {
+  const grade = Number(url.searchParams.get('gradeLevel')) || null;
+  const rows = await all<any>(env.DB.prepare(`SELECT q.id,q.stem_text,q.options_json,q.correct_answer,q.grade_level,s.name subject,q.created_at FROM question_bank q LEFT JOIN subjects s ON s.id=q.subject_id
+    WHERE q.owner_type='USER' AND q.owner_id=? AND q.review_status!='ARCHIVED'${grade ? ' AND q.grade_level=?' : ''} ORDER BY q.created_at DESC LIMIT 200`).bind(user.id, ...(grade ? [grade] : [])));
+  return json({ ok: true, questions: rows.map((r) => ({ id: r.id, stem: String(r.stem_text || '').slice(0, 600), options: optionsOf(r.options_json), correctAnswer: LETTERS.includes(String(r.correct_answer || '').toUpperCase()) ? String(r.correct_answer).toUpperCase() : null, subject: r.subject || null, own: true })) });
+}
+
+/** Writes the teacher's own question and puts it at the end of the test. */
+export async function addOwnQuestion(request: Request, env: Env, user: AuthUser, t: any, room: number) {
+  if (room <= 0) return fail(409, 'TOO_MANY_QUESTIONS', 'Test dolu; daha fazla soru eklenemez.');
+  const b = await request.json<any>().catch(() => ({}));
+  if (b.rightsDeclared !== true) return fail(400, 'RIGHTS_REQUIRED', 'Soruyu kullanma hakkınız olduğunu onaylayın (kendi yazdığınız ya da kurumunuzun materyali).');
+  const kind = b.type === 'TRUE_FALSE' ? 'TRUE_FALSE' : 'MULTIPLE_CHOICE';
+  const stem = String(b.stem || '').trim().slice(0, 3000);
+  if (stem.length < 5) return fail(400, 'STEM_REQUIRED', 'Soru metnini yazın.');
+  const count = Number(t.option_count) || 4;
+  const options = kind === 'TRUE_FALSE' ? TF_OPTIONS : (Array.isArray(b.options) ? b.options : []).map((o: unknown) => String(o ?? '').trim().slice(0, 500)).slice(0, count);
+  if (kind === 'MULTIPLE_CHOICE' && (options.length !== count || options.some((o: string) => !o))) return fail(400, 'OPTIONS_REQUIRED', `${count} şıkkın hepsini yazın.`);
+  const answer = String(b.correctAnswer || '').toUpperCase();
+  if (!LETTERS.slice(0, options.length).includes(answer)) return fail(400, 'ANSWER_REQUIRED', 'Doğru cevabı seçin.');
+  const subjectId = String(b.subjectId || '') || null;
+  const mine = await teacherSubjects(env, user);
+  if (subjectId && mine && !mine.includes(subjectId)) return fail(403, 'SUBJECT_FORBIDDEN', 'Bu derste soru yazma yetkiniz yok.');
+  const qid = uuid('qb'); const order = Number((await all<any>(env.DB.prepare(`SELECT coalesce(max(sort_order),0) m FROM quick_test_questions WHERE test_id=?`).bind(t.id)))[0]?.m || 0) + 1;
+  await env.DB.batch([
+    env.DB.prepare(`INSERT INTO question_bank(id,owner_type,owner_id,grade_level,subject_id,question_type,difficulty,stem_text,options_json,correct_answer,copyright_status,review_status,source_label,origin_kind)
+      VALUES(?,'USER',?,?,?,'MULTIPLE_CHOICE',3,?,?,?,'USER_PROVIDED','DRAFT',?,'TEACHER_WRITTEN')`).bind(qid, user.id, t.grade_level ?? null, subjectId, stem, JSON.stringify(options), answer, kind === 'TRUE_FALSE' ? 'Öğretmenin sorusu · doğru-yanlış' : 'Öğretmenin sorusu'),
+    env.DB.prepare(`INSERT INTO quick_test_questions(id,test_id,sort_order,kind,question_bank_id,correct_answer) VALUES(?,?,?,'BANK',?,?)`).bind(uuid('qtq'), t.id, order, qid, answer),
+    env.DB.prepare(`UPDATE quick_tests SET rights_declared_by=coalesce(rights_declared_by,?),rights_declared_at=coalesce(rights_declared_at,CURRENT_TIMESTAMP),updated_at=CURRENT_TIMESTAMP WHERE id=?`).bind(user.id, t.id),
+    env.DB.prepare('INSERT INTO audit_logs(id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES(?,?,?,?,?,?,?)').bind(uuid('aud'), user.id, t.institution_id, 'QUICK_TEST_OWN_QUESTION_ADDED', 'quick_test', t.id, JSON.stringify({ questionId: qid, type: kind })),
+  ]);
+  return json({ ok: true, questionId: qid }, 201);
+}
+
 export async function handlePoolPicker(env: Env, user: AuthUser, url: URL, method: string): Promise<Response | null> {
   if (method !== 'GET') return null;
   if (url.pathname === '/api/quick-tests/pool-subjects') return subjects(env, user, url);
+  if (url.pathname === '/api/quick-tests/my-subjects') return mySubjects(env, user);
+  if (url.pathname === '/api/quick-tests/my-questions') return myQuestions(env, user, url);
   if (url.pathname === '/api/quick-tests/pool-outcomes') return outcomes(env, user, url);
   if (url.pathname === '/api/quick-tests/pool-search') return search(env, user, url);
   return null;

@@ -8,6 +8,7 @@ import { QuickCropper, type CropResult } from '../components/QuickCropper';
 import { imageFileToImageData, parseRuntimeTemplate, readOmrImage } from '../lib/omrEngine';
 import './quick-tests.css';
 import { PoolPicker } from '../components/PoolPicker';
+import { OwnQuestionForm } from '../components/OwnQuestionForm';
 
 /**
  * S044 Hızlı Test editor: 1 Sorular (crop + one-tap answers), 2 Kâğıt (PDF, key, phone scan), 3 Online sınav (code,
@@ -81,7 +82,7 @@ function QuestionsStep({ t, qs, base, busy, run, reload, next, setNotice }: any)
     setBulk(''); await reload(); setNotice(`${n} sorunun cevabı yazıldı.`);
   });
   return <div className={`qt-questions ${t.source_kind === 'POOL' ? 'pool' : ''}`}>
-    <section className="qt-crop panel">{t.source_kind !== 'POOL' && <QuickCropper optionCount={t.option_count} onCrop={onCrop} busy={busy} />}<PoolPicker testId={t.id} gradeLevel={t.grade_level ?? null} onAdded={(m) => { void reload(); setNotice(m); }} /></section>
+    <section className="qt-crop panel">{t.source_kind !== 'POOL' && <QuickCropper optionCount={t.option_count} onCrop={onCrop} busy={busy} />}<div className="qt-own-row"><OwnQuestionForm testId={t.id} optionCount={t.option_count || 4} onAdded={(m) => { void reload(); setNotice(m); }} /></div><PoolPicker testId={t.id} gradeLevel={t.grade_level ?? null} onAdded={(m) => { void reload(); setNotice(m); }} /></section>
     <aside className="qt-tray panel" aria-label="Testteki sorular">
       <div className="qt-tray-head"><h2>Testteki sorular <span>{qs.length}</span></h2>{qs.length > 0 && <button type="button" className="primary" disabled={qs.some((q: any) => !q.correctAnswer)} onClick={next}>Devam: Kâğıt / Online →</button>}</div>
       {qs.length > 1 && <label className="qt-bulk">Cevap anahtarını tek satırda yazın<span><input value={bulk} onChange={(e) => setBulk(e.target.value)} placeholder={`Örn. ${'BADC'.repeat(3).slice(0, Math.min(12, qs.length))}…`} spellCheck={false} /><button type="button" className="secondary" disabled={!bulk.trim() || busy} onClick={() => void applyBulk()}>Uygula</button></span></label>}
