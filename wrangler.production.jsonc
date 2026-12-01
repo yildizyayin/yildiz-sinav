@@ -36,6 +36,10 @@
       {
         "name": "BOARD_ROOM",
         "class_name": "BoardRoom"
+      },
+      {
+        "name": "RACE_ROOMS",
+        "class_name": "RaceRoom"
       }
     ]
   },
@@ -44,6 +48,12 @@
       "tag": "board-room-v1",
       "new_sqlite_classes": [
         "BoardRoom"
+      ]
+    },
+    {
+      "tag": "v1-class-race",
+      "new_sqlite_classes": [
+        "RaceRoom"
       ]
     }
   ],
