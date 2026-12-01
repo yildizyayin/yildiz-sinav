@@ -16,6 +16,7 @@ const StudentQuestionPractice=lazy(()=>import('./pages/StudentQuestionPractice')
 const StudentBooks=lazy(()=>import('./pages/StudentBooks').then(module=>({default:module.StudentBooks})));
 const StandardReadiness=lazy(()=>import('./pages/StandardReadiness').then(module=>({default:module.StandardReadiness})));
 const SuperAdminStandardHome=lazy(()=>import('./pages/StandardRoleHomes').then(module=>({default:module.SuperAdminStandardHome})));
+const TeacherToday=lazy(()=>import('./pages/TeacherToday').then(module=>({default:module.TeacherToday})));
 const TeacherStandardHome=lazy(()=>import('./pages/StandardRoleHomes').then(module=>({default:module.TeacherStandardHome})));
 const ParentGlassHome=lazy(()=>import('./pages/ParentGlassHome').then(module=>({default:module.ParentGlassHome})));
 const InstitutionPanelV2=lazy(()=>import('./pages/InstitutionPanelV2').then(module=>({default:module.InstitutionPanelV2})));
@@ -140,7 +141,7 @@ const ALL_ROLES: Role[] = ['SUPER_ADMIN','INSTITUTION_MANAGER','TEACHER','GUIDAN
 function FeatureGate({feature,children}:{feature:string;children:React.ReactNode}){const{has,ready}=useFeatures();if(!ready)return null;if(!has(feature))return <section className="panel feature-off" role="status" style={{maxWidth:640,margin:'32px auto'}}><h2>Bu özellik kurumunda henüz açık değil</h2><p>Kurumun bu özelliği açtığında burada görünecek. Sorunun varsa öğretmenine ya da kurum yöneticine yazabilirsin.</p></section>;return <>{children}</>}
 function firstVisitOfSession(){try{if(sessionStorage.getItem('anunex.parentLanded'))return false;sessionStorage.setItem('anunex.parentLanded','1');return true}catch{return false}}
 function RoleGate({allowed,children}:{allowed:Role[];children:React.ReactNode}){const{user}=useAuth();if(!user||!allowed.includes(user.role))return <Navigate to="/" replace/>;return <>{children}</>}
-function Home(){const{user}=useAuth();if(user?.role==='SUPER_ADMIN')return <AdminCommandCenter/>;if(user?.role==='INSTITUTION_MANAGER')return <InstitutionPanelV2/>;if(user?.role==='GUIDANCE_TEACHER')return <GuidanceToday/>;if(user?.role==='TEACHER')return <TeacherStandardHome/>;if(user?.role==='STUDENT')return <StudentStandardHome/>;if(user?.role==='PARENT')return <ParentGlassHome/>;return null}
+function Home(){const{user}=useAuth();if(user?.role==='SUPER_ADMIN')return <AdminCommandCenter/>;if(user?.role==='INSTITUTION_MANAGER')return <InstitutionPanelV2/>;if(user?.role==='GUIDANCE_TEACHER')return <GuidanceToday/>;if(user?.role==='TEACHER')return <TeacherToday/>;if(user?.role==='STUDENT')return <StudentStandardHome/>;if(user?.role==='PARENT')return <ParentGlassHome/>;return null}
 
 function AppContent(){
  const{user,loading}=useAuth();const location=useLocation();

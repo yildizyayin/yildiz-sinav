@@ -1,0 +1,17 @@
+/* Ders akışı (1 Dec 2026) */
+.lesson-flow{display:flex;flex-direction:column;gap:12px}
+.lesson-flow>header{display:flex;gap:12px;align-items:flex-start}.lesson-flow>header h2{margin:0;font-size:17px}.lesson-flow>header p{margin:2px 0 0;font-size:13px;color:var(--muted,#5d6675)}
+.lf-subject{display:flex;align-items:center;gap:8px;font-weight:600;font-size:14px}.lf-subject select{max-width:260px}
+.lf-last{border-radius:14px;padding:12px 14px;background:color-mix(in srgb,var(--primary,#3346d3) 7%,transparent);border:1px solid color-mix(in srgb,var(--primary,#3346d3) 18%,transparent)}
+.lf-last p{margin:0;font-size:15px;line-height:1.45}.lf-last small{display:block;margin-top:4px;color:var(--muted,#5d6675);font-size:13px}
+.lf-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.lf-actions button{display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 14px;border-radius:10px;border:1px solid var(--line,#d9dee8);background:var(--o-surface,#fff);color:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.lf-actions button.on{background:var(--primary,#3346d3);border-color:transparent;color:#fff}
+.lf-actions button.ghost{background:transparent}
+.lf-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.lf-chips li{display:inline-flex;align-items:center;gap:6px;padding:6px 8px 6px 12px;border-radius:999px;background:var(--o-on,#eef1ff);font-size:13px}
+.lf-chips button{display:grid;place-items:center;width:22px;height:22px;border:0;border-radius:50%;background:transparent;cursor:pointer;color:inherit}
+.lf-pick input{width:100%}.lf-pick ul{list-style:none;margin:8px 0 0;padding:0;max-height:260px;overflow:auto;display:flex;flex-direction:column;gap:2px}
+.lf-pick label{display:flex;gap:8px;align-items:flex-start;padding:6px 8px;border-radius:8px;font-size:14px;cursor:pointer}.lf-pick label:hover{background:var(--o-on,#f1f3f8)}
+.lf-pick small{color:var(--muted,#5d6675)}
+.lf-cover{margin:0;font-size:13px;color:var(--muted,#5d6675)}
