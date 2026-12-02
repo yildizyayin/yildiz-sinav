@@ -11,10 +11,20 @@ import './video-story.css';
  *  - no skipping past a question; the next possible scenes are loaded ahead so a choice plays at once.
  * The server checks every answer; this file never knows the key.
  */
-export type StoryCue = { id: string; at: number; rewindTo: number; kind: 'CHOICE' | 'CLOZE' | 'LETTERS' | 'NUMBER' | 'SEQUENCE' | 'STEPS'; prompt: string; public: any };
-export type StoryScene = { title: string; media: string; poster: string | null; duration: number; next: string | null; end: boolean; cues: StoryCue[]; decision: { id: string; prompt: string; options: { id: string; text: string; to: string }[] } | null };
-export type Story = { id: string; title: string; summary?: string; note?: string | null; graph: { start: string; scenes: Record<string, StoryScene> } };
-type Check = { correct: boolean; tries: number; reveal: { answer: string | null; explain: string | null } | null };
+export type StoryCue = { id: string; at: number; rewindTo: number; kind: 'CHOICE' | 'CLOZE' | 'LETTERS' | 'NUMBER' | 'SEQUENCE' | 'STEPS'; prompt: string; public: any; voice?: string | null };
+export type StoryScene = { title: string; media: string; poster: string | null; duration: number; next: string | null; end: boolean; cues: StoryCue[]; decision: { id: string; prompt: string; voice?: string | null; options: { id: string; text: string; to: string }[] } | null };
+export type Story = { id: string; title: string; summary?: string; note?: string | null; graph: { start: string; scenes: Record<string, StoryScene>; reactions?: { right?: string[]; second?: string; wrong?: string; reveal?: string; end?: string } | null } };
+type Check = { correct: boolean; tries: number; reveal: { answer: string | null; explain: string | null; voice?: string | null } | null };
+
+/** Nibiru speaks: one voice at a time; a new line stops the old one; muted means silent. */
+let voice: HTMLAudioElement | null = null; let queue: string[] = [];
+export function hush() { queue = []; try { voice?.pause(); } catch { /* none */ } }
+export function say(srcs: Array<string | null | undefined>, muted: boolean, delay = 0) {
+  hush(); if (muted) return;
+  queue = srcs.filter(Boolean) as string[];
+  const next = () => { const src = queue.shift(); if (!src) return; try { voice = voice || new Audio(); voice.src = src; voice.onended = next; void voice.play().catch(() => undefined); } catch { /* no audio here */ } };
+  if (delay) setTimeout(next, delay); else next();
+}
 type Phase = 'ready' | 'playing' | 'paused' | 'cue' | 'decision' | 'end';
 
 const blobs = new Map<string, Promise<string>>();
@@ -83,21 +93,29 @@ export function VideoStoryPlayer({ story, runId, onFinish }: { story: Story; run
     if (!finished) { setFinished(true); try { const r = await api<any>(`/api/video-stories/runs/${runId}/finish`, { method: 'POST', body: '{}' }); onFinish(r.summary); } catch { onFinish(null); } }
   };
   const choose = async (o: { id: string; to: string }) => {
-    tone('choose', muted);
+    tone('choose', muted); hush();
     try { await api(`/api/video-stories/runs/${runId}/choice`, { method: 'POST', body: JSON.stringify({ decisionId: scene.decision!.id, optionId: o.id }) }); } catch { /* the story still goes on */ }
     setSceneId(o.to); setT(0); setPhase('playing');
   };
   const cueDone = (c: StoryCue, right: boolean, firstTry: boolean) => {
+    hush();
     setDone((d) => ({ ...d, [c.id]: true })); setRetry((r) => ({ ...r, [c.id]: false }));
     if (right && firstTry) setStars((s) => s + 1);
     setCue(null); play();
   };
-  const rewatch = (c: StoryCue) => { const v = video.current; setRetry((r) => ({ ...r, [c.id]: true })); setCue(null); if (v) v.currentTime = Math.max(0, c.rewindTo); play(); };
+  const rewatch = (c: StoryCue) => { hush(); const v = video.current; setRetry((r) => ({ ...r, [c.id]: true })); setCue(null); if (v) v.currentTime = Math.max(0, c.rewindTo); play(); };
   const back10 = () => { const v = video.current; if (!v) return; v.currentTime = Math.max(0, v.currentTime - 10); setT(v.currentTime); };
   const toggle = () => { const v = video.current; if (!v) return; if (phase === 'playing') { v.pause(); setPhase('paused'); } else if (phase === 'paused' || phase === 'ready') play(); };
   const full = () => { const el = box.current as any; try { (document.fullscreenElement ? document.exitFullscreen() : el?.requestFullscreen?.())?.catch?.(() => undefined); } catch { /* not offered */ } };
   const explore = (decisionScene: string) => { setSceneId(decisionScene); setPhase('decision'); };
   useEffect(() => { if (video.current) video.current.muted = muted; }, [muted, src]);
+  useEffect(() => { if (muted) hush(); }, [muted]);
+  useEffect(() => () => hush(), []);
+  useEffect(() => {
+    if (phase === 'cue' && cue) say([cue.voice], muted, 200);
+    else if (phase === 'decision' && scene.decision) say([scene.decision.voice], muted, 300);
+    else if (phase === 'end') say([g.reactions?.end], muted, 400);
+  }, [phase, cue?.id, sceneId]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const total = Object.values(g.scenes).reduce((n, s) => n + s.cues.length, 0);
   return <div className={`vs${phase === 'cue' || phase === 'decision' ? ' asking' : ''}`} ref={box}>
@@ -108,8 +126,8 @@ export function VideoStoryPlayer({ story, runId, onFinish }: { story: Story; run
       {phase === 'ready' && <button type="button" className="vs-start" onClick={play}><Play size={34} aria-hidden="true" /><b>Hikâyeyi başlat</b><small>{story.summary}</small></button>}
       {burst > 0 && <div className="vs-burst" key={burst} aria-hidden="true">{Array.from({ length: 14 }, (_, i) => <i key={i} style={{ ['--a' as any]: `${i * 25.7}deg` }} />)}</div>}
       {phase === 'cue' && cue && <CueCard key={cue.id + (retry[cue.id] ? '2' : '1')} cue={cue} runId={runId} second={!!retry[cue.id]} muted={muted}
-        onRight={(first) => { setBurst((b) => b + 1); tone('right', muted); setTimeout(() => setBurst(0), 1200); return first; }}
-        onWrong={() => tone('wrong', muted)} onDone={cueDone} onRewatch={rewatch} />}
+        onRight={(first) => { setBurst((b) => b + 1); tone('right', muted); setTimeout(() => setBurst(0), 1200); const r = g.reactions || {}; say([first ? (r.right || [])[Math.floor(Math.random() * (r.right || []).length)] : r.second], muted, 450); return first; }}
+        onWrong={(res) => { tone('wrong', muted); const r = g.reactions || {}; say(res.reveal ? [r.reveal, res.reveal.voice] : [r.wrong], muted, 500); }} onDone={cueDone} onRewatch={rewatch} />}
       {phase === 'decision' && scene.decision && <div className="vs-decision" role="dialog" aria-label={scene.decision.prompt}>
         <p>Sen karar ver</p><h2>{scene.decision.prompt}</h2>
         <div className="vs-choices">{scene.decision.options.map((o, k) => <button key={o.id} type="button" className={`vs-choice c${k % 4}`} onClick={() => void choose(o)}><b>{String.fromCharCode(65 + k)}</b>{o.text}</button>)}</div>
@@ -139,7 +157,7 @@ function Ending({ story, stars, total, onExplore, onReplay }: { story: Story; st
 }
 
 function CueCard({ cue, runId, second, onRight, onWrong, onDone, onRewatch }: { cue: StoryCue; runId: string; second: boolean; muted: boolean;
-  onRight: (first: boolean) => boolean; onWrong: () => void; onDone: (c: StoryCue, right: boolean, firstTry: boolean) => void; onRewatch: (c: StoryCue) => void }) {
+  onRight: (first: boolean) => boolean; onWrong: (r: Check) => void; onDone: (c: StoryCue, right: boolean, firstTry: boolean) => void; onRewatch: (c: StoryCue) => void }) {
   const [res, setRes] = useState<Check | null>(null);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
@@ -147,7 +165,7 @@ function CueCard({ cue, runId, second, onRight, onWrong, onDone, onRewatch }: { 
     if (busy || res) return; setBusy(true); setErr('');
     try {
       const r = await api<any>(`/api/video-stories/runs/${runId}/check`, { method: 'POST', body: JSON.stringify({ cueId: cue.id, response }) });
-      setRes(r); if (r.correct) onRight(r.tries === 1); else onWrong();
+      setRes(r); if (r.correct) onRight(r.tries === 1); else onWrong(r);
     } catch (e: any) { setErr(e?.message || 'Gönderilemedi, tekrar dene.'); }
     setBusy(false);
   };
