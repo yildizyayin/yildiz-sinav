@@ -5,70 +5,305 @@
   "title": "Güneş’in Sırrı",
   "summary": "Ela ile Kaan, Güneş’in ne olduğunu, yapısını ve kendi ekseni etrafında dönüp dönmediğini gözlem kulübünde araştırıyor. Senin seçimlerin hikâyeyi değiştirir.",
   "rights": "OWNED",
-  "note": "ANUNEX’in kendi hazırladığı animasyon (1 Aralık 2026, yapay zekâ yardımıyla). Gerçek gözlem görüntüsü değildir; temsilî öğretim animasyonudur.",
+  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Gerçek gözlem görüntüsü değildir; temsilî öğretim animasyonudur.",
   "graph": {
     "start": "s1",
     "scenes": {
       "s1": {
-        "title": "Gözlem kulübü", "media": "/video-hikaye/fb511/s1.mp4", "poster": "/video-hikaye/fb511/s1.jpg", "duration": 24,
+        "title": "Gözlem kulübü",
+        "media": "/video-hikaye/fb511/s1.mp4",
+        "poster": "/video-hikaye/fb511/s1.jpg",
+        "duration": 31.8,
         "cues": [
-          { "id": "c1", "at": 21, "rewindTo": 9, "kind": "CHOICE",
+          {
+            "id": "c1",
+            "at": 28,
+            "rewindTo": 10.7,
+            "kind": "CHOICE",
             "prompt": "Güneş’i incelemenin güvenli yolu hangisi?",
-            "public": { "options": [ { "key": "A", "text": "Güneş gözlüğüyle kısa süre bakmak" }, { "key": "B", "text": "Görüntüsünü özel filtreli teleskopla beyaz karta düşürmek" }, { "key": "C", "text": "Dürbünle birkaç saniye bakmak" } ] },
-            "answer": { "correct": "B" }, "show": "Görüntüsünü özel filtreli teleskopla beyaz karta düşürmek",
-            "explain": "Güneş’e çıplak gözle, güneş gözlüğüyle, dürbünle ya da teleskopla doğrudan bakmak gözlere kalıcı zarar verebilir." }
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Güneş gözlüğüyle kısa süre bakmak"
+                },
+                {
+                  "key": "B",
+                  "text": "Görüntüsünü özel filtreli teleskopla beyaz karta düşürmek"
+                },
+                {
+                  "key": "C",
+                  "text": "Dürbünle birkaç saniye bakmak"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Görüntüsünü özel filtreli teleskopla beyaz karta düşürmek",
+            "explain": "Güneş’e çıplak gözle, güneş gözlüğüyle, dürbünle ya da teleskopla doğrudan bakmak gözlere kalıcı zarar verebilir.",
+            "voice": "/video-hikaye/fb511/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb511/ses/x-c1-9527a0baa47e.mp3"
+          }
         ],
-        "decision": { "id": "d1", "prompt": "Sence Güneş nedir?", "options": [
-          { "id": "star", "text": "Bir yıldız", "to": "s2a", "fit": "RIGHT" },
-          { "id": "planet", "text": "Bir gezegen", "to": "s2b", "fit": "MISCONCEPTION" },
-          { "id": "fire", "text": "Yanan bir ateş topu", "to": "s2c", "fit": "MISCONCEPTION" }
-        ] }
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence Güneş nedir?",
+          "options": [
+            {
+              "id": "star",
+              "text": "Bir yıldız",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "planet",
+              "text": "Bir gezegen",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            },
+            {
+              "id": "fire",
+              "text": "Yanan bir ateş topu",
+              "to": "s2c",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb511/ses/d1.mp3"
+        }
       },
-      "s2a": { "title": "Güneş bir yıldızdır", "media": "/video-hikaye/fb511/s2a.mp4", "poster": "/video-hikaye/fb511/s2a.jpg", "duration": 14, "cues": [], "next": "s3" },
-      "s2b": { "title": "Gezegen olabilir mi?", "media": "/video-hikaye/fb511/s2b.mp4", "poster": "/video-hikaye/fb511/s2b.jpg", "duration": 16, "cues": [], "next": "s3" },
-      "s2c": { "title": "Ateş olabilir mi?", "media": "/video-hikaye/fb511/s2c.mp4", "poster": "/video-hikaye/fb511/s2c.jpg", "duration": 16, "cues": [], "next": "s3" },
+      "s2a": {
+        "title": "Güneş bir yıldızdır",
+        "media": "/video-hikaye/fb511/s2a.mp4",
+        "poster": "/video-hikaye/fb511/s2a.jpg",
+        "duration": 13.7,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Gezegen olabilir mi?",
+        "media": "/video-hikaye/fb511/s2b.mp4",
+        "poster": "/video-hikaye/fb511/s2b.jpg",
+        "duration": 17.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2c": {
+        "title": "Ateş olabilir mi?",
+        "media": "/video-hikaye/fb511/s2c.mp4",
+        "poster": "/video-hikaye/fb511/s2c.jpg",
+        "duration": 18.6,
+        "cues": [],
+        "next": "s3"
+      },
       "s3": {
-        "title": "Güneş’in yapısı", "media": "/video-hikaye/fb511/s3.mp4", "poster": "/video-hikaye/fb511/s3.jpg", "duration": 30,
+        "title": "Güneş’in yapısı",
+        "media": "/video-hikaye/fb511/s3.mp4",
+        "poster": "/video-hikaye/fb511/s3.jpg",
+        "duration": 28,
         "cues": [
-          { "id": "c2", "at": 6.6, "rewindTo": 0, "kind": "CLOZE",
+          {
+            "id": "c2",
+            "at": 5.4,
+            "rewindTo": 0,
+            "kind": "CLOZE",
             "prompt": "Boşluğu doldur.",
-            "public": { "text": "Güneş, çok sıcak [b1] hâlindeki maddelerden oluşan dev bir küredir." },
-            "answer": { "blanks": { "b1": { "accept": ["gaz"] } } }, "show": "gaz",
-            "explain": "Güneş katı ya da sıvı değildir; çok sıcak gazlardan (çoğunlukla hidrojen ve helyum) oluşur." },
-          { "id": "c3", "at": 14.1, "rewindTo": 7, "kind": "LETTERS",
+            "public": {
+              "text": "Güneş, çok sıcak [b1] hâlindeki maddelerden oluşan dev bir küredir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "gaz"
+                  ]
+                }
+              }
+            },
+            "show": "gaz",
+            "explain": "Güneş katı ya da sıvı değildir; çok sıcak gazlardan (çoğunlukla hidrojen ve helyum) oluşur.",
+            "voice": "/video-hikaye/fb511/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb511/ses/x-c2-3c918945c7d6.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 11.5,
+            "rewindTo": 5.8,
+            "kind": "LETTERS",
             "prompt": "Işık ve ısının üretildiği en iç bölümün adını harflerden kur.",
-            "public": { "letters": ["E", "K", "Ç", "D", "İ", "R", "K", "E"] },
-            "answer": { "word": "ÇEKİRDEK" }, "show": "ÇEKİRDEK",
-            "explain": "Güneş’in en iç bölümü çekirdektir; ışık ve ısı burada üretilir." },
-          { "id": "c4", "at": 24.1, "rewindTo": 14.3, "kind": "NUMBER",
+            "public": {
+              "letters": [
+                "E",
+                "K",
+                "Ç",
+                "D",
+                "İ",
+                "R",
+                "K",
+                "E"
+              ]
+            },
+            "answer": {
+              "word": "ÇEKİRDEK"
+            },
+            "show": "ÇEKİRDEK",
+            "explain": "Güneş’in en iç bölümü çekirdektir; ışık ve ısı burada üretilir.",
+            "voice": "/video-hikaye/fb511/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb511/ses/x-c3-97a054f9fa5c.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 21.6,
+            "rewindTo": 11.7,
+            "kind": "NUMBER",
             "prompt": "Güneş’in çapı boyunca yan yana yaklaşık kaç Dünya dizilir? Sonucu yaz.",
-            "public": { "unit": "Dünya" },
-            "answer": { "numeric": { "value": 109, "tolerance": 1 } }, "show": "yaklaşık 109",
-            "explain": "Güneş’in çapı, Dünya’nın çapının yaklaşık 109 katıdır." }
+            "public": {
+              "unit": "Dünya"
+            },
+            "answer": {
+              "numeric": {
+                "value": 109,
+                "tolerance": 1
+              }
+            },
+            "show": "yaklaşık 109",
+            "explain": "Güneş’in çapı, Dünya’nın çapının yaklaşık 109 katıdır.",
+            "voice": "/video-hikaye/fb511/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb511/ses/x-c4-174b712253a7.mp3"
+          }
         ],
-        "decision": { "id": "d2", "prompt": "Güneş’in kendi ekseni etrafında dönüp dönmediğini nasıl öğrenebiliriz?", "options": [
-          { "id": "spots", "text": "Güneş lekelerini birkaç gün boyunca izleriz", "to": "s4a", "fit": "RIGHT" },
-          { "id": "sky", "text": "Güneş’in gün boyunca gökyüzündeki yerini izleriz", "to": "s4b", "fit": "MISCONCEPTION" }
-        ] }
+        "decision": {
+          "id": "d2",
+          "prompt": "Güneş’in kendi ekseni etrafında dönüp dönmediğini nasıl öğrenebiliriz?",
+          "options": [
+            {
+              "id": "spots",
+              "text": "Güneş lekelerini birkaç gün boyunca izleriz",
+              "to": "s4a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "sky",
+              "text": "Güneş’in gün boyunca gökyüzündeki yerini izleriz",
+              "to": "s4b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb511/ses/d2.mp3"
+        }
       },
-      "s4b": { "title": "Gökyüzündeki yolu", "media": "/video-hikaye/fb511/s4b.mp4", "poster": "/video-hikaye/fb511/s4b.jpg", "duration": 16, "cues": [], "next": "s4a" },
+      "s4b": {
+        "title": "Gökyüzündeki yolu",
+        "media": "/video-hikaye/fb511/s4b.mp4",
+        "poster": "/video-hikaye/fb511/s4b.jpg",
+        "duration": 17.1,
+        "cues": [],
+        "next": "s4a"
+      },
       "s4a": {
-        "title": "Güneş lekeleri", "media": "/video-hikaye/fb511/s4a.mp4", "poster": "/video-hikaye/fb511/s4a.jpg", "duration": 30,
+        "title": "Güneş lekeleri",
+        "media": "/video-hikaye/fb511/s4a.mp4",
+        "poster": "/video-hikaye/fb511/s4a.jpg",
+        "duration": 32.1,
         "cues": [
-          { "id": "c5", "at": 18.1, "rewindTo": 11, "kind": "SEQUENCE",
+          {
+            "id": "c5",
+            "at": 19.3,
+            "rewindTo": 12.9,
+            "kind": "SEQUENCE",
             "prompt": "Cümleyi tamamla: parçalara doğru sırayla dokun.",
-            "public": { "items": [ { "id": "w3", "text": "etrafında" }, { "id": "w1", "text": "Güneş" }, { "id": "w4", "text": "döner." }, { "id": "w2", "text": "kendi ekseni" } ] },
-            "answer": { "order": ["w1", "w2", "w3", "w4"] }, "show": "Güneş kendi ekseni etrafında döner.",
-            "explain": "Lekelerin her gün aynı yöne kayması, Güneş’in kendi ekseni etrafında döndüğünü gösterir." },
-          { "id": "c6", "at": 26.1, "rewindTo": 11, "kind": "STEPS",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "etrafında"
+                },
+                {
+                  "id": "w1",
+                  "text": "Güneş"
+                },
+                {
+                  "id": "w4",
+                  "text": "döner."
+                },
+                {
+                  "id": "w2",
+                  "text": "kendi ekseni"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Güneş kendi ekseni etrafında döner.",
+            "explain": "Lekelerin her gün aynı yöne kayması, Güneş’in kendi ekseni etrafında döndüğünü gösterir.",
+            "voice": "/video-hikaye/fb511/ses/c5.mp3",
+            "explainVoice": "/video-hikaye/fb511/ses/x-c5-212e0444bcb1.mp3"
+          },
+          {
+            "id": "c6",
+            "at": 25.7,
+            "rewindTo": 12.9,
+            "kind": "STEPS",
             "prompt": "Bir leke 5 günde, Güneş’in çevresinin 72 derecelik kısmı kadar ilerledi. Tam bir tur 360 derecedir. İşlem yap.",
-            "public": { "steps": [ { "id": "t1", "prompt": "360 ÷ 72 =" }, { "id": "t2", "prompt": "Bir tur kaç gün sürer? 5 × (bulduğun sayı) =" } ] },
-            "answer": { "steps": { "t1": { "numeric": { "value": 5 } }, "t2": { "numeric": { "value": 25 } } } }, "show": "360 ÷ 72 = 5 · 5 × 5 = 25 gün",
-            "explain": "72 derece tam turun beşte biridir. Beşte biri 5 gün sürüyorsa tam tur 5 × 5 = 25 gün sürer." }
+            "public": {
+              "steps": [
+                {
+                  "id": "t1",
+                  "prompt": "360 ÷ 72 ="
+                },
+                {
+                  "id": "t2",
+                  "prompt": "Bir tur kaç gün sürer? 5 × (bulduğun sayı) ="
+                }
+              ]
+            },
+            "answer": {
+              "steps": {
+                "t1": {
+                  "numeric": {
+                    "value": 5
+                  }
+                },
+                "t2": {
+                  "numeric": {
+                    "value": 25
+                  }
+                }
+              }
+            },
+            "show": "360 ÷ 72 = 5 · 5 × 5 = 25 gün",
+            "explain": "72 derece tam turun beşte biridir. Beşte biri 5 gün sürüyorsa tam tur 5 × 5 = 25 gün sürer.",
+            "voice": "/video-hikaye/fb511/ses/c6.mp3",
+            "explainVoice": "/video-hikaye/fb511/ses/x-c6-d1305e916cc5.mp3"
+          }
         ],
         "next": "s5"
       },
-      "s5": { "title": "Neler öğrendik?", "media": "/video-hikaye/fb511/s5.mp4", "poster": "/video-hikaye/fb511/s5.jpg", "duration": 18, "cues": [], "end": true }
+      "s5": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb511/s5.mp4",
+        "poster": "/video-hikaye/fb511/s5.jpg",
+        "duration": 27.8,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
     }
   }
 }

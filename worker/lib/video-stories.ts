@@ -16,17 +16,19 @@ import { forGradeSql, handleVideoStoryOutcomes, storyOutcomeFor } from './video-
  *  - a finished viewing becomes Öğrenme Evreni evidence of the outcome once (first tries count);
  *  - teachers see the class's choices and first-try results as percentages, never names.
  */
-type Cue = { id: string; at: number; rewindTo?: number; kind: CueKind; prompt: string; public: any; answer: any; show?: string; explain?: string };
+type Cue = { id: string; at: number; rewindTo?: number; kind: CueKind; prompt: string; public: any; answer: any; show?: string; explain?: string; voice?: string; explainVoice?: string };
 type CueKind = 'CHOICE' | 'CLOZE' | 'LETTERS' | 'NUMBER' | 'SEQUENCE' | 'STEPS';
 type Option = { id: string; text: string; to: string; fit?: 'RIGHT' | 'MISCONCEPTION' };
-type Scene = { title: string; media: string; poster?: string; duration: number; cues: Cue[]; decision?: { id: string; prompt: string; options: Option[] }; next?: string; end?: boolean };
-export type StoryGraph = { start: string; scenes: Record<string, Scene> };
+type Scene = { title: string; media: string; poster?: string; duration: number; cues: Cue[]; decision?: { id: string; prompt: string; voice?: string; options: Option[] }; next?: string; end?: boolean };
+/** Nibiru's spoken reactions (owner, 1 Dec 2026: "hikayecimiz öğretmen Nibiru olsun"); none of them tells an answer. */
+type Reactions = { right?: string[]; second?: string; wrong?: string; reveal?: string; end?: string };
+export type StoryGraph = { start: string; scenes: Record<string, Scene>; reactions?: Reactions };
 
 const fail = (status: number, code: string, message: string) => json({ ok: false, error: { code, message } }, status);
 const STAFF = ['SUPER_ADMIN', 'INSTITUTION_MANAGER', 'TEACHER', 'GUIDANCE_TEACHER'];
 const parse = (v: unknown, f: any = null) => { try { return v ? JSON.parse(String(v)) : f; } catch { return f; } };
 const LU_KIND: Record<CueKind, string> = { CHOICE: 'QUESTION', CLOZE: 'CLOZE', LETTERS: 'CLOZE', NUMBER: 'CLOZE', SEQUENCE: 'SEQUENCE', STEPS: 'STEPS' };
-const MEDIA = /^\/video-hikaye\/[a-z0-9/_-]+\.(mp4|webm|jpg|png)$/;
+const MEDIA = /^\/video-hikaye\/[a-z0-9/_-]+\.(mp4|webm|jpg|png|mp3)$/;
 
 /** Checks a story before it is saved or approved: every path leads somewhere, every cue can be graded, media is ours. */
 export function validateGraph(g: StoryGraph): string[] {
@@ -36,6 +38,7 @@ export function validateGraph(g: StoryGraph): string[] {
   const ids = new Set<string>();
   for (const [sid, s] of Object.entries(scenes)) {
     if (!MEDIA.test(String(s.media || ''))) errors.push(`${sid}: video ANUNEX’in kendi deposunda olmalı.`);
+    for (const v of [s.decision?.voice, ...(s.cues || []).flatMap((c) => [c.voice, c.explainVoice])]) if (v && !MEDIA.test(v)) errors.push(`${sid}: ses ANUNEX’in kendi deposunda olmalı.`);
     if (!(Number(s.duration) > 0)) errors.push(`${sid}: süre eksik.`);
     const exits = [s.decision ? 1 : 0, s.next ? 1 : 0, s.end ? 1 : 0].reduce((a, b) => a + b, 0);
     if (exits !== 1) errors.push(`${sid}: sahnenin tek bir çıkışı olmalı (karar, sonraki sahne ya da son).`);
@@ -81,11 +84,11 @@ export function gradeCue(c: Cue, response: any): boolean {
 /** What the browser may see: no answers, no explanations, no "which option is the right idea". */
 export function publicGraph(g: StoryGraph) {
   return {
-    start: g.start,
+    start: g.start, reactions: g.reactions || null,
     scenes: Object.fromEntries(Object.entries(g.scenes).map(([id, s]) => [id, {
       title: s.title, media: s.media, poster: s.poster || null, duration: s.duration, next: s.next || null, end: !!s.end,
-      cues: (s.cues || []).map((c) => ({ id: c.id, at: c.at, rewindTo: c.rewindTo ?? Math.max(0, c.at - 15), kind: c.kind, prompt: c.prompt, public: c.public })),
-      decision: s.decision ? { id: s.decision.id, prompt: s.decision.prompt, options: s.decision.options.map((o) => ({ id: o.id, text: o.text, to: o.to })) } : null,
+      cues: (s.cues || []).map((c) => ({ id: c.id, at: c.at, rewindTo: c.rewindTo ?? Math.max(0, c.at - 15), kind: c.kind, prompt: c.prompt, public: c.public, voice: c.voice || null })),
+      decision: s.decision ? { id: s.decision.id, prompt: s.decision.prompt, voice: s.decision.voice || null, options: s.decision.options.map((o) => ({ id: o.id, text: o.text, to: o.to })) } : null,
     }])),
   };
 }
@@ -201,11 +204,11 @@ export async function handleVideoStories(request: Request, env: Env): Promise<Re
       const c = cueOf(g, String(body.cueId || ''));
       if (!c) return fail(400, 'CUE_NOT_FOUND', 'Soru bulunamadı.');
       const answers = parse(r.answers_json, {}); const prev = answers[c.id];
-      if (prev && (prev.correct || prev.tries >= 2)) return json({ ok: true, correct: prev.correct, tries: prev.tries, reveal: { answer: c.show || null, explain: c.explain || null } });
+      if (prev && (prev.correct || prev.tries >= 2)) return json({ ok: true, correct: prev.correct, tries: prev.tries, reveal: { answer: c.show || null, explain: c.explain || null, voice: c.explainVoice || null } });
       const ok = gradeCue(c, body.response); const tries = (prev?.tries || 0) + 1;
       answers[c.id] = { first: prev ? prev.first : ok, correct: ok, tries, response: prev ? prev.response : body.response ?? null };
       await env.DB.prepare(`UPDATE video_story_runs SET answers_json=? WHERE id=? AND status='PLAYING'`).bind(JSON.stringify(answers), r.id).run();
-      return json({ ok: true, correct: ok, tries, reveal: ok || tries >= 2 ? { answer: c.show || null, explain: c.explain || null } : null });
+      return json({ ok: true, correct: ok, tries, reveal: ok || tries >= 2 ? { answer: c.show || null, explain: c.explain || null, voice: c.explainVoice || null } : null });
     }
     if (run[2] === 'choice') {
       const d = decisionOf(g, String(body.decisionId || '')); const o = d?.options.find((x) => x.id === body.optionId);
