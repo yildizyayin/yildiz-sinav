@@ -11,7 +11,7 @@ import { nibiruRoutingMatrix } from './lib/nibiru-model-router';
 import { evaluateProviderActivation,evaluateStandardReadiness } from './lib/standard-readiness';
 import { guidanceAssessmentChatExtension,handleGuidanceAssessmentApi } from './lib/guidance-assessment-controller';
 import { completeCoachFollowup,getCoachMiniTest,startCoachMiniTest,submitCoachMiniTest } from './lib/coach-mastery-cycle';
-import { finishLoopGame,listOutcomeLoops,loopGame,markLoopStory,markLoopVideoWatched,outcomeLoopState,startLoopGame,startLoopMiniTest,startOutcomeLoop,submitLoopGame } from './lib/nibiru-outcome-loop';
+import { finishLoopGame,listOutcomeLoops,nibiruPlan,loopGame,markLoopStory,markLoopVideoWatched,outcomeLoopState,startLoopGame,startLoopMiniTest,startOutcomeLoop,submitLoopGame } from './lib/nibiru-outcome-loop';
 
 function fail(status:number,code:string,message:string){return json({ok:false,error:{code,message}},status)}
 type OperationalCheck={key:string;label:string;state:'READY'|'SETUP_REQUIRED';value:number;detail:string;blocking:boolean};
@@ -120,6 +120,7 @@ async function coachApi(request:Request,env:Env,url:URL){
  if(url.pathname==='/api/nibiru/coach/daily-plan'&&request.method==='GET'){const result=await getTodayCoachPlan(env,user);return json({ok:true,...result});}
  if(url.pathname==='/api/nibiru/coach/daily-plan'&&request.method==='POST'){const result=await createOrReuseDailyCoachPlan(env,user);if(!result.available)return fail(result.reason==='INSUFFICIENT_EVIDENCE'?409:400,result.reason||'COACH_PLAN_UNAVAILABLE','Günlük plan oluşturmak için yeterli doğrulanmış akademik kanıt bulunamadı.');return json({ok:true,...result},result.reused?200:201);}
  if(url.pathname==='/api/nibiru/coach/mini-test-catalog'&&request.method==='GET')return listOutcomeMiniTests(env,user,url);
+ if(url.pathname==='/api/nibiru/coach/plan'&&request.method==='GET')return json({ok:true,...(await nibiruPlan(env,user))});
  if(url.pathname.startsWith('/api/nibiru/coach/loops'))return outcomeLoopApi(request,env,user,url);
  const startOutcome=url.pathname.match(/^\/api\/nibiru\/coach\/outcomes\/([^/]+)\/mini-test$/);
  const startTest=url.pathname.match(/^\/api\/nibiru\/coach\/items\/([^/]+)\/mini-test$/);

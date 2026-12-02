@@ -2,7 +2,8 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../../api';
 
-/** Öğrenme Evreni: the approved video stories of the student's grade (shown only when there is one). */
+/** Öğrenme Evreni: the approved video stories the student may open (shown only when there is one). Fen stories come
+ * through a Nibiru study first (owner, 2 Dec 2026); once watched they stay here to watch again. */
 export function VideoStoryShelf() {
   const [stories, setStories] = useState<any[]>([]);
   useEffect(() => { let live = true; api<any>('/api/video-stories').then((r) => { if (live) setStories(Array.isArray(r?.stories) ? r.stories : []); }).catch(() => undefined); return () => { live = false; }; }, []);
