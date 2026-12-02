@@ -97,7 +97,7 @@ export function ContentPackageImport({ onDone }: { onDone: (message: string) => 
   const previewed = rows.length > 0 && rows.every((r) => r.preview || r.error);
 
   return <details className="panel" style={{ marginBottom: 12 }}>
-    <summary style={{ cursor: 'pointer', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 8 }}><FolderUp size={16} /> İçerik paketi aktar (soru + görsel + çözüm videosu + konu videosu)</summary>
+    <summary style={{ cursor: 'pointer', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 8 }}><FolderUp size={16} /> İçerik paketi aktar (soru + görsel + konu videosu)</summary>
     <div style={{ display: 'grid', gap: 10, marginTop: 10 }}>
       <p className="muted" style={{ margin: 0 }}>Paket ZIP dosyalarını doğrudan seçin (iki parça varsa ikisini birlikte). Sorular incelemeye girer; her dosya sunucuda özetiyle doğrulanır. Yarıda kalırsa yeniden başlatın, kaldığı yerden devam eder.</p>
       <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
