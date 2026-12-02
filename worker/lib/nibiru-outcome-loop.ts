@@ -50,13 +50,8 @@ export const FEN_GAME_TRIES = 2;
 export const STORY_SKIP_DAYS = 30;
 export const STORY_SKIP_RATE = 0.8;
 
-/** Fen döngüsü runs for Fen Bilimleri outcomes of grades 5–8 (first stage, owner 2 Dec 2026). */
-export function isFenFlow(o: { grade_level?: unknown; subject_code?: unknown; code?: unknown } | null | undefined) {
-  if (!o) return false;
-  const g = Number(o.grade_level);
-  if (!(g >= 5 && g <= 8)) return false;
-  return ['FEN', 'NBL-FEN'].includes(String(o.subject_code || '').toUpperCase()) || /^FB\./i.test(String(o.code || ''));
-}
+export { isFenFlow } from './fen-flow';
+import { isFenFlow } from './fen-flow';
 
 /** The story decisions the student first answered with a misconception (explorations after the first pick do not count). */
 export function storyMisconceptions(graph: any, path: unknown): Array<{ decision: string; prompt: string; text: string }> {
@@ -607,4 +602,23 @@ async function fenTestGate(env: Env, user: AuthUser, loop: Loop) {
   if (fresh.game_done_at) return null;
   if (fresh.lu_session_id || await engineGameFor(env, user, fresh)) return 'GAME_FIRST';
   return null;
+}
+
+/**
+ * Nibiru planım (owner, 2 Dec 2026): the student's studies in Öğrenme Evreni — the running ones first, then the
+ * finished ones. Stories open from here (and from a teacher's homework), never from a free shelf.
+ */
+export async function nibiruPlan(env: Env, user: AuthUser) {
+  if (user.role !== 'STUDENT' || !user.student_id) return null;
+  const rows = await all<any>(env.DB.prepare(`SELECT l.id,l.status,l.flow,l.story_id,l.story_done_at,l.game_done_at,l.mini_test_id,l.created_at,l.updated_at,l.closed_at,l.badge_at,
+      o.code,o.title,s.name subject_name,v.title story_title,v.graph_json
+    FROM nibiru_outcome_loops l JOIN outcomes o ON o.id=l.outcome_id LEFT JOIN subjects s ON s.id=o.subject_id
+    LEFT JOIN video_stories v ON v.id=l.story_id AND v.status='APPROVED'
+    WHERE l.student_id=? AND l.institution_id=? ORDER BY CASE l.status WHEN 'ACTIVE' THEN 0 ELSE 1 END,l.updated_at DESC,l.id LIMIT 40`).bind(user.student_id, user.institution_id));
+  const view = (r: any) => {
+    const step = r.status !== 'ACTIVE' ? r.status : r.flow !== 'FEN' ? 'STUDY' : r.story_title && !r.story_done_at ? 'STORY' : !r.game_done_at && !r.mini_test_id ? 'GAME' : 'MINI_TEST';
+    return { id: r.id as string, status: r.status as string, flow: r.flow as string, step, outcome: { code: r.code as string, title: r.title as string, subjectName: r.subject_name as string | null },
+      story: r.story_title ? storyCard({ id: r.story_id, title: r.story_title, graph_json: r.graph_json }) : null, badge: !!r.badge_at, at: (r.closed_at || r.updated_at) as string };
+  };
+  return { active: rows.filter((r) => r.status === 'ACTIVE').map(view), done: rows.filter((r) => r.status !== 'ACTIVE').slice(0, 10).map(view) };
 }

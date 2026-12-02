@@ -4,6 +4,7 @@ import { acceptMatches, gradeItem } from './learning-universe/grading';
 import { universeXp } from './learning-universe/sessions';
 import { featureEnabledFor } from './platform-feature-policy';
 import { forGradeSql, handleVideoStoryOutcomes, storyOutcomeFor } from './video-story-outcomes';
+import { studentMayOpenStory } from './fen-flow';
 
 /**
  * Videolu Hikâye (owner, 1 Dec 2026: "video izlerken sistem bir anda videonun içerisinde öğrenciye şık sunacak, boşluk
@@ -102,12 +103,17 @@ async function studentGrade(env: Env, user: AuthUser) {
     WHERE e.student_id=? AND e.status='ACTIVE' ORDER BY s.status='ACTIVE' DESC LIMIT 1`).bind(user.student_id));
 }
 
-async function storyFor(env: Env, user: AuthUser, id: string) {
+const LOCKED = 'LOCKED' as const;
+async function storyFor(env: Env, user: AuthUser, id: string): Promise<any> {
   const s = await one<any>(env.DB.prepare(`SELECT v.*,o.code outcome_code,o.title outcome_title FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id WHERE v.id=?`).bind(id));
   if (!s) return null;
   if (user.role === 'SUPER_ADMIN') return s;                                      // the editor previews before approving
   if (s.status !== 'APPROVED') return null;
-  if (user.role === 'STUDENT') { const e = await studentGrade(env, user); if (!e || !(await storyOutcomeFor(env, s, e.academic_year, Number(e.grade_level)))) return null; }
+  if (user.role === 'STUDENT') {
+    const e = await studentGrade(env, user); const oid = e ? await storyOutcomeFor(env, s, e.academic_year, Number(e.grade_level)) : null;
+    if (!oid) return null;
+    if (!(await studentMayOpenStory(env, user.student_id!, s.id, oid))) return LOCKED;
+  }
   else if (!STAFF.includes(user.role)) return null;
   return s;
 }
@@ -123,7 +129,9 @@ async function listStories(env: Env, user: AuthUser) {
     const rows = await all<any>(env.DB.prepare(`SELECT v.*,o.code outcome_code,o.title outcome_title FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id WHERE v.status='APPROVED' AND ${forGradeSql}`)
       .bind(e.academic_year, e.grade_level, e.academic_year, e.grade_level, e.grade_level));
     const out = [];
-    for (const r of rows) { const oid = await storyOutcomeFor(env, r, e.academic_year, Number(e.grade_level)); const o = oid && oid !== r.outcome_id ? await one<any>(env.DB.prepare(`SELECT code,title FROM outcomes WHERE id=?`).bind(oid)) : null;
+    for (const r of rows) { const oid = await storyOutcomeFor(env, r, e.academic_year, Number(e.grade_level));
+      if (oid && !(await studentMayOpenStory(env, user.student_id!, r.id, oid))) continue;   // fen: only inside a Nibiru study
+      const o = oid && oid !== r.outcome_id ? await one<any>(env.DB.prepare(`SELECT code,title FROM outcomes WHERE id=?`).bind(oid)) : null;
       out.push(card({ ...r, ...(o ? { outcome_code: o.code, outcome_title: o.title } : {}), grade_level: e.grade_level })); }
     return out.sort((a, b) => String(a.outcome.code).localeCompare(String(b.outcome.code), 'tr', { numeric: true }));
   }
@@ -198,7 +206,7 @@ export async function handleVideoStories(request: Request, env: Env): Promise<Re
     const r = await one<any>(env.DB.prepare(`SELECT * FROM video_story_runs WHERE id=? AND user_id=?`).bind(run[1], user.id));
     if (!r) return fail(404, 'RUN_NOT_FOUND', 'İzleme bulunamadı.');
     const story = await storyFor(env, user, r.story_id);
-    if (!story) return fail(404, 'STORY_NOT_FOUND', 'Hikâye bulunamadı.');
+    if (!story || story === LOCKED) return fail(404, 'STORY_NOT_FOUND', 'Hikâye bulunamadı.');
     const g = parse(story.graph_json) as StoryGraph;
     if (run[2] === 'check') {
       const c = cueOf(g, String(body.cueId || ''));
@@ -231,6 +239,7 @@ export async function handleVideoStories(request: Request, env: Env): Promise<Re
   const x = p.match(/^\/api\/video-stories\/([a-z0-9_-]{3,80})(?:\/(runs|report|approve|outcomes))?$/);
   if (!x) return fail(404, 'NOT_FOUND', 'Yol bulunamadı.');
   const story = await storyFor(env, user, x[1]);
+  if (story === LOCKED) return fail(403, 'STORY_LOCKED', 'Bu hikâye Nibiru çalışmanla ya da öğretmeninin verdiği ödevle açılır.');
   if (!story) return fail(404, 'STORY_NOT_FOUND', 'Hikâye bulunamadı ya da henüz onaylanmadı.');
   const g = parse(story.graph_json) as StoryGraph;
   if (!x[2] && m === 'GET') return json({ ok: true, story: { ...card(story), note: parse(story.graph_json)?.note || null, graph: publicGraph(g), canApprove: user.role === 'SUPER_ADMIN' && story.status !== 'APPROVED' } });
