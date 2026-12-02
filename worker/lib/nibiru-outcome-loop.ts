@@ -10,6 +10,7 @@ import { gameAvailability } from './learning-universe/map';
 import { startUniverseSession, studentContext } from './learning-universe/sessions';
 import { featureEnabledFor } from './platform-feature-policy';
 import { LEARNED_RULE, outcomeQuestionTarget, unifiedOutcomeEvidence } from './unified-outcome-evidence';
+import { forGradeSql, storyOutcomeFor } from './video-story-outcomes';
 
 /**
  * Nibiru kazanım iyileştirme döngüsü (owner, 9 Nov 2026): "öğrenci deneme sınavı yaptıktan sonra yanlışlarından ya da
@@ -34,6 +35,58 @@ export const GAME_PASS = 0.8;
 export const GAME_QUESTIONS = 5;
 export const NOTIFY_QUIET_DAYS = 14;
 
+/**
+ * Nibiru fen döngüsü (owner, 2 Dec 2026: "youtube kazanım videoları fen grubunda şimdilik olmayacak onun yerine bizim bu
+ * hikayeli videolar olacak sonra mini oyun sonra mini 5 soruluk test"; the same day: "5 ve 8 arası ilk etapta", a lost
+ * game still goes on to the test, a failed test goes straight to the teacher, no parent notice, one active fen loop):
+ *  1. Videolu Hikâye — the approved story that serves the outcome this year (it teaches; it is not a measurement).
+ *     A story finished in the last STORY_SKIP_DAYS with STORY_SKIP_RATE first tries may be skipped;
+ *  2. Öğrenme Evreni mini oyunu — practice; at most FEN_GAME_TRIES tries, then on to the test whatever the score;
+ *  3. 5 soruluk mini test (the coach mini test, 4/5 to pass) — the only step that measures; passed → done (badge rule
+ *     unchanged), failed → straight to the class's subject and guidance teachers, with the story's misconceptions.
+ * No YouTube, no school link, no automatic video. A missing story or game is said and skipped; nothing is made up.
+ */
+export const FEN_GAME_TRIES = 2;
+export const STORY_SKIP_DAYS = 30;
+export const STORY_SKIP_RATE = 0.8;
+
+/** Fen döngüsü runs for Fen Bilimleri outcomes of grades 5–8 (first stage, owner 2 Dec 2026). */
+export function isFenFlow(o: { grade_level?: unknown; subject_code?: unknown; code?: unknown } | null | undefined) {
+  if (!o) return false;
+  const g = Number(o.grade_level);
+  if (!(g >= 5 && g <= 8)) return false;
+  return ['FEN', 'NBL-FEN'].includes(String(o.subject_code || '').toUpperCase()) || /^FB\./i.test(String(o.code || ''));
+}
+
+/** The story decisions the student first answered with a misconception (explorations after the first pick do not count). */
+export function storyMisconceptions(graph: any, path: unknown): Array<{ decision: string; prompt: string; text: string }> {
+  const scenes = Object.values((graph && graph.scenes) || {}) as any[];
+  const firsts = new Map<string, string>();
+  for (const p of Array.isArray(path) ? path : []) if (p && !p.explore && p.decision && !firsts.has(String(p.decision))) firsts.set(String(p.decision), String(p.option));
+  const out: Array<{ decision: string; prompt: string; text: string }> = [];
+  for (const s of scenes) {
+    const d = s?.decision; if (!d || !firsts.has(d.id)) continue;
+    const o = (d.options || []).find((x: any) => x.id === firsts.get(d.id));
+    if (o?.fit === 'MISCONCEPTION') out.push({ decision: d.id, prompt: String(d.prompt || ''), text: String(o.text || '') });
+  }
+  return out;
+}
+
+/** First-try rate of a viewing's answered questions; null when nothing was asked. */
+export function storyFirstTryRate(answers: unknown): number | null {
+  const list = Object.values((answers && typeof answers === 'object' ? answers : {}) as Record<string, any>);
+  if (!list.length) return null;
+  return list.filter((a) => a && a.first === true).length / list.length;
+}
+
+/** Where a fen loop stands. gameAvailable: an Evren game can still be played (an open round counts). */
+export function fenStep(l: { status: string; storyReady: boolean; storyDone: boolean; gameDone: boolean; gameAvailable: boolean }) {
+  if (l.status === 'PASSED' || l.status === 'TEACHER_REVIEW' || l.status === 'CLOSED') return l.status as 'PASSED' | 'TEACHER_REVIEW' | 'CLOSED';
+  if (l.storyReady && !l.storyDone) return 'STORY' as const;
+  if (!l.gameDone && l.gameAvailable) return 'GAME' as const;
+  return 'MINI_TEST' as const;
+}
+
 type Loop = Record<string, any>;
 const parse = <T,>(v: string | null, f: T): T => { try { return v ? JSON.parse(v) : f; } catch { return f; } };
 const norm = (v: unknown) => String(v ?? '').trim().toLocaleUpperCase('tr-TR');
@@ -46,7 +99,7 @@ async function enrollment(env: Env, user: AuthUser) {
 }
 
 async function verifiedOutcome(env: Env, outcomeId: string, enr: any) {
-  return one<any>(env.DB.prepare(`SELECT o.id,o.code,o.title,o.subject_id,s.name subject_name FROM outcomes o
+  return one<any>(env.DB.prepare(`SELECT o.id,o.code,o.title,o.subject_id,o.grade_level,s.name subject_name,s.code subject_code FROM outcomes o
     JOIN curriculum_versions cv ON cv.id=o.curriculum_version_id LEFT JOIN subjects s ON s.id=o.subject_id
     WHERE o.id=? AND o.active=1 AND cv.verified=1 AND cv.academic_year=? AND cv.grade_level=? AND o.grade_level=?`).bind(outcomeId, enr.academic_year, enr.grade_level, enr.grade_level));
 }
@@ -63,6 +116,15 @@ async function approvedVideo(env: Env, outcomeId: string, examQuestionId: string
   // owner 12 Nov 2026: then the school's own link, then an automatically found YouTube segment of the outcome
   const clip = await outcomeClip(env, outcomeId, institutionId);
   return clip ? { kind: clip.kind as string, id: clip.id } : null;
+}
+
+/** The approved Videolu Hikâye that serves this outcome for the student's year and grade (the shelf's own rule). */
+async function storyForOutcome(env: Env, user: AuthUser, outcomeId: string, enr: { academic_year: string; grade_level: number }) {
+  if (!(await featureEnabledFor(env, user, 'LEARNING_UNIVERSE'))) return null;
+  const rows = await all<any>(env.DB.prepare(`SELECT v.id,v.outcome_id,v.grade_level,v.title,v.graph_json FROM video_stories v WHERE v.status='APPROVED' AND ${forGradeSql} ORDER BY v.approved_at,v.id`)
+    .bind(enr.academic_year, enr.grade_level, enr.academic_year, enr.grade_level, enr.grade_level));
+  for (const r of rows) if ((await storyOutcomeFor(env, r, enr.academic_year, Number(enr.grade_level))) === outcomeId) return r as { id: string; title: string; graph_json: string };
+  return null;
 }
 
 async function videoDetail(env: Env, loop: Loop) {
@@ -107,13 +169,28 @@ export async function startOutcomeLoop(env: Env, user: AuthUser, body: { outcome
   if (!outcome) return { ok: false, reason: 'OUTCOME_NOT_VERIFIED' } as const;
   const running = await one<Loop>(env.DB.prepare(`SELECT id FROM nibiru_outcome_loops WHERE student_id=? AND outcome_id=? AND status='ACTIVE'`).bind(user.student_id, outcomeId));
   if (running) return { ok: true, reused: true, loopId: running.id as string } as const;
-  const video = await approvedVideo(env, outcomeId, examQuestionId, enr.institution_id);
+  const fen = isFenFlow(outcome);
+  const busyFen = () => one<any>(env.DB.prepare(`SELECT l.id,o.code,o.title FROM nibiru_outcome_loops l JOIN outcomes o ON o.id=l.outcome_id
+    WHERE l.student_id=? AND l.flow='FEN' AND l.status='ACTIVE' AND l.outcome_id<>? ORDER BY l.created_at LIMIT 1`).bind(user.student_id, outcomeId));
+  if (fen) {
+    // one fen loop at a time (owner, 2 Dec 2026): the student finishes it before the next outcome opens
+    const busy = await busyFen();
+    if (busy) return { ok: false, reason: 'FEN_LOOP_BUSY', details: { loopId: busy.id as string, code: busy.code as string, title: busy.title as string } } as const;
+  }
+  // fen: no YouTube, no school link, no automatic video — the story is the teaching step
+  const video = fen ? null : await approvedVideo(env, outcomeId, examQuestionId, enr.institution_id);
+  const story = fen ? await storyForOutcome(env, user, outcomeId, enr) : null;
   const id = uuid('nol');
-  await env.DB.prepare(`INSERT OR IGNORE INTO nibiru_outcome_loops(id,student_id,institution_id,season_id,outcome_id,source_type,source_ref,video_kind,video_ref)
-    VALUES(?,?,?,?,?,?,?,?,?)`).bind(id, user.student_id, enr.institution_id, enr.season_id, outcomeId, examQuestionId ? 'EXAM_QUESTION' : 'WEAK_OUTCOME', examQuestionId, video?.kind ?? null, video?.id ?? null).run();
+  await env.DB.prepare(`INSERT OR IGNORE INTO nibiru_outcome_loops(id,student_id,institution_id,season_id,outcome_id,source_type,source_ref,video_kind,video_ref,flow,story_id)
+    SELECT ?,?,?,?,?,?,?,?,?,?,? WHERE ?=0 OR NOT EXISTS(SELECT 1 FROM nibiru_outcome_loops WHERE student_id=? AND flow='FEN' AND status='ACTIVE')`)
+    .bind(id, user.student_id, enr.institution_id, enr.season_id, outcomeId, examQuestionId ? 'EXAM_QUESTION' : 'WEAK_OUTCOME', examQuestionId, video?.kind ?? null, video?.id ?? null, fen ? 'FEN' : 'CLASSIC', story?.id ?? null, fen ? 1 : 0, user.student_id).run();
   const created = await one<Loop>(env.DB.prepare(`SELECT id FROM nibiru_outcome_loops WHERE student_id=? AND outcome_id=? AND status='ACTIVE'`).bind(user.student_id, outcomeId));
-  if (!created) return { ok: false, reason: 'LOOP_NOT_CREATED' } as const;
-  if (created.id === id) await audit(env.DB, user.id, enr.institution_id, 'NIBIRU_LOOP_STARTED', 'nibiru_outcome_loop', id, { outcomeId, source: examQuestionId ? 'EXAM_QUESTION' : 'WEAK_OUTCOME', video: !!video });
+  if (!created) {
+    const busy = fen ? await busyFen() : null;   // another fen loop opened at the same moment
+    if (busy) return { ok: false, reason: 'FEN_LOOP_BUSY', details: { loopId: busy.id as string, code: busy.code as string, title: busy.title as string } } as const;
+    return { ok: false, reason: 'LOOP_NOT_CREATED' } as const;
+  }
+  if (created.id === id) await audit(env.DB, user.id, enr.institution_id, 'NIBIRU_LOOP_STARTED', 'nibiru_outcome_loop', id, { outcomeId, source: examQuestionId ? 'EXAM_QUESTION' : 'WEAK_OUTCOME', video: !!video, flow: fen ? 'FEN' : 'CLASSIC', story: story?.id ?? null });
   return { ok: true, reused: created.id !== id, loopId: created.id as string } as const;
 }
 
@@ -132,7 +209,22 @@ const REASON_TEXT: Record<string, string> = {
   GAME_NOT_ENOUGH: 'video, mini test ve mini oyundan sonra kazanım henüz oluşmadı',
   NOT_ENOUGH_QUESTIONS: 'mini test için yeterli onaylı soru yok; ölçme yapılamadı',
   NO_GAME_QUESTIONS: 'mini test geçilemedi ve mini oyun için yeterli onaylı soru yok',
+  TEST_NOT_ENOUGH: 'hikâye ve mini oyundan sonra mini test geçilemedi',
 };
+
+/** What the fen steps showed, for the teacher: the story's misconceptions, the best game score, the test. */
+async function fenNote(env: Env, loopId: string) {
+  const l = await one<any>(env.DB.prepare(`SELECT l.misconceptions_json,l.game_best_percent,l.game_attempts,l.story_done_at,mt.correct_count,mt.question_count,mt.status mt_status
+    FROM nibiru_outcome_loops l LEFT JOIN coach_mini_tests mt ON mt.id=l.mini_test_id WHERE l.id=?`).bind(loopId));
+  if (!l) return '';
+  const parts: string[] = [];
+  const mis = parse<any[]>(l.misconceptions_json, []);
+  if (mis.length) parts.push(`Hikâyede seçtiği yanılgı: ${mis.map((m) => `“${m.text}”`).join(', ')}`);
+  else if (l.story_done_at) parts.push('Hikâyede yanılgı seçmedi');
+  if (l.game_best_percent != null) parts.push(`Mini oyun %${Math.round(Number(l.game_best_percent))}`);
+  if (l.mt_status === 'PASSED' || l.mt_status === 'FAILED') parts.push(`Mini test ${l.correct_count}/${l.question_count}`);
+  return parts.join(' · ');
+}
 
 /** Moves the loop to teacher review and tells the teachers once. Returns how many were told (0 when quiet). */
 async function toTeacher(env: Env, loop: Loop, reason: string, detail: Record<string, unknown> = {}) {
@@ -146,7 +238,8 @@ async function toTeacher(env: Env, loop: Loop, reason: string, detail: Record<st
     JOIN outcomes o ON o.id=? LEFT JOIN subjects s ON s.id=o.subject_id WHERE st.id=?`).bind(loop.outcome_id, loop.student_id));
   const to = await recipients(env, loop, info?.subject_id ?? null);
   const name = [info?.first_name, info?.last_name].filter(Boolean).join(' ').toLocaleLowerCase('tr-TR').replace(/(^|\s)\S/g, (c: string) => c.toLocaleUpperCase('tr-TR'));
-  const body = `${name} · ${info?.subject_name || 'Ders'} · ${[info?.code, info?.title].filter(Boolean).join(' ')}: ${REASON_TEXT[reason] || 'öğretmen desteği gerekiyor'}.`;
+  const note = loop.flow === 'FEN' ? await fenNote(env, loop.id) : '';
+  const body = `${name} · ${info?.subject_name || 'Ders'} · ${[info?.code, info?.title].filter(Boolean).join(' ')}: ${REASON_TEXT[reason] || 'öğretmen desteği gerekiyor'}.${note ? ` ${note}.` : ''}`;
   const statements = to.map((uid) => env.DB.prepare(`INSERT INTO notifications(id,recipient_user_id,institution_id,type,title,body,action_url,entity_type,entity_id)
     SELECT ?,?,?,'NIBIRU_OUTCOME_SUPPORT',?,?,?,'nibiru_outcome_loop',? WHERE NOT EXISTS(SELECT 1 FROM notifications WHERE recipient_user_id=? AND entity_type='nibiru_outcome_loop' AND entity_id=?)`)
     .bind(uuid('not'), uid, loop.institution_id, 'Kazanım desteği gerekiyor', body, '/kazanim-destek', loop.id, uid, loop.id));
@@ -187,6 +280,7 @@ async function universeRound(env: Env, loop: Loop) {
 export async function outcomeLoopState(env: Env, user: AuthUser, loopId: string) {
   let loop = await ownLoop(env, user, loopId);
   if (!loop) return { ok: false, reason: 'LOOP_NOT_FOUND' } as const;
+  if (loop.flow === 'FEN') return fenState(env, user, loopId);
   // before the video is watched and the mini test starts: a video found since (or a removed one) is swapped in
   if (loop.status === 'ACTIVE' && !loop.video_done_at && !loop.mini_test_id && (!loop.video_ref || !(await videoDetail(env, loop)))) {
     const v = await approvedVideo(env, loop.outcome_id, loop.source_type === 'EXAM_QUESTION' ? loop.source_ref : null, loop.institution_id);
@@ -238,7 +332,7 @@ export async function outcomeLoopState(env: Env, user: AuthUser, loopId: string)
 
 export async function listOutcomeLoops(env: Env, user: AuthUser) {
   if (user.role !== 'STUDENT' || !user.student_id) return [];
-  return all<any>(env.DB.prepare(`SELECT l.id,l.status,l.outcome_id,l.badge_at,l.created_at,l.updated_at,o.code,o.title,s.name subject_name
+  return all<any>(env.DB.prepare(`SELECT l.id,l.status,l.flow,l.outcome_id,l.badge_at,l.created_at,l.updated_at,o.code,o.title,s.name subject_name
     FROM nibiru_outcome_loops l JOIN outcomes o ON o.id=l.outcome_id LEFT JOIN subjects s ON s.id=o.subject_id
     WHERE l.student_id=? AND l.institution_id=? ORDER BY CASE l.status WHEN 'ACTIVE' THEN 0 ELSE 1 END,l.updated_at DESC LIMIT 30`).bind(user.student_id, user.institution_id));
 }
@@ -255,6 +349,7 @@ export async function startLoopMiniTest(env: Env, user: AuthUser, loopId: string
   if (!loop) return { ok: false, reason: 'LOOP_NOT_FOUND' } as const;
   if (loop.status !== 'ACTIVE') return { ok: false, reason: 'LOOP_CLOSED' } as const;
   if (loop.video_ref && !loop.video_done_at && await videoDetail(env, loop)) return { ok: false, reason: 'VIDEO_FIRST' } as const;
+  if (loop.flow === 'FEN') { const gate = await fenTestGate(env, user, loop); if (gate) return { ok: false, reason: gate } as const; }
   if (loop.mini_test_id) {
     const t = await one<any>(env.DB.prepare(`SELECT id,status FROM coach_mini_tests WHERE id=?`).bind(loop.mini_test_id));
     if (t) return { ok: true, testId: t.id as string, status: t.status as string } as const;
@@ -283,6 +378,7 @@ function publicQuestion(q: any) {
 export async function startLoopGame(env: Env, user: AuthUser, loopId: string) {
   const loop = await ownLoop(env, user, loopId);
   if (!loop) return { ok: false, reason: 'LOOP_NOT_FOUND' } as const;
+  if (loop.flow === 'FEN') return fenStartGame(env, user, loop);
   if (loop.game_round_id || loop.lu_session_id) return loopGame(env, user, loopId);
   if (loop.status !== 'ACTIVE') return { ok: false, reason: 'LOOP_CLOSED' } as const;
   const test = loop.mini_test_id ? await one<any>(env.DB.prepare(`SELECT id,status FROM coach_mini_tests WHERE id=?`).bind(loop.mini_test_id)) : null;
@@ -356,4 +452,159 @@ export async function submitLoopGame(env: Env, user: AuthUser, loopId: string, b
     await audit(env.DB, user.id, loop.institution_id, 'NIBIRU_LOOP_GAME_SUBMITTED', 'nibiru_game_round', round.id, { outcomeId: loop.outcome_id, correct: result.correct, total: result.total, passed: result.passed });
   }
   return outcomeLoopState(env, user, loopId);
+}
+
+// ── Nibiru fen döngüsü: Videolu Hikâye → Öğrenme Evreni mini oyunu → 5 soruluk mini test ──────────────────────────
+
+async function approvedStory(env: Env, storyId: string | null) {
+  if (!storyId) return null;
+  return one<any>(env.DB.prepare(`SELECT id,title,graph_json FROM video_stories WHERE id=? AND status='APPROVED'`).bind(storyId));
+}
+
+function storyCard(s: any) {
+  const g = parse<any>(s.graph_json, { scenes: {} });
+  const seconds = Object.values(g.scenes || {}).reduce((n: number, x: any) => n + Number(x?.duration || 0), 0);
+  return { id: s.id as string, title: s.title as string, poster: g.scenes?.[g.start]?.poster || null, minutes: Math.max(1, Math.round(seconds / 60)) };
+}
+
+/** A recent viewing good enough to skip the story: finished in the last STORY_SKIP_DAYS, first tries ≥ STORY_SKIP_RATE. */
+async function storySkipRun(env: Env, loop: Loop) {
+  if (!loop.story_id) return null;
+  const runs = await all<any>(env.DB.prepare(`SELECT id,answers_json,path_json FROM video_story_runs WHERE student_id=? AND story_id=? AND status='FINISHED'
+    AND datetime(finished_at)>=datetime('now',?) ORDER BY finished_at DESC,id LIMIT 5`).bind(loop.student_id, loop.story_id, `-${STORY_SKIP_DAYS} days`));
+  return runs.find((r) => { const rate = storyFirstTryRate(parse(r.answers_json, {})); return rate !== null && rate >= STORY_SKIP_RATE; }) || null;
+}
+
+/** Records a played game round (best score; done when passed or out of tries) and settles a submitted mini test. */
+async function fenSettle(env: Env, loop: Loop) {
+  if (loop.status !== 'ACTIVE') return;
+  if (loop.lu_session_id) {
+    const r = await universeRound(env, loop);
+    if (r && r.status !== 'READY') {
+      const done = r.status === 'PASSED' || Number(loop.game_attempts || 0) >= FEN_GAME_TRIES;
+      await env.DB.prepare(`UPDATE nibiru_outcome_loops SET game_best_percent=MAX(COALESCE(game_best_percent,-1),?),game_done_at=CASE WHEN ?=1 THEN COALESCE(game_done_at,CURRENT_TIMESTAMP) ELSE game_done_at END,updated_at=CURRENT_TIMESTAMP WHERE id=?`)
+        .bind(Number(r.scorePercent || 0), done ? 1 : 0, loop.id).run();
+    }
+  }
+  if (loop.mini_test_id) {
+    const t = await one<any>(env.DB.prepare(`SELECT status FROM coach_mini_tests WHERE id=? AND student_id=?`).bind(loop.mini_test_id, loop.student_id));
+    if (t?.status === 'PASSED') await finishPassed(env, loop);
+    // the test is the measurement: failed → straight to the teacher (owner, 2 Dec 2026: "doğrudan öğretmen")
+    else if (t?.status === 'FAILED') await toTeacher(env, loop, 'TEST_NOT_ENOUGH');
+  }
+}
+
+async function fenState(env: Env, user: AuthUser, loopId: string) {
+  let loop = (await ownLoop(env, user, loopId))!;
+  if (loop.status === 'ACTIVE') {
+    // before the story is done: a story approved since (or one withdrawn) is swapped in
+    if (!loop.story_done_at && !(await approvedStory(env, loop.story_id))) {
+      const enr = await enrollment(env, user);
+      const found = enr ? await storyForOutcome(env, user, loop.outcome_id, enr) : null;
+      if ((found?.id ?? null) !== (loop.story_id ?? null)) await env.DB.prepare(`UPDATE nibiru_outcome_loops SET story_id=?,updated_at=CURRENT_TIMESTAMP WHERE id=? AND story_done_at IS NULL`).bind(found?.id ?? null, loop.id).run();
+    }
+    loop = (await ownLoop(env, user, loopId))!;
+    await fenSettle(env, loop);
+    loop = (await ownLoop(env, user, loopId))!;
+  }
+  const story = await approvedStory(env, loop.story_id);
+  const gameOpen = loop.status === 'ACTIVE' && !loop.game_done_at && !loop.mini_test_id && (!story || !!loop.story_done_at);
+  const gameAvailable = !!loop.lu_session_id || (gameOpen && !!(await engineGameFor(env, user, loop)));
+  const step = fenStep({ status: loop.status, storyReady: !!story, storyDone: !!loop.story_done_at, gameDone: !!loop.game_done_at || !!loop.mini_test_id, gameAvailable });
+  const [outcome, test, round] = await Promise.all([
+    one<any>(env.DB.prepare(`SELECT o.id,o.code,o.title,s.name subject_name FROM outcomes o LEFT JOIN subjects s ON s.id=o.subject_id WHERE o.id=?`).bind(loop.outcome_id)),
+    loop.mini_test_id ? one<any>(env.DB.prepare(`SELECT id,status,question_count,correct_count,score_percent FROM coach_mini_tests WHERE id=?`).bind(loop.mini_test_id)) : null,
+    loop.lu_session_id ? universeRound(env, loop) : null,
+  ]);
+  let badgeNeed: number | null = null;
+  if (loop.status === 'PASSED' && !loop.badge_at) {
+    const target = await outcomeQuestionTarget(env, loop.institution_id);
+    const ev = (await unifiedOutcomeEvidence(env, loop.student_id, { learnerView: true, target })).find((o) => o.outcomeId === loop.outcome_id);
+    if (ev?.status === 'LEARNED') {
+      await env.DB.prepare(`UPDATE nibiru_outcome_loops SET badge_at=CURRENT_TIMESTAMP WHERE id=? AND badge_at IS NULL`).bind(loop.id).run();
+      loop = (await ownLoop(env, user, loopId))!;
+    } else badgeNeed = questionsToLearned(Number(ev?.recent.uniqueQuestions || 0), Number(ev?.recent.correct || 0));
+  }
+  const attempts = Number(loop.game_attempts || 0);
+  return {
+    ok: true, flow: 'FEN', step,
+    loop: { id: loop.id, status: loop.status, source: loop.source_type, createdAt: loop.created_at, teacherReason: loop.teacher_reason, teacherNotified: Number(loop.notified_count || 0), notifiedAt: loop.notified_at, badgeAt: loop.badge_at, badgeNeed,
+      storyDoneAt: loop.story_done_at, misconceptions: parse<any[]>(loop.misconceptions_json, []).map((m) => ({ prompt: m.prompt, text: m.text })),
+      gameAttempts: attempts, gameTriesLeft: Math.max(0, FEN_GAME_TRIES - attempts), gameBestPercent: loop.game_best_percent ?? null, gameDoneAt: loop.game_done_at },
+    outcome: outcome ? { id: outcome.id, code: outcome.code, title: outcome.title, subjectName: outcome.subject_name } : null,
+    story: story ? { ...storyCard(story), skippable: step === 'STORY' && !!(await storySkipRun(env, loop)) } : null,
+    storyMissing: !story,
+    video: null, videoMissing: true,
+    miniTest: test ? { id: test.id, status: test.status, questionCount: test.question_count, correct: test.correct_count, scorePercent: test.score_percent } : null,
+    game: round,
+    gameKind: round || step === 'GAME' ? 'UNIVERSE' : null,
+    gameMissing: !gameAvailable && attempts === 0,
+  } as const;
+}
+
+/** The story step is done: a finished viewing of this loop's story (mode VIEWED), or a recent good one (mode SKIP). */
+export async function markLoopStory(env: Env, user: AuthUser, loopId: string, mode: 'VIEWED' | 'SKIP', body: { runId?: unknown } = {}) {
+  const loop = await ownLoop(env, user, loopId);
+  if (!loop) return { ok: false, reason: 'LOOP_NOT_FOUND' } as const;
+  if (loop.flow !== 'FEN') return { ok: false, reason: 'NOT_FEN_LOOP' } as const;
+  if (loop.status !== 'ACTIVE') return { ok: false, reason: 'LOOP_CLOSED' } as const;
+  const story = await approvedStory(env, loop.story_id);
+  if (!story) return { ok: false, reason: 'STORY_NOT_FOUND' } as const;
+  if (loop.story_done_at) return { ok: true } as const;
+  const run = mode === 'SKIP' ? await storySkipRun(env, loop)
+    : typeof body.runId === 'string' ? await one<any>(env.DB.prepare(`SELECT id,path_json FROM video_story_runs WHERE id=? AND story_id=? AND student_id=? AND status='FINISHED'`).bind(body.runId, story.id, loop.student_id)) : null;
+  if (!run) return { ok: false, reason: mode === 'SKIP' ? 'STORY_SKIP_NOT_ALLOWED' : 'STORY_NOT_FINISHED' } as const;
+  const mis = storyMisconceptions(parse(story.graph_json, {}), parse(run.path_json, []));
+  await env.DB.prepare(`UPDATE nibiru_outcome_loops SET story_run_id=?,story_done_at=CURRENT_TIMESTAMP,misconceptions_json=?,updated_at=CURRENT_TIMESTAMP WHERE id=? AND story_done_at IS NULL AND status='ACTIVE'`)
+    .bind(run.id, JSON.stringify(mis), loop.id).run();
+  await audit(env.DB, user.id, loop.institution_id, 'NIBIRU_LOOP_STORY_DONE', 'nibiru_outcome_loop', loop.id, { storyId: story.id, mode, misconceptions: mis.length });
+  return { ok: true } as const;
+}
+
+/** The fen game: an Öğrenme Evreni game of the outcome; a second try when the first fell short. */
+async function fenStartGame(env: Env, user: AuthUser, loop: Loop) {
+  if (loop.status !== 'ACTIVE') return { ok: false, reason: 'LOOP_CLOSED' } as const;
+  if (!loop.story_done_at && await approvedStory(env, loop.story_id)) return { ok: false, reason: 'STORY_FIRST' } as const;
+  await fenSettle(env, loop);
+  const fresh = (await ownLoop(env, user, loop.id))!;
+  if (fresh.status !== 'ACTIVE' || fresh.game_done_at || fresh.mini_test_id) return { ok: false, reason: 'GAME_DONE' } as const;
+  if (fresh.lu_session_id) {
+    const r = await universeRound(env, fresh);
+    if (r?.status === 'READY') return loopGame(env, user, fresh.id);
+  }
+  const attempts = Number(fresh.game_attempts || 0);
+  if (attempts >= FEN_GAME_TRIES) return { ok: false, reason: 'GAME_DONE' } as const;
+  const engine = await engineGameFor(env, user, fresh);
+  const started = engine ? await startUniverseSession(env, user, { outcomeId: fresh.outcome_id, templateCode: engine.code, clientKey: `loop-${fresh.id}-${attempts + 1}` }) : null;
+  if (!started?.ok) {
+    // no game to play (none approved, or all already played): the loop goes on to the test
+    await env.DB.prepare(`UPDATE nibiru_outcome_loops SET game_done_at=COALESCE(game_done_at,CURRENT_TIMESTAMP),updated_at=CURRENT_TIMESTAMP WHERE id=?`).bind(fresh.id).run();
+    return { ok: false, reason: 'NO_GAME' } as const;
+  }
+  await env.DB.prepare(`UPDATE nibiru_outcome_loops SET lu_session_id=?,game_attempts=game_attempts+1,updated_at=CURRENT_TIMESTAMP WHERE id=? AND game_attempts=?`).bind(started.sessionId, fresh.id, attempts).run();
+  return loopGame(env, user, fresh.id);
+}
+
+/** After a played round: on to the mini test (a passed round or the last try moves on by itself). */
+export async function finishLoopGame(env: Env, user: AuthUser, loopId: string) {
+  const loop = await ownLoop(env, user, loopId);
+  if (!loop) return { ok: false, reason: 'LOOP_NOT_FOUND' } as const;
+  if (loop.flow !== 'FEN') return { ok: false, reason: 'NOT_FEN_LOOP' } as const;
+  if (loop.status !== 'ACTIVE') return { ok: false, reason: 'LOOP_CLOSED' } as const;
+  const r = loop.lu_session_id ? await universeRound(env, loop) : null;
+  if (!r || r.status === 'READY') return { ok: false, reason: 'GAME_NOT_PLAYED' } as const;
+  await fenSettle(env, loop);
+  await env.DB.prepare(`UPDATE nibiru_outcome_loops SET game_done_at=COALESCE(game_done_at,CURRENT_TIMESTAMP),updated_at=CURRENT_TIMESTAMP WHERE id=? AND status='ACTIVE'`).bind(loop.id).run();
+  return { ok: true } as const;
+}
+
+/** The fen order before the mini test: the story (when there is one), then the game (when there is one). */
+async function fenTestGate(env: Env, user: AuthUser, loop: Loop) {
+  if (loop.mini_test_id) return null;
+  if (!loop.story_done_at && await approvedStory(env, loop.story_id)) return 'STORY_FIRST';
+  await fenSettle(env, loop);
+  const fresh = (await ownLoop(env, user, loop.id))!;
+  if (fresh.game_done_at) return null;
+  if (fresh.lu_session_id || await engineGameFor(env, user, fresh)) return 'GAME_FIRST';
+  return null;
 }

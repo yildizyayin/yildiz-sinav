@@ -13,6 +13,7 @@ const REASONS: Record<string, string> = {
   GAME_NOT_ENOUGH: 'Video, mini test ve mini oyundan sonra yeterli değil',
   NOT_ENOUGH_QUESTIONS: 'Mini test için yeterli onaylı soru yok',
   NO_GAME_QUESTIONS: 'Mini test geçilemedi; mini oyun için soru yok',
+  TEST_NOT_ENOUGH: 'Hikâye ve mini oyundan sonra mini test geçilemedi',
 };
 const title = (v: string) => String(v || '').toLocaleLowerCase('tr-TR').replace(/(^|\s)\S/g, (c) => c.toLocaleUpperCase('tr-TR'));
 const date = (v: string | null) => v ? new Date(v.replace(' ', 'T') + (v.includes('Z') ? '' : 'Z')).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' }) : '';
@@ -37,7 +38,7 @@ export function OutcomeSupportQueue() {
   return <>
     {manager && <SupportCenter />}
     <div className="page-head"><div><span className="eyebrow">Nibiru kazanım döngüsü</span><h1>Kazanım desteği bekleyen öğrenciler</h1>
-      <p>Video, mini test ve mini oyundan sonra hâlâ zorlanan ya da ölçülecek sorusu olmayan öğrenciler. Yalnız size atanmış sınıf ve dersler.</p></div></div>
+      <p>Nibiru’nun çalışmasından (fen: hikâye → mini oyun → mini test; diğer dersler: video → mini test → mini oyun) sonra hâlâ zorlanan ya da ölçülecek sorusu olmayan öğrenciler. Yalnız size atanmış sınıf ve dersler.</p></div></div>
     <div className="segmented" role="tablist" aria-label="Liste" style={{ display: 'flex', gap: 8, marginBottom: 12 }}>
       <button type="button" role="tab" aria-selected={status === 'TEACHER_REVIEW'} className={status === 'TEACHER_REVIEW' ? 'primary' : 'ghost'} onClick={() => setStatus('TEACHER_REVIEW')}>Bekleyenler</button>
       <button type="button" role="tab" aria-selected={status === 'CLOSED'} className={status === 'CLOSED' ? 'primary' : 'ghost'} onClick={() => setStatus('CLOSED')}>Kapatılanlar</button>
@@ -52,7 +53,9 @@ export function OutcomeSupportQueue() {
         <span>{r.subject_name} · {r.outcome_code ? `${r.outcome_code} ` : ''}{r.outcome_title}</span>
         {r.lesson && <span><span className={`badge ${r.lesson === 'MISSED' ? 'warn' : ''}`} style={{ display: 'inline-block', padding: '2px 10px', borderRadius: 999, fontSize: 12, fontWeight: 700, background: r.lesson === 'MISSED' ? '#fdf1d8' : '#e7eef9', color: r.lesson === 'MISSED' ? '#8a5a00' : '#1f4e99' }}>{r.lesson === 'MISSED' ? `Dersi kaçırdı${r.lesson_date ? ` (${new Date(`${r.lesson_date}T12:00:00`).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long' })})` : ''}` : 'Derste vardı, zorlandı'}</span></span>}
         <small className="muted">{REASONS[r.teacher_reason] || 'Öğretmen desteği gerekiyor'}
-          {r.mini_total ? ` · Mini test ${r.mini_correct}/${r.mini_total}` : ''}{r.game_total ? ` · Mini oyun ${r.game_correct}/${r.game_total}` : ''}</small>
+          {r.mini_total ? ` · Mini test ${r.mini_correct}/${r.mini_total}` : ''}{r.game_total ? ` · Mini oyun ${r.game_correct}/${r.game_total}` : r.game_best_percent != null ? ` · Mini oyun %${Math.round(Number(r.game_best_percent))}` : ''}</small>
+        {r.flow === 'FEN' && (r.misconceptions?.length ? <span className="oq-mis" style={{ display: 'flex', gap: 6, flexWrap: 'wrap', alignItems: 'center', fontSize: 13 }}>Hikâyede seçtiği yanılgı: {r.misconceptions.map((m: any, k: number) => <span key={k} className="oq-mis-tag" title={m.prompt} style={{ padding: '2px 10px', borderRadius: 999, fontWeight: 700, background: '#fde8e8', color: '#9b1c1c' }}>“{m.text}”</span>)}</span>
+          : r.story_done_at ? <small className="muted">Hikâyede yanılgı seçmedi.</small> : null)}
         {status === 'TEACHER_REVIEW' && (open === r.id ? <div style={{ display: 'grid', gap: 8, maxWidth: 520 }}>
           <label>Ne yaptınız?<select value={kind} onChange={(e) => setKind(e.target.value)}>{Object.entries(KINDS).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></label>
           <label>Not (isteğe bağlı, yalnız personel görür)<textarea maxLength={500} rows={2} value={note} onChange={(e) => setNote(e.target.value)} /></label>

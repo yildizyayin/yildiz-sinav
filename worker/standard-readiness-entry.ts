@@ -11,7 +11,7 @@ import { nibiruRoutingMatrix } from './lib/nibiru-model-router';
 import { evaluateProviderActivation,evaluateStandardReadiness } from './lib/standard-readiness';
 import { guidanceAssessmentChatExtension,handleGuidanceAssessmentApi } from './lib/guidance-assessment-controller';
 import { completeCoachFollowup,getCoachMiniTest,startCoachMiniTest,submitCoachMiniTest } from './lib/coach-mastery-cycle';
-import { listOutcomeLoops,loopGame,markLoopVideoWatched,outcomeLoopState,startLoopGame,startLoopMiniTest,startOutcomeLoop,submitLoopGame } from './lib/nibiru-outcome-loop';
+import { finishLoopGame,listOutcomeLoops,loopGame,markLoopStory,markLoopVideoWatched,outcomeLoopState,startLoopGame,startLoopMiniTest,startOutcomeLoop,submitLoopGame } from './lib/nibiru-outcome-loop';
 
 function fail(status:number,code:string,message:string){return json({ok:false,error:{code,message}},status)}
 type OperationalCheck={key:string;label:string;state:'READY'|'SETUP_REQUIRED';value:number;detail:string;blocking:boolean};
@@ -86,16 +86,28 @@ const LOOP_MESSAGES:Record<string,[number,string]>={
  ALL_QUESTIONS_REQUIRED:[400,'Bütün soruların cevabı gönderilmelidir.'],
  NOT_ENOUGH_QUESTIONS:[409,'Bu kazanım için yeterli onaylı soru yok; mini test açılamadı. Öğretmenine bildirildi.'],
  NO_GAME_QUESTIONS:[409,'Mini oyun için yeterli onaylı soru yok. Öğretmenine bildirildi.'],
+ FEN_LOOP_BUSY:[409,'Önce başladığın fen çalışmasını bitir; sonra sıradaki kazanıma geçeriz.'],
+ STORY_FIRST:[409,'Önce kazanımın hikâyesini izle.'],
+ GAME_FIRST:[409,'Önce mini oyunu oyna.'],
+ GAME_DONE:[409,'Mini oyun adımı tamamlandı; sıradaki adım mini test.'],
+ GAME_NOT_PLAYED:[409,'Önce mini oyunu oyna.'],
+ NO_GAME:[409,'Bu kazanım için henüz mini oyun yok; mini teste geçebilirsin.'],
+ STORY_NOT_FOUND:[404,'Bu kazanımın onaylı hikâyesi bulunamadı.'],
+ STORY_NOT_FINISHED:[409,'Hikâye henüz bitmedi.'],
+ STORY_SKIP_NOT_ALLOWED:[409,'Hikâyeyi atlamak için son 30 günde onu iyi bir sonuçla bitirmiş olman gerekir.'],
+ NOT_FEN_LOOP:[400,'Bu adım yalnız fen çalışmalarında var.'],
 };
 async function outcomeLoopApi(request:Request,env:Env,user:any,url:URL){
- const done=(result:any,status=200)=>{if(result.ok)return json(result,status);const [code,message]=LOOP_MESSAGES[result.reason]||[400,'Kazanım çalışması güncellenemedi.'];return json({...result,error:{code:result.reason,message}},code);};
+ const done=(result:any,status=200)=>{if(result.ok)return json(result,status);const [code,message]=LOOP_MESSAGES[result.reason]||[400,'Kazanım çalışması güncellenemedi.'];return json({...result,error:{code:result.reason,message,...(result.details?{details:result.details}:{})}},code);};
  if(url.pathname==='/api/nibiru/coach/loops'&&request.method==='GET')return json({ok:true,loops:await listOutcomeLoops(env,user)});
  if(url.pathname==='/api/nibiru/coach/loops'&&request.method==='POST'){const body:any=await request.json().catch(()=>({}));const started=await startOutcomeLoop(env,user,body);if(!started.ok)return done(started);return done(await outcomeLoopState(env,user,started.loopId),started.reused?200:201);}
- const m=url.pathname.match(/^\/api\/nibiru\/coach\/loops\/([^/]+)(\/video-done|\/mini-test|\/game|\/game\/submit)?$/);
+ const m=url.pathname.match(/^\/api\/nibiru\/coach\/loops\/([^/]+)(\/video-done|\/story-done|\/story-skip|\/mini-test|\/game|\/game\/submit|\/game\/done)?$/);
  if(!m)return fail(404,'NOT_FOUND','Bulunamadı.');
  const [,id,action]=m;
  if(!action&&request.method==='GET')return done(await outcomeLoopState(env,user,id));
  if(action==='/video-done'&&request.method==='POST'){const r=await markLoopVideoWatched(env,user,id);return r.ok?done(await outcomeLoopState(env,user,id)):done(r);}
+ if((action==='/story-done'||action==='/story-skip')&&request.method==='POST'){const body:any=await request.json().catch(()=>({}));const r=await markLoopStory(env,user,id,action==='/story-skip'?'SKIP':'VIEWED',body);return r.ok?done(await outcomeLoopState(env,user,id)):done(r);}
+ if(action==='/game/done'&&request.method==='POST'){const r=await finishLoopGame(env,user,id);return r.ok?done(await outcomeLoopState(env,user,id)):done(r);}
  if(action==='/mini-test'&&request.method==='POST')return done(await startLoopMiniTest(env,user,id));
  if(action==='/game'&&request.method==='GET')return done(await loopGame(env,user,id));
  if(action==='/game'&&request.method==='POST')return done(await startLoopGame(env,user,id));

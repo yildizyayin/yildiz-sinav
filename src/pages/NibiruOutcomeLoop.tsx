@@ -1,11 +1,12 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { Award, BellRing, CheckCircle2, ClipboardCheck, ExternalLink, Gamepad2, PlayCircle, Timer, Zap } from 'lucide-react';
+import { Award, BellRing, BookOpen, CheckCircle2, ClipboardCheck, ExternalLink, Gamepad2, PlayCircle, Timer, Zap } from 'lucide-react';
 import { api } from '../api';
 import { clipEmbed } from '../lib/physicalLink';
 import { soundCue } from '../lib/glassSounds';
 import { QuestionDataVisual } from '../components/QuestionDataVisual';
 import { UniversePlayer } from '../components/universe/UniversePlayer';
+import { LoopStory } from '../components/nibiru/LoopStory';
 import '../components/universe/universe.css';
 import './nibiru-loop.css';
 
@@ -37,7 +38,26 @@ const STEPS: Array<{ key: string; label: string; icon: any }> = [
   { key: 'END', label: 'Sonuç', icon: Award },
 ];
 
+// fen (owner, 2 Dec 2026): Videolu Hikâye → mini oyun → 5 soruluk mini test; no YouTube
+const FEN_STEPS: Array<{ key: string; label: string; icon: any }> = [
+  { key: 'STORY', label: 'Hikâye', icon: BookOpen },
+  { key: 'GAME', label: 'Mini oyun', icon: Gamepad2 },
+  { key: 'MINI_TEST', label: 'Mini test', icon: ClipboardCheck },
+  { key: 'END', label: 'Sonuç', icon: Award },
+];
+
+function FenStepper({ s }: { s: State }) {
+  const order = ['STORY', 'GAME', 'MINI_TEST', 'END'];
+  const at = ['PASSED', 'TEACHER_REVIEW', 'CLOSED'].includes(s.step) ? 3 : Math.max(0, order.indexOf(s.step));
+  const skipped = (k: string) => (k === 'STORY' && s.storyMissing) || (k === 'GAME' && s.gameMissing) || (k === 'MINI_TEST' && !s.miniTest);
+  return <ol className="nl-steps" aria-label="Çalışma adımları">{FEN_STEPS.map((st, i) => {
+    const Icon = st.icon, state = i < at ? (skipped(st.key) ? 'skip' : 'done') : i === at ? 'now' : 'next';
+    return <li key={st.key} className={`nl-step ${state}`} aria-current={state === 'now' ? 'step' : undefined}><span className="nl-dot"><Icon size={18} aria-hidden="true" /></span><span>{st.label}</span>{state === 'skip' && <small>atlandı</small>}</li>;
+  })}</ol>;
+}
+
 function Stepper({ s }: { s: State }) {
+  if (s.flow === 'FEN') return <FenStepper s={s} />;
   const order = ['VIDEO', 'MINI_TEST', 'GAME', 'END'];
   const at = ['PASSED', 'TEACHER_REVIEW', 'CLOSED'].includes(s.step) ? 3 : order.indexOf(s.step);
   const skipped = (k: string) => (k === 'VIDEO' && s.videoMissing) || (k === 'MINI_TEST' && !s.miniTest && at === 3) || (k === 'GAME' && !s.game && at === 3);
@@ -75,8 +95,11 @@ export function NibiruOutcomeLoop() {
     await api(`/api/nibiru/coach/mini-tests/${encodeURIComponent(test.test.id)}/submit`, { method: 'POST', body: JSON.stringify({ answers: Object.entries(answers).map(([questionId, answer]) => ({ questionId, answer })) }) });
     setTest(null); await load();
   });
+  const gameDone = () => run(async () => { setS(await api(`/api/nibiru/coach/loops/${id}/game/done`, { method: 'POST', body: '{}' })); });
   const openGame = () => run(async () => {
-    const r = await api<any>(`/api/nibiru/coach/loops/${id}/game`, { method: 'POST', body: '{}' });
+    let r: any;
+    try { r = await api<any>(`/api/nibiru/coach/loops/${id}/game`, { method: 'POST', body: '{}' }); }
+    catch (e: any) { if (s?.flow === 'FEN' && e?.code === 'NO_GAME') { await load(); return; } throw e; }
     // with approved activity content the step is an Öğrenme Evreni game, played and graded by the engine
     setGame(r.universe ? { universe: await api<any>(`/api/student-standard/universe/sessions/${encodeURIComponent(r.universe.sessionId)}`) } : r);
   });
@@ -105,9 +128,30 @@ export function NibiruOutcomeLoop() {
       {s.video.source === 'AUTO' && s.video.autoId && <p className="nl-muted">{reported ? 'Teşekkürler, bildirimin alındı.' : <button type="button" className="link" disabled={busy} onClick={() => void report(s.video.autoId)}>Bu video konuyla ilgili değil</button>}</p>}
     </section>}
 
+    {s.flow === 'FEN' && s.step === 'STORY' && s.story && <LoopStory loopId={id} story={s.story} onState={setS} onError={setError} />}
+
+    {s.flow === 'FEN' && s.step === 'GAME' && !game && <section className="nl-card nl-game-intro">
+      {s.game && s.game.status !== 'READY' ? <>
+        <h2><Gamepad2 size={20} aria-hidden="true" /> Mini oyunda %{Math.round(Number(s.game.scorePercent || 0))} yaptın</h2>
+        <p>Oyun pekiştirme içindir. İstersen bir tur daha oyna ({s.loop.gameTriesLeft} hakkın kaldı), istersen doğrudan mini teste geç.</p>
+        <div className="nl-actions">
+          <button className="primary" disabled={busy} onClick={() => void openGame()}><Zap size={16} aria-hidden="true" /> Bir tur daha</button>
+          <button className="secondary" disabled={busy} onClick={() => void gameDone()}><ClipboardCheck size={16} aria-hidden="true" /> Mini teste geç</button>
+        </div>
+      </> : <>
+        <h2><Gamepad2 size={20} aria-hidden="true" /> {s.storyMissing ? 'Şimdi Öğrenme Evreni oyunu!' : 'Hikâyeyi bitirdin, şimdi Öğrenme Evreni oyunu!'}</h2>
+        {s.storyMissing && <p className="nl-note">Bu kazanımın hikâyesi hazırlanıyor; çalışmaya oyunla başlıyoruz.</p>}
+        <p>{s.game?.universe?.title ? `${s.game.universe.title}: ` : ''}aynı kazanımdan onaylı etkinliklerle kısa bir oyun. Sonuç ne olursa olsun ardından 5 soruluk mini test gelir; XP ödülü notuna karışmaz.</p>
+        <div className="nl-actions"><button className="primary" disabled={busy} onClick={() => void openGame()}><Zap size={16} aria-hidden="true" /> {s.game ? 'Oyuna devam et' : 'Oyunu başlat'}</button></div>
+      </>}
+    </section>}
+
     {s.step === 'MINI_TEST' && !test && <section className="nl-card">
       <h2><ClipboardCheck size={20} aria-hidden="true" /> Mini test</h2>
-      {s.videoMissing && <p className="nl-note">Bu kazanım için henüz öğretmen onaylı bir video yok; uygun bir YouTube bölümü de henüz bulunamadı, aramaya devam ediliyor.</p>}
+      {s.flow === 'FEN' && s.storyMissing && <p className="nl-note">Bu kazanımın hikâyesi hazırlanıyor.</p>}
+      {s.flow === 'FEN' && s.gameMissing && <p className="nl-note">Bu kazanım için henüz mini oyun yok.</p>}
+      {s.flow === 'FEN' && s.loop?.gameBestPercent != null && <p className="nl-muted">Mini oyunda en iyi sonucun %{Math.round(Number(s.loop.gameBestPercent))}. Şimdi ölçme zamanı.</p>}
+      {s.flow !== 'FEN' && s.videoMissing && <p className="nl-note">Bu kazanım için henüz öğretmen onaylı bir video yok; uygun bir YouTube bölümü de henüz bulunamadı, aramaya devam ediliyor.</p>}
       <p>Aynı kazanımdan 5 farklı soru. 5 sorudan en az 4'ünü doğru yaparsan bu adım tamam.</p>
       <div className="nl-actions"><button className="primary" disabled={busy} onClick={() => void openTest()}>{s.miniTest?.status === 'READY' ? 'Mini teste devam et' : 'Mini teste başla'}</button></div>
     </section>}
@@ -123,7 +167,7 @@ export function NibiruOutcomeLoop() {
       <div className="nl-actions"><button className="primary" disabled={busy || Object.keys(answers).length < (test.questions || []).length} onClick={() => void sendTest()}>Mini testi gönder</button></div>
     </section>}
 
-    {s.step === 'GAME' && !game && <section className="nl-card nl-game-intro">
+    {s.flow !== 'FEN' && s.step === 'GAME' && !game && <section className="nl-card nl-game-intro">
       {s.gameKind === 'UNIVERSE' ? <>
         <h2><Gamepad2 size={20} aria-hidden="true" /> Mini test %{Math.round(Number(s.miniTest?.scorePercent || 0))} oldu, şimdi Öğrenme Evreni oyunu!</h2>
         <p>{s.game?.universe?.title ? `${s.game.universe.title}: ` : ''}aynı kazanımdan onaylı etkinliklerle kısa bir oyun. %80 ve üstü bu adımı geçirir; XP ödülü notuna karışmaz.</p>
@@ -139,7 +183,7 @@ export function NibiruOutcomeLoop() {
 
     {s.step === 'PASSED' && <section className="nl-card nl-end ok">
       <h2><Award size={22} aria-hidden="true" /> {s.loop.badgeAt ? 'Kazanım rozeti senin!' : 'Bu adımı başardın'}</h2>
-      <p>{s.game?.status === 'PASSED' ? `Mini oyunda ${s.game.correct}/${s.game.questionCount} doğru.` : `Mini testte ${s.miniTest?.correct}/${s.miniTest?.questionCount} doğru.`}
+      <p>{s.flow !== 'FEN' && s.game?.status === 'PASSED' ? `Mini oyunda ${s.game.correct}/${s.game.questionCount} doğru.` : `Mini testte ${s.miniTest?.correct}/${s.miniTest?.questionCount} doğru.`}
         {s.loop.badgeAt ? ' Karnende bu kazanım "öğrenildi" olarak görünüyor.' : ` Rozet için son 30 günde ${s.loop.badgeNeed} farklı soruyu daha doğru çözmen yeterli.`}</p>
       {s.game?.xp ? <p className="nl-muted">+{s.game.xp} XP kazandın.</p> : null}
       <div className="nl-actions"><Link className="secondary" to="/question-practice">Soru çözmeye devam et</Link><Link className="ghost" to="/wrong-answers">Diğer yanlışlarım</Link></div>
@@ -147,7 +191,8 @@ export function NibiruOutcomeLoop() {
 
     {s.step === 'TEACHER_REVIEW' && <section className="nl-card nl-end">
       <h2><BellRing size={22} aria-hidden="true" /> Öğretmenin seninle bu kazanımı çalışacak</h2>
-      <p>{s.loop.teacherReason === 'GAME_NOT_ENOUGH' ? `Mini oyunda ${s.game?.correct ?? 0}/${s.game?.questionCount ?? 5} doğru yaptın; bu kazanım için biraz daha destek iyi olur.`
+      <p>{s.loop.teacherReason === 'TEST_NOT_ENOUGH' ? `Mini testte ${s.miniTest?.correct ?? 0}/${s.miniTest?.questionCount ?? 5} doğru yaptın; bu kazanımı öğretmeninle birlikte pekiştireceksin.`
+        : s.loop.teacherReason === 'GAME_NOT_ENOUGH' ? `Mini oyunda ${s.game?.correct ?? 0}/${s.game?.questionCount ?? 5} doğru yaptın; bu kazanım için biraz daha destek iyi olur.`
         : s.loop.teacherReason === 'NO_GAME_QUESTIONS' ? 'Mini oyun için bu kazanımda yeterli onaylı soru yok.'
           : 'Bu kazanım için yeterli onaylı soru olmadığından ölçme yapılamadı.'}
         {' '}{s.loop.teacherNotified ? 'Ders ve rehber öğretmenine haber verildi.' : 'Öğretmenin bu kazanımdan zaten haberdar.'}</p>
