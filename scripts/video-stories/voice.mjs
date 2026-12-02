@@ -55,7 +55,12 @@ async function speak(text, voiceName) {
     const res = await fetch(`${API}/models/${model}:generateContent`, { method: 'POST', headers: { 'Content-Type': 'application/json', 'x-goog-api-key': key }, body: JSON.stringify(body) });
     const data = await res.json().catch(() => ({}));
     const audio = data?.candidates?.[0]?.content?.parts?.find((p) => p.inlineData)?.inlineData;
-    if (res.ok && audio?.data) return { pcm: Buffer.from(audio.data, 'base64'), rate: Number((audio.mimeType || '').match(/rate=(\d+)/)?.[1] || 24000) };
+    if (res.ok && audio?.data) {
+      // some models send a whole WAV: keep only its samples (its header would be a click)
+      let pcm = Buffer.from(audio.data, 'base64'), rate = Number((audio.mimeType || '').match(/rate=(\d+)/)?.[1] || 24000);
+      if (pcm.toString('ascii', 0, 4) === 'RIFF') { rate = pcm.readUInt32LE(24) || rate; pcm = pcm.subarray(pcm.indexOf('data', 12) + 8); }
+      return { pcm, rate };
+    }
     const msg = data?.error?.message || data?.candidates?.[0]?.finishReason || res.statusText;
     if (res.status === 429) {
       const retry = (data?.error?.details || []).find((d) => d.retryDelay)?.retryDelay;
