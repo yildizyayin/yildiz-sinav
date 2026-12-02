@@ -19,7 +19,7 @@ export const OUTCOME_QUESTION_TARGET = 30;
 export const LEARNED_RULE = { days: 30, minQuestions: 8, minRate: 0.8 } as const;
 
 export type EvidenceSource = 'EXAM' | 'QUESTION_BANK' | 'MINI_TEST' | 'FOY' | 'WRITTEN' | 'GAME' | 'DEJAVU';
-type Row = { outcome_id: string; question_key: string; source: EvidenceSource; result: number | null; at: string | null };
+export type Row = { outcome_id: string; question_key: string; source: EvidenceSource; result: number | null; at: string | null };
 
 export type OutcomeEvidence = {
   outcomeId: string; code: string | null; title: string; subjectId: string | null; subjectName: string | null;
@@ -94,7 +94,7 @@ export async function evidenceRows(env: Env, studentId: string, learnerView: boo
  * Written grades are not shown to students and parents anywhere yet, so this source is for staff only.
  */
 export const WRITTEN_RIGHT_AT = 0.7;
-async function writtenRows(env: Env, studentId: string): Promise<Row[]> {
+export async function writtenRows(env: Env, studentId: string): Promise<Row[]> {
   const items = await all<any>(env.DB.prepare(`SELECT f.paper_id, i.id item_id, i.points possible, i.question_id, r.outcome_id row_outcome_id, r.outcome_code,
       t.academic_year, t.grade_level, t.subject_id, coalesce(p.exam_date, f.finalized_at) at,
       (SELECT json_extract(j.value,'$.points') FROM json_each(f.scores_json) j WHERE json_extract(j.value,'$.itemId')=i.id) earned

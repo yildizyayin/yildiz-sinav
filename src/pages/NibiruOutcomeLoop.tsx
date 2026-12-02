@@ -128,6 +128,12 @@ export function NibiruOutcomeLoop() {
       {s.video.source === 'AUTO' && s.video.autoId && <p className="nl-muted">{reported ? 'Teşekkürler, bildirimin alındı.' : <button type="button" className="link" disabled={busy} onClick={() => void report(s.video.autoId)}>Bu video konuyla ilgili değil</button>}</p>}
     </section>}
 
+    {s.flow === 'FEN' && s.step === 'WAITING' && <section className="nl-card">
+      <h2><Timer size={20} aria-hidden="true" /> Bu çalışma sırada</h2>
+      <p>Nibiru çalışmaları teker teker açar. {s.running ? <>Önce devam eden <b>{s.running.code}</b> çalışmanı bitir; sonra bu çalışma kendiliğinden açılır.</> : 'Birazdan açılacak.'}</p>
+      {s.running && <div className="nl-actions"><Link className="primary" to={`/kazanim-calismasi/${encodeURIComponent(s.running.id)}`}>Devam eden çalışmaya git</Link></div>}
+    </section>}
+
     {s.flow === 'FEN' && s.step === 'STORY' && s.story && <LoopStory loopId={id} story={s.story} onState={setS} onError={setError} />}
 
     {s.flow === 'FEN' && s.step === 'GAME' && !game && <section className="nl-card nl-game-intro">

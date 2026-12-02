@@ -17,13 +17,13 @@ const NEXT: Record<string, { label: string; icon: any }> = {
 const DONE: Record<string, string> = { PASSED: 'Tamamlandı', TEACHER_REVIEW: 'Öğretmeninle çalışacaksın', CLOSED: 'Kapandı' };
 
 export function NibiruPlanCard() {
-  const [plan, setPlan] = useState<{ active: any[]; done: any[] } | null>(null);
+  const [plan, setPlan] = useState<{ active: any[]; waiting: any[]; waitingMore: number; done: any[] } | null>(null);
   useEffect(() => {
     let live = true;
-    api<any>('/api/nibiru/coach/plan').then((r) => { if (live && r && Array.isArray(r.active)) setPlan({ active: r.active, done: Array.isArray(r.done) ? r.done : [] }); }).catch(() => undefined);
+    api<any>('/api/nibiru/coach/plan').then((r) => { if (live && r && Array.isArray(r.active)) setPlan({ active: r.active, waiting: Array.isArray(r.waiting) ? r.waiting : [], waitingMore: Number(r.waitingMore || 0), done: Array.isArray(r.done) ? r.done : [] }); }).catch(() => undefined);
     return () => { live = false; };
   }, []);
-  if (!plan || (!plan.active.length && !plan.done.length)) return null;
+  if (!plan || (!plan.active.length && !plan.waiting.length && !plan.done.length)) return null;
   return <section className="panel nibiru-plan" aria-labelledby="np-h" style={{ display: 'grid', gap: 12 }}>
     <div><h2 id="np-h" className="um-h2" style={{ margin: 0 }}>Nibiru planım</h2>
       <p className="muted" style={{ margin: '4px 0 0' }}>Zorlandığın konular için Nibiru’nun hazırladığı çalışmalar: hikâye, mini oyun ve 5 soruluk mini test.</p></div>
@@ -38,6 +38,11 @@ export function NibiruPlanCard() {
         <Link className="primary" to={`/kazanim-calismasi/${encodeURIComponent(l.id)}`}><Icon size={16} aria-hidden="true" /> {n.label}</Link>
       </div>;
     })}
+    {plan.waiting.length > 0 && <div style={{ display: 'grid', gap: 6 }}>
+      <strong style={{ fontSize: 14 }}>Sırada</strong>
+      <ol style={{ margin: 0, paddingLeft: 20, display: 'grid', gap: 4 }}>{plan.waiting.map((l) => <li key={l.id}>{l.outcome.code} · {l.outcome.title}</li>)}</ol>
+      {plan.waitingMore > 0 && <small className="muted">ve {plan.waitingMore} çalışma daha. Nibiru bunları teker teker açar.</small>}
+    </div>}
     {plan.done.length > 0 && <details>
       <summary style={{ cursor: 'pointer' }}>Biten çalışmalar ({plan.done.length})</summary>
       <ul style={{ listStyle: 'none', padding: 0, margin: '8px 0 0', display: 'grid', gap: 6 }}>{plan.done.map((l) => <li key={l.id} style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
