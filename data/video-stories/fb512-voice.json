@@ -1,0 +1,74 @@
+{
+  "story": "fb512",
+  "voices": {
+    "N": { "name": "Nibiru", "voice": "Charon", "style": "" },
+    "E": { "name": "Ela", "voice": "Leda", "style": "" },
+    "K": { "name": "Kaan", "voice": "Puck", "style": "" }
+  },
+  "scenes": {
+    "s1": [
+      { "at": [0, 5], "lines": [["N", "Merhaba çocuklar! Bu gece gözlem kulübünde Ay’ı inceleyeceğiz. Teleskoplar hazır mı?"]] },
+      { "at": [5, 9], "lines": [["E", "Ay bu gece çok parlak! Sanki gökyüzünde bir lamba yanıyor."]] },
+      { "at": [9, 14], "lines": [["K", "Belki de Ay’ın kendi ışığı vardır, tıpkı Güneş gibi!"]] },
+      { "at": [14.3, 20], "lines": [["N", "Güzel bir tahmin. Hadi bilim insanları gibi düşünelim: Ay’ın ışığı aslında nereden geliyor olabilir?"]] }
+    ],
+    "s2a": [
+      { "at": [0, 5], "lines": [["N", "Doğru çıkarım! Ay’ın kendi ışığı yoktur."]] },
+      { "at": [5, 10], "lines": [["N", "Güneş’ten gelen ışık Ay’ın yüzeyine çarpar ve yansıyarak bize ulaşır."]] },
+      { "at": [10, 14], "lines": [["E", "Tıpkı el fenerinin ışığının bir aynadan yansıması gibi!"]] }
+    ],
+    "s2b": [
+      { "at": [0, 4], "lines": [["K", "Bence Ay, ışığını kendisi üretiyor!"], ["N", "Bakalım öyle mi?"]] },
+      { "at": [4, 10], "lines": [["N", "Ay, kaya ve tozdan oluşur. Güneş gibi ışık ve ısı üretmez."]] },
+      { "at": [10, 16], "lines": [["N", "Ay’ı parlak gösteren, Güneş’ten aldığı ve yansıttığı ışıktır."]] }
+    ],
+    "s2c": [
+      { "at": [0, 4], "lines": [["E", "Belki de Ay, Dünya’nın ışığını yansıtıyordur!"], ["N", "İlginç bir fikir, bakalım."]] },
+      { "at": [4, 10], "lines": [["N", "Dünya da kendi ışığını üretmez. Ay’ı aydınlatan asıl kaynak Güneş’tir."]] },
+      { "at": [10, 16], "lines": [["N", "Yani Ay, Güneş’ten gelen ışığı yansıttığı için parlak görünür."]] }
+    ],
+    "s3": [
+      { "at": [0, 5], "lines": [["K", "Ay’a gidebilseydik, orada nefes alabilir miydik?"]] },
+      { "at": [5, 11], "lines": [["N", "Hayır! Ay’ın atmosferi, yani havası yoktur. Bu yüzden Ay’da gökyüzü gündüz bile kapkara görünür."]] },
+      { "at": [11.4, 17], "lines": [["N", "Ay’ın yüzeyinde, gök taşlarının çarpmasıyla oluşan kraterler vardır. Ay’da sıvı su ve canlı yoktur."]] },
+      { "at": [17, 23], "lines": [["N", "Ay’da sıcaklık farkı çok büyüktür: gündüz 100 °C’nin üzerine çıkar, gece −150 °C’nin altına iner.", "Ay’da sıcaklık farkı çok büyüktür: gündüz yüz derecenin üzerine çıkar, gece eksi yüz elli derecenin altına iner."]] },
+      { "at": [23, 28], "lines": [["N", "Ay’ın çekimi, Dünya’nınkinin yaklaşık altıda biridir. Astronotlar Ay’da hafifçe zıplayarak yürür."]] },
+      { "at": [28.4, 34], "lines": [["E", "Peki Ay’daki ayak izlerine ne olur?"], ["N", "Bunu birlikte çıkaralım!"]] }
+    ],
+    "s4b": [
+      { "at": [0, 5], "lines": [["K", "Bence Ay hiç dönmüyor!"], ["N", "Bunu bir deneyle görelim."]] },
+      { "at": [5, 12], "lines": [["N", "Ela, Kaan’ın etrafında yüzünü hiç çevirmeden yürüsün."], ["E", "Bak Kaan, şimdi sırtımı görüyorsun!"]] },
+      { "at": [12, 18], "lines": [["N", "Ay hiç dönmeseydi, onun her yanını görürdük. Demek ki Ay dönüyor!"]] }
+    ],
+    "s4a": [
+      { "at": [0, 6], "lines": [["N", "Şimdi Ela, Kaan’ın etrafında yürürken yüzünü hep Kaan’a çevirsin."]] },
+      { "at": [6, 12], "lines": [["K", "Vay! Ela bir tur atınca kendi etrafında da bir kez dönmüş oldu. Ben hep yüzünü gördüm!"]] },
+      { "at": [12, 18], "lines": [["N", "Ay da böyledir: Dünya’nın etrafında bir kez dolanırken, kendi ekseni etrafında da bir kez döner."]] },
+      { "at": [18.4, 25], "lines": [["N", "Bu iki hareket yaklaşık 27 gün 8 saat sürer. Süreler eşit olduğu için Ay’ın hep aynı yüzünü görürüz.", "Bu iki hareket yaklaşık yirmi yedi gün sekiz saat sürer. Süreler eşit olduğu için Ay’ın hep aynı yüzünü görürüz."]] },
+      { "at": [25.4, 32], "lines": [["E", "Ay da Dünya ile birlikte Güneş’in etrafında dolanıyor, değil mi?"], ["N", "Aynen öyle, Ela!"]] }
+    ],
+    "s5": [
+      { "at": [1, 4.5], "caption": false, "lines": [["N", "Neler öğrendik? Ay, Dünya’nın tek doğal uydusudur ve kendi ışığı yoktur; Güneş’in ışığını yansıtır."]] },
+      { "at": [4.5, 8], "caption": false, "lines": [["N", "Ay’da atmosfer, sıvı su ve canlı yoktur; yüzeyi kraterlerle kaplıdır."]] },
+      { "at": [8, 11], "caption": false, "lines": [["N", "Ay’ın çekimi, Dünya’nınkinin yaklaşık altıda biridir."]] },
+      { "at": [11, 15.5], "caption": false, "lines": [["N", "Ay, Dünya’nın etrafında dolanırken kendi ekseni etrafında da döner; bu iki hareket eşit sürer."]] },
+      { "at": [15.5, 22], "lines": [["N", "Bu yüzden Ay’ın hep aynı yüzünü görürüz. Bir sonraki hikâyede görüşmek üzere!"]] }
+    ]
+  },
+  "clips": {
+    "c1": ["N", "Harfleri sırala! Ay, Dünya’nın tek doğal neyidir?"],
+    "c2": ["N", "Boşluğu doldur: Ay’da hangi şey olmadığı için gökyüzü gündüz bile siyah görünür?"],
+    "c3": ["N", "Hadi hesaplayalım! Dünya’da altmış newton ağırlığındaki bir çanta, Ay’da yaklaşık kaç newton gelir? Sonucu yaz."],
+    "c4": ["N", "Bilimsel çıkarım zamanı! Ay’daki ayak izleri milyonlarca yıl bozulmadan kalabilir. Sence bunun nedeni hangisi?"],
+    "c5": ["N", "Cümleyi tamamla! Parçalara doğru sırayla dokun."],
+    "c6": ["N", "İşlem zamanı! Ay, yirmi yedi günde kendi etrafında üç yüz altmış derece döner. Dokuz günde yaklaşık kaç derece döner?"],
+    "d1": ["N", "Sence Ay’ın ışığı nereden geliyor? Ay’ın kendi ışığı mı var, Güneş’in ışığını mı yansıtıyor, yoksa Dünya’nın ışığını mı? Seçimini yap!"],
+    "d2": ["N", "Kaan merak ediyor: Neden Ay’ın hep aynı yüzünü görüyoruz? Sence neden?"],
+    "x-c1": ["N", "Doğrusu uydu. Ay, Dünya’nın tek doğal uydusudur; Dünya’nın etrafında dolanır."],
+    "x-c2": ["N", "Doğrusu atmosfer. Ay’da hava yoktur; ışığı saçacak hava olmadığı için gökyüzü gündüz bile siyah görünür."],
+    "x-c3": ["N", "Doğrusu yaklaşık on. Ay’ın çekimi altıda bir olduğu için, altmışın altıda biri on eder."],
+    "x-c4": ["N", "Ay’da atmosfer olmadığı için izleri silecek rüzgâr, yağmur ya da su yoktur. Bu yüzden izler çok uzun süre kalır."],
+    "x-c5": ["N", "Doğrusu: Ay, Dünya etrafında dolanırken kendi ekseni etrafında da döner."],
+    "x-c6": ["N", "Yirmi yedi bölü dokuz, üç eder. Yani dokuz gün, turun üçte biridir. Üç yüz altmışın üçte biri de yüz yirmi derecedir."]
+  }
+}
