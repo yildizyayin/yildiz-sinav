@@ -49,3 +49,7 @@
 @media (max-width:560px){.nl-options.big{grid-template-columns:1fr}.nl-card{padding:16px}.nl-dot{width:34px;height:34px}}
 @media (prefers-reduced-motion:reduce){.nl-bar span{transition:none}}
 .nl-card button.link{background:none;border:0;padding:0;color:inherit;opacity:.75;text-decoration:underline;cursor:pointer;font:inherit}
+
+/* fen döngüsü: the outcome's Videolu Hikâye inside the study (owner, 2 Dec 2026) */
+.nl-story-poster { display: block; width: 100%; max-width: 560px; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 14px; }
+.nl-story .vs { margin-top: 4px; }
