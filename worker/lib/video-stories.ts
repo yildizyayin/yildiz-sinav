@@ -3,6 +3,7 @@ import { all, json, one } from './db';
 import { acceptMatches, gradeItem } from './learning-universe/grading';
 import { universeXp } from './learning-universe/sessions';
 import { featureEnabledFor } from './platform-feature-policy';
+import { forGradeSql, handleVideoStoryOutcomes, storyOutcomeFor } from './video-story-outcomes';
 
 /**
  * Videolu Hikâye (owner, 1 Dec 2026: "video izlerken sistem bir anda videonun içerisinde öğrenciye şık sunacak, boşluk
@@ -103,7 +104,7 @@ async function storyFor(env: Env, user: AuthUser, id: string) {
   if (!s) return null;
   if (user.role === 'SUPER_ADMIN') return s;                                      // the editor previews before approving
   if (s.status !== 'APPROVED') return null;
-  if (user.role === 'STUDENT') { const e = await studentGrade(env, user); if (!e || Number(e.grade_level) !== Number(s.grade_level)) return null; }
+  if (user.role === 'STUDENT') { const e = await studentGrade(env, user); if (!e || !(await storyOutcomeFor(env, s, e.academic_year, Number(e.grade_level)))) return null; }
   else if (!STAFF.includes(user.role)) return null;
   return s;
 }
@@ -115,7 +116,13 @@ const card = (s: any) => { const g = parse(s.graph_json, { scenes: {} }); return
 async function listStories(env: Env, user: AuthUser) {
   if (user.role === 'STUDENT') {
     const e = await studentGrade(env, user); if (!e) return [];
-    return (await all<any>(env.DB.prepare(`SELECT v.*,o.code outcome_code,o.title outcome_title FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id WHERE v.status='APPROVED' AND v.grade_level=? ORDER BY o.code`).bind(e.grade_level))).map(card);
+    // the outcome the story serves this year for this grade (a story keeps its own when it is not linked yet)
+    const rows = await all<any>(env.DB.prepare(`SELECT v.*,o.code outcome_code,o.title outcome_title FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id WHERE v.status='APPROVED' AND ${forGradeSql}`)
+      .bind(e.academic_year, e.grade_level, e.academic_year, e.grade_level, e.grade_level));
+    const out = [];
+    for (const r of rows) { const oid = await storyOutcomeFor(env, r, e.academic_year, Number(e.grade_level)); const o = oid && oid !== r.outcome_id ? await one<any>(env.DB.prepare(`SELECT code,title FROM outcomes WHERE id=?`).bind(oid)) : null;
+      out.push(card({ ...r, ...(o ? { outcome_code: o.code, outcome_title: o.title } : {}), grade_level: e.grade_level })); }
+    return out.sort((a, b) => String(a.outcome.code).localeCompare(String(b.outcome.code), 'tr', { numeric: true }));
   }
   const statuses = user.role === 'SUPER_ADMIN' ? `('REVIEW','APPROVED')` : `('APPROVED')`;
   return (await all<any>(env.DB.prepare(`SELECT v.*,o.code outcome_code,o.title outcome_title FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id WHERE v.status IN ${statuses} ORDER BY v.grade_level,o.code`))).map(card);
@@ -130,13 +137,15 @@ async function recordEvidence(env: Env, run: any, story: any, g: StoryGraph) {
   const e = await one<any>(env.DB.prepare(`SELECT e.institution_id,e.season_id,e.grade_level,s.academic_year FROM student_enrollments e JOIN institution_seasons s ON s.id=e.season_id
     WHERE e.student_id=? AND e.status='ACTIVE' ORDER BY s.status='ACTIVE' DESC LIMIT 1`).bind(run.student_id));
   if (!e) return null;
-  const cv = await one<any>(env.DB.prepare(`SELECT curriculum_version_id FROM outcomes WHERE id=?`).bind(story.outcome_id));
+  // evidence goes to the outcome the story serves for this student's year and grade (its own outcome when not linked)
+  const outcomeId = (await storyOutcomeFor(env, story, e.academic_year, Number(e.grade_level))) || story.outcome_id;
+  const cv = await one<any>(env.DB.prepare(`SELECT curriculum_version_id FROM outcomes WHERE id=?`).bind(outcomeId));
   const correct = asked.filter((x) => x.a.first === true).length, xp = universeXp(correct, asked.length), sid = crypto.randomUUID();
   const claim = await env.DB.prepare(`UPDATE video_story_runs SET lu_session_id=? WHERE id=? AND lu_session_id IS NULL`).bind(sid, run.id).run();
   if (!Number(claim.meta?.changes || 0)) return null;
   const st: D1PreparedStatement[] = [env.DB.prepare(`INSERT INTO lu_sessions(id,student_id,institution_id,season_id,academic_year,grade_level,template_code,outcome_id,curriculum_version_id,mode,status,timed,item_count,answered_count,correct_count,xp_awarded,client_key,started_at,submitted_at,expires_at)
     VALUES(?,?,?,?,?,?,'LU_CHOICE',?,?,'PRACTICE','SUBMITTED',0,?,?,?,?,?,?,CURRENT_TIMESTAMP,CURRENT_TIMESTAMP)`)
-    .bind(sid, run.student_id, e.institution_id, e.season_id, e.academic_year, e.grade_level, story.outcome_id, cv?.curriculum_version_id ?? null, asked.length, asked.length, correct, xp, `vstory:${run.id}`, run.started_at)];
+    .bind(sid, run.student_id, e.institution_id, e.season_id, e.academic_year, e.grade_level, outcomeId, cv?.curriculum_version_id ?? null, asked.length, asked.length, correct, xp, `vstory:${run.id}`, run.started_at)];
   asked.forEach(({ c, a }, k) => st.push(env.DB.prepare(`INSERT INTO lu_session_items(session_id,seq,kind,source,ref_id,repeat,public_json,answer_json,response_json,correct,partial,answered_at) VALUES(?,?,?,'GAME_CONTENT',?,0,?,?,?,?,?,CURRENT_TIMESTAMP)`)
     .bind(sid, k + 1, LU_KIND[c!.kind], `vstory:${story.id}:${c!.id}`, JSON.stringify({ prompt: c!.prompt, ...c!.public }), JSON.stringify(c!.answer), JSON.stringify(a.response ?? null), a.first ? 1 : 0, a.first ? 1 : 0)));
   st.push(env.DB.prepare(`INSERT OR IGNORE INTO lu_xp_ledger(student_id,source_type,source_id,xp,reason) VALUES(?,?,?,?,?)`).bind(run.student_id, 'LU_SESSION', sid, xp, 'Videolu Hikâye'));
@@ -216,12 +225,13 @@ export async function handleVideoStories(request: Request, env: Env): Promise<Re
       path: (parse(r.path_json, []) as any[]).filter((x) => !x.explore).map((x) => ({ decision: x.decision, option: x.option })) } });
   }
 
-  const x = p.match(/^\/api\/video-stories\/([a-z0-9_-]{3,80})(?:\/(runs|report|approve))?$/);
+  const x = p.match(/^\/api\/video-stories\/([a-z0-9_-]{3,80})(?:\/(runs|report|approve|outcomes))?$/);
   if (!x) return fail(404, 'NOT_FOUND', 'Yol bulunamadı.');
   const story = await storyFor(env, user, x[1]);
   if (!story) return fail(404, 'STORY_NOT_FOUND', 'Hikâye bulunamadı ya da henüz onaylanmadı.');
   const g = parse(story.graph_json) as StoryGraph;
   if (!x[2] && m === 'GET') return json({ ok: true, story: { ...card(story), note: parse(story.graph_json)?.note || null, graph: publicGraph(g), canApprove: user.role === 'SUPER_ADMIN' && story.status !== 'APPROVED' } });
+  if (x[2] === 'outcomes') return handleVideoStoryOutcomes(new Request(request.url, { method: m, headers: request.headers, body: m === 'POST' ? JSON.stringify(body) : undefined }), env, user, story);
   if (x[2] === 'runs' && m === 'POST') {
     const e = await studentGrade(env, user);
     const id = crypto.randomUUID();
