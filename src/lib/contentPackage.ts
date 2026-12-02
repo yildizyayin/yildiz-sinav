@@ -15,8 +15,9 @@ export function outcomeFromJson(text: string): PkgOutcome {
   const k = d?.kazanim, list = Array.isArray(d?.sorular) ? d.sorular : null;
   if (!k?.kod || !list) throw new Error('Sorular.json beklenen biçimde değil (kazanim + sorular).');
   const code = String(k.kod);
-  const grade = Number(code.split('.')[1]);
-  const label = String(list[0]?.kaynak_etiketi || '').replace(/\s*·\s*[A-Z]{2,4}\d{3,4}-\d{2,3}\s*$/, '').trim();
+  // "sinif" in the file decides; otherwise the first number of the code (FB.5.1.1 → 5, FİZ.10.1.2 → 10, T.D.5.1 → 5)
+  const grade = Number(k.sinif) || Number((/(?:^|\.)[A-ZÇĞİÖŞÜ]*(\d{1,2})(?=\.|$)/.exec(code) || [])[1]);
+  const label = String(list[0]?.kaynak_etiketi || '').replace(/\s*·\s*[A-ZÇĞİÖŞÜ0-9]{3,14}-\d{2,3}\s*$/, '').trim();
   const topic = med(k.konu_anlatimi);
   return {
     code, grade, sourceLabel: label || 'ANUNEX içerik paketi',

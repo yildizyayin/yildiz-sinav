@@ -1,6 +1,7 @@
 /**
  * İçerik Paketi (owner, 26 Nov 2026: "bu dosyayı en uygun hale getirerek entegrasyonu sağlayalım").
- * A ready-made package — questions with images, a solution video per question and a topic video per outcome —
+ * A ready-made package — questions with images, an optional solution video per question and a topic video per outcome —
+ * (owner, 1 Dec 2026: solution videos are cancelled; a package without them is complete — the written solution is required) —
  * enters ANUNEX through the Super Admin's browser:
  *  1. preview: per outcome, which questions are ready, already in, invalid, and which media still need uploading;
  *  2. media:   each file is sent once; the server hashes it, refuses it unless the hash matches, and stores it at the
@@ -39,7 +40,8 @@ function media(v: any, kind: string, errors: string[]): Media | null {
 export function checkQuestion(q: any, outcomeCode: string) {
   const errors: string[] = [];
   const id = str(q?.id);
-  if (!/^[A-Z]{2,4}\d{3,4}-\d{2,3}$/.test(id)) errors.push('Soru kimliği FB511-01 biçiminde olmalı.');
+  // the outcome code without its dots, a dash and a two- or three-digit number: FB511-01, MAT812-07, FİZ1012-03, TD51-12, ENG51G1-04
+  if (!/^(?=[A-ZÇĞİÖŞÜ0-9]*[A-ZÇĞİÖŞÜ])(?=[A-ZÇĞİÖŞÜ0-9]*\d)[A-ZÇĞİÖŞÜ0-9]{3,14}-\d{2,3}$/.test(id)) errors.push('Soru kimliği FB511-01 biçiminde olmalı (kazanım kodu noktasız, tire, sıra numarası).');
   if (str(q?.outcome) !== outcomeCode) errors.push(`Soru ${outcomeCode} kazanımına ait değil.`);
   const stem = str(q?.stem); if (!stem || stem.length > 3000) errors.push('Soru kökü boş ya da çok uzun.');
   const opts = q?.options && typeof q.options === 'object' ? q.options : {};
@@ -52,7 +54,6 @@ export function checkQuestion(q: any, outcomeCode: string) {
   const image = media(q?.image, 'Görsel', errors), video = media(q?.video, 'Çözüm videosu', errors);
   const printImage = media(q?.printImage, 'Baskı görseli', errors);
   if (printImage && !image) errors.push('Baskı görseli yalnız görselli soruda olur.');
-  if (!video) errors.push('Çözüm videosu gerekli.');
   return { errors, row: { id, stem, options, answer, solution, hint: str(q?.hint) || null, difficulty, image: image ? { ...image, alt: str(q?.image?.alt) || 'Soru görseli' } : null, printImage, video } };
 }
 
@@ -154,7 +155,7 @@ async function commit(env: Env, user: AuthUser, p: Awaited<ReturnType<typeof pla
       SELECT ?,?,?,?,NULL,NULL,1,?,NULL,0,?,?,'VERIFIED',?,?,CURRENT_TIMESTAMP WHERE EXISTS(SELECT 1 FROM question_bank WHERE id=?)`).bind(uuid('qa'), qid, type, mediaKey(m.sha256), placement, alt, mime, m.sha256, m.bytes, qid);
     if (r.image) stmts.push(asset('IMAGE', 'STEM', r.image, 'image/jpeg', r.image.alt));
     if (r.printImage) stmts.push(printStmt(env, user, qid, r.printImage));
-    stmts.push(asset('SOLUTION_VIDEO', 'SOLUTION', r.video!, 'video/mp4', `${r.id} çözüm videosu`));
+    if (r.video) stmts.push(asset('SOLUTION_VIDEO', 'SOLUTION', r.video, 'video/mp4', `${r.id} çözüm videosu`));
     stmts.push(env.DB.prepare(`INSERT INTO content_package_items(external_id,package,question_id,outcome_id,hint,video_code,created_by) SELECT ?,?,?,?,?,?,? WHERE EXISTS(SELECT 1 FROM question_bank WHERE id=?)`)
       .bind(r.id, p.pkg, qid, o.id, r.hint, code, user.id, qid));
     created.push({ id: r.id, questionId: qid, code });
