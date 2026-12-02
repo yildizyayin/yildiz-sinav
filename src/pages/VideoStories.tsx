@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../api';
+import { useAuth } from '../auth';
 
 /**
  * Videolu Hikâyeler, for staff (owner, 1 Dec 2026). The stories of each grade, a preview, and how the teacher's own
@@ -10,6 +11,9 @@ const KIND: Record<string, string> = { CHOICE: 'Seçmeli', CLOZE: 'Boşluk doldu
 export function VideoStories() {
   const [stories, setStories] = useState<any[] | null>(null);
   const [open, setOpen] = useState('');
+  const [links, setLinks] = useState('');
+  const { user } = useAuth();
+  const editor = user?.role === 'SUPER_ADMIN';
   const [error, setError] = useState('');
   useEffect(() => { api<any>('/api/video-stories').then((r) => setStories(r.stories || [])).catch((e) => setError(e?.message || 'Yüklenemedi.')); }, []);
   return <div className="page" style={{ display: 'grid', gap: 16 }}>
@@ -24,9 +28,14 @@ export function VideoStories() {
           <span className="muted">{s.gradeLevel}. sınıf · {s.outcome.code} · {s.minutes} dk · {s.questions} soru</span>
           <span style={{ fontSize: 14 }}>{s.outcome.title}</span>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}><Link className="primary" to={`/hikaye/${encodeURIComponent(s.id)}`}>{s.status === 'APPROVED' ? 'İzle' : 'İzle ve onayla'}</Link>
-            {s.status === 'APPROVED' && <button type="button" className="secondary" onClick={() => setOpen(open === s.id ? '' : s.id)}>{open === s.id ? 'Raporu kapat' : 'Sınıf raporu'}</button>}</div>
+            {s.status === 'APPROVED' && <button type="button" className="secondary" onClick={() => setOpen(open === s.id ? '' : s.id)}>{open === s.id ? 'Raporu kapat' : 'Sınıf raporu'}</button>}
+            {editor && <button type="button" className="secondary" onClick={() => setLinks(links === s.id ? '' : s.id)}>{links === s.id ? 'Bağlantıları kapat' : 'Kazanım bağlantıları'}</button>}</div>
         </div>
       </article>)}</div>}
+    {links && stories?.some((s) => s.id === links) && <section className="panel" aria-labelledby="vs-links" style={{ display: 'grid', gap: 12 }}>
+      <h2 id="vs-links" style={{ margin: 0 }}>Kazanım bağlantıları · {stories.find((s) => s.id === links)!.title}</h2>
+      <p className="muted" style={{ margin: 0 }}>Video kazanım koduna bağlı değildir. Program değişince hikâyeyi yeni programın kazanımına bağlayın; öğrenciler onu o yılın programında kazanımın sınıfında görür, karne de o kazanıma işlenir. Eski yılların bağlantıları değişmez.</p>
+      <Links id={links} /></section>}
     {open && stories?.some((s) => s.id === open) && <section className="panel" aria-labelledby="vs-report" style={{ display: 'grid', gap: 12 }}>
       <h2 id="vs-report" style={{ margin: 0 }}>Sınıf raporu · {stories.find((s) => s.id === open)!.title}</h2>
       <p className="muted" style={{ margin: 0 }}>Öğrencilerin ilk izleyişindeki seçimleri ve ilk denemede doğru cevap oranı. İsim gösterilmez.</p>
@@ -47,5 +56,37 @@ function Report({ id }: { id: string }) {
         <span>{o.text}{o.fit === 'MISCONCEPTION' ? <span className="status warn" style={{ marginLeft: 6 }}>yanlış kavram</span> : null}
           <i style={{ display: 'block', height: 8, marginTop: 4, borderRadius: 99, width: `${Math.max(2, o.pct)}%`, background: o.fit === 'MISCONCEPTION' ? '#e5484d' : '#16a34a' }} /></span><b>%{o.pct}</b></div>)}</div>)}
     <div style={{ overflowX: 'auto' }}><table><thead><tr><th>Soru</th><th>Tür</th><th>İlk denemede doğru</th></tr></thead><tbody>{r.cues.map((c: any) => <tr key={c.id}><td>{c.prompt}</td><td>{KIND[c.kind] || c.kind}</td><td>{c.answered ? `%${c.firstTry}` : '—'}</td></tr>)}</tbody></table></div>
+  </div>;
+}
+
+const REL: Record<string, string> = { SAME: 'Aynı', EQUIVALENT: 'Eşdeğer', PARTIAL: 'Kısmen' };
+function Links({ id }: { id: string }) {
+  const [d, setD] = useState<any>(null); const [year, setYear] = useState(''); const [error, setError] = useState(''); const [busy, setBusy] = useState('');
+  const load = (y = year) => api<any>(`/api/video-stories/${encodeURIComponent(id)}/outcomes${y ? `?academicYear=${encodeURIComponent(y)}` : ''}`).then((r) => { setD(r); setYear(r.academicYear || ''); }).catch((e) => setError(e?.message || 'Yüklenemedi.'));
+  useEffect(() => { void load(''); }, [id]); // eslint-disable-line react-hooks/exhaustive-deps
+  const decide = async (o: any, relation: string, reject = false) => {
+    setBusy(o.id + relation); setError('');
+    try { await api(`/api/video-stories/${encodeURIComponent(id)}/outcomes`, { method: 'POST', body: JSON.stringify({ academicYear: year, outcomeId: o.id, relation, reject, score: o.score }) }); await load(year); }
+    catch (e: any) { setError(e?.message || 'Kaydedilemedi.'); }
+    setBusy('');
+  };
+  if (error && !d) return <div className="alert error">{error}</div>;
+  if (!d) return <p className="muted">Yükleniyor…</p>;
+  const decided = new Set((d.links || []).filter((l: any) => l.academic_year === year).map((l: any) => l.outcome_id));
+  return <div style={{ display: 'grid', gap: 12 }}>
+    {error && <div className="alert error" role="alert">{error}</div>}
+    <div style={{ overflowX: 'auto' }}><table><thead><tr><th>Eğitim yılı</th><th>Kazanım</th><th>Sınıf</th><th>İlişki</th><th>Durum</th></tr></thead><tbody>
+      {(d.links || []).length ? d.links.map((l: any) => <tr key={l.academic_year + l.outcome_id}><td>{l.academic_year}</td><td><b>{l.code}</b> {l.title}</td><td>{l.grade_level}</td><td>{REL[l.relation]}</td>
+        <td>{l.status === 'CONFIRMED' ? <span className="status ok">Bağlı</span> : l.status === 'REJECTED' ? <span className="status">Reddedildi</span> : <span className="status warn">Öneri</span>}</td></tr>)
+        : <tr><td colSpan={5} className="muted">Henüz bağlantı yok; hikâye yapıldığı kazanımda ve sınıfta görünür.</td></tr>}
+    </tbody></table></div>
+    <label style={{ display: 'flex', gap: 8, alignItems: 'center', flexWrap: 'wrap' }}><strong>Yeni programa bağla:</strong>
+      <select value={year} onChange={(e) => void load(e.target.value)}>{(d.years || []).map((y: string) => <option key={y} value={y}>{y}</option>)}</select></label>
+    {!d.suggestions?.length ? <p className="muted">Bu yılın programında benzer kazanım bulunamadı.</p>
+      : <ul style={{ listStyle: 'none', margin: 0, padding: 0, display: 'grid', gap: 8 }}>{d.suggestions.map((o: any) => <li key={o.id} className="panel" style={{ display: 'flex', gap: 10, alignItems: 'center', flexWrap: 'wrap', padding: 12 }}>
+        <span style={{ flex: 1, minWidth: 220 }}><b>{o.code}</b> · {o.grade_level}. sınıf · {o.title}<br /><small className="muted">Benzerlik %{Math.round(o.score * 100)}{decided.has(o.id) ? ' · karar verildi' : ''}</small></span>
+        <button type="button" className="primary" disabled={!!busy} onClick={() => void decide(o, o.score >= 1 ? 'SAME' : 'EQUIVALENT')}>Bağla</button>
+        <button type="button" className="secondary" disabled={!!busy} onClick={() => void decide(o, 'PARTIAL')}>Kısmen bağla</button>
+        <button type="button" className="link-button" disabled={!!busy} onClick={() => void decide(o, 'SAME', true)}>Reddet</button></li>)}</ul>}
   </div>;
 }
