@@ -220,12 +220,28 @@ export function queueOrder(a: { origin?: string | null; due_at?: string | null; 
 export async function promoteNextFen(env: Env, studentId: string) {
   const running = await one<any>(env.DB.prepare(`SELECT id FROM nibiru_outcome_loops WHERE student_id=? AND flow='FEN' AND status='ACTIVE' AND waiting=0 LIMIT 1`).bind(studentId));
   if (running) return running.id as string;
-  const line = (await all<any>(env.DB.prepare(`SELECT l.id,l.origin,o.code,NULL due_at FROM nibiru_outcome_loops l JOIN outcomes o ON o.id=l.outcome_id
+  const line = (await all<any>(env.DB.prepare(`SELECT l.id,l.origin,o.code,l.due_at FROM nibiru_outcome_loops l JOIN outcomes o ON o.id=l.outcome_id
     WHERE l.student_id=? AND l.flow='FEN' AND l.status='ACTIVE' AND l.waiting=1`).bind(studentId))).sort(queueOrder);
   if (!line.length) return null;
   await env.DB.prepare(`UPDATE nibiru_outcome_loops SET waiting=0,activated_at=CURRENT_TIMESTAMP,updated_at=CURRENT_TIMESTAMP WHERE id=? AND waiting=1
     AND NOT EXISTS(SELECT 1 FROM nibiru_outcome_loops x WHERE x.student_id=? AND x.flow='FEN' AND x.status='ACTIVE' AND x.waiting=0)`).bind(line[0].id, studentId).run();
   return line[0].id as string;
+}
+
+/** A teacher's homework goes ahead (owner, 2 Dec 2026): a running study of Nibiru's (or the student's own) waits, where it was. */
+export async function rebalanceFen(env: Env, studentId: string) {
+  const line = (await all<any>(env.DB.prepare(`SELECT l.id,l.origin,l.waiting,o.code,l.due_at FROM nibiru_outcome_loops l JOIN outcomes o ON o.id=l.outcome_id
+    WHERE l.student_id=? AND l.flow='FEN' AND l.status='ACTIVE'`).bind(studentId))).sort(queueOrder);
+  const running = line.find((l) => !Number(l.waiting));
+  const first = line[0];
+  if (running && first && first.id !== running.id && first.origin === 'ASSIGNMENT' && running.origin !== 'ASSIGNMENT') {
+    await env.DB.batch([
+      env.DB.prepare(`UPDATE nibiru_outcome_loops SET waiting=1,updated_at=CURRENT_TIMESTAMP WHERE id=? AND status='ACTIVE'`).bind(running.id),
+      env.DB.prepare(`UPDATE nibiru_outcome_loops SET waiting=0,activated_at=CURRENT_TIMESTAMP,updated_at=CURRENT_TIMESTAMP WHERE id=? AND status='ACTIVE'`).bind(first.id),
+    ]);
+    return first.id as string;
+  }
+  return promoteNextFen(env, studentId);
 }
 
 /** What the fen steps showed, for the teacher: the story's misconceptions, the best game score, the test. */
@@ -246,6 +262,8 @@ async function fenNote(env: Env, loopId: string) {
 export async function toTeacher(env: Env, loop: Loop, reason: string, detail: Record<string, unknown> = {}) {
   await env.DB.prepare(`UPDATE nibiru_outcome_loops SET status='TEACHER_REVIEW',teacher_reason=?,waiting=0,updated_at=CURRENT_TIMESTAMP WHERE id=? AND status='ACTIVE'`).bind(reason, loop.id).run();
   if (loop.flow === 'FEN') await promoteNextFen(env, loop.student_id);
+  // a teacher's homework: its results go to that teacher's follow-up list and the due-date summary, not to a notice
+  if (loop.origin === 'ASSIGNMENT') return 0;
   const recent = await one<any>(env.DB.prepare(`SELECT id FROM nibiru_outcome_loops WHERE student_id=? AND outcome_id=? AND id<>? AND notified_at IS NOT NULL AND datetime(notified_at)>=datetime('now',?)`).bind(loop.student_id, loop.outcome_id, loop.id, `-${NOTIFY_QUIET_DAYS} days`));
   if (recent) return 0;
   // claim the notification; a second request finds it claimed and sends nothing
@@ -650,7 +668,7 @@ async function fenTestGate(env: Env, user: AuthUser, loop: Loop) {
 export async function nibiruPlan(env: Env, user: AuthUser) {
   if (user.role !== 'STUDENT' || !user.student_id) return null;
   await promoteNextFen(env, user.student_id);
-  const rows = await all<any>(env.DB.prepare(`SELECT l.id,l.status,l.flow,l.waiting,l.origin,l.story_id,l.outcome_id,l.lu_session_id,l.story_done_at,l.game_done_at,l.mini_test_id,l.created_at,l.updated_at,l.closed_at,l.badge_at,
+  const rows = await all<any>(env.DB.prepare(`SELECT l.id,l.status,l.flow,l.waiting,l.origin,l.due_at,l.story_id,l.outcome_id,l.lu_session_id,l.story_done_at,l.game_done_at,l.mini_test_id,l.created_at,l.updated_at,l.closed_at,l.badge_at,
       o.code,o.title,s.name subject_name,v.title story_title,v.graph_json
     FROM nibiru_outcome_loops l JOIN outcomes o ON o.id=l.outcome_id LEFT JOIN subjects s ON s.id=o.subject_id
     LEFT JOIN video_stories v ON v.id=l.story_id AND v.status='APPROVED'
@@ -658,7 +676,8 @@ export async function nibiruPlan(env: Env, user: AuthUser) {
   const view = (r: any) => {
     const step = r.status !== 'ACTIVE' ? r.status : Number(r.waiting) ? 'WAITING' : r.flow !== 'FEN' ? 'STUDY' : r.story_title && !r.story_done_at ? 'STORY' : !r.game_done_at && !r.mini_test_id ? 'GAME' : 'MINI_TEST';
     return { id: r.id as string, status: r.status as string, flow: r.flow as string, step, outcome: { code: r.code as string, title: r.title as string, subjectName: r.subject_name as string | null },
-      story: r.story_title ? storyCard({ id: r.story_id, title: r.story_title, graph_json: r.graph_json }) : null, badge: !!r.badge_at, at: (r.closed_at || r.updated_at) as string };
+      story: r.story_title ? storyCard({ id: r.story_id, title: r.story_title, graph_json: r.graph_json }) : null, badge: !!r.badge_at, at: (r.closed_at || r.updated_at) as string,
+      fromTeacher: r.origin === 'ASSIGNMENT' || r.origin === 'REQUEST', dueAt: (r.due_at || null) as string | null };
   };
   // in line: a few are shown (owner: "en fazla 3"), the rest only counted, so the student is not overwhelmed
   const line = rows.filter((r) => r.status === 'ACTIVE' && Number(r.waiting)).sort(queueOrder);

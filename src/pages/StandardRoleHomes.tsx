@@ -45,7 +45,7 @@ function TeacherToday({today,guidance}:{today:any;guidance:boolean}){
    </div>
    {!guidance&&<div className="panel teacher-today-card">
     <div className="teacher-today-head"><h3>Zorlanılan kazanımlar</h3><Link className="link-button" to="/outcomes">Kazanımlar →</Link></div>
-    {weak.length?<ul className="teacher-today-list">{weak.map((o:any)=><li key={o.id}><span>{o.code?`${o.code} · `:''}{o.title}</span><small>%{Math.round(o.success_rate*100)} doğru · {o.student_count} öğrenci · {o.subject_name}</small></li>)}</ul>:<p className="muted">Son 60 günde yeterli kanıt yok.</p>}
+    {weak.length?<ul className="teacher-today-list">{weak.map((o:any)=><li key={o.id}><span>{o.code?`${o.code} · `:''}{o.title}</span><small>%{Math.round(o.success_rate*100)} doğru · {o.student_count} öğrenci · {o.subject_name}</small>{/^FB\./.test(o.code||'')&&<Link className="ghost" to={`/video-hikayeler?outcome=${encodeURIComponent(o.code)}`}>Hikâyeli çalışma ver</Link>}</li>)}</ul>:<p className="muted">Son 60 günde yeterli kanıt yok.</p>}
    </div>}
    <UniverseStaffSummary mode="TEACHER"/>
   </div>

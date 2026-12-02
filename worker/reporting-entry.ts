@@ -477,7 +477,7 @@ async function outcomeSupportQueue(request:Request,env:Env,user:AuthUser,url:URL
     const status=asked==='CLOSED'?'CLOSED':'TEACHER_REVIEW';
     const rows=await all<any>(env.DB.prepare(`SELECT l.id,l.student_id,st.first_name,st.last_name,c.name class_name,o.id outcome_id,o.code outcome_code,o.title outcome_title,s.name subject_name,
         l.teacher_reason,l.notified_at,l.created_at,l.closed_at,l.flow,l.misconceptions_json,l.game_best_percent,l.story_done_at,l.origin,l.trigger_json,mt.correct_count mini_correct,mt.question_count mini_total,g.correct_count game_correct,g.question_count game_total
-      ${base} WHERE l.status=? AND ${scope.sql} ORDER BY COALESCE(l.closed_at,l.notified_at,l.updated_at) DESC LIMIT 200`).bind(status,...scope.binds));
+      ${base} WHERE l.status=? AND l.origin<>'ASSIGNMENT' AND ${scope.sql} ORDER BY COALESCE(l.closed_at,l.notified_at,l.updated_at) DESC LIMIT 200`).bind(status,...scope.binds));
     /* owner 1 Dec: "dersi kaçırdı" ya da "derste vardı, zorlandı" — from the lesson attendance */
     const{lessonPresence}=await import('./lib/missed-outcomes');const pres=await lessonPresence(env,rows.map((r:any)=>({studentId:r.student_id,outcomeId:r.outcome_id})));
     return json({ok:true,status,loops:rows.map((r:any)=>{const p=pres.get(`${r.student_id}|${r.outcome_id}`);let mis:any[]=[];try{mis=r.misconceptions_json?JSON.parse(r.misconceptions_json):[];}catch{mis=[];}const{misconceptions_json:_m,...rest}=loopTrigger(r);return{...rest,misconceptions:(Array.isArray(mis)?mis:[]).map((m:any)=>({prompt:String(m?.prompt||''),text:String(m?.text||'')})),lesson:p?.lesson||null,lesson_date:p?.date||null};})});
