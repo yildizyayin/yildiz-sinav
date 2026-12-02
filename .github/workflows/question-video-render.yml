@@ -1,7 +1,7 @@
 name: Question video render worker
+# Sahip kararı (1 Aralık 2026): soru çözüm videoları iptal edildi; zamanlanmış çalıştırma kaldırıldı.
+# Yalnız elle (workflow_dispatch) çalıştırılabilir; sunucuda QUESTION_VIDEO_RENDER_ENABLED canlıda ve tanıtımda zaten "false".
 on:
-  schedule:
-    - cron: '*/15 * * * *'
   workflow_dispatch:
   push:
     branches: [staging]
