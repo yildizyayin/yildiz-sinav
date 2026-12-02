@@ -439,6 +439,9 @@ async function learningInterventions(request:Request,env:Env,user:AuthUser,stude
  * guidance teacher; managers see their institution, the Super Admin everything. Closing it records an intervention.
  */
 const LOOP_STAFF=['SUPER_ADMIN','INSTITUTION_MANAGER','TEACHER','GUIDANCE_TEACHER'];
+/* staff only: what opened a Nibiru study (counts per source, or the missed lesson) — never sent to students */
+function loopTrigger(r:any){let t:any=null;try{t=r.trigger_json?JSON.parse(r.trigger_json):null;}catch{t=null;}const{trigger_json:_t,...rest}=r;
+  return{...rest,trigger:t?{missedLesson:t.missedLesson||null,questions:t.questions??null,correct:t.correct??null,bySource:t.bySource||null}:null};}
 function loopScopeSql(user:AuthUser){
   if(user.role==='SUPER_ADMIN')return {sql:'1=1',binds:[] as unknown[]};
   if(user.role==='INSTITUTION_MANAGER')return {sql:'l.institution_id=?',binds:[user.institution_id] as unknown[]};
@@ -452,14 +455,32 @@ async function outcomeSupportQueue(request:Request,env:Env,user:AuthUser,url:URL
     LEFT JOIN student_enrollments e ON e.student_id=l.student_id AND e.season_id=l.season_id AND e.institution_id=l.institution_id AND e.status='ACTIVE'
     LEFT JOIN classes c ON c.id=e.class_id
     LEFT JOIN coach_mini_tests mt ON mt.id=l.mini_test_id LEFT JOIN nibiru_game_rounds g ON g.id=l.game_round_id`;
+  if(request.method==='GET'&&!closeId&&url.searchParams.get('status')==='GAPS'){
+    /* owner 2 Dec 2026: no empty study for an outcome with nothing to study with; the teacher sees one line per outcome */
+    const gs=user.role==='SUPER_ADMIN'?{sql:'1=1',binds:[] as unknown[]}:user.role==='INSTITUTION_MANAGER'?{sql:'g.institution_id=?',binds:[user.institution_id] as unknown[]}
+      :{sql:`g.institution_id=? AND EXISTS(SELECT 1 FROM teacher_assignments ta WHERE ta.user_id=? AND ta.institution_id=g.institution_id AND ta.season_id=g.season_id AND ta.active=1 AND ta.class_id=g.class_id AND (ta.assignment_type='GUIDANCE' OR (ta.assignment_type='SUBJECT' AND ta.subject_id=o.subject_id)))`,binds:[user.institution_id,user.id] as unknown[]};
+    const gaps=await all<any>(env.DB.prepare(`SELECT g.class_id,c.name class_name,o.id outcome_id,o.code outcome_code,o.title outcome_title,s.name subject_name,count(*) students,max(g.updated_at) updated_at
+      FROM nibiru_content_gaps g JOIN outcomes o ON o.id=g.outcome_id LEFT JOIN subjects s ON s.id=o.subject_id LEFT JOIN classes c ON c.id=g.class_id
+      WHERE ${gs.sql} GROUP BY g.class_id,o.id ORDER BY students DESC,o.code LIMIT 200`).bind(...gs.binds));
+    return json({ok:true,status:'GAPS',gaps});
+  }
   if(request.method==='GET'&&!closeId){
-    const status=url.searchParams.get('status')==='CLOSED'?'CLOSED':'TEACHER_REVIEW';
+    const asked=url.searchParams.get('status');
+    if(asked==='NOT_STARTED'){
+      /* owner 2 Dec 2026: a Nibiru study not opened 7 days after it began running shows here as "başlamadı" */
+      const rows=await all<any>(env.DB.prepare(`SELECT l.id,l.student_id,st.first_name,st.last_name,c.name class_name,o.id outcome_id,o.code outcome_code,o.title outcome_title,s.name subject_name,
+          l.origin,l.trigger_json,l.activated_at,l.reminded_at,l.created_at
+        ${base} WHERE l.status='ACTIVE' AND l.waiting=0 AND l.origin IN ('NIBIRU','MISSED_LESSON') AND l.started_at IS NULL AND datetime(l.activated_at)<=datetime('now','-7 days') AND ${scope.sql}
+        ORDER BY l.activated_at LIMIT 200`).bind(...scope.binds));
+      return json({ok:true,status:'NOT_STARTED',loops:rows.map(loopTrigger)});
+    }
+    const status=asked==='CLOSED'?'CLOSED':'TEACHER_REVIEW';
     const rows=await all<any>(env.DB.prepare(`SELECT l.id,l.student_id,st.first_name,st.last_name,c.name class_name,o.id outcome_id,o.code outcome_code,o.title outcome_title,s.name subject_name,
-        l.teacher_reason,l.notified_at,l.created_at,l.closed_at,l.flow,l.misconceptions_json,l.game_best_percent,l.story_done_at,mt.correct_count mini_correct,mt.question_count mini_total,g.correct_count game_correct,g.question_count game_total
+        l.teacher_reason,l.notified_at,l.created_at,l.closed_at,l.flow,l.misconceptions_json,l.game_best_percent,l.story_done_at,l.origin,l.trigger_json,mt.correct_count mini_correct,mt.question_count mini_total,g.correct_count game_correct,g.question_count game_total
       ${base} WHERE l.status=? AND ${scope.sql} ORDER BY COALESCE(l.closed_at,l.notified_at,l.updated_at) DESC LIMIT 200`).bind(status,...scope.binds));
     /* owner 1 Dec: "dersi kaçırdı" ya da "derste vardı, zorlandı" — from the lesson attendance */
     const{lessonPresence}=await import('./lib/missed-outcomes');const pres=await lessonPresence(env,rows.map((r:any)=>({studentId:r.student_id,outcomeId:r.outcome_id})));
-    return json({ok:true,status,loops:rows.map((r:any)=>{const p=pres.get(`${r.student_id}|${r.outcome_id}`);let mis:any[]=[];try{mis=r.misconceptions_json?JSON.parse(r.misconceptions_json):[];}catch{mis=[];}const{misconceptions_json:_m,...rest}=r;return{...rest,misconceptions:(Array.isArray(mis)?mis:[]).map((m:any)=>({prompt:String(m?.prompt||''),text:String(m?.text||'')})),lesson:p?.lesson||null,lesson_date:p?.date||null};})});
+    return json({ok:true,status,loops:rows.map((r:any)=>{const p=pres.get(`${r.student_id}|${r.outcome_id}`);let mis:any[]=[];try{mis=r.misconceptions_json?JSON.parse(r.misconceptions_json):[];}catch{mis=[];}const{misconceptions_json:_m,...rest}=loopTrigger(r);return{...rest,misconceptions:(Array.isArray(mis)?mis:[]).map((m:any)=>({prompt:String(m?.prompt||''),text:String(m?.text||'')})),lesson:p?.lesson||null,lesson_date:p?.date||null};})});
   }
   if(request.method!=='POST'||!closeId)return apiError(405,'METHOD_NOT_ALLOWED','Bu yöntem desteklenmiyor.');
   const row=await one<any>(env.DB.prepare(`SELECT l.id,l.student_id,l.institution_id,l.outcome_id,l.status ${base} WHERE l.id=? AND ${scope.sql}`).bind(closeId,...scope.binds));

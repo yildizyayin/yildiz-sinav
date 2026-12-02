@@ -96,6 +96,7 @@ const LOOP_MESSAGES:Record<string,[number,string]>={
  STORY_NOT_FINISHED:[409,'Hikâye henüz bitmedi.'],
  STORY_SKIP_NOT_ALLOWED:[409,'Hikâyeyi atlamak için son 30 günde onu iyi bir sonuçla bitirmiş olman gerekir.'],
  NOT_FEN_LOOP:[400,'Bu adım yalnız fen çalışmalarında var.'],
+ LOOP_WAITING:[409,'Bu çalışma sırada; önce devam eden çalışmanı bitir.'],
 };
 async function outcomeLoopApi(request:Request,env:Env,user:any,url:URL){
  const done=(result:any,status=200)=>{if(result.ok)return json(result,status);const [code,message]=LOOP_MESSAGES[result.reason]||[400,'Kazanım çalışması güncellenemedi.'];return json({...result,error:{code:result.reason,message,...(result.details?{details:result.details}:{})}},code);};
@@ -120,7 +121,7 @@ async function coachApi(request:Request,env:Env,url:URL){
  if(url.pathname==='/api/nibiru/coach/daily-plan'&&request.method==='GET'){const result=await getTodayCoachPlan(env,user);return json({ok:true,...result});}
  if(url.pathname==='/api/nibiru/coach/daily-plan'&&request.method==='POST'){const result=await createOrReuseDailyCoachPlan(env,user);if(!result.available)return fail(result.reason==='INSUFFICIENT_EVIDENCE'?409:400,result.reason||'COACH_PLAN_UNAVAILABLE','Günlük plan oluşturmak için yeterli doğrulanmış akademik kanıt bulunamadı.');return json({ok:true,...result},result.reused?200:201);}
  if(url.pathname==='/api/nibiru/coach/mini-test-catalog'&&request.method==='GET')return listOutcomeMiniTests(env,user,url);
- if(url.pathname==='/api/nibiru/coach/plan'&&request.method==='GET')return json({ok:true,...(await nibiruPlan(env,user))});
+ if(url.pathname==='/api/nibiru/coach/plan'&&request.method==='GET'){const{maybeEvaluateNibiru}=await import('./lib/nibiru-triggers');await maybeEvaluateNibiru(env,user);return json({ok:true,...(await nibiruPlan(env,user))});}
  if(url.pathname.startsWith('/api/nibiru/coach/loops'))return outcomeLoopApi(request,env,user,url);
  const startOutcome=url.pathname.match(/^\/api\/nibiru\/coach\/outcomes\/([^/]+)\/mini-test$/);
  const startTest=url.pathname.match(/^\/api\/nibiru\/coach\/items\/([^/]+)\/mini-test$/);
