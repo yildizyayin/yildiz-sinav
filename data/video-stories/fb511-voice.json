@@ -19,7 +19,7 @@
       { "at": [9, 14], "lines": [["E", "Yani geceleri gördüğümüz yıldızlar da birer güneş mi?"], ["N", "Evet! Yalnızca bize çok uzaktırlar."]] }
     ],
     "s2b": [
-      { "at": [0, 4], "lines": [["K", "Bence Güneş bir gezegen!"], ["N", "Bakalım öyle mi?"]] },
+      { "at": [0, 4], "lines": [["K", "Bence Güneş, kocaman bir gezegen!"], ["N", "Bakalım öyle mi?"]] },
       { "at": [4, 10], "lines": [["N", "Gezegenler ve Ay kendi ışığını üretmez; Güneş’ten gelen ışığı yansıtır."]] },
       { "at": [10, 16], "lines": [["N", "Güneş ise ışığı kendisi üretir. Bu yüzden Güneş bir gezegen değil, bir yıldızdır."]] }
     ],
