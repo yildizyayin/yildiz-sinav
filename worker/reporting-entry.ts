@@ -1,3 +1,4 @@
+import { decideBundle, reviewBundles } from './lib/learning-universe/review-bundle';
 import {examOutcomePayloadSql} from './lib/exam-outcome-history';
 import { cohortRubricReport } from './lib/cohort-rubric-report';
 import { cohortLearningReport } from './lib/cohort-learning-report';
@@ -644,6 +645,18 @@ async function universeContents(request:Request,env:Env,user:AuthUser,url:URL):P
     const tm=path.match(/^\/api\/reporting\/universe\/templates\/([A-Z_]+)$/);
     if(tm&&request.method==='POST'){const r=await updateTemplate(env,user,tm[1],await request.json().catch(()=>({})));return r.ok?json({ok:true}):apiError(r.status,r.code,r.message)}
     return apiError(405,'METHOD_NOT_ALLOWED','Bu yöntem desteklenmiyor.');
+  }
+  /* owner 3 Dec 2026: one outcome's game activities looked at together and decided in one step (Super Admin) */
+  if(path==='/api/reporting/universe/bundles'&&request.method==='GET'){
+    if(user.role!=='SUPER_ADMIN')return forbidden('Kazanım paketlerini Süper Admin onaylar.');
+    const g=Number(url.searchParams.get('gradeLevel'))||null;
+    return json({ok:true,bundles:await reviewBundles(env,{gradeLevel:g})});
+  }
+  const bd=path.match(/^\/api\/reporting\/universe\/bundles\/([^/]+)\/decide$/);
+  if(bd&&request.method==='POST'){
+    if(user.role!=='SUPER_ADMIN')return forbidden('Kazanım paketlerini Süper Admin onaylar.');
+    const r=await decideBundle(env,user,decodeURIComponent(bd[1]),await request.json().catch(()=>({})));
+    return r.ok?json(r):json({ok:false,error:{code:r.code,message:r.message,details:{problems:(r as any).problems||[]}}},r.status);
   }
   if(path==='/api/reporting/universe/contents'&&request.method==='GET'){
     const outcomeId=url.searchParams.get('outcomeId'),status=url.searchParams.get('status');

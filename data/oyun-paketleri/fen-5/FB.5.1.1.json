@@ -1,0 +1,70 @@
+{
+  "paket": "5. sınıf Fen Bilimleri · FB.5.1.1 Güneş’in yapısı ve dönme hareketi · oyun paketi",
+  "hak": "OWNED",
+  "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile, sahip onayına sunulur). Kazanım: Güneş’in yapısı ve dönme hareketi ile ilgili bilgi toplayabilme (2027-2028). Bilgiler 5. sınıf düzeyinde, Videolu Hikâye ‘Güneş’in Sırrı’ ile uyumlu.",
+  "etkinlikler": [
+    {
+      "kazanim": "FB.5.1.1", "sinif": 5, "tur": "PAIRS", "baslik": "Güneş kavram kartları",
+      "ciftler": [
+        "Güneş = Kendi ışığını ve ısısını üreten bir yıldız",
+        "Çekirdek = Güneş’in ışık ve ısının üretildiği en iç bölümü",
+        "Güneş lekesi = Güneş’in yüzeyinde çevresinden daha soğuk olduğu için koyu görünen bölge",
+        "Dönme hareketi = Güneş’in kendi ekseni etrafında dönmesi",
+        "Gaz = Güneş’i oluşturan maddelerin hâli",
+        "Küre = Güneş’in şekli"
+      ]
+    },
+    {
+      "kazanim": "FB.5.1.1", "sinif": 5, "tur": "PAIRS", "baslik": "Gözlem ve sonuç",
+      "ciftler": [
+        "Lekelerin günler içinde yer değiştirmesi = Güneş kendi ekseni etrafında döner",
+        "Güneş’in çapı boyunca yaklaşık 109 Dünya dizilmesi = Güneş, Dünya’dan çok büyüktür",
+        "Güneş’ten gelen ışık ve ısı = Dünya’da canlı yaşamı mümkün kılar",
+        "Güneş’in her yönden yuvarlak görünmesi = Güneş küre şeklindedir",
+        "Güneş’e çıplak gözle bakmak = Gözlere kalıcı zarar verebilir",
+        "Filtreli teleskopla görüntüyü beyaz karta düşürmek = Güneş’i güvenle gözlemlemenin yolu"
+      ]
+    },
+    {
+      "kazanim": "FB.5.1.1", "sinif": 5, "tur": "SEQUENCE", "baslik": "Güneş lekesi gözlemi",
+      "yonerge": "Güneş’in döndüğünü lekelerle gösteren gözlemin adımlarını doğru sıraya koy.",
+      "sira": [
+        "Özel filtreli teleskopun görüntüsünü beyaz bir karta düşür.",
+        "Karttaki lekelerin yerini işaretle ve tarihini yaz.",
+        "Birkaç gün aynı saatte gözlemi tekrarla.",
+        "Lekelerin aynı yöne kaydığını karşılaştır.",
+        "Güneş’in kendi ekseni etrafında döndüğü sonucuna var."
+      ]
+    },
+    {
+      "kazanim": "FB.5.1.1", "sinif": 5, "tur": "SEQUENCE", "baslik": "İçten dışa Güneş",
+      "yonerge": "Güneş’ten Dünya’ya ulaşan enerjinin yolculuğunu doğru sıraya koy.",
+      "sira": [
+        "Çekirdekte ışık ve ısı üretilir.",
+        "Enerji Güneş’in iç katmanlarından yüzeye doğru ilerler.",
+        "Işık ve ısı Güneş’in yüzeyinden uzaya yayılır.",
+        "Işık ve ısı Dünya’ya ulaşır."
+      ]
+    },
+    {
+      "kazanim": "FB.5.1.1", "sinif": 5, "tur": "CLOZE", "baslik": "Güneş’in yapısı",
+      "metin": "Güneş bir [yıldız]dır. [Gaz|gazlar] hâlindeki maddelerden oluşur ve şekli [küre]ye benzer."
+    },
+    {
+      "kazanim": "FB.5.1.1", "sinif": 5, "tur": "CLOZE", "baslik": "Güneş lekeleri",
+      "metin": "Güneş lekeleri, çevresinden daha [soğuk|serin] oldukları için koyu görünür. Lekelerin günler içinde yer değiştirmesi, Güneş’in kendi [ekseni|ekseninin] etrafında döndüğünü gösterir."
+    },
+    {
+      "kazanim": "FB.5.1.1", "sinif": 5, "tur": "CLOZE", "baslik": "Güvenli gözlem",
+      "metin": "Güneş’e asla [çıplak] gözle ya da sıradan bir dürbünle bakmayız. Gözlemi, özel [filtreli|filtre takılmış] teleskopla yaparız."
+    },
+    {
+      "kazanim": "FB.5.1.1", "sinif": 5, "tur": "STEPS", "baslik": "Bir tur kaç gün?",
+      "problem": "Bir Güneş lekesi 5 günde, Güneş’in çevresinin 72 derecelik kısmı kadar ilerledi. Tam bir tur 360 derecedir. Güneş bir turunu yaklaşık kaç günde tamamlar?",
+      "adimlar": [
+        "360 derecede kaç tane 72 derece var? (360 ÷ 72) = 5",
+        "Her 72 derece 5 gün sürerse tam tur kaç gün? (5 × 5) = 25"
+      ]
+    }
+  ]
+}
