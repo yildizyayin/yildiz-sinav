@@ -1,0 +1,1008 @@
+{
+ "paket": "9. sınıf Biyoloji · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "BİY.9.1.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Dönüm noktası",
+   "ciftler": [
+    "Mikroskobun icadı = Hücrenin keşfi",
+    "Penisilinin keşfi = Antibiyotik çağı",
+    "DNA’nın yapısının çözülmesi = Modern genetik",
+    "Aşı = Bulaşıcı hastalıkların önlenmesi"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Bilim insanı",
+   "ciftler": [
+    "Robert Hooke = Hücre terimini kullandı",
+    "Alexander Fleming = Penisilini keşfetti",
+    "Louis Pasteur = Pastörizasyon ve aşı çalışmaları",
+    "Watson ve Crick = DNA’nın çift sarmal modeli"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Biyolojideki dönüm noktalarını tarih sırasına koy.",
+   "sira": [
+    "Hooke’un hücreyi görmesi",
+    "Pasteur’ün çalışmaları",
+    "Fleming’in penisilini keşfi",
+    "DNA’nın çift sarmal yapısının açıklanması",
+    "İnsan Genom Projesi’nin tamamlanması"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgula",
+   "yonerge": "Bir buluşun insan hayatına katkısını sorgulamayı sırala.",
+   "sira": [
+    "Buluşu seç.",
+    "Öncesindeki durumu araştır.",
+    "Buluşun getirdiği değişiklikleri listele.",
+    "Olumlu ve olumsuz etkilerini değerlendir."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Penisilin",
+   "metin": "Penisilini keşfeden bilim insanı Alexander [Fleming] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.9.1.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Hücre",
+   "metin": "Hücre terimini ilk kullanan bilim insanı Robert [Hooke] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.9.1.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Pastörizasyon",
+   "metin": "Sütteki mikropları ısıyla azaltma yöntemine [pastörizasyon] denir."
+  },
+  {
+   "kazanim": "BİY.9.1.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Bilimin doğası",
+   "ciftler": [
+    "Bilimsel bilgi = Değişebilir",
+    "Gözlem = Duyularla veri toplama",
+    "Çıkarım = Gözlemden varılan yorum",
+    "Kuram = Çok sayıda kanıtla desteklenen açıklama"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Hipotez = Sınanabilir geçici açıklama",
+    "Kontrol grubu = Karşılaştırma için değiştirilmeyen grup",
+    "Deney grubu = Değişkeni uygulanan grup",
+    "Bağımsız değişken = Araştırmacının değiştirdiği"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Yöntem",
+   "yonerge": "Bilimsel araştırma sürecini sırala.",
+   "sira": [
+    "Problemi belirle.",
+    "Hipotez kur.",
+    "Deney tasarla ve yap.",
+    "Verileri analiz et.",
+    "Sonuç çıkar ve paylaş."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Redi",
+   "yonerge": "Redi’nin kendiliğinden oluşumu çürüten deneyini sırala.",
+   "sira": [
+    "Kavanozlara et koydu.",
+    "Bazılarının ağzını kapattı, bazılarını açık bıraktı.",
+    "Yalnız açık kavanozlarda kurtçuk oluştu.",
+    "Kurtçukların sineklerden geldiği sonucuna vardı."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Değişir",
+   "metin": "Bilimsel bilgi yeni kanıtlarla [değişebilir] ve gelişir."
+  },
+  {
+   "kazanim": "BİY.9.1.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Kontrol",
+   "metin": "Deneyde karşılaştırma için kullanılan gruba [kontrol] grubu denir."
+  },
+  {
+   "kazanim": "BİY.9.1.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Kuram",
+   "metin": "Çok sayıda kanıtla desteklenen kapsamlı açıklamaya [kuram|teori] denir."
+  },
+  {
+   "kazanim": "BİY.9.1.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Etik",
+   "ciftler": [
+    "Bilgilendirilmiş onam = Katılımcının bilgilendirilip onay vermesi",
+    "Hayvan deneyleri = Etik kurul izni gerekir",
+    "Veri uydurma = Bilim etiğine aykırı",
+    "İntihal = Başkasının çalışmasını kendi gibi sunmak"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "İlke",
+   "ciftler": [
+    "Dürüstlük = Verileri olduğu gibi raporlamak",
+    "Gizlilik = Katılımcı bilgilerini korumak",
+    "Zarar vermeme = Canlılara gereksiz acı vermemek",
+    "Kaynak gösterme = Başkalarının emeğine saygı"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Süreç",
+   "yonerge": "Etik bir araştırma sürecini sırala.",
+   "sira": [
+    "Araştırma planı hazırlanır.",
+    "Etik kurula başvurulur.",
+    "Onay alındıktan sonra katılımcılar bilgilendirilir.",
+    "Veriler dürüstçe raporlanır."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Bilim etiği hakkında bilgi toplamayı sırala.",
+   "sira": [
+    "Etik ilkeleri listele.",
+    "Etik ihlal örneklerini araştır.",
+    "İhlallerin sonuçlarını incele.",
+    "Kısa bir rapor hazırla."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "İntihal",
+   "metin": "Başkasının çalışmasını kendininmiş gibi sunmaya [intihal] denir."
+  },
+  {
+   "kazanim": "BİY.9.1.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Onam",
+   "metin": "Katılımcının bilgilendirilerek onay vermesine bilgilendirilmiş [onam] denir."
+  },
+  {
+   "kazanim": "BİY.9.1.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Kurul",
+   "metin": "Araştırmaların etik uygunluğunu etik [kurul] değerlendirir."
+  },
+  {
+   "kazanim": "BİY.9.1.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Canlılık",
+   "ciftler": [
+    "Beslenme = Enerji ve madde alma",
+    "Solunum = Besinden enerji elde etme",
+    "Üreme = Neslin devamı",
+    "Uyarılara tepki = Çevreye uyum"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "Hücreden oluşma = Tüm canlıların ortak özelliği",
+    "Büyüme ve gelişme = Canlılık belirtisi",
+    "Boşaltım = Atıkların uzaklaştırılması",
+    "Hareket = Canlılarda farklı biçimlerde"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem",
+   "yonerge": "Çevredeki bir canlıyı bilimsel gözlemlemeyi sırala.",
+   "sira": [
+    "Gözlem amacını belirle.",
+    "Canlıyı rahatsız etmeden izle.",
+    "Gözlemlerini nesnel olarak not et.",
+    "Gözlemlerini sınıfla paylaş."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Organizasyon",
+   "yonerge": "Canlılardaki organizasyon düzeylerini küçükten büyüğe sırala.",
+   "sira": [
+    "Hücre",
+    "Doku",
+    "Organ",
+    "Sistem",
+    "Organizma"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Ortak",
+   "metin": "Bütün canlıların ortak özelliği [hücreden|hücre] oluşmasıdır."
+  },
+  {
+   "kazanim": "BİY.9.1.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Doku",
+   "metin": "Benzer hücrelerin oluşturduğu yapıya [doku] denir."
+  },
+  {
+   "kazanim": "BİY.9.1.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Nesnel",
+   "metin": "Gözlem notları kişisel yorum içermeden [nesnel] yazılmalıdır."
+  },
+  {
+   "kazanim": "BİY.9.1.5",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "İnorganik",
+   "ciftler": [
+    "Su = En bol inorganik molekül",
+    "Mineraller = Düzenleyici ve yapıcı",
+    "Asitler ve bazlar = pH dengesi",
+    "Tuzlar = Sinir iletimi ve kas kasılması"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.5",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Mineral",
+   "ciftler": [
+    "Kalsiyum = Kemik ve diş yapısı",
+    "Demir = Hemoglobin yapısı",
+    "İyot = Tiroid hormonu",
+    "Sodyum ve potasyum = Sinir iletimi"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.5",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Su",
+   "yonerge": "Suyun canlılar için önemini sırala.",
+   "sira": [
+    "Çözücü görevi görür.",
+    "Kimyasal tepkimelere katılır.",
+    "Vücut sıcaklığını düzenler.",
+    "Maddelerin taşınmasını sağlar."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.5",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Eksiklik",
+   "yonerge": "Mineral eksikliği sonuçlarını eşleştirerek sırala.",
+   "sira": [
+    "Demir eksikliği: kansızlık",
+    "İyot eksikliği: guatr",
+    "Kalsiyum eksikliği: kemik zayıflığı",
+    "Florür eksikliği: diş çürümesi"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Vücudumuzda en çok bulunan inorganik madde [su] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.9.1.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Demir",
+   "metin": "Hemoglobinin yapısında [demir] bulunur."
+  },
+  {
+   "kazanim": "BİY.9.1.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "İyot",
+   "metin": "İyot eksikliği [guatr] hastalığına yol açabilir."
+  },
+  {
+   "kazanim": "BİY.9.1.6",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Organik",
+   "ciftler": [
+    "Karbonhidrat = Temel enerji kaynağı",
+    "Lipit = Enerji deposu ve zar yapısı",
+    "Protein = Yapı ve enzim",
+    "Nükleik asit = Kalıtım bilgisi"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.6",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Birim",
+   "ciftler": [
+    "Karbonhidrat = Monosakkarit",
+    "Protein = Amino asit",
+    "Lipit (yağ) = Yağ asidi ve gliserol",
+    "Nükleik asit = Nükleotit"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.6",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Enerji",
+   "yonerge": "Organik besinleri enerji için kullanılma sırasına göre sırala.",
+   "sira": [
+    "Karbonhidrat",
+    "Yağ",
+    "Protein"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.6",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Karbonhidrat",
+   "yonerge": "Karbonhidratları küçükten büyüğe sırala.",
+   "sira": [
+    "Glikoz (monosakkarit)",
+    "Maltoz (disakkarit)",
+    "Nişasta (polisakkarit)"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Amino",
+   "metin": "Proteinlerin yapı birimi [amino asit|amino asitler] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.9.1.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Nükleotit",
+   "metin": "Nükleik asitlerin yapı birimi [nükleotit] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.9.1.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Enzim",
+   "metin": "Biyolojik katalizörler genellikle [protein] yapıdadır."
+  },
+  {
+   "kazanim": "BİY.9.1.7",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Test",
+   "ciftler": [
+    "Nişasta = İyot ile mavi-mor renk",
+    "Glikoz = Benedict ayıracıyla tuğla kırmızısı",
+    "Protein = Biüret ayıracıyla mor renk",
+    "Yağ = Kâğıtta yarı saydam leke"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.7",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Besin",
+   "ciftler": [
+    "Ekmek = Nişasta",
+    "Yumurta akı = Protein",
+    "Tereyağı = Yağ",
+    "Bal = Basit şeker"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.7",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Bir besinde nişasta testini sırala.",
+   "sira": [
+    "Besin örneğini ez.",
+    "Üzerine birkaç damla iyot çözeltisi damlat.",
+    "Renk değişimini gözle.",
+    "Mavi-mor renk varsa nişasta vardır."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.7",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Yağ",
+   "yonerge": "Yağ testini sırala.",
+   "sira": [
+    "Besini kâğıda sür.",
+    "Kurumaya bırak.",
+    "Kâğıdı ışığa tut.",
+    "Yarı saydam leke kaldıysa yağ vardır."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "İyot",
+   "metin": "Nişasta iyot ile [mavi-mor|mor|mavi] renk verir."
+  },
+  {
+   "kazanim": "BİY.9.1.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Biüret",
+   "metin": "Proteinler biüret ayıracıyla [mor] renk verir."
+  },
+  {
+   "kazanim": "BİY.9.1.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Yağ",
+   "metin": "Kâğıtta yarı saydam leke bırakan besin [yağ] içerir."
+  },
+  {
+   "kazanim": "BİY.9.1.8",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Enzim",
+   "ciftler": [
+    "Optimum sıcaklık = Enzimin en iyi çalıştığı sıcaklık",
+    "Yüksek sıcaklık = Enzimin yapısı bozulur",
+    "Optimum pH = Her enzim için farklı",
+    "Pepsin = Asidik ortamda çalışır"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.8",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Değişken",
+   "ciftler": [
+    "Bağımsız değişken = Sıcaklık ya da pH",
+    "Bağımlı değişken = Enzim aktivitesi",
+    "Kontrol değişkeni = Enzim ve substrat miktarı",
+    "Gözlem = Köpük ya da renk değişimi"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.8",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Sıcaklığın katalaz enzimine etkisini inceleyen deneyi sırala.",
+   "sira": [
+    "Eşit miktarda patates parçası hazırla.",
+    "Parçaları farklı sıcaklıklarda beklet.",
+    "Hidrojen peroksit ekle.",
+    "Oluşan köpük miktarlarını karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.8",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Aktivite",
+   "yonerge": "Sıcaklık arttıkça enzim aktivitesinin değişimini sırala.",
+   "sira": [
+    "Düşük sıcaklıkta yavaş",
+    "Sıcaklık arttıkça hızlanır",
+    "Optimum sıcaklıkta en yüksek",
+    "Yüksek sıcaklıkta yapı bozulur, aktivite düşer"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.1.8",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Optimum",
+   "metin": "Enzimin en iyi çalıştığı sıcaklığa [optimum] sıcaklık denir."
+  },
+  {
+   "kazanim": "BİY.9.1.8",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Bozulma",
+   "metin": "Yüksek sıcaklıkta enzimin yapısının bozulmasına [denatürasyon] denir."
+  },
+  {
+   "kazanim": "BİY.9.1.8",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Pepsin",
+   "metin": "Midede çalışan pepsin enzimi [asidik|asit] ortamda çalışır."
+  },
+  {
+   "kazanim": "BİY.9.2.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Organel",
+   "ciftler": [
+    "Mitokondri = Hücresel solunum, ATP üretimi",
+    "Ribozom = Protein sentezi",
+    "Kloroplast = Fotosentez",
+    "Golgi = Paketleme ve salgılama"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Organel 2",
+   "ciftler": [
+    "Çekirdek = Kalıtım merkezi",
+    "Endoplazmik retikulum = Madde taşıma",
+    "Lizozom = Hücre içi sindirim",
+    "Koful = Depolama"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Protein",
+   "yonerge": "Salgı proteininin yolculuğunu sırala.",
+   "sira": [
+    "Çekirdekte bilgi hazırlanır.",
+    "Ribozomda protein sentezlenir.",
+    "Endoplazmik retikulumda taşınır.",
+    "Golgide paketlenir.",
+    "Hücre dışına salgılanır."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Hücre",
+   "yonerge": "Bitki hücresine özgü yapıları sırala.",
+   "sira": [
+    "Hücre duvarı",
+    "Kloroplast",
+    "Büyük merkezi koful"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Mitokondri",
+   "metin": "Hücrenin enerji santrali [mitokondri] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.9.2.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Ribozom",
+   "metin": "Protein sentezi [ribozomda|ribozom] gerçekleşir."
+  },
+  {
+   "kazanim": "BİY.9.2.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Lizozom",
+   "metin": "Hücre içi sindirimi [lizozom] gerçekleştirir."
+  },
+  {
+   "kazanim": "BİY.9.2.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Geçiş",
+   "ciftler": [
+    "Difüzyon = Çoktan aza, enerji harcamadan",
+    "Osmoz = Suyun seçici geçirgen zardan geçişi",
+    "Aktif taşıma = Azdan çoğa, ATP harcanır",
+    "Endositoz = Büyük moleküllerin zarla içeri alınması"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Tür",
+   "ciftler": [
+    "Pasif taşıma = Enerji harcanmaz",
+    "Aktif taşıma = Enerji harcanır",
+    "Fagositoz = Katı parçacık alımı",
+    "Ekzositoz = Hücre dışına salgılama"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Madde geçişini sınıflandırmayı sırala.",
+   "sira": [
+    "Taşınan maddenin büyüklüğüne bak.",
+    "Derişim farkının yönünü belirle.",
+    "Enerji harcanıp harcanmadığına bak.",
+    "Geçiş türünü adlandır."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Osmoz",
+   "yonerge": "Tuzlu suya konan hücrede olanları sırala.",
+   "sira": [
+    "Hücre dışı daha yoğun.",
+    "Su hücreden dışarı çıkar.",
+    "Hücre büzülür.",
+    "Bitki hücresinde plazmoliz görülür."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Osmoz",
+   "metin": "Suyun seçici geçirgen zardan geçişine [osmoz] denir."
+  },
+  {
+   "kazanim": "BİY.9.2.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Aktif",
+   "metin": "Az yoğundan çok yoğuna enerji harcanarak yapılan taşımaya [aktif] taşıma denir."
+  },
+  {
+   "kazanim": "BİY.9.2.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Fagositoz",
+   "metin": "Hücrenin katı parçacıkları yutmasına [fagositoz] denir."
+  },
+  {
+   "kazanim": "BİY.9.2.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Deney",
+   "ciftler": [
+    "Yumurta zarı = Seçici geçirgen zar modeli",
+    "Patates dilimi = Osmoz gözlemi",
+    "Mürekkep damlası = Difüzyon gözlemi",
+    "Tuzlu ve saf su = Derişim farkı"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Sonuç",
+   "ciftler": [
+    "Patates tuzlu suda = Kütle kaybeder",
+    "Patates saf suda = Kütle kazanır",
+    "Sıcak suda mürekkep = Daha hızlı yayılır",
+    "Soğuk suda mürekkep = Daha yavaş yayılır"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Patates",
+   "yonerge": "Patates osmoz deneyini sırala.",
+   "sira": [
+    "Eşit kütlede patates dilimleri hazırla.",
+    "Birini saf suya, birini tuzlu suya koy.",
+    "Bir saat bekle.",
+    "Kütleleri tartıp karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Difüzyon",
+   "yonerge": "Mürekkebin suda difüzyonunu sırala.",
+   "sira": [
+    "Bardağa su koy.",
+    "Bir damla mürekkep damlat.",
+    "Mürekkebin yayıldığını izle.",
+    "Su homojen renge ulaşır."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Seçici",
+   "metin": "Bazı maddeleri geçirip bazılarını geçirmeyen zara seçici [geçirgen] zar denir."
+  },
+  {
+   "kazanim": "BİY.9.2.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Sıcak",
+   "metin": "Sıcaklık arttıkça difüzyon [hızlanır|artar] ve yayılma kolaylaşır."
+  },
+  {
+   "kazanim": "BİY.9.2.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Kayıp",
+   "metin": "Tuzlu suya konan patates dilimi [kütle|su] kaybeder."
+  },
+  {
+   "kazanim": "BİY.9.2.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Basamak",
+   "ciftler": [
+    "Âlem = En geniş basamak",
+    "Şube = Âlemden sonra",
+    "Cins = Türden bir üst basamak",
+    "Tür = En dar basamak"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Adlandırma",
+   "ciftler": [
+    "İkili adlandırma = Cins ve tür adı",
+    "Linnaeus = Sistemi kuran bilim insanı",
+    "Homo sapiens = İnsanın bilimsel adı",
+    "Latince = Bilimsel adların dili"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Basamak",
+   "yonerge": "Sınıflandırma basamaklarını genişten dara sırala.",
+   "sira": [
+    "Âlem",
+    "Şube",
+    "Sınıf",
+    "Takım",
+    "Aile",
+    "Cins",
+    "Tür"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Anahtar",
+   "yonerge": "Dikotom anahtarla canlı tanımlamayı sırala.",
+   "sira": [
+    "İlk soruyu oku ve canlıya uygun seçeneği seç.",
+    "Seçeneğin yönlendirdiği soruya geç.",
+    "Soruları sırayla cevapla.",
+    "Canlının adına ulaş."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Tür",
+   "metin": "Çiftleştiğinde verimli döl verebilen canlılar aynı [türdendir|tür] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.9.2.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Linnaeus",
+   "metin": "İkili adlandırma sistemini kuran bilim insanı [Linnaeus] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.9.2.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "İnsan",
+   "metin": "İnsanın bilimsel adı Homo [sapiens] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.9.2.5",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Üst âlem",
+   "ciftler": [
+    "Bakteriler = Prokaryot, peptidoglikan duvar",
+    "Arkeler = Prokaryot, aşırı ortamlarda yaşayabilir",
+    "Ökaryotlar = Çekirdekli hücre",
+    "Prokaryot = Zarla çevrili çekirdek yok"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.5",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Âlem",
+   "ciftler": [
+    "Bitkiler = Fotosentez yapan ökaryotlar",
+    "Hayvanlar = Tüketici ökaryotlar",
+    "Mantarlar = Ayrıştırıcı ökaryotlar",
+    "Protistler = Çoğu tek hücreli ökaryotlar"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.5",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir canlıyı üst âleme yerleştirmeyi sırala.",
+   "sira": [
+    "Hücrede çekirdek var mı bak.",
+    "Yoksa prokaryot de.",
+    "Hücre duvarı ve yaşam ortamıyla bakteri mi arke mi ayır.",
+    "Çekirdek varsa ökaryot de."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.5",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Ökaryot",
+   "yonerge": "Ökaryot âlemleri basitten karmaşığa sırala (genel olarak).",
+   "sira": [
+    "Protistler",
+    "Mantarlar",
+    "Bitkiler",
+    "Hayvanlar"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Prokaryot",
+   "metin": "Zarla çevrili çekirdeği olmayan hücrelere [prokaryot] hücre denir."
+  },
+  {
+   "kazanim": "BİY.9.2.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Arke",
+   "metin": "Kaplıca gibi aşırı ortamlarda yaşayan prokaryotlar genellikle [arkeler|arke] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.9.2.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Mantar",
+   "metin": "Ölü organizmaları ayrıştıran ökaryotlar genellikle [mantarlar|mantar] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.9.2.6",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Biyoçeşitlilik",
+   "ciftler": [
+    "Genetik çeşitlilik = Tür içindeki farklılıklar",
+    "Tür çeşitliliği = Bir bölgedeki tür sayısı",
+    "Ekosistem çeşitliliği = Farklı yaşam alanları",
+    "Endemik tür = Yalnız belirli bir bölgede yaşayan tür"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.6",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Türkiye",
+   "ciftler": [
+    "Anadolu = Üç bitki coğrafyası bölgesinin kesişimi",
+    "Ters lale = Türkiye’de doğal olarak yetişen nadir bitki",
+    "Van kedisi = Türkiye’ye özgü ırk",
+    "Kelaynak = Nesli tehlike altındaki kuş"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.6",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Tehdit",
+   "yonerge": "Biyoçeşitliliği tehdit eden süreci sırala.",
+   "sira": [
+    "Yaşam alanı tahrip edilir.",
+    "Tür sayıları azalır.",
+    "Besin zinciri bozulur.",
+    "Ekosistem dengesi zayıflar."
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.6",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Düzey",
+   "yonerge": "Biyoçeşitlilik düzeylerini küçükten büyüğe sırala.",
+   "sira": [
+    "Genetik çeşitlilik",
+    "Tür çeşitliliği",
+    "Ekosistem çeşitliliği"
+   ]
+  },
+  {
+   "kazanim": "BİY.9.2.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Endemik",
+   "metin": "Yalnızca belirli bir bölgede yaşayan türlere [endemik] tür denir."
+  },
+  {
+   "kazanim": "BİY.9.2.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Zengin",
+   "metin": "Türkiye biyoçeşitlilik açısından [zengin] bir ülkedir."
+  },
+  {
+   "kazanim": "BİY.9.2.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Gen",
+   "metin": "Tür içindeki kalıtsal farklılıklara [genetik] çeşitlilik denir."
+  }
+ ]
+}

@@ -1,0 +1,1581 @@
+{
+ "paket": "11. sınıf Biyoloji · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "BİY.11.1.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Tepki",
+   "ciftler": [
+    "Uyaran = Canlıda tepki oluşturan etken",
+    "Reseptör = Uyaranı algılayan yapı",
+    "Efektör = Tepkiyi gerçekleştiren yapı",
+    "Tepki = Uyarana verilen cevap"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Canlı",
+   "ciftler": [
+    "Bitki = Hormon ve büyüme ile tepki",
+    "Hayvan = Sinir ve hormonlarla tepki",
+    "Tek hücreli = Hücre düzeyinde tepki",
+    "Bakteri = Kimyasala doğru hareket"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Yol",
+   "yonerge": "Uyarandan tepkiye giden yolu sırala.",
+   "sira": [
+    "Uyaran",
+    "Reseptör",
+    "Sinir iletimi",
+    "Merkez",
+    "Efektör",
+    "Tepki"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Farklı canlıların tepkilerinden genelleme yapmayı sırala.",
+   "sira": [
+    "Bitkinin ışığa yönelmesini gözle.",
+    "Hayvanın sese tepkisini gözle.",
+    "Tek hücrelinin kimyasala hareketini gözle.",
+    "Tüm canlıların uyarana tepki verdiği sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Reseptör",
+   "metin": "Uyaranı algılayan yapıya [reseptör|almaç] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Efektör",
+   "metin": "Tepkiyi gerçekleştiren kas ya da bezlere [efektör] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Uyaran",
+   "metin": "Canlıda tepki oluşturan etkene [uyaran] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hormon",
+   "ciftler": [
+    "Oksin = Hücre uzaması, yönelme",
+    "Giberellin = Gövde uzaması ve çimlenme",
+    "Sitokinin = Hücre bölünmesi",
+    "Etilen = Meyve olgunlaşması"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Muzun elmayla olgunlaşması = Etilen",
+    "Bitkinin ışığa eğilmesi = Oksin",
+    "Tohumun çimlenmesi = Giberellin",
+    "Yaprak dökümü ve dormansi = Absisik asit"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Oksin",
+   "yonerge": "Oksinin bitkiyi ışığa yöneltmesini sırala.",
+   "sira": [
+    "Işık bitkiye bir yandan gelir.",
+    "Oksin gölge tarafta birikir.",
+    "Gölge taraftaki hücreler daha çok uzar.",
+    "Bitki ışığa doğru eğilir."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Meyve",
+   "yonerge": "Etilenin meyve olgunlaşmasına etkisini sırala.",
+   "sira": [
+    "Olgun meyve etilen salgılar.",
+    "Etilen havaya yayılır.",
+    "Yanındaki ham meyveler etilen alır.",
+    "Ham meyveler daha hızlı olgunlaşır."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Etilen",
+   "metin": "Meyve olgunlaşmasını hızlandıran gaz hormon [etilen] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.1.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Oksin",
+   "metin": "Bitkinin ışığa yönelmesini sağlayan hormon [oksin] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.1.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Absisik",
+   "metin": "Yaprak dökümü ve tohum dormansisinde [absisik asit|absisik] etkilidir."
+  },
+  {
+   "kazanim": "BİY.11.1.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hareket",
+   "ciftler": [
+    "Tropizma = Yönelme, uyaranın yönüne bağlı",
+    "Nasti = Irganım, yöne bağlı değil",
+    "Fototropizma = Işığa yönelme",
+    "Gravitropizma = Yerçekimine yönelme"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Kökün aşağı uzaması = Pozitif gravitropizma",
+    "Gövdenin ışığa uzanması = Pozitif fototropizma",
+    "Küstüm otunun yaprak kapatması = Sismonasti",
+    "Lalenin sıcakta açılması = Termonasti"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir bitki hareketini sınıflandırmayı sırala.",
+   "sira": [
+    "Uyaranı belirle.",
+    "Hareketin uyaran yönüne bağlı olup olmadığına bak.",
+    "Bağlıysa tropizma, değilse nasti de.",
+    "Uyaran türüne göre adlandır."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Sarılma",
+   "yonerge": "Sarmaşığın bir desteğe sarılmasını sırala.",
+   "sira": [
+    "Dal desteğe değer.",
+    "Temas tarafındaki hücreler az uzar.",
+    "Karşı taraftaki hücreler çok uzar.",
+    "Dal desteğe sarılır."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Tropizma",
+   "metin": "Uyaranın yönüne bağlı bitki hareketlerine [tropizma] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Nasti",
+   "metin": "Uyaranın yönüne bağlı olmayan bitki hareketlerine [nasti|ırganım] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kök",
+   "metin": "Kökün yerçekimi yönünde büyümesine pozitif [gravitropizma|geotropizma] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Deney",
+   "ciftler": [
+    "Saksı yan yatırılırsa = Gövde yukarı kıvrılır",
+    "Tek yönlü ışık kutusu = Fide ışığa yönelir",
+    "Nemli tarafa kök = Hidrotropizma",
+    "Klinostat = Yerçekimi etkisini dengeler"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Değişken",
+   "ciftler": [
+    "Bağımsız değişken = Işık yönü",
+    "Bağımlı değişken = Fidenin eğilme açısı",
+    "Kontrol grubu = Her yönden eşit ışık alan fide",
+    "Sabit tutulan = Su, sıcaklık, tür"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Fototropizma deneyini sırala.",
+   "sira": [
+    "İki saksıda eşit fide yetiştir.",
+    "Birini tek delikli kutuya koy.",
+    "Diğerini açık ışıkta bırak.",
+    "Birkaç gün sonra eğilmeyi karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Gravitropizma",
+   "yonerge": "Gravitropizma deneyini sırala.",
+   "sira": [
+    "Fasulyeyi nemli pamukta çimlendir.",
+    "Kökler çıkınca kabı yan yatır.",
+    "Birkaç gün bekle.",
+    "Köklerin aşağı kıvrıldığını gözle."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kontrol",
+   "metin": "Her yönden eşit ışık alan fide [kontrol] grubudur."
+  },
+  {
+   "kazanim": "BİY.11.1.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Kökün suya doğru büyümesine [hidrotropizma] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kutu",
+   "metin": "Fototropizma deneyinde tek delikli [kutu] kullanılır."
+  },
+  {
+   "kazanim": "BİY.11.1.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Reseptör",
+   "ciftler": [
+    "Fotoreseptör = Göz, ışık",
+    "Mekanoreseptör = Deri ve kulak, dokunma ve ses",
+    "Kemoreseptör = Dil ve burun, kimyasallar",
+    "Termoreseptör = Deri, sıcaklık"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Organ",
+   "ciftler": [
+    "Göz = Görme",
+    "Kulak = İşitme ve denge",
+    "Burun = Koku",
+    "Dil = Tat"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Göz",
+   "yonerge": "Işığın gözde izlediği yolu sırala.",
+   "sira": [
+    "Kornea",
+    "Göz bebeği",
+    "Mercek",
+    "Retina",
+    "Görme siniri"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Kulak",
+   "yonerge": "Sesin kulakta izlediği yolu sırala.",
+   "sira": [
+    "Kulak kepçesi",
+    "Kulak zarı",
+    "Çekiç, örs, üzengi",
+    "Salyangoz",
+    "İşitme siniri"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Retina",
+   "metin": "Gözde ışığa duyarlı hücrelerin bulunduğu tabakaya [retina|ağ tabaka] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Denge",
+   "metin": "İç kulaktaki yarım daire kanalları [dengeyi|denge] sağlar."
+  },
+  {
+   "kazanim": "BİY.11.1.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kemo",
+   "metin": "Tat ve koku reseptörleri [kemoreseptördür|kemoreseptör] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.1.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Sinir sistemi",
+   "ciftler": [
+    "Ağ sinir sistemi = Denizanası",
+    "Merdiven tipi = Yassı solucan",
+    "Gangliyonlu = Böcekler",
+    "Merkezi sinir sistemi = Omurgalılar"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Analoji",
+   "ciftler": [
+    "Ağ sinir sistemi = Merkezi olmayan ağ",
+    "Beyin = Merkezî bilgisayar",
+    "Sinirler = Kablolar",
+    "Gangliyon = Yerel işlem merkezi"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Karmaşıklık",
+   "yonerge": "Sinir sistemlerini basitten karmaşığa sırala.",
+   "sira": [
+    "Ağ tipi (denizanası)",
+    "Merdiven tipi (yassı solucan)",
+    "Gangliyonlu (böcek)",
+    "Merkezî (omurgalı)"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Analoji",
+   "yonerge": "Analojik akıl yürütmeyi sırala.",
+   "sira": [
+    "Sinir sistemi türlerini incele.",
+    "Günlük hayattan benzer bir sistem bul.",
+    "Benzerlikleri eşleştir.",
+    "Analojinin sınırlarını belirt."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ağ",
+   "metin": "Denizanasında [ağ] tipi sinir sistemi bulunur."
+  },
+  {
+   "kazanim": "BİY.11.1.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Gangliyon",
+   "metin": "Sinir hücre gövdelerinin oluşturduğu düğümlere [gangliyon] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Merkezî",
+   "metin": "Omurgalılarda [merkezî|merkezi] sinir sistemi bulunur."
+  },
+  {
+   "kazanim": "BİY.11.1.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Yapı",
+   "ciftler": [
+    "Beyin = Düşünme ve karar",
+    "Beyincik = Denge ve koordinasyon",
+    "Omurilik soğanı = Solunum ve kalp atışı",
+    "Omurilik = Refleks ve iletim"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Nöron",
+   "ciftler": [
+    "Dendrit = Uyarıyı alır",
+    "Akson = Uyarıyı iletir",
+    "Miyelin kılıf = İletimi hızlandırır",
+    "Sinaps = Nöronlar arası bağlantı"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "İletim",
+   "yonerge": "Nöronda uyarının iletim yönünü sırala.",
+   "sira": [
+    "Dendrit",
+    "Hücre gövdesi",
+    "Akson",
+    "Akson uçları",
+    "Sinaps"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Bölüm",
+   "yonerge": "Sinir sistemi bölümlerini sırala.",
+   "sira": [
+    "Merkezî sinir sistemi: beyin ve omurilik",
+    "Çevresel sinir sistemi",
+    "Somatik sinir sistemi",
+    "Otonom sinir sistemi"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Beyincik",
+   "metin": "Denge ve koordinasyonu [beyincik] sağlar."
+  },
+  {
+   "kazanim": "BİY.11.1.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sinaps",
+   "metin": "İki nöron arasındaki bağlantı bölgesine [sinaps] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Miyelin",
+   "metin": "Aksonu saran ve iletimi hızlandıran yapıya [miyelin] kılıf denir."
+  },
+  {
+   "kazanim": "BİY.11.1.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Refleks",
+   "ciftler": [
+    "Refleks = İstemsiz, hızlı tepki",
+    "Refleks merkezi = Omurilik",
+    "Diz kapağı refleksi = Doğuştan refleks",
+    "Şartlı refleks = Sonradan öğrenilen"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Sıcağa dokununca elini çekmek = Omurilik refleksi",
+    "Göz kırpma = Doğuştan refleks",
+    "Yemek kokusuyla ağız sulanması = Şartlı refleks",
+    "Pavlov’un köpeği = Şartlı refleks deneyi"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Yay",
+   "yonerge": "Refleks yayını sırala.",
+   "sira": [
+    "Reseptör",
+    "Duyu nöronu",
+    "Ara nöron (omurilikte)",
+    "Motor nöron",
+    "Efektör"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Pavlov",
+   "yonerge": "Pavlov deneyini sırala.",
+   "sira": [
+    "Köpeğe yemek verilince salya akar.",
+    "Yemekle birlikte zil çalınır.",
+    "Bu tekrar edilir.",
+    "Sadece zil çalınınca da salya akar."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Merkez",
+   "metin": "Basit reflekslerin merkezi [omuriliktir|omurilik] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.1.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Şartlı",
+   "metin": "Sonradan öğrenilen reflekslere [şartlı|koşullu] refleks denir."
+  },
+  {
+   "kazanim": "BİY.11.1.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "İstemsiz",
+   "metin": "Refleksler [istemsiz] ve hızlı tepkilerdir."
+  },
+  {
+   "kazanim": "BİY.11.1.9",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hareket",
+   "ciftler": [
+    "İskelet = Destek ve kaldıraç",
+    "Kas = Kasılarak hareket ettirir",
+    "Eklem = Kemikler arası bağlantı",
+    "Tendon = Kası kemiğe bağlar"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.9",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Eklem",
+   "ciftler": [
+    "Oynar eklem = Diz, dirsek",
+    "Yarı oynar eklem = Omurlar",
+    "Oynamaz eklem = Kafatası",
+    "Bağ (ligament) = Kemiği kemiğe bağlar"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.9",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Dirsek",
+   "yonerge": "Kolun bükülmesini sırala.",
+   "sira": [
+    "Beyin komut gönderir.",
+    "Sinirler kasa iletir.",
+    "Biseps kasılır, triseps gevşer.",
+    "Dirsek eklemi bükülür."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.9",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Antagonist",
+   "yonerge": "Kolun düzelmesini sırala.",
+   "sira": [
+    "Triseps kasılır.",
+    "Biseps gevşer.",
+    "Ön kol aşağı iner.",
+    "Kol düzelir."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Tendon",
+   "metin": "Kası kemiğe bağlayan yapıya [tendon|kiriş] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Oynamaz",
+   "metin": "Kafatası kemikleri arasında [oynamaz] eklem bulunur."
+  },
+  {
+   "kazanim": "BİY.11.1.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Zıt",
+   "metin": "Birbirine zıt çalışan kaslara [antagonist] kaslar denir."
+  },
+  {
+   "kazanim": "BİY.11.1.10",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kas",
+   "ciftler": [
+    "Sarkomer = Kasın kasılma birimi",
+    "Aktin = İnce iplik",
+    "Miyozin = Kalın iplik",
+    "Kalsiyum = Kasılmayı başlatır"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.10",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kasılma",
+   "ciftler": [
+    "Kasılmada sarkomer = Kısalır",
+    "Aktin ve miyozin = Kayarak üst üste biner",
+    "ATP = Kasılma ve gevşeme için gerekli",
+    "Gevşemede kalsiyum = Depoya geri alınır"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.10",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Kasılma",
+   "yonerge": "Kas kasılmasını sırala.",
+   "sira": [
+    "Sinir uyarısı kasa ulaşır.",
+    "Kalsiyum iyonları serbest kalır.",
+    "Miyozin aktine bağlanıp onu çeker.",
+    "Sarkomer kısalır."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.10",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Yapı",
+   "yonerge": "Kas yapısını büyükten küçüğe sırala.",
+   "sira": [
+    "Kas",
+    "Kas demeti",
+    "Kas lifi (hücre)",
+    "Miyofibril",
+    "Sarkomer"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sarkomer",
+   "metin": "Kasılmanın temel birimine [sarkomer] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kayma",
+   "metin": "Kasılma, aktin ve miyozin ipliklerinin [kaymasıyla|kayması] olur."
+  },
+  {
+   "kazanim": "BİY.11.1.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "ATP",
+   "metin": "Kas kasılması için enerji kaynağı [ATP] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.1.11",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Bağışıklık",
+   "ciftler": [
+    "Doğal bağışıklık = Doğuştan, özelleşmemiş",
+    "Kazanılmış bağışıklık = Sonradan, özelleşmiş",
+    "Aktif bağışıklık = Vücut kendi antikorunu üretir",
+    "Pasif bağışıklık = Hazır antikor alınır"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.11",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Aşı = Yapay aktif bağışıklık",
+    "Hastalığı geçirmek = Doğal aktif bağışıklık",
+    "Anne sütü = Doğal pasif bağışıklık",
+    "Serum = Yapay pasif bağışıklık"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.11",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Savunma",
+   "yonerge": "Vücudun savunma hatlarını sırala.",
+   "sira": [
+    "Deri ve mukozalar",
+    "Fagositler ve iltihap",
+    "Lenfositler ve antikorlar"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.11",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Aşı",
+   "yonerge": "Aşının bağışıklık oluşturmasını sırala.",
+   "sira": [
+    "Zayıflatılmış ya da etkisiz mikrop verilir.",
+    "Bağışıklık sistemi tanır.",
+    "Antikor ve bellek hücreleri üretilir.",
+    "Gerçek mikrop gelince hızlı yanıt verilir."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.11",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Antikor",
+   "metin": "Mikroplara karşı üretilen savunma proteinlerine [antikor] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.11",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Aşı",
+   "metin": "Aşı [aktif] bağışıklık sağlar."
+  },
+  {
+   "kazanim": "BİY.11.1.11",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Serum",
+   "metin": "Hazır antikor veren uygulamaya [serum] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.12",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Alerji",
+   "ciftler": [
+    "Alerjen = Alerjiye yol açan madde",
+    "Histamin = Alerji belirtilerine yol açan madde",
+    "Antihistaminik = Alerji ilacı",
+    "Anafilaksi = Ciddi ve ani alerjik tepki"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.12",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Polen = Saman nezlesi",
+    "Ev tozu akarı = Solunum alerjisi",
+    "Fıstık = Besin alerjisi",
+    "Arı sokması = Böcek alerjisi"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.12",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Oluşum",
+   "yonerge": "Alerjik tepkinin oluşumunu sırala.",
+   "sira": [
+    "Alerjen vücuda girer.",
+    "Bağışıklık sistemi tehlike sanır.",
+    "Histamin salgılanır.",
+    "Kaşıntı, hapşırma gibi belirtiler görülür."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.12",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Acil",
+   "yonerge": "Ciddi alerjik tepkide yapılacakları sırala.",
+   "sira": [
+    "Belirtileri fark et: nefes darlığı, şişlik.",
+    "Hemen 112’yi ara.",
+    "Varsa kişinin adrenalin kalemini kullanmasına yardım et.",
+    "Sağlık ekibi gelene kadar yanında kal."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.1.12",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Alerjen",
+   "metin": "Alerjiye yol açan maddelere [alerjen] denir."
+  },
+  {
+   "kazanim": "BİY.11.1.12",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Histamin",
+   "metin": "Alerji belirtilerinden sorumlu madde [histamin] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.1.12",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Anafilaksi",
+   "metin": "Hayatı tehdit eden ciddi alerjik tepkiye [anafilaksi] denir."
+  },
+  {
+   "kazanim": "BİY.11.2.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Homeostazi",
+   "ciftler": [
+    "Homeostazi = İç ortamın dengede tutulması",
+    "Vücut sıcaklığı = Yaklaşık 37 °C",
+    "Kan şekeri = Dar aralıkta tutulur",
+    "Su dengesi = Böbreklerle düzenlenir"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Önem",
+   "ciftler": [
+    "Enzimler = Uygun sıcaklık ve pH ister",
+    "Hücreler = Uygun su ve tuz dengesi ister",
+    "Denge bozulursa = Hastalık oluşur",
+    "Sürekli düzenleme = Yaşam için şart"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Ter",
+   "yonerge": "Sıcakta vücut sıcaklığının düzenlenmesini sırala.",
+   "sira": [
+    "Vücut ısınır.",
+    "Beyin sıcaklığı algılar.",
+    "Terleme başlar.",
+    "Terin buharlaşmasıyla vücut serinler."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Titreme",
+   "yonerge": "Soğukta vücut sıcaklığının düzenlenmesini sırala.",
+   "sira": [
+    "Vücut soğur.",
+    "Beyin algılar.",
+    "Kaslar titrer.",
+    "Isı üretimi artar."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Homeostazi",
+   "metin": "İç ortamın dengede tutulmasına [homeostazi] denir."
+  },
+  {
+   "kazanim": "BİY.11.2.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sıcaklık",
+   "metin": "İnsan vücut sıcaklığı yaklaşık [37] °C’tır."
+  },
+  {
+   "kazanim": "BİY.11.2.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ter",
+   "metin": "Terin [buharlaşması|buharlaşma] vücudu serinletir."
+  },
+  {
+   "kazanim": "BİY.11.2.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Süreç",
+   "ciftler": [
+    "Kan şekeri düzenlemesi = İnsülin ve glukagon",
+    "Su dengesi = ADH hormonu",
+    "Vücut sıcaklığı = Hipotalamus",
+    "Kan pH’ı = Tampon sistemler ve solunum"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Organ",
+   "ciftler": [
+    "Pankreas = Kan şekeri",
+    "Böbrek = Su ve tuz dengesi",
+    "Akciğer = CO₂ atılımı",
+    "Deri = Sıcaklık düzenleme"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Şeker",
+   "yonerge": "Yemekten sonra kan şekeri düzenlemesini sırala.",
+   "sira": [
+    "Kan şekeri yükselir.",
+    "Pankreas insülin salgılar.",
+    "Hücreler glikozu alır, karaciğer glikojen depolar.",
+    "Kan şekeri normale döner."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Su",
+   "yonerge": "Susuz kalındığında su dengesinin sağlanmasını sırala.",
+   "sira": [
+    "Kanın yoğunluğu artar.",
+    "Hipofizden ADH salgılanır.",
+    "Böbrekler daha çok su geri emer.",
+    "İdrar azalır ve koyulaşır."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "İnsülin",
+   "metin": "Kan şekerini düşüren hormon [insülin] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.2.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Glukagon",
+   "metin": "Kan şekerini yükselten hormon [glukagon] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.2.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "ADH",
+   "metin": "Böbreklerden su geri emilimini artıran hormon [ADH] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.2.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Geri bildirim",
+   "ciftler": [
+    "Negatif geri bildirim = Değişimi tersine çevirir",
+    "Pozitif geri bildirim = Değişimi artırır",
+    "Homeostazide yaygın = Negatif geri bildirim",
+    "Doğum sancısı = Pozitif geri bildirim"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Kan şekeri düzenlemesi = Negatif geri bildirim",
+    "Vücut sıcaklığı düzenlemesi = Negatif, sıcaklığı eski değere döndürür",
+    "Kan pıhtılaşması = Pozitif geri bildirim",
+    "Oksitosin ve doğum = Pozitif, sancıyı artırır"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Negatif",
+   "yonerge": "Negatif geri bildirim döngüsünü sırala.",
+   "sira": [
+    "Normal değerden sapma olur.",
+    "Reseptör algılar.",
+    "Kontrol merkezi yanıt üretir.",
+    "Efektör sapmayı düzeltir."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Pozitif",
+   "yonerge": "Doğumdaki pozitif geri bildirimi sırala.",
+   "sira": [
+    "Bebek rahim ağzına baskı yapar.",
+    "Oksitosin salgılanır.",
+    "Kasılmalar güçlenir.",
+    "Baskı ve oksitosin daha da artar, doğum gerçekleşir."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Negatif",
+   "metin": "Değişimi tersine çeviren mekanizmaya [negatif] geri bildirim denir."
+  },
+  {
+   "kazanim": "BİY.11.2.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Pozitif",
+   "metin": "Kan pıhtılaşması [pozitif] geri bildirime örnektir."
+  },
+  {
+   "kazanim": "BİY.11.2.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Yaygın",
+   "metin": "Homeostazinin sağlanmasında en yaygın mekanizma [negatif] geri bildirimdir."
+  },
+  {
+   "kazanim": "BİY.11.2.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Otonom",
+   "ciftler": [
+    "Sempatik sistem = Stres ve tehlikede aktif",
+    "Parasempatik sistem = Dinlenmede aktif",
+    "Sempatik = Kalp atışını hızlandırır",
+    "Parasempatik = Sindirimi artırır"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hipotalamus",
+   "ciftler": [
+    "Vücut sıcaklığı = Terleme ve titremeyi başlatır",
+    "Açlık ve tokluk = Yeme davranışını düzenler",
+    "Susama = Su içme isteği oluşturur",
+    "Hipofiz bezi = Salgılarını yönlendirir"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Stres",
+   "yonerge": "Tehlike anında sempatik sistemin etkisini sırala.",
+   "sira": [
+    "Tehlike algılanır.",
+    "Sempatik sistem etkinleşir.",
+    "Kalp atışı ve solunum hızlanır.",
+    "Kaslara daha çok kan gider."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Dinlenme",
+   "yonerge": "Yemek sonrası parasempatik etkiyi sırala.",
+   "sira": [
+    "Beden dinlenme hâline geçer.",
+    "Parasempatik sistem etkinleşir.",
+    "Kalp atışı yavaşlar.",
+    "Sindirim hızlanır."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sempatik",
+   "metin": "Stres anında etkinleşen sistem [sempatik] sinir sistemidir."
+  },
+  {
+   "kazanim": "BİY.11.2.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Parasempatik",
+   "metin": "Dinlenme ve sindirimde etkin sistem [parasempatik] sinir sistemidir."
+  },
+  {
+   "kazanim": "BİY.11.2.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Hipotalamus",
+   "metin": "Vücut sıcaklığının kontrol merkezi [hipotalamus] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.2.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Bez",
+   "ciftler": [
+    "Hipofiz = Diğer bezleri yöneten ana bez",
+    "Tiroit = Metabolizma hızı",
+    "Böbrek üstü = Adrenalin ve kortizol",
+    "Pankreas = İnsülin ve glukagon"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hormon",
+   "ciftler": [
+    "Büyüme hormonu = Hipofiz",
+    "Tiroksin = Tiroit",
+    "Adrenalin = Böbrek üstü bezi",
+    "Melatonin = Epifiz, uyku düzeni"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Tiroit",
+   "yonerge": "Tiroit hormon düzenlemesini sırala.",
+   "sira": [
+    "Hipotalamus uyarıcı hormon salgılar.",
+    "Hipofiz TSH salgılar.",
+    "Tiroit tiroksin salgılar.",
+    "Tiroksin artınca hipotalamus ve hipofiz baskılanır."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştır",
+   "yonerge": "Sinir ve hormon iletimini hız yönünden karşılaştırmayı sırala.",
+   "sira": [
+    "Sinir iletimi elektriksel ve kimyasaldır.",
+    "Çok hızlıdır, kısa sürer.",
+    "Hormonlar kanla taşınır.",
+    "Daha yavaş ama uzun süreli etki gösterir."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ana",
+   "metin": "Diğer bezleri yöneten ana bez [hipofiz] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.2.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Adrenalin",
+   "metin": "Stres hormonu [adrenalin] böbrek üstü bezinden salgılanır."
+  },
+  {
+   "kazanim": "BİY.11.2.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Melatonin",
+   "metin": "Uyku düzenini sağlayan hormon [melatonin] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.2.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Dolaşım",
+   "ciftler": [
+    "Kalp = Kanı pompalar",
+    "Atardamar = Kanı kalpten götürür",
+    "Toplardamar = Kanı kalbe getirir",
+    "Kılcal damar = Madde alışverişi"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kan",
+   "ciftler": [
+    "Alyuvar = Oksijen taşır",
+    "Akyuvar = Savunma",
+    "Kan pulcuğu = Pıhtılaşma",
+    "Plazma = Sıvı kısım, madde taşıma"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Büyük",
+   "yonerge": "Büyük kan dolaşımını sırala.",
+   "sira": [
+    "Sol karıncık",
+    "Aort",
+    "Vücut kılcalları",
+    "Toplardamarlar",
+    "Sağ kulakçık"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Küçük",
+   "yonerge": "Küçük kan dolaşımını sırala.",
+   "sira": [
+    "Sağ karıncık",
+    "Akciğer atardamarı",
+    "Akciğer kılcalları",
+    "Akciğer toplardamarı",
+    "Sol kulakçık"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Alyuvar",
+   "metin": "Oksijen taşıyan kan hücresine [alyuvar] denir."
+  },
+  {
+   "kazanim": "BİY.11.2.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kılcal",
+   "metin": "Hücrelerle madde alışverişi [kılcal] damarlarda olur."
+  },
+  {
+   "kazanim": "BİY.11.2.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Aort",
+   "metin": "Vücudun en büyük atardamarı [aort] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.2.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Solunum",
+   "ciftler": [
+    "Alveol = Gaz değişiminin olduğu kese",
+    "Diyafram = Soluk alıp vermede rol oynar",
+    "Hemoglobin = Oksijen taşır",
+    "CO₂ = Kanda çoğunlukla bikarbonat olarak taşınır"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kanıt",
+   "ciftler": [
+    "Egzersizde solunum hızlanır = CO₂ artışına yanıt",
+    "Yüksek rakımda = Alyuvar sayısı artar",
+    "Nefes tutunca = CO₂ birikir, nefes alma isteği artar",
+    "Kan pH’ı = Solunumla düzenlenir"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Soluk alma",
+   "yonerge": "Soluk almayı sırala.",
+   "sira": [
+    "Diyafram kasılır ve düzleşir.",
+    "Göğüs boşluğu genişler.",
+    "Akciğer içi basınç düşer.",
+    "Hava akciğerlere dolar."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Gaz",
+   "yonerge": "Alveolde gaz değişimini sırala.",
+   "sira": [
+    "Alveole oksijenli hava gelir.",
+    "Oksijen kılcal damara geçer.",
+    "CO₂ kandan alveole geçer.",
+    "CO₂ soluk vermeyle atılır."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Alveol",
+   "metin": "Akciğerde gaz değişiminin olduğu keseciklere [alveol] denir."
+  },
+  {
+   "kazanim": "BİY.11.2.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Diyafram",
+   "metin": "Soluk almada kasılıp düzleşen kas [diyafram] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.2.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "CO₂",
+   "metin": "Kanda CO₂ artınca solunum [hızlanır] ve derinleşir."
+  },
+  {
+   "kazanim": "BİY.11.2.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Boşaltım",
+   "ciftler": [
+    "Böbrek = Kanı süzer",
+    "Nefron = Böbreğin işlevsel birimi",
+    "Üreter = İdrarı mesaneye taşır",
+    "Mesane = İdrar kesesi"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Süreç",
+   "ciftler": [
+    "Süzülme = Kandan nefron kanalına",
+    "Geri emilim = Yararlı maddelerin kana dönüşü",
+    "Salgılama = Atıkların kanaldan atılımı",
+    "İdrar = Su, üre, tuzlar"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "İdrar",
+   "yonerge": "İdrar oluşumunu sırala.",
+   "sira": [
+    "Süzülme",
+    "Geri emilim",
+    "Salgılama",
+    "İdrarın toplama kanalına geçmesi"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Yol",
+   "yonerge": "İdrarın vücuttan atılma yolunu sırala.",
+   "sira": [
+    "Böbrek",
+    "Üreter",
+    "Mesane",
+    "Üretra"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Nefron",
+   "metin": "Böbreğin işlevsel birimi [nefron] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.11.2.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Mesane",
+   "metin": "İdrarın biriktiği organa [mesane|idrar kesesi] denir."
+  },
+  {
+   "kazanim": "BİY.11.2.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Geri",
+   "metin": "Glikozun kana geri dönmesine geri [emilim] denir."
+  },
+  {
+   "kazanim": "BİY.11.2.9",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Eş güdüm",
+   "ciftler": [
+    "Egzersiz = Kas, dolaşım ve solunum birlikte çalışır",
+    "Yemek sonrası = Sindirim ve endokrin sistem",
+    "Sıcak ortam = Deri, sinir ve dolaşım sistemi",
+    "Dehidrasyon = Böbrek ve endokrin sistem"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.9",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Sistem",
+   "ciftler": [
+    "Sinir sistemi = Hızlı koordinasyon",
+    "Endokrin sistem = Uzun süreli düzenleme",
+    "Dolaşım sistemi = Taşıma",
+    "Bağışıklık sistemi = Savunma"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.9",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Egzersiz",
+   "yonerge": "Koşu sırasında sistemlerin birlikte çalışmasını sırala.",
+   "sira": [
+    "Kaslar daha çok enerji ister.",
+    "Solunum hızlanır, daha çok oksijen alınır.",
+    "Kalp hızlanır, kaslara daha çok kan gider.",
+    "Terleme artar, sıcaklık düzenlenir."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.9",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Eleştirel",
+   "yonerge": "Sistemlerin eş güdümünü eleştirel değerlendirmeyi sırala.",
+   "sira": [
+    "Bir durumu seç.",
+    "Etkilenen sistemleri listele.",
+    "Sistemler arası bağlantıları göster.",
+    "Bir sistemin bozulmasının diğerlerine etkisini tartış."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Eş güdüm",
+   "metin": "Sistemlerin birlikte uyum içinde çalışmasına [eş güdüm|eşgüdüm] denir."
+  },
+  {
+   "kazanim": "BİY.11.2.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Hızlı",
+   "metin": "Vücutta [sinir] sistemi hızlı koordinasyon sağlar."
+  },
+  {
+   "kazanim": "BİY.11.2.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Taşıma",
+   "metin": "Maddeleri vücutta [dolaşım] sistemi taşır."
+  },
+  {
+   "kazanim": "BİY.11.2.10",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hastalık",
+   "ciftler": [
+    "Diyabet = Kan şekeri düzenlenemez",
+    "Hipotermi = Vücut sıcaklığı çok düşer",
+    "Dehidrasyon = Vücut susuz kalır",
+    "Hipertansiyon = Yüksek tansiyon"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.10",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Önlem",
+   "ciftler": [
+    "Dengeli beslenme = Diyabet riskini azaltır",
+    "Yeterli su içmek = Dehidrasyonu önler",
+    "Tuzu azaltmak = Tansiyonu korur",
+    "Mevsime uygun giyinmek = Hipotermiyi önler"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.10",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Diyabet",
+   "yonerge": "Tip 1 diyabette sorunun oluşumunu sırala.",
+   "sira": [
+    "Pankreas yeterli insülin üretemez.",
+    "Hücreler glikozu alamaz.",
+    "Kan şekeri yükselir.",
+    "İnsülin tedavisi gerekir."
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.10",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Su",
+   "yonerge": "Dehidrasyon belirtilerini hafiften ağıra sırala.",
+   "sira": [
+    "Susama",
+    "Ağız kuruluğu",
+    "Baş ağrısı ve halsizlik",
+    "Bilinç bulanıklığı"
+   ]
+  },
+  {
+   "kazanim": "BİY.11.2.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Diyabet",
+   "metin": "Kan şekerinin düzenlenemediği hastalığa [diyabet|şeker hastalığı] denir."
+  },
+  {
+   "kazanim": "BİY.11.2.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Vücudun aşırı su kaybetmesine [dehidrasyon] denir."
+  },
+  {
+   "kazanim": "BİY.11.2.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Tuz",
+   "metin": "Fazla [tuz] tüketimi yüksek tansiyon riskini artırır."
+  }
+ ]
+}
