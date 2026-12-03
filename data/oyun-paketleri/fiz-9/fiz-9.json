@@ -1,0 +1,1762 @@
+{
+ "paket": "9. sınıf Fizik · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "FİZ.9.1.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Tanım",
+   "ciftler": [
+    "Fizik = Madde ve enerji arasındaki etkileşimi inceleyen bilim",
+    "Gözlem = Olayları duyularla ya da araçlarla izleme",
+    "Deney = Kontrollü koşullarda sınama",
+    "Model = Olayı açıklayan basitleştirilmiş temsil"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Elmanın düşmesi = Kütle çekimi",
+    "Gökkuşağı = Işığın kırılması",
+    "Şimşek = Elektrik boşalması",
+    "Buzun erimesi = Isı alışverişi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Yöntem",
+   "yonerge": "Bilimsel yöntemin adımlarını sırala.",
+   "sira": [
+    "Gözlem yap.",
+    "Problem belirle.",
+    "Hipotez kur.",
+    "Deney yap.",
+    "Sonuçları yorumla."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Örneklerden fizik tanımına ulaşmayı sırala.",
+   "sira": [
+    "Doğadaki olayları gözlemle.",
+    "Ortak noktalarını bul: madde ve enerji.",
+    "Bu olayları inceleyen bilimi düşün.",
+    "Fiziğin tanımını yap."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Tanım",
+   "metin": "Madde ile enerji ve aralarındaki etkileşimi inceleyen bilim [fizik] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.9.1.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Hipotez",
+   "metin": "Bir probleme önerilen sınanabilir geçici açıklamaya [hipotez] denir."
+  },
+  {
+   "kazanim": "FİZ.9.1.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Model",
+   "metin": "Olayları açıklamak için kullanılan basitleştirilmiş temsile [model] denir."
+  },
+  {
+   "kazanim": "FİZ.9.1.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Alt dal",
+   "ciftler": [
+    "Mekanik = Hareket ve kuvvet",
+    "Optik = Işık",
+    "Termodinamik = Isı ve sıcaklık",
+    "Elektromanyetizma = Elektrik ve manyetizma"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Dal 2",
+   "ciftler": [
+    "Atom fiziği = Atomun yapısı",
+    "Nükleer fizik = Çekirdek",
+    "Katıhal fiziği = Katıların yapısı",
+    "Yüksek enerji fiziği = Temel parçacıklar"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir olayı ilgili fizik dalına yerleştirmeyi sırala.",
+   "sira": [
+    "Olayı tanımla.",
+    "Hangi kavramları içerdiğini belirle.",
+    "Kavramlarla ilgili dalı bul.",
+    "Olayı o dala yerleştir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Ölçek",
+   "yonerge": "Alt dalları inceledikleri ölçeğe göre büyükten küçüğe sırala.",
+   "sira": [
+    "Astrofizik",
+    "Mekanik",
+    "Atom fiziği",
+    "Nükleer fizik"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Optik",
+   "metin": "Işık olaylarını inceleyen fizik dalına [optik] denir."
+  },
+  {
+   "kazanim": "FİZ.9.1.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Mekanik",
+   "metin": "Hareket ve kuvveti inceleyen dal [mekanik] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.9.1.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Termodinamik",
+   "metin": "Isı ve sıcaklığı inceleyen dal [termodinamik] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.9.1.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Bilim insanı",
+   "ciftler": [
+    "Isaac Newton = Hareket yasaları",
+    "Albert Einstein = Görelilik kuramı",
+    "Marie Curie = Radyoaktivite",
+    "Galileo Galilei = Serbest düşme deneyleri"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Türk bilim insanı",
+   "ciftler": [
+    "Cahit Arf = Matematik, Arf değişmezi",
+    "Feza Gürsey = Kuramsal fizik",
+    "Erdal İnönü = Grup daralması",
+    "Behram Kurşunoğlu = Birleşik alan kuramı çalışmaları"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Bilim insanlarını yaşadıkları döneme göre sırala.",
+   "sira": [
+    "Galileo Galilei",
+    "Isaac Newton",
+    "Marie Curie",
+    "Albert Einstein"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Deneyim",
+   "yonerge": "Bir bilim insanının deneyiminden çıkarım yapmayı sırala.",
+   "sira": [
+    "Bilim insanını seç.",
+    "Karşılaştığı problemi öğren.",
+    "Problemi nasıl çözdüğünü incele.",
+    "Kendi çalışmalarına uygulanabilir bir ders çıkar."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Newton",
+   "metin": "Hareket yasalarını ortaya koyan bilim insanı Isaac [Newton] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.9.1.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Curie",
+   "metin": "Radyoaktivite çalışmalarıyla iki Nobel alan bilim insanı Marie [Curie] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.9.1.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Gürsey",
+   "metin": "Türk kuramsal fizikçi Feza [Gürsey] parçacık fiziğine katkılar yaptı."
+  },
+  {
+   "kazanim": "FİZ.9.1.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Kurum",
+   "ciftler": [
+    "TÜBİTAK = Bilimsel ve teknolojik araştırmaları destekler",
+    "TÜRKSAT = Uydu haberleşme",
+    "ASELSAN = Savunma elektroniği",
+    "TÜBA = Türkiye Bilimler Akademisi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Meslek",
+   "ciftler": [
+    "Fizik mühendisi = Fiziği teknolojiye uygular",
+    "Medikal fizikçi = Tıpta radyasyon uygulamaları",
+    "Akustik uzmanı = Ses yalıtımı",
+    "Meteorolog = Atmosfer olaylarını inceler"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Araştırma",
+   "yonerge": "Bir kurumda fizikle ilgili çalışmaları araştırmayı sırala.",
+   "sira": [
+    "Kurumu seç.",
+    "Faaliyet alanını öğren.",
+    "Fizikle ilgili projelerini bul.",
+    "Bulgularını sınıfta sun."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Kariyer",
+   "yonerge": "Fizik alanında bir meslek yolunu sırala.",
+   "sira": [
+    "Lisede fen derslerinde başarılı ol.",
+    "Üniversitede fizik ya da mühendislik oku.",
+    "Staj ve proje deneyimi kazan.",
+    "Bir kurumda uzman olarak çalış."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.1.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "TÜBİTAK",
+   "metin": "Bilimsel araştırmaları destekleyen kurumumuz [TÜBİTAK] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.9.1.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Medikal",
+   "metin": "Hastanelerde radyoterapi cihazlarıyla çalışan fizikçiye [medikal] fizikçi denir."
+  },
+  {
+   "kazanim": "FİZ.9.1.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Uydu",
+   "metin": "Türkiye’nin haberleşme uydularını işleten kurum [TÜRKSAT|Türksat] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.9.2.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Temel nicelik",
+   "ciftler": [
+    "Uzunluk = Metre",
+    "Kütle = Kilogram",
+    "Zaman = Saniye",
+    "Elektrik akımı = Amper"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Türetilmiş",
+   "ciftler": [
+    "Hız = m/s",
+    "Kuvvet = Newton",
+    "Enerji = Joule",
+    "Basınç = Pascal"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Temel",
+   "yonerge": "SI temel niceliklerini sırala (yedisi).",
+   "sira": [
+    "Uzunluk",
+    "Kütle",
+    "Zaman",
+    "Elektrik akımı",
+    "Sıcaklık",
+    "Madde miktarı",
+    "Işık şiddeti"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir niceliğin temel mi türetilmiş mi olduğunu belirlemeyi sırala.",
+   "sira": [
+    "Niceliğin birimini yaz.",
+    "Birimin başka birimlerden oluşup oluşmadığına bak.",
+    "Oluşmuyorsa temel nicelik de.",
+    "Oluşuyorsa türetilmiş nicelik de."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Kelvin",
+   "metin": "SI’da sıcaklık birimi [kelvin] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.9.2.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Mol",
+   "metin": "Madde miktarının birimi [mol] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.9.2.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Newton",
+   "metin": "Kuvvet birimi [newton] türetilmiş bir birimdir."
+  },
+  {
+   "kazanim": "FİZ.9.2.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Nicelik",
+   "ciftler": [
+    "Kütle = Skaler",
+    "Hız = Vektörel",
+    "Sıcaklık = Skaler, yalnız büyüklük",
+    "Kuvvet = Vektörel, yön ve büyüklük"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "Skaler = Yalnız büyüklükle ifade edilir",
+    "Vektörel = Büyüklük ve yön gerekir",
+    "Sürat = Hızın skaler karşılığı",
+    "Yol = Yer değiştirmenin skaler karşılığı"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştır",
+   "yonerge": "Skaler ve vektörel nicelikleri karşılaştırmayı sırala.",
+   "sira": [
+    "Niceliği belirle.",
+    "Yalnız sayı ve birimle anlatılıyor mu bak.",
+    "Yön gerekiyorsa vektörel de.",
+    "Gerekmiyorsa skaler de."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Vektör",
+   "yonerge": "Bir vektörün ögelerini sırala.",
+   "sira": [
+    "Başlangıç noktası",
+    "Doğrultu",
+    "Yön",
+    "Büyüklük"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Skaler",
+   "metin": "Yalnızca büyüklükle ifade edilen niceliklere [skaler] nicelik denir."
+  },
+  {
+   "kazanim": "FİZ.9.2.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Vektör",
+   "metin": "Yer değiştirme [vektörel] bir niceliktir."
+  },
+  {
+   "kazanim": "FİZ.9.2.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Sürat",
+   "metin": "Hızın skaler karşılığına [sürat] denir."
+  },
+  {
+   "kazanim": "FİZ.9.2.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Bileşke",
+   "ciftler": [
+    "5 N doğu ve 3 N doğu = 8 N doğu",
+    "5 N doğu ve 3 N batı = 2 N doğu",
+    "4 N kuzey ve 4 N güney = Sıfır",
+    "7 N batı ve 2 N doğu = 5 N batı"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Aynı yön = Büyüklükler toplanır",
+    "Zıt yön = Büyüklükler çıkarılır",
+    "Eşit ve zıt = Bileşke sıfır",
+    "Bileşke yönü = Büyük olanın yönü"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "10 N sağa, 4 N sola, 2 N sağa kuvvetlerin bileşkesini bulmayı sırala.",
+   "sira": [
+    "Sağa olanları topla: 12 N",
+    "Sola olanları topla: 4 N",
+    "Farkı al: 8 N",
+    "Yön: sağa"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Büyüklük",
+   "yonerge": "Bileşkeleri küçükten büyüğe sırala.",
+   "sira": [
+    "6 N ile 6 N zıt",
+    "6 N ile 4 N zıt",
+    "6 N ile 4 N aynı yönde",
+    "6 N ile 6 N aynı yönde"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Zıt",
+   "metin": "Zıt yönlü iki vektörün bileşkesi büyüklüklerin [farkı|farkıdır] kadardır."
+  },
+  {
+   "kazanim": "FİZ.9.2.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Sıfır",
+   "metin": "Eşit büyüklükte zıt yönlü iki kuvvetin bileşkesi [0|sıfır] olur."
+  },
+  {
+   "kazanim": "FİZ.9.2.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Aynı",
+   "metin": "Aynı yönlü 3 N ve 9 N kuvvetin bileşkesi [12] N olur."
+  },
+  {
+   "kazanim": "FİZ.9.2.3",
+   "sinif": 9,
+   "tur": "STEPS",
+   "baslik": "Bileşke",
+   "problem": "15 N doğu, 6 N batı ve 4 N batı yönlü kuvvetlerin bileşkesi kaç N’dur?",
+   "adimlar": [
+    "Batı yönlü toplam = 10",
+    "15 − 10 = 5"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Yöntem",
+   "ciftler": [
+    "Uç uca ekleme = Vektörleri art arda dizmek",
+    "Paralelkenar = Aynı noktadan çizilen vektörlerin köşegeni",
+    "Bileşenlere ayırma = Vektörü x ve y bileşenlerine ayırmak",
+    "Dik vektörler = Pisagor ile bileşke"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "3 N ve 4 N dik = 5 N",
+    "6 N ve 8 N dik = 10 N",
+    "5 N ve 12 N dik = 13 N",
+    "1 N ve 1 N dik = √2 N"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Uç uca",
+   "yonerge": "Uç uca ekleme yöntemini sırala.",
+   "sira": [
+    "Birinci vektörü çiz.",
+    "İkinci vektörün başlangıcını birincinin ucuna koy.",
+    "Diğer vektörleri de aynı şekilde ekle.",
+    "İlk başlangıçtan son uca çizilen vektör bileşkedir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Paralelkenar",
+   "yonerge": "Paralelkenar yöntemini sırala.",
+   "sira": [
+    "İki vektörü aynı başlangıç noktasından çiz.",
+    "Uçlarından paralel çizgiler çiz.",
+    "Paralelkenarı tamamla.",
+    "Başlangıçtan çizilen köşegen bileşkedir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Dik",
+   "metin": "Birbirine dik 9 N ve 12 N kuvvetin bileşkesi [15] N olur."
+  },
+  {
+   "kazanim": "FİZ.9.2.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Köşegen",
+   "metin": "Paralelkenar yönteminde bileşke [köşegen] ile gösterilir."
+  },
+  {
+   "kazanim": "FİZ.9.2.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Bileşen",
+   "metin": "Bir vektörü x ve y doğrultularında ikiye ayırmaya [bileşenlerine|bileşen] ayırma denir."
+  },
+  {
+   "kazanim": "FİZ.9.2.5",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Kuvvet",
+   "ciftler": [
+    "Kütle çekim kuvveti = En zayıf temel kuvvet",
+    "Elektromanyetik kuvvet = Yüklü parçacıklar arası",
+    "Güçlü nükleer kuvvet = Çekirdeği bir arada tutar",
+    "Zayıf nükleer kuvvet = Radyoaktif bozunma"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.5",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Menzil",
+   "ciftler": [
+    "Kütle çekim = Sonsuz menzil",
+    "Elektromanyetik = Sonsuz menzil, çekme ve itme",
+    "Güçlü nükleer = Çok kısa menzil, çekirdek boyutu",
+    "Zayıf nükleer = Çekirdekten de kısa menzil"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.5",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Güç",
+   "yonerge": "Temel kuvvetleri zayıftan güçlüye sırala.",
+   "sira": [
+    "Kütle çekim",
+    "Zayıf nükleer",
+    "Elektromanyetik",
+    "Güçlü nükleer"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.5",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Örnek",
+   "yonerge": "Günlük hayattaki kuvvetleri temel kuvvete bağlamayı sırala.",
+   "sira": [
+    "Olayı seç: sürtünme.",
+    "Atomlar arası etkileşime in.",
+    "Yüklü parçacıklar arasındaki etkileşimi bul.",
+    "Elektromanyetik kuvvet olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Zayıf",
+   "metin": "Temel kuvvetlerin en zayıfı [kütle çekim|kütle çekimi] kuvvetidir."
+  },
+  {
+   "kazanim": "FİZ.9.2.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Çekirdek",
+   "metin": "Çekirdekteki protonları bir arada tutan kuvvet [güçlü] nükleer kuvvettir."
+  },
+  {
+   "kazanim": "FİZ.9.2.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Sayı",
+   "metin": "Doğada [dört|4] temel kuvvet vardır."
+  },
+  {
+   "kazanim": "FİZ.9.2.6",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Konum = Referans noktasına göre yer",
+    "Yer değiştirme = Son konum ile ilk konum farkı",
+    "Alınan yol = Gidilen toplam uzunluk",
+    "Referans noktası = Konumun ölçüldüğü başlangıç"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.6",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Hız",
+   "ciftler": [
+    "Ortalama hız = Yer değiştirme ÷ zaman",
+    "Ortalama sürat = Alınan yol ÷ zaman",
+    "Anlık hız = Belirli bir andaki hız",
+    "Hız birimi = m/s"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.6",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "4 m doğuya, sonra 3 m kuzeye giden cismin yer değiştirmesini bulmayı sırala.",
+   "sira": [
+    "Hareketleri çiz.",
+    "Dik üçgen oluştuğunu gör.",
+    "Pisagor uygula: √(16 + 9)",
+    "Yer değiştirme 5 m"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.6",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Örneklerden hareket kavramını tanımlamayı sırala.",
+   "sira": [
+    "Hareket eden cisimleri gözlemle.",
+    "Konumlarının değiştiğini fark et.",
+    "Bir referansa göre değişimi ölç.",
+    "Hareketi tanımla: konumun zamanla değişimi."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Yer",
+   "metin": "Bir cismin ilk ve son konumu arasındaki vektöre yer [değiştirme] denir."
+  },
+  {
+   "kazanim": "FİZ.9.2.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Sürat",
+   "metin": "100 m’yi 20 s’de koşan atletin ortalama sürati [5] m/s olur."
+  },
+  {
+   "kazanim": "FİZ.9.2.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Referans",
+   "metin": "Konumun ölçüldüğü başlangıç noktasına [referans] noktası denir."
+  },
+  {
+   "kazanim": "FİZ.9.2.7",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Hareket",
+   "ciftler": [
+    "Öteleme = Cismin bütün noktalarının aynı yönde kayması",
+    "Dönme = Bir eksen etrafında dönme",
+    "Titreşim = Denge konumu etrafında gidip gelme",
+    "Düzgün doğrusal = Sabit hızla düz çizgide hareket"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.7",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Asansör = Öteleme hareketi",
+    "Dönme dolap = Dönme hareketi",
+    "Gitar teli = Titreşim hareketi",
+    "Dünya = Hem dönme hem dolanma"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.7",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir hareketi sınıflandırmayı sırala.",
+   "sira": [
+    "Hareketin yörüngesine bak.",
+    "Hızın değişip değişmediğine bak.",
+    "Bir eksen ya da denge noktası var mı incele.",
+    "Hareket türünü adlandır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.7",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Yörünge",
+   "yonerge": "Yörünge türlerini sırala: doğrusal, dairesel, salınım.",
+   "sira": [
+    "Doğrusal: düz yolda giden tren",
+    "Dairesel: atlıkarınca",
+    "Salınım: salıncak"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.2.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Titreşim",
+   "metin": "Denge konumu etrafında gidip gelme hareketine [titreşim] denir."
+  },
+  {
+   "kazanim": "FİZ.9.2.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Dönme",
+   "metin": "Bir eksen etrafında yapılan harekete [dönme] hareketi denir."
+  },
+  {
+   "kazanim": "FİZ.9.2.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Düzgün",
+   "metin": "Sabit hızla düz bir çizgide yapılan harekete düzgün [doğrusal] hareket denir."
+  },
+  {
+   "kazanim": "FİZ.9.3.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Basınç",
+   "ciftler": [
+    "Basınç = Birim yüzeye dik etki eden kuvvet",
+    "Birim = Pascal",
+    "Yüzey küçülürse = Basınç artar",
+    "Kuvvet artarsa = Basınç da orantılı büyür"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Bıçağın keskin olması = Küçük yüzey, büyük basınç",
+    "Kar ayakkabısı = Geniş yüzey, küçük basınç",
+    "Çivi ucu sivri = Kolay batma",
+    "Kamyon tekerleği çok = Yolu korumak"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "200 N ağırlığındaki kutunun 0,5 m² yüzeye yaptığı basıncı bulmayı sırala.",
+   "sira": [
+    "Basınç bağıntısı: kuvvet ÷ alan",
+    "200 ÷ 0,5",
+    "400",
+    "Basınç 400 Pa"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştır",
+   "yonerge": "Aynı tuğlanın yüzey alanı büyükten küçüğe dururken basıncını küçükten büyüğe sırala.",
+   "sira": [
+    "Geniş yüzü üstünde",
+    "Orta yüzü üstünde",
+    "Dar yüzü üstünde"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Pascal",
+   "metin": "Basınç birimi [pascal|Pa] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.9.3.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Alan",
+   "metin": "Kuvvet sabitken yüzey alanı küçülürse basınç [artar] ve daha etkili olur."
+  },
+  {
+   "kazanim": "FİZ.9.3.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Bıçak",
+   "metin": "Keskin bıçak küçük yüzeyle büyük [basınç] uygular."
+  },
+  {
+   "kazanim": "FİZ.9.3.1",
+   "sinif": 9,
+   "tur": "STEPS",
+   "baslik": "Basınç",
+   "problem": "600 N ağırlığındaki öğrenci 0,03 m²’lik ayakkabı tabanıyla yere kaç Pa basınç uygular?",
+   "adimlar": [
+    "600 ÷ 0,03 = 20000",
+    "Basınç (Pa) = 20000"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Sıvı basıncı",
+   "ciftler": [
+    "Derinlik artarsa = Basınç artar",
+    "Yoğunluk artarsa = Aynı derinlikte basınç büyür",
+    "Kap şekli = Basıncı etkilemez",
+    "Bağıntı = Yoğunluk × g × derinlik"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Barajın tabanı kalın = Derinde basınç büyük",
+    "Dalgıç kulak ağrısı = Derinlikle basınç artışı",
+    "Bileşik kaplar = Sıvı aynı seviyede",
+    "Su kulesi = Yükseklikle basınç sağlar"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "2 m derinlikte suyun basıncını bulmayı sırala (yoğunluk 1000 kg/m³, g 10).",
+   "sira": [
+    "Bağıntı: yoğunluk × g × h",
+    "1000 × 10 × 2",
+    "20 000",
+    "20 000 Pa"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Derinlik",
+   "yonerge": "Su içinde noktaları basıncı küçükten büyüğe sırala.",
+   "sira": [
+    "0,5 m derinlik",
+    "1 m derinlik",
+    "3 m derinlik",
+    "10 m derinlik"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Şekil",
+   "metin": "Sıvı basıncı kabın [şekline|şekli] bağlı değildir."
+  },
+  {
+   "kazanim": "FİZ.9.3.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Baraj",
+   "metin": "Barajlar derinlikle artan basınç nedeniyle tabanda daha [kalın] yapılır."
+  },
+  {
+   "kazanim": "FİZ.9.3.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Bileşik",
+   "metin": "Bileşik kaplarda sıvı yüzeyleri aynı [seviyede|seviye] olur."
+  },
+  {
+   "kazanim": "FİZ.9.3.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Uygulama",
+   "ciftler": [
+    "Hidrolik fren = Pascal ilkesi",
+    "Hidrolik kriko = Küçük kuvvetle büyük yük kaldırma",
+    "Su kulesi = Derinlik basıncıyla dağıtım",
+    "Damar içi serum = Yükseklik farkıyla akış"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Pascal",
+   "ciftler": [
+    "Kapalı kaptaki sıvıya uygulanan basınç = Her yöne aynen iletilir",
+    "Küçük piston = Küçük kuvvet",
+    "Büyük piston = Büyük kuvvet",
+    "Alan oranı = Kuvvet kazancı"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Kriko",
+   "yonerge": "Hidrolik krikonun çalışmasını sırala.",
+   "sira": [
+    "Küçük pistona kuvvet uygulanır.",
+    "Sıvıda basınç oluşur.",
+    "Basınç büyük pistona iletilir.",
+    "Büyük piston yükü kaldırır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgula",
+   "yonerge": "Bir uygulamada sıvı basıncının rolünü sorgulamayı sırala.",
+   "sira": [
+    "Uygulamayı seç.",
+    "Sıvının nerede kullanıldığını bul.",
+    "Basıncın nasıl iletildiğini açıkla.",
+    "Hangi ilkeye dayandığını yaz."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Pascal",
+   "metin": "Kapalı kaptaki sıvıya uygulanan basıncın her yöne aynen iletilmesine [Pascal] ilkesi denir."
+  },
+  {
+   "kazanim": "FİZ.9.3.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Fren",
+   "metin": "Otomobil frenleri [hidrolik] sistemle çalışır."
+  },
+  {
+   "kazanim": "FİZ.9.3.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Kazanç",
+   "metin": "Büyük pistonun alanı küçüğün 10 katıysa kuvvet [10] katına çıkar."
+  },
+  {
+   "kazanim": "FİZ.9.3.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Açık hava",
+   "ciftler": [
+    "Torricelli = Açık hava basıncını ölçtü",
+    "Barometre = Açık hava basıncı ölçer",
+    "Deniz seviyesinde = 76 cmHg",
+    "Yükseklik arttıkça = Basınç azalır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Pipetle içmek = Açık hava basıncı sıvıyı iter",
+    "Vantuz = Basınç farkıyla yapışır",
+    "Dağda suyun erken kaynaması = Düşük basınç",
+    "Kulak tıkanması uçakta = Basınç değişimi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Torricelli",
+   "yonerge": "Torricelli deneyini sırala.",
+   "sira": [
+    "Bir ucu kapalı cam boruyu cıvayla doldur.",
+    "Ağzını kapatıp cıva dolu kaba ters çevir.",
+    "Cıva bir miktar iner.",
+    "Deniz seviyesinde 76 cm’de durur."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Yükseklik",
+   "yonerge": "Yerleri açık hava basıncı büyükten küçüğe sırala.",
+   "sira": [
+    "Deniz kıyısı",
+    "Ankara",
+    "Erzurum",
+    "Ağrı Dağı zirvesi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Ölçer",
+   "metin": "Açık hava basıncını ölçen alete [barometre] denir."
+  },
+  {
+   "kazanim": "FİZ.9.3.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Cıva",
+   "metin": "Deniz seviyesinde açık hava basıncı [76] cm cıva yüksekliğine eşittir."
+  },
+  {
+   "kazanim": "FİZ.9.3.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Kaynama",
+   "metin": "Yükseklerde basınç azaldığı için su daha [düşük] sıcaklıkta kaynar."
+  },
+  {
+   "kazanim": "FİZ.9.3.5",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Değişken",
+   "ciftler": [
+    "Batan hacim artarsa = Kaldırma kuvveti artar",
+    "Sıvı yoğunluğu artarsa = Cisim daha çok kaldırılır",
+    "Cismin kütlesi = Tek başına belirleyici değil",
+    "Derinlik (tamamen batmış) = Kaldırma kuvvetini değiştirmez"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.5",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Deney",
+   "ciftler": [
+    "Bağımsız değişken = Değiştirilen",
+    "Bağımlı değişken = Ölçülen",
+    "Kontrol değişkeni = Sabit tutulan",
+    "Dinamometre = Kuvvet ölçer"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.5",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Kaldırma kuvvetine sıvı yoğunluğunun etkisini inceleyen deneyi sırala.",
+   "sira": [
+    "Cismi havada dinamometreyle tart.",
+    "Cismi suya tamamen batırıp tart.",
+    "Cismi tuzlu suya tamamen batırıp tart.",
+    "Ağırlık kayıplarını karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.5",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Hacim",
+   "yonerge": "Batan hacmin etkisini incelemeyi sırala.",
+   "sira": [
+    "Cismi havada tart.",
+    "Yarısını suya batırıp tart.",
+    "Tamamını suya batırıp tart.",
+    "Kaldırma kuvvetlerini karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Ölçer",
+   "metin": "Kuvveti ölçen alete [dinamometre] denir."
+  },
+  {
+   "kazanim": "FİZ.9.3.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Yoğunluk",
+   "metin": "Sıvının yoğunluğu arttıkça kaldırma kuvveti [artar] ve cisim daha hafif görünür."
+  },
+  {
+   "kazanim": "FİZ.9.3.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Kontrol",
+   "metin": "Deneyde sabit tutulan değişkene [kontrol] değişkeni denir."
+  },
+  {
+   "kazanim": "FİZ.9.3.6",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "İlişki",
+   "ciftler": [
+    "Kaldırma kuvveti = Alt ve üst yüzey basınç kuvvetleri farkı",
+    "Arşimet ilkesi = Kaldırma kuvveti, taşırılan sıvının ağırlığına eşit",
+    "Yüzen cisim = Kaldırma kuvveti ağırlığa eşit",
+    "Batan cisim = Ağırlık kaldırma kuvvetinden büyük"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.6",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Durum",
+   "ciftler": [
+    "Cisim yoğunluğu sıvıdan küçük = Yüzer",
+    "Cisim yoğunluğu sıvıya eşit = Askıda kalır",
+    "Cisim yoğunluğu sıvıdan büyük = Batar",
+    "Gemi = Geniş hacimle yüzer"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.6",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Çıkarım",
+   "yonerge": "Kaldırma kuvvetinin basınçtan kaynaklandığını göstermeyi sırala.",
+   "sira": [
+    "Sıvıya bir küp batır.",
+    "Alt yüzeydeki basıncın daha büyük olduğunu fark et.",
+    "Alt ve üst kuvvetlerin farkını al.",
+    "Bu farkın kaldırma kuvveti olduğunu söyle."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.6",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Yoğunluk",
+   "yonerge": "Cisimleri suda yoğunluğa göre yüzen cisimden batana sırala.",
+   "sira": [
+    "Mantar",
+    "Buz",
+    "Su dolu kapalı şişe",
+    "Demir bilye"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Arşimet",
+   "metin": "Kaldırma kuvveti taşırılan sıvının [ağırlığına|ağırlığı] eşittir."
+  },
+  {
+   "kazanim": "FİZ.9.3.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Askı",
+   "metin": "Yoğunluğu sıvıya eşit cisim sıvıda [askıda] kalır."
+  },
+  {
+   "kazanim": "FİZ.9.3.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Fark",
+   "metin": "Kaldırma kuvveti alt ve üst yüzeylere etki eden basınç kuvvetlerinin [farkıdır|farkı] olarak bulunur."
+  },
+  {
+   "kazanim": "FİZ.9.3.7",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Akış",
+   "ciftler": [
+    "Kesit alanı küçülürse = Akışkan sürati artar",
+    "Sürat artarsa = Çeperdeki basınç azalır",
+    "Geniş boru = Yavaş akış, yüksek basınç",
+    "Dar boru = Hızlı akış, düşük basınç"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.7",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Hortumun ucunu sıkmak = Su hızlanır",
+    "Uçak kanadı = Üstte hızlı hava, kaldırma",
+    "Rüzgârda çatının uçması = Üstte düşük basınç",
+    "Yan yana iki gemi = Aradaki hızlı su, birbirine çekilme"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.7",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Hortum",
+   "yonerge": "Hortum ucunu sıkınca olanları sırala.",
+   "sira": [
+    "Kesit alanı küçülür.",
+    "Su hızlanır.",
+    "Su daha uzağa fışkırır.",
+    "Debi sabit kalır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.7",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Kanat",
+   "yonerge": "Uçak kanadında kaldırma kuvvetinin oluşumunu sırala.",
+   "sira": [
+    "Hava kanadın üstünde daha hızlı akar.",
+    "Üstte basınç azalır.",
+    "Altta basınç daha büyük kalır.",
+    "Basınç farkı kanadı yukarı iter."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.3.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Dar",
+   "metin": "Akışkan dar kesitte [hızlanır|daha hızlı akar] ve basıncı düşer."
+  },
+  {
+   "kazanim": "FİZ.9.3.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Basınç",
+   "metin": "Akışkanın sürati arttıkça çeperlere yaptığı basınç [azalır] ve düşer."
+  },
+  {
+   "kazanim": "FİZ.9.3.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Bernoulli",
+   "metin": "Akışkan sürati ile basınç ilişkisini açıklayan ilke [Bernoulli] ilkesidir."
+  },
+  {
+   "kazanim": "FİZ.9.4.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "İç enerji = Taneciklerin toplam enerjisi",
+    "Sıcaklık = Taneciklerin ortalama kinetik enerjisinin göstergesi",
+    "Isı = Sıcaklık farkıyla aktarılan enerji",
+    "Termometre = Sıcaklık ölçer"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Birim",
+   "ciftler": [
+    "Isı = Joule ya da kalori",
+    "Sıcaklık (SI) = Kelvin",
+    "Günlük sıcaklık = Santigrat derece",
+    "İç enerji = Joule"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Isı ve sıcaklık ayrımını deneyimlerden çıkarmayı sırala.",
+   "sira": [
+    "Aynı sıcaklıktaki bir bardak ve bir kova su düşün.",
+    "Kovanın daha çok iç enerjisi olduğunu fark et.",
+    "Sıcaklık eşit, iç enerji farklı.",
+    "Sıcaklık ile iç enerjinin farklı kavramlar olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Akış",
+   "yonerge": "Isı akışının yönünü sırala.",
+   "sira": [
+    "Sıcak cisim",
+    "Isı akışı",
+    "Soğuk cisim"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Isı",
+   "metin": "Sıcaklık farkı nedeniyle aktarılan enerjiye [ısı] denir."
+  },
+  {
+   "kazanim": "FİZ.9.4.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Kelvin",
+   "metin": "SI’da sıcaklık birimi [kelvin] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.9.4.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Çevirme",
+   "metin": "0 °C yaklaşık [273] K’dir."
+  },
+  {
+   "kazanim": "FİZ.9.4.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Model",
+   "ciftler": [
+    "Q = m × c × ΔT",
+    "Öz ısı = 1 g maddenin sıcaklığını 1 °C artırmak için gereken ısı",
+    "Isı sığası = m × c",
+    "Suyun öz ısısı = 1 cal/g°C"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Karşılaştırma",
+   "ciftler": [
+    "Öz ısısı büyük = Geç ısınır, geç soğur",
+    "Öz ısısı küçük = Çabuk ısınır, çabuk soğur",
+    "Deniz kıyısı = Ilıman iklim",
+    "Kum = Çabuk ısınır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "200 g suyun sıcaklığını 20 °C artırmak için gereken ısıyı bulmayı sırala.",
+   "sira": [
+    "Bağıntı: m × c × ΔT",
+    "200 × 1 × 20",
+    "4 000",
+    "4 000 cal"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Isınma",
+   "yonerge": "Aynı ısı verilen eşit kütleli maddeleri sıcaklık artışı küçükten büyüğe sırala.",
+   "sira": [
+    "Su (öz ısı büyük)",
+    "Alüminyum",
+    "Demir",
+    "Bakır (öz ısı küçük)"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Öz ısı",
+   "metin": "Maddeler için ayırt edici olan ısıl özellik [öz ısı|özısı] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.9.4.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Sığa",
+   "metin": "Kütle ile öz ısının çarpımına ısı [sığası] denir."
+  },
+  {
+   "kazanim": "FİZ.9.4.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Deniz",
+   "metin": "Suyun öz ısısı büyük olduğu için kıyılarda iklim [ılıman|ılımlı] olur."
+  },
+  {
+   "kazanim": "FİZ.9.4.2",
+   "sinif": 9,
+   "tur": "STEPS",
+   "baslik": "Isı",
+   "problem": "500 g suyun sıcaklığını 10 °C’tan 30 °C’a çıkarmak için kaç kalori gerekir? (c: 1 cal/g°C)",
+   "adimlar": [
+    "ΔT kaçtır? = 20",
+    "500 × 1 × 20 = 10000"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Hâl değişimi",
+   "ciftler": [
+    "Erime = Katıdan sıvıya",
+    "Donma = Sıvıdan katıya",
+    "Buharlaşma = Sıvıdan gaza",
+    "Yoğuşma = Gazdan sıvıya"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Gizli ısı",
+   "ciftler": [
+    "Erime ısısı = 1 g katının erimesi için gereken ısı",
+    "Buzun erime ısısı = 80 cal/g",
+    "Suyun buharlaşma ısısı = 540 cal/g",
+    "Hâl değişirken sıcaklık = Sabit kalır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Isıtma",
+   "yonerge": "−10 °C buzun 110 °C buhara dönüşmesini sırala.",
+   "sira": [
+    "Buz 0 °C’a ısınır.",
+    "Buz erir, sıcaklık sabit.",
+    "Su 100 °C’a ısınır.",
+    "Su kaynar, sıcaklık sabit.",
+    "Buhar 110 °C’a ısınır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "0 °C’taki 50 g buzu eritmek için gereken ısıyı bulmayı sırala.",
+   "sira": [
+    "Bağıntı: m × L",
+    "50 × 80",
+    "4 000",
+    "4 000 cal"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Sabit",
+   "metin": "Saf madde hâl değiştirirken sıcaklığı [sabit] kalır."
+  },
+  {
+   "kazanim": "FİZ.9.4.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Erime",
+   "metin": "Buzun erime ısısı [80] cal/g olur."
+  },
+  {
+   "kazanim": "FİZ.9.4.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Süblimleşme",
+   "metin": "Katıdan doğrudan gaza geçişe [süblimleşme] denir."
+  },
+  {
+   "kazanim": "FİZ.9.4.3",
+   "sinif": 9,
+   "tur": "STEPS",
+   "baslik": "Erime",
+   "problem": "0 °C’taki 20 g buzu eritmek için kaç kalori gerekir? (L: 80 cal/g)",
+   "adimlar": [
+    "20 × 80 = 1600",
+    "Isı (cal) = 1600"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Denge",
+   "ciftler": [
+    "Isıl denge = Sıcaklıkların eşitlenmesi",
+    "Sıcak cisim = Isı verir",
+    "Soğuk cisim = Isı alır",
+    "Denge sıcaklığı = İki sıcaklık arasında bir değer"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Sıcak çaya soğuk süt = Ilık karışım",
+    "Buzlu içecek = Buz erir, içecek soğur",
+    "Ateş sonrası soğuyan tava = Ortama ısı verir",
+    "Termometrenin beklenmesi = Vücutla dengeye gelme"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem",
+   "yonerge": "Isıl denge deneyini sırala.",
+   "sira": [
+    "Sıcak ve soğuk suyun sıcaklıklarını ölç.",
+    "Suları karıştır.",
+    "Sıcaklığı belli aralıklarla ölç.",
+    "Sıcaklığın sabitlendiği değeri kaydet."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "Eşit kütleli 20 °C ve 60 °C suların denge sıcaklığını bulmayı sırala.",
+   "sira": [
+    "Kütleler ve öz ısılar eşit.",
+    "Verilen ve alınan ısılar eşit.",
+    "Sıcaklıkların ortalamasını al.",
+    "Denge 40 °C"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Denge",
+   "metin": "Sıcaklıkları eşitlenen cisimler ısıl [dengededir|dengede] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.9.4.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Veren",
+   "metin": "Isıl dengeye gelirken sıcak cisim ısı [verir] ve soğur."
+  },
+  {
+   "kazanim": "FİZ.9.4.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Ortalama",
+   "metin": "Eşit kütleli aynı sıvılar karıştırılınca denge sıcaklığı sıcaklıkların [ortalamasıdır|ortalaması] olur."
+  },
+  {
+   "kazanim": "FİZ.9.4.5",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Aktarım",
+   "ciftler": [
+    "İletim = Katılarda tanecikten taneciğe",
+    "Konveksiyon = Akışkanlarda madde akışıyla",
+    "Işıma = Elektromanyetik dalgalarla, boşlukta da",
+    "Yalıtım = Isı aktarımını azaltma"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.5",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Kaşığın ısınması = İletim",
+    "Kalorifer odayı ısıtır = Konveksiyon",
+    "Güneş’in Dünya’yı ısıtması = Işıma",
+    "Termos = Üç yolu da azaltır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.5",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir ısı aktarımını sınıflandırmayı sırala.",
+   "sira": [
+    "Ortamın katı, akışkan ya da boşluk olduğunu belirle.",
+    "Madde hareketi var mı bak.",
+    "Temas gerekip gerekmediğine bak.",
+    "Aktarım yolunu adlandır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.5",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Termos",
+   "yonerge": "Termosun ısıyı koruma yollarını sırala.",
+   "sira": [
+    "Vakumlu duvar iletimi ve konveksiyonu azaltır.",
+    "Parlak yüzey ışımayı yansıtır.",
+    "Kapak üstten kaçışı önler.",
+    "Sıcaklık uzun süre korunur."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Işıma",
+   "metin": "Boşlukta da gerçekleşen ısı aktarımı [ışıma] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.9.4.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Konveksiyon",
+   "metin": "Akışkanlarda madde hareketiyle olan aktarıma [konveksiyon|taşıma] denir."
+  },
+  {
+   "kazanim": "FİZ.9.4.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "İletim",
+   "metin": "Katılarda tanecikten taneciğe olan aktarıma [iletim] denir."
+  },
+  {
+   "kazanim": "FİZ.9.4.6",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Etken",
+   "ciftler": [
+    "Madde cinsi = Metaller hızlı iletir",
+    "Kesit alanı = Kalın çubuk daha çok iletir",
+    "Uzunluk = Uzun çubuk yavaş iletir",
+    "Sıcaklık farkı = Fark büyükse iletim hızlı"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.6",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Tencere metalden = İyi iletken",
+    "Tencere sapı plastikten = Yalıtkan",
+    "Yün kazak = Hava hapseder, yalıtır",
+    "Çift cam = Yalıtım sağlar"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.6",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Madde cinsinin iletim hızına etkisini incelemeyi sırala.",
+   "sira": [
+    "Eşit boyutta bakır, demir ve cam çubuk al.",
+    "Uçlarına mum damlatıp raptiye yapıştır.",
+    "Diğer uçları aynı anda ısıt.",
+    "Raptiyelerin düşme sırasını gözle."
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.6",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "İletkenlik",
+   "yonerge": "Maddeleri ısı iletkenliği yüksekten düşüğe sırala.",
+   "sira": [
+    "Bakır",
+    "Alüminyum",
+    "Demir",
+    "Cam",
+    "Tahta"
+   ]
+  },
+  {
+   "kazanim": "FİZ.9.4.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Metal",
+   "metin": "Metaller ısıyı [iyi|hızlı] iletir."
+  },
+  {
+   "kazanim": "FİZ.9.4.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Uzunluk",
+   "metin": "Çubuk uzadıkça ısı iletim hızı [azalır] ve geç ısınır."
+  },
+  {
+   "kazanim": "FİZ.9.4.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Yün",
+   "metin": "Yün kazak aradaki [havayı|hava] hapsederek yalıtım sağlar."
+  }
+ ]
+}

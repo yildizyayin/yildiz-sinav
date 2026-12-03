@@ -1,0 +1,1979 @@
+{
+ "paket": "12. sınıf Fizik · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "FİZ.12.1.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Tork",
+   "ciftler": [
+    "Tork = Kuvvet × dönme eksenine dik uzaklık",
+    "Birim = N·m",
+    "Kuvvet eksenden geçerse = Tork sıfır",
+    "Kuvvet kolu uzarsa = Tork artar"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Kapı kolu menteşeden uzakta = Kolay açılır",
+    "Uzun anahtar = Cıvatayı kolay söker",
+    "Tahterevalli = Torkların dengesi",
+    "Direksiyon simidi büyük = Az kuvvetle döner"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "20 N kuvvet 0,5 m uzaktan dik uygulanınca torku bulmayı sırala.",
+   "sira": [
+    "Bağıntı: kuvvet × dik uzaklık",
+    "20 × 0,5",
+    "10",
+    "10 N·m"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Tork modeline ulaşmayı sırala.",
+   "sira": [
+    "Kapıyı menteşeye yakın it.",
+    "Kapıyı menteşeden uzak it.",
+    "Uzaktan itmenin kolay olduğunu gör.",
+    "Dönme etkisinin kuvvet ve uzaklığa bağlı olduğunu çıkar."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kol",
+   "metin": "Kuvvet kolu uzadıkça tork [artar] ve dönme kolaylaşır."
+  },
+  {
+   "kazanim": "FİZ.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Eksen",
+   "metin": "Dönme ekseninden geçen kuvvetin torku [0|sıfır] olur."
+  },
+  {
+   "kazanim": "FİZ.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "Torkun birimi [N·m|Nm|newton metre] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.12.1.1",
+   "sinif": 12,
+   "tur": "STEPS",
+   "baslik": "Tork",
+   "problem": "40 N kuvvet 0,25 m uzaktan dik uygulanırsa tork kaç N·m’dir?",
+   "adimlar": [
+    "40 × 0,25 = 10",
+    "Tork = 10"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Denge",
+   "ciftler": [
+    "Öteleme dengesi = Net kuvvet sıfır",
+    "Dönme dengesi = Net tork sıfır",
+    "Kütle merkezi = Kütlenin ortalama konumu",
+    "Ağırlık merkezi = Ağırlığın etki noktası"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kanıt",
+   "ciftler": [
+    "İpte asılı cisim = Ağırlık merkezi ipin uzantısında",
+    "Cetvel parmakta dengede = Destek ağırlık merkezinin altında",
+    "Kule eğik ama devrilmiyor = Ağırlık merkezi tabanın üstünde",
+    "Alçak araç = Kararlı denge"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Bulma",
+   "yonerge": "Düzensiz bir levhanın ağırlık merkezini bulmayı sırala.",
+   "sira": [
+    "Levhayı bir noktadan as ve çekül çizgisi çiz.",
+    "Başka bir noktadan as ve yeni çizgi çiz.",
+    "Çizgilerin kesişimini bul.",
+    "Kesişim ağırlık merkezidir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kararlılık",
+   "yonerge": "Denge türlerini sırala.",
+   "sira": [
+    "Kararlı denge: çanaktaki bilye",
+    "Kararsız denge: tepedeki bilye",
+    "Nötr denge: düz zemindeki bilye"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Dönme",
+   "metin": "Dönme dengesi için net [tork] sıfır olmalıdır."
+  },
+  {
+   "kazanim": "FİZ.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kararlı",
+   "metin": "Ağırlık merkezi alçak olan cisimler daha [kararlıdır|kararlı] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Destek",
+   "metin": "Bir cisim ağırlık merkezinden [desteklenirse|desteklenince] dengede kalır."
+  },
+  {
+   "kazanim": "FİZ.12.1.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Momentum = Kütle × hız",
+    "İtme = Kuvvet × etki süresi",
+    "İtme = Momentum değişimi",
+    "Birim = kg·m/s"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Hava yastığı = Süreyi uzatır, kuvveti azaltır",
+    "Diz bükerek yere inmek = Çarpma kuvvetini azaltır",
+    "Kask = Çarpma süresini uzatır",
+    "Beyzbolda topa uzun vurmak = İtme artar"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "0,5 kg top 10 m/s’den durursa momentum değişimini bulmayı sırala.",
+   "sira": [
+    "İlk momentum: 0,5 × 10",
+    "5 kg·m/s",
+    "Son momentum: 0",
+    "Değişim büyüklüğü 5 kg·m/s"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Güvenlik",
+   "yonerge": "Hava yastığının etkisini sırala.",
+   "sira": [
+    "Çarpışmada momentum değişimi aynıdır.",
+    "Hava yastığı durma süresini uzatır.",
+    "Kuvvet azalır.",
+    "Yaralanma azalır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "İtme",
+   "metin": "Kuvvet ile etki süresinin çarpımına [itme|impuls] denir."
+  },
+  {
+   "kazanim": "FİZ.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Süre",
+   "metin": "Momentum değişimi sabitken süre uzarsa kuvvet [azalır] ve küçülür."
+  },
+  {
+   "kazanim": "FİZ.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Momentum",
+   "metin": "2 kg kütle 3 m/s hızla gidiyorsa momentumu [6] kg·m/s olur."
+  },
+  {
+   "kazanim": "FİZ.12.1.3",
+   "sinif": 12,
+   "tur": "STEPS",
+   "baslik": "Kuvvet",
+   "problem": "1 000 kg’lık araba 20 m/s’den 4 s’de durursa ortalama kuvvet kaç N’dur?",
+   "adimlar": [
+    "Momentum değişimi (kg·m/s) kaçtır? = 20000",
+    "20000 ÷ 4 = 5000"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Korunum",
+   "ciftler": [
+    "Kapalı sistem = Toplam momentum korunur",
+    "Esnek çarpışma = Kinetik enerji de korunur",
+    "Esnek olmayan = Kinetik enerji korunmaz",
+    "Yapışarak çarpışma = Tamamen esnek olmayan"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Bilardo topları = Yaklaşık esnek çarpışma",
+    "Kil topun duvara yapışması = Esnek olmayan",
+    "Tüfeğin geri tepmesi = Momentum korunumu",
+    "Roket = Gaz geri, roket ileri"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Veri",
+   "yonerge": "Çarpışma verisinden korunumu tahmin etmeyi sırala.",
+   "sira": [
+    "Çarpışmadan önce kütle ve hızları ölç.",
+    "Toplam momentumu hesapla.",
+    "Çarpışmadan sonra ölç ve hesapla.",
+    "Değerlerin eşit olduğunu gör."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "2 kg, 6 m/s ile duran 1 kg’a yapışan cismin ortak hızını bulmayı sırala.",
+   "sira": [
+    "İlk momentum: 12 kg·m/s",
+    "Toplam kütle: 3 kg",
+    "Ortak hız: 12 ÷ 3",
+    "4 m/s"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Korunum",
+   "metin": "Dış kuvvet yoksa toplam [momentum] korunur."
+  },
+  {
+   "kazanim": "FİZ.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Esnek",
+   "metin": "Kinetik enerjinin de korunduğu çarpışmaya [esnek] çarpışma denir."
+  },
+  {
+   "kazanim": "FİZ.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Geri tepme",
+   "metin": "Tüfeğin geri tepmesi momentumun [korunumuyla|korunumu] açıklanır."
+  },
+  {
+   "kazanim": "FİZ.12.1.4",
+   "sinif": 12,
+   "tur": "STEPS",
+   "baslik": "Ortak hız",
+   "problem": "3 kg, 8 m/s hızla duran 1 kg kütleye çarpıp yapışıyor. Ortak hız kaç m/s’dir?",
+   "adimlar": [
+    "İlk momentum = 24",
+    "24 ÷ 4 = 6"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Eylemsizlik momenti",
+   "ciftler": [
+    "Kütle eksenden uzaktaysa = Eylemsizlik momenti büyük",
+    "Kütle eksene yakınsa = Eylemsizlik momenti küçük",
+    "Büyük eylemsizlik momenti = Döndürmek zor",
+    "Bağıntı = Kütle × uzaklığın karesi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "İp cambazının uzun sopası = Dengeyi artırır",
+    "Volan = Dönmeyi düzgünleştirir",
+    "Halka ile disk aynı kütle = Halkanın momenti büyük",
+    "Kollarını açan buz patencisi = Moment artar"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Eylemsizlik momentine ulaşmayı sırala.",
+   "sira": [
+    "Aynı kütleyi eksene yakın yerleştirip döndür.",
+    "Aynı kütleyi eksenden uzağa yerleştirip döndür.",
+    "Uzakken döndürmenin zor olduğunu gör.",
+    "Dağılımın önemli olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Yuvarlanma",
+   "yonerge": "Aynı kütle ve yarıçapta eğik düzlemden yuvarlanan cisimleri yavaştan hızlıya sırala.",
+   "sira": [
+    "Halka",
+    "İçi boş küre",
+    "Dolu disk",
+    "Dolu küre"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Uzaklık",
+   "metin": "Kütle eksenden uzaklaştıkça eylemsizlik momenti [artar] ve döndürmek zorlaşır."
+  },
+  {
+   "kazanim": "FİZ.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Sopa",
+   "metin": "İp cambazı uzun sopayla eylemsizlik [momentini|momenti] artırır."
+  },
+  {
+   "kazanim": "FİZ.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kare",
+   "metin": "Noktasal kütlenin eylemsizlik momenti kütle ile uzaklığın [karesinin|karesi] çarpımıdır."
+  },
+  {
+   "kazanim": "FİZ.12.1.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Korunum",
+   "ciftler": [
+    "Açısal momentum = Eylemsizlik momenti × açısal hız",
+    "Dış tork yoksa = Açısal momentum korunur",
+    "Moment azalırsa = Açısal hız artar",
+    "Moment artarsa = Açısal hız azalır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Kollarını kapatan patenci = Hızlanır",
+    "Kollarını açan patenci = Yavaşlar",
+    "Dalgıcın büzülmesi = Daha çok takla",
+    "Gezegen Güneş’e yaklaşınca = Yörüngede hızı artar"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Patenci",
+   "yonerge": "Patencinin dönüşünü sırala.",
+   "sira": [
+    "Kolları açık yavaş döner.",
+    "Kollarını göğsüne çeker.",
+    "Eylemsizlik momenti azalır.",
+    "Açısal hızı artar."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Açısal momentum korunumuna ulaşmayı sırala.",
+   "sira": [
+    "Dönen sandalyede ağırlıklarla otur.",
+    "Kolları açıp kapat.",
+    "Hızın değiştiğini gözle.",
+    "Çarpımın sabit kaldığını çıkar."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.1.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Hız",
+   "metin": "Eylemsizlik momenti azalınca açısal hız [artar] ve dönüş hızlanır."
+  },
+  {
+   "kazanim": "FİZ.12.1.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Tork",
+   "metin": "Dış [tork] yoksa açısal momentum korunur."
+  },
+  {
+   "kazanim": "FİZ.12.1.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Gezegen",
+   "metin": "Gezegenler Güneş’e yaklaşınca [hızlanır|hızlanırlar] çünkü açısal momentum korunur."
+  },
+  {
+   "kazanim": "FİZ.12.2.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Yay",
+   "ciftler": [
+    "Yay sabiti = Yayın sertliği",
+    "Uzama = Uygulanan kuvvetle orantılı",
+    "Hooke yasası = Kuvvet, yay sabiti × uzama",
+    "Birim = N/m"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Veri",
+   "ciftler": [
+    "10 N’da 5 cm uzama = k 200 N/m",
+    "20 N’da 4 cm = k 500 N/m",
+    "6 N’da 6 cm = k 100 N/m",
+    "30 N’da 10 cm = k 300 N/m"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Yay sabitini ölçme deneyini sırala.",
+   "sira": [
+    "Yayı bir destekten as.",
+    "Farklı kütleler asıp uzamaları ölç.",
+    "Kuvvet-uzama grafiğini çiz.",
+    "Grafiğin eğiminden yay sabitini bul."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sertlik",
+   "yonerge": "Yayları aynı kuvvette uzama miktarı çoktan aza sırala.",
+   "sira": [
+    "k: 50 N/m",
+    "k: 100 N/m",
+    "k: 200 N/m",
+    "k: 400 N/m"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Hooke",
+   "metin": "Yaydaki uzamanın kuvvetle orantılı olduğunu söyleyen yasa [Hooke] yasasıdır."
+  },
+  {
+   "kazanim": "FİZ.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Sert",
+   "metin": "Yay sabiti büyük olan yay daha [serttir|sert] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "Yay sabitinin birimi [N/m] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.12.2.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Model",
+   "ciftler": [
+    "Seri bağlı iki özdeş yay = Eşdeğer yay sabiti yarıya iner",
+    "Paralel bağlı iki özdeş yay = Eşdeğer yay sabiti iki katına çıkar",
+    "Yay kesilip yarıya indirilirse = Yay sabiti iki katına çıkar",
+    "Grafik eğimi = Yay sabiti"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "k 100, uzama 0,2 m = 20 N",
+    "k 50, kuvvet 10 N = 0,2 m uzama",
+    "k 400, kuvvet 20 N = 0,05 m",
+    "k 250, uzama 0,04 m = 10 N"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "k: 300 N/m yaya 15 N asılınca uzamayı bulmayı sırala.",
+   "sira": [
+    "Bağıntı: uzama, kuvvetin yay sabitine bölümü",
+    "15 ÷ 300",
+    "0,05",
+    "5 cm"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Bağlama",
+   "yonerge": "Eşdeğer yay sabitini küçükten büyüğe sırala (özdeş k’lı yaylar).",
+   "sira": [
+    "İki yay seri",
+    "Tek yay",
+    "İki yay paralel",
+    "Üç yay paralel"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Paralel",
+   "metin": "Özdeş iki yay paralel bağlanırsa eşdeğer yay sabiti [2|iki] katına çıkar."
+  },
+  {
+   "kazanim": "FİZ.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Seri",
+   "metin": "Özdeş iki yay seri bağlanırsa eşdeğer yay sabiti [yarıya|yarı] iner."
+  },
+  {
+   "kazanim": "FİZ.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Uzama",
+   "metin": "k: 200 N/m yaya 10 N uygulanırsa uzama [0,05] m olur."
+  },
+  {
+   "kazanim": "FİZ.12.2.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Enerji",
+   "ciftler": [
+    "Esneklik potansiyel enerjisi = ½ k x²",
+    "Uzama 2 katı = Enerji 4 katı",
+    "Yay sabiti 2 katı = Enerji 2 katı",
+    "Grafik altındaki alan = Depolanan enerji"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "k 100, x 0,1 = 0,5 J",
+    "k 200, x 0,2 = 4 J",
+    "k 400, x 0,1 = 2 J",
+    "k 50, x 0,2 = 1 J"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Yayda depolanan enerjiyi grafikten bulmayı sırala.",
+   "sira": [
+    "Kuvvet-uzama grafiğini çiz.",
+    "Grafiğin doğru olduğunu gör.",
+    "Altındaki üçgenin alanını hesapla.",
+    "½ k x² sonucuna ulaş."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "k: 800 N/m yay 5 cm sıkıştırılınca enerjiyi bulmayı sırala.",
+   "sira": [
+    "x: 0,05 m",
+    "x²: 0,0025",
+    "800 × 0,0025: 2",
+    "½ × 2: 1 J"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kare",
+   "metin": "Yayın uzaması 3 katına çıkarsa depolanan enerji [9|dokuz] katına çıkar."
+  },
+  {
+   "kazanim": "FİZ.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Alan",
+   "metin": "Kuvvet-uzama grafiğinin altındaki alan depolanan [enerjiyi|enerji] verir."
+  },
+  {
+   "kazanim": "FİZ.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Hesap",
+   "metin": "k: 100 N/m yay 0,2 m uzatılırsa [2] J enerji depolar."
+  },
+  {
+   "kazanim": "FİZ.12.2.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Sürtünme işi",
+   "ciftler": [
+    "Sürtünme işi = Sürtünme kuvveti × yol",
+    "Sürtünme işi = Isıya dönüşen enerji",
+    "Yol uzarsa = Sürtünme işi artar",
+    "Sürtünme işi = Mekanik enerjiyi azaltır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "10 N, 5 m = 50 J ısı",
+    "4 N, 20 m = 80 J",
+    "25 N, 4 m = 100 J",
+    "6 N, 10 m = 60 J"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Durma",
+   "yonerge": "Sürtünmeli yüzeyde kayan kutunun enerjisini sırala.",
+   "sira": [
+    "Kutu kinetik enerjiyle kaymaya başlar.",
+    "Sürtünme iş yapar.",
+    "Kinetik enerji ısıya dönüşür.",
+    "Kutu durur."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "8 kg kutu 10 m/s ile kayıp sürtünmeyle durursa ısıya dönüşen enerjiyi bulmayı sırala.",
+   "sira": [
+    "Kinetik enerji: ½ × 8 × 100",
+    "400 J",
+    "Son kinetik enerji 0",
+    "400 J ısıya dönüşür."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Isı",
+   "metin": "Sürtünmenin yaptığı iş [ısıya|ısı] dönüşür."
+  },
+  {
+   "kazanim": "FİZ.12.2.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Mekanik",
+   "metin": "Sürtünmeli ortamda mekanik enerji [azalır] ve korunmaz."
+  },
+  {
+   "kazanim": "FİZ.12.2.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Hesap",
+   "metin": "15 N sürtünme kuvvetine karşı 4 m yol alan cisimde [60] J ısı açığa çıkar."
+  },
+  {
+   "kazanim": "FİZ.12.2.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Dönüşüm",
+   "ciftler": [
+    "Barajdaki su = Potansiyel enerji",
+    "Türbin = Kinetik enerjiyi dönme enerjisine",
+    "Jeneratör = Dönmeyi elektriğe",
+    "Lamba = Elektriği ışık ve ısıya"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Korunum",
+   "ciftler": [
+    "Toplam enerji = Korunur",
+    "Kayıp = Isı olarak çevreye",
+    "Kapalı sistem = Enerji alışverişi yok",
+    "Termodinamiğin birinci yasası = Enerjinin korunumu"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Hidroelektrik",
+   "yonerge": "Hidroelektrik santraldeki enerji zincirini sırala.",
+   "sira": [
+    "Suyun potansiyel enerjisi",
+    "Düşen suyun kinetik enerjisi",
+    "Türbinin dönme enerjisi",
+    "Elektrik enerjisi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Roller coaster",
+   "yonerge": "Sürtünmeli roller coaster’da enerjiyi sırala.",
+   "sira": [
+    "Tepede potansiyel enerji en büyük.",
+    "İnerken kinetik enerjiye dönüşür.",
+    "Sürtünmeyle bir kısmı ısıya gider.",
+    "Sonraki tepe ilkinden alçak olmalıdır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Korunum",
+   "metin": "Enerji yoktan var edilemez, vardan yok edilemez; yalnızca [dönüşür|biçim değiştirir]."
+  },
+  {
+   "kazanim": "FİZ.12.2.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kayıp",
+   "metin": "Dönüşümlerde kaybolan gibi görünen enerji genellikle [ısıya|ısı] dönüşür."
+  },
+  {
+   "kazanim": "FİZ.12.2.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Yasa",
+   "metin": "Enerjinin korunumu termodinamiğin [birinci] yasasıdır."
+  },
+  {
+   "kazanim": "FİZ.12.2.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Verim",
+   "ciftler": [
+    "Verim = Faydalı iş ÷ harcanan enerji",
+    "Verim her zaman = %100’den küçük",
+    "Kayıp = Sürtünme ve ısı",
+    "Verim artırma = Yağlama ve iyi tasarım"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "400 J harcama, 300 J faydalı = %75",
+    "1 000 J, 600 J = %60",
+    "500 J, 450 J = %90",
+    "200 J, 50 J = %25"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "800 J harcayıp 600 J faydalı iş yapan makinenin verimini bulmayı sırala.",
+   "sira": [
+    "Faydalıyı harcanana böl: 600 ÷ 800",
+    "0,75",
+    "100 ile çarp.",
+    "%75"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Verim",
+   "yonerge": "Cihazları tipik verimi düşükten yükseğe sırala.",
+   "sira": [
+    "Akkor ampul",
+    "Benzinli motor",
+    "LED ampul",
+    "Elektrik motoru"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.2.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kayıp",
+   "metin": "Makinelerde verim kaybının başlıca nedeni [sürtünmedir|sürtünme] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.12.2.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Yüzde",
+   "metin": "Bir makinenin verimi her zaman %[100]’den küçüktür."
+  },
+  {
+   "kazanim": "FİZ.12.2.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Yağlama",
+   "metin": "Hareketli parçaları [yağlamak|yağlama] verimi artırır."
+  },
+  {
+   "kazanim": "FİZ.12.2.6",
+   "sinif": 12,
+   "tur": "STEPS",
+   "baslik": "Verim",
+   "problem": "2 000 J harcayıp 1 500 J faydalı iş yapan makinenin verimi yüzde kaçtır?",
+   "adimlar": [
+    "1500 ÷ 2000 = 0,75",
+    "0,75 × 100 = 75"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kırınım",
+   "ciftler": [
+    "Kırınım = Dalganın engel kenarında bükülmesi",
+    "Dar yarık = Kırınım belirgin",
+    "Geniş yarık = Kırınım az",
+    "Dalga boyu büyük = Kırınım fazla"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Kapı arkasından ses duymak = Ses dalgasının kırınımı",
+    "Liman girişinden yayılan dalga = Su dalgasının kırınımı",
+    "Uzun dalga radyo = Dağların ardına ulaşır",
+    "Işıkta kırınım = Çok dar yarıkta görülür"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Su dalgalarında kırınımı incelemeyi sırala.",
+   "sira": [
+    "Dalga leğeninde doğrusal dalgalar oluştur.",
+    "Önüne yarıklı engel koy.",
+    "Yarık genişliğini değiştir.",
+    "Dar yarıkta dalganın daha çok yayıldığını gör."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Yarık",
+   "yonerge": "Yarık genişliklerine göre kırınımı azdan çoğa sırala (dalga boyu sabit).",
+   "sira": [
+    "Çok geniş yarık",
+    "Geniş yarık",
+    "Dar yarık",
+    "Dalga boyu kadar yarık"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Bükülme",
+   "metin": "Dalgaların engel kenarından bükülerek yayılmasına [kırınım] denir."
+  },
+  {
+   "kazanim": "FİZ.12.3.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Dar",
+   "metin": "Yarık genişliği dalga boyuna yaklaştıkça kırınım [artar] ve belirginleşir."
+  },
+  {
+   "kazanim": "FİZ.12.3.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Ses",
+   "metin": "Kapının arkasından ses duymamızın nedeni [kırınımdır|kırınım] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.12.3.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Girişim",
+   "ciftler": [
+    "Yapıcı girişim = Tepe ile tepe üst üste",
+    "Yıkıcı girişim = Tepe ile çukur üst üste",
+    "Dalgalar arası yol farkı tam dalga boyu = Yapıcı girişim",
+    "Yol farkı yarım dalga boyu = Yıkıcı girişim"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Desen",
+   "ciftler": [
+    "Dalga kaynakları yakınlaşırsa = Çizgiler seyrekleşir",
+    "Frekans artarsa = Çizgi sayısı artar",
+    "Düğüm çizgisi = Yıkıcı girişim noktaları",
+    "Dalga katarı = Yapıcı girişim bölgeleri"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Dairesel dalgalarda girişimi incelemeyi sırala.",
+   "sira": [
+    "İki noktasal kaynağı aynı frekansla çalıştır.",
+    "Oluşan deseni gözle.",
+    "Sakin çizgileri (düğüm) belirle.",
+    "Yol farkı ile girişim türünü ilişkilendir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Yol farkı",
+   "yonerge": "Yol farklarını girişim türüne göre sırala: yapıcı, yıkıcı, yapıcı, yıkıcı.",
+   "sira": [
+    "0",
+    "Yarım dalga boyu",
+    "1 dalga boyu",
+    "1,5 dalga boyu"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Yapıcı",
+   "metin": "Tepe ile tepenin üst üste gelmesine [yapıcı] girişim denir."
+  },
+  {
+   "kazanim": "FİZ.12.3.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Yıkıcı",
+   "metin": "Tepe ile çukurun üst üste gelmesine [yıkıcı] girişim denir."
+  },
+  {
+   "kazanim": "FİZ.12.3.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Düğüm",
+   "metin": "Yıkıcı girişimin olduğu sakin çizgilere [düğüm] çizgisi denir."
+  },
+  {
+   "kazanim": "FİZ.12.3.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Young",
+   "ciftler": [
+    "Çift yarık = Işıkta girişim deseni",
+    "Aydınlık saçak = Yapıcı girişim",
+    "Karanlık saçak = Yıkıcı girişim",
+    "Young = Deneyi ilk yapan bilim insanı"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Değişken",
+   "ciftler": [
+    "Dalga boyu artarsa = Saçak aralığı büyür",
+    "Yarıklar arası artarsa = Saçaklar sıklaşır",
+    "Perde uzaklaşırsa = Saçaklar genişler",
+    "Ortam suyla dolarsa = Dalga boyu kısalır, saçaklar daralır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Çift yarık deneyini sırala.",
+   "sira": [
+    "Tek renkli ışık kaynağı kullan.",
+    "Işığı iki dar yarıktan geçir.",
+    "Perdeye düşür.",
+    "Aydınlık ve karanlık saçakları gözle."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Saçak",
+   "yonerge": "Saçak genişliğini artıran değişiklikleri sırala.",
+   "sira": [
+    "Kırmızı ışık kullan.",
+    "Perdeyi uzaklaştır.",
+    "Yarıklar arasını daralt.",
+    "Saçakların genişlediğini gör."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Young",
+   "metin": "Işıkta çift yarık deneyini ilk yapan bilim insanı Thomas [Young] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.12.3.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Dalga",
+   "metin": "Girişim ışığın [dalga] doğasını kanıtlar."
+  },
+  {
+   "kazanim": "FİZ.12.3.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Aydınlık",
+   "metin": "Yapıcı girişimin olduğu yerde [aydınlık] saçak oluşur."
+  },
+  {
+   "kazanim": "FİZ.12.3.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Tek yarık",
+   "ciftler": [
+    "Tek yarık = Ortada geniş aydınlık saçak",
+    "Yarık daralırsa = Merkez saçak genişler",
+    "Dalga boyu artarsa = Kırınım açısı büyür",
+    "Kırınım ağı = Çok sayıda yarık"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "CD yüzeyindeki renkler = Kırınım ağı etkisi",
+    "Sokak lambasına kirpik arasından bakmak = Kırınım",
+    "Kırınım ağı = Spektroskopide kullanılır",
+    "Lazer ve ince saç teli = Kırınım deseni"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Tek yarık kırınım deneyini sırala.",
+   "sira": [
+    "Lazeri dar bir yarığa yönelt.",
+    "Perdeye düşen deseni gözle.",
+    "Yarığı daralt.",
+    "Merkez saçağın genişlediğini kaydet."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Merkez",
+   "yonerge": "Merkez aydınlık saçak genişliğini küçükten büyüğe sırala (yarık sabit).",
+   "sira": [
+    "Mor ışık",
+    "Mavi ışık",
+    "Yeşil ışık",
+    "Kırmızı ışık"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Merkez",
+   "metin": "Tek yarıkta en geniş ve en parlak saçak [merkezdeki|merkez] saçaktır."
+  },
+  {
+   "kazanim": "FİZ.12.3.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Daralma",
+   "metin": "Yarık daraldıkça merkez saçak [genişler] ve yayılır."
+  },
+  {
+   "kazanim": "FİZ.12.3.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "CD",
+   "metin": "CD yüzeyinde görülen renkler kırınım [ağı|ağına] benzer etkiyle oluşur."
+  },
+  {
+   "kazanim": "FİZ.12.3.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Spektrum",
+   "ciftler": [
+    "Radyo dalgaları = En uzun dalga boyu",
+    "Mikrodalga = Fırın ve radar",
+    "Kızılötesi = Isı ışıması",
+    "Gama ışınları = En kısa dalga boyu"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kullanım",
+   "ciftler": [
+    "X ışınları = Röntgen",
+    "Morötesi = Sterilizasyon",
+    "Görünür ışık = Görme",
+    "Gama = Kanser tedavisi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Dalga boyu",
+   "yonerge": "Elektromanyetik dalgaları dalga boyu uzundan kısaya sırala.",
+   "sira": [
+    "Radyo",
+    "Mikrodalga",
+    "Kızılötesi",
+    "Görünür ışık",
+    "Morötesi",
+    "X ışını",
+    "Gama"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Enerji",
+   "yonerge": "Elektromanyetik dalgaları enerji düşükten yükseğe sırala.",
+   "sira": [
+    "Radyo",
+    "Kızılötesi",
+    "Görünür ışık",
+    "Morötesi",
+    "Gama"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Hız",
+   "metin": "Tüm elektromanyetik dalgalar boşlukta [ışık|ışık hızıyla] hızıyla yayılır."
+  },
+  {
+   "kazanim": "FİZ.12.3.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Röntgen",
+   "metin": "Röntgen çekiminde [X] ışınları kullanılır."
+  },
+  {
+   "kazanim": "FİZ.12.3.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Enerji",
+   "metin": "Dalga boyu kısaldıkça elektromanyetik dalganın enerjisi [artar] ve yükselir."
+  },
+  {
+   "kazanim": "FİZ.12.3.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Renk",
+   "ciftler": [
+    "Kırmızı = En uzun görünür dalga boyu",
+    "Mor = En kısa görünür dalga boyu",
+    "Görünür ışık aralığı = Yaklaşık 400-700 nm",
+    "Beyaz ışık = Tüm renklerin karışımı"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Olay",
+   "ciftler": [
+    "Gökyüzünün mavi görünmesi = Kısa dalga boyunun daha çok saçılması",
+    "Gün batımı kızıl = Uzun dalga boyunun ulaşması",
+    "Prizmada renk ayrımı = Dalga boyuna göre farklı kırılma",
+    "Trafik ışığı kırmızı = Uzun dalga boyu uzağa ulaşır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sıra",
+   "yonerge": "Görünür renkleri dalga boyu uzundan kısaya sırala.",
+   "sira": [
+    "Kırmızı",
+    "Turuncu",
+    "Sarı",
+    "Yeşil",
+    "Mavi",
+    "Mor"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Renk ile dalga boyu ilişkisine ulaşmayı sırala.",
+   "sira": [
+    "Beyaz ışığı prizmadan geçir.",
+    "Renklerin farklı açılarda kırıldığını gör.",
+    "Kırılmanın dalga boyuna bağlı olduğunu öğren.",
+    "Her rengin bir dalga boyu aralığı olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Mavi",
+   "metin": "Gökyüzü kısa dalga boylu [mavi] ışığın saçılmasıyla mavi görünür."
+  },
+  {
+   "kazanim": "FİZ.12.3.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kırmızı",
+   "metin": "Görünür ışıkta dalga boyu en uzun renk [kırmızı] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.12.3.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Beyaz",
+   "metin": "Tüm renklerin karışımı [beyaz] ışığı verir."
+  },
+  {
+   "kazanim": "FİZ.12.3.7",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Cihaz",
+   "ciftler": [
+    "Ultrason = Mekanik ses dalgası",
+    "Mikrodalga fırın = Elektromanyetik dalga",
+    "Sonar = Mekanik ses dalgası, deniz altında",
+    "Uzaktan kumanda = Kızılötesi elektromanyetik dalga"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.7",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Cihaz 2",
+   "ciftler": [
+    "Cep telefonu = Radyo ve mikrodalga",
+    "Röntgen = X ışını",
+    "Termal kamera = Kızılötesi",
+    "Radar = Mikrodalga yansıması"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.7",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgula",
+   "yonerge": "Bir cihazdaki dalga türünü sorgulamayı sırala.",
+   "sira": [
+    "Cihazın işlevini belirle.",
+    "Dalganın ortam gerektirip gerektirmediğine bak.",
+    "Mekanik mi elektromanyetik mi olduğunu bul.",
+    "Dalga boyu aralığını tahmin et."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.7",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Ultrason",
+   "yonerge": "Ultrason görüntülemeyi sırala.",
+   "sira": [
+    "Cihaz yüksek frekanslı ses gönderir.",
+    "Ses dokulardan yansır.",
+    "Yansıyan ses algılanır.",
+    "Görüntü oluşturulur."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.3.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Sonar",
+   "metin": "Deniz altında ses dalgalarıyla uzaklık ölçen sisteme [sonar] denir."
+  },
+  {
+   "kazanim": "FİZ.12.3.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kumanda",
+   "metin": "Televizyon kumandası [kızılötesi] ışınla çalışır."
+  },
+  {
+   "kazanim": "FİZ.12.3.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Mekanik",
+   "metin": "Ultrason [mekanik] bir dalgadır."
+  },
+  {
+   "kazanim": "FİZ.12.4.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Planck",
+   "ciftler": [
+    "Planck sabiti = Yaklaşık 6,63 × 10⁻³⁴ J·s",
+    "Kuantum = Enerjinin paketler hâlinde olması",
+    "Foton enerjisi = Planck sabiti × frekans",
+    "Siyah cisim ışıması = Klasik fiziğin açıklayamadığı olay"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Tarih",
+   "ciftler": [
+    "1900 = Planck’ın kuantum hipotezi",
+    "1905 = Einstein’ın fotoelektrik açıklaması",
+    "1913 = Bohr atom modeli",
+    "Modern fizik = Kuantum ve görelilik"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Doğuş",
+   "yonerge": "Modern fiziğin doğuşunu sırala.",
+   "sira": [
+    "Siyah cisim ışıması açıklanamadı.",
+    "Planck enerjinin kuantumlu olduğunu önerdi.",
+    "Einstein ışığın fotonlardan oluştuğunu söyledi.",
+    "Kuantum fiziği gelişti."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Enerji",
+   "yonerge": "Fotonları enerji küçükten büyüğe sırala.",
+   "sira": [
+    "Kızılötesi foton",
+    "Kırmızı foton",
+    "Mavi foton",
+    "Morötesi foton"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kuantum",
+   "metin": "Enerjinin belirli paketler hâlinde olmasına [kuantum] denir."
+  },
+  {
+   "kazanim": "FİZ.12.4.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Planck",
+   "metin": "Kuantum hipotezini 1900’de ortaya atan bilim insanı Max [Planck] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.12.4.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Frekans",
+   "metin": "Foton enerjisi [frekansla|frekans] doğru orantılıdır."
+  },
+  {
+   "kazanim": "FİZ.12.4.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Fotoelektrik",
+   "ciftler": [
+    "Eşik frekansı = Elektron koparmak için gereken en küçük frekans",
+    "Işık şiddeti artarsa = Kopan elektron sayısı artar",
+    "Frekans artarsa = Elektronun kinetik enerjisi artar",
+    "Eşik altında = Şiddet ne olursa olsun elektron kopmaz"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Foton = Işık enerjisi paketi",
+    "İş fonksiyonu = Elektron koparmak için gereken en az enerji",
+    "Fotoelektron = Kopan elektron",
+    "Durdurma gerilimi = Elektronları durduran gerilim"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Fotoelektrik deneyini sırala.",
+   "sira": [
+    "Metal levhaya ışık gönder.",
+    "Eşik frekansından düşükse elektron kopmaz.",
+    "Frekansı eşiğin üstüne çıkar.",
+    "Elektronlar kopar ve akım oluşur."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Foton kavramına ulaşmayı sırala.",
+   "sira": [
+    "Şiddetli kırmızı ışık elektron koparamıyor.",
+    "Zayıf mor ışık elektron koparıyor.",
+    "Enerjinin frekansa bağlı olduğunu çıkar.",
+    "Işığın foton paketleri olduğunu kabul et."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Eşik",
+   "metin": "Elektron koparabilen en küçük frekansa [eşik] frekansı denir."
+  },
+  {
+   "kazanim": "FİZ.12.4.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Şiddet",
+   "metin": "Eşik frekansının üstünde ışık şiddeti artarsa kopan elektron [sayısı] artar."
+  },
+  {
+   "kazanim": "FİZ.12.4.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Einstein",
+   "metin": "Fotoelektrik olayını açıklayarak Nobel alan bilim insanı [Einstein] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.12.4.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Uygulama",
+   "ciftler": [
+    "Güneş paneli = Işıktan elektrik üretir",
+    "Otomatik kapı sensörü = Işık kesilince algılar",
+    "Dijital kamera sensörü = Işığı sinyale çevirir",
+    "Gece görüş cihazı = Fotonları çoğaltır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Fotosel = Işıkla çalışan anahtar",
+    "Işıkölçer = Fotoğrafta pozlama",
+    "Sokak lambası sensörü = Karanlıkta yanar",
+    "Fotoçoğaltıcı tüp = Zayıf ışığı algılar"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Panel",
+   "yonerge": "Güneş panelinin çalışmasını sırala.",
+   "sira": [
+    "Fotonlar yarı iletkene çarpar.",
+    "Elektronlar serbest kalır.",
+    "Elektrik alanı elektronları yönlendirir.",
+    "Akım oluşur."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgula",
+   "yonerge": "Bir fotoelektrik uygulamasını sorgulamayı sırala.",
+   "sira": [
+    "Uygulamayı seç.",
+    "Işığın hangi aşamada rol aldığını bul.",
+    "Fotoelektrik ilkesiyle ilişkilendir.",
+    "Avantaj ve sınırlılıklarını değerlendir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Panel",
+   "metin": "Güneş panelleri [ışık] enerjisini elektrik enerjisine dönüştürür."
+  },
+  {
+   "kazanim": "FİZ.12.4.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Sensör",
+   "metin": "Işık kesilince devreyi tetikleyen düzeneğe [fotosel] denir."
+  },
+  {
+   "kazanim": "FİZ.12.4.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Sokak",
+   "metin": "Sokak lambaları hava [kararınca|karanlıkta] ışık sensörü sayesinde yanar."
+  },
+  {
+   "kazanim": "FİZ.12.4.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Yarı iletken",
+   "ciftler": [
+    "Silisyum = En yaygın yarı iletken",
+    "Diyot = Akımı tek yönde geçirir",
+    "Transistör = Akımı yükseltir ve anahtarlar",
+    "LED = Işık yayan diyot"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Katkılama",
+   "ciftler": [
+    "n tipi = Fazla elektron",
+    "p tipi = Elektron eksikliği, deşik",
+    "p-n eklemi = Diyotun temeli",
+    "Sıcaklık artınca = İletkenlik artar"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Önem",
+   "yonerge": "Yarı iletkenlerin teknolojiye etkisini sırala.",
+   "sira": [
+    "Transistör icat edildi.",
+    "Elektronik devreler küçüldü.",
+    "Entegre devreler ve çipler geliştirildi.",
+    "Bilgisayar ve akıllı telefonlar yaygınlaştı."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "İletkenlik",
+   "yonerge": "Maddeleri elektrik iletkenliği düşükten yükseğe sırala.",
+   "sira": [
+    "Cam (yalıtkan)",
+    "Silisyum (yarı iletken)",
+    "Grafit",
+    "Bakır (iletken)"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Diyot",
+   "metin": "Akımı yalnızca tek yönde geçiren elemana [diyot] denir."
+  },
+  {
+   "kazanim": "FİZ.12.4.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Silisyum",
+   "metin": "En yaygın kullanılan yarı iletken [silisyum|silikon] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.12.4.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "LED",
+   "metin": "Işık yayan diyota [LED] denir."
+  },
+  {
+   "kazanim": "FİZ.12.4.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Süper iletken",
+   "ciftler": [
+    "Süper iletken = Belirli sıcaklık altında direnci sıfır",
+    "Kritik sıcaklık = Süper iletkenliğin başladığı sıcaklık",
+    "Meissner etkisi = Manyetik alanı dışlama",
+    "Soğutma = Genellikle sıvı azot ya da helyum"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kullanım",
+   "ciftler": [
+    "MR cihazı = Güçlü süper iletken mıknatıs",
+    "Maglev treni = Manyetik kaldırma",
+    "Parçacık hızlandırıcı = Güçlü mıknatıslar",
+    "Enerji iletimi = Kayıpsız iletim hedefi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Meissner",
+   "yonerge": "Süper iletken üstünde mıknatısın havada durmasını sırala.",
+   "sira": [
+    "Süper iletken kritik sıcaklığın altına soğutulur.",
+    "Üstüne mıknatıs konur.",
+    "Süper iletken manyetik alanı dışlar.",
+    "Mıknatıs havada asılı kalır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgula",
+   "yonerge": "Süper iletkenlerin önemini sorgulamayı sırala.",
+   "sira": [
+    "Sıfır direncin anlamını düşün.",
+    "Enerji kaybına etkisini değerlendir.",
+    "Soğutma maliyetini tartış.",
+    "Gelecekteki kullanımlarını öngör."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Direnç",
+   "metin": "Süper iletkenlerde kritik sıcaklığın altında direnç [sıfırdır|sıfır|0] olarak bulunur."
+  },
+  {
+   "kazanim": "FİZ.12.4.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "MR",
+   "metin": "Hastanelerdeki [MR] cihazlarında süper iletken mıknatıslar kullanılır."
+  },
+  {
+   "kazanim": "FİZ.12.4.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Soğutma",
+   "metin": "Süper iletkenler genellikle sıvı [azot|helyum] ile soğutulur."
+  },
+  {
+   "kazanim": "FİZ.12.4.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Parçacık",
+   "ciftler": [
+    "Kuark = Proton ve nötronu oluşturan temel parçacık",
+    "Lepton = Elektron ve nötrino ailesi",
+    "Foton = Elektromanyetik kuvvetin taşıyıcısı",
+    "Higgs bozonu = Kütle kazandıran parçacık"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Taşıyıcı",
+   "ciftler": [
+    "Gluon = Güçlü nükleer kuvvet",
+    "W ve Z bozonları = Zayıf nükleer kuvvet",
+    "Foton = Elektromanyetik kuvvet",
+    "Graviton = Kütle çekimi için varsayılan, henüz gözlenmedi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Yapı",
+   "yonerge": "Maddenin yapısını büyükten küçüğe sırala.",
+   "sira": [
+    "Molekül",
+    "Atom",
+    "Çekirdek",
+    "Proton",
+    "Kuark"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Proton",
+   "yonerge": "Protonun kuark yapısını sırala.",
+   "sira": [
+    "Proton üç kuarktan oluşur.",
+    "İki yukarı kuark",
+    "Bir aşağı kuark",
+    "Kuarklar gluonlarla bağlıdır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kuark",
+   "metin": "Proton ve nötronu oluşturan temel parçacıklara [kuark] denir."
+  },
+  {
+   "kazanim": "FİZ.12.4.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Higgs",
+   "metin": "Parçacıklara kütle kazandıran alanla ilişkili parçacık [Higgs] bozonudur."
+  },
+  {
+   "kazanim": "FİZ.12.4.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Elektron",
+   "metin": "Elektron bir [lepton] türüdür."
+  },
+  {
+   "kazanim": "FİZ.12.4.7",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Model",
+   "ciftler": [
+    "Dalton = İçi dolu küre",
+    "Thomson = Üzümlü kek",
+    "Rutherford = Çekirdekli model",
+    "Bohr = Belirli yörüngelerde elektronlar"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.7",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Modern",
+   "ciftler": [
+    "Orbital = Elektronun bulunma olasılığının yüksek olduğu bölge",
+    "Kuantum sayıları = Elektronun durumunu tanımlar",
+    "Heisenberg = Belirsizlik ilkesi",
+    "Schrödinger = Dalga denklemi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.7",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Atom modellerini tarih sırasına koy.",
+   "sira": [
+    "Dalton",
+    "Thomson",
+    "Rutherford",
+    "Bohr",
+    "Modern atom teorisi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.7",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Rutherford",
+   "yonerge": "Rutherford deneyini sırala.",
+   "sira": [
+    "Alfa parçacıkları ince altın levhaya gönderildi.",
+    "Çoğu sapmadan geçti.",
+    "Çok azı geri saçıldı.",
+    "Atomun küçük, yoğun bir çekirdeği olduğu sonucuna varıldı."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Orbital",
+   "metin": "Elektronun bulunma olasılığının yüksek olduğu bölgeye [orbital] denir."
+  },
+  {
+   "kazanim": "FİZ.12.4.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Belirsizlik",
+   "metin": "Konum ve momentumun aynı anda kesin bilinemeyeceğini söyleyen ilke [belirsizlik] ilkesidir."
+  },
+  {
+   "kazanim": "FİZ.12.4.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Çekirdek",
+   "metin": "Atomun çekirdeğini keşfeden bilim insanı [Rutherford] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.12.4.8",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Nükleer",
+   "ciftler": [
+    "Fisyon = Ağır çekirdeğin bölünmesi",
+    "Füzyon = Hafif çekirdeklerin birleşmesi",
+    "Güneş = Füzyonla enerji üretir",
+    "Nükleer santral = Fisyonla enerji üretir"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.8",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Değerlendirme",
+   "ciftler": [
+    "Avantaj = Az yakıtla çok enerji",
+    "Avantaj 2 = Düşük karbon salımı",
+    "Dezavantaj = Radyoaktif atık",
+    "Dezavantaj 2 = Kaza riski"
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.8",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Fisyon",
+   "yonerge": "Nükleer santralde elektrik üretimini sırala.",
+   "sira": [
+    "Uranyum çekirdekleri bölünür.",
+    "Açığa çıkan ısı suyu ısıtır.",
+    "Buhar türbini döndürür.",
+    "Jeneratör elektrik üretir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.8",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgula",
+   "yonerge": "Nükleer enerjiyi sorgulamayı sırala.",
+   "sira": [
+    "Enerji ihtiyacını belirle.",
+    "Avantajları listele.",
+    "Riskleri ve atık sorununu listele.",
+    "Gerekçeli bir görüş oluştur."
+   ]
+  },
+  {
+   "kazanim": "FİZ.12.4.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Füzyon",
+   "metin": "Güneş’te hafif çekirdeklerin birleşmesine [füzyon] denir."
+  },
+  {
+   "kazanim": "FİZ.12.4.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Fisyon",
+   "metin": "Nükleer santrallerde ağır çekirdeklerin bölünmesine [fisyon] denir."
+  },
+  {
+   "kazanim": "FİZ.12.4.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Atık",
+   "metin": "Nükleer santrallerin en büyük sorunlarından biri radyoaktif [atıklardır|atık] olarak bilinir."
+  }
+ ]
+}
