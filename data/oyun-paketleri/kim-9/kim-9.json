@@ -1,0 +1,1654 @@
+{
+ "paket": "9. sınıf Kimya · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "KİM.9.1.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Katkı",
+   "ciftler": [
+    "İlaç sanayi = Hastalık tedavisi",
+    "Gübre = Tarımda verim",
+    "Temizlik maddeleri = Hijyen",
+    "Plastikler = Hafif ve dayanıklı malzeme"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Alan",
+   "ciftler": [
+    "Analitik kimya = Madde bileşimini belirler",
+    "Organik kimya = Karbon bileşikleri",
+    "Biyokimya = Canlılardaki tepkimeler",
+    "Fizikokimya = Fiziksel yasalarla kimya"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Çıkarım",
+   "yonerge": "Kimyanın günlük hayata katkısına dair çıkarım yapmayı sırala.",
+   "sira": [
+    "Günlük kullanılan bir ürünü seç.",
+    "İçeriğini incele.",
+    "Üretiminde kimyanın rolünü araştır.",
+    "Hayatımıza katkısını yaz."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Tarih",
+   "yonerge": "Kimyanın gelişimini sırala.",
+   "sira": [
+    "Simya",
+    "Lavoisier ile modern kimya",
+    "Periyodik tablonun düzenlenmesi",
+    "Nanoteknoloji"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Simya",
+   "metin": "Kimyanın bilim olmadan önceki hâline [simya] denir."
+  },
+  {
+   "kazanim": "KİM.9.1.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Organik",
+   "metin": "Karbon bileşiklerini inceleyen dala [organik] kimya denir."
+  },
+  {
+   "kazanim": "KİM.9.1.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Lavoisier",
+   "metin": "Kütlenin korunumunu ortaya koyan bilim insanı [Lavoisier] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.9.1.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Problem",
+   "ciftler": [
+    "Çamaşır suyu ile tuz ruhu karıştırmak = Zehirli klor gazı",
+    "Kapalı ortamda soba = Karbonmonoksit zehirlenmesi",
+    "Etiketsiz şişe = Yanlışlıkla içme riski",
+    "Pil atıkları = Toprak ve su kirliliği"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Güvenlik",
+   "ciftler": [
+    "Tehlike piktogramı = Maddenin riskini gösterir",
+    "Koruyucu gözlük = Göz sıçramasını önler",
+    "Havalandırma = Gaz birikimini önler",
+    "Atık pil kutusu = Doğru atık yönetimi"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Çözüm",
+   "yonerge": "Evde kimyasal kaynaklı bir problemi çözmeyi sırala.",
+   "sira": [
+    "Problemi belirle.",
+    "Kimyasal nedenini araştır.",
+    "Güvenli çözüm önerileri üret.",
+    "Uygula ve sonucu değerlendir."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Kaza",
+   "yonerge": "Kimyasal göze sıçradığında yapılacakları sırala.",
+   "sira": [
+    "Gözünü ovuşturma.",
+    "Bol suyla en az 15 dakika yıka.",
+    "Kimyasalın etiketini al.",
+    "Sağlık kuruluşuna başvur."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Karıştırma",
+   "metin": "Çamaşır suyu ile asitli temizleyiciler [karıştırılmamalıdır|karıştırılmaz] çünkü zehirli gaz çıkar."
+  },
+  {
+   "kazanim": "KİM.9.1.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Soba",
+   "metin": "Kapalı ortamda yanan soba [karbonmonoksit|karbon monoksit] zehirlenmesine yol açabilir."
+  },
+  {
+   "kazanim": "KİM.9.1.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Etiket",
+   "metin": "Kimyasallar orijinal ve [etiketli] kaplarında saklanmalıdır."
+  },
+  {
+   "kazanim": "KİM.9.1.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Model",
+   "ciftler": [
+    "Dalton = Bölünemez küreler",
+    "Thomson = Üzümlü kek modeli",
+    "Rutherford = Çekirdekli atom",
+    "Bohr = Enerji düzeyleri"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Kanıt",
+   "ciftler": [
+    "Katot ışınları = Elektronun keşfi",
+    "Alfa saçılması = Çekirdeğin keşfi",
+    "Hidrojen spektrumu = Enerji düzeyleri",
+    "Nötronun keşfi = Chadwick"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Atom modellerini tarih sırasına koy.",
+   "sira": [
+    "Dalton",
+    "Thomson",
+    "Rutherford",
+    "Bohr",
+    "Modern atom teorisi"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Değişim",
+   "yonerge": "Bilimsel bilginin değişimini sırala.",
+   "sira": [
+    "Bir model ortaya atılır.",
+    "Yeni deneyler yapılır.",
+    "Model açıklayamadığı veriyle karşılaşır.",
+    "Model geliştirilir ya da değiştirilir."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Elektron",
+   "metin": "Elektronu keşfeden bilim insanı [Thomson] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.9.1.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Nötron",
+   "metin": "Nötronu keşfeden bilim insanı [Chadwick] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.9.1.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Değişir",
+   "metin": "Bilimsel bilgi yeni kanıtlarla [değişebilir] ve gelişir."
+  },
+  {
+   "kazanim": "KİM.9.1.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Orbital",
+   "ciftler": [
+    "s orbitali = Küresel, en fazla 2 elektron",
+    "p orbitali = Üç tane, en fazla 6 elektron",
+    "d orbitali = Beş tane, en fazla 10 elektron",
+    "f orbitali = Yedi tane, en fazla 14 elektron"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Enerji",
+   "ciftler": [
+    "1s = En düşük enerjili",
+    "4s = 3d’den önce dolar",
+    "2p = 2s’den yüksek enerjili",
+    "3d = 4s’den sonra dolar"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Enerji",
+   "yonerge": "Orbitalleri enerji düşükten yükseğe sırala.",
+   "sira": [
+    "1s",
+    "2s",
+    "2p",
+    "3s",
+    "3p",
+    "4s",
+    "3d"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Orbital enerjisini tahmin etmeyi sırala.",
+   "sira": [
+    "Orbitalin baş kuantum sayısını bul.",
+    "Açısal kuantum sayısını bul.",
+    "İkisinin toplamını hesapla (n + l).",
+    "Toplamı küçük olan önce dolar."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Küre",
+   "metin": "s orbitali [küresel] biçimdedir."
+  },
+  {
+   "kazanim": "KİM.9.1.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "p",
+   "metin": "Bir p alt kabuğu en fazla [6] elektron alır."
+  },
+  {
+   "kazanim": "KİM.9.1.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Sıra",
+   "metin": "4s orbitali 3d orbitalinden [önce] dolar."
+  },
+  {
+   "kazanim": "KİM.9.1.5",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Dizilim",
+   "ciftler": [
+    "H (1) = 1s¹",
+    "C (6) = 1s² 2s² 2p²",
+    "Na (11) = 1s² 2s² 2p⁶ 3s¹",
+    "Cl (17) = 1s² 2s² 2p⁶ 3s² 3p⁵"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.5",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Kural",
+   "ciftler": [
+    "Aufbau = Düşük enerjili orbital önce dolar",
+    "Pauli = Bir orbitalde en fazla iki zıt spinli elektron",
+    "Hund = Eş enerjili orbitallere önce tek tek yerleşir",
+    "Değerlik elektronu = Son katmandaki elektronlar"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.5",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Dizilim",
+   "yonerge": "Oksijenin (8) elektron dizilimini yazmayı sırala.",
+   "sira": [
+    "1s’ye 2 elektron yerleştir.",
+    "2s’ye 2 elektron yerleştir.",
+    "Kalan 4 elektronu 2p’ye yerleştir.",
+    "1s² 2s² 2p⁴"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.5",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Hund",
+   "yonerge": "2p³ dizilimini Hund kuralına göre doldurmayı sırala.",
+   "sira": [
+    "Üç p orbitalini çiz.",
+    "Birinci elektronu birinci orbitale koy.",
+    "İkinciyi ikinci orbitale koy.",
+    "Üçüncüyü üçüncü orbitale koy, hepsi tek."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Pauli",
+   "metin": "Bir orbitalde en fazla [2|iki] elektron bulunur."
+  },
+  {
+   "kazanim": "KİM.9.1.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Değerlik",
+   "metin": "Sodyumun değerlik elektron sayısı [1] olur."
+  },
+  {
+   "kazanim": "KİM.9.1.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Hund",
+   "metin": "Eş enerjili orbitallere önce tek tek yerleşme kuralına [Hund] kuralı denir."
+  },
+  {
+   "kazanim": "KİM.9.1.6",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Yer",
+   "ciftler": [
+    "Na (11) = 3. periyot 1A",
+    "Cl (17) = 3. periyot 7A",
+    "O (8) = 2. periyot 6A",
+    "Ne (10) = 2. periyot 8A"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.6",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Blok",
+   "ciftler": [
+    "s bloku = 1A ve 2A",
+    "p bloku = 3A-8A",
+    "d bloku = Geçiş metalleri",
+    "f bloku = Lantanit ve aktinitler"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.6",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Yer bulma",
+   "yonerge": "Bir elementin periyodik tablodaki yerini bulmayı sırala.",
+   "sira": [
+    "Elektron dizilimini yaz.",
+    "En büyük katman numarası periyodu verir.",
+    "Son orbital türü bloku verir.",
+    "Değerlik elektronlarından grubu bul."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.6",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Periyot",
+   "yonerge": "2. periyot elementlerini atom numarasına göre sırala.",
+   "sira": [
+    "Li",
+    "Be",
+    "B",
+    "C",
+    "N",
+    "O",
+    "F",
+    "Ne"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Periyot",
+   "metin": "Elementin katman sayısı [periyot|periyodunu] numarasını verir."
+  },
+  {
+   "kazanim": "KİM.9.1.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Soy gaz",
+   "metin": "8A grubu elementlerine [soy gaz|soygaz] denir."
+  },
+  {
+   "kazanim": "KİM.9.1.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Halojen",
+   "metin": "7A grubu elementlerine [halojen] denir."
+  },
+  {
+   "kazanim": "KİM.9.1.7",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "İyon",
+   "ciftler": [
+    "Na⁺ = 1 elektron vermiş sodyum",
+    "Cl⁻ = 1 elektron almış klor",
+    "Mg²⁺ = 2 elektron vermiş magnezyum",
+    "O²⁻ = 2 elektron almış oksijen"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.7",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Katyon = Pozitif yüklü iyon",
+    "Anyon = Negatif yüklü iyon",
+    "Oktet = Son katmanda 8 elektron",
+    "Dublet = Son katmanda 2 elektron"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.7",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Oluşum",
+   "yonerge": "Sodyum iyonunun oluşumunu sırala.",
+   "sira": [
+    "Sodyumun son katmanında 1 elektron vardır.",
+    "Bu elektronu verir.",
+    "Proton sayısı elektron sayısından fazla olur.",
+    "Na⁺ katyonu oluşur."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.7",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Yük",
+   "yonerge": "İyonları yükü negatiften pozitife sırala.",
+   "sira": [
+    "N³⁻",
+    "O²⁻",
+    "F⁻",
+    "Na⁺",
+    "Mg²⁺"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Katyon",
+   "metin": "Elektron vererek pozitif yüklenen iyona [katyon] denir."
+  },
+  {
+   "kazanim": "KİM.9.1.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Anyon",
+   "metin": "Elektron alarak negatif yüklenen iyona [anyon] denir."
+  },
+  {
+   "kazanim": "KİM.9.1.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Oktet",
+   "metin": "Son katmanda 8 elektron bulunmasına [oktet] kuralı denir."
+  },
+  {
+   "kazanim": "KİM.9.1.8",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Değişim",
+   "ciftler": [
+    "Atom yarıçapı = Grupta aşağı artar",
+    "İyonlaşma enerjisi = Periyotta sağa genelde artar",
+    "Elektronegatiflik = En yüksek flor",
+    "Metalik özellik = Periyotta sola doğru artar"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.8",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "En büyük yarıçap (1A) = Aşağıdaki elementler",
+    "En elektronegatif = F",
+    "En düşük iyonlaşma enerjisi = 1A grubunun altı",
+    "Soy gazlar = Yüksek iyonlaşma enerjisi"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.8",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Yarıçap",
+   "yonerge": "1A grubu elementlerini atom yarıçapı küçükten büyüğe sırala.",
+   "sira": [
+    "Li",
+    "Na",
+    "K",
+    "Rb",
+    "Cs"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.8",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Elektronegatiflik",
+   "yonerge": "2. periyot elementlerini elektronegatiflik küçükten büyüğe sırala.",
+   "sira": [
+    "Li",
+    "B",
+    "C",
+    "N",
+    "O",
+    "F"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.1.8",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Flor",
+   "metin": "Elektronegatifliği en yüksek element [flor|F] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.9.1.8",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Yarıçap",
+   "metin": "Grupta yukarıdan aşağı inildikçe atom yarıçapı [artar] ve büyür."
+  },
+  {
+   "kazanim": "KİM.9.1.8",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "İyonlaşma",
+   "metin": "Atomdan bir elektron koparmak için gereken enerjiye [iyonlaşma] enerjisi denir."
+  },
+  {
+   "kazanim": "KİM.9.2.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Metalik bağ",
+   "ciftler": [
+    "Metalik bağ = Pozitif iyonlar ve serbest elektronlar",
+    "Elektron denizi = Serbest hareket eden elektronlar",
+    "İletkenlik = Serbest elektronlar sayesinde",
+    "Dövülebilirlik = Katmanların kayabilmesi"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "Parlaklık = Işığı yansıtma",
+    "Isı iletkenliği = Elektronların enerji taşıması",
+    "Tel çekilebilirlik = Sünekliğin göstergesi",
+    "Yüksek erime noktası = Güçlü metalik bağ"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Metalik bağ modelini kurmayı sırala.",
+   "sira": [
+    "Metal atomları değerlik elektronlarını ortaya bırakır.",
+    "Pozitif iyonlar düzenli dizilir.",
+    "Elektronlar serbestçe dolaşır.",
+    "İyonlar ile elektron denizi arasında çekim oluşur."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Metallerin ortak özelliklerinden bağ türüne ulaşmayı sırala.",
+   "sira": [
+    "Metallerin iletken olduğunu gözle.",
+    "Dövülebilir olduğunu gözle.",
+    "Serbest elektron varlığını düşün.",
+    "Metalik bağ modelini öner."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Deniz",
+   "metin": "Metalik bağdaki serbest elektronlara elektron [denizi] denir."
+  },
+  {
+   "kazanim": "KİM.9.2.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "İletken",
+   "metin": "Metallerin elektriği iletmesi [serbest] elektronlar sayesindedir."
+  },
+  {
+   "kazanim": "KİM.9.2.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Dövülme",
+   "metin": "Metallerin ince levha hâline gelebilmesine [dövülebilirlik] denir."
+  },
+  {
+   "kazanim": "KİM.9.2.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "İyonik bağ",
+   "ciftler": [
+    "İyonik bağ = Katyon ile anyon arasındaki çekim",
+    "NaCl = Sodyum klorür, iyonik bileşik",
+    "Örgü yapısı = İyonların düzenli dizilimi",
+    "Metal ve ametal = İyonik bağın tipik oluşumu"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "Katı hâlde = Elektriği iletmez",
+    "Suda çözünmüş = Elektriği iletir",
+    "Erime noktası = Yüksek",
+    "Kırılganlık = Darbeyle kırılır"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Oluşum",
+   "yonerge": "NaCl oluşumunu sırala.",
+   "sira": [
+    "Na bir elektron verir, Na⁺ olur.",
+    "Cl bir elektron alır, Cl⁻ olur.",
+    "Zıt yüklü iyonlar birbirini çeker.",
+    "Kristal örgü oluşur."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Bir bileşiğin iyonik olup olmadığını tahmin etmeyi sırala.",
+   "sira": [
+    "Bileşiği oluşturan elementleri belirle.",
+    "Metal ve ametal olup olmadıklarına bak.",
+    "Elektronegatiflik farkını değerlendir.",
+    "Fark büyükse iyonik bağ tahmin et."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Çekim",
+   "metin": "İyonik bağ zıt yüklü iyonlar arasındaki [elektrostatik|çekim] kuvvettir."
+  },
+  {
+   "kazanim": "KİM.9.2.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Çözelti",
+   "metin": "İyonik bileşikler suda çözününce elektriği [iletir] ve ışık yakar."
+  },
+  {
+   "kazanim": "KİM.9.2.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Örgü",
+   "metin": "İyonik katılarda iyonlar düzenli bir [örgü|kristal] yapı oluşturur."
+  },
+  {
+   "kazanim": "KİM.9.2.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Kovalent",
+   "ciftler": [
+    "Kovalent bağ = Elektron ortaklaşması",
+    "Apolar kovalent = Aynı atomlar arası",
+    "Polar kovalent = Farklı ametaller arası",
+    "Tekli bağ = Bir elektron çifti"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.3",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "H₂ = Apolar kovalent bağ",
+    "HCl = Polar kovalent bağ",
+    "O₂ = İkili bağ",
+    "N₂ = Üçlü bağ"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Oluşum",
+   "yonerge": "H₂ molekülünün oluşumunu sırala.",
+   "sira": [
+    "İki hidrojen atomu yaklaşır.",
+    "Her biri 1 elektron getirir.",
+    "Elektronlar ortaklaşa kullanılır.",
+    "Kovalent bağ oluşur."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.3",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Bağ sayısı",
+   "yonerge": "Molekülleri atomlar arası bağ sayısına göre sırala.",
+   "sira": [
+    "H₂ (tekli)",
+    "O₂ (ikili)",
+    "N₂ (üçlü)"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Ortak",
+   "metin": "Kovalent bağda elektronlar [ortaklaşa|ortak] kullanılır."
+  },
+  {
+   "kazanim": "KİM.9.2.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Polar",
+   "metin": "Farklı ametal atomları arasındaki kovalent bağ [polardır|polar] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.9.2.3",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Üçlü",
+   "metin": "N₂ molekülünde [üçlü] bağ bulunur."
+  },
+  {
+   "kazanim": "KİM.9.2.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Lewis",
+   "ciftler": [
+    "H₂O = Oksijende 2 ortaklanmamış çift",
+    "NH₃ = Azotta 1 ortaklanmamış çift",
+    "CH₄ = Karbonda ortaklanmamış çift yok",
+    "CO₂ = İki ikili bağ"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.4",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Nokta = Değerlik elektronu",
+    "Çizgi = Bağ elektron çifti",
+    "Ortaklanmamış çift = Bağa katılmayan elektronlar",
+    "Merkez atom = Genelde en az elektronegatif"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Çizim",
+   "yonerge": "H₂O için Lewis yapısı çizmeyi sırala.",
+   "sira": [
+    "Toplam değerlik elektronunu bul: 8",
+    "Oksijeni merkeze koy.",
+    "Hidrojenleri tekli bağla bağla.",
+    "Kalan 4 elektronu oksijene iki çift olarak koy."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.4",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Değerlik",
+   "yonerge": "Atomları değerlik elektron sayısı azdan çoğa sırala.",
+   "sira": [
+    "H",
+    "C",
+    "N",
+    "O",
+    "F"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Nokta",
+   "metin": "Lewis yapısında noktalar [değerlik] elektronlarını gösterir."
+  },
+  {
+   "kazanim": "KİM.9.2.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Merkez",
+   "metin": "Lewis yapısında merkez atom genellikle en az [elektronegatif] olandır."
+  },
+  {
+   "kazanim": "KİM.9.2.4",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Su molekülünde oksijen üzerinde [2|iki] ortaklanmamış elektron çifti vardır."
+  },
+  {
+   "kazanim": "KİM.9.2.5",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Polarlık",
+   "ciftler": [
+    "H₂O = Polar",
+    "CO₂ = Apolar, simetrik",
+    "NH₃ = Polar, piramit",
+    "CH₄ = Apolar, düzgün dörtyüzlü"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.5",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Polar molekül = Yük dağılımı simetrik değil",
+    "Apolar molekül = Yük dağılımı simetrik",
+    "Dipol = Kısmi pozitif ve negatif uç",
+    "Benzer benzeri çözer = Polar polarda, apolar apolarda çözünür"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.5",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir molekülün polarlığını belirlemeyi sırala.",
+   "sira": [
+    "Bağların polar olup olmadığına bak.",
+    "Molekül geometrisini belirle.",
+    "Simetri olup olmadığını incele.",
+    "Polar ya da apolar olarak sınıfla."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.5",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Çözünme",
+   "yonerge": "Maddeleri suda çözünürlüğü yüksekten düşüğe sırala.",
+   "sira": [
+    "Etil alkol",
+    "Şeker",
+    "Yemeklik yağ"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Çözer",
+   "metin": "\"Benzer benzeri [çözer]\" ilkesine göre polar maddeler polar çözücülerde çözünür."
+  },
+  {
+   "kazanim": "KİM.9.2.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Simetri",
+   "metin": "CO₂ molekülü [simetrik] olduğu için apolardır."
+  },
+  {
+   "kazanim": "KİM.9.2.5",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Su molekülü [polardır|polar] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.9.2.6",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Adlandırma",
+   "ciftler": [
+    "NaCl = Sodyum klorür",
+    "CaO = Kalsiyum oksit",
+    "CO₂ = Karbon dioksit",
+    "H₂O = Su (yaygın ad)"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.6",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Ek",
+   "ciftler": [
+    "Mono = 1",
+    "Di = 2",
+    "Tri = 3",
+    "Tetra = 4"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.6",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Kural",
+   "yonerge": "İyonik bileşik adlandırma kuralını sırala.",
+   "sira": [
+    "Önce katyonun adı yazılır.",
+    "Sonra anyonun adı yazılır.",
+    "Ametal anyonuna \"-ür\" ya da \"-it\" eki gelir.",
+    "Örnek: kalsiyum klorür"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.6",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Molekül",
+   "yonerge": "Kovalent bileşik adlandırmayı sırala: N₂O₄.",
+   "sira": [
+    "Birinci elementin sayısı ön ekiyle: di",
+    "Birinci element adı: azot",
+    "İkinci elementin sayısı ön ekiyle: tetra",
+    "İkinci element adı: oksit"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Ön ek",
+   "metin": "\"Tri\" ön eki [3|üç] sayısını belirtir."
+  },
+  {
+   "kazanim": "KİM.9.2.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Oksit",
+   "metin": "Oksijenle oluşan bileşiklerin adında [oksit] kelimesi geçer."
+  },
+  {
+   "kazanim": "KİM.9.2.6",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Ad",
+   "metin": "NaCl bileşiğinin adı sodyum [klorür] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.9.2.7",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Etkileşim",
+   "ciftler": [
+    "Hidrojen bağı = H ile F, O, N arasında",
+    "Dipol-dipol = Polar moleküller arası",
+    "London kuvvetleri = Tüm moleküller arası, apolarlarda tek etkileşim",
+    "İyon-dipol = Tuzun suda çözünmesi"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.7",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Su molekülleri arası = Hidrojen bağı",
+    "HCl molekülleri arası = Dipol-dipol",
+    "CH₄ molekülleri arası = London kuvvetleri",
+    "Na⁺ ile su arası = İyon-dipol"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.7",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Güç",
+   "yonerge": "Etkileşimleri genelde zayıftan güçlüye sırala.",
+   "sira": [
+    "London kuvvetleri",
+    "Dipol-dipol",
+    "Hidrojen bağı",
+    "İyon-dipol"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.7",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir sistemdeki etkileşimi sınıflandırmayı sırala.",
+   "sira": [
+    "Taneciklerin iyon mu molekül mü olduğuna bak.",
+    "Moleküllerin polarlığını belirle.",
+    "H’nin F, O, N’ye bağlı olup olmadığına bak.",
+    "Etkileşim türünü adlandır."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Hidrojen",
+   "metin": "Su molekülleri arasında [hidrojen] bağı bulunur."
+  },
+  {
+   "kazanim": "KİM.9.2.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "London",
+   "metin": "Apolar moleküller arasında yalnızca [London] kuvvetleri bulunur."
+  },
+  {
+   "kazanim": "KİM.9.2.7",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Zayıf",
+   "metin": "Moleküller arası etkileşimler kimyasal bağlardan daha [zayıftır|zayıf] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.9.2.8",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Katı",
+   "ciftler": [
+    "İyonik katı = NaCl, yüksek erime noktası",
+    "Kovalent ağ katısı = Elmas, çok sert",
+    "Moleküler katı = Buz, düşük erime noktası",
+    "Metalik katı = Demir, iletken"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.8",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "Elmas = En sert doğal madde",
+    "Grafit = Elektriği iletir, kaygan",
+    "Buz = Sudan az yoğun",
+    "Tuz = Kırılgan"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.8",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Erime",
+   "yonerge": "Katıları erime noktası düşükten yükseğe sırala.",
+   "sira": [
+    "Buz",
+    "Şeker",
+    "Sofra tuzu",
+    "Elmas"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.8",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Çıkarım",
+   "yonerge": "Etkileşimin katı özelliğine etkisini çıkarmayı sırala.",
+   "sira": [
+    "Katının taneciklerini belirle.",
+    "Tanecikler arası etkileşimi bul.",
+    "Etkileşim güçlüyse erime noktası yüksek olur.",
+    "Özellikleri buna göre yorumla."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.8",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Elmas",
+   "metin": "En sert doğal madde [elmas] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.9.2.8",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Grafit",
+   "metin": "Karbonun elektriği ileten allotropu [grafit] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.9.2.8",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Buz",
+   "metin": "Buz sudan daha az [yoğundur|yoğun] olduğu için suyun üstünde yüzer."
+  },
+  {
+   "kazanim": "KİM.9.2.9",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Buhar basıncı",
+   "ciftler": [
+    "Sıcaklık artarsa = Buhar basıncı artar",
+    "Moleküller arası etkileşim güçlüyse = Buhar basıncı düşük",
+    "Uçucu sıvı = Yüksek buhar basıncı",
+    "Kabın şekli = Buhar basıncını etkilemez"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.9",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Kolonya = Çabuk buharlaşır, uçucu",
+    "Su = Orta uçuculukta",
+    "Gliserin = Düşük buhar basıncı",
+    "Aseton = Çok uçucu"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.9",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Hipotez",
+   "yonerge": "Buhar basıncına sıcaklığın etkisini inceleyen hipotezi kurmayı sırala.",
+   "sira": [
+    "Problemi belirle: sıcaklık buhar basıncını etkiler mi?",
+    "Hipotez kur: sıcaklık artarsa buhar basıncı artar.",
+    "Deney tasarla.",
+    "Hipotezi verilerle sına."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.9",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Uçuculuk",
+   "yonerge": "Sıvıları buhar basıncı düşükten yükseğe sırala (aynı sıcaklık).",
+   "sira": [
+    "Gliserin",
+    "Su",
+    "Etil alkol",
+    "Aseton"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.9",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Sıcaklık",
+   "metin": "Sıcaklık arttıkça sıvının buhar basıncı [artar] ve yükselir."
+  },
+  {
+   "kazanim": "KİM.9.2.9",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Uçucu",
+   "metin": "Kolay buharlaşan sıvılara [uçucu] sıvı denir."
+  },
+  {
+   "kazanim": "KİM.9.2.9",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Hipotez",
+   "metin": "Sınanabilir geçici açıklamaya [hipotez] denir."
+  },
+  {
+   "kazanim": "KİM.9.2.10",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Kaynama",
+   "ciftler": [
+    "Kaynama = Buhar basıncı dış basınca eşit olunca",
+    "Dış basınç düşerse = Kaynama noktası düşer",
+    "Çözünen eklenirse = Kaynama noktası yükselir",
+    "Güçlü etkileşim = Yüksek kaynama noktası"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.10",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Düdüklü tencere = Basınç artar, su daha sıcakta kaynar",
+    "Dağ başı = Su 100 °C’tan düşükte kaynar",
+    "Tuzlu su = Saf sudan yüksek sıcaklıkta kaynar",
+    "Alkol = Sudan düşük sıcaklıkta kaynar"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.10",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Kanıt",
+   "yonerge": "Kaynama noktasına dış basıncın etkisini kanıtla açıklamayı sırala.",
+   "sira": [
+    "Deniz seviyesinde suyun kaynamasını ölç: 100 °C",
+    "Yüksek bir yerde ölç.",
+    "Daha düşük değer bul.",
+    "Dış basınç azalınca kaynama noktasının düştüğü sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.10",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Sıra",
+   "yonerge": "Suyun kaynama noktasını düşükten yükseğe sırala.",
+   "sira": [
+    "Everest zirvesinde",
+    "Erzurum’da",
+    "Deniz kıyısında",
+    "Düdüklü tencerede"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.10",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Düdüklü",
+   "metin": "Düdüklü tencerede yemek daha çabuk pişer çünkü su daha [yüksek] sıcaklıkta kaynar."
+  },
+  {
+   "kazanim": "KİM.9.2.10",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Tuz",
+   "metin": "Suya tuz eklenince kaynama noktası [yükselir|artar] ve su daha geç kaynar."
+  },
+  {
+   "kazanim": "KİM.9.2.10",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Eşit",
+   "metin": "Kaynama, buhar basıncı dış basınca [eşit] olunca başlar."
+  },
+  {
+   "kazanim": "KİM.9.2.11",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Viskozite",
+   "ciftler": [
+    "Viskozite = Akmaya karşı direnç",
+    "Bal = Yüksek viskozite",
+    "Su = Düşük viskozite",
+    "Sıcaklık artarsa = Viskozite azalır"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.11",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Etken",
+   "ciftler": [
+    "Moleküller arası etkileşim güçlüyse = Viskozite yüksek",
+    "Molekül uzun zincirliyse = Moleküller dolanır, akış zorlaşır",
+    "Isıtılmış motor yağı = Daha akışkan",
+    "Soğuk bal = Daha ağır akar"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.11",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem",
+   "yonerge": "Viskoziteyi gözlemleme deneyini sırala.",
+   "sira": [
+    "Eşit hacimde bal, yağ ve su al.",
+    "Eğik bir yüzeye aynı anda dök.",
+    "Akış sürelerini ölç.",
+    "Sonuçları karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.11",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Akış",
+   "yonerge": "Sıvıları viskozite düşükten yükseğe sırala.",
+   "sira": [
+    "Aseton",
+    "Su",
+    "Zeytinyağı",
+    "Bal"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.11",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Viskozite",
+   "metin": "Sıvıların akmaya karşı gösterdiği dirence [viskozite|akmazlık] denir."
+  },
+  {
+   "kazanim": "KİM.9.2.11",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Sıcaklık",
+   "metin": "Sıcaklık arttıkça viskozite [azalır] ve sıvı daha kolay akar."
+  },
+  {
+   "kazanim": "KİM.9.2.11",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Bal",
+   "metin": "Bal, sudan daha [yüksek|büyük] viskoziteye sahiptir."
+  },
+  {
+   "kazanim": "KİM.9.2.12",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Kuvvet",
+   "ciftler": [
+    "Kohezyon = Aynı tür tanecikler arası çekim",
+    "Adezyon = Farklı tür tanecikler arası çekim",
+    "Islatma = Adezyon kohezyondan büyük",
+    "Islatmama = Kohezyon adezyondan büyük"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.12",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Suyun camı ıslatması = Adezyon baskın",
+    "Cıvanın camı ıslatmaması = Kohezyon baskın",
+    "Kılcal borularda suyun yükselmesi = Adezyon etkisi",
+    "Yaprakta su damlası = Kohezyon etkisi"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.12",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Kılcallık",
+   "yonerge": "Kılcal borularda suyun yükselmesini sırala.",
+   "sira": [
+    "Su cam boruya temas eder.",
+    "Su ile cam arasında adezyon oluşur.",
+    "Su borunun kenarlarından yukarı çekilir.",
+    "Kohezyonla diğer su molekülleri de yükselir."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.12",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Menisküs",
+   "yonerge": "Menisküs biçimlerini sırala.",
+   "sira": [
+    "Su camda çukur menisküs oluşturur.",
+    "Cıva camda tümsek menisküs oluşturur.",
+    "Fark adezyon ve kohezyonun büyüklüğünden kaynaklanır."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.12",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Kohezyon",
+   "metin": "Aynı tür tanecikler arasındaki çekime [kohezyon] denir."
+  },
+  {
+   "kazanim": "KİM.9.2.12",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Adezyon",
+   "metin": "Farklı tür tanecikler arasındaki çekime [adezyon] denir."
+  },
+  {
+   "kazanim": "KİM.9.2.12",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Kılcal",
+   "metin": "Bitkilerde suyun gövdede yükselmesine [kılcallık] yardım eder."
+  },
+  {
+   "kazanim": "KİM.9.2.13",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Yüzey gerilimi",
+   "ciftler": [
+    "Yüzey gerilimi = Sıvı yüzeyinin gergin zar gibi davranması",
+    "Sabun = Yüzey gerilimini azaltır",
+    "Sıcaklık artarsa = Yüzey gerilimi azalır",
+    "Su = Yüksek yüzey gerilimi"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.13",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Su üzerinde yürüyen böcek = Gergin yüzey ağırlığı taşır",
+    "Damlanın küresel olması = En küçük yüzey alanına yönelme",
+    "Deterjanlı su = Kiri daha iyi ıslatır",
+    "Su üstünde duran ataş = Yüzey zarı batmayı önler"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.13",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgulama",
+   "yonerge": "Yüzey gerilimini etkileyen faktörleri sorgulamayı sırala.",
+   "sira": [
+    "Bir soru oluştur: sabun yüzey gerilimini etkiler mi?",
+    "Su üstüne ataş koy.",
+    "Suya sabun damlat.",
+    "Ataşın battığını gözle ve yorumla."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.13",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Gerilim",
+   "yonerge": "Sıvıları yüzey gerilimi büyükten küçüğe sırala.",
+   "sira": [
+    "Cıva",
+    "Su",
+    "Sabunlu su",
+    "Alkol"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.2.13",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Sabun",
+   "metin": "Sabun suyun yüzey gerilimini [azaltır|düşürür]."
+  },
+  {
+   "kazanim": "KİM.9.2.13",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Böcek",
+   "metin": "Su üstünde yürüyebilen böcekler suyun yüzey [gerilimi|gerilimini] kullanır."
+  },
+  {
+   "kazanim": "KİM.9.2.13",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Küre",
+   "metin": "Damlaların küresel olmasının nedeni yüzey [gerilimidir|gerilimi] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.9.3.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Nanoparçacık",
+   "ciftler": [
+    "Nanometre = Metrenin milyarda biri",
+    "Nanoparçacık = 1-100 nm boyutunda parçacık",
+    "Gümüş nanoparçacık = Antibakteriyel özellik",
+    "Yüzey alanı = Nanoboyutta çok büyük"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.3.1",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Deney",
+   "ciftler": [
+    "Atık alüminyum folyo = Metal kaynağı",
+    "İndirgen madde = Metal iyonunu metale çevirir",
+    "Renk değişimi = Nanoparçacık oluşumu göstergesi",
+    "Koruyucu gözlük = Deney güvenliği"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.3.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Evsel atıktan nanoparçacık deneyinin genel adımlarını sırala.",
+   "sira": [
+    "Güvenlik önlemlerini al.",
+    "Atıktan metal iyonu çözeltisi hazırla.",
+    "Uygun indirgen maddeyi ekle.",
+    "Renk değişimini gözlemle ve kaydet."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.3.1",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Boyut",
+   "yonerge": "Boyutları küçükten büyüğe sırala.",
+   "sira": [
+    "Atom (yaklaşık 0,1 nm)",
+    "Nanoparçacık (10 nm)",
+    "Bakteri (1 000 nm)",
+    "Saç teli kalınlığı (80 000 nm)"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.3.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Nano",
+   "metin": "1 nanometre metrenin [milyarda biridir|milyarda biri] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.9.3.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Gümüş",
+   "metin": "Gümüş nanoparçacıklar [antibakteriyel] özelliğiyle kullanılır."
+  },
+  {
+   "kazanim": "KİM.9.3.1",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Alan",
+   "metin": "Nanoparçacıkların yüzey [alanı] hacimlerine göre çok büyüktür."
+  },
+  {
+   "kazanim": "KİM.9.3.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Ağır metal birikimi = Besin zincirinde zehirlenme",
+    "Nanoparçacık sızıntısı = Sudaki canlılara risk",
+    "Alaşım geri dönüşümü = Kaynak tasarrufu",
+    "Pil atıkları = Toprakta cıva ve kadmiyum"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.3.2",
+   "sinif": 9,
+   "tur": "PAIRS",
+   "baslik": "Çözüm",
+   "ciftler": [
+    "Atık pil toplama = Ağır metal kirliliğini önler",
+    "Arıtma tesisi = Suyu temizler",
+    "Yeşil kimya = Daha az zararlı üretim",
+    "Geri dönüşüm = Madencilik ihtiyacını azaltır"
+   ]
+  },
+  {
+   "kazanim": "KİM.9.3.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Problem",
+   "yonerge": "Metal atık problemini çözme sürecini sırala.",
+   "sira": [
+    "Problemi tanımla.",
+    "Ekosisteme etkilerini araştır.",
+    "Çözüm önerileri üret.",
+    "Önerilerin uygulanabilirliğini değerlendir."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.3.2",
+   "sinif": 9,
+   "tur": "SEQUENCE",
+   "baslik": "Zincir",
+   "yonerge": "Ağır metalin besin zincirinde birikmesini sırala.",
+   "sira": [
+    "Metal suya karışır.",
+    "Planktonlar alır.",
+    "Balıklar planktonları yer.",
+    "İnsanlar balıkları tüketir."
+   ]
+  },
+  {
+   "kazanim": "KİM.9.3.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Birikim",
+   "metin": "Zararlı maddelerin besin zincirinde giderek artmasına biyolojik [birikim] denir."
+  },
+  {
+   "kazanim": "KİM.9.3.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Pil",
+   "metin": "Atık piller özel toplama [kutularına|kutusuna] atılmalıdır."
+  },
+  {
+   "kazanim": "KİM.9.3.2",
+   "sinif": 9,
+   "tur": "CLOZE",
+   "baslik": "Yeşil",
+   "metin": "Çevreye daha az zararlı kimyasal üretime [yeşil] kimya denir."
+  }
+ ]
+}

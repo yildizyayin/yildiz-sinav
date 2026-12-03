@@ -1,0 +1,1729 @@
+{
+ "paket": "12. sınıf Kimya · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "KİM.12.1.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Redoks",
+   "ciftler": [
+    "Yükseltgenme = Elektron verme",
+    "İndirgenme = Elektron alma",
+    "Yükseltgen = Karşısındakini yükseltger, kendisi indirgenir",
+    "İndirgen = Karşısındakini indirger, kendisi yükseltgenir"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Zn → Zn²⁺ + 2e⁻ = Yükseltgenme yarı tepkimesi",
+    "Cu²⁺ + 2e⁻ → Cu = İndirgenme yarı tepkimesi",
+    "Demirin paslanması = Demir yükseltgenir",
+    "Yanma = Oksijen indirgenir"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem",
+   "yonerge": "Çinko levhanın bakır sülfat çözeltisindeki redoksunu gözlemlemeyi sırala.",
+   "sira": [
+    "Çinko levhayı mavi CuSO₄ çözeltisine koy.",
+    "Levha üzerinde kırmızımsı bakır biriktiğini gör.",
+    "Çözeltinin mavi renginin açıldığını gör.",
+    "Çinkonun yükseltgendiği, bakırın indirgendiği sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Yükseltgenme",
+   "yonerge": "Yükseltgenme basamaklarını küçükten büyüğe sırala (azot).",
+   "sira": [
+    "NH₃ (−3)",
+    "N₂ (0)",
+    "NO (+2)",
+    "NO₂ (+4)",
+    "HNO₃ (+5)"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Elektron",
+   "metin": "Yükseltgenme elektron [vermektir|verme] olarak tanımlanır."
+  },
+  {
+   "kazanim": "KİM.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "İndirgenme",
+   "metin": "Elektron almaya [indirgenme] denir."
+  },
+  {
+   "kazanim": "KİM.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Yükseltgen",
+   "metin": "Kendisi indirgenip karşısındakini yükseltgeyen maddeye [yükseltgen] denir."
+  },
+  {
+   "kazanim": "KİM.12.1.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Aktiflik",
+   "ciftler": [
+    "K = Çok aktif metal",
+    "Na = Suyla şiddetli tepkime",
+    "Cu = Az aktif, asitten H₂ çıkarmaz",
+    "Au = Soy metal, çok az aktif"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Gözlem",
+   "ciftler": [
+    "Zn levha CuSO₄’te = Bakır kaplanır, Zn daha aktif",
+    "Cu levha ZnSO₄’te = Değişim yok",
+    "Mg seyreltik HCl’de = H₂ çıkışı",
+    "Ag seyreltik HCl’de = Tepkime yok"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sıralama",
+   "yonerge": "Metalleri aktiflik çoktan aza sırala.",
+   "sira": [
+    "K",
+    "Na",
+    "Mg",
+    "Zn",
+    "Fe",
+    "Cu",
+    "Ag",
+    "Au"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgula",
+   "yonerge": "İki metalin aktiflik sırasını belirlemeyi sırala.",
+   "sira": [
+    "A metalini B’nin tuz çözeltisine daldır.",
+    "Yüzeyde B birikiyor mu gözle.",
+    "Birikiyorsa A daha aktiftir.",
+    "Tersini de deneyerek doğrula."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Soy",
+   "metin": "Altın ve platin gibi az aktif metallere [soy] metal denir."
+  },
+  {
+   "kazanim": "KİM.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Aktif",
+   "metin": "Bir metal, kendisinden daha [az] aktif metalin iyonunu çözeltiden çıkarabilir."
+  },
+  {
+   "kazanim": "KİM.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Bakır",
+   "metin": "Bakır seyreltik HCl’den hidrojen [çıkarmaz|açığa çıkarmaz]."
+  },
+  {
+   "kazanim": "KİM.12.1.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Galvanik",
+   "ciftler": [
+    "Anot = Yükseltgenmenin olduğu elektrot",
+    "Katot = İndirgenmenin olduğu elektrot",
+    "Tuz köprüsü = İyon akışıyla yük dengesi",
+    "Elektron akışı = Dış devrede anottan katoda"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Daniell pili",
+   "ciftler": [
+    "Çinko elektrot = Anot",
+    "Bakır elektrot = Katot",
+    "Zamanla çinko = Aşınır",
+    "Zamanla bakır = Kütlesi artar"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Pil",
+   "yonerge": "Daniell pilinin çalışmasını sırala.",
+   "sira": [
+    "Çinko yükseltgenip Zn²⁺ olur.",
+    "Elektronlar dış devreden bakıra akar.",
+    "Cu²⁺ iyonları indirgenip bakır birikir.",
+    "Tuz köprüsü iyon akışıyla devreyi tamamlar."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Galvanik hücre özelliklerini tahmin etmeyi sırala.",
+   "sira": [
+    "Daha aktif metali anot olarak belirle.",
+    "Az aktif metali katot olarak belirle.",
+    "Elektron akış yönünü çiz.",
+    "Elektrotların kütle değişimini öngör."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Anot",
+   "metin": "Yükseltgenmenin gerçekleştiği elektroda [anot] denir."
+  },
+  {
+   "kazanim": "KİM.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Köprü",
+   "metin": "Galvanik hücrede yük dengesini tuz [köprüsü|köprü] sağlar."
+  },
+  {
+   "kazanim": "KİM.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Katot",
+   "metin": "Daniell pilinde bakır elektrot [katottur|katot] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.12.1.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Potansiyel",
+   "ciftler": [
+    "Standart hidrojen elektrodu = 0 V referans",
+    "E°hücre = E°katot − E°anot",
+    "Pozitif E° = İstemli pil tepkimesi",
+    "Negatif E° = İstemsiz"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Cu (+0,34), Zn (−0,76) = 1,10 V",
+    "Ag (+0,80), Cu (+0,34) = 0,46 V",
+    "Cu (+0,34), Fe (−0,44) = 0,78 V",
+    "Ag (+0,80), Zn (−0,76) = 1,56 V"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "Zn-Cu pilinin standart potansiyelini hesaplamayı sırala.",
+   "sira": [
+    "Katodu belirle: Cu, +0,34 V",
+    "Anodu belirle: Zn, −0,76 V",
+    "Katot eksi anot: 0,34 − (−0,76)",
+    "1,10 V"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Standart hücre potansiyeline ulaşmayı sırala.",
+   "sira": [
+    "Farklı metal çiftleriyle piller kur.",
+    "Voltmetreyle potansiyelleri ölç.",
+    "Hidrojen elektrodunu referans al.",
+    "Katot ve anot potansiyel farkını genelle."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Referans",
+   "metin": "Standart hidrojen elektrodunun potansiyeli [0|sıfır] V kabul edilir."
+  },
+  {
+   "kazanim": "KİM.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "İstemli",
+   "metin": "Hücre potansiyeli pozitifse pil tepkimesi [istemlidir|istemli] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Hesap",
+   "metin": "E°katot 0,80 V ve E°anot −0,44 V ise hücre potansiyeli [1,24] V olur."
+  },
+  {
+   "kazanim": "KİM.12.1.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Etken",
+   "ciftler": [
+    "Derişim = Potansiyeli değiştirir",
+    "Sıcaklık = Potansiyeli etkiler",
+    "Elektrot türü = Standart potansiyeli belirler",
+    "Elektrot yüzeyi = Akımı etkiler, potansiyeli değil"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Değişim",
+   "ciftler": [
+    "Katot çözeltisi derişimi artarsa = Potansiyel artar",
+    "Anot çözeltisi derişimi artarsa = Potansiyel azalır",
+    "Pil çalıştıkça = Potansiyel düşer",
+    "Denge = Potansiyel sıfır"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Hipotez",
+   "yonerge": "Pil potansiyeline derişimin etkisi için hipotez kurmayı sırala.",
+   "sira": [
+    "Problemi belirle.",
+    "Hipotez: katot derişimi artarsa potansiyel artar.",
+    "Farklı derişimlerle piller kur.",
+    "Potansiyelleri ölçüp hipotezi sına."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Ömür",
+   "yonerge": "Pil çalıştıkça olanları sırala.",
+   "sira": [
+    "Anot iyon derişimi artar.",
+    "Katot iyon derişimi azalır.",
+    "Potansiyel düşer.",
+    "Denge kurulunca pil biter."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Derişim",
+   "metin": "Katot çözeltisinin derişimi artarsa pil potansiyeli [artar] ve yükselir."
+  },
+  {
+   "kazanim": "KİM.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Biter",
+   "metin": "Pil dengeye ulaşınca potansiyeli [sıfır|0] olur."
+  },
+  {
+   "kazanim": "KİM.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Nernst",
+   "metin": "Derişimin potansiyele etkisini veren bağıntı [Nernst] denklemidir."
+  },
+  {
+   "kazanim": "KİM.12.1.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Elektrolitik",
+   "ciftler": [
+    "Dış enerji = Elektrik akımı gerekir",
+    "Anot (elektroliz) = Pozitif kutup, yükseltgenme",
+    "Katot (elektroliz) = Negatif kutup, indirgenme",
+    "İstemsiz tepkime = Elektrikle yürütülür"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Suyun elektrolizi = Katotta H₂, anotta O₂",
+    "Erimiş NaCl elektrolizi = Katotta Na, anotta Cl₂",
+    "Alüminyum üretimi = Elektroliz",
+    "Akü şarjı = Elektrolitik süreç"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Su",
+   "yonerge": "Suyun elektrolizini sırala.",
+   "sira": [
+    "Suya biraz elektrolit ekle.",
+    "Elektrotları güç kaynağına bağla.",
+    "Katotta hidrojen, anotta oksijen toplanır.",
+    "Gaz hacimleri 2:1 oranında olur."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Fark",
+   "yonerge": "Galvanik ve elektrolitik hücreyi karşılaştırmayı sırala.",
+   "sira": [
+    "Galvanik hücre istemli tepkimeyle elektrik üretir.",
+    "Elektrolitik hücre elektrikle istemsiz tepkimeyi yürütür.",
+    "Her ikisinde de anotta yükseltgenme olur.",
+    "Kutup işaretleri farklıdır."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Oran",
+   "metin": "Suyun elektrolizinde hidrojen ile oksijen hacim oranı [2:1|2/1] olur."
+  },
+  {
+   "kazanim": "KİM.12.1.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Elektroliz",
+   "metin": "Elektrik akımıyla bileşiğin ayrıştırılmasına [elektroliz] denir."
+  },
+  {
+   "kazanim": "KİM.12.1.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Katot",
+   "metin": "Elektrolizde indirgenme [katotta|katot] gerçekleşir."
+  },
+  {
+   "kazanim": "KİM.12.1.7",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Faraday",
+   "ciftler": [
+    "1 Faraday = 96 500 C",
+    "1 mol elektron = 1 Faraday yük",
+    "Yük = Akım × süre",
+    "Biriken madde = Geçen yük ile orantılı"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.7",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Cu²⁺ için 2 F = 1 mol Cu",
+    "Ag⁺ için 1 F = 1 mol Ag",
+    "Al³⁺ için 3 F = 1 mol Al",
+    "0,5 F ile Cu²⁺ = 0,25 mol Cu"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.7",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "9 650 C ile Ag⁺ çözeltisinden biriken gümüşü bulmayı sırala (Ag: 108).",
+   "sira": [
+    "Faraday sayısı: 9 650 ÷ 96 500",
+    "0,1 F",
+    "0,1 mol Ag",
+    "0,1 × 108: 10,8 g"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.7",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Elektroliz miktar ilişkisini açıklayan modeli sırala.",
+   "sira": [
+    "Akım ve süreyi ölç.",
+    "Geçen yükü hesapla.",
+    "Mol elektron sayısını bul.",
+    "İyonun yüküne göre biriken mol sayısını hesapla."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Faraday",
+   "metin": "1 mol elektronun yüküne 1 [Faraday] denir."
+  },
+  {
+   "kazanim": "KİM.12.1.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Yük",
+   "metin": "Geçen yük akım ile [sürenin|süre] çarpımıdır."
+  },
+  {
+   "kazanim": "KİM.12.1.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Orantı",
+   "metin": "Biriken madde miktarı geçen [yükle|yük] doğru orantılıdır."
+  },
+  {
+   "kazanim": "KİM.12.1.7",
+   "sinif": 12,
+   "tur": "STEPS",
+   "baslik": "Bakır",
+   "problem": "2 F yük ile Cu²⁺ çözeltisinden kaç gram bakır birikir? (Cu: 64)",
+   "adimlar": [
+    "Biriken bakır kaç moldür? = 1",
+    "1 × 64 = 64"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.8",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kaplama",
+   "ciftler": [
+    "Kaplanacak cisim = Katot",
+    "Kaplama metali = Anot",
+    "Elektrolit = Kaplama metalinin tuz çözeltisi",
+    "Akım = Kaplama kalınlığını belirler"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.8",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Gümüş kaplama = Çatal bıçak",
+    "Krom kaplama = Musluk ve jant",
+    "Altın kaplama = Takı",
+    "Çinko kaplama = Galvanizli çelik"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.8",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Bakır kaplama deneyini sırala.",
+   "sira": [
+    "Kaplanacak anahtarı temizle.",
+    "Anahtarı katota, bakır levhayı anota bağla.",
+    "İkisini CuSO₄ çözeltisine daldır.",
+    "Akım verip anahtarın bakırla kaplandığını gözle."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.8",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kalınlık",
+   "yonerge": "Kaplama kalınlığını artıran değişiklikleri sırala.",
+   "sira": [
+    "Akımı artır.",
+    "Süreyi uzat.",
+    "Çözelti derişimini koru.",
+    "Kalınlığın arttığını ölç."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Katot",
+   "metin": "Kaplanacak cisim [katoda|katot] bağlanır."
+  },
+  {
+   "kazanim": "KİM.12.1.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Galvaniz",
+   "metin": "Çeliğin çinkoyla kaplanmasına [galvanizleme|galvaniz] denir."
+  },
+  {
+   "kazanim": "KİM.12.1.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Krom",
+   "metin": "Muslukların parlak kaplaması genellikle [krom] kaplamadır."
+  },
+  {
+   "kazanim": "KİM.12.1.9",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Korozyon",
+   "ciftler": [
+    "Korozyon = Metalin çevreyle tepkimeye girip aşınması",
+    "Pas = Demirin korozyon ürünü",
+    "Su ve oksijen = Paslanma için gerekli",
+    "Tuzlu ortam = Korozyonu hızlandırır"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.9",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Önlem",
+   "ciftler": [
+    "Boya = Metali havadan yalıtır",
+    "Galvanizleme = Çinko kaplama",
+    "Katodik koruma = Daha aktif metal (kurban anot) bağlama",
+    "Paslanmaz çelik = Krom ve nikel alaşımı"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.9",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Paslanma koşullarını sorgulayan deneyi sırala.",
+   "sira": [
+    "Üç tüpe çivi koy.",
+    "Birine kuru hava, birine kaynatılmış su, birine musluk suyu koy.",
+    "Bir hafta bekle.",
+    "Yalnızca su ve hava olan tüpte pas oluştuğunu gözle."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.9",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kurban",
+   "yonerge": "Katodik korumayı sırala.",
+   "sira": [
+    "Gemi gövdesine magnezyum blok bağlanır.",
+    "Magnezyum demirden daha aktiftir.",
+    "Magnezyum yükseltgenir, demir korunur.",
+    "Blok aşınınca değiştirilir."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.1.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Pas",
+   "metin": "Demirin korozyonu sonucu oluşan maddeye [pas] denir."
+  },
+  {
+   "kazanim": "KİM.12.1.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kurban",
+   "metin": "Korunacak metalden daha aktif metal bağlamaya [kurban] anot yöntemi denir."
+  },
+  {
+   "kazanim": "KİM.12.1.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Tuz",
+   "metin": "Tuzlu ortam korozyonu [hızlandırır|artırır]."
+  },
+  {
+   "kazanim": "KİM.12.2.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Bağ",
+   "ciftler": [
+    "Sigma bağı = Orbitallerin uç uca örtüşmesi",
+    "Pi bağı = Orbitallerin yan yana örtüşmesi",
+    "Tekli bağ = 1 sigma",
+    "İkili bağ = 1 sigma + 1 pi"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Sayı",
+   "ciftler": [
+    "Üçlü bağ = 1 sigma + 2 pi",
+    "Etan C₂H₆ = 7 sigma, 0 pi",
+    "Eten C₂H₄ = 5 sigma, 1 pi",
+    "Etin C₂H₂ = 3 sigma, 2 pi"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sayma",
+   "yonerge": "Etende sigma ve pi bağlarını saymayı sırala.",
+   "sira": [
+    "Dört C-H bağı: 4 sigma",
+    "C ile C arası ikili bağ: 1 sigma + 1 pi",
+    "Toplam sigma: 5",
+    "Toplam pi: 1"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Güç",
+   "yonerge": "Bağları güç zayıftan güçlüye sırala (C ile C).",
+   "sira": [
+    "Tekli bağ",
+    "İkili bağ",
+    "Üçlü bağ"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Sigma",
+   "metin": "Orbitallerin uç uca örtüşmesiyle oluşan bağa [sigma] bağı denir."
+  },
+  {
+   "kazanim": "KİM.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Pi",
+   "metin": "İkili bağda [1|bir] pi bağı vardır."
+  },
+  {
+   "kazanim": "KİM.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Üçlü",
+   "metin": "Üçlü bağda [2|iki] pi bağı bulunur."
+  },
+  {
+   "kazanim": "KİM.12.2.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Hibrit",
+   "ciftler": [
+    "sp = Doğrusal, 180°",
+    "sp² = Düzlem üçgen, 120°",
+    "sp³ = Dörtyüzlü, 109,5°",
+    "Hibritleşme = Orbitallerin karışıp eş enerjili olması"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "CH₄ karbonu = sp³",
+    "C₂H₄ karbonu = sp²",
+    "C₂H₂ karbonu = sp",
+    "BeCl₂ berilyumu = sp, doğrusal molekül"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kanıt",
+   "yonerge": "Metanda hibritleşmeyi kanıtla açıklamayı sırala.",
+   "sira": [
+    "Karbonun temel hâlde 2 yarı dolu orbitali olduğunu gör.",
+    "Metanda 4 eş bağ yaptığını gözle.",
+    "Bir s ve üç p orbitalinin karıştığını öner.",
+    "Dört eş sp³ orbitali oluşur."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Açı",
+   "yonerge": "Hibrit türlerini bağ açısı küçükten büyüğe sırala.",
+   "sira": [
+    "sp³ (109,5°)",
+    "sp² (120°)",
+    "sp (180°)"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Metan",
+   "metin": "Metandaki karbonun hibritleşmesi [sp³|sp3] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Doğrusal",
+   "metin": "sp hibritleşmesi [doğrusal] geometri verir."
+  },
+  {
+   "kazanim": "KİM.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Açı",
+   "metin": "sp² hibritleşmesinde bağ açısı [120] derecedir."
+  },
+  {
+   "kazanim": "KİM.12.2.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Geometri",
+   "ciftler": [
+    "CO₂ = Doğrusal",
+    "BF₃ = Düzlem üçgen",
+    "CH₄ = Düzgün dörtyüzlü",
+    "NH₃ = Üçgen piramit"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek 2",
+   "ciftler": [
+    "H₂O = Kırık doğru, açısal",
+    "PCl₅ = Üçgen çift piramit",
+    "SF₆ = Düzgün sekizyüzlü",
+    "BeH₂ = Doğrusal, iki bağ"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "VSEPR",
+   "yonerge": "VSEPR ile geometri belirlemeyi sırala.",
+   "sira": [
+    "Merkez atomu bul.",
+    "Bağ yapan ve ortaklanmamış elektron gruplarını say.",
+    "Gruplar arası itmeyi en aza indiren dizilimi bul.",
+    "Atomların konumuna göre geometriyi adlandır."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Açı",
+   "yonerge": "Molekülleri bağ açısı küçükten büyüğe sırala.",
+   "sira": [
+    "H₂O (104,5°)",
+    "NH₃ (107°)",
+    "CH₄ (109,5°)",
+    "BF₃ (120°)",
+    "CO₂ (180°)"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "VSEPR",
+   "metin": "Elektron gruplarının itmesine dayalı geometri kuramına [VSEPR] denir."
+  },
+  {
+   "kazanim": "KİM.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Su molekülünün geometrisi [kırık doğru|açısal|bükük] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Amonyak",
+   "metin": "NH₃ molekülünün geometrisi üçgen [piramit|piramittir] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.12.2.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Formül",
+   "ciftler": [
+    "Kapalı formül = Atom türü ve sayısı",
+    "Basit formül = En küçük tam sayı oranı",
+    "Yapı formülü = Bağların açık gösterimi",
+    "İskelet formülü = Karbon zinciri çizgilerle"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "C₂H₆ basit formülü = CH₃",
+    "C₆H₁₂O₆ basit formülü = CH₂O",
+    "C₄H₁₀ yoğun formülü = CH₃CH₂CH₂CH₃",
+    "Benzen kapalı formülü = C₆H₆"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Farklı formül gösterimlerine ulaşmayı sırala.",
+   "sira": [
+    "Bir molekül seç: bütan.",
+    "Atom sayılarını yaz: C₄H₁₀",
+    "Bağları açıkça çiz: yapı formülü.",
+    "Karbon zincirini çizgiyle göster: iskelet formülü."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Ayrıntı",
+   "yonerge": "Formül türlerini bilgi miktarı azdan çoğa sırala.",
+   "sira": [
+    "Basit formül",
+    "Kapalı formül",
+    "Yoğun formül",
+    "Açık yapı formülü"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Basit",
+   "metin": "Atomların en küçük tam sayı oranını gösteren formüle [basit] formül denir."
+  },
+  {
+   "kazanim": "KİM.12.2.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Glikoz",
+   "metin": "C₆H₁₂O₆’nın basit formülü [CH₂O|CH2O] olur."
+  },
+  {
+   "kazanim": "KİM.12.2.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "İskelet",
+   "metin": "Karbon zincirini çizgilerle gösteren formüle [iskelet] formülü denir."
+  },
+  {
+   "kazanim": "KİM.12.2.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Sınıf",
+   "ciftler": [
+    "Alkan = Yalnız tekli bağ",
+    "Alken = En az bir ikili bağ",
+    "Alkin = En az bir üçlü bağ",
+    "Aromatik = Benzen halkası"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Genel formül",
+   "ciftler": [
+    "Alkan = CₙH₂ₙ₊₂",
+    "Alken = CₙH₂ₙ",
+    "Alkin = CₙH₂ₙ₋₂",
+    "Örnek alkan = Metan, etan, propan"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir hidrokarbonu sınıflandırmayı sırala.",
+   "sira": [
+    "Karbonlar arası bağları incele.",
+    "Halka olup olmadığına bak.",
+    "Benzen halkası varsa aromatik de.",
+    "Bağ türüne göre alkan, alken ya da alkin de."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Seri",
+   "yonerge": "Alkanları karbon sayısına göre sırala.",
+   "sira": [
+    "Metan",
+    "Etan",
+    "Propan",
+    "Bütan",
+    "Pentan"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Alkan",
+   "metin": "Yalnızca tekli bağ içeren hidrokarbonlara [alkan] denir."
+  },
+  {
+   "kazanim": "KİM.12.2.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Alken",
+   "metin": "En az bir ikili bağ içeren hidrokarbonlara [alken] denir."
+  },
+  {
+   "kazanim": "KİM.12.2.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Formül",
+   "metin": "3 karbonlu alkanın formülü [C₃H₈|C3H8] olur."
+  },
+  {
+   "kazanim": "KİM.12.2.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Adlandırma",
+   "ciftler": [
+    "Met = 1 karbon",
+    "Et = 2 karbon",
+    "Prop = 3 karbon",
+    "But = 4 karbon"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Son ek",
+   "ciftler": [
+    "-an = Alkan",
+    "-en = Alken",
+    "-in = Alkin",
+    "-il = Dal (alkil grubu)"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kural",
+   "yonerge": "Dallanmış alkanı adlandırmayı sırala.",
+   "sira": [
+    "En uzun karbon zincirini bul.",
+    "Dallara en yakın uçtan numarala.",
+    "Dalların yerini ve adını yaz.",
+    "Ana zincir adını sona ekle."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Örnek",
+   "yonerge": "2-metilpropanın adını oluşturmayı sırala.",
+   "sira": [
+    "Ana zincir 3 karbon: propan",
+    "Dal 1 karbon: metil",
+    "Dal 2. karbonda",
+    "2-metilpropan"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Pent",
+   "metin": "5 karbonlu zincir [pent] ön ekiyle adlandırılır."
+  },
+  {
+   "kazanim": "KİM.12.2.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Alken",
+   "metin": "İkili bağ içeren hidrokarbonların adı [-en|en] ekiyle biter."
+  },
+  {
+   "kazanim": "KİM.12.2.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Metil",
+   "metin": "Tek karbonlu dala [metil] denir."
+  },
+  {
+   "kazanim": "KİM.12.2.7",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "İzomer",
+   "ciftler": [
+    "Yapı izomeri = Aynı kapalı formül, farklı bağlanma",
+    "Zincir izomeri = Farklı karbon iskeleti",
+    "Konum izomeri = Bağ ya da grubun farklı yerde olması",
+    "Geometrik izomeri = Cis-trans"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.7",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Bütan ve 2-metilpropan = Zincir izomeri",
+    "1-büten ve 2-büten = Konum izomeri",
+    "Cis-2-büten ve trans-2-büten = Geometrik izomeri",
+    "C₄H₁₀ = İki yapı izomeri"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.7",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "İki molekülün izomer türünü belirlemeyi sırala.",
+   "sira": [
+    "Kapalı formüllerinin aynı olduğunu kontrol et.",
+    "Karbon iskeletlerini karşılaştır.",
+    "Bağ ya da grup konumlarını karşılaştır.",
+    "Uzaydaki dizilimlerine bak."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.7",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sayı",
+   "yonerge": "Alkanları yapı izomeri sayısı azdan çoğa sırala.",
+   "sira": [
+    "Propan (1)",
+    "Bütan (2)",
+    "Pentan (3)",
+    "Hekzan (5)"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "İzomer",
+   "metin": "Aynı kapalı formüle sahip farklı yapılı bileşiklere [izomer] denir."
+  },
+  {
+   "kazanim": "KİM.12.2.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Cis",
+   "metin": "Aynı grupların ikili bağın aynı tarafında olduğu yapıya [cis] denir."
+  },
+  {
+   "kazanim": "KİM.12.2.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Pentan",
+   "metin": "C₅H₁₂’nin [3|üç] yapı izomeri vardır."
+  },
+  {
+   "kazanim": "KİM.12.2.8",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Fiziksel",
+   "ciftler": [
+    "Karbon sayısı artarsa = Kaynama noktası artar",
+    "Dallanma artarsa = Kaynama noktası azalır",
+    "Suda çözünürlük = Apolar oldukları için çözünmezler",
+    "Yoğunluk = Sudan hafif"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.8",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kimyasal",
+   "ciftler": [
+    "Alkanlar = Yer değiştirme tepkimesi",
+    "Alkenler = Katılma tepkimesi",
+    "Tüm hidrokarbonlar = Yanma tepkimesi",
+    "Brom suyu = Alkenlerde rengini kaybeder"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.8",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kaynama",
+   "yonerge": "Alkanları kaynama noktası düşükten yükseğe sırala.",
+   "sira": [
+    "Metan",
+    "Etan",
+    "Propan",
+    "Bütan"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.8",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Test",
+   "yonerge": "Alkan ile alkeni ayırt etmeyi sırala.",
+   "sira": [
+    "İki tüpe brom suyu koy.",
+    "Birine alkan, birine alken ekle.",
+    "Alkende rengin kaybolduğunu gözle.",
+    "Alkende katılma olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Katılma",
+   "metin": "Alkenlerin tipik tepkimesi [katılma] tepkimesidir."
+  },
+  {
+   "kazanim": "KİM.12.2.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Dallanma",
+   "metin": "Dallanma arttıkça kaynama noktası [azalır] ve düşer."
+  },
+  {
+   "kazanim": "KİM.12.2.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Brom",
+   "metin": "Brom suyunun rengi [alkenlerde|alkenle] kaybolur."
+  },
+  {
+   "kazanim": "KİM.12.2.9",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Fonksiyonel grup",
+   "ciftler": [
+    "-OH = Alkol",
+    "-COOH = Karboksilik asit",
+    "-CHO = Aldehit",
+    "-COO- = Ester"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.9",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Etanol = Alkol",
+    "Asetik asit = Karboksilik asit",
+    "Formaldehit = Aldehit",
+    "Aseton = Keton"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.9",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir organik bileşiği fonksiyonel grubuna göre sınıflandırmayı sırala.",
+   "sira": [
+    "Bileşiğin yapısını incele.",
+    "Karakteristik atom grubunu bul.",
+    "Grubu listedeki fonksiyonel gruplarla eşleştir.",
+    "Bileşik sınıfını adlandır."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.9",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Yükseltgenme",
+   "yonerge": "Alkolün yükseltgenme ürünlerini sırala.",
+   "sira": [
+    "Birincil alkol",
+    "Aldehit",
+    "Karboksilik asit"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Alkol",
+   "metin": "-OH grubu içeren organik bileşiklere [alkol] denir."
+  },
+  {
+   "kazanim": "KİM.12.2.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Ester",
+   "metin": "Meyve kokularının çoğu [ester] bileşiklerinden gelir."
+  },
+  {
+   "kazanim": "KİM.12.2.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Asit",
+   "metin": "Sirkedeki asetik asit bir [karboksilik] asittir."
+  },
+  {
+   "kazanim": "KİM.12.2.10",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Adlandırma",
+   "ciftler": [
+    "Metanol = 1 karbonlu alkol",
+    "Etanol = 2 karbonlu alkol",
+    "Propanon = Aseton",
+    "Etanoik asit = Asetik asit"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.10",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Ek",
+   "ciftler": [
+    "-ol = Alkol",
+    "-al = Aldehit",
+    "-on = Keton",
+    "-oik asit = Karboksilik asit"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.10",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kural",
+   "yonerge": "Fonksiyonel gruplu bileşiği adlandırmayı sırala.",
+   "sira": [
+    "Fonksiyonel grubu içeren en uzun zinciri bul.",
+    "Gruba en yakın uçtan numarala.",
+    "Grubun yerini belirt.",
+    "Uygun son eki ekle."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.10",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Örnek",
+   "yonerge": "2-propanolün adını oluşturmayı sırala.",
+   "sira": [
+    "Ana zincir 3 karbon: propan",
+    "Fonksiyonel grup -OH: -ol eki",
+    "-OH 2. karbonda",
+    "2-propanol"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.10",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Ol",
+   "metin": "Alkollerin adı [-ol|ol] ekiyle biter."
+  },
+  {
+   "kazanim": "KİM.12.2.10",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Al",
+   "metin": "Aldehitlerin adı [-al|al] ekiyle biter."
+  },
+  {
+   "kazanim": "KİM.12.2.10",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Aseton",
+   "metin": "Asetonun sistematik adı [propanon] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.12.2.11",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "İzomer",
+   "ciftler": [
+    "Etanol ve dimetil eter = C₂H₆O fonksiyonel grup izomerleri",
+    "Propanal ve propanon = C₃H₆O",
+    "Propanoik asit ve metil asetat = C₃H₆O₂",
+    "Fonksiyonel grup izomeri = Aynı formül, farklı fonksiyonel grup"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.11",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "Etanol = Hidrojen bağı, yüksek kaynama noktası",
+    "Dimetil eter = Hidrojen bağı yok, düşük kaynama noktası",
+    "Karboksilik asit = Asidik",
+    "Ester = Kokulu, nötr"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.11",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "C₂H₆O formülü için iki izomer modeli kurmayı sırala.",
+   "sira": [
+    "2 karbon, 6 hidrojen, 1 oksijen al.",
+    "Oksijeni uca bağla, -OH oluştur: etanol.",
+    "Oksijeni iki karbon arasına koy: dimetil eter.",
+    "Özelliklerini karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.11",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kaynama",
+   "yonerge": "Molekülleri kaynama noktası düşükten yükseğe sırala.",
+   "sira": [
+    "Dimetil eter",
+    "Etanol",
+    "Su"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.11",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "İzomer",
+   "metin": "Etanol ile dimetil eter [fonksiyonel grup|fonksiyonel] izomeridir."
+  },
+  {
+   "kazanim": "KİM.12.2.11",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Hidrojen",
+   "metin": "Etanolün kaynama noktası yüksektir çünkü [hidrojen] bağı yapar."
+  },
+  {
+   "kazanim": "KİM.12.2.11",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Formül",
+   "metin": "Propanal ile propanonun kapalı formülü [C₃H₆O|C3H6O] olur."
+  },
+  {
+   "kazanim": "KİM.12.2.12",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Yanma",
+   "ciftler": [
+    "Tam yanma = CO₂ ve H₂O",
+    "Eksik yanma = CO ve is",
+    "Metanın yanması = CH₄ + 2O₂ → CO₂ + 2H₂O",
+    "Yanma = Ekzotermik"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.12",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Sonuç",
+   "ciftler": [
+    "CO₂ artışı = Sera etkisi",
+    "CO = Zehirli gaz",
+    "İs = Hava kirliliği ve solunum sorunları",
+    "Kükürtlü yakıt = Asit yağmuru"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.12",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Eksik",
+   "yonerge": "Eksik yanmanın tehlikesini sırala.",
+   "sira": [
+    "Ortamda oksijen yetersizdir.",
+    "Karbonmonoksit oluşur.",
+    "CO kandaki hemoglobine bağlanır.",
+    "Zehirlenme belirtileri başlar."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.12",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Çıkarım",
+   "yonerge": "Yanma tepkimesinin sonuçlarına dair çıkarım yapmayı sırala.",
+   "sira": [
+    "Yakıtın türünü belirle.",
+    "Yanma ürünlerini yaz.",
+    "Ürünlerin çevreye etkisini araştır.",
+    "Daha temiz alternatifleri değerlendir."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.2.12",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Tam",
+   "metin": "Tam yanmada karbondioksit ve [su] oluşur."
+  },
+  {
+   "kazanim": "KİM.12.2.12",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "CO",
+   "metin": "Eksik yanmada zehirli [karbonmonoksit|karbon monoksit|CO] oluşur."
+  },
+  {
+   "kazanim": "KİM.12.2.12",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Sera",
+   "metin": "CO₂ bir [sera] gazıdır."
+  },
+  {
+   "kazanim": "KİM.12.3.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Boya pili",
+   "ciftler": [
+    "Boyaya duyarlı güneş pili = Organik ya da doğal boya kullanır",
+    "TiO₂ = Yarı iletken tabaka",
+    "Boya = Işığı soğurur",
+    "Elektrolit = Boyayı yeniler"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.3.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Verim",
+   "ciftler": [
+    "Işık soğurma aralığı geniş = Verim artar",
+    "Doğal boya (antosiyanin) = Düşük maliyet, düşük verim",
+    "Sentetik boya = Daha yüksek verim",
+    "Silisyum pil = Genelde daha yüksek verim"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.3.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Çalışma",
+   "yonerge": "Boyaya duyarlı güneş pilinin çalışmasını sırala.",
+   "sira": [
+    "Boya ışığı soğurur.",
+    "Uyarılan elektron TiO₂’ye geçer.",
+    "Elektron dış devreden akar.",
+    "Elektrolit boyayı yeniler."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.3.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Çıkarım",
+   "yonerge": "Verimliliğe dair çıkarım yapmayı sırala.",
+   "sira": [
+    "Farklı boyalarla piller kur.",
+    "Aynı ışık altında akım ve gerilimi ölç.",
+    "Verimleri hesapla.",
+    "Boyanın soğurma özelliğiyle ilişkilendir."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.3.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "TiO₂",
+   "metin": "Boyaya duyarlı pillerde yarı iletken olarak titanyum [dioksit] kullanılır."
+  },
+  {
+   "kazanim": "KİM.12.3.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Boya",
+   "metin": "Pilde ışığı soğuran madde [boyadır|boya] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.12.3.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Doğal",
+   "metin": "Böğürtlen gibi meyvelerdeki doğal boya [antosiyanin] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.12.3.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Polimer",
+   "ciftler": [
+    "Biyobozunur polimer = Mikroorganizmalarca parçalanabilen",
+    "PLA = Mısır nişastasından polilaktik asit",
+    "Nişasta bazlı plastik = Doğal kaynak",
+    "Geleneksel plastik = Yüzlerce yıl bozunmaz"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.3.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Bileşen",
+   "ciftler": [
+    "Nişasta = Ana yapı maddesi",
+    "Gliserin = Esneklik verir",
+    "Sirke = Yapıyı düzenler",
+    "Su = Karışım ortamı"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.3.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Karar",
+   "yonerge": "Biyobozunur polimer bileşenlerine karar vermeyi sırala.",
+   "sira": [
+    "Ürünün kullanım amacını belirle.",
+    "Gerekli özellikleri listele: esneklik, dayanım.",
+    "Uygun doğal bileşenleri seç.",
+    "Deneme üretimi yapıp sonucu değerlendir."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.3.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Yapım",
+   "yonerge": "Nişastadan biyoplastik yapmayı sırala.",
+   "sira": [
+    "Nişasta, su, sirke ve gliserini karıştır.",
+    "Karışımı karıştırarak ısıt.",
+    "Koyulaşınca kalıba dök.",
+    "Kurumaya bırak."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.3.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Biyobozunur",
+   "metin": "Mikroorganizmalarca parçalanabilen polimerlere [biyobozunur] polimer denir."
+  },
+  {
+   "kazanim": "KİM.12.3.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Gliserin",
+   "metin": "Biyoplastiğe esneklik veren bileşen [gliserin] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.12.3.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "PLA",
+   "metin": "Mısırdan elde edilen biyobozunur plastik [PLA|polilaktik asit] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.12.3.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Veri merkezleri = Yüksek elektrik tüketimi",
+    "Soğutma = Yüksek su tüketimi",
+    "Malzeme keşfi = Yeni katalizör ve pil tasarımı",
+    "Enerji optimizasyonu = Şebeke verimliliği"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.3.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Değerlendirme",
+   "ciftler": [
+    "Olumlu = Yeşil kimya araştırmalarını hızlandırır",
+    "Olumsuz = Karbon ayak izi",
+    "Belirsizlik = Modellerin hatalı öneri riski",
+    "Çözüm = Yenilenebilir enerjiyle çalışan veri merkezleri"
+   ]
+  },
+  {
+   "kazanim": "KİM.12.3.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Eleştirel",
+   "yonerge": "Yapay zekânın sürdürülebilirliğe etkisini değerlendirmeyi sırala.",
+   "sira": [
+    "Bir uygulama seç.",
+    "Sağladığı faydaları listele.",
+    "Enerji ve kaynak maliyetini araştır.",
+    "Fayda-maliyet dengesine göre gerekçeli görüş yaz."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.3.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Döngü",
+   "yonerge": "Yapay zekâ ile malzeme keşfi sürecini sırala.",
+   "sira": [
+    "Bilinen malzeme verileri toplanır.",
+    "Model yeni aday malzemeler önerir.",
+    "Laboratuvarda sentezlenip test edilir.",
+    "Sonuçlar modele geri beslenir."
+   ]
+  },
+  {
+   "kazanim": "KİM.12.3.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Ayak izi",
+   "metin": "Bir faaliyetin neden olduğu toplam sera gazı salımına karbon [ayak izi|ayakizi] denir."
+  },
+  {
+   "kazanim": "KİM.12.3.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Veri merkezlerinin soğutulması çok miktarda [su] tüketebilir."
+  },
+  {
+   "kazanim": "KİM.12.3.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Doğrulama",
+   "metin": "Yapay zekânın önerdiği malzemeler laboratuvarda [doğrulanmalıdır|doğrulanmalı|test edilmelidir]."
+  }
+ ]
+}
