@@ -167,7 +167,7 @@
    "ciftler": [
     "Momentum = Kütle × hız",
     "İtme = Kuvvet × etki süresi",
-    "İtme = Momentum değişimi",
+    "İtmenin sonucu = Momentum değişimi",
     "Birim = kg·m/s"
    ]
   },
@@ -684,10 +684,10 @@
    "tur": "PAIRS",
    "baslik": "Sürtünme işi",
    "ciftler": [
-    "Sürtünme işi = Sürtünme kuvveti × yol",
-    "Sürtünme işi = Isıya dönüşen enerji",
+    "Sürtünme işinin bağıntısı = Sürtünme kuvveti × yol",
+    "Sürtünmeyle harcanan enerji = Isıya dönüşür",
     "Yol uzarsa = Sürtünme işi artar",
-    "Sürtünme işi = Mekanik enerjiyi azaltır"
+    "Mekanik enerjiye etkisi = Azaltır"
    ]
   },
   {
