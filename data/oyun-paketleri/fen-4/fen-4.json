@@ -745,10 +745,10 @@
    "tur": "PAIRS",
    "baslik": "Etkileşim",
    "ciftler": [
-    "N ile N = İtme",
-    "S ile S = İtme",
-    "N ile S = Çekme",
-    "S ile N = Çekme"
+    "N ile N = Aynı kutuplar, itme",
+    "S ile S = Güney kutupları birbirini iter",
+    "N ile S = Zıt kutuplar, çekme",
+    "Mıknatıs ile demir = Demir mıknatısa çekilir"
    ]
   },
   {
@@ -804,10 +804,10 @@
    "tur": "PAIRS",
    "baslik": "Çeker mi?",
    "ciftler": [
-    "Demir çivi = Mıknatıs çeker",
-    "Ataş = Mıknatıs çeker",
-    "Tahta kalem = Mıknatıs çekmez",
-    "Plastik silgi = Mıknatıs çekmez"
+    "Demir çivi = Demirden yapıldığı için çekilir",
+    "Ataş = Çelik tel olduğu için çekilir",
+    "Tahta kalem = Ağaçtan yapıldığı için çekilmez",
+    "Plastik silgi = Plastik olduğu için çekilmez"
    ]
   },
   {
@@ -816,10 +816,10 @@
    "tur": "PAIRS",
    "baslik": "Maddeler",
    "ciftler": [
-    "Demir = Mıknatıstan etkilenir",
-    "Nikel = Mıknatıstan etkilenir",
-    "Kâğıt = Mıknatıstan etkilenmez",
-    "Cam = Mıknatıstan etkilenmez"
+    "Demir = Mıknatısın en çok çektiği metal",
+    "Nikel = Mıknatısa çekilen başka bir metal",
+    "Kâğıt = Bitkisel liften, çekilmez",
+    "Cam = Kumdan yapılır, çekilmez"
    ]
   },
   {
@@ -959,9 +959,9 @@
    "baslik": "Devre durumu",
    "ciftler": [
     "Kapalı devre = Ampul yanar",
-    "Açık devre = Ampul yanmaz",
-    "Kopuk kablo = Akım geçmez",
-    "Biten pil = Ampul yanmaz"
+    "Açık devre = Anahtar açık, ampul yanmaz",
+    "Kopuk kablo = Akımın yolu kesilir",
+    "Biten pil = Enerji kaynağı tükenir"
    ]
   },
   {
@@ -1017,10 +1017,10 @@
    "tur": "PAIRS",
    "baslik": "Kaynaklar",
    "ciftler": [
-    "Güneş = Yenilenebilir",
-    "Rüzgâr = Yenilenebilir",
-    "Kömür = Yenilenemez",
-    "Petrol = Yenilenemez"
+    "Güneş = Yenilenebilir ışık ve ısı kaynağı",
+    "Rüzgâr = Yenilenebilir hareket enerjisi",
+    "Kömür = Yenilenemez katı yakıt",
+    "Petrol = Yenilenemez sıvı yakıt"
    ]
   },
   {
@@ -1100,10 +1100,10 @@
    "tur": "PAIRS",
    "baslik": "Örnekler",
    "ciftler": [
-    "Güneş = Işık kaynağı",
-    "Mum alevi = Işık kaynağı",
-    "Kitap = Işık kaynağı değil",
-    "Ay = Işık kaynağı değil"
+    "Güneş = Doğal ışık kaynağı",
+    "Mum alevi = Yapay ışık kaynağı",
+    "Kitap = Işığı yansıtır, kaynak değildir",
+    "Ay = Güneş ışığını yansıtır"
    ]
   },
   {
@@ -1159,10 +1159,10 @@
    "tur": "PAIRS",
    "baslik": "Doğal mı yapay mı?",
    "ciftler": [
-    "Güneş = Doğal ışık kaynağı",
-    "Ateş böceği = Doğal ışık kaynağı",
-    "Lamba = Yapay ışık kaynağı",
-    "Mum = Yapay ışık kaynağı"
+    "Güneş = Doğal ve en büyük ışık kaynağımız",
+    "Ateş böceği = Kendi ışığını üreten canlı",
+    "Lamba = Elektrikle çalışan yapay kaynak",
+    "Mum = Yanarak ışık veren yapay kaynak"
    ]
   },
   {

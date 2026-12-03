@@ -552,10 +552,10 @@
    "tur": "PAIRS",
    "baslik": "Bitki mi hayvan mı?",
    "ciftler": [
-    "Hücre duvarı = Yalnız bitki hücresinde bulunur",
-    "Kloroplast = Yalnız bitki hücresinde bulunur",
-    "Sentrozom = Hayvan hücresinde bulunur",
-    "Büyük koful = Bitki hücresinde bulunur"
+    "Hücre duvarı = Bitki hücresine şekil ve destek verir",
+    "Kloroplast = Bitki hücresinde fotosentez yapar",
+    "Sentrozom = Hayvan hücresinde bölünmeye yardım eder",
+    "Büyük koful = Bitki hücresinde su depolar"
    ]
   },
   {
@@ -898,7 +898,7 @@
     "Pencere camı = Saydam",
     "Buzlu cam = Yarı saydam",
     "Tahta kapı = Opak",
-    "Aydınger kâğıdı = Yarı saydam"
+    "Ayna = Işığı düzgün yansıtır"
    ]
   },
   {
@@ -979,7 +979,7 @@
    "ciftler": [
     "Kaynak cisme yaklaşırsa = Gölge büyür",
     "Kaynak cisimden uzaklaşırsa = Gölge küçülür",
-    "Cisim perdeye yaklaşırsa = Gölge küçülür",
+    "Cisim perdeye yaklaşırsa = Gölge netleşir ve küçülür",
     "Top gölgesi = Daire şeklinde görünür"
    ]
   },
@@ -1116,8 +1116,8 @@
    "tur": "PAIRS",
    "baslik": "Birimler",
    "ciftler": [
-    "Joule = Isı birimi",
-    "Kalori = Isı birimi",
+    "Joule = Isının uluslararası birimi",
+    "Kalori = Besinlerde kullanılan ısı birimi",
     "°C = Sıcaklık birimi",
     "Termometre = Isıyı değil sıcaklığı ölçer"
    ]
@@ -1326,10 +1326,10 @@
    "tur": "PAIRS",
    "baslik": "İletken ve yalıtkan",
    "ciftler": [
-    "Bakır tel = Isıyı iyi iletir",
-    "Tahta kaşık = Isıyı iyi iletmez",
-    "Alüminyum tencere = Isıyı iyi iletir",
-    "Yün eldiven = Isıyı iyi iletmez"
+    "Bakır tel = Isıyı iyi ileten metal",
+    "Tahta kaşık = Sıcak yemekte eli korur",
+    "Alüminyum tencere = Isıyı hızla yemeğe iletir",
+    "Yün eldiven = Vücut ısısını korur"
    ]
   },
   {
@@ -1480,10 +1480,10 @@
    "tur": "PAIRS",
    "baslik": "Sembol",
    "ciftler": [
-    "Pil = Sembolü olan eleman",
-    "Ampul = Sembolü olan eleman",
-    "Duy = Sembolü olmayan eleman",
-    "Pil yatağı = Sembolü olmayan eleman"
+    "Pil = Uzun ve kısa çizgiyle gösterilir",
+    "Ampul = Daire içinde çarpı ile gösterilir",
+    "Anahtar = Açılıp kapanan çizgiyle gösterilir",
+    "Duy = Sembolü olmayan eleman"
    ]
   },
   {
@@ -1539,10 +1539,10 @@
    "tur": "PAIRS",
    "baslik": "Devre durumu",
    "ciftler": [
-    "Kapalı devre = Akımın geçtiği, ampulün yandığı devre",
-    "Açık devre = Akımın geçmediği devre",
-    "Kopuk kablo = Devreyi açık devreye çevirir",
-    "Bitmiş pil = Ampulün yanmamasına neden olur"
+    "Kapalı devre = Ampul yanar",
+    "Açık devre = Anahtar açık, ampul yanmaz",
+    "Kopuk kablo = Akımın yolu kesilir",
+    "Biten pil = Enerji kaynağı tükenir"
    ]
   },
   {

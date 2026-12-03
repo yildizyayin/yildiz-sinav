@@ -25,10 +25,10 @@
    "tur": "PAIRS",
    "baslik": "Örnekler",
    "ciftler": [
-    "Bugün İzmir’de yağmur var = Hava olayı",
-    "Akdeniz kıyılarında yazlar sıcak ve kurak geçer = İklim",
-    "Yarın kar bekleniyor = Hava olayı",
-    "Karadeniz kıyıları her mevsim yağışlıdır = İklim"
+    "Bugün İzmir’de yağmur var = Kısa süreli hava olayı",
+    "Akdeniz kıyılarında yazlar sıcak ve kurak geçer = Akdeniz iklimi",
+    "Yarın kar bekleniyor = Hava tahmini",
+    "Karadeniz kıyıları her mevsim yağışlıdır = Karadeniz iklimi"
    ]
   },
   {
@@ -165,7 +165,7 @@
    "baslik": "Günlük hayat",
    "ciftler": [
     "Kapı kolu = Çıkrık",
-    "Tornavida = Çıkrık",
+    "Tornavida = Sapı geniş çıkrık",
     "El arabası = Kaldıraç",
     "Yokuşa yapılan yol = Eğik düzlem"
    ]
@@ -493,12 +493,12 @@
    "sinif": 8,
    "tur": "SEQUENCE",
    "baslik": "Sonuç",
-   "yonerge": "Aa × Aa çaprazlamasında genotipleri sırala.",
+   "yonerge": "Aa × Aa çaprazlamasının çözüm adımlarını sırala.",
    "sira": [
-    "AA",
-    "Aa",
-    "Aa",
-    "aa"
+    "Ebeveynlerin genotiplerini yaz: Aa ve Aa",
+    "Gametleri belirle: A ve a",
+    "Tabloda gametleri birleştir.",
+    "Oranları yaz: 1 AA, 2 Aa, 1 aa"
    ]
   },
   {
@@ -622,8 +622,8 @@
    "tur": "PAIRS",
    "baslik": "Örnekler",
    "ciftler": [
-    "Radyasyon = Mutajen",
-    "Bazı kimyasallar = Mutajen",
+    "Radyasyon = Mutasyona yol açabilen etken",
+    "Bazı kimyasallar = DNA’ya zarar verebilir",
     "Güneşte bronzlaşma = Modifikasyon",
     "Albino tavşan = Mutasyon sonucu oluşabilir"
    ]
@@ -907,8 +907,8 @@
    "ciftler": [
     "Kuş cıvıltısı = İnce ses",
     "Davul = Kalın ses",
-    "Kısa gitar teli = İnce ses",
-    "Uzun gitar teli = Kalın ses"
+    "Kısa gitar teli = Hızlı titreşir",
+    "Uzun gitar teli = Yavaş titreşir"
    ]
   },
   {
@@ -1117,10 +1117,10 @@
    "tur": "PAIRS",
    "baslik": "Kaynaklar",
    "ciftler": [
-    "Trafik = Ses kirliliği kaynağı",
-    "Şantiye = Ses kirliliği kaynağı",
-    "Yüksek müzik = Ses kirliliği kaynağı",
-    "Uçak = Ses kirliliği kaynağı"
+    "Trafik = Korna ve motor gürültüsü",
+    "Şantiye = İş makinesi gürültüsü",
+    "Yüksek müzik = Kulak sağlığını bozabilir",
+    "Uçak = Havalimanı çevresinde gürültü"
    ]
   },
   {
@@ -1247,10 +1247,10 @@
    "tur": "PAIRS",
    "baslik": "Fiziksel mi kimyasal mı?",
    "ciftler": [
-    "Buzun erimesi = Fiziksel değişim",
-    "Kâğıdın yanması = Kimyasal değişim",
-    "Camın kırılması = Fiziksel değişim",
-    "Demirin paslanması = Kimyasal değişim"
+    "Buzun erimesi = Hâl değişimi, fiziksel",
+    "Kâğıdın yanması = Yeni madde oluşur, kimyasal",
+    "Camın kırılması = Şekil değişimi, fiziksel",
+    "Demirin paslanması = Oksijenle tepkime, kimyasal"
    ]
   },
   {
@@ -1470,10 +1470,10 @@
    "tur": "PAIRS",
    "baslik": "Asit ve baz",
    "ciftler": [
-    "Asit = Tadı ekşi",
-    "Baz = Tadı acı",
-    "Asit = Turnusol kâğıdını kırmızıya çevirir",
-    "Baz = Turnusol kâğıdını maviye çevirir"
+    "Asitin tadı = Ekşi",
+    "Bazın tadı = Acı",
+    "Asit turnusol kâğıdını = Kırmızıya çevirir",
+    "Baz turnusol kâğıdını = Maviye çevirir"
    ]
   },
   {
@@ -1482,10 +1482,10 @@
    "tur": "PAIRS",
    "baslik": "Örnekler",
    "ciftler": [
-    "Limon suyu = Asit",
-    "Sirke = Asit",
-    "Sabunlu su = Baz",
-    "Çamaşır sodası = Baz"
+    "Limon suyu = Ekşi tatlı asit",
+    "Sirke = Salatada kullanılan asit",
+    "Sabunlu su = Kaygan hisli baz",
+    "Çamaşır sodası = Temizlikte kullanılan baz"
    ]
   },
   {
@@ -1827,7 +1827,7 @@
     "Elektrik akımı = Yüklerin iletkendeki düzenli hareketi",
     "Amper = Akım birimi",
     "Ampermetre = Akımı ölçer",
-    "Ampermetre = Devreye seri bağlanır"
+    "Ampermetrenin bağlanışı = Devreye seri"
    ]
   },
   {
@@ -1898,7 +1898,7 @@
     "Potansiyel fark = Gerilim",
     "Volt = Gerilim birimi",
     "Voltmetre = Gerilimi ölçer",
-    "Voltmetre = Devreye paralel bağlanır"
+    "Voltmetrenin bağlanışı = Devreye paralel"
    ]
   },
   {
@@ -1991,7 +1991,7 @@
     "6 V ve 2 A = 3 Ω",
     "12 V ve 3 A = 4 Ω",
     "10 V ve 5 A = 2 Ω",
-    "9 V ve 3 A = 3 Ω"
+    "10 V ve 2 A = 5 Ω"
    ]
   },
   {
@@ -2281,10 +2281,10 @@
    "tur": "PAIRS",
    "baslik": "Yenilenebilir mi?",
    "ciftler": [
-    "Jeotermal santral = Yenilenebilir",
-    "Termik santral = Yenilenemez",
-    "Rüzgâr santrali = Yenilenebilir",
-    "Nükleer santral = Yenilenemez"
+    "Jeotermal santral = Yer altı ısısı, yenilenebilir",
+    "Termik santral = Kömür yakar, yenilenemez",
+    "Rüzgâr santrali = Rüzgâr türbini, yenilenebilir",
+    "Nükleer santral = Uranyum kullanır, yenilenemez"
    ]
   },
   {
@@ -2424,9 +2424,9 @@
    "baslik": "Davranışlar",
    "ciftler": [
     "Odadan çıkarken ışığı kapatmak = Tasarruf",
-    "Şarj aletini prizde bırakmak = İsraf",
-    "Çamaşır makinesini yarım çalıştırmak = İsraf",
-    "Buzdolabı kapağını açık bırakmamak = Tasarruf"
+    "Şarj aletini prizde bırakmak = Gereksiz elektrik tüketimi",
+    "Çamaşır makinesini yarım çalıştırmak = Su ve enerji israfı",
+    "Buzdolabı kapağını açık bırakmamak = Soğuğu korur"
    ]
   },
   {
@@ -2494,8 +2494,8 @@
    "tur": "PAIRS",
    "baslik": "Ürünler",
    "ciftler": [
-    "Besin (glikoz) = Fotosentez ürünü",
-    "Oksijen = Fotosentez ürünü",
+    "Besin (glikoz) = Fotosentezin besin ürünü",
+    "Oksijen = Fotosentezde havaya verilen gaz",
     "Yaprak = Fotosentezin yoğun yapıldığı organ",
     "Kloroplast = Fotosentezin yapıldığı yapı"
    ]
@@ -2554,7 +2554,7 @@
    "baslik": "Faktörler",
    "ciftler": [
     "Işık şiddeti artarsa = Fotosentez hızı belli bir düzeye kadar artar",
-    "Karbondioksit artarsa = Fotosentez hızı belli bir düzeye kadar artar",
+    "Karbondioksit artarsa = Hammadde artar, hız yükselir",
     "Sıcaklık çok artarsa = Fotosentez hızı düşer",
     "Su azalırsa = Fotosentez yavaşlar"
    ]
@@ -2635,9 +2635,9 @@
    "tur": "PAIRS",
    "baslik": "Örnekler",
    "ciftler": [
-    "Maya ile hamur kabarması = Oksijensiz solunum (fermantasyon)",
-    "Yoğurt mayalanması = Oksijensiz solunum",
-    "Koşarken kaslarda yorgunluk = Oksijensiz solunum",
+    "Maya ile hamur kabarması = Fermantasyonla karbondioksit çıkar",
+    "Yoğurt mayalanması = Süt şekeri asite dönüşür",
+    "Koşarken kaslarda yorgunluk = Kaslarda laktik asit birikir",
     "İnsan hücreleri = Genellikle oksijenli solunum"
    ]
   },
