@@ -179,7 +179,9 @@ export async function runNibiruTriggers(env: Env, limit = 20) {
   let opened = 0;
   for (const d of due) { try { opened += await evaluateNibiruTriggers(env, d.student_id); } catch (e) { console.error(JSON.stringify({ event: 'nibiru_trigger_failed', student: d.student_id, error: String(e) })); } }
   const reminded = await remindNibiruStudies(env);
-  return { changed: ids.length, checked: due.length, opened, reminded };
+  const { assignmentDigests } = await import('./nibiru-assignments');
+  const digests = await assignmentDigests(env);
+  return { changed: ids.length, checked: due.length, opened, reminded, digests };
 }
 
 /** Once, REMIND_DAYS after a Nibiru-opened study became the running one and the student has not opened it. */

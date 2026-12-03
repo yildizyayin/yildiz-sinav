@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 import { api } from '../api';
 import { useAuth } from '../auth';
+import { AssignStory, StoryAssignmentList, StoryRequests } from '../components/nibiru/StoryAssignments';
 
 /**
  * Videolu Hikâyeler, for staff (owner, 1 Dec 2026). The stories of each grade, a preview, and how the teacher's own
@@ -14,12 +15,22 @@ export function VideoStories() {
   const [links, setLinks] = useState('');
   const { user } = useAuth();
   const editor = user?.role === 'SUPER_ADMIN';
+  // owner, 2 Dec 2026: the teacher gives a story's study as homework; students reach stories only that way or through Nibiru
+  const teacher = user?.role === 'TEACHER' || user?.role === 'INSTITUTION_MANAGER';
+  const [params] = useSearchParams();
+  const [assign, setAssign] = useState('');
+  const [refresh, setRefresh] = useState(0);
+  useEffect(() => { const code = params.get('outcome'); if (code && stories) { const hit = stories.find((x) => x.status === 'APPROVED' && x.outcome?.code === code); if (hit) setAssign(hit.id); } }, [params, stories]);
   const [error, setError] = useState('');
   useEffect(() => { api<any>('/api/video-stories').then((r) => setStories(r.stories || [])).catch((e) => setError(e?.message || 'Yüklenemedi.')); }, []);
   return <div className="page" style={{ display: 'grid', gap: 16 }}>
     <div className="page-head"><div><span className="eyebrow">Öğrenme Evreni</span><h1>Videolu Hikâyeler</h1>
-      <p className="muted" style={{ margin: 0 }}>Kazanım videosu durur, öğrenciye soru sorar; öğrencinin seçimleri hikâyeyi değiştirir. Öğrenciler kendi sınıf düzeyindeki onaylı hikâyeleri Öğrenme Evreni’nde görür.</p></div></div>
+      <p className="muted" style={{ margin: 0 }}>Kazanım videosu durur, öğrenciye soru sorar; öğrencinin seçimleri hikâyeyi değiştirir. Fen hikâyelerini öğrenci tek başına açamaz: Nibiru zorlandığı ya da kaçırdığı konuda çalışma açar, öğretmen ödev olarak verir ya da öğrenci ister ve öğretmen onaylar.</p></div></div>
     {error && <div className="alert error" role="alert">{error}</div>}
+    {teacher && <StoryRequests onChange={() => setRefresh((n) => n + 1)} />}
+    {teacher && assign && stories?.some((s) => s.id === assign) && <AssignStory story={stories.find((s) => s.id === assign)!} onDone={() => setRefresh((n) => n + 1)} onClose={() => setAssign('')} />}
+    {teacher && <StoryAssignmentList refresh={refresh} openId={params.get('odev')} />}
+    {params.get('outcome') && stories && !stories.some((x) => x.status === 'APPROVED' && x.outcome?.code === params.get('outcome')) && <div className="alert" role="status">{params.get('outcome')} kazanımının henüz onaylı hikâyesi yok.</div>}
     {!stories ? <p className="muted">Yükleniyor…</p> : !stories.length ? <p className="muted">Henüz hikâye yok.</p>
       : <div style={{ display: 'grid', gap: 14, gridTemplateColumns: 'repeat(auto-fill,minmax(300px,1fr))' }}>{stories.map((s) => <article key={s.id} className="panel" style={{ display: 'grid', gap: 10, padding: 0, overflow: 'hidden' }}>
         {s.poster && <img src={s.poster} alt="" style={{ width: '100%', aspectRatio: '16/9', objectFit: 'cover', display: 'block' }} />}
@@ -28,6 +39,7 @@ export function VideoStories() {
           <span className="muted">{s.gradeLevel}. sınıf · {s.outcome.code} · {s.minutes} dk · {s.questions} soru</span>
           <span style={{ fontSize: 14 }}>{s.outcome.title}</span>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}><Link className="primary" to={`/hikaye/${encodeURIComponent(s.id)}`}>{s.status === 'APPROVED' ? 'İzle' : 'İzle ve onayla'}</Link>
+            {teacher && s.status === 'APPROVED' && <button type="button" className="primary" onClick={() => setAssign(s.id)}>Ödev ver</button>}
             {s.status === 'APPROVED' && <button type="button" className="secondary" onClick={() => setOpen(open === s.id ? '' : s.id)}>{open === s.id ? 'Raporu kapat' : 'Sınıf raporu'}</button>}
             {editor && <button type="button" className="secondary" onClick={() => setLinks(links === s.id ? '' : s.id)}>{links === s.id ? 'Bağlantıları kapat' : 'Kazanım bağlantıları'}</button>}</div>
         </div>
