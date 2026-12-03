@@ -1,0 +1,1371 @@
+{
+ "paket": "8. sınıf Din Kültürü ve Ahlak Bilgisi · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "DKAB.8.1.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Düzen",
+   "ciftler": [
+    "Mevsimlerin değişmesi = Evrendeki ölçü ve düzen",
+    "Suyun 100 derecede kaynaması = Değişmeyen doğa yasası",
+    "Gezegenlerin yörüngesi = Belirli ölçülerle hareket",
+    "Canlıların genetik yapısı = Her canlının kendine özgü düzeni"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Kader = Allah’ın her şeyi önceden bilip takdir etmesi",
+    "Kaza = Takdir edilenin zamanı gelince gerçekleşmesi",
+    "Sünnetullah = Allah’ın evrene koyduğu yasalar",
+    "Ölçü = Her şeyin belli bir miktarla yaratılması"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Özet",
+   "yonerge": "Kader ve kaza ilişkisini özetlemeyi sırala.",
+   "sira": [
+    "Allah her şeyi bilir.",
+    "Her şeyi bir ölçüye göre takdir eder.",
+    "Zamanı gelince takdir edilen gerçekleşir.",
+    "Buna kaza denir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Yasa",
+   "yonerge": "Bir doğa yasasını gözlemleyerek kader inancıyla ilişkilendirmeyi sırala.",
+   "sira": [
+    "Bir doğa olayını seç.",
+    "Olayın hep aynı biçimde gerçekleştiğini gözlemle.",
+    "Bu düzenin bir yasaya bağlı olduğunu fark et.",
+    "Yasayı koyanın Allah olduğunu ilişkilendir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kader",
+   "metin": "Allah’ın her şeyi önceden bilip takdir etmesine [kader] denir."
+  },
+  {
+   "kazanim": "DKAB.8.1.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kaza",
+   "metin": "Takdir edilenin zamanı gelince gerçekleşmesine [kaza] denir."
+  },
+  {
+   "kazanim": "DKAB.8.1.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Yasa",
+   "metin": "Allah’ın evrene koyduğu değişmez yasalara [sünnetullah] denir."
+  },
+  {
+   "kazanim": "DKAB.8.1.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "İrade = İsteme ve seçme gücü",
+    "Ecel = Hayatın sona ereceği zaman",
+    "Rızık = Yararlanılan her türlü nimet",
+    "Tevekkül = Gerekeni yaptıktan sonra Allah’a güvenmek"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kavram 2",
+   "ciftler": [
+    "Hidayet = Doğru yolu bulmak",
+    "Dalalet = Doğru yoldan sapmak",
+    "Cüzi irade = İnsanın seçme özgürlüğü",
+    "Külli irade = Allah’ın sınırsız iradesi"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Tevekkül",
+   "yonerge": "Tevekkülün doğru anlaşılmasını sırala.",
+   "sira": [
+    "Hedef belirlenir.",
+    "Gerekli çaba gösterilir.",
+    "Tedbirler alınır.",
+    "Sonuç için Allah’a güvenilir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sorumluluk",
+   "yonerge": "Cüzi iradenin sorumlulukla ilişkisini sırala.",
+   "sira": [
+    "İnsan seçme özgürlüğüne sahiptir.",
+    "Seçimini kendisi yapar.",
+    "Seçiminin sonucuna katlanır.",
+    "Bu yüzden davranışlarından sorumludur."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Tevekkül",
+   "metin": "Çalışıp tedbir aldıktan sonra Allah’a güvenmeye [tevekkül] denir."
+  },
+  {
+   "kazanim": "DKAB.8.1.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Cüzi",
+   "metin": "İnsanın seçme özgürlüğüne [cüzi] irade denir."
+  },
+  {
+   "kazanim": "DKAB.8.1.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ecel",
+   "metin": "Hayatın sona ereceği zamana [ecel] denir."
+  },
+  {
+   "kazanim": "DKAB.8.1.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Kader inancı = Hayata güvenle bakma",
+    "Tevekkül = Umutsuzluğa düşmeme",
+    "Cüzi irade = Sorumluluk alma",
+    "Rızık inancı = Kıskançlıktan uzak durma"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Yanlış",
+   "ciftler": [
+    "\"Kaderimde varsa olur\" deyip çalışmamak = Yanlış kader anlayışı",
+    "Hatayı kadere yüklemek = Sorumluluktan kaçmak",
+    "Tedbir almamak = Tevekkülü yanlış anlamak",
+    "Başarıyı yalnız kendine bağlamak = Kibir"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Düşünme",
+   "yonerge": "Kader inancının davranışa etkisini düşünmeyi sırala.",
+   "sira": [
+    "Kader inancını tanımla.",
+    "Doğru ve yanlış anlayışları ayır.",
+    "Doğru anlayışın davranışa etkisini düşün.",
+    "Kendi hayatından bir örnek yaz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sınav",
+   "yonerge": "Bir sınava hazırlanan öğrencinin doğru kader anlayışını sırala.",
+   "sira": [
+    "Plan yapar.",
+    "Düzenli çalışır.",
+    "Sınava hazır girer.",
+    "Sonucu tevekkülle karşılar."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Tedbir",
+   "metin": "Doğru kader anlayışında önce [tedbir] alınır, sonra tevekkül edilir."
+  },
+  {
+   "kazanim": "DKAB.8.1.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Sorumluluk",
+   "metin": "Hatalarımızı kadere yüklemek [sorumluluktan|sorumluluk] kaçmaktır."
+  },
+  {
+   "kazanim": "DKAB.8.1.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Umut",
+   "metin": "Kader inancı insanın [umutsuzluğa|umutsuzluk] düşmesini engeller."
+  },
+  {
+   "kazanim": "DKAB.8.1.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Tebbet",
+   "ciftler": [
+    "Tebbet yedâ ebî lehebin ve tebb = Ebu Leheb’in elleri kurusun, kurudu da",
+    "Mâ ağnâ anhü mâlühû ve mâ keseb = Malı ve kazandıkları ona fayda vermedi",
+    "Se-yaslâ nâran zâte leheb = Alevli bir ateşe girecek",
+    "Fî cîdihâ hablün min mesed = Boynunda hurma lifinden bir ip olduğu hâlde"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Ebu Leheb = Peygamberimizin amcası ve düşmanı",
+    "Diğer adı = Mesed suresi",
+    "Ayet sayısı = 5",
+    "Mesaj = Mal ve soy kimseyi kurtarmaz"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Tebbet suresinin anlamını sırala.",
+   "sira": [
+    "Ebu Leheb’in elleri kurusun, kurudu da.",
+    "Malı ve kazandıkları ona fayda vermedi.",
+    "Alevli bir ateşe girecek.",
+    "Karısı da odun hamalı olarak.",
+    "Boynunda hurma lifinden bir ip olduğu hâlde."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Tebbet suresini okuma sırasına göre düzenle.",
+   "sira": [
+    "Tebbet yedâ ebî lehebin ve tebb",
+    "Mâ ağnâ anhü mâlühû ve mâ keseb",
+    "Se-yaslâ nâran zâte leheb",
+    "Vemraetühû hammâlete’l-hatab",
+    "Fî cîdihâ hablün min mesed"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.1.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ayet",
+   "metin": "Tebbet suresi [5|beş] ayettir."
+  },
+  {
+   "kazanim": "DKAB.8.1.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Amca",
+   "metin": "Tebbet suresinde adı geçen kişi Peygamberimizin amcası Ebu [Leheb] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.8.1.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Mesaj",
+   "metin": "Tebbet suresine göre mal ve [kazanç|kazandıkları] kişiyi kurtarmaz."
+  },
+  {
+   "kazanim": "DKAB.8.2.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Zekât",
+   "ciftler": [
+    "Nisap = Zekât için gereken en az zenginlik ölçüsü",
+    "Kırkta bir = Zekât oranı",
+    "Havl = Malın üzerinden bir yıl geçmesi",
+    "Öşür = Toprak ürünlerinin zekâtı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kime",
+   "ciftler": [
+    "Fakir = Nisap miktarı malı olmayan",
+    "Borçlu = Borcunu ödeyemeyen",
+    "Yolda kalmış = Memleketinden uzakta parasız kalan",
+    "Anne baba = Zekât verilemez, nafaka sorumluluğu var"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Şart",
+   "yonerge": "Zekâtla yükümlü olmanın şartlarını sırala.",
+   "sira": [
+    "Müslüman olmak",
+    "Akıllı ve ergen olmak",
+    "Nisap miktarı mala sahip olmak",
+    "Malın üzerinden bir yıl geçmek"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem",
+   "yonerge": "Zekâtın verilişini gözlemlemenin adımlarını sırala.",
+   "sira": [
+    "Zekâtın kimlere verildiğini araştır.",
+    "Bir kurumun zekât çalışmasını incele.",
+    "Gözlemlerini not et.",
+    "Zekâtın topluma etkisini yaz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Oran",
+   "metin": "Zekât oranı [kırkta bir|1/40|yüzde 2,5] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.8.2.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Nisap",
+   "metin": "Zekât için gereken en az zenginlik ölçüsüne [nisap] denir."
+  },
+  {
+   "kazanim": "DKAB.8.2.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Öşür",
+   "metin": "Toprak ürünlerinden verilen zekâta [öşür] denir."
+  },
+  {
+   "kazanim": "DKAB.8.2.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Sadaka",
+   "ciftler": [
+    "Güler yüz = Karşılaşınca tebessüm etmek",
+    "Yoldan taşı kaldırmak = İnsanlara eziyet vereni gidermek",
+    "Güzel söz = Gönül alan konuşma",
+    "Fidan dikmek = Sadaka-i cariye"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Tür",
+   "ciftler": [
+    "Sadaka-i cariye = Sevabı sürekli olan sadaka",
+    "Fitre = Ramazan’da verilen sadaka",
+    "Gizli sadaka = Gösterişsiz yardım",
+    "Sadaka = Karşılıksız iyilik"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Hayat",
+   "yonerge": "Günlük hayatta sadaka sayılan davranışları sabahtan akşama sırala.",
+   "sira": [
+    "Sabah ailene güler yüzle günaydın de.",
+    "Okul yolunda yerdeki çöpü kaldır.",
+    "Okulda arkadaşına ders konusunda yardım et.",
+    "Akşam yaşlı komşunun alışverişine yardım et."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Gizlilik",
+   "yonerge": "Sadaka verirken dikkat edilecekleri sırala.",
+   "sira": [
+    "Niyetini Allah rızası için yap.",
+    "Gösterişten uzak dur.",
+    "Karşıdakini incitme.",
+    "Minnet beklemeden ver."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Cariye",
+   "metin": "Sevabı sürekli devam eden sadakaya sadaka-i [cariye] denir."
+  },
+  {
+   "kazanim": "DKAB.8.2.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Yüz",
+   "metin": "Peygamberimize göre güler [yüz] de sadakadır."
+  },
+  {
+   "kazanim": "DKAB.8.2.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Fitre",
+   "metin": "Ramazan Bayramı’ndan önce verilen sadakaya [fitre] denir."
+  },
+  {
+   "kazanim": "DKAB.8.2.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kültür",
+   "ciftler": [
+    "Vakıflar = Zekât ve sadaka kültürünün kurumsallaşması",
+    "Sadaka taşı = Yardımın gizlice bırakıldığı taş",
+    "Askıda ekmek = İhtiyacı olana ekmek bırakma",
+    "Aşevi = Yoksullara yemek dağıtılan yer"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Kuş evleri = Hayvanlara merhamet",
+    "Sebiller = Yolculara su",
+    "Darüşşifa = Hastalara ücretsiz tedavi",
+    "Burs = Öğrencilere destek"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Kültürdeki yansımaları gözleyerek tahmin yürütmeyi sırala.",
+   "sira": [
+    "Çevrendeki yardım geleneklerini gözlemle.",
+    "Bunların kökenini araştır.",
+    "Zekât ve sadaka ile bağlantısını kur.",
+    "Toplumsal etkisini tahmin et."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sadaka taşı",
+   "yonerge": "Sadaka taşı geleneğini sırala.",
+   "sira": [
+    "Varlıklı kişi parayı taşın üstüne bırakır.",
+    "Kimse görmeden uzaklaşır.",
+    "İhtiyaç sahibi ihtiyacı kadarını alır.",
+    "Kalanı başkası için bırakır."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Vakıf",
+   "metin": "Hayır amacıyla kurulan kalıcı kurumlara [vakıf] denir."
+  },
+  {
+   "kazanim": "DKAB.8.2.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Sebil",
+   "metin": "Yolculara su dağıtılan yapılara [sebil] denir."
+  },
+  {
+   "kazanim": "DKAB.8.2.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Taş",
+   "metin": "Yardımın gizlice bırakıldığı taşa sadaka [taşı] denir."
+  },
+  {
+   "kazanim": "DKAB.8.2.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Maun",
+   "ciftler": [
+    "Eraeytellezî yükezzibü bi’d-dîn = Dini yalanlayanı gördün mü?",
+    "Fezâlikellezî yedu‘ul-yetîm = İşte o, yetimi itip kakar",
+    "Ve lâ yehuddu alâ taâmi’l-miskîn = Yoksulu doyurmaya teşvik etmez",
+    "Ve yemneûne’l-mâûn = En küçük yardımı bile esirgerler"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Maun = Yardım, ufak eşya",
+    "Ayet sayısı = 7",
+    "Yetim = Babası ölmüş çocuk",
+    "Miskin = Yoksul"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Maun suresinin anlamını sırala.",
+   "sira": [
+    "Dini yalanlayanı gördün mü?",
+    "İşte o, yetimi itip kakar.",
+    "Yoksulu doyurmaya teşvik etmez.",
+    "Vay hâline o namaz kılanların",
+    "Ki onlar namazlarını ciddiye almazlar.",
+    "Gösteriş yaparlar.",
+    "En küçük yardımı bile esirgerler."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Maun suresinin ilk ayetlerini okuma sırasına göre düzenle.",
+   "sira": [
+    "Eraeytellezî yükezzibü bi’d-dîn",
+    "Fezâlikellezî yedu‘ul-yetîm",
+    "Ve lâ yehuddu alâ taâmi’l-miskîn",
+    "Fe-veylün li’l-musallîn"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.2.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ayet",
+   "metin": "Maun suresi [7|yedi] ayettir."
+  },
+  {
+   "kazanim": "DKAB.8.2.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Yetim",
+   "metin": "Babası ölmüş çocuğa [yetim] denir."
+  },
+  {
+   "kazanim": "DKAB.8.2.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Mesaj",
+   "metin": "Maun suresi ibadetin [yardımlaşma|yardım] ile tamamlanması gerektiğini anlatır."
+  },
+  {
+   "kazanim": "DKAB.8.3.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Gaye",
+   "ciftler": [
+    "Canın korunması = Öldürmenin yasaklanması",
+    "Aklın korunması = Sarhoşluk verenlerin yasaklanması",
+    "Neslin korunması = Ailenin korunması",
+    "Malın korunması = Hırsızlığın yasaklanması"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.3.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Ek",
+   "ciftler": [
+    "Dinin korunması = İnanç özgürlüğü",
+    "Mutluluk = Dünya ve ahiret saadeti",
+    "Kolaylık = Dinde zorlama olmaması",
+    "Adalet = Haksızlığın önlenmesi"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.3.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sentez",
+   "yonerge": "Dinin temel gayesini sentezlemenin adımlarını sırala.",
+   "sira": [
+    "Korunması gereken temel değerleri listele.",
+    "Her birine ayet ya da hadis örneği bul.",
+    "Değerleri bir şemada birleştir.",
+    "Dinin amacını bir cümleyle özetle."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.3.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Değerler",
+   "yonerge": "Dinin korumayı amaçladığı beş temel değeri sırala.",
+   "sira": [
+    "Din",
+    "Can",
+    "Akıl",
+    "Nesil",
+    "Mal"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.3.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Akıl",
+   "metin": "Sarhoşluk verenlerin yasaklanması [aklın|akıl] korunmasıyla ilgilidir."
+  },
+  {
+   "kazanim": "DKAB.8.3.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Zorlama",
+   "metin": "\"Dinde [zorlama] yoktur.\""
+  },
+  {
+   "kazanim": "DKAB.8.3.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Mutluluk",
+   "metin": "Dinin amacı insanın dünya ve ahiret [mutluluğudur|mutluluğu|saadeti] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.8.3.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "İşlev",
+   "ciftler": [
+    "Sosyal dayanışma = Zekât ve sadaka",
+    "Ahlaki rehberlik = Güzel ahlak",
+    "Toplumsal barış = Kardeşlik bilinci",
+    "Anlam arayışı = Hayata anlam katma"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.3.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Bayramlaşma = Küslerin barışması",
+    "Cemaatle namaz = Bir araya gelme",
+    "İftar sofraları = Paylaşma",
+    "Vakıflar = Kurumsal yardım"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.3.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Yapılandırma",
+   "yonerge": "Dinin sosyal işlevini yapılandırmayı sırala.",
+   "sira": [
+    "İşlevleri listele.",
+    "Her işleve örnek bul.",
+    "Bireysel ve toplumsal olarak grupla.",
+    "Bir kavram haritası çiz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.3.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Bayram",
+   "yonerge": "Bayramın toplumsal işlevini sırala.",
+   "sira": [
+    "Bayram namazı kılınır.",
+    "Büyükler ziyaret edilir.",
+    "Küsler barışır.",
+    "Toplumsal bağlar güçlenir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.3.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Dayanışma",
+   "metin": "Zekât ve sadaka sosyal [dayanışmayı|dayanışma] güçlendirir."
+  },
+  {
+   "kazanim": "DKAB.8.3.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Barış",
+   "metin": "Bayramlar küslerin [barışmasına|barışması] vesile olur."
+  },
+  {
+   "kazanim": "DKAB.8.3.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kardeşlik",
+   "metin": "Din, insanlar arasında [kardeşlik] bilincini geliştirir."
+  },
+  {
+   "kazanim": "DKAB.8.3.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Asr",
+   "ciftler": [
+    "Ve’l-asr = Asra yemin olsun",
+    "İnne’l-insâne lefî husr = İnsan gerçekten ziyandadır",
+    "İlla’llezîne âmenû ve amilu’s-sâlihât = Ancak iman edip salih amel işleyenler",
+    "Ve tevâsav bi’l-hakkı ve tevâsav bi’s-sabr = Birbirine hakkı ve sabrı tavsiye edenler"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.3.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Asr = Zaman, çağ",
+    "Ayet sayısı = 3",
+    "Husr = Ziyan, kayıp",
+    "Salih amel = İyi ve faydalı iş"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.3.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Asr suresinin anlamını sırala.",
+   "sira": [
+    "Asra yemin olsun ki",
+    "İnsan gerçekten ziyandadır.",
+    "Ancak iman edip salih amel işleyenler",
+    "Birbirine hakkı ve sabrı tavsiye edenler müstesna."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.3.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kurtuluş",
+   "yonerge": "Asr suresine göre ziyandan kurtulmanın şartlarını sırala.",
+   "sira": [
+    "İman etmek",
+    "Salih amel işlemek",
+    "Hakkı tavsiye etmek",
+    "Sabrı tavsiye etmek"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.3.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ayet",
+   "metin": "Asr suresi [3|üç] ayettir."
+  },
+  {
+   "kazanim": "DKAB.8.3.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Zaman",
+   "metin": "\"Asr\" kelimesi [zaman|çağ] anlamına gelir."
+  },
+  {
+   "kazanim": "DKAB.8.3.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ziyan",
+   "metin": "Asr suresine göre zamanı iyi kullanmayan insan [ziyandadır|ziyanda] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.8.4.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "Akıl = Düşünme ve seçme yeteneği",
+    "İrade = Karar verme gücü",
+    "Halife = Yeryüzünde sorumlu varlık",
+    "Ahsen-i takvim = En güzel biçimde yaratılma"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Zaaf",
+   "ciftler": [
+    "Aceleci olmak = İnsanın bir zaafı",
+    "Unutkanlık = İnsana özgü bir zayıflık",
+    "Nankörlük = Nimetin değerini bilmemek",
+    "Hırs = Doymak bilmemek"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sentez",
+   "yonerge": "Kur’an’da anlatılan insan özelliklerini sentezlemeyi sırala.",
+   "sira": [
+    "Olumlu özellikleri listele.",
+    "Zaafları listele.",
+    "Her birine ayet örneği bul.",
+    "İnsanın sorumluluğunu bir cümleyle yaz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Gelişim",
+   "yonerge": "Bir zaafı olumlu özelliğe dönüştürmeyi sırala.",
+   "sira": [
+    "Zaafını fark et.",
+    "Sebebini düşün.",
+    "Küçük bir hedef koy.",
+    "Düzenli uygula ve değerlendir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Takvim",
+   "metin": "İnsanın en güzel biçimde yaratılmasına ahsen-i [takvim] denir."
+  },
+  {
+   "kazanim": "DKAB.8.4.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Halife",
+   "metin": "Kur’an insanı yeryüzünün [halifesi|halife] olarak tanıtır."
+  },
+  {
+   "kazanim": "DKAB.8.4.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Akıl",
+   "metin": "İnsanı diğer varlıklardan ayıran en önemli özellik [akıl|akıldır] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.8.4.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Rehberlik",
+   "ciftler": [
+    "İnanç = Allah’ın birliği",
+    "İbadet = Kulluk yolu",
+    "Ahlak = Güzel davranış",
+    "Muamelat = İnsan ilişkileri"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Öğüt",
+   "ciftler": [
+    "\"Anne babanıza iyilik edin.\" = Aile ilişkileri",
+    "\"Ölçüyü ve tartıyı tam yapın.\" = Ticarette dürüstlük",
+    "\"Birbirinizi çekiştirmeyin.\" = Dedikodudan kaçınma",
+    "\"Ahde vefa gösterin.\" = Sözünde durma"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Özet",
+   "yonerge": "Kur’an’ın rehberliğini özetlemeyi sırala.",
+   "sira": [
+    "Ana konularını belirle.",
+    "Her konudan bir ayet seç.",
+    "Ayetin öğüdünü yaz.",
+    "Öğütleri günlük hayatla ilişkilendir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Uygulama",
+   "yonerge": "Bir Kur’an öğüdünü hayata geçirmeyi sırala.",
+   "sira": [
+    "Ayeti oku.",
+    "Anlamını düşün.",
+    "Hayatında karşılığını bul.",
+    "Davranışına yansıt."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ahit",
+   "metin": "Verilen söze sadakat göstermeye ahde [vefa] denir."
+  },
+  {
+   "kazanim": "DKAB.8.4.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Tartı",
+   "metin": "Ticarette ölçü ve [tartıyı|tartı] tam yapmak gerekir."
+  },
+  {
+   "kazanim": "DKAB.8.4.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Rehber",
+   "metin": "Kur’an-ı Kerim insanlar için bir [rehberdir|rehber] olarak indirilmiştir."
+  },
+  {
+   "kazanim": "DKAB.8.4.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örneklik",
+   "ciftler": [
+    "Üsve-i hasene = En güzel örnek",
+    "Ahlak = \"Sen elbette yüce bir ahlak üzeresin.\"",
+    "Merhamet = Âlemlere rahmet",
+    "Sabır = Zorluklara dayanma"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Alan",
+   "ciftler": [
+    "Aile hayatı = Eşine ve çocuklarına sevgi",
+    "Toplum = Adalet ve dürüstlük",
+    "İbadet = Kulluğun en güzel örneği",
+    "Çalışma = Emeğe değer verme"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Çözümleme",
+   "yonerge": "Peygamberimizin örnekliğini çözümlemeyi sırala.",
+   "sira": [
+    "Bir ayeti incele.",
+    "Ayette öne çıkan özelliği belirle.",
+    "Peygamberimizin hayatından bir örnek bul.",
+    "Kendi hayatına nasıl yansıtacağını yaz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Rahmet",
+   "yonerge": "\"Âlemlere rahmet\" vasfının alanlarını yakından uzağa sırala.",
+   "sira": [
+    "Ailesine",
+    "Arkadaşlarına",
+    "Topluma",
+    "Bütün canlılara"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Örnek",
+   "metin": "Kur’an’da Peygamberimiz için kullanılan \"en güzel örnek\" ifadesi üsve-i [hasene] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.8.4.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Rahmet",
+   "metin": "Peygamberimiz âlemlere [rahmet] olarak gönderilmiştir."
+  },
+  {
+   "kazanim": "DKAB.8.4.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ahlak",
+   "metin": "\"Sen elbette yüce bir [ahlak] üzeresin.\""
+  },
+  {
+   "kazanim": "DKAB.8.4.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Öğüt",
+   "ciftler": [
+    "Allah’a ortak koşma = İnançla ilgili öğüt",
+    "Anne babana iyilik et = Aile ile ilgili öğüt",
+    "Namazı kıl = İbadetle ilgili öğüt",
+    "Sesini alçalt = Konuşma adabıyla ilgili öğüt"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Öğüt 2",
+   "ciftler": [
+    "Kibirlenme = İnsanlara yüz çevirmemek",
+    "Böbürlenerek yürüme = Alçak gönüllü olmak",
+    "Ölçülü yürü = Davranışlarda dengeli olmak",
+    "Başına gelene sabret = Sabırlı olmak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Lokman",
+   "yonerge": "Hz. Lokman’ın oğluna öğütlerini Kur’an’daki sıraya göre düzenle.",
+   "sira": [
+    "Allah’a ortak koşma.",
+    "Namazı kıl.",
+    "İyiliği emret, kötülükten sakındır.",
+    "Başına gelene sabret.",
+    "Sesini alçalt."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Hayat",
+   "yonerge": "Bir öğüdü kendi hayatına yansıtmayı sırala.",
+   "sira": [
+    "Öğüdü seç.",
+    "Anlamını düşün.",
+    "Bir hafta uygula.",
+    "Sonucunu değerlendir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Lokman",
+   "metin": "Oğluna öğütler veren hikmet sahibi kişi Hz. [Lokman] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.8.4.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ses",
+   "metin": "Hz. Lokman oğluna sesini [alçaltmasını|alçalt] öğütledi."
+  },
+  {
+   "kazanim": "DKAB.8.4.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kibir",
+   "metin": "İnsanlara yüz çevirip büyüklenmeye [kibir] denir."
+  },
+  {
+   "kazanim": "DKAB.8.4.5",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Ayetelkürsi",
+   "ciftler": [
+    "Allâhü lâ ilâhe illâ hüve’l-hayyü’l-kayyûm = Allah’tan başka ilah yoktur, O diridir, her şeyi ayakta tutandır",
+    "Lâ te’huzühû sinetün ve lâ nevm = O’nu ne uyuklama ne de uyku tutar",
+    "Lehû mâ fi’s-semâvâti ve mâ fi’l-ard = Göklerdeki ve yerdeki her şey O’nundur",
+    "Ve hüve’l-aliyyü’l-azîm = O yücedir, büyüktür"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.5",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Ayetelkürsi = Bakara suresinin 255. ayeti",
+    "Kürsi = Allah’ın hükümranlığı",
+    "Hayy = Diri olan",
+    "Kayyum = Her şeyi ayakta tutan"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.5",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Ayetelkürsi’nin anlamını sırala.",
+   "sira": [
+    "Allah’tan başka ilah yoktur, O diridir, kayyumdur.",
+    "O’nu ne uyuklama ne de uyku tutar.",
+    "Göklerdeki ve yerdeki her şey O’nundur.",
+    "İzni olmadan O’nun katında kim şefaat edebilir?",
+    "O’nun kürsüsü gökleri ve yeri kaplamıştır.",
+    "O yücedir, büyüktür."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.5",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Ayetelkürsi’nin başını okuma sırasına göre düzenle.",
+   "sira": [
+    "Allâhü lâ ilâhe illâ hüve’l-hayyü’l-kayyûm",
+    "Lâ te’huzühû sinetün ve lâ nevm",
+    "Lehû mâ fi’s-semâvâti ve mâ fi’l-ard",
+    "Men zellezî yeşfeu indehû illâ bi-iznih"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.4.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Sure",
+   "metin": "Ayetelkürsi [Bakara] suresinde yer alır."
+  },
+  {
+   "kazanim": "DKAB.8.4.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Numara",
+   "metin": "Ayetelkürsi Bakara suresinin [255.|255] ayetidir."
+  },
+  {
+   "kazanim": "DKAB.8.4.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Hayy",
+   "metin": "Allah’ın \"diri olan\" anlamındaki ismi [Hayy] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.8.5.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Esas",
+   "ciftler": [
+    "Tevhit = Medeniyetin inanç temeli",
+    "İlim = Okumaya ve öğrenmeye değer verme",
+    "Adalet = Toplum düzeninin temeli",
+    "Ahlak = Davranışların ölçüsü"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.5.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kurum",
+   "ciftler": [
+    "Medrese = Eğitim",
+    "Darüşşifa = Sağlık",
+    "Vakıf = Sosyal yardım",
+    "Kütüphane = Bilginin korunması"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.5.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sentez",
+   "yonerge": "İslam medeniyetinin esaslarını sentezlemeyi sırala.",
+   "sira": [
+    "Temel ilkeleri listele.",
+    "Bu ilkelerden doğan kurumları bul.",
+    "İlkeleri kurumlarla eşleştir.",
+    "Medeniyetin genel özelliğini özetle."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.5.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "İlk vahyin medeniyete etkisini sırala.",
+   "sira": [
+    "İlk vahiy \"Oku!\" emriyle başladı.",
+    "Okuma ve yazmaya önem verildi.",
+    "Eğitim kurumları kuruldu.",
+    "Bilim ve kültür gelişti."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.5.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Oku",
+   "metin": "İlk vahiy \"[Oku]!\" emriyle başlar."
+  },
+  {
+   "kazanim": "DKAB.8.5.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Medrese",
+   "metin": "İslam medeniyetinde eğitim kurumlarına [medrese] denir."
+  },
+  {
+   "kazanim": "DKAB.8.5.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kütüphane",
+   "metin": "Bilginin korunduğu ve okunduğu yerlere [kütüphane] denir."
+  },
+  {
+   "kazanim": "DKAB.8.5.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Teşvik",
+   "ciftler": [
+    "\"Oku!\" = İlk vahiy",
+    "\"Hiç bilenlerle bilmeyenler bir olur mu?\" = Bilgiye değer",
+    "Düşünmeye çağrı = \"Akletmez misiniz?\"",
+    "Gözlem = Evrendeki işaretlere bakma"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.5.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Katkı",
+   "ciftler": [
+    "Cebir = Harezmi",
+    "Optik = İbn Heysem",
+    "Tıp = İbn Sina",
+    "Astronomi = Uluğ Bey"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.5.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgulama",
+   "yonerge": "İslam’ın bilime verdiği önemi sorgulamayı sırala.",
+   "sira": [
+    "İlgili ayet ve hadisleri bul.",
+    "Bunların bilime bakışını yorumla.",
+    "Tarihten bilim örnekleri ara.",
+    "Gerekçeli bir sonuç yaz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.5.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Aktarım",
+   "yonerge": "Bilginin Doğu’dan Batı’ya aktarımını sırala.",
+   "sira": [
+    "Antik eserler Arapçaya çevrildi.",
+    "Müslüman bilginler yeni buluşlar yaptı.",
+    "Eserler Latinceye çevrildi.",
+    "Avrupa’da bilim gelişti."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.5.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Akıl",
+   "metin": "Kur’an sık sık \"[Akletmez|Akıl erdirmez] misiniz?\" diye sorar."
+  },
+  {
+   "kazanim": "DKAB.8.5.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Optik",
+   "metin": "Optik biliminin öncülerinden biri İbn [Heysem] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.8.5.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Cebir",
+   "metin": "Cebirin kurucusu kabul edilen bilgin [Harezmi|Harezmî] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.8.5.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Bilgin",
+   "ciftler": [
+    "İbn Sina = El-Kanun fi’t-Tıb",
+    "Farabi = Musiki ve felsefe",
+    "Biruni = Dünya’nın yarıçapını hesapladı",
+    "Cezeri = Otomatik makineler, robotiğin öncüsü"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.5.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Bilgin 2",
+   "ciftler": [
+    "Ali Kuşçu = Astronomi ve matematik",
+    "Piri Reis = Kitab-ı Bahriye ve dünya haritası",
+    "Takiyüddin = İstanbul Rasathanesi",
+    "Uluğ Bey = Semerkant Rasathanesi"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.5.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Bilginleri yaşadıkları döneme göre sırala.",
+   "sira": [
+    "Harezmi",
+    "Farabi",
+    "İbn Sina",
+    "Cezeri",
+    "Ali Kuşçu",
+    "Piri Reis"
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.5.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Değerlendirme",
+   "yonerge": "Bir bilginin katkısını tarihsel bağlamda değerlendirmeyi sırala.",
+   "sira": [
+    "Yaşadığı dönem ve yeri belirle.",
+    "Çalışma alanını araştır.",
+    "En önemli eserini incele.",
+    "Günümüze katkısını değerlendir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.8.5.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Cezeri",
+   "metin": "Otomatik makineleriyle robotiğin öncüsü sayılan bilgin [Cezeri] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.8.5.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Harita",
+   "metin": "Kitab-ı Bahriye’nin yazarı Piri [Reis] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.8.5.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Rasathane",
+   "metin": "İstanbul’da rasathane kuran bilgin [Takiyüddin] olarak bilinir."
+  }
+ ]
+}
