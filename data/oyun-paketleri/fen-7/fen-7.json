@@ -300,9 +300,9 @@
    "baslik": "İş",
    "ciftler": [
     "Kitabı yerden rafa kaldırmak = İş yapılır",
-    "Duvarı itip yerinden oynatamamak = İş yapılmaz",
-    "Çantayı yatay yolda sabit taşımak = Fiziksel anlamda iş yapılmaz",
-    "Kutuyu iterek kaydırmak = İş yapılır"
+    "Duvarı itip yerinden oynatamamak = Yol yok, iş yapılmaz",
+    "Çantayı yatay yolda sabit taşımak = Kuvvet ile yol dik, iş yapılmaz",
+    "Kutuyu iterek kaydırmak = Kuvvet yönünde yol alınır"
    ]
   },
   {
@@ -311,8 +311,8 @@
    "tur": "PAIRS",
    "baslik": "Faktörler",
    "ciftler": [
-    "Kuvvet artarsa = Yapılan iş artar",
-    "Yol artarsa = Yapılan iş artar",
+    "Kuvvet artarsa = Aynı yolda yapılan iş artar",
+    "Yol artarsa = Aynı kuvvetle yapılan iş artar",
     "Joule = İş birimi",
     "İş = Kuvvet × kuvvet yönünde alınan yol"
    ]
@@ -1187,8 +1187,8 @@
    "tur": "PAIRS",
    "baslik": "Örnekler",
    "ciftler": [
-    "Suya konan kalemin kırık görünmesi = Kırılma",
-    "Havuzun olduğundan sığ görünmesi = Kırılma",
+    "Suya konan kalemin kırık görünmesi = Işığın su ile hava arasında kırılması",
+    "Havuzun olduğundan sığ görünmesi = Dip daha yakında görünür",
     "Gökkuşağı = Kırılma ve renklere ayrılma",
     "Dik gelen ışık = Kırılmadan geçer"
    ]
@@ -1318,9 +1318,9 @@
    "baslik": "Kullanım",
    "ciftler": [
     "Büyüteç = İnce kenarlı mercek",
-    "Miyop gözlüğü = Kalın kenarlı mercek",
-    "Hipermetrop gözlüğü = İnce kenarlı mercek",
-    "Kapı dürbünü = Kalın kenarlı mercek"
+    "Miyop gözlüğü = Uzağı net gösteren kalın kenarlı mercek",
+    "Hipermetrop gözlüğü = Yakını net gösteren ince kenarlı mercek",
+    "Kapı dürbünü = Geniş alan gösteren kalın kenarlı mercek"
    ]
   },
   {
@@ -1687,10 +1687,10 @@
    "tur": "PAIRS",
    "baslik": "Yerleşim",
    "ciftler": [
-    "Lityum ve sodyum = Aynı grup",
-    "Sodyum ve magnezyum = Aynı periyot",
-    "Helyum ve neon = Aynı grup",
-    "Karbon ve oksijen = Aynı periyot"
+    "Lityum ve sodyum = Aynı grup, 1A",
+    "Sodyum ve magnezyum = Aynı periyot, 3. periyot",
+    "Helyum ve neon = Aynı grup, soy gazlar",
+    "Karbon ve oksijen = Aynı periyot, 2. periyot"
    ]
   },
   {
@@ -1821,10 +1821,10 @@
    "tur": "PAIRS",
    "baslik": "Homojen mi heterojen mi?",
    "ciftler": [
-    "Şekerli su = Homojen",
-    "Tuzlu su = Homojen",
-    "Zeytinyağı ve su = Heterojen",
-    "Kum ve su = Heterojen"
+    "Şekerli su = Homojen, şeker görünmez",
+    "Hava = Homojen gaz karışımı",
+    "Zeytinyağı ve su = Heterojen, katmanlar oluşur",
+    "Kum ve su = Heterojen, kum dibe çöker"
    ]
   },
   {
@@ -2044,9 +2044,9 @@
    "tur": "PAIRS",
    "baslik": "Örnekler",
    "ciftler": [
-    "Kazak çıkarırken çıtırtı = Elektriklenme",
+    "Kazak çıkarırken çıtırtı = Sürtünmeyle elektriklenme",
     "Kapı koluna dokununca çarpılma = Yük boşalması",
-    "Balonun duvara yapışması = Elektriklenme",
+    "Balonun duvara yapışması = Yüklü cismin nötr cismi çekmesi",
     "Yıldırım = Bulut ile yer arasındaki boşalma"
    ]
   },
@@ -2188,7 +2188,7 @@
    "ciftler": [
     "Aynı yükler = Birbirini iter",
     "Zıt yükler = Birbirini çeker",
-    "Yüklü ile nötr = Birbirini çeker",
+    "Yüklü ile nötr = Nötr cisim yüklüye çekilir",
     "Nötr ile nötr = Etkileşmez"
    ]
   },

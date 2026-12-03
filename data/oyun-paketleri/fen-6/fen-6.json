@@ -13,10 +13,10 @@
    "tur": "PAIRS",
    "baslik": "İç ve dış gezegenler",
    "ciftler": [
-    "Merkür = İç gezegen",
-    "Mars = İç gezegen",
-    "Jüpiter = Dış gezegen",
-    "Neptün = Dış gezegen"
+    "Merkür = Güneş’e en yakın iç gezegen",
+    "Mars = Kızıl renkli iç gezegen",
+    "Jüpiter = En büyük dış gezegen",
+    "Neptün = Güneş’e en uzak dış gezegen"
    ]
   },
   {
@@ -377,10 +377,10 @@
    "tur": "PAIRS",
    "baslik": "Dengelenmiş mi?",
    "ciftler": [
-    "Masada duran kitap = Dengelenmiş kuvvetler",
-    "Eşit güçte halat çeken takımlar = Dengelenmiş kuvvetler",
-    "Hızlanan bisiklet = Dengelenmemiş kuvvetler",
-    "Yokuş aşağı hızlanan top = Dengelenmemiş kuvvetler"
+    "Masada duran kitap = Dengelenmiş kuvvetler, durur",
+    "Eşit güçte halat çeken takımlar = Dengelenmiş kuvvetler, halat kımıldamaz",
+    "Hızlanan bisiklet = Dengelenmemiş kuvvet, hızlanma",
+    "Fren yapan araba = Dengelenmemiş kuvvet, yavaşlama"
    ]
   },
   {
@@ -754,10 +754,10 @@
    "tur": "PAIRS",
    "baslik": "Üreme",
    "ciftler": [
-    "İç döllenme = Memelilerde görülür",
+    "İç döllenme = Memelilerde ve kuşlarda görülür",
     "Dış döllenme = Balıklarda görülür",
     "Yumurtayla çoğalma = Kuşlarda görülür",
-    "Doğurarak çoğalma = Memelilerde görülür"
+    "Doğurarak çoğalma = Memelilerin çoğunda görülür"
    ]
   },
   {
@@ -1027,9 +1027,9 @@
    "baslik": "Ergenlik",
    "ciftler": [
     "Boy uzaması = Bedensel değişim",
-    "Ses değişimi = Bedensel değişim",
+    "Ses kalınlaşması = Hormonların etkisiyle olur",
     "Duygu dalgalanması = Ruhsal değişim",
-    "Bağımsız olma isteği = Ruhsal değişim"
+    "Bağımsız olma isteği = Sosyal değişim"
    ]
   },
   {
@@ -1618,10 +1618,10 @@
    "tur": "PAIRS",
    "baslik": "Değerlendirme",
    "ciftler": [
-    "Temiz enerji = Avantaj",
-    "Tükenmez kaynak = Avantaj",
-    "Bulutlu havada az verim = Dezavantaj",
-    "Gece üretim yok = Dezavantaj"
+    "Temiz enerji = Çevreyi kirletmeyen avantaj",
+    "Tükenmez kaynak = Sürekli yenilenen avantaj",
+    "Bulutlu havada az verim = Hava durumuna bağlı dezavantaj",
+    "Gece üretim yok = Depolama gerektiren dezavantaj"
    ]
   },
   {
@@ -1912,9 +1912,9 @@
    "baslik": "Gözlemler",
    "ciftler": [
     "Su ile yağ = Yağ üstte kalır",
-    "Mantar = Suda yüzer",
+    "Mantar = Yoğunluğu az olduğu için yüzer",
     "Çakıl taşı = Suda batar",
-    "Buz = Suda yüzer"
+    "Buz = Sudan biraz az yoğundur"
    ]
   },
   {
@@ -2112,10 +2112,10 @@
    "tur": "PAIRS",
    "baslik": "İletken mi yalıtkan mı?",
    "ciftler": [
-    "Bakır tel = İletken",
-    "Plastik = Yalıtkan",
-    "Alüminyum folyo = İletken",
-    "Tahta = Yalıtkan"
+    "Bakır tel = Elektrik kablolarında kullanılan iletken",
+    "Plastik = Kablo kılıfı yapılan yalıtkan",
+    "Alüminyum folyo = İnce metal, iletkendir",
+    "Tahta = Kuru iken yalıtkandır"
    ]
   },
   {
@@ -2126,8 +2126,8 @@
    "ciftler": [
     "Kablonun içi = İletken metal",
     "Kablonun dışı = Yalıtkan plastik",
-    "Elektrikçi eldiveni = Yalıtkan",
-    "Priz kapağı = Yalıtkan"
+    "Elektrikçi eldiveni = Lastikten yapılır",
+    "Priz kapağı = Sert plastikten yapılır"
    ]
   },
   {
@@ -2186,7 +2186,7 @@
     "Telin uzunluğu artarsa = Ampul sönükleşir",
     "Telin kalınlığı artarsa = Ampul parlaklaşır",
     "Telin cinsi değişirse = Parlaklık değişir",
-    "Direnç artarsa = Ampul sönükleşir"
+    "Direnç azalırsa = Akım artar"
    ]
   },
   {
