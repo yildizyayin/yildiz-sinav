@@ -110,6 +110,12 @@ jobs:
           npx wrangler d1 execute DB --remote --file tmp/tanitim-content.sql --config wrangler.tanitim.resolved.json
           npx wrangler d1 execute DB --remote --file scripts/tanitim-exams.sql --config wrangler.tanitim.resolved.json
 
+      - name: Load game packs (owner 3 Dec 2026)
+        run: |
+          mkdir -p tmp
+          node scripts/oyun-paketleri-sql.mjs > tmp/oyun-paketleri.sql
+          npx wrangler d1 execute DB --remote --file tmp/oyun-paketleri.sql --config wrangler.tanitim.resolved.json
+
       - name: Deploy the showcase Worker
         run: npx wrangler deploy --config wrangler.tanitim.resolved.json --var RELEASE_SHA:${{ github.sha }}
 
