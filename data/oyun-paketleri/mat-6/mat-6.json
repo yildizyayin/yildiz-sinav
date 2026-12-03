@@ -1,0 +1,1851 @@
+{
+ "paket": "6. sınıf Matematik · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "MAT.6.1.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Çarpanlar",
+   "ciftler": [
+    "12’nin çarpanları = 1, 2, 3, 4, 6, 12",
+    "18’in çarpanları = 1, 2, 3, 6, 9, 18",
+    "7’nin çarpanları = 1, 7",
+    "16’nın çarpanları = 1, 2, 4, 8, 16"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Katlar",
+   "ciftler": [
+    "4’ün ilk katları = 4, 8, 12, 16",
+    "6’nın ilk katları = 6, 12, 18, 24",
+    "9’un ilk katları = 9, 18, 27, 36",
+    "15’in ilk katları = 15, 30, 45, 60"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Çarpan bulma",
+   "yonerge": "24’ün çarpanlarını bulmanın adımlarını sırala.",
+   "sira": [
+    "1 × 24",
+    "2 × 12",
+    "3 × 8",
+    "4 × 6",
+    "Çarpanlar: 1, 2, 3, 4, 6, 8, 12, 24"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Katlar",
+   "yonerge": "7’nin katlarını küçükten büyüğe sırala.",
+   "sira": [
+    "7",
+    "14",
+    "21",
+    "28",
+    "35"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Çarpan",
+   "metin": "20’nin çarpanlarından biri [5] olur ve 20’yi kalansız böler."
+  },
+  {
+   "kazanim": "MAT.6.1.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kat",
+   "metin": "8’in 5. katı [40] olur."
+  },
+  {
+   "kazanim": "MAT.6.1.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Sayı",
+   "metin": "36’nın çarpan sayısı [9] olur."
+  },
+  {
+   "kazanim": "MAT.6.1.1",
+   "sinif": 6,
+   "tur": "STEPS",
+   "baslik": "Dizme",
+   "problem": "30 sandalye eşit sıralara dizilecek. Her sırada 6 sandalye olursa kaç sıra olur?",
+   "adimlar": [
+    "30 ÷ 6 = 5",
+    "Kontrol: 5 × 6 = 30"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Bölünebilme",
+   "ciftler": [
+    "2 ile = Birler basamağı çift",
+    "5 ile = Birler basamağı 0 ya da 5",
+    "10 ile = Birler basamağı 0",
+    "3 ile = Rakamları toplamı 3’ün katı"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "4 ile = Son iki basamak 4’ün katı",
+    "9 ile = Rakamları toplamı 9’un katı",
+    "6 ile = 2 ve 3 ile bölünür",
+    "2 345 = 5 ile bölünür"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "9 kontrolü",
+   "yonerge": "4 572 sayısının 9 ile bölünüp bölünmediğini kontrol et.",
+   "sira": [
+    "Rakamları topla: 4 + 5 + 7 + 2",
+    "Toplam 18’dir.",
+    "18, 9’un katıdır.",
+    "4 572, 9 ile tam bölünür."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "6 kontrolü",
+   "yonerge": "312 sayısının 6 ile bölünebilmesini kontrol et.",
+   "sira": [
+    "Birler basamağı 2, çift: 2 ile bölünür.",
+    "Rakamlar toplamı 6: 3 ile bölünür.",
+    "Hem 2 hem 3 ile bölünür.",
+    "312, 6 ile tam bölünür."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "3 ile",
+   "metin": "471 sayısının rakamları toplamı [12] olduğu için 3 ile tam bölünür."
+  },
+  {
+   "kazanim": "MAT.6.1.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "4 ile",
+   "metin": "1 316 sayısı son iki basamağı [16] olduğu için 4 ile tam bölünür."
+  },
+  {
+   "kazanim": "MAT.6.1.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "10 ile",
+   "metin": "Birler basamağı [0] olan sayılar 10 ile tam bölünür."
+  },
+  {
+   "kazanim": "MAT.6.1.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Asal",
+   "ciftler": [
+    "2 = En küçük asal sayı",
+    "1 = Asal değildir",
+    "9 = Asal değildir, 3 × 3",
+    "13 = Asal sayıdır"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Çarpanlar",
+   "ciftler": [
+    "12 = 2 × 2 × 3",
+    "30 = 2 × 3 × 5",
+    "36 = 2 × 2 × 3 × 3",
+    "50 = 2 × 5 × 5"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Ağaç",
+   "yonerge": "60’ı asal çarpanlarına ayırmanın adımlarını sırala.",
+   "sira": [
+    "60 = 2 × 30",
+    "30 = 2 × 15",
+    "15 = 3 × 5",
+    "60 = 2 × 2 × 3 × 5"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Asallar",
+   "yonerge": "Asal sayıları küçükten büyüğe sırala.",
+   "sira": [
+    "2",
+    "3",
+    "5",
+    "7",
+    "11"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Asal",
+   "metin": "Yalnızca 1’e ve kendisine bölünen 1’den büyük sayılara [asal] sayı denir."
+  },
+  {
+   "kazanim": "MAT.6.1.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Çift",
+   "metin": "Çift olan tek asal sayı [2] olur."
+  },
+  {
+   "kazanim": "MAT.6.1.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Çarpan",
+   "metin": "42 sayısının asal çarpanları 2, 3 ve [7] olur."
+  },
+  {
+   "kazanim": "MAT.6.1.3",
+   "sinif": 6,
+   "tur": "STEPS",
+   "baslik": "Ayrıştır",
+   "problem": "84 sayısını asal çarpanlarına ayır. 84 = 2 × 2 × 3 × ?",
+   "adimlar": [
+    "84 ÷ 2 = 42",
+    "42 ÷ 2 = 21",
+    "21 ÷ 3 = 7"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "EBOB EKOK",
+   "ciftler": [
+    "12 ve 18’in EBOB’u = 6",
+    "4 ve 6’nın EKOK’u = 12",
+    "8 ve 12’nin EBOB’u = 4",
+    "6 ve 9’un EKOK’u = 18"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Problem türü",
+   "ciftler": [
+    "Eşit parçalara en büyük şekilde bölme = EBOB",
+    "İki olayın yeniden birlikte olması = EKOK",
+    "Gruplara eşit dağıtılabilen en az sayı = EKOK ile bulunur",
+    "En büyük kare fayans = EBOB ile bulunur"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "EKOK",
+   "yonerge": "İki otobüs 15 ve 20 dakikada bir kalkıyor; birlikte kalktıktan kaç dakika sonra yine birlikte kalkarlar?",
+   "sira": [
+    "15’in katları: 15, 30, 45, 60",
+    "20’nin katları: 20, 40, 60",
+    "Ortak en küçük kat 60",
+    "60 dakika sonra birlikte kalkarlar."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "EBOB",
+   "yonerge": "24 ve 36 cm’lik iplerin artmadan eşit ve en uzun parçalara kesilmesini sırala.",
+   "sira": [
+    "24’ün bölenleri: 1, 2, 3, 4, 6, 8, 12, 24",
+    "36’nın bölenleri: 1, 2, 3, 4, 6, 9, 12, 18, 36",
+    "Ortak en büyük bölen 12",
+    "Parçalar 12 cm olur."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "EBOB",
+   "metin": "16 ve 24’ün en büyük ortak böleni [8] olur."
+  },
+  {
+   "kazanim": "MAT.6.1.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "EKOK",
+   "metin": "3 ve 5’in en küçük ortak katı [15] olur."
+  },
+  {
+   "kazanim": "MAT.6.1.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Tür",
+   "metin": "İki zilin yeniden aynı anda çalmasını bulmak için [EKOK] kullanılır."
+  },
+  {
+   "kazanim": "MAT.6.1.4",
+   "sinif": 6,
+   "tur": "STEPS",
+   "baslik": "Kurdele",
+   "problem": "18 m ve 30 m’lik iki kurdele hiç artmadan eşit uzunlukta en uzun parçalara bölünecek. Toplam kaç parça olur?",
+   "adimlar": [
+    "18 ile 30’un EBOB’u kaçtır? = 6",
+    "18 ÷ 6 + 30 ÷ 6 = 8"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.5",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Ondalık",
+   "ciftler": [
+    "0,3 = 3/10",
+    "0,07 = 7/100",
+    "1,5 = 15/10",
+    "0,25 = 25/100"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.5",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Basamak",
+   "ciftler": [
+    "4,72’de 7 = Onda birler basamağı",
+    "4,72’de 2 = Yüzde birler basamağı",
+    "4,72’de 4 = Birler basamağı",
+    "0,009’da 9 = Binde birler basamağı"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.5",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Sıralama",
+   "yonerge": "Ondalık gösterimleri küçükten büyüğe sırala.",
+   "sira": [
+    "0,05",
+    "0,5",
+    "0,55",
+    "5,05"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.5",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Dönüştürme",
+   "yonerge": "3/4 kesrini ondalık gösterime çevir.",
+   "sira": [
+    "Paydayı 100 yapacak sayıyı bul: 25",
+    "Pay ve paydayı 25 ile genişlet.",
+    "75/100 elde et.",
+    "0,75 olarak yaz."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.5",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Onda bir",
+   "metin": "0,8 ondalık gösterimi [8/10] kesrine eşittir."
+  },
+  {
+   "kazanim": "MAT.6.1.5",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Basamak",
+   "metin": "12,345 sayısında 4 rakamı [yüzde birler|yüzdebirler] basamağındadır."
+  },
+  {
+   "kazanim": "MAT.6.1.5",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Para",
+   "metin": "2 lira 35 kuruş [2,35] lira olarak yazılır."
+  },
+  {
+   "kazanim": "MAT.6.1.6",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Kesir bölme",
+   "ciftler": [
+    "3/4 = 3 ÷ 4",
+    "12/3 = 4",
+    "1/2 = 0,5",
+    "7/2 = 3,5"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.6",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Paylaşım",
+   "ciftler": [
+    "3 pizzayı 4 kişi paylaşırsa = Kişi başı 3/4",
+    "2 ekmeği 5 kişi paylaşırsa = Kişi başı 2/5",
+    "5 kurabiyeyi 2 kişi paylaşırsa = Kişi başı 2 1/2",
+    "6 elmayı 3 kişi paylaşırsa = Kişi başı 2"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.6",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Kesir ile bölme ilişkisini keşfetmenin adımlarını sırala.",
+   "sira": [
+    "1 pizzayı 2 kişiye paylaştır: 1/2",
+    "2 pizzayı 3 kişiye paylaştır: 2/3",
+    "3 pizzayı 4 kişiye paylaştır: 3/4",
+    "Genelle: a ÷ b = a/b"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.6",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Değerler",
+   "yonerge": "Bölme sonuçlarını küçükten büyüğe sırala.",
+   "sira": [
+    "1 ÷ 4",
+    "1 ÷ 2",
+    "3 ÷ 4",
+    "5 ÷ 4"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.6",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Bölme",
+   "metin": "5/8 kesri 5 ÷ [8] işlemine eşittir."
+  },
+  {
+   "kazanim": "MAT.6.1.6",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Sonuç",
+   "metin": "9 ÷ 2 işleminin sonucu kesir olarak [9/2] yazılır."
+  },
+  {
+   "kazanim": "MAT.6.1.6",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Ondalık",
+   "metin": "3 ÷ 5 işleminin sonucu [0,6] olur."
+  },
+  {
+   "kazanim": "MAT.6.1.7",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Yüzde",
+   "ciftler": [
+    "%50 = 1/2",
+    "%25 = 1/4",
+    "%10 = 0,1",
+    "%75 = 3/4"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.7",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "200’ün %10’u = 20",
+    "60’ın %25’i = 15",
+    "1,5 + 2,3 = 3,8",
+    "0,4 × 3 = 1,2"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.7",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "İndirim",
+   "yonerge": "400 TL’lik ürüne %20 indirim yapılırsa yeni fiyatı bulmanın adımlarını sırala.",
+   "sira": [
+    "400’ün %20’sini bul: 80",
+    "İndirimi fiyattan çıkar.",
+    "400 − 80 = 320",
+    "Yeni fiyat 320 TL’dir."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.7",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Sıralama",
+   "yonerge": "Değerleri küçükten büyüğe sırala.",
+   "sira": [
+    "%20",
+    "1/4",
+    "0,3",
+    "%50"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.7",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Yüzde",
+   "metin": "150’nin %20’si [30] olur."
+  },
+  {
+   "kazanim": "MAT.6.1.7",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kesir",
+   "metin": "%40 kesir olarak [2/5|40/100] yazılır."
+  },
+  {
+   "kazanim": "MAT.6.1.7",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Toplama",
+   "metin": "2,75 + 1,25 = [4] olur."
+  },
+  {
+   "kazanim": "MAT.6.1.7",
+   "sinif": 6,
+   "tur": "STEPS",
+   "baslik": "Maaş",
+   "problem": "1/4’ünü kiraya, %30’unu mutfağa harcayan Aylin’in 2 000 TL’si vardı. Kaç TL’si kaldı?",
+   "adimlar": [
+    "2000 ÷ 4 = 500",
+    "2000 × 30 ÷ 100 = 600",
+    "2000 − 500 − 600 = 900"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.8",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Uzunluk",
+   "ciftler": [
+    "1 km = 1 000 m",
+    "1 m = 10 dm",
+    "1 dm = 10 cm",
+    "1 cm = 10 mm"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.8",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Seçim",
+   "ciftler": [
+    "Şehirler arası uzaklık = km",
+    "Sınıfın uzunluğu = m",
+    "Kalemin uzunluğu = cm",
+    "Karıncanın boyu = mm"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.8",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Dönüşüm",
+   "yonerge": "3,5 km’yi metreye çevirmenin adımlarını sırala.",
+   "sira": [
+    "1 km = 1 000 m olduğunu hatırla.",
+    "3,5 ile 1 000’i çarp.",
+    "3 500 m bul.",
+    "Sonucu birimiyle yaz."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.8",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Sıralama",
+   "yonerge": "Uzunlukları kısadan uzuna sırala.",
+   "sira": [
+    "45 mm",
+    "6 cm",
+    "8 dm",
+    "1,2 m"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.1.8",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Metre",
+   "metin": "250 cm [2,5] m eder."
+  },
+  {
+   "kazanim": "MAT.6.1.8",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kilometre",
+   "metin": "4 200 m [4,2] km eder."
+  },
+  {
+   "kazanim": "MAT.6.1.8",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Milimetre",
+   "metin": "7 cm [70] mm eder."
+  },
+  {
+   "kazanim": "MAT.6.1.8",
+   "sinif": 6,
+   "tur": "STEPS",
+   "baslik": "Koşu",
+   "problem": "Elif 2,4 km koştu, sonra 650 m yürüdü. Toplam kaç metre yol aldı?",
+   "adimlar": [
+    "2,4 km kaç metredir? = 2400",
+    "2400 + 650 = 3050"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.2.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Cebirsel ifade",
+   "ciftler": [
+    "Bir sayının 3 katı = 3x",
+    "Bir sayının 5 fazlası = x + 5",
+    "Bir sayının yarısı = x/2",
+    "Bir sayının 2 katının 1 eksiği = 2x − 1"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.2.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Terimler",
+   "ciftler": [
+    "3x + 4 ifadesinde 3 = Katsayı",
+    "3x + 4 ifadesinde x = Değişken",
+    "3x + 4 ifadesinde 4 = Sabit terim",
+    "3x ve 5x = Benzer terimler"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.2.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Değer",
+   "yonerge": "x = 4 için 3x + 2 ifadesinin değerini bulmanın adımlarını sırala.",
+   "sira": [
+    "x yerine 4 yaz.",
+    "3 × 4 = 12",
+    "12 + 2 = 14",
+    "İfadenin değeri 14’tür."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.2.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Kurma",
+   "yonerge": "\"Kalemin fiyatı x TL, defter kalemden 7 TL pahalı; ikisinin toplamı\" ifadesini kur.",
+   "sira": [
+    "Kalem: x",
+    "Defter: x + 7",
+    "Toplam: x + x + 7",
+    "Sadeleştir: 2x + 7"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.2.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Değişken",
+   "metin": "Değeri değişebilen bilinmeyene [değişken] denir."
+  },
+  {
+   "kazanim": "MAT.6.2.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Değer",
+   "metin": "a = 5 için 2a − 3 ifadesinin değeri [7] olur."
+  },
+  {
+   "kazanim": "MAT.6.2.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "İfade",
+   "metin": "Bir sayının 4 katının 6 fazlası [4x + 6|4x+6] olarak yazılır."
+  },
+  {
+   "kazanim": "MAT.6.2.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Kural",
+   "ciftler": [
+    "5, 8, 11, 14 = 3n + 2",
+    "2, 4, 6, 8 = 2n",
+    "4, 9, 14, 19 = 5n − 1",
+    "7, 14, 21, 28 = 7n"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.2.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Terim",
+   "ciftler": [
+    "3n + 1 kuralının 5. terimi = 16",
+    "2n − 1 kuralının 10. terimi = 19",
+    "4n kuralının 6. terimi = 24",
+    "n + 10 kuralının 3. terimi = 13"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.2.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Kural bulma",
+   "yonerge": "6, 10, 14, 18 örüntüsünün kuralını bulmanın adımlarını sırala.",
+   "sira": [
+    "Ardışık terimler arası farkı bul: 4",
+    "Kural 4n ile başlar.",
+    "1. terim için 4 × 1 = 4, 6’ya ulaşmak için 2 ekle.",
+    "Kural: 4n + 2"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.2.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Terimler",
+   "yonerge": "3n − 2 kuralının ilk terimlerini sırala.",
+   "sira": [
+    "1",
+    "4",
+    "7",
+    "10"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.2.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Terim",
+   "metin": "5n + 3 kuralının 4. terimi [23] olur."
+  },
+  {
+   "kazanim": "MAT.6.2.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kural",
+   "metin": "3, 6, 9, 12 örüntüsünün kuralı [3n] olur."
+  },
+  {
+   "kazanim": "MAT.6.2.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Fark",
+   "metin": "2, 9, 16, 23 örüntüsünde ardışık terimler arası fark [7] olur."
+  },
+  {
+   "kazanim": "MAT.6.2.2",
+   "sinif": 6,
+   "tur": "STEPS",
+   "baslik": "Terim",
+   "problem": "Kuralı 6n − 4 olan örüntünün 15. terimi kaçtır?",
+   "adimlar": [
+    "6 × 15 = 90",
+    "90 − 4 = 86"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.2.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Algoritma",
+   "ciftler": [
+    "\"Girdiyi 3 ile çarp, 4 ekle\" = 3x + 4",
+    "\"Girdiden 2 çıkar, 5 ile çarp\" = 5(x − 2)",
+    "\"Girdiyi 2’ye böl, 1 ekle\" = x/2 + 1",
+    "\"Girdinin 4 katından 3 çıkar\" = 4x − 3"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.2.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Girdi çıktı",
+   "ciftler": [
+    "2x + 1, girdi 3 = 7",
+    "5x − 2, girdi 4 = 18",
+    "x/3 + 2, girdi 9 = 5",
+    "3(x + 1), girdi 2 = 9"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.2.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Algoritma",
+   "yonerge": "4x − 1 ifadesini hesaplayan algoritmayı sırala.",
+   "sira": [
+    "Başla, x değerini al.",
+    "x’i 4 ile çarp.",
+    "Sonuçtan 1 çıkar.",
+    "Çıktıyı yaz ve bitir."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.2.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Tablo",
+   "yonerge": "2x + 3 algoritmasının girdi 1, 2, 3, 4 için çıktılarını sırala.",
+   "sira": [
+    "5",
+    "7",
+    "9",
+    "11"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.2.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Çıktı",
+   "metin": "3x − 5 algoritmasına 6 girilirse çıktı [13] olur."
+  },
+  {
+   "kazanim": "MAT.6.2.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Girdi",
+   "metin": "2x + 4 algoritmasının çıktısı 14 ise girdi [5] olur."
+  },
+  {
+   "kazanim": "MAT.6.2.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "İfade",
+   "metin": "\"Girdiyi 7 ile çarp, 2 çıkar\" algoritmasının ifadesi [7x − 2|7x-2] olur."
+  },
+  {
+   "kazanim": "MAT.6.3.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Açılar",
+   "ciftler": [
+    "Yöndeş açılar = Kesenin aynı tarafında, ölçüleri eşit",
+    "İç ters açılar = Paralellerin arasında, ters tarafta, eşit",
+    "Dış ters açılar = Paralellerin dışında, ters tarafta, eşit",
+    "Karşı durumlu iç açılar = Toplamı 180 derece"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Bir açı 70 derece, yöndeşi = 70 derece",
+    "Bir açı 70 derece, karşı durumlu iç açısı = 110 derece",
+    "Bir açı 70 derece, tümleri = 20 derece",
+    "Bir açı 70 derece, iki katı = 140 derece"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Paralel doğrular ve kesenle oluşan açıları sınıflamanın adımlarını sırala.",
+   "sira": [
+    "Paralel doğruları ve keseni belirle.",
+    "Açının iç bölgede mi dış bölgede mi olduğuna bak.",
+    "Kesenin aynı tarafında mı ters tarafında mı olduğuna bak.",
+    "Açı çiftinin adını yaz."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "Bir açı 55 derece ise diğer açıları bul.",
+   "sira": [
+    "Ters açısı 55 derece",
+    "Komşu bütünleri 125 derece",
+    "Yöndeşi 55 derece",
+    "Karşı durumlu iç açısı 125 derece"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Yöndeş",
+   "metin": "Yöndeş açıların ölçüleri [eşittir|eşit] olarak bulunur."
+  },
+  {
+   "kazanim": "MAT.6.3.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Karşı durumlu",
+   "metin": "Karşı durumlu iç açıların toplamı [180] derecedir."
+  },
+  {
+   "kazanim": "MAT.6.3.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "İç ters",
+   "metin": "Bir açı 40 derece ise iç ters açısı [40] derecedir."
+  },
+  {
+   "kazanim": "MAT.6.3.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Şekiller",
+   "ciftler": [
+    "Paralel iki doğru, birbirine paralel iki kesen = Paralelkenar",
+    "Paralel iki doğru, paralel olmayan iki kesen = Yamuk",
+    "Paralel iki doğru, dik iki kesen = Dikdörtgen",
+    "Eş kenarlı paralelkenar = Eşkenar dörtgen"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Özellikler",
+   "ciftler": [
+    "Paralelkenarın karşılıklı açıları = Eşittir",
+    "Paralelkenarın komşu açıları = Toplamı 180 derece",
+    "Yamuğun paralel kenarları = Tabanlar",
+    "Dikdörtgenin açıları = Hepsi 90 derece"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Oluşturma",
+   "yonerge": "İki paralel doğru ve iki kesenle yamuk oluşturmayı sırala.",
+   "sira": [
+    "İki paralel doğru çiz.",
+    "Paralel olmayan birinci keseni çiz.",
+    "Paralel olmayan ikinci keseni çiz.",
+    "Oluşan dörtgeni yamuk olarak adlandır."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Hiyerarşi",
+   "yonerge": "Dörtgenleri genelden özele sırala.",
+   "sira": [
+    "Dörtgen",
+    "Paralelkenar",
+    "Dikdörtgen",
+    "Kare"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Yamuk",
+   "metin": "En az bir çift karşılıklı kenarı paralel olan dörtgene [yamuk] denir."
+  },
+  {
+   "kazanim": "MAT.6.3.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Açı",
+   "metin": "Paralelkenarda komşu açıların toplamı [180] derecedir."
+  },
+  {
+   "kazanim": "MAT.6.3.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kare",
+   "metin": "Bütün kenarları eşit dikdörtgene [kare] denir."
+  },
+  {
+   "kazanim": "MAT.6.3.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Köşegenler",
+   "ciftler": [
+    "Birbirini ortalayan köşegenler = Paralelkenar",
+    "Birbirini ortalayan eş köşegenler = Dikdörtgen",
+    "Birbirini dik ortalayan köşegenler = Eşkenar dörtgen",
+    "Birbirini dik ortalayan eş köşegenler = Kare"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "Kare = Köşegenler eş ve dik",
+    "Dikdörtgen = Köşegenler eş",
+    "Eşkenar dörtgen = Köşegenler dik",
+    "Paralelkenar = Köşegenler birbirini ortalar"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Çizim",
+   "yonerge": "Köşegenlerden kare oluşturmanın adımlarını sırala.",
+   "sira": [
+    "Eş uzunlukta iki doğru parçası al.",
+    "Orta noktalarını bul.",
+    "Birbirine dik ve orta noktalarda kesişecek biçimde yerleştir.",
+    "Uç noktaları birleştir."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Özel",
+   "yonerge": "Köşegen özellikleri artan dörtgenleri sırala.",
+   "sira": [
+    "Paralelkenar",
+    "Dikdörtgen",
+    "Kare"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Dik",
+   "metin": "Köşegenleri birbirini dik ortalayan dörtgen [eşkenar dörtgen] ya da karedir."
+  },
+  {
+   "kazanim": "MAT.6.3.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Eş",
+   "metin": "Dikdörtgenin köşegenleri [eş|eşit] uzunluktadır."
+  },
+  {
+   "kazanim": "MAT.6.3.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Ortalama",
+   "metin": "Paralelkenarın köşegenleri birbirini [ortalar] ve kesim noktasında iki eş parçaya ayrılır."
+  },
+  {
+   "kazanim": "MAT.6.3.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Açı toplamı",
+   "ciftler": [
+    "Üçgenin iç açıları = 180 derece",
+    "Dörtgenin iç açıları = 360 derece",
+    "Dikdörtgenin her açısı = 90 derece",
+    "Eşkenar üçgenin her açısı = 60 derece"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Üçgende 50 ve 60 derece, üçüncü açı = 70 derece",
+    "Paralelkenarda bir açı 110 derece, karşısındaki açı = 110 derece",
+    "Yamukta tabana komşu açı 80 derece, aynı yan kenardaki diğeri = 100 derece",
+    "İkizkenar dik üçgenin dar açıları = 45 derece"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Üçgen",
+   "yonerge": "Üçgende bilinmeyen açıyı bulmanın adımlarını sırala.",
+   "sira": [
+    "İç açılar toplamının 180 derece olduğunu yaz.",
+    "Bilinen açıları topla.",
+    "180’den çıkar.",
+    "Bulunan açıyı kontrol et."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Paralelkenar",
+   "yonerge": "Bir açısı 65 derece olan paralelkenarın açılarını bulmanın adımlarını sırala.",
+   "sira": [
+    "Verilen açı 65 derecedir.",
+    "Komşu açı 180 − 65 = 115 derecedir.",
+    "Karşılıklı açılar eşittir: 65 ve 115",
+    "Toplam 65 + 115 + 65 + 115 = 360"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.3.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Üçgen",
+   "metin": "Açılarından ikisi 45 ve 85 derece olan üçgenin üçüncü açısı [50] derecedir."
+  },
+  {
+   "kazanim": "MAT.6.3.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Dörtgen",
+   "metin": "Üç açısı 90, 80, 100 derece olan dörtgenin dördüncü açısı [90] derecedir."
+  },
+  {
+   "kazanim": "MAT.6.3.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Eşkenar",
+   "metin": "Eşkenar üçgenin bir iç açısı [60] derecedir."
+  },
+  {
+   "kazanim": "MAT.6.3.4",
+   "sinif": 6,
+   "tur": "STEPS",
+   "baslik": "Açı",
+   "problem": "Bir ikizkenar üçgenin tepe açısı 40 derecedir. Taban açılarından biri kaç derecedir?",
+   "adimlar": [
+    "180 − 40 = 140",
+    "140 ÷ 2 = 70"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Alan birimleri",
+   "ciftler": [
+    "1 m² = 100 dm²",
+    "1 dm² = 100 cm²",
+    "1 cm² = 100 mm²",
+    "1 km² = 1 000 000 m²"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Analoji",
+   "ciftler": [
+    "1 m kaç dm = 10 dm",
+    "1 m² kaç dm² = 100 dm²",
+    "Uzunluk birimleri arası = 10 kat",
+    "Alan birimleri arası = 100 kat"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Dönüşüm",
+   "yonerge": "3 m²’yi cm²’ye çevirmenin adımlarını sırala.",
+   "sira": [
+    "1 m² = 100 dm²",
+    "3 m² = 300 dm²",
+    "1 dm² = 100 cm²",
+    "300 dm² = 30 000 cm²"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Sıralama",
+   "yonerge": "Alanları küçükten büyüğe sırala.",
+   "sira": [
+    "50 cm²",
+    "1 dm²",
+    "2 dm²",
+    "1 m²"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Dönüşüm",
+   "metin": "5 dm² [500] cm² eder."
+  },
+  {
+   "kazanim": "MAT.6.4.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Ters",
+   "metin": "800 cm² [8] dm² eder."
+  },
+  {
+   "kazanim": "MAT.6.4.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kural",
+   "metin": "Alan birimleri yüzer kat, uzunluk birimleri [onar] kat büyür."
+  },
+  {
+   "kazanim": "MAT.6.4.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Bağıntılar",
+   "ciftler": [
+    "Dikdörtgen = Uzun kenar × kısa kenar",
+    "Paralelkenar = Taban × yükseklik",
+    "Üçgen = Taban × yükseklik ÷ 2",
+    "Kare = Kenar × kenar"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Tabanı 8, yüksekliği 5 paralelkenar = 40 birimkare",
+    "Tabanı 8, yüksekliği 5 üçgen = 20 birimkare",
+    "Tabanı 10, yüksekliği 3 paralelkenar = 30 birimkare",
+    "Tabanı 6, yüksekliği 4 üçgen = 12 birimkare"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Paralelkenar",
+   "yonerge": "Paralelkenar alan bağıntısını dikdörtgenden elde etmenin adımlarını sırala.",
+   "sira": [
+    "Paralelkenarın bir ucundan dik üçgen kes.",
+    "Kesilen üçgeni diğer uca taşı.",
+    "Oluşan dikdörtgenin kenarları taban ve yüksekliktir.",
+    "Alan = taban × yükseklik"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Üçgen",
+   "yonerge": "Üçgen alan bağıntısını elde etmenin adımlarını sırala.",
+   "sira": [
+    "Üçgenin bir eşini çiz.",
+    "İki üçgeni birleştirip paralelkenar oluştur.",
+    "Paralelkenarın alanı taban × yüksekliktir.",
+    "Üçgenin alanı bunun yarısıdır."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Paralelkenar",
+   "metin": "Tabanı 12 cm, yüksekliği 7 cm olan paralelkenarın alanı [84] cm² olur."
+  },
+  {
+   "kazanim": "MAT.6.4.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Üçgen",
+   "metin": "Tabanı 10 cm, yüksekliği 6 cm olan üçgenin alanı [30] cm² olur."
+  },
+  {
+   "kazanim": "MAT.6.4.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Yükseklik",
+   "metin": "Yükseklik tabana [dik] çizilir."
+  },
+  {
+   "kazanim": "MAT.6.4.2",
+   "sinif": 6,
+   "tur": "STEPS",
+   "baslik": "Üçgen",
+   "problem": "Alanı 42 cm², tabanı 12 cm olan üçgenin yüksekliği kaç cm’dir?",
+   "adimlar": [
+    "42 × 2 = 84",
+    "84 ÷ 12 = 7"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Problemler",
+   "ciftler": [
+    "12 m × 8 m bahçe = 96 m²",
+    "Tabanı 10 m, yüksekliği 6 m üçgen arsa = 30 m²",
+    "5 m × 4 m duvar, 2 m² pencere = 18 m² boyanır",
+    "20 m × 15 m tarla, m²’si 3 TL = 900 TL"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Modelleme",
+   "ciftler": [
+    "Yelken = Üçgen",
+    "Ev duvarı = Dikdörtgen",
+    "Eğik park yeri = Paralelkenar",
+    "Fayans = Kare"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Çözüm",
+   "yonerge": "Bileşik şeklin alanını bulmanın adımlarını sırala.",
+   "sira": [
+    "Şekli bilinen parçalara ayır.",
+    "Her parçanın alanını hesapla.",
+    "Alanları topla ya da çıkar.",
+    "Sonucu birimiyle yaz."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Boya",
+   "yonerge": "6 m × 3 m duvarda 2 m × 1 m kapı var; boyanacak alanı bul.",
+   "sira": [
+    "Duvar alanı: 18 m²",
+    "Kapı alanı: 2 m²",
+    "18 − 2 = 16",
+    "Boyanacak alan 16 m²"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Bahçe",
+   "metin": "Kenarları 9 m ve 6 m olan bahçenin alanı [54] m² olur."
+  },
+  {
+   "kazanim": "MAT.6.4.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Fayans",
+   "metin": "1 m² zemine kenarı 50 cm olan kare fayanstan [4] tane gerekir."
+  },
+  {
+   "kazanim": "MAT.6.4.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Çıkarma",
+   "metin": "Alanı 40 m² olan bahçenin 12 m²’sine havuz yapılırsa [28] m² kalır."
+  },
+  {
+   "kazanim": "MAT.6.4.3",
+   "sinif": 6,
+   "tur": "STEPS",
+   "baslik": "Tarla",
+   "problem": "Tabanı 40 m, yüksekliği 25 m olan paralelkenar tarlanın her m²’sinden 3 kg ürün alınıyor. Toplam kaç kg ürün alınır?",
+   "adimlar": [
+    "40 × 25 = 1000",
+    "1000 × 3 = 3000"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Çember",
+   "ciftler": [
+    "Çap = Yarıçapın 2 katı",
+    "π = Çevre ÷ çap",
+    "π yaklaşık = 3,14",
+    "Çemberin uzunluğu = 2 × π × r"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Ölçüm",
+   "ciftler": [
+    "Çap 10 cm = Çevre yaklaşık 31,4 cm",
+    "Çap 20 cm = Çevre yaklaşık 62,8 cm",
+    "Çap 1 m = Çevre yaklaşık 3,14 m",
+    "Çap 2 cm = Çevre yaklaşık 6,28 cm"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Çember uzunluğu ile çap arasındaki ilişkiyi bulmanın adımlarını sırala.",
+   "sira": [
+    "Farklı dairesel nesneler seç.",
+    "Her birinin çevresini iple ölç.",
+    "Çaplarını cetvelle ölç.",
+    "Çevreyi çapa böl, hep yaklaşık 3,14 bulunur."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Çaplar",
+   "yonerge": "Çemberleri uzunluğu kısadan uzuna sırala.",
+   "sira": [
+    "Yarıçap 1 cm",
+    "Çap 3 cm",
+    "Yarıçap 2 cm",
+    "Çap 5 cm"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Pi",
+   "metin": "Çemberin uzunluğunun çapına oranı [π|pi] sayısıdır."
+  },
+  {
+   "kazanim": "MAT.6.4.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Değer",
+   "metin": "π sayısı yaklaşık [3,14] alınır."
+  },
+  {
+   "kazanim": "MAT.6.4.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Çap",
+   "metin": "Yarıçapı 6 cm olan çemberin çapı [12] cm olur."
+  },
+  {
+   "kazanim": "MAT.6.4.5",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Hesap (π = 3)",
+   "ciftler": [
+    "Yarıçap 5 cm = Çevre 30 cm",
+    "Yarıçap 10 cm = Çevre 60 cm",
+    "Çap 8 cm = Çevre 24 cm",
+    "Çap 14 cm = Çevre 42 cm"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.5",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Bağıntı",
+   "ciftler": [
+    "2πr = Yarıçapla çember uzunluğu",
+    "πd = Çapla çember uzunluğu",
+    "d = 2r",
+    "r = d ÷ 2"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.5",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Problem",
+   "yonerge": "Yarıçapı 35 cm olan bisiklet tekerleği 10 tur atıyor (π = 3). Gidilen yolu bul.",
+   "sira": [
+    "Bir turun uzunluğu: 2 × 3 × 35 = 210 cm",
+    "10 tur: 210 × 10",
+    "2 100 cm",
+    "21 m yol gidilir."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.5",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Ters",
+   "yonerge": "Uzunluğu 48 cm olan çemberin yarıçapını bul (π = 3).",
+   "sira": [
+    "2 × 3 × r = 48",
+    "6r = 48",
+    "r = 8",
+    "Yarıçap 8 cm"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.5",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Çevre",
+   "metin": "Yarıçapı 7 cm olan çemberin uzunluğu (π = 3) [42] cm olur."
+  },
+  {
+   "kazanim": "MAT.6.4.5",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Çap",
+   "metin": "Uzunluğu 36 cm olan çemberin çapı (π = 3) [12] cm olur."
+  },
+  {
+   "kazanim": "MAT.6.4.5",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Tur",
+   "metin": "Çevresi 2 m olan tekerlek 50 tur atarsa [100] m yol gider."
+  },
+  {
+   "kazanim": "MAT.6.4.5",
+   "sinif": 6,
+   "tur": "STEPS",
+   "baslik": "Pist",
+   "problem": "Yarıçapı 20 m olan dairesel pistte 3 tur koşan sporcu kaç m koşar? (π = 3)",
+   "adimlar": [
+    "2 × 3 × 20 = 120",
+    "120 × 3 = 360"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.6",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Merkez açı",
+   "ciftler": [
+    "360 derece = Çemberin tamamı",
+    "180 derece = Yarım çember",
+    "90 derece = Çeyrek çember",
+    "120 derece = Çemberin üçte biri"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.6",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Yay (çevre 36 cm)",
+   "ciftler": [
+    "90 derece = 9 cm",
+    "180 derece = 18 cm",
+    "120 derece = 12 cm",
+    "60 derece = 6 cm"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.6",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Merkez açı ile yay uzunluğu ilişkisini keşfetmenin adımlarını sırala.",
+   "sira": [
+    "Tam açının tam çemberi gördüğünü gözle.",
+    "Yarım açının yarım çemberi gördüğünü gözle.",
+    "Çeyrek açının çeyrek çemberi gördüğünü gözle.",
+    "Genelle: yay = çevre × açı ÷ 360"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.6",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "Çevresi 60 cm olan çemberde 72 derecelik merkez açının gördüğü yayı bul.",
+   "sira": [
+    "72 ÷ 360 = 1/5",
+    "Yay çevrenin 1/5’idir.",
+    "60 ÷ 5 = 12",
+    "Yay 12 cm"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.4.6",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Oran",
+   "metin": "Merkez açı 90 derece ise gördüğü yay çemberin [1/4|dörtte biri] kadardır."
+  },
+  {
+   "kazanim": "MAT.6.4.6",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Yay",
+   "metin": "Çevresi 48 cm olan çemberde 180 derecelik merkez açının gördüğü yay [24] cm olur."
+  },
+  {
+   "kazanim": "MAT.6.4.6",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Tam",
+   "metin": "Tam çemberi gören merkez açı [360] derecedir."
+  },
+  {
+   "kazanim": "MAT.6.4.6",
+   "sinif": 6,
+   "tur": "STEPS",
+   "baslik": "Yay",
+   "problem": "Çevresi 72 cm olan çemberde 40 derecelik merkez açının gördüğü yay kaç cm’dir?",
+   "adimlar": [
+    "72 ÷ 360 × 40 = 8",
+    "Yay uzunluğu = 8"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.5.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Veri türü",
+   "ciftler": [
+    "Göz rengi = Kategorik",
+    "Kardeş sayısı = Nicel kesikli",
+    "Sevilen meyve = Kategorik, sayı değil",
+    "Ayakkabı numarası = Sayılabilen nicel veri"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.5.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Ölçüler",
+   "ciftler": [
+    "2, 4, 6 verisinin aritmetik ortalaması = 4",
+    "3, 7, 9, 12 verisinin açıklığı = 9",
+    "1, 2, 2, 5 verisinin modu = 2",
+    "4, 6, 8, 10 verisinin ortalaması = 7"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.5.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Ortalama",
+   "yonerge": "8, 10, 12, 14 verisinin aritmetik ortalamasını bulmanın adımlarını sırala.",
+   "sira": [
+    "Verileri topla: 44",
+    "Veri sayısını bul: 4",
+    "Toplamı veri sayısına böl.",
+    "Ortalama 11’dir."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.5.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Süreç",
+   "yonerge": "Veriye dayalı karar sürecini sırala.",
+   "sira": [
+    "Soru oluştur.",
+    "Veri topla.",
+    "Grafikle ve ortalamayla özetle.",
+    "Karar ver."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.5.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Ortalama",
+   "metin": "5, 7, 9 verisinin aritmetik ortalaması [7] olur."
+  },
+  {
+   "kazanim": "MAT.6.5.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Açıklık",
+   "metin": "En büyük değer 18, en küçük değer 6 ise açıklık [12] olur."
+  },
+  {
+   "kazanim": "MAT.6.5.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Tür",
+   "metin": "Kardeş sayısı [nicel] bir veridir."
+  },
+  {
+   "kazanim": "MAT.6.5.1",
+   "sinif": 6,
+   "tur": "STEPS",
+   "baslik": "Ortalama",
+   "problem": "4 sınavdan 70, 80, 85, 65 alan öğrencinin ortalaması kaçtır?",
+   "adimlar": [
+    "70 + 80 + 85 + 65 = 300",
+    "300 ÷ 4 = 75"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.5.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Eleştiri",
+   "ciftler": [
+    "Ortalama yanıltabilir = Uç değer varsa",
+    "Az veri = Güvenilir genelleme olmaz",
+    "Taraflı örneklem = Sonucu çarpıtır",
+    "Grafik ölçeği = Algıyı değiştirir"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.5.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "İddia",
+   "ciftler": [
+    "\"Herkes futbol seviyor\" = Veri tüm grubu temsil etmeli",
+    "\"Ortalama yüksek, herkes başarılı\" = Dağılıma da bakılmalı",
+    "\"Grafikte fark büyük\" = Ölçek kontrol edilmeli",
+    "\"Anket 5 kişiyle yapıldı\" = Örneklem küçük"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.5.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Tartışma",
+   "yonerge": "Bir istatistiksel iddiayı tartışmanın adımlarını sırala.",
+   "sira": [
+    "İddiayı belirle.",
+    "Verinin nasıl toplandığını sorgula.",
+    "Ortalama, mod ve açıklığa bak.",
+    "Gerekçeli sonuç yaz."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.5.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Uç değer",
+   "yonerge": "5, 6, 7, 6, 46 verisinde ortalamanın yanıltıcılığını incele.",
+   "sira": [
+    "Ortalamayı hesapla: 14",
+    "Verilerin çoğunun 5–7 arasında olduğunu gör.",
+    "46’nın uç değer olduğunu fark et.",
+    "Ortalamanın veriyi iyi temsil etmediğini söyle."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.5.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Uç",
+   "metin": "Diğerlerinden çok farklı olan veriye [uç] değer denir."
+  },
+  {
+   "kazanim": "MAT.6.5.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Örneklem",
+   "metin": "Küçük bir [örneklem] ile yapılan genelleme güvenilir değildir."
+  },
+  {
+   "kazanim": "MAT.6.5.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Taraf",
+   "metin": "Yalnızca futbol kulübü üyelerine sorulan anket [taraflı] olur."
+  },
+  {
+   "kazanim": "MAT.6.6.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Deney",
+   "ciftler": [
+    "Deneme = Bir kez yapılan deney",
+    "Çıktı = Deneyin sonucu",
+    "Göreli sıklık = Olayın sayısı ÷ deneme sayısı",
+    "Tahmin = Göreli sıklığa dayalı olasılık"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.6.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Sonuç",
+   "ciftler": [
+    "20 atışta 9 tura = 9/20",
+    "50 atışta 26 yazı = 26/50",
+    "10 atışta 3 kez 6 = 3/10",
+    "100 çekilişte 25 kırmızı = 1/4"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.6.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Gözleme dayalı olasılık tahmini yapmanın adımlarını sırala.",
+   "sira": [
+    "Deneyi belirle.",
+    "Deneyi birçok kez tekrarla.",
+    "Olayın kaç kez olduğunu say.",
+    "Sayıyı deneme sayısına böl."
+   ]
+  },
+  {
+   "kazanim": "MAT.6.6.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Yaklaşma",
+   "yonerge": "Deneme sayısı arttıkça tura göreli sıklığının 1/2’ye yaklaşmasını sırala.",
+   "sira": [
+    "10 atış: 7/10",
+    "50 atış: 29/50",
+    "100 atış: 53/100",
+    "1 000 atış: 502/1 000"
+   ]
+  },
+  {
+   "kazanim": "MAT.6.6.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Göreli",
+   "metin": "40 atışta 10 kez 6 geldiyse 6 gelme göreli sıklığı [1/4|10/40] olur."
+  },
+  {
+   "kazanim": "MAT.6.6.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Deneme",
+   "metin": "Deneme sayısı arttıkça tahmin gerçek olasılığa [yaklaşır] ve daha güvenilir olur."
+  },
+  {
+   "kazanim": "MAT.6.6.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Tahmin",
+   "metin": "200 atışta 98 yazı gelirse yazı olasılığı yaklaşık [1/2|0,5] tahmin edilir."
+  }
+ ]
+}
