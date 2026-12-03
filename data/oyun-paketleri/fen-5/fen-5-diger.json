@@ -1,0 +1,1820 @@
+{
+ "paket": "5. sınıf Fen Bilimleri · oyun paketleri (FB.5.1.2–FB.5.7.3)",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "FB.5.1.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Ay kartları",
+   "ciftler": [
+    "Uydu = Bir gezegenin etrafında dolanan gök cismi",
+    "Krater = Gök taşlarının çarpmasıyla oluşan çukur",
+    "Atmosfer = Ay’da bulunmayan hava tabakası",
+    "Yansıtma = Ay’ın Güneş ışığıyla parlaması"
+   ]
+  },
+  {
+   "kazanim": "FB.5.1.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Ay’da yaşam",
+   "ciftler": [
+    "Ay’da hava yok = Gökyüzü gündüz bile siyah görünür",
+    "Ay’ın çekimi az = Astronotlar zıplayarak yürür",
+    "Rüzgâr ve yağmur yok = Ayak izleri uzun süre bozulmaz",
+    "Sıvı su yok = Ay’da canlı yaşamı yoktur"
+   ]
+  },
+  {
+   "kazanim": "FB.5.1.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Ay’ın hareketleri",
+   "yonerge": "Ay’ın hep aynı yüzünü görmemizin nedenini adım adım sırala.",
+   "sira": [
+    "Ay, Dünya’nın etrafında dolanır.",
+    "Bu sırada kendi ekseni etrafında da döner.",
+    "İki hareket yaklaşık 27 gün 8 saatte tamamlanır.",
+    "Süreler eşit olduğu için Ay’ın hep aynı yüzünü görürüz."
+   ]
+  },
+  {
+   "kazanim": "FB.5.1.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Ay ışığı",
+   "yonerge": "Ay ışığının gözümüze ulaşma yolunu sırala.",
+   "sira": [
+    "Güneş ışık üretir.",
+    "Işık Ay’ın yüzeyine ulaşır.",
+    "Ay’ın yüzeyi ışığı yansıtır.",
+    "Yansıyan ışık Dünya’ya ulaşır."
+   ]
+  },
+  {
+   "kazanim": "FB.5.1.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ay’ın ışığı",
+   "metin": "Ay ışık kaynağı [değildir|değil]; Güneş’ten aldığı ışığı [yansıtır|yansıtarak] parlak görünür."
+  },
+  {
+   "kazanim": "FB.5.1.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ay’ın yüzeyi",
+   "metin": "Ay’ın yüzeyinde gök taşlarının çarpmasıyla oluşmuş [krater|kraterler] vardır. Ay’da [atmosfer|hava] olmadığı için ses de yayılmaz."
+  },
+  {
+   "kazanim": "FB.5.1.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Çekim",
+   "metin": "Ay’ın çekim kuvveti, Dünya’nınkinin yaklaşık [altıda|1/6] biridir."
+  },
+  {
+   "kazanim": "FB.5.1.2",
+   "sinif": 5,
+   "tur": "STEPS",
+   "baslik": "Ay’da ağırlık",
+   "problem": "Dünya’da 120 N gelen bir astronot, Ay’da yaklaşık kaç N gelir?",
+   "adimlar": [
+    "Ay’ın çekimi Dünya’nınkinin altıda biri ise hangi sayıya böleriz? = 6",
+    "120 ÷ 6 = 20"
+   ]
+  },
+  {
+   "kazanim": "FB.5.1.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Evreler",
+   "ciftler": [
+    "Yeni Ay = Ay’ın Dünya’dan hiç görünmediği evre",
+    "Dolunay = Ay’ın Dünya’ya bakan yüzünün tamamen aydınlık göründüğü evre",
+    "İlk dördün = Yeni Ay’dan sonra Ay’ın sağ yarısının aydınlık göründüğü evre",
+    "Son dördün = Dolunaydan sonra Ay’ın sol yarısının aydınlık göründüğü evre"
+   ]
+  },
+  {
+   "kazanim": "FB.5.1.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Ara evreler",
+   "ciftler": [
+    "Hilal = Ay’ın ince bir yay gibi göründüğü evre",
+    "Şişkin Ay = Ay’ın yarısından fazlasının aydınlık göründüğü evre",
+    "Yaklaşık 29,5 gün = Evrelerin bir kez tamamlanma süresi",
+    "Ay’ın konumu = Evrelerin oluşma nedeni"
+   ]
+  },
+  {
+   "kazanim": "FB.5.1.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Evrelerin sırası",
+   "yonerge": "Yeni Ay’dan başlayarak ana evreleri sırala.",
+   "sira": [
+    "Yeni Ay",
+    "İlk dördün",
+    "Dolunay",
+    "Son dördün"
+   ]
+  },
+  {
+   "kazanim": "FB.5.1.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Evre modeli",
+   "yonerge": "Sınıfta lamba ve topla evre modeli kurmanın adımlarını sırala.",
+   "sira": [
+    "Lambayı Güneş yerine sınıfın bir köşesine koy.",
+    "Topu Ay yerine eline al ve kendini Dünya kabul et.",
+    "Topu kendi etrafında döndürerek dolaştır.",
+    "Topun aydınlık görünen kısmının nasıl değiştiğini kaydet."
+   ]
+  },
+  {
+   "kazanim": "FB.5.1.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Neden evre?",
+   "metin": "Ay’ın Güneş’e bakan yarısı her zaman [aydınlıktır|aydınlık]. Ay Dünya’nın etrafında dolandıkça bu aydınlık kısmın Dünya’dan [görünen] bölümü değişir."
+  },
+  {
+   "kazanim": "FB.5.1.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Süre",
+   "metin": "Ay’ın evreleri yaklaşık [29,5|29.5] günde bir tekrarlanır."
+  },
+  {
+   "kazanim": "FB.5.1.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Dolunay",
+   "metin": "Dolunayda Ay’ın Dünya’ya bakan yüzünün [tamamı|hepsi] aydınlık görünür; Yeni Ay’da ise Ay [görünmez]."
+  },
+  {
+   "kazanim": "FB.5.1.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Hareketler",
+   "ciftler": [
+    "Dünya’nın kendi ekseni etrafında dönmesi = Gece ve gündüzün oluşması",
+    "Dünya’nın Güneş etrafında dolanması = Yaklaşık 365 gün 6 saat",
+    "Ay’ın Dünya etrafında dolanması = Yaklaşık 27 gün 8 saat",
+    "Dünya’nın kendi ekseni etrafında bir tur = Yaklaşık 24 saat"
+   ]
+  },
+  {
+   "kazanim": "FB.5.1.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Büyüklükler",
+   "ciftler": [
+    "Güneş = Üçü içinde en büyük olan",
+    "Ay = Üçü içinde en küçük olan",
+    "Dünya’nın çapı = Ay’ın çapının yaklaşık 4 katı",
+    "Güneş’in çapı = Dünya’nın çapının yaklaşık 109 katı"
+   ]
+  },
+  {
+   "kazanim": "FB.5.1.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Büyükten küçüğe",
+   "yonerge": "Gök cisimlerini hacimce büyükten küçüğe sırala.",
+   "sira": [
+    "Güneş",
+    "Dünya",
+    "Ay"
+   ]
+  },
+  {
+   "kazanim": "FB.5.1.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Süreler",
+   "yonerge": "Hareketleri kısa süreden uzun süreye sırala.",
+   "sira": [
+    "Dünya’nın kendi ekseni etrafında dönmesi",
+    "Ay’ın Dünya etrafında dolanması",
+    "Dünya’nın Güneş etrafında dolanması"
+   ]
+  },
+  {
+   "kazanim": "FB.5.1.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Model",
+   "metin": "Modelde Güneş’in yerine en [büyük] topu, Ay’ın yerine en [küçük] topu kullanırız."
+  },
+  {
+   "kazanim": "FB.5.1.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Dolanma",
+   "metin": "Ay, Dünya’nın etrafında; Dünya da Ay ile birlikte [Güneş] etrafında dolanır."
+  },
+  {
+   "kazanim": "FB.5.1.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Gece ve gündüz",
+   "metin": "Gece ve gündüz, Dünya’nın kendi ekseni etrafında [dönmesi|dönme] sonucunda oluşur."
+  },
+  {
+   "kazanim": "FB.5.1.4",
+   "sinif": 5,
+   "tur": "STEPS",
+   "baslik": "Çap modeli",
+   "problem": "Bir modelde Ay’ın çapını 1 birim alıyoruz. Dünya’nın çapı Ay’ınkinin yaklaşık 4 katı, Güneş’in çapı da Dünya’nınkinin yaklaşık 109 katıdır.",
+   "adimlar": [
+    "Dünya kaç birim olur? (1 × 4) = 4",
+    "Güneş kaç birim olur? (4 × 109) = 436"
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kuvvetin etkileri",
+   "ciftler": [
+    "Duran topa vurmak = Cismi harekete geçirir",
+    "Kalecinin topu tutması = Hareketli cismi durdurur",
+    "Hamuru sıkmak = Cismin şeklini değiştirir",
+    "Gelen topa kafa vurmak = Hareketin yönünü değiştirir"
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kuvvet kavramları",
+   "ciftler": [
+    "Newton (N) = Kuvvetin birimi",
+    "Dinamometre = Kuvveti ölçen araç",
+    "İtme = Cismi kendimizden uzaklaştıran kuvvet",
+    "Çekme = Cismi kendimize yaklaştıran kuvvet"
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Kuvvet ölçme",
+   "yonerge": "Dinamometreyle kuvvet ölçmenin adımlarını sırala.",
+   "sira": [
+    "Dinamometrenin göstergesinin sıfırda olduğunu kontrol et.",
+    "Cismi dinamometrenin kancasına as.",
+    "Yayın uzaması durunca göstergeyi oku.",
+    "Değeri Newton birimiyle kaydet."
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Kuvvet büyüklüğü",
+   "yonerge": "Aynı yayı uzatan kuvvetleri küçükten büyüğe sırala.",
+   "sira": [
+    "2 N",
+    "5 N",
+    "8 N",
+    "12 N"
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "Kuvvetin birimi [Newton|N] olup kuvvet [dinamometre] ile ölçülür."
+  },
+  {
+   "kazanim": "FB.5.2.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Etki",
+   "metin": "Kuvvet; cisimlerin hareket durumunu, yönünü ve [şeklini|şekli] değiştirebilir."
+  },
+  {
+   "kazanim": "FB.5.2.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Büyüklük",
+   "metin": "Bir yaya uygulanan kuvvet arttıkça yayın uzama miktarı [artar]."
+  },
+  {
+   "kazanim": "FB.5.2.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Dinamometre parçaları",
+   "ciftler": [
+    "Yay = Kuvvet uygulanınca uzayan parça",
+    "Kanca = Cismin asıldığı parça",
+    "Gösterge = Kuvvetin büyüklüğünü okuduğumuz bölüm",
+    "Gövde = Yayı içinde taşıyan dış kısım"
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Ölçüm hataları",
+   "ciftler": [
+    "Gösterge sıfırda değilse = Ölçüm hatalı çıkar",
+    "Yay aşırı yüklenirse = Yay bozulabilir",
+    "Göstergeye yandan bakılırsa = Değer yanlış okunur",
+    "Cisim sallanırken okunursa = Değer kararsız olur"
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Model yapımı",
+   "yonerge": "Basit bir dinamometre modeli yapmanın adımlarını sırala.",
+   "sira": [
+    "Bir karton şeridin üst ucuna yay tuttur.",
+    "Yayın alt ucuna kanca ve işaretleyici ekle.",
+    "Bilinen ağırlıkları asarak kartona çizgiler çiz.",
+    "Çizgileri Newton değerleriyle numaralandır."
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Deneme",
+   "yonerge": "Yaptığın modeli denemenin adımlarını sırala.",
+   "sira": [
+    "Modeli dik tut ve göstergeyi sıfırla.",
+    "Ölçülecek cismi kancaya as.",
+    "İşaretleyicinin geldiği çizgiyi oku.",
+    "Sonucu gerçek dinamometreyle karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Yay",
+   "metin": "Dinamometrede kuvveti ölçmemizi sağlayan esnek parça [yay]dır."
+  },
+  {
+   "kazanim": "FB.5.2.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ölçek",
+   "metin": "Modeli ölçeklemek için kancaya bilinen [ağırlıklar|ağırlıkları] asarız."
+  },
+  {
+   "kazanim": "FB.5.2.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Doğru okuma",
+   "metin": "Göstergeyi okurken gözümüz işaretleyiciyle aynı [hizada|seviyede] olmalıdır."
+  },
+  {
+   "kazanim": "FB.5.2.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kütle mi ağırlık mı?",
+   "ciftler": [
+    "Kütle = Cismin madde miktarı",
+    "Ağırlık = Cisme etki eden yer çekimi kuvveti",
+    "Kilogram (kg) = Kütle birimi",
+    "Newton (N) = Ağırlık birimi"
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Ölçüm araçları",
+   "ciftler": [
+    "Eşit kollu terazi = Kütle ölçer",
+    "Dinamometre = Ağırlık ölçer",
+    "Yerden yere değişmez = Kütle",
+    "Yerden yere değişir = Ağırlık"
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Ay’a yolculuk",
+   "yonerge": "Bir çantanın kütlesi ve ağırlığı ile ilgili adımları sırala.",
+   "sira": [
+    "Çantanın kütlesini eşit kollu terazide ölç.",
+    "Çantanın Dünya’daki ağırlığını dinamometreyle ölç.",
+    "Çantayı Ay’a götür.",
+    "Kütlenin aynı kaldığını, ağırlığın azaldığını gör."
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Çekim kuvveti",
+   "yonerge": "Aynı cismin ağırlığını küçükten büyüğe sırala.",
+   "sira": [
+    "Ay’da",
+    "Dünya’da",
+    "Jüpiter’de"
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Fark",
+   "metin": "Bir cismin [kütlesi|kütle] her yerde aynıdır; [ağırlığı|ağırlık] ise bulunduğu yere göre değişir."
+  },
+  {
+   "kazanim": "FB.5.2.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ölçme",
+   "metin": "Kütle [eşit kollu terazi|terazi] ile, ağırlık ise [dinamometre] ile ölçülür."
+  },
+  {
+   "kazanim": "FB.5.2.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ay’da",
+   "metin": "Ay’ın çekimi daha az olduğu için bir cismin Ay’daki ağırlığı Dünya’dakinden [azdır|az|küçüktür]."
+  },
+  {
+   "kazanim": "FB.5.2.3",
+   "sinif": 5,
+   "tur": "STEPS",
+   "baslik": "Ay’da ağırlık",
+   "problem": "Dünya’da 60 N gelen bir çanta Ay’da yaklaşık kaç N gelir?",
+   "adimlar": [
+    "Ay’ın çekimi Dünya’nınkinin kaçta biri? (payda) = 6",
+    "60 ÷ 6 = 10"
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Sürtünme durumları",
+   "ciftler": [
+    "Buzlu yolda kaymak = Sürtünmenin az olması",
+    "Kumlu yolda zor yürümek = Sürtünmenin fazla olması",
+    "Bisiklet freni = Sürtünmeden yararlanma",
+    "Makineye yağ sürmek = Sürtünmeyi azaltma"
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Ortamlar",
+   "ciftler": [
+    "Hava direnci = Havada hareket eden cisme etki eden sürtünme",
+    "Su direnci = Suda hareket eden cisme etki eden sürtünme",
+    "Paraşüt = Hava direncinden yararlanır",
+    "Balık biçimli tekne = Su direncini azaltır"
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Pürüzlülük",
+   "yonerge": "Aynı tahta bloğun en kolay kaydığı yüzeyden en zor kaydığı yüzeye doğru sırala.",
+   "sira": [
+    "Buz",
+    "Cam",
+    "Tahta",
+    "Halı"
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Sürtünmenin yüzeye bağlı olduğunu gösteren deneyin adımlarını sırala.",
+   "sira": [
+    "Bloğu dinamometreye bağla.",
+    "Bloğu farklı yüzeylerde sabit hızla çek.",
+    "Her yüzeyde dinamometrenin değerini kaydet.",
+    "Değerleri karşılaştırıp sonuç çıkar."
+   ]
+  },
+  {
+   "kazanim": "FB.5.2.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Yön",
+   "metin": "Sürtünme kuvveti, hareket yönüne [zıt|ters] yönde etki eder."
+  },
+  {
+   "kazanim": "FB.5.2.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Yüzey",
+   "metin": "Yüzey ne kadar [pürüzlü] olursa sürtünme o kadar artar."
+  },
+  {
+   "kazanim": "FB.5.2.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Fayda",
+   "metin": "Sürtünme olmasaydı [yürüyemezdik|yürüyemezsin] ve araçlar fren yapamazdı."
+  },
+  {
+   "kazanim": "FB.5.3.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Hücre kısımları",
+   "ciftler": [
+    "Hücre zarı = Hücreyi çevreleyen ve madde geçişini kontrol eden yapı",
+    "Sitoplazma = Hücre zarı ile çekirdek arasını dolduran sıvı",
+    "Çekirdek = Hücrenin yönetim merkezi",
+    "Kloroplast = Bitki hücresinde besin üretilen yapı"
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Bitki mi hayvan mı?",
+   "ciftler": [
+    "Hücre duvarı = Yalnız bitki hücresinde bulunur",
+    "Kloroplast = Yalnız bitki hücresinde bulunur",
+    "Sentrozom = Hayvan hücresinde bulunur",
+    "Büyük koful = Bitki hücresinde bulunur"
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "İçten dışa",
+   "yonerge": "Bir bitki hücresinin yapılarını içten dışa doğru sırala.",
+   "sira": [
+    "Çekirdek",
+    "Sitoplazma",
+    "Hücre zarı",
+    "Hücre duvarı"
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Mikroskop",
+   "yonerge": "Soğan zarı hücresini incelemenin adımlarını sırala.",
+   "sira": [
+    "Soğanın ince zarını çıkar.",
+    "Zarı lam üzerine yerleştirip bir damla su ekle.",
+    "Lamel ile kapat.",
+    "Mikroskopta önce küçük büyütmeyle incele."
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ortak yapılar",
+   "metin": "Bitki ve hayvan hücresinde hücre zarı, [sitoplazma] ve [çekirdek] ortak bulunur."
+  },
+  {
+   "kazanim": "FB.5.3.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Bitkiye özel",
+   "metin": "Bitki hücresine şekil veren dıştaki sağlam yapıya hücre [duvarı] denir."
+  },
+  {
+   "kazanim": "FB.5.3.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Besin üretimi",
+   "metin": "Bitki hücrelerinde besin üretimi [kloroplast|kloroplastta] adı verilen yapıda gerçekleşir."
+  },
+  {
+   "kazanim": "FB.5.3.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Kas hücresi = Hücre",
+    "Kas dokusu = Doku",
+    "Kalp = Organ",
+    "Dolaşım sistemi = Sistem"
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Hücre = Canlının en küçük yapı birimi",
+    "Doku = Benzer hücrelerin oluşturduğu topluluk",
+    "Organ = Dokuların birlikte çalışarak oluşturduğu yapı",
+    "Organizma = Sistemlerin bir araya gelmesiyle oluşan canlı"
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Yapılanma",
+   "yonerge": "Basitten karmaşığa doğru sırala.",
+   "sira": [
+    "Hücre",
+    "Doku",
+    "Organ",
+    "Sistem",
+    "Organizma"
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Sindirim örneği",
+   "yonerge": "Basitten karmaşığa doğru sırala.",
+   "sira": [
+    "Mide hücresi",
+    "Mide dokusu",
+    "Mide",
+    "Sindirim sistemi",
+    "İnsan"
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Doku",
+   "metin": "Benzer görevdeki hücrelerin bir araya gelmesiyle [doku] oluşur."
+  },
+  {
+   "kazanim": "FB.5.3.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Organ",
+   "metin": "Kalp, mide ve akciğer birer [organ] örneğidir."
+  },
+  {
+   "kazanim": "FB.5.3.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Organizma",
+   "metin": "Sistemler birlikte çalışarak [organizma|organizmayı] oluşturur."
+  },
+  {
+   "kazanim": "FB.5.3.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Eklemler",
+   "ciftler": [
+    "Oynar eklem = Diz ve dirsek",
+    "Yarı oynar eklem = Omurlar arası",
+    "Oynamaz eklem = Kafatası kemikleri",
+    "Kıkırdak = Kemiklerin uçlarını kaplayan esnek yapı"
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kaslar",
+   "ciftler": [
+    "İskelet kası = İsteğimizle çalışan kas",
+    "Düz kas = İsteğimiz dışında çalışan kas (mide)",
+    "Kalp kası = Ömür boyu durmadan çalışan kas",
+    "Kemik = Vücuda destek olan sert yapı"
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Hareket",
+   "yonerge": "Kolumuzu bükerken olanları sırala.",
+   "sira": [
+    "Beyin hareket emrini verir.",
+    "Kol kası kasılır.",
+    "Kas kemiği çeker.",
+    "Dirsek ekleminden kol bükülür."
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Büyükten küçüğe",
+   "yonerge": "Kemikleri uzunluğuna göre uzundan kısaya sırala.",
+   "sira": [
+    "Uyluk kemiği",
+    "Kol kemiği",
+    "Parmak kemiği"
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Destek",
+   "metin": "Vücuda şekil veren ve iç organları koruyan yapıya [iskelet] denir."
+  },
+  {
+   "kazanim": "FB.5.3.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kas türü",
+   "metin": "Kalp kası, isteğimiz [dışında|dışı] çalışır."
+  },
+  {
+   "kazanim": "FB.5.3.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Eklem",
+   "metin": "Kemiklerin birleştiği yerlere [eklem] denir."
+  },
+  {
+   "kazanim": "FB.5.3.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Sağlık önerileri",
+   "ciftler": [
+    "Süt ve yoğurt tüketmek = Kemikler için kalsiyum alma",
+    "Güneş ışığından yararlanmak = D vitamini oluşumuna yardım",
+    "Dik oturmak = Omurganın sağlığını korur",
+    "Düzenli egzersiz = Kasları güçlendirir"
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Riskler",
+   "ciftler": [
+    "Ağır çanta taşımak = Omurgaya zarar verebilir",
+    "Hareketsiz yaşam = Kasları zayıflatır",
+    "Isınmadan spor = Kas sakatlıklarına yol açabilir",
+    "Yanlış oturuş = Duruş bozukluğuna neden olabilir"
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Spor öncesi",
+   "yonerge": "Spora başlamadan önce yapılacakları sırala.",
+   "sira": [
+    "Uygun spor kıyafeti ve ayakkabı giy.",
+    "Hafif tempoda ısınma hareketleri yap.",
+    "Esneme hareketleri yap.",
+    "Asıl egzersize başla."
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Çanta",
+   "yonerge": "Sırt çantasını doğru taşımanın adımlarını sırala.",
+   "sira": [
+    "Gereksiz eşyaları çantadan çıkar.",
+    "Ağır eşyaları sırta yakın yerleştir.",
+    "Çantayı iki askısıyla birden tak.",
+    "Askıları sırta oturacak şekilde ayarla."
+   ]
+  },
+  {
+   "kazanim": "FB.5.3.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kalsiyum",
+   "metin": "Kemiklerin sağlıklı gelişmesi için [kalsiyum] içeren besinler tüketmeliyiz."
+  },
+  {
+   "kazanim": "FB.5.3.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "D vitamini",
+   "metin": "Güneş ışığı vücudumuzda [D] vitamini oluşmasına yardım eder."
+  },
+  {
+   "kazanim": "FB.5.3.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Duruş",
+   "metin": "Masa başında otururken sırtımızı [dik] tutmalıyız."
+  },
+  {
+   "kazanim": "FB.5.4.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Işık kavramları",
+   "ciftler": [
+    "Işık kaynağı = Kendiliğinden ışık yayan cisim",
+    "Işın = Işığın yolunu gösteren düz çizgi",
+    "Doğrusal yayılma = Işığın düz bir çizgi boyunca ilerlemesi",
+    "Her yöne yayılma = Bir kaynaktan çıkan ışığın dört bir yana gitmesi"
+   ]
+  },
+  {
+   "kazanim": "FB.5.4.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Güneş = Doğal ışık kaynağı",
+    "El feneri = Yapay ışık kaynağı",
+    "Ay = Işık kaynağı değildir",
+    "Lazer ışığı = Doğrusal yayılmayı açıkça gösterir"
+   ]
+  },
+  {
+   "kazanim": "FB.5.4.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Işığın doğrusal yayıldığını gösteren deneyin adımlarını sırala.",
+   "sira": [
+    "Üç kartonun ortasına aynı yükseklikte delik aç.",
+    "Kartonları arka arkaya dik koy.",
+    "Deliklerin hizalı olduğu durumda feneri yak.",
+    "Bir kartonu kaydırıp ışığın geçmediğini gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.5.4.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Görme",
+   "yonerge": "Bir cismi görmemizi sağlayan ışığın yolunu sırala.",
+   "sira": [
+    "Işık kaynağından ışık çıkar.",
+    "Işık cisme çarpar.",
+    "Cisimden yansıyan ışık gözümüze gelir."
+   ]
+  },
+  {
+   "kazanim": "FB.5.4.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Yayılma",
+   "metin": "Bir kaynaktan çıkan ışık her yöne [doğrusal|düz] bir yol izleyerek yayılır."
+  },
+  {
+   "kazanim": "FB.5.4.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Işın",
+   "metin": "Işığın izlediği yolu [ışın] adı verilen düz çizgilerle gösteririz."
+  },
+  {
+   "kazanim": "FB.5.4.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Hiza",
+   "metin": "Kartondaki delikler aynı [hizada|doğrultuda] olmazsa ışık geçemez."
+  },
+  {
+   "kazanim": "FB.5.4.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Maddeler",
+   "ciftler": [
+    "Pencere camı = Saydam",
+    "Buzlu cam = Yarı saydam",
+    "Tahta kapı = Opak",
+    "Aydınger kâğıdı = Yarı saydam"
+   ]
+  },
+  {
+   "kazanim": "FB.5.4.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Tanımlar",
+   "ciftler": [
+    "Saydam madde = Işığın tamamına yakınını geçirir",
+    "Yarı saydam madde = Işığın bir kısmını geçirir",
+    "Opak madde = Işığı geçirmez",
+    "Arkası net görünür = Saydam madde"
+   ]
+  },
+  {
+   "kazanim": "FB.5.4.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Işık geçirme",
+   "yonerge": "Maddeleri en çok ışık geçirenden en aza doğru sırala.",
+   "sira": [
+    "Temiz su",
+    "Buzlu cam",
+    "Tahta"
+   ]
+  },
+  {
+   "kazanim": "FB.5.4.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflandırma",
+   "yonerge": "Bir maddenin ışık geçirgenliğini belirleme adımlarını sırala.",
+   "sira": [
+    "Maddeyi fener ile göz arasına tut.",
+    "Feneri yak.",
+    "Arkadaki ışığın görünüp görünmediğine bak.",
+    "Maddeyi saydam, yarı saydam ya da opak olarak sınıflandır."
+   ]
+  },
+  {
+   "kazanim": "FB.5.4.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Saydam",
+   "metin": "Arkasındaki cisimler net görünen maddelere [saydam] madde denir."
+  },
+  {
+   "kazanim": "FB.5.4.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Opak",
+   "metin": "Işığı hiç geçirmeyen maddelere [opak] madde denir."
+  },
+  {
+   "kazanim": "FB.5.4.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Yarı saydam",
+   "metin": "Buzlu cam ışığın bir kısmını geçirdiği için [yarı saydam|yarı saydamdır] bir maddedir."
+  },
+  {
+   "kazanim": "FB.5.4.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Gölge kavramları",
+   "ciftler": [
+    "Tam gölge = Işığın hiç ulaşamadığı karanlık bölge",
+    "Opak cisim = Gölge oluşturan cisim",
+    "Işık kaynağı = Gölgenin oluşması için gerekir",
+    "Perde = Gölgenin düştüğü yüzey"
+   ]
+  },
+  {
+   "kazanim": "FB.5.4.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Gölge değişimi",
+   "ciftler": [
+    "Kaynak cisme yaklaşırsa = Gölge büyür",
+    "Kaynak cisimden uzaklaşırsa = Gölge küçülür",
+    "Cisim perdeye yaklaşırsa = Gölge küçülür",
+    "Top gölgesi = Daire şeklinde görünür"
+   ]
+  },
+  {
+   "kazanim": "FB.5.4.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Gölge oluşumu",
+   "yonerge": "Tam gölgenin oluşmasını sırala.",
+   "sira": [
+    "Işık kaynağından ışık yayılır.",
+    "Işık opak cisme çarpar.",
+    "Cisim ışığın geçmesini engeller.",
+    "Cismin arkasında karanlık bir bölge oluşur."
+   ]
+  },
+  {
+   "kazanim": "FB.5.4.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Gölge boyu",
+   "yonerge": "Fener cisme yaklaştıkça gölgenin büyüklüğünü küçükten büyüğe sırala.",
+   "sira": [
+    "Fener uzakta",
+    "Fener biraz daha yakında",
+    "Fener çok yakında"
+   ]
+  },
+  {
+   "kazanim": "FB.5.4.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Neden",
+   "metin": "Tam gölge, [opak] bir cismin ışığın yolunu kapatmasıyla oluşur."
+  },
+  {
+   "kazanim": "FB.5.4.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Şekil",
+   "metin": "Gölgenin şekli, ışığı engelleyen cismin [şekline|şekli] benzer."
+  },
+  {
+   "kazanim": "FB.5.4.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Büyüklük",
+   "metin": "Işık kaynağı cisme yaklaştıkça gölge [büyür]."
+  },
+  {
+   "kazanim": "FB.5.5.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Hâller",
+   "ciftler": [
+    "Katı = Tanecikler çok sıkı ve yerinde titreşir",
+    "Sıvı = Tanecikler birbirinin üzerinden kayar",
+    "Gaz = Tanecikler serbestçe her yöne hareket eder",
+    "Tanecikler arası boşluk en fazla = Gaz"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Buz = Katı",
+    "Su = Sıvı",
+    "Su buharı = Gaz",
+    "Şekerin suda kaybolması = Taneciklerin boşluklara yerleşmesi"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Boşluk",
+   "yonerge": "Hâlleri tanecikler arası boşluğa göre azdan çoğa sırala.",
+   "sira": [
+    "Katı",
+    "Sıvı",
+    "Gaz"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Hareket",
+   "yonerge": "Hâlleri tanecik hareketine göre en azdan en çoğa sırala.",
+   "sira": [
+    "Katı",
+    "Sıvı",
+    "Gaz"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Tanecik",
+   "metin": "Bütün maddeler gözle görülemeyecek kadar küçük [taneciklerden|tanecik] oluşur."
+  },
+  {
+   "kazanim": "FB.5.5.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Hareket",
+   "metin": "Maddenin tanecikleri sürekli [hareket|hareketlidir] eder."
+  },
+  {
+   "kazanim": "FB.5.5.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Gaz",
+   "metin": "Gazların belirli bir şekli ve hacmi [yoktur|yok]; bulundukları kabı doldururlar."
+  },
+  {
+   "kazanim": "FB.5.5.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Isı mı sıcaklık mı?",
+   "ciftler": [
+    "Isı = Sıcaklık farkından dolayı aktarılan enerji",
+    "Sıcaklık = Bir maddenin ne kadar sıcak ya da soğuk olduğunun ölçüsü",
+    "Termometre = Sıcaklığı ölçen araç",
+    "Derece Celsius (°C) = Sıcaklık birimi"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Birimler",
+   "ciftler": [
+    "Joule = Isı birimi",
+    "Kalori = Isı birimi",
+    "°C = Sıcaklık birimi",
+    "Termometre = Isıyı değil sıcaklığı ölçer"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Isı akışı",
+   "yonerge": "Sıcak çay bardağını eline aldığında olanları sırala.",
+   "sira": [
+    "Çayın sıcaklığı elinin sıcaklığından yüksektir.",
+    "Isı çaydan bardağa geçer.",
+    "Isı bardaktan eline geçer.",
+    "Elin ısınır, çay biraz soğur."
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Sıcaklık",
+   "yonerge": "Su örneklerini sıcaklığı düşükten yükseğe sırala.",
+   "sira": [
+    "Buzlu su",
+    "Musluk suyu",
+    "Ilık banyo suyu",
+    "Kaynayan su"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Yön",
+   "metin": "Isı her zaman sıcaklığı [yüksek|yüksek olan] maddeden sıcaklığı düşük olana doğru aktarılır."
+  },
+  {
+   "kazanim": "FB.5.5.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ölçme",
+   "metin": "Sıcaklık [termometre] ile ölçülür; birimi derece Celsius’tur (°C)."
+  },
+  {
+   "kazanim": "FB.5.5.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Isı",
+   "metin": "Isı bir [enerji|enerji türü] çeşididir ve termometreyle ölçülmez."
+  },
+  {
+   "kazanim": "FB.5.5.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Karışım",
+   "ciftler": [
+    "Sıcak su = Isı verir",
+    "Soğuk su = Isı alır",
+    "Denge sıcaklığı = İki suyun sonunda ulaştığı ortak sıcaklık",
+    "Isı alışverişi = Sıcaklıklar eşitlenene kadar sürer"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Sonuçlar",
+   "ciftler": [
+    "Sıcak suyun sıcaklığı = Azalır",
+    "Soğuk suyun sıcaklığı = Artar",
+    "Eşit miktarda karıştırılırsa = Ortalama sıcaklığa ulaşılır",
+    "Karışımın sıcaklığı = İki sıcaklığın arasında olur"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Isı alışverişi deneyinin adımlarını sırala.",
+   "sira": [
+    "İki kaba eşit miktarda sıcak ve soğuk su koy.",
+    "Her iki suyun sıcaklığını ölç.",
+    "Suları büyük bir kapta karıştır.",
+    "Karışımın sıcaklığını ölçüp karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Sıcaklıklar",
+   "yonerge": "Karıştırma sonrasında sıcaklıkları düşükten yükseğe sırala.",
+   "sira": [
+    "Soğuk suyun ilk sıcaklığı",
+    "Karışımın sıcaklığı",
+    "Sıcak suyun ilk sıcaklığı"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Isı veren",
+   "metin": "Karıştırılan sıvılardan sıcaklığı yüksek olan ısı [verir]."
+  },
+  {
+   "kazanim": "FB.5.5.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Isı alan",
+   "metin": "Sıcaklığı düşük olan sıvı ısı [alır] ve sıcaklığı artar."
+  },
+  {
+   "kazanim": "FB.5.5.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Denge",
+   "metin": "Isı alışverişi, sıvıların sıcaklıkları [eşitlenene|eşit olana] kadar sürer."
+  },
+  {
+   "kazanim": "FB.5.5.3",
+   "sinif": 5,
+   "tur": "STEPS",
+   "baslik": "Karışım sıcaklığı",
+   "problem": "Eşit miktarda 80 °C ve 20 °C su karıştırılıyor. Karışımın sıcaklığı yaklaşık kaç °C olur?",
+   "adimlar": [
+    "80 + 20 = 100",
+    "100 ÷ 2 = 50"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Hâl değişimleri",
+   "ciftler": [
+    "Erime = Katının ısı alarak sıvıya dönüşmesi",
+    "Donma = Sıvının ısı vererek katıya dönüşmesi",
+    "Buharlaşma = Sıvının ısı alarak gaza dönüşmesi",
+    "Yoğuşma = Gazın ısı vererek sıvıya dönüşmesi"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Günlük hayat",
+   "ciftler": [
+    "Dondurmanın akması = Erime",
+    "Islak çamaşırın kuruması = Buharlaşma",
+    "Soğuk bardağın dışının terlemesi = Yoğuşma",
+    "Suyun buz kalıbında katılaşması = Donma"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Buzun yolculuğu",
+   "yonerge": "Isıtılan buzun hâl değişimlerini sırala.",
+   "sira": [
+    "Buz",
+    "Su",
+    "Su buharı"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Su döngüsü",
+   "yonerge": "Gökyüzünde yağmurun oluşumunu sırala.",
+   "sira": [
+    "Güneş denizdeki suyu ısıtır.",
+    "Su buharlaşarak yükselir.",
+    "Yükseklerde soğuyan buhar yoğuşur.",
+    "Su damlacıkları yağmur olarak düşer."
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Erime",
+   "metin": "Katı bir madde ısı [alırsa|alınca] sıvı hâle geçebilir."
+  },
+  {
+   "kazanim": "FB.5.5.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Donma",
+   "metin": "Su ısı [verirse|verince] donarak buz olur."
+  },
+  {
+   "kazanim": "FB.5.5.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Yoğuşma",
+   "metin": "Su buharının soğuyarak sıvıya dönüşmesine [yoğuşma] denir."
+  },
+  {
+   "kazanim": "FB.5.5.5",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "İletken ve yalıtkan",
+   "ciftler": [
+    "Bakır tel = Isıyı iyi iletir",
+    "Tahta kaşık = Isıyı iyi iletmez",
+    "Alüminyum tencere = Isıyı iyi iletir",
+    "Yün eldiven = Isıyı iyi iletmez"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.5",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kullanım",
+   "ciftler": [
+    "Tencerenin metal gövdesi = Isıyı yemeğe iletmek için",
+    "Tencerenin plastik sapı = Elimizin yanmaması için",
+    "Mutfak eldiveni = Isıyı iletmemesi için",
+    "Ütünün tabanı = Isıyı kumaşa iletmesi için"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.5",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "İletkenlik deneyi",
+   "yonerge": "Isı iletkenliği deneyinin adımlarını sırala.",
+   "sira": [
+    "Metal, tahta ve plastik kaşıkların ucuna tereyağı sür.",
+    "Kaşıkları sıcak suya aynı anda koy.",
+    "Tereyağlarının erime sırasını gözle.",
+    "İlk eriyen kaşığın ısıyı en iyi ileten madde olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.5",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Sıralama",
+   "yonerge": "Isıyı en iyi iletenden en az iletene doğru sırala.",
+   "sira": [
+    "Bakır",
+    "Cam",
+    "Tahta",
+    "Strafor"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.5",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "İletken",
+   "metin": "Isıyı iyi ileten maddelere ısı [iletkeni|iletken] denir; metaller bu gruptadır."
+  },
+  {
+   "kazanim": "FB.5.5.5",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Yalıtkan",
+   "metin": "Tahta, plastik ve strafor ısıyı iyi iletmeyen [yalıtkan] maddelerdir."
+  },
+  {
+   "kazanim": "FB.5.5.5",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Sap",
+   "metin": "Tencere sapları ısıyı iletmeyen [yalıtkan] maddelerden yapılır."
+  },
+  {
+   "kazanim": "FB.5.5.6",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Yalıtım örnekleri",
+   "ciftler": [
+    "Çift camlı pencere = Evdeki ısının dışarı kaçmasını azaltır",
+    "Termos = İçindeki sıvının sıcaklığını uzun süre korur",
+    "Mont = Vücut ısısının kaybını azaltır",
+    "Duvardaki yalıtım levhası = Binanın ısı kaybını azaltır"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.6",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Yararları",
+   "ciftler": [
+    "Isı yalıtımı = Enerji tasarrufu sağlar",
+    "Daha az yakıt = Daha az hava kirliliği",
+    "Yazın yalıtım = İçerinin serin kalmasına yardım eder",
+    "Kışın yalıtım = İçerinin sıcak kalmasına yardım eder"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.6",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Isı yalıtımını gösteren modelin adımlarını sırala.",
+   "sira": [
+    "İki aynı kaba eşit miktarda sıcak su koy.",
+    "Kaplardan birini yünle sar.",
+    "Belli aralıklarla iki kabın sıcaklığını ölç.",
+    "Yünle sarılı kabın suyunun daha yavaş soğuduğunu gör."
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.6",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Ev yalıtımı",
+   "yonerge": "Bir evde ısı kaybını azaltma önlemlerini çatıdan başlayarak sırala.",
+   "sira": [
+    "Çatıya yalıtım malzemesi koymak",
+    "Dış duvarları yalıtmak",
+    "Çift camlı pencere takmak",
+    "Kapı altlarındaki boşlukları kapatmak"
+   ]
+  },
+  {
+   "kazanim": "FB.5.5.6",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Amaç",
+   "metin": "Isı yalıtımı, ısı [kaybını|kaybı] azaltarak enerji tasarrufu sağlar."
+  },
+  {
+   "kazanim": "FB.5.5.6",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Malzeme",
+   "metin": "Yalıtımda ısıyı iyi iletmeyen [yalıtkan] maddeler kullanılır."
+  },
+  {
+   "kazanim": "FB.5.5.6",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Hava",
+   "metin": "Çift camın arasındaki [hava] tabakası ısı geçişini azaltır."
+  },
+  {
+   "kazanim": "FB.5.6.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Elemanlar",
+   "ciftler": [
+    "Pil = Devreye enerji sağlar",
+    "Ampul = Elektrik enerjisini ışığa dönüştürür",
+    "Anahtar = Devreyi açıp kapatır",
+    "Bağlantı kablosu = Elemanları birbirine bağlar"
+   ]
+  },
+  {
+   "kazanim": "FB.5.6.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Sembol",
+   "ciftler": [
+    "Pil = Sembolü olan eleman",
+    "Ampul = Sembolü olan eleman",
+    "Duy = Sembolü olmayan eleman",
+    "Pil yatağı = Sembolü olmayan eleman"
+   ]
+  },
+  {
+   "kazanim": "FB.5.6.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Devre",
+   "yonerge": "Basit bir devrede elektrik enerjisinin yolunu sırala.",
+   "sira": [
+    "Pilden çıkan akım kabloya geçer.",
+    "Akım kapalı anahtardan geçer.",
+    "Akım ampulden geçer ve ampul yanar.",
+    "Akım kabloyla pile geri döner."
+   ]
+  },
+  {
+   "kazanim": "FB.5.6.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Şema",
+   "yonerge": "Devre şeması çizmenin adımlarını sırala.",
+   "sira": [
+    "Devredeki elemanları belirle.",
+    "Her eleman için sembolünü çiz.",
+    "Sembolleri düz çizgilerle birleştir.",
+    "Devrenin kapalı olup olmadığını kontrol et."
+   ]
+  },
+  {
+   "kazanim": "FB.5.6.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Sembol",
+   "metin": "Devre şemasında elemanları göstermek için [sembol|semboller] kullanırız."
+  },
+  {
+   "kazanim": "FB.5.6.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Sembolsüz",
+   "metin": "Duy ve pil yatağının devre şemasında [sembolü|sembol] yoktur."
+  },
+  {
+   "kazanim": "FB.5.6.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Anahtar",
+   "metin": "Anahtar açık olduğunda devreden akım [geçmez] ve ampul yanmaz."
+  },
+  {
+   "kazanim": "FB.5.6.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Devre durumu",
+   "ciftler": [
+    "Kapalı devre = Akımın geçtiği, ampulün yandığı devre",
+    "Açık devre = Akımın geçmediği devre",
+    "Kopuk kablo = Devreyi açık devreye çevirir",
+    "Bitmiş pil = Ampulün yanmamasına neden olur"
+   ]
+  },
+  {
+   "kazanim": "FB.5.6.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kontrol",
+   "ciftler": [
+    "Ampul yanmıyor = Bağlantıları kontrol et",
+    "Ampul sönük = Pilin gücünü kontrol et",
+    "Anahtar açık = Anahtarı kapat",
+    "Ampul gevşek = Ampulü duya iyice vidala"
+   ]
+  },
+  {
+   "kazanim": "FB.5.6.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Kurulum",
+   "yonerge": "Şemaya uygun devre kurmanın adımlarını sırala.",
+   "sira": [
+    "Şemadaki elemanları hazırla.",
+    "Pili pil yatağına, ampulü duya tak.",
+    "Elemanları kablolarla şemadaki sırayla bağla.",
+    "Anahtarı kapatıp ampulün yandığını gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.5.6.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Arıza",
+   "yonerge": "Yanmayan bir devrede arıza aramanın adımlarını sırala.",
+   "sira": [
+    "Anahtarın kapalı olduğunu kontrol et.",
+    "Kablo uçlarının sıkı bağlı olduğunu kontrol et.",
+    "Ampulü sağlam bir ampulle değiştir.",
+    "Pili yeni bir pille değiştir."
+   ]
+  },
+  {
+   "kazanim": "FB.5.6.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kapalı devre",
+   "metin": "Ampulün yanması için devrenin [kapalı] olması gerekir."
+  },
+  {
+   "kazanim": "FB.5.6.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Şema",
+   "metin": "Deneyden önce devrenin [şemasını|şeması] çizmek kurulumu kolaylaştırır."
+  },
+  {
+   "kazanim": "FB.5.6.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Güvenlik",
+   "metin": "Deneylerde şehir elektriğini değil, [pil|pilleri] kullanırız."
+  },
+  {
+   "kazanim": "FB.5.6.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Değişkenler",
+   "ciftler": [
+    "Pil sayısını artırmak = Ampul daha parlak yanar",
+    "Seri bağlı ampul sayısını artırmak = Ampuller daha sönük yanar",
+    "Bağımsız değişken = Deneyde bizim değiştirdiğimiz değişken",
+    "Bağımlı değişken = Ampulün parlaklığı"
+   ]
+  },
+  {
+   "kazanim": "FB.5.6.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Hipotez",
+   "ciftler": [
+    "Hipotez = Test edilebilir bilimsel tahmin",
+    "Kontrol edilen değişken = Deney boyunca aynı tutulan şey",
+    "Gözlem = Ampulün parlaklığına bakmak",
+    "Sonuç = Hipotezin doğrulanması ya da reddedilmesi"
+   ]
+  },
+  {
+   "kazanim": "FB.5.6.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Araştırma",
+   "yonerge": "Ampul parlaklığı araştırmasının adımlarını sırala.",
+   "sira": [
+    "Hipotezini yaz.",
+    "Yalnız pil sayısını değiştirip diğer her şeyi aynı tut.",
+    "Ampulün parlaklığını gözle ve kaydet.",
+    "Hipotezini sonuçlarla karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FB.5.6.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Parlaklık",
+   "yonerge": "Tek ampullü devrede parlaklığı azdan çoğa sırala.",
+   "sira": [
+    "1 pil",
+    "2 pil",
+    "3 pil"
+   ]
+  },
+  {
+   "kazanim": "FB.5.6.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Pil",
+   "metin": "Devredeki pil sayısı artarsa ampulün parlaklığı [artar]."
+  },
+  {
+   "kazanim": "FB.5.6.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ampul",
+   "metin": "Aynı pile seri bağlanan ampul sayısı artarsa ampullerin parlaklığı [azalır]."
+  },
+  {
+   "kazanim": "FB.5.6.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Değişken",
+   "metin": "Bir deneyde yalnız [bir] değişkeni değiştirir, diğerlerini aynı tutarız."
+  },
+  {
+   "kazanim": "FB.5.7.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Geri dönüşüm kutuları",
+   "ciftler": [
+    "Gazete = Kâğıt kutusu",
+    "Şişe = Cam kutusu",
+    "Pet şişe = Plastik kutusu",
+    "Konserve kutusu = Metal kutusu"
+   ]
+  },
+  {
+   "kazanim": "FB.5.7.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Neden önemli?",
+   "ciftler": [
+    "Kâğıdı geri dönüştürmek = Ağaçların kesilmesini azaltır",
+    "Atık pili ayrı toplamak = Toprağın kirlenmesini önler",
+    "Camı geri dönüştürmek = Enerji tasarrufu sağlar",
+    "Geri dönüşüm = Doğal kaynakları korur"
+   ]
+  },
+  {
+   "kazanim": "FB.5.7.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Bir şişenin yolculuğu",
+   "yonerge": "Cam şişenin geri dönüşüm yolculuğunu sırala.",
+   "sira": [
+    "Boş şişeyi cam kutusuna at.",
+    "Şişeler toplanıp tesise taşınır.",
+    "Şişeler ayrıştırılıp eritilir.",
+    "Eriyen camdan yeni şişeler yapılır."
+   ]
+  },
+  {
+   "kazanim": "FB.5.7.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Atık ayrıştırma",
+   "yonerge": "Evde atıkları ayrıştırmanın adımlarını sırala.",
+   "sira": [
+    "Atıkları türüne göre ayır.",
+    "Ambalajları temizle ve kurut.",
+    "Her atığı kendi kutusuna koy.",
+    "Dolan kutuları toplama noktasına götür."
+   ]
+  },
+  {
+   "kazanim": "FB.5.7.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kaynak",
+   "metin": "Geri dönüşüm, doğal [kaynakların|kaynakları] korunmasını sağlar."
+  },
+  {
+   "kazanim": "FB.5.7.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Pil",
+   "metin": "Atık piller toprağı kirletmemesi için ayrı [kutulara|toplama kutularına] atılmalıdır."
+  },
+  {
+   "kazanim": "FB.5.7.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kâğıt",
+   "metin": "Kâğıdı geri dönüştürmek daha az [ağaç|ağacın] kesilmesini sağlar."
+  },
+  {
+   "kazanim": "FB.5.7.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "3G kuralı",
+   "ciftler": [
+    "Azaltmak = Gereksiz ürün almamak",
+    "Yeniden kullanmak = Kavanozu kalemlik yapmak",
+    "Geri dönüştürmek = Atığı ayrıştırıp tesise göndermek",
+    "Kompost = Meyve sebze artıklarından gübre yapmak"
+   ]
+  },
+  {
+   "kazanim": "FB.5.7.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Atık türleri",
+   "ciftler": [
+    "Elma kabuğu = Organik atık",
+    "Boş kola kutusu = Metal atık",
+    "Eski gazete = Kâğıt atık",
+    "Bitmiş pil = Tehlikeli atık"
+   ]
+  },
+  {
+   "kazanim": "FB.5.7.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Okulda plan",
+   "yonerge": "Okulda bir atık yönetimi projesinin adımlarını sırala.",
+   "sira": [
+    "Okulda en çok hangi atığın oluştuğunu gözle.",
+    "Sınıflara ayrıştırma kutuları koy.",
+    "Arkadaşlarına kutuları nasıl kullanacaklarını anlat.",
+    "Bir ay sonra sonuçları değerlendir."
+   ]
+  },
+  {
+   "kazanim": "FB.5.7.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Kompost",
+   "yonerge": "Kompost yapmanın adımlarını sırala.",
+   "sira": [
+    "Kompost kabının dibine kuru yaprak koy.",
+    "Üzerine meyve ve sebze artıklarını ekle.",
+    "Karışımı ara ara havalandır.",
+    "Birkaç ay sonra oluşan gübreyi toprağa karıştır."
+   ]
+  },
+  {
+   "kazanim": "FB.5.7.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Azalt",
+   "metin": "Atık yönetiminde ilk adım, atığı [azaltmaktır|azaltmak]."
+  },
+  {
+   "kazanim": "FB.5.7.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Yeniden kullan",
+   "metin": "Cam kavanozu kalemlik olarak kullanmak, eşyayı yeniden [kullanmaya|kullanma] örnektir."
+  },
+  {
+   "kazanim": "FB.5.7.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kompost",
+   "metin": "Meyve ve sebze artıklarından gübre yapmaya [kompost] denir."
+  }
+ ]
+}

@@ -1,0 +1,2386 @@
+{
+ "paket": "7. sınıf Fen Bilimleri · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "FB.7.1.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Gözlem araçları",
+   "ciftler": [
+    "Optik teleskop = Görünür ışıkla gözlem yapar",
+    "Radyo teleskop = Radyo dalgalarını toplar",
+    "Uzay teleskobu = Atmosferin dışında gözlem yapar",
+    "Uydu = Dünya etrafında dolanarak veri toplar"
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Mercekli ve aynalı",
+   "ciftler": [
+    "Mercekli teleskop = Işığı merceklerle toplar",
+    "Aynalı teleskop = Işığı aynayla toplar",
+    "Hubble = Uzay teleskobu örneği",
+    "Gözlemevi = Teleskopların bulunduğu yer"
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Teleskop tarihi",
+   "yonerge": "Gözlem araçlarını eskiden yeniye sırala.",
+   "sira": [
+    "Çıplak gözle gözlem",
+    "Galileo’nun teleskobu",
+    "Büyük gözlemevi teleskopları",
+    "Uzay teleskopları"
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Basit bir teleskop modeli yapmanın adımlarını sırala.",
+   "sira": [
+    "İki farklı mercek seç.",
+    "İki karton boru hazırla.",
+    "Mercekleri boruların uçlarına yerleştir.",
+    "Boruları kaydırarak netliği ayarla."
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Atmosfer",
+   "metin": "Uzay teleskopları, [atmosferin|atmosfer] bozucu etkisinden uzak olduğu için daha net görüntü alır."
+  },
+  {
+   "kazanim": "FB.7.1.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Mercek",
+   "metin": "Basit teleskoplarda ışığı toplamak için [mercek|mercekler] kullanılır."
+  },
+  {
+   "kazanim": "FB.7.1.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Radyo",
+   "metin": "Radyo teleskoplar gökten gelen [radyo] dalgalarını toplar."
+  },
+  {
+   "kazanim": "FB.7.1.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Problemler ve çözümler",
+   "ciftler": [
+    "Uzay çöpü = Çarpışma riskini azaltmak için toplanmalı",
+    "Yüksek maliyet = Ülkeler arası iş birliği",
+    "Astronot sağlığı = Düzenli egzersiz ve tıbbi takip",
+    "Roket yakıtı kirliliği = Daha temiz yakıt araştırmaları"
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Uzay çöpü = Kullanılmayan uydu ve roket parçaları",
+    "Yörünge = Uyduların dolandığı yol",
+    "Yer çekimsiz ortam = Kasların zayıflamasına yol açabilir",
+    "Uzay istasyonu = Astronotların yaşadığı araştırma merkezi"
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Problem çözme",
+   "yonerge": "Uzay çöpü problemini çözme adımlarını sırala.",
+   "sira": [
+    "Problemi tanımla.",
+    "Uzay çöpünün kaynaklarını araştır.",
+    "Çözüm fikirleri üret.",
+    "Fikirleri maliyet ve uygulanabilirliğe göre değerlendir."
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Görev",
+   "yonerge": "Bir uydunun görev süresini sırala.",
+   "sira": [
+    "Uydu roketle fırlatılır.",
+    "Uydu yörüngeye yerleşir.",
+    "Uydu yıllarca veri toplar.",
+    "Görev bitince uydu güvenli biçimde yörüngeden çıkarılır."
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Çöp",
+   "metin": "Yörüngede kalan işe yaramaz uydu ve roket parçalarına uzay [çöpü] denir."
+  },
+  {
+   "kazanim": "FB.7.1.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "İş birliği",
+   "metin": "Uzay araştırmalarının maliyeti ülkeler arası [iş birliği|işbirliği] ile azaltılabilir."
+  },
+  {
+   "kazanim": "FB.7.1.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Sağlık",
+   "metin": "Uzun süre yer çekimsiz ortamda kalan astronotların [kasları|kemikleri] zayıflayabilir."
+  },
+  {
+   "kazanim": "FB.7.1.4",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Yıldızın yaşamı",
+   "ciftler": [
+    "Bulutsu = Yıldızın doğduğu gaz ve toz bulutu",
+    "Ana dizi yıldızı = Yaşamının çoğunu geçiren yıldız",
+    "Kırmızı dev = Yakıtı azalan yıldızın şişmesi",
+    "Beyaz cüce = Küçük yıldızların son evresi"
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.4",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Büyük kütleli yıldızlar",
+   "ciftler": [
+    "Süpernova = Büyük yıldızın patlaması",
+    "Nötron yıldızı = Patlama sonrası kalan çok yoğun yıldız",
+    "Kara delik = Işığın bile kaçamadığı bölge",
+    "Güneş = Ana dizi yıldızı"
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.4",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Güneş benzeri yıldız",
+   "yonerge": "Güneş benzeri bir yıldızın yaşam evrelerini sırala.",
+   "sira": [
+    "Bulutsu",
+    "Ana dizi yıldızı",
+    "Kırmızı dev",
+    "Beyaz cüce"
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.4",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Büyük yıldız",
+   "yonerge": "Çok büyük kütleli bir yıldızın yaşam evrelerini sırala.",
+   "sira": [
+    "Bulutsu",
+    "Ana dizi yıldızı",
+    "Süper dev",
+    "Süpernova patlaması",
+    "Kara delik"
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Doğum",
+   "metin": "Yıldızlar gaz ve tozdan oluşan [bulutsularda|bulutsu] doğar."
+  },
+  {
+   "kazanim": "FB.7.1.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Güneş",
+   "metin": "Güneş şu anda yaşamının [ana dizi] evresindedir."
+  },
+  {
+   "kazanim": "FB.7.1.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Patlama",
+   "metin": "Büyük kütleli yıldızların patlamasına [süpernova] denir."
+  },
+  {
+   "kazanim": "FB.7.1.5",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Yıldız = Kendi ışığını üreten gök cismi",
+    "Galaksi = Milyarlarca yıldızdan oluşan sistem",
+    "Evren = Var olan her şeyin bütünü",
+    "Takımyıldız = Yıldızların gökyüzünde oluşturduğu şekil"
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.5",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Samanyolu = İçinde bulunduğumuz galaksi",
+    "Andromeda = Bize en yakın büyük galaksi",
+    "Büyük Ayı = Takımyıldız örneği",
+    "Güneş = Samanyolu’ndaki bir yıldız"
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.5",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Büyükten küçüğe",
+   "yonerge": "Kavramları büyükten küçüğe sırala.",
+   "sira": [
+    "Evren",
+    "Galaksi",
+    "Güneş sistemi",
+    "Dünya"
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.5",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Adres",
+   "yonerge": "Evrendeki adresimizi küçükten büyüğe sırala.",
+   "sira": [
+    "Türkiye",
+    "Dünya",
+    "Güneş sistemi",
+    "Samanyolu Galaksisi",
+    "Evren"
+   ]
+  },
+  {
+   "kazanim": "FB.7.1.5",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Galaksi",
+   "metin": "Güneş sistemimiz [Samanyolu] Galaksisi’nde yer alır."
+  },
+  {
+   "kazanim": "FB.7.1.5",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Evren",
+   "metin": "Bütün galaksiler, gök cisimleri ve boşluk birlikte [evreni|evren] oluşturur."
+  },
+  {
+   "kazanim": "FB.7.1.5",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Işık yılı",
+   "metin": "Işığın bir yılda aldığı yola ışık [yılı] denir."
+  },
+  {
+   "kazanim": "FB.7.2.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "İş",
+   "ciftler": [
+    "Kitabı yerden rafa kaldırmak = İş yapılır",
+    "Duvarı itip yerinden oynatamamak = İş yapılmaz",
+    "Çantayı yatay yolda sabit taşımak = Fiziksel anlamda iş yapılmaz",
+    "Kutuyu iterek kaydırmak = İş yapılır"
+   ]
+  },
+  {
+   "kazanim": "FB.7.2.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Faktörler",
+   "ciftler": [
+    "Kuvvet artarsa = Yapılan iş artar",
+    "Yol artarsa = Yapılan iş artar",
+    "Joule = İş birimi",
+    "İş = Kuvvet × kuvvet yönünde alınan yol"
+   ]
+  },
+  {
+   "kazanim": "FB.7.2.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "Yapılan işi hesaplamanın adımlarını sırala.",
+   "sira": [
+    "Uygulanan kuvveti belirle.",
+    "Kuvvet yönünde alınan yolu ölç.",
+    "Kuvvet ile yolu çarp.",
+    "Sonucu Joule birimiyle yaz."
+   ]
+  },
+  {
+   "kazanim": "FB.7.2.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "İş miktarı",
+   "yonerge": "Yapılan işleri küçükten büyüğe sırala.",
+   "sira": [
+    "10 N kuvvetle 1 m",
+    "10 N kuvvetle 3 m",
+    "20 N kuvvetle 3 m"
+   ]
+  },
+  {
+   "kazanim": "FB.7.2.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Koşul",
+   "metin": "Fiziksel anlamda iş için kuvvet uygulanmalı ve cisim kuvvet [yönünde|doğrultusunda] yol almalıdır."
+  },
+  {
+   "kazanim": "FB.7.2.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "İşin birimi [Joule|J] olarak yazılır."
+  },
+  {
+   "kazanim": "FB.7.2.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Yok",
+   "metin": "Duvarı itip hareket ettiremezsek fiziksel anlamda iş [yapmayız|yapılmaz]."
+  },
+  {
+   "kazanim": "FB.7.2.1",
+   "sinif": 7,
+   "tur": "STEPS",
+   "baslik": "İş",
+   "problem": "25 N’luk kuvvetle bir kutu kuvvet yönünde 4 m itiliyor. Yapılan iş kaç J’dür?",
+   "adimlar": [
+    "25 × 4 = 100"
+   ]
+  },
+  {
+   "kazanim": "FB.7.2.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Enerji türleri",
+   "ciftler": [
+    "Kinetik enerji = Hareket enerjisi",
+    "Yer çekimi potansiyel enerjisi = Yükseklikten kaynaklanan enerji",
+    "Esneklik potansiyel enerjisi = Gerilmiş yaydaki enerji",
+    "Hareketsiz cisim = Kinetik enerjisi yoktur"
+   ]
+  },
+  {
+   "kazanim": "FB.7.2.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Bağlı olduğu faktörler",
+   "ciftler": [
+    "Sürat artarsa = Kinetik enerji artar",
+    "Kütle artarsa = Kinetik ve potansiyel enerji artar",
+    "Yükseklik artarsa = Potansiyel enerji artar",
+    "Yay daha çok sıkışırsa = Esneklik potansiyel enerjisi artar"
+   ]
+  },
+  {
+   "kazanim": "FB.7.2.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Potansiyel enerji",
+   "yonerge": "Aynı topun potansiyel enerjisini küçükten büyüğe sırala.",
+   "sira": [
+    "Yerde",
+    "Masanın üstünde",
+    "Dolabın üstünde"
+   ]
+  },
+  {
+   "kazanim": "FB.7.2.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Kinetik enerji",
+   "yonerge": "Aynı bisikletlinin kinetik enerjisini küçükten büyüğe sırala.",
+   "sira": [
+    "Dururken",
+    "Yavaş giderken",
+    "Hızlı giderken"
+   ]
+  },
+  {
+   "kazanim": "FB.7.2.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Kinetik",
+   "metin": "Hareket eden cisimlerin sahip olduğu enerjiye [kinetik] enerji denir."
+  },
+  {
+   "kazanim": "FB.7.2.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Potansiyel",
+   "metin": "Yüksekteki bir cisim yer çekimi [potansiyel] enerjisine sahiptir."
+  },
+  {
+   "kazanim": "FB.7.2.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Yay",
+   "metin": "Gerilmiş bir yayda [esneklik] potansiyel enerjisi depolanır."
+  },
+  {
+   "kazanim": "FB.7.2.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Dönüşümler",
+   "ciftler": [
+    "Düşen top = Potansiyel enerji kinetik enerjiye dönüşür",
+    "Yukarı atılan top = Kinetik enerji potansiyel enerjiye dönüşür",
+    "Lunapark treni tepede = Potansiyel enerjisi en fazla",
+    "Sapan bırakılınca = Esneklik enerjisi kinetik enerjiye dönüşür"
+   ]
+  },
+  {
+   "kazanim": "FB.7.2.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Korunum",
+   "ciftler": [
+    "Enerji = Yoktan var edilemez, vardan yok edilemez",
+    "Sürtünme = Enerjinin bir kısmını ısıya dönüştürür",
+    "Toplam enerji = Korunur",
+    "Durdurulan araba = Kinetik enerji ısıya dönüşür"
+   ]
+  },
+  {
+   "kazanim": "FB.7.2.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Salıncak",
+   "yonerge": "Salıncakta enerji dönüşümünü sırala.",
+   "sira": [
+    "Salıncak en yüksek noktada, potansiyel enerji en fazla.",
+    "Salıncak aşağı inerken potansiyel enerji kinetik enerjiye dönüşür.",
+    "En alt noktada kinetik enerji en fazla.",
+    "Yükselirken kinetik enerji potansiyel enerjiye dönüşür."
+   ]
+  },
+  {
+   "kazanim": "FB.7.2.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Akıl yürütme",
+   "yonerge": "Tümevarımsal akıl yürütmeyi sırala.",
+   "sira": [
+    "Farklı enerji dönüşümü örneklerini gözle.",
+    "Her örnekte toplam enerjiyi incele.",
+    "Ortak sonucu bul.",
+    "Enerjinin korunduğu genellemesine var."
+   ]
+  },
+  {
+   "kazanim": "FB.7.2.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Korunum",
+   "metin": "Enerji bir türden diğerine dönüşür ama toplam enerji [korunur]."
+  },
+  {
+   "kazanim": "FB.7.2.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Isı",
+   "metin": "Sürtünme nedeniyle enerjinin bir kısmı [ısıya|ısı] dönüşür."
+  },
+  {
+   "kazanim": "FB.7.2.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Düşme",
+   "metin": "Düşen bir cismin potansiyel enerjisi [kinetik] enerjiye dönüşür."
+  },
+  {
+   "kazanim": "FB.7.3.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Organlar",
+   "ciftler": [
+    "Ağız = Sindirimin başladığı yer",
+    "Mide = Proteinlerin sindirimine başlanan organ",
+    "İnce bağırsak = Besinlerin kana emildiği yer",
+    "Kalın bağırsak = Suyun geri emildiği yer"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Yardımcı organlar",
+   "ciftler": [
+    "Karaciğer = Safra üretir",
+    "Pankreas = Sindirim enzimleri salgılar",
+    "Safra kesesi = Safrayı depolar",
+    "Tükürük bezleri = Tükürük salgılar"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Besinin yolculuğu",
+   "yonerge": "Besinin sindirim kanalındaki yolculuğunu sırala.",
+   "sira": [
+    "Ağız",
+    "Yutak",
+    "Yemek borusu",
+    "Mide",
+    "İnce bağırsak",
+    "Kalın bağırsak"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Sindirim",
+   "yonerge": "Bir lokma ekmeğin sindirimini sırala.",
+   "sira": [
+    "Dişler ekmeği parçalar.",
+    "Tükürük nişastayı sindirmeye başlar.",
+    "Besin yemek borusundan mideye iner.",
+    "Sindirim ince bağırsakta tamamlanır ve besinler kana geçer."
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Emilim",
+   "metin": "Sindirilen besinler [ince bağırsakta|ince bağırsak] kana geçer."
+  },
+  {
+   "kazanim": "FB.7.3.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Safra",
+   "metin": "Karaciğerin ürettiği [safra] yağların sindirimine yardım eder."
+  },
+  {
+   "kazanim": "FB.7.3.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Kalın bağırsakta [suyun|su] geri emilimi olur."
+  },
+  {
+   "kazanim": "FB.7.3.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Sağlık",
+   "ciftler": [
+    "Lifli besinler = Kabızlığı önler",
+    "Yavaş ve iyi çiğnemek = Sindirimi kolaylaştırır",
+    "Diş fırçalamak = Ağız sağlığını korur",
+    "Bol su içmek = Sindirime yardım eder"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Riskler",
+   "ciftler": [
+    "Aşırı yağlı yemek = Hazımsızlığa yol açabilir",
+    "Hızlı yemek = Mide rahatsızlığı yapabilir",
+    "Aşırı şeker = Diş çürüğüne yol açabilir",
+    "Hijyenik olmayan besin = Besin zehirlenmesine yol açabilir"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Yemek düzeni",
+   "yonerge": "Sağlıklı bir öğün alışkanlığını sırala.",
+   "sira": [
+    "Ellerini yıka.",
+    "Yemeği küçük lokmalarla yavaşça ye.",
+    "Yemekten sonra hemen yatma.",
+    "Dişlerini fırçala."
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi toplama",
+   "yonerge": "Sindirim sağlığı hakkında bilgi toplamanın adımlarını sırala.",
+   "sira": [
+    "Araştırma sorusunu belirle.",
+    "Güvenilir kaynakları incele.",
+    "Bilgileri özetle.",
+    "Öğrendiklerini bir broşürle paylaş."
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Lif",
+   "metin": "Sebze ve tam tahıllardaki [lif|lifler] sindirimi kolaylaştırır."
+  },
+  {
+   "kazanim": "FB.7.3.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Çiğneme",
+   "metin": "Besinleri iyice [çiğnemek|çiğneme] sindirimi kolaylaştırır."
+  },
+  {
+   "kazanim": "FB.7.3.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Hijyen",
+   "metin": "Yemekten önce ellerimizi [yıkamalıyız|yıkarız]."
+  },
+  {
+   "kazanim": "FB.7.3.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Dolaşım",
+   "ciftler": [
+    "Kalp = Kanı pompalar",
+    "Atardamar = Kanı kalpten organlara taşır",
+    "Toplardamar = Kanı organlardan kalbe getirir",
+    "Kılcal damar = Madde alışverişinin yapıldığı damar"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kan",
+   "ciftler": [
+    "Alyuvar = Oksijen taşır",
+    "Akyuvar = Mikroplarla savaşır",
+    "Kan pulcukları = Kanın pıhtılaşmasını sağlar",
+    "Kan plazması = Kanın sıvı kısmı"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Küçük dolaşım",
+   "yonerge": "Küçük kan dolaşımını sırala.",
+   "sira": [
+    "Sağ karıncık",
+    "Akciğer atardamarı",
+    "Akciğerler",
+    "Akciğer toplardamarı",
+    "Sol kulakçık"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Büyük dolaşım",
+   "yonerge": "Büyük kan dolaşımını sırala.",
+   "sira": [
+    "Sol karıncık",
+    "Aort",
+    "Vücut hücreleri",
+    "Toplardamarlar",
+    "Sağ kulakçık"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Kalp",
+   "metin": "Kalp [dört|4] odacıktan oluşur."
+  },
+  {
+   "kazanim": "FB.7.3.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Oksijen",
+   "metin": "Alyuvarlar vücuda [oksijen] taşır."
+  },
+  {
+   "kazanim": "FB.7.3.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Küçük dolaşım",
+   "metin": "Küçük dolaşımda kan [akciğerlere|akciğer] gidip temizlenir."
+  },
+  {
+   "kazanim": "FB.7.3.4",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kan bağışı",
+   "ciftler": [
+    "Kan bağışı = Gönüllü olarak kan vermek",
+    "Kızılay = Kan bağışı toplayan kurum",
+    "Kan grubu uyumu = Doğru kişiye kan verilmesi için gerekir",
+    "Dayanışma = Toplumun birbirine destek olması"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.4",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kan grupları",
+   "ciftler": [
+    "0 Rh(−) = Genel verici",
+    "AB Rh(+) = Genel alıcı",
+    "Kan grubu = A, B, AB ve 0 olarak sınıflanır",
+    "Rh faktörü = Kan grubunun artı ya da eksi olması"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.4",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Bağış",
+   "yonerge": "Kan bağışı sürecini sırala.",
+   "sira": [
+    "Bağışçı formu doldurur.",
+    "Sağlık kontrolü yapılır.",
+    "Kan alınır.",
+    "Bağışçı dinlenip bir şeyler yer."
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.4",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Tartışma",
+   "yonerge": "Kan bağışını tartışmanın adımlarını sırala.",
+   "sira": [
+    "Konuyla ilgili bilgi topla.",
+    "Görüşünü gerekçeleriyle hazırla.",
+    "Arkadaşlarının görüşlerini dinle.",
+    "Ortak bir sonuç çıkar."
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Vericisi",
+   "metin": "0 Rh(−) kan grubu genel [verici] olarak bilinir."
+  },
+  {
+   "kazanim": "FB.7.3.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Alıcı",
+   "metin": "AB Rh(+) kan grubu genel [alıcı] olarak bilinir."
+  },
+  {
+   "kazanim": "FB.7.3.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Değer",
+   "metin": "Kan bağışı toplumsal [dayanışmanın|dayanışma] güzel bir örneğidir."
+  },
+  {
+   "kazanim": "FB.7.3.5",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Sağlık",
+   "ciftler": [
+    "Düzenli egzersiz = Kalbi güçlendirir",
+    "Az tuzlu beslenme = Tansiyonu dengeler",
+    "Sigaradan uzak durmak = Damarları korur",
+    "Sağlıklı kilo = Kalbin yükünü azaltır"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.5",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Riskler",
+   "ciftler": [
+    "Damar sertliği = Yağlı beslenme ile artabilir",
+    "Yüksek tansiyon = Aşırı tuz ile artabilir",
+    "Hareketsizlik = Kalp hastalığı riskini artırır",
+    "Sigara = Damarları daraltır"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.5",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Spor",
+   "yonerge": "Kalp sağlığı için güvenli bir egzersizi sırala.",
+   "sira": [
+    "Isınma hareketleri yap.",
+    "Orta tempoda yürüyüş ya da koşu yap.",
+    "Tempoyu yavaşça düşür.",
+    "Esneme hareketleriyle bitir."
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.5",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Nabız",
+   "yonerge": "Nabız ölçmenin adımlarını sırala.",
+   "sira": [
+    "İşaret ve orta parmağını bileğine koy.",
+    "Atışı hissedene kadar bekle.",
+    "15 saniye boyunca atışları say.",
+    "Sayıyı 4 ile çarp."
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.5",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Tuz",
+   "metin": "Aşırı [tuz] tüketimi yüksek tansiyona yol açabilir."
+  },
+  {
+   "kazanim": "FB.7.3.5",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Egzersiz",
+   "metin": "Düzenli [egzersiz|spor] kalbi güçlendirir."
+  },
+  {
+   "kazanim": "FB.7.3.5",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Sigara",
+   "metin": "[Sigara] damarları daraltarak dolaşım sistemine zarar verir."
+  },
+  {
+   "kazanim": "FB.7.3.5",
+   "sinif": 7,
+   "tur": "STEPS",
+   "baslik": "Nabız",
+   "problem": "15 saniyede 20 atış sayıldı. Bir dakikadaki nabız kaçtır?",
+   "adimlar": [
+    "Bir dakikada kaç tane 15 saniye var? = 4",
+    "20 × 4 = 80"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.6",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Solunum yolları",
+   "ciftler": [
+    "Burun = Havayı ısıtır, nemlendirir ve süzer",
+    "Soluk borusu = Havayı akciğerlere iletir",
+    "Bronş = Soluk borusunun akciğerlere giren dalı",
+    "Alveol = Gaz alışverişinin yapıldığı keseler"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.6",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Soluk alıp verme",
+   "ciftler": [
+    "Diyafram kasılır = Soluk alınır",
+    "Diyafram gevşer = Soluk verilir",
+    "Göğüs boşluğu genişler = Hava akciğerlere dolar",
+    "Göğüs boşluğu daralır = Hava dışarı çıkar"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.6",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Havanın yolu",
+   "yonerge": "Solunan havanın yolunu sırala.",
+   "sira": [
+    "Burun",
+    "Yutak",
+    "Gırtlak",
+    "Soluk borusu",
+    "Bronşlar",
+    "Alveoller"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.6",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Gaz alışverişi",
+   "yonerge": "Alveollerdeki gaz alışverişini sırala.",
+   "sira": [
+    "Oksijenli hava alveollere dolar.",
+    "Oksijen alveollerden kana geçer.",
+    "Karbondioksit kandan alveollere geçer.",
+    "Karbondioksit soluk verme ile dışarı atılır."
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.6",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Alveol",
+   "metin": "Gaz alışverişi akciğerlerdeki [alveollerde|alveol] gerçekleşir."
+  },
+  {
+   "kazanim": "FB.7.3.6",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Burun",
+   "metin": "Burun havayı ısıtır, nemlendirir ve [süzer|temizler]."
+  },
+  {
+   "kazanim": "FB.7.3.6",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Diyafram",
+   "metin": "Soluk alırken [diyafram] kası kasılır."
+  },
+  {
+   "kazanim": "FB.7.3.7",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Sağlık",
+   "ciftler": [
+    "Sigaradan uzak durmak = Akciğerleri korur",
+    "Temiz havada yürümek = Solunumu destekler",
+    "Maske takmak = Hastalık yayılmasını azaltır",
+    "Odayı havalandırmak = Havayı temizler"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.7",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Hastalıklar",
+   "ciftler": [
+    "Astım = Solunum yollarının daralması",
+    "Grip = Virüsle bulaşan hastalık",
+    "Bronşit = Bronşların iltihaplanması",
+    "Verem = Bakteriyle bulaşan akciğer hastalığı"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.7",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Hapşırma",
+   "yonerge": "Hapşırırken uyulacak kuralları sırala.",
+   "sira": [
+    "Ağzını ve burnunu mendille ya da dirseğinle kapat.",
+    "Mendili çöpe at.",
+    "Ellerini yıka.",
+    "Hastaysan kalabalıktan uzak dur."
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.7",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Solunum sağlığı afişi hazırlamanın adımlarını sırala.",
+   "sira": [
+    "Konuyu seç.",
+    "Güvenilir kaynaklardan bilgi topla.",
+    "Önemli bilgileri kısa cümlelerle yaz.",
+    "Afişi okulda paylaş."
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.7",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Sigara",
+   "metin": "Sigara dumanı [akciğerlere|akciğerleri] zarar verir."
+  },
+  {
+   "kazanim": "FB.7.3.7",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Havalandırma",
+   "metin": "Kapalı ortamları düzenli olarak [havalandırmalıyız|havalandırırız]."
+  },
+  {
+   "kazanim": "FB.7.3.7",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Hijyen",
+   "metin": "Hapşırırken ağzımızı [dirseğimizle|mendille] kapatırız."
+  },
+  {
+   "kazanim": "FB.7.3.8",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Boşaltım organları",
+   "ciftler": [
+    "Böbrek = Kanı süzerek idrar oluşturur",
+    "Üreter = İdrarı mesaneye taşır",
+    "Mesane = İdrarı depolar",
+    "Üretra = İdrarı dışarı atar"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.8",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Diğer boşaltım",
+   "ciftler": [
+    "Deri = Ter ile atık atar",
+    "Akciğer = Karbondioksit atar",
+    "Karaciğer = Zararlı maddeleri etkisiz hâle getirir",
+    "Nefron = Böbreğin süzme birimi"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.8",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "İdrarın yolu",
+   "yonerge": "İdrarın oluşup atılmasını sırala.",
+   "sira": [
+    "Böbrek",
+    "Üreter",
+    "Mesane",
+    "Üretra"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.8",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Süzme",
+   "yonerge": "Böbrekte kanın temizlenmesini sırala.",
+   "sira": [
+    "Kan böbreğe gelir.",
+    "Nefronlar kanı süzer.",
+    "Gerekli maddeler kana geri döner.",
+    "Atıklar idrar olarak ayrılır."
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.8",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Böbrek",
+   "metin": "Kanı süzerek idrar oluşturan organ [böbrektir|böbrek]."
+  },
+  {
+   "kazanim": "FB.7.3.8",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Mesane",
+   "metin": "İdrar [mesanede|mesane] depolanır."
+  },
+  {
+   "kazanim": "FB.7.3.8",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Deri",
+   "metin": "Deri [ter|terle] yoluyla atık madde atar."
+  },
+  {
+   "kazanim": "FB.7.3.9",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Sağlık",
+   "ciftler": [
+    "Bol su içmek = Böbreklerin çalışmasını kolaylaştırır",
+    "Az tuz tüketmek = Böbreklerin yükünü azaltır",
+    "İdrarı tutmamak = Mesane sağlığını korur",
+    "Kişisel temizlik = Enfeksiyonları önler"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.9",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Riskler",
+   "ciftler": [
+    "Az su içmek = Böbrek taşı riskini artırır",
+    "Aşırı tuz = Böbreği yorar",
+    "İdrarı uzun süre tutmak = Enfeksiyon riskini artırır",
+    "Bilinçsiz ilaç kullanımı = Böbreklere zarar verebilir"
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.9",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Günlük plan",
+   "yonerge": "Böbrek dostu bir günü sırala.",
+   "sira": [
+    "Güne bir bardak suyla başla.",
+    "Gün boyunca düzenli su iç.",
+    "Yemeklerde tuzu azalt.",
+    "Tuvalet ihtiyacını erteleme."
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.9",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Diyaliz",
+   "yonerge": "Böbrekleri çalışmayan bir hastada diyalizi sırala.",
+   "sira": [
+    "Hastanın kanı makineye alınır.",
+    "Makine kanı süzer.",
+    "Atıklar ayrılır.",
+    "Temizlenen kan vücuda geri verilir."
+   ]
+  },
+  {
+   "kazanim": "FB.7.3.9",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Bol [su] içmek böbrek sağlığını korur."
+  },
+  {
+   "kazanim": "FB.7.3.9",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Tuz",
+   "metin": "Fazla [tuz] böbrekleri yorar."
+  },
+  {
+   "kazanim": "FB.7.3.9",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Taş",
+   "metin": "Az su içmek böbrek [taşı|taşı oluşumu] riskini artırır."
+  },
+  {
+   "kazanim": "FB.7.4.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kırılma",
+   "ciftler": [
+    "Kırılma = Işığın ortam değiştirirken yön değiştirmesi",
+    "Kırılma nedeni = Işığın farklı ortamlarda farklı süratle yayılması",
+    "Normal = Ara yüzeye dik çizilen çizgi",
+    "Az yoğun ortamdan çok yoğuna = Işık normale yaklaşır"
+   ]
+  },
+  {
+   "kazanim": "FB.7.4.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Suya konan kalemin kırık görünmesi = Kırılma",
+    "Havuzun olduğundan sığ görünmesi = Kırılma",
+    "Gökkuşağı = Kırılma ve renklere ayrılma",
+    "Dik gelen ışık = Kırılmadan geçer"
+   ]
+  },
+  {
+   "kazanim": "FB.7.4.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Kalem",
+   "yonerge": "Suya konan kalemin kırık görünmesini sırala.",
+   "sira": [
+    "Kalemden gelen ışık sudan havaya geçer.",
+    "Işık ortam değiştirirken yön değiştirir.",
+    "Kırılan ışık gözümüze gelir.",
+    "Kalemi olduğundan farklı yerde görürüz."
+   ]
+  },
+  {
+   "kazanim": "FB.7.4.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Kırılma deneyinin adımlarını sırala.",
+   "sira": [
+    "Bir kaba su koy.",
+    "Lazer ışığını eğik açıyla suya gönder.",
+    "Işığın yolunu gözle.",
+    "Işığın su yüzeyinde yön değiştirdiğini kaydet."
+   ]
+  },
+  {
+   "kazanim": "FB.7.4.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Tanım",
+   "metin": "Işığın bir ortamdan diğerine geçerken yön değiştirmesine [kırılma] denir."
+  },
+  {
+   "kazanim": "FB.7.4.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Dik",
+   "metin": "Ara yüzeye dik gelen ışık [kırılmadan|kırılmaz] geçer."
+  },
+  {
+   "kazanim": "FB.7.4.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Havuz",
+   "metin": "Havuzların olduğundan daha [sığ] görünmesinin nedeni kırılmadır."
+  },
+  {
+   "kazanim": "FB.7.4.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Mercekler",
+   "ciftler": [
+    "İnce kenarlı mercek = Işığı toplar",
+    "Kalın kenarlı mercek = Işığı dağıtır",
+    "Odak noktası = Işınların toplandığı nokta",
+    "Büyüteç = İnce kenarlı mercek"
+   ]
+  },
+  {
+   "kazanim": "FB.7.4.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Görüntü",
+   "ciftler": [
+    "İnce kenarlı mercekle yakın cisim = Büyük görünür",
+    "Kalın kenarlı mercekle cisim = Küçük görünür",
+    "Güneş ışığı ince kenarlı mercekle = Bir noktada toplanır",
+    "Kalın kenarlı mercekten geçen ışık = Dağılır"
+   ]
+  },
+  {
+   "kazanim": "FB.7.4.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Merceklerin ışığa etkisini gösteren deneyi sırala.",
+   "sira": [
+    "Paralel ışık demeti hazırla.",
+    "Işığı ince kenarlı mercekten geçir.",
+    "Işınların toplandığını gözle.",
+    "Aynısını kalın kenarlı mercekle yapıp dağıldığını gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.7.4.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Odak",
+   "yonerge": "Büyüteçle odak noktasını bulmanın adımlarını sırala.",
+   "sira": [
+    "Büyüteci güneş ışığına tut.",
+    "Altına beyaz kâğıt koy.",
+    "Büyüteci yukarı aşağı oynat.",
+    "Işığın en küçük noktada toplandığı yeri bul."
+   ]
+  },
+  {
+   "kazanim": "FB.7.4.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Toplayıcı",
+   "metin": "İnce kenarlı mercekler ışığı [toplar]."
+  },
+  {
+   "kazanim": "FB.7.4.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Dağıtıcı",
+   "metin": "Kalın kenarlı mercekler ışığı [dağıtır]."
+  },
+  {
+   "kazanim": "FB.7.4.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Büyüteç",
+   "metin": "Büyüteç [ince] kenarlı bir mercektir."
+  },
+  {
+   "kazanim": "FB.7.4.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kullanım",
+   "ciftler": [
+    "Büyüteç = İnce kenarlı mercek",
+    "Miyop gözlüğü = Kalın kenarlı mercek",
+    "Hipermetrop gözlüğü = İnce kenarlı mercek",
+    "Kapı dürbünü = Kalın kenarlı mercek"
+   ]
+  },
+  {
+   "kazanim": "FB.7.4.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Araçlar",
+   "ciftler": [
+    "Mikroskop = Küçük canlıları büyütür",
+    "Teleskop = Uzak gök cisimlerini gösterir",
+    "Fotoğraf makinesi = Merceklerle görüntü oluşturur",
+    "Projeksiyon = Görüntüyü perdeye büyütür"
+   ]
+  },
+  {
+   "kazanim": "FB.7.4.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Göz kusuru",
+   "yonerge": "Miyopluğun düzeltilmesini sırala.",
+   "sira": [
+    "Göz uzağı net göremez.",
+    "Görüntü ağ tabakanın önünde oluşur.",
+    "Kalın kenarlı mercekli gözlük takılır.",
+    "Görüntü ağ tabakaya düşer ve net görülür."
+   ]
+  },
+  {
+   "kazanim": "FB.7.4.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflandırma",
+   "yonerge": "Günlük hayattaki mercekleri sınıflandırmanın adımlarını sırala.",
+   "sira": [
+    "Mercekli araçları listele.",
+    "Her birinde ışığın toplanıp toplanmadığını belirle.",
+    "İnce ya da kalın kenarlı diye grupla.",
+    "Tabloyu arkadaşlarınla karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FB.7.4.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Miyop",
+   "metin": "Miyop gözler [kalın] kenarlı mercekle düzeltilir."
+  },
+  {
+   "kazanim": "FB.7.4.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Hipermetrop",
+   "metin": "Hipermetrop gözler [ince] kenarlı mercekle düzeltilir."
+  },
+  {
+   "kazanim": "FB.7.4.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Mikroskop",
+   "metin": "Mikroskopta görüntüyü büyütmek için [mercekler|mercek] kullanılır."
+  },
+  {
+   "kazanim": "FB.7.5.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Atom",
+   "ciftler": [
+    "Proton = Çekirdekte bulunan pozitif yüklü tanecik",
+    "Nötron = Çekirdekte bulunan yüksüz tanecik",
+    "Elektron = Çekirdek etrafında bulunan negatif yüklü tanecik",
+    "Çekirdek = Atomun merkezi"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Özellikler",
+   "ciftler": [
+    "Atom numarası = Proton sayısı",
+    "Nötr atom = Proton ve elektron sayısı eşit",
+    "Elektron bulutu = Elektronların bulunduğu bölge",
+    "Atom = Maddenin temel yapı taşı"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Büyükten küçüğe",
+   "yonerge": "Yapıları büyükten küçüğe sırala.",
+   "sira": [
+    "Molekül",
+    "Atom",
+    "Çekirdek",
+    "Proton"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Bir atom modeli yapmanın adımlarını sırala.",
+   "sira": [
+    "Çekirdek için küçük bir top hazırla.",
+    "Proton ve nötronları farklı renklerle göster.",
+    "Çekirdeğin çevresine elektron katmanlarını çiz.",
+    "Elektronları katmanlara yerleştir."
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Çekirdek",
+   "metin": "Proton ve nötronlar atomun [çekirdeğinde|çekirdek] bulunur."
+  },
+  {
+   "kazanim": "FB.7.5.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Elektron",
+   "metin": "Elektronlar [negatif|eksi] yüklüdür."
+  },
+  {
+   "kazanim": "FB.7.5.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Nötr",
+   "metin": "Nötr bir atomda proton sayısı [elektron] sayısına eşittir."
+  },
+  {
+   "kazanim": "FB.7.5.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Modeller",
+   "ciftler": [
+    "Democritus = Atomun bölünemez olduğunu düşündü",
+    "Dalton = Atomu içi dolu küre olarak düşündü",
+    "Thomson = Üzümlü kek modelini önerdi",
+    "Rutherford = Atomun ortasında çekirdek olduğunu buldu"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Bilimsel bilgi",
+   "ciftler": [
+    "Bilimsel bilgi = Yeni kanıtlarla değişebilir",
+    "Model = Gerçeğin basitleştirilmiş gösterimi",
+    "Deney = Yeni kanıt sağlar",
+    "Bohr = Elektronların katmanlarda dolandığını önerdi"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Tarih",
+   "yonerge": "Atom modellerini eskiden yeniye sırala.",
+   "sira": [
+    "Dalton",
+    "Thomson",
+    "Rutherford",
+    "Bohr"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Değişim",
+   "yonerge": "Bilimsel bilginin değişmesini sırala.",
+   "sira": [
+    "Bir model önerilir.",
+    "Yeni bir deney yapılır.",
+    "Deney sonucu modelle çelişir.",
+    "Model geliştirilir."
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Değişebilir",
+   "metin": "Bilimsel bilgi yeni [kanıtlarla|kanıtlar] değişebilir."
+  },
+  {
+   "kazanim": "FB.7.5.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Thomson",
+   "metin": "Thomson’ın atom modeline [üzümlü kek] modeli denir."
+  },
+  {
+   "kazanim": "FB.7.5.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Çekirdek",
+   "metin": "Atomun merkezinde çekirdek olduğunu [Rutherford] buldu."
+  },
+  {
+   "kazanim": "FB.7.5.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Moleküller",
+   "ciftler": [
+    "H₂O = Su",
+    "O₂ = Oksijen",
+    "CO₂ = Karbondioksit",
+    "H₂ = Hidrojen"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Element molekülü = Aynı tür atomlardan oluşur",
+    "Bileşik molekülü = Farklı tür atomlardan oluşur",
+    "O₂ = Element molekülü",
+    "H₂O = Bileşik molekülü"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Su modeli",
+   "yonerge": "Su molekülü modeli yapmanın adımlarını sırala.",
+   "sira": [
+    "Bir büyük top oksijen atomu için hazırlanır.",
+    "İki küçük top hidrojen atomları için hazırlanır.",
+    "Küçük topları büyük topa bağla.",
+    "Modelin formülünü yaz."
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Atom sayısı",
+   "yonerge": "Molekülleri atom sayısı azdan çoğa sırala.",
+   "sira": [
+    "O₂",
+    "H₂O",
+    "CO₂",
+    "CH₄"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Molekül",
+   "metin": "İki ya da daha fazla atomun bir araya gelmesiyle [molekül] oluşur."
+  },
+  {
+   "kazanim": "FB.7.5.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Element",
+   "metin": "Aynı tür atomlardan oluşan moleküle [element] molekülü denir."
+  },
+  {
+   "kazanim": "FB.7.5.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Su molekülünde iki hidrojen ve bir [oksijen] atomu bulunur."
+  },
+  {
+   "kazanim": "FB.7.5.5",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Semboller",
+   "ciftler": [
+    "H = Hidrojen",
+    "He = Helyum",
+    "C = Karbon",
+    "Na = Sodyum"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.5",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Semboller 2",
+   "ciftler": [
+    "O = Oksijen",
+    "N = Azot",
+    "Mg = Magnezyum",
+    "Cl = Klor"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.5",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Atom numarası",
+   "yonerge": "Elementleri atom numarasına göre sırala.",
+   "sira": [
+    "Hidrojen",
+    "Helyum",
+    "Lityum",
+    "Berilyum",
+    "Bor",
+    "Karbon"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.5",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Atom numarası 2",
+   "yonerge": "Elementleri atom numarasına göre sırala.",
+   "sira": [
+    "Azot",
+    "Oksijen",
+    "Flor",
+    "Neon",
+    "Sodyum"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.5",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Sembol",
+   "metin": "Oksijenin sembolü [O], hidrojenin sembolü ise [H] harfidir."
+  },
+  {
+   "kazanim": "FB.7.5.5",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Sodyum",
+   "metin": "Sembolü Na olan elementin adı [sodyum] olarak bilinir."
+  },
+  {
+   "kazanim": "FB.7.5.5",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Soy gaz",
+   "metin": "İlk 18 element içinde sembolü Ar olan elementin adı [argon] olarak bilinir."
+  },
+  {
+   "kazanim": "FB.7.5.6",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Grup ve periyot",
+   "ciftler": [
+    "Grup = Periyodik tablodaki dikey sütun",
+    "Periyot = Periyodik tablodaki yatay satır",
+    "Aynı grup = Benzer kimyasal özellikler",
+    "1. periyot = Hidrojen ve helyum"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.6",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Yerleşim",
+   "ciftler": [
+    "Lityum ve sodyum = Aynı grup",
+    "Sodyum ve magnezyum = Aynı periyot",
+    "Helyum ve neon = Aynı grup",
+    "Karbon ve oksijen = Aynı periyot"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.6",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Periyot",
+   "yonerge": "2. periyottaki elementleri soldan sağa sırala.",
+   "sira": [
+    "Lityum",
+    "Berilyum",
+    "Bor",
+    "Karbon",
+    "Azot",
+    "Oksijen",
+    "Flor",
+    "Neon"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.6",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Grup",
+   "yonerge": "1A grubundaki elementleri yukarıdan aşağı sırala.",
+   "sira": [
+    "Hidrojen",
+    "Lityum",
+    "Sodyum",
+    "Potasyum"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.6",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Dikey",
+   "metin": "Periyodik tablodaki dikey sütunlara [grup] denir."
+  },
+  {
+   "kazanim": "FB.7.5.6",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Yatay",
+   "metin": "Periyodik tablodaki yatay satırlara [periyot] denir."
+  },
+  {
+   "kazanim": "FB.7.5.6",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Benzer",
+   "metin": "Aynı gruptaki elementlerin kimyasal özellikleri [benzerdir|benzer]."
+  },
+  {
+   "kazanim": "FB.7.5.7",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Formüller",
+   "ciftler": [
+    "H₂O = Su",
+    "NaCl = Sodyum klorür (yemek tuzu)",
+    "CO₂ = Karbondioksit",
+    "NH₃ = Amonyak"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.7",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Formüller 2",
+   "ciftler": [
+    "CH₄ = Metan",
+    "HCl = Hidroklorik asit",
+    "CaCO₃ = Kalsiyum karbonat (kireç taşı)",
+    "H₂O₂ = Hidrojen peroksit"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.7",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Bir bileşik formülünü okumanın adımlarını sırala.",
+   "sira": [
+    "Formüldeki element sembollerini bul.",
+    "Her elementin adını yaz.",
+    "Alt sayılardan atom sayılarını belirle.",
+    "Bileşiğin adını yaz."
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.7",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Atom sayısı",
+   "yonerge": "Bileşikleri toplam atom sayısına göre azdan çoğa sırala.",
+   "sira": [
+    "NaCl",
+    "H₂O",
+    "NH₃",
+    "CH₄"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.7",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Tuz",
+   "metin": "Yemek tuzunun formülü [NaCl] olarak yazılır."
+  },
+  {
+   "kazanim": "FB.7.5.7",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Bileşik",
+   "metin": "Farklı elementlerin belirli oranlarda birleşmesiyle [bileşik] oluşur."
+  },
+  {
+   "kazanim": "FB.7.5.7",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Karbondioksit",
+   "metin": "CO₂ formülüyle gösterilen bileşiğin adı [karbondioksit|karbon dioksit] olarak bilinir."
+  },
+  {
+   "kazanim": "FB.7.5.8",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Homojen mi heterojen mi?",
+   "ciftler": [
+    "Şekerli su = Homojen",
+    "Tuzlu su = Homojen",
+    "Zeytinyağı ve su = Heterojen",
+    "Kum ve su = Heterojen"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.8",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Karışım = Birden fazla maddenin özelliklerini kaybetmeden bir araya gelmesi",
+    "Homojen karışım = Her yerinde aynı görünen karışım",
+    "Heterojen karışım = Bileşenleri ayırt edilebilen karışım",
+    "Çözelti = Homojen karışım"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.8",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflandırma",
+   "yonerge": "Bir karışımı sınıflandırmanın adımlarını sırala.",
+   "sira": [
+    "Karışımı hazırla.",
+    "Bir süre beklet.",
+    "Bileşenlerin ayırt edilip edilmediğine bak.",
+    "Homojen ya da heterojen diye sınıflandır."
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.8",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Örnekler",
+   "yonerge": "Karışımları görünüşü en homojenden en heterojene sırala.",
+   "sira": [
+    "Şekerli su",
+    "Ayran",
+    "Çakıllı kum"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.8",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Homojen",
+   "metin": "Her yerinde aynı özelliği gösteren karışımlara [homojen] karışım denir."
+  },
+  {
+   "kazanim": "FB.7.5.8",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Heterojen",
+   "metin": "Kum ve su karışımı [heterojen] bir karışımdır."
+  },
+  {
+   "kazanim": "FB.7.5.8",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Çözelti",
+   "metin": "Homojen karışımlara [çözelti] de denir."
+  },
+  {
+   "kazanim": "FB.7.5.9",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Etkenler",
+   "ciftler": [
+    "Sıcaklık artarsa = Katılar daha hızlı çözünür",
+    "Karıştırmak = Çözünmeyi hızlandırır",
+    "Toz şeker = Küp şekerden hızlı çözünür",
+    "Temas yüzeyi büyürse = Çözünme hızlanır"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.9",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Değişkenler",
+   "ciftler": [
+    "Bağımsız değişken = Sıcaklık",
+    "Bağımlı değişken = Çözünme süresi",
+    "Kontrol edilen değişken = Şekerin miktarı",
+    "Hipotez = Sıcaklık artarsa şeker daha hızlı çözünür"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.9",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Sıcaklığın çözünmeye etkisi deneyini sırala.",
+   "sira": [
+    "Hipotezini yaz.",
+    "Soğuk ve sıcak suya eşit miktarda şeker koy.",
+    "Çözünme sürelerini ölç.",
+    "Sonuçları hipotezinle karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.9",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Hız",
+   "yonerge": "Şekerleri çözünme hızı yavaştan hızlıya sırala.",
+   "sira": [
+    "Soğuk suda küp şeker",
+    "Sıcak suda küp şeker",
+    "Sıcak suda toz şeker karıştırarak"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.9",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Sıcaklık",
+   "metin": "Sıcaklık arttıkça katıların çözünme hızı [artar]."
+  },
+  {
+   "kazanim": "FB.7.5.9",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Karıştırma",
+   "metin": "Karıştırmak çözünmeyi [hızlandırır]."
+  },
+  {
+   "kazanim": "FB.7.5.9",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Yüzey",
+   "metin": "Toz şeker küp şekerden daha [hızlı|çabuk] çözünür."
+  },
+  {
+   "kazanim": "FB.7.5.10",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Ayırma yöntemleri",
+   "ciftler": [
+    "Süzme = Kum ve su karışımı",
+    "Mıknatısla ayırma = Demir tozu ve kum",
+    "Buharlaştırma = Tuzlu sudan tuz elde etme",
+    "Ayırma hunisi = Su ve zeytinyağı"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.10",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Yöntem özellikleri",
+   "ciftler": [
+    "Eleme = Tanecik boyutu farkı",
+    "Damıtma = Kaynama noktası farkı",
+    "Yüzdürme = Yoğunluk farkı",
+    "Mıknatıs = Manyetik özellik farkı"
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.10",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Süzme",
+   "yonerge": "Kum ve su karışımını süzmenin adımlarını sırala.",
+   "sira": [
+    "Huniye süzgeç kâğıdı yerleştir.",
+    "Huniyi bir kabın üstüne koy.",
+    "Karışımı yavaşça dök.",
+    "Kumun kâğıtta, suyun kapta kaldığını gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.10",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Tuz",
+   "yonerge": "Tuzlu sudan tuz elde etmeyi sırala.",
+   "sira": [
+    "Tuzlu suyu bir kaba koy.",
+    "Suyu ısıt.",
+    "Su buharlaşsın.",
+    "Kapta tuz kristalleri kalır."
+   ]
+  },
+  {
+   "kazanim": "FB.7.5.10",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Süzme",
+   "metin": "Kum ve suyu [süzme] yöntemiyle ayırırız."
+  },
+  {
+   "kazanim": "FB.7.5.10",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Buharlaştırma",
+   "metin": "Deniz suyundan tuz [buharlaştırma] ile elde edilir."
+  },
+  {
+   "kazanim": "FB.7.5.10",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Mıknatıs",
+   "metin": "Demir tozunu kumdan [mıknatısla|mıknatıs] ayırırız."
+  },
+  {
+   "kazanim": "FB.7.6.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Elektriklenme",
+   "ciftler": [
+    "Sürtünme ile elektriklenme = Saça sürtülen balonun yüklenmesi",
+    "Dokunma ile elektriklenme = Yüklü cismin yüksüz cisme dokunması",
+    "Etki ile elektriklenme = Yaklaştırılan yüklü cismin yük dağılımını değiştirmesi",
+    "Şimşek = Bulutlardaki elektrik yüklerinin boşalması"
+   ]
+  },
+  {
+   "kazanim": "FB.7.6.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Kazak çıkarırken çıtırtı = Elektriklenme",
+    "Kapı koluna dokununca çarpılma = Yük boşalması",
+    "Balonun duvara yapışması = Elektriklenme",
+    "Yıldırım = Bulut ile yer arasındaki boşalma"
+   ]
+  },
+  {
+   "kazanim": "FB.7.6.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Balon",
+   "yonerge": "Saça sürtülen balonun duvara yapışmasını sırala.",
+   "sira": [
+    "Balon saça sürtülür.",
+    "Balon elektrikle yüklenir.",
+    "Balon duvara yaklaştırılır.",
+    "Balon duvarı çeker ve yapışır."
+   ]
+  },
+  {
+   "kazanim": "FB.7.6.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Yıldırım güvenliği",
+   "yonerge": "Fırtınada güvenlik adımlarını sırala.",
+   "sira": [
+    "Açık alandan uzaklaş.",
+    "Ağaç altına sığınma.",
+    "Bir binaya gir.",
+    "Fırtına bitene kadar içeride kal."
+   ]
+  },
+  {
+   "kazanim": "FB.7.6.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Sürtünme",
+   "metin": "Cisimleri birbirine sürterek elektrik [yüklenmesine|yüklemesi] yol açabiliriz."
+  },
+  {
+   "kazanim": "FB.7.6.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Şimşek",
+   "metin": "Bulutlar arasındaki yük boşalmasına [şimşek] denir."
+  },
+  {
+   "kazanim": "FB.7.6.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Paratoner",
+   "metin": "Binaları yıldırımdan korumak için [paratoner] kullanılır."
+  },
+  {
+   "kazanim": "FB.7.6.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Çeşitler",
+   "ciftler": [
+    "Sürtünme = İki yüksüz cisim birbirine sürtülür",
+    "Dokunma = Yüklü cisim yüksüz cisme değer",
+    "Etki = Yüklü cisim yaklaştırılır ama dokunmaz",
+    "Elektroskop = Cismin yüklü olup olmadığını gösterir"
+   ]
+  },
+  {
+   "kazanim": "FB.7.6.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Elektroskop",
+   "ciftler": [
+    "Yapraklar açılır = Cisim yüklüdür",
+    "Yapraklar kapalı kalır = Cisim yüksüzdür",
+    "Topuz = Yüklü cismin yaklaştırıldığı kısım",
+    "Yapraklar = Yük geldiğinde birbirini iten ince metal levhalar"
+   ]
+  },
+  {
+   "kazanim": "FB.7.6.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Elektroskopla deneyi sırala.",
+   "sira": [
+    "Elektroskopun yapraklarının kapalı olduğunu gözle.",
+    "Bir çubuğu yün kumaşa sürt.",
+    "Çubuğu topuza yaklaştır.",
+    "Yaprakların açıldığını gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.7.6.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Dokunma",
+   "yonerge": "Dokunma ile elektriklenmeyi sırala.",
+   "sira": [
+    "Yüklü bir küre hazırla.",
+    "Yüksüz küreyi yüklü küreye dokundur.",
+    "Yükler kürelere paylaşılır.",
+    "Kürelerin artık aynı tür yükle yüklü olduğunu gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.7.6.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Elektroskop",
+   "metin": "Bir cismin yüklü olup olmadığını [elektroskop] ile anlarız."
+  },
+  {
+   "kazanim": "FB.7.6.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Yapraklar",
+   "metin": "Elektroskop yüklenince yapraklar birbirini [iter] ve açılır."
+  },
+  {
+   "kazanim": "FB.7.6.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Etki",
+   "metin": "Etki ile elektriklenmede cisimler birbirine [dokunmaz|değmez]."
+  },
+  {
+   "kazanim": "FB.7.6.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Yük türleri",
+   "ciftler": [
+    "Pozitif yüklü = Protonu elektronundan fazla",
+    "Negatif yüklü = Elektronu protonundan fazla",
+    "Nötr = Proton ve elektron sayısı eşit",
+    "Elektron = Cisimler arasında geçebilen tanecik"
+   ]
+  },
+  {
+   "kazanim": "FB.7.6.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Etkileşim",
+   "ciftler": [
+    "Aynı yükler = Birbirini iter",
+    "Zıt yükler = Birbirini çeker",
+    "Yüklü ile nötr = Birbirini çeker",
+    "Nötr ile nötr = Etkileşmez"
+   ]
+  },
+  {
+   "kazanim": "FB.7.6.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Elektron alışverişi",
+   "yonerge": "Sürtünmede yük oluşumunu sırala.",
+   "sira": [
+    "İki nötr cisim sürtülür.",
+    "Bir cisimden diğerine elektron geçer.",
+    "Elektron alan cisim negatif yüklenir.",
+    "Elektron veren cisim pozitif yüklenir."
+   ]
+  },
+  {
+   "kazanim": "FB.7.6.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflandırma",
+   "yonerge": "Cisimleri yüklerine göre sınıflandırmanın adımlarını sırala.",
+   "sira": [
+    "Cisimlerin proton ve elektron sayılarını belirle.",
+    "Sayıları karşılaştır.",
+    "Fazla olan tanecik türüne bak.",
+    "Pozitif, negatif ya da nötr diye sınıflandır."
+   ]
+  },
+  {
+   "kazanim": "FB.7.6.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Negatif",
+   "metin": "Elektron alan cisim [negatif|eksi] yüklenir."
+  },
+  {
+   "kazanim": "FB.7.6.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "İtme",
+   "metin": "Aynı tür yükle yüklü cisimler birbirini [iter]."
+  },
+  {
+   "kazanim": "FB.7.6.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Nötr",
+   "metin": "Proton ve elektron sayısı eşit olan cisim [nötrdür|nötr|yüksüzdür]."
+  },
+  {
+   "kazanim": "FB.7.7.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Besin zinciri",
+   "ciftler": [
+    "Üretici = Kendi besinini üreten canlı",
+    "Tüketici = Besinini dışarıdan alan canlı",
+    "Ayrıştırıcı = Ölü canlıları parçalayan canlı",
+    "Güneş = Besin zincirinin enerji kaynağı"
+   ]
+  },
+  {
+   "kazanim": "FB.7.7.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Ot = Üretici",
+    "Tavşan = Otçul tüketici",
+    "Tilki = Etçil tüketici",
+    "Mantar = Ayrıştırıcı"
+   ]
+  },
+  {
+   "kazanim": "FB.7.7.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Zincir",
+   "yonerge": "Bir besin zincirini sırala.",
+   "sira": [
+    "Ot",
+    "Çekirge",
+    "Kurbağa",
+    "Yılan",
+    "Kartal"
+   ]
+  },
+  {
+   "kazanim": "FB.7.7.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Deniz zinciri",
+   "yonerge": "Denizdeki bir besin zincirini sırala.",
+   "sira": [
+    "Alg",
+    "Küçük balık",
+    "Büyük balık",
+    "Fok"
+   ]
+  },
+  {
+   "kazanim": "FB.7.7.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Üretici",
+   "metin": "Besin zinciri her zaman bir [üretici] canlıyla başlar."
+  },
+  {
+   "kazanim": "FB.7.7.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Ayrıştırıcı",
+   "metin": "Bakteri ve mantarlar [ayrıştırıcı] canlılardır."
+  },
+  {
+   "kazanim": "FB.7.7.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Enerji",
+   "metin": "Besin zincirinde enerjinin asıl kaynağı [Güneş] olarak kabul edilir."
+  },
+  {
+   "kazanim": "FB.7.7.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Tasarruf",
+   "ciftler": [
+    "Su = Musluğu açık bırakmamak",
+    "Elektrik = Kullanılmayan cihazı kapatmak",
+    "Kâğıt = İki yüzünü kullanmak",
+    "Yakıt = Toplu taşıma kullanmak"
+   ]
+  },
+  {
+   "kazanim": "FB.7.7.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Sorgulama",
+   "ciftler": [
+    "Kaynak sınırsız mı? = Çoğu kaynak tükenebilir",
+    "Tasarrufun etkisi = Gelecek nesillere kaynak bırakır",
+    "Bekleme modundaki cihaz = Enerji harcamaya devam eder",
+    "Damlayan musluk = Yılda çok su israf eder"
+   ]
+  },
+  {
+   "kazanim": "FB.7.7.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Su tasarrufu",
+   "yonerge": "Evde su tasarrufu planını sırala.",
+   "sira": [
+    "Damlayan muslukları onart.",
+    "Dişini fırçalarken musluğu kapat.",
+    "Kısa duş al.",
+    "Çamaşır makinesini tam dolu çalıştır."
+   ]
+  },
+  {
+   "kazanim": "FB.7.7.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgulama",
+   "yonerge": "Bir tasarruf önerisini sorgulamanın adımlarını sırala.",
+   "sira": [
+    "Öneriyi belirle.",
+    "Ne kadar kaynak kazandıracağını araştır.",
+    "Uygulanabilirliğini tartış.",
+    "Kanıtlara dayalı karar ver."
+   ]
+  },
+  {
+   "kazanim": "FB.7.7.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Tükenme",
+   "metin": "Kaynakların çoğu [tükenebilir|sınırlıdır]."
+  },
+  {
+   "kazanim": "FB.7.7.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Bekleme",
+   "metin": "Bekleme modundaki cihazlar da [enerji|elektrik] harcar."
+  },
+  {
+   "kazanim": "FB.7.7.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Gelecek",
+   "metin": "Kaynakları tasarruflu kullanmak gelecek [nesillere|nesiller] kaynak bırakır."
+  }
+ ]
+}

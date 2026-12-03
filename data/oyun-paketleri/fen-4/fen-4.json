@@ -1,0 +1,1370 @@
+{
+ "paket": "4. sınıf Fen Bilimleri · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "FB.4.1.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Bilimin özellikleri",
+   "ciftler": [
+    "Gözlem = Duyularla bilgi toplamak",
+    "Merak = Bilimsel çalışmayı başlatan duygu",
+    "Deney = Bir tahmini sınamak için yapılan çalışma",
+    "Kanıt = Bir sonucu destekleyen bilgi"
+   ]
+  },
+  {
+   "kazanim": "FB.4.1.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Bilim insanı",
+   "ciftler": [
+    "Soru sormak = Araştırmanın ilk adımı",
+    "Veri kaydetmek = Gözlemleri yazmak",
+    "Sonucu paylaşmak = Başkalarının da kontrol etmesini sağlamak",
+    "Bilimsel bilgi = Yeni kanıtlarla değişebilir"
+   ]
+  },
+  {
+   "kazanim": "FB.4.1.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Araştırma",
+   "yonerge": "Küçük bir bilimsel araştırmanın adımlarını sırala.",
+   "sira": [
+    "Merak ettiğin bir soru sor.",
+    "Tahminini yaz.",
+    "Gözlem ya da deney yap.",
+    "Sonucunu arkadaşlarınla paylaş."
+   ]
+  },
+  {
+   "kazanim": "FB.4.1.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem defteri",
+   "yonerge": "Bir bitkiyi gözlemlemenin adımlarını sırala.",
+   "sira": [
+    "Bitkiyi seç ve defterine çiz.",
+    "Her gün aynı saatte boyunu ölç.",
+    "Ölçümleri tabloya yaz.",
+    "Değişimi yorumla."
+   ]
+  },
+  {
+   "kazanim": "FB.4.1.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Merak",
+   "metin": "Bilimsel çalışmalar çoğunlukla bir [soru] ile başlar."
+  },
+  {
+   "kazanim": "FB.4.1.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Değişebilir",
+   "metin": "Bilimsel bilgi yeni [kanıtlarla|kanıtlar] değişebilir."
+  },
+  {
+   "kazanim": "FB.4.1.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kayıt",
+   "metin": "Gözlem sonuçlarını unutmamak için [kaydederiz|yazarız]."
+  },
+  {
+   "kazanim": "FB.4.1.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Güvenilir mi?",
+   "ciftler": [
+    "Bilim insanının yazdığı kaynak = Daha güvenilir",
+    "Kaynağı belli olmayan söylenti = Güvenilir değil",
+    "Ansiklopedi = Güvenilir bir kaynak",
+    "Reklam metni = Satış amacı taşıyabilir"
+   ]
+  },
+  {
+   "kazanim": "FB.4.1.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kontrol",
+   "ciftler": [
+    "Yazarı kim? = Kaynağın sahibini sorgula",
+    "Ne zaman yazıldı? = Bilginin güncelliğini sorgula",
+    "Başka kaynak da söylüyor mu? = Bilgiyi karşılaştır",
+    "Kanıt var mı? = Bilginin dayanağını sorgula"
+   ]
+  },
+  {
+   "kazanim": "FB.4.1.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi kontrolü",
+   "yonerge": "İnternette okuduğun bir bilgiyi kontrol etmenin adımlarını sırala.",
+   "sira": [
+    "Bilgiyi kimin yazdığına bak.",
+    "Yazının tarihine bak.",
+    "Aynı bilgiyi başka güvenilir kaynakta ara.",
+    "Bilgiye güvenip güvenmeyeceğine karar ver."
+   ]
+  },
+  {
+   "kazanim": "FB.4.1.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Araştırma ödevi",
+   "yonerge": "Bir ödev için bilgi toplamanın adımlarını sırala.",
+   "sira": [
+    "Konuyu belirle.",
+    "Güvenilir kaynakları seç.",
+    "Bilgileri not al.",
+    "Kaynaklarını ödevinin sonuna yaz."
+   ]
+  },
+  {
+   "kazanim": "FB.4.1.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Sorgula",
+   "metin": "Okuduğumuz her bilgiye hemen inanmayız, kaynağını [sorgularız|sorgula]."
+  },
+  {
+   "kazanim": "FB.4.1.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Karşılaştır",
+   "metin": "Bir bilgiyi doğrulamak için birden fazla [kaynağa|kaynak] bakarız."
+  },
+  {
+   "kazanim": "FB.4.1.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Güncel",
+   "metin": "Bilginin ne zaman yazıldığına bakmak, bilginin [güncel] olup olmadığını gösterir."
+  },
+  {
+   "kazanim": "FB.4.2.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Besin içerikleri",
+   "ciftler": [
+    "Ekmek = Karbonhidrat",
+    "Yumurta = Protein",
+    "Tereyağı = Yağ",
+    "Portakal = Vitamin"
+   ]
+  },
+  {
+   "kazanim": "FB.4.2.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Testler",
+   "ciftler": [
+    "İyot çözeltisi mavi-mor olur = Besinde nişasta var",
+    "Kâğıtta yağ lekesi kalır = Besinde yağ var",
+    "Su = Bütün canlılar için gerekli",
+    "Mineral = Süt ve peynirdeki kalsiyum"
+   ]
+  },
+  {
+   "kazanim": "FB.4.2.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Nişasta deneyi",
+   "yonerge": "Besinde nişasta olup olmadığını anlama deneyini sırala.",
+   "sira": [
+    "Besin örneğini tabağa koy.",
+    "Üzerine birkaç damla iyot çözeltisi damlat.",
+    "Renk değişimini gözle.",
+    "Mavi-mor renk görürsen nişasta olduğunu kaydet."
+   ]
+  },
+  {
+   "kazanim": "FB.4.2.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Yağ deneyi",
+   "yonerge": "Besinde yağ olup olmadığını anlama deneyini sırala.",
+   "sira": [
+    "Besini beyaz kâğıda sür.",
+    "Kâğıdı bir süre kurumaya bırak.",
+    "Kâğıdı ışığa tut.",
+    "Yağ lekesi varsa besinde yağ olduğunu kaydet."
+   ]
+  },
+  {
+   "kazanim": "FB.4.2.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Nişasta",
+   "metin": "İyot çözeltisi nişastalı besinlerde [mavi-mor|mor|mavi] renk oluşturur."
+  },
+  {
+   "kazanim": "FB.4.2.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Protein",
+   "metin": "Yumurta, et ve fasulye [protein] bakımından zengindir."
+  },
+  {
+   "kazanim": "FB.4.2.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yağ",
+   "metin": "Kâğıtta saydam bir leke bırakan besinde [yağ] vardır."
+  },
+  {
+   "kazanim": "FB.4.2.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Vitamin ve mineral",
+   "ciftler": [
+    "Portakal = C vitamini",
+    "Süt = Kalsiyum",
+    "Havuç = A vitamini",
+    "Kırmızı et = Demir"
+   ]
+  },
+  {
+   "kazanim": "FB.4.2.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Görevleri",
+   "ciftler": [
+    "Kalsiyum = Kemik ve diş sağlığı",
+    "Demir = Kanın yapısı",
+    "C vitamini = Hastalıklara karşı direnç",
+    "A vitamini = Göz sağlığı"
+   ]
+  },
+  {
+   "kazanim": "FB.4.2.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Genelleme",
+   "yonerge": "Vitamin ve mineraller hakkında genelleme yapmanın adımlarını sırala.",
+   "sira": [
+    "Farklı besinlerin etiketlerini incele.",
+    "İçindeki vitamin ve mineralleri tabloya yaz.",
+    "Ortak özellikleri bul.",
+    "Meyve ve sebzelerde vitamin ve mineral bulunduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "FB.4.2.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Beslenme",
+   "yonerge": "Dengeli bir öğün hazırlamanın adımlarını sırala.",
+   "sira": [
+    "Tabağına bir protein kaynağı koy.",
+    "Tam tahıllı bir yiyecek ekle.",
+    "Sebze ve meyve ekle.",
+    "Yanına su ya da süt al."
+   ]
+  },
+  {
+   "kazanim": "FB.4.2.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kaynak",
+   "metin": "Meyve ve sebzeler [vitamin|vitaminler] ve mineral bakımından zengindir."
+  },
+  {
+   "kazanim": "FB.4.2.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kemik",
+   "metin": "Süt ve peynirdeki [kalsiyum] kemiklerimizi güçlendirir."
+  },
+  {
+   "kazanim": "FB.4.2.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Direnç",
+   "metin": "C vitamini vücudun hastalıklara karşı [direncini|direnç] artırır."
+  },
+  {
+   "kazanim": "FB.4.2.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Besinlerin işlevleri",
+   "ciftler": [
+    "Karbonhidrat = Enerji verir",
+    "Protein = Büyüme ve onarım sağlar",
+    "Yağ = Enerji depolar ve vücudu ısıtır",
+    "Vitamin = Vücudun düzenli çalışmasına yardım eder"
+   ]
+  },
+  {
+   "kazanim": "FB.4.2.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Hipotezler",
+   "ciftler": [
+    "Kahvaltı yapmayan çocuk = Derste çabuk yorulabilir",
+    "Protein almayan çocuk = Büyümesi yavaşlayabilir",
+    "Yeterli su içmeyen çocuk = Baş ağrısı çekebilir",
+    "Meyve sebze yemeyen çocuk = Sık hastalanabilir"
+   ]
+  },
+  {
+   "kazanim": "FB.4.2.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Hipotez",
+   "yonerge": "Bir hipotezi sınamanın adımlarını sırala.",
+   "sira": [
+    "Besinlerle ilgili bir soru sor.",
+    "Hipotezini yaz.",
+    "Bilgi topla ya da gözlem yap.",
+    "Hipotezinin doğru olup olmadığına karar ver."
+   ]
+  },
+  {
+   "kazanim": "FB.4.2.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Günlük enerji",
+   "yonerge": "Bir günün öğünlerini sırala.",
+   "sira": [
+    "Kahvaltı",
+    "Öğle yemeği",
+    "İkindi ara öğünü",
+    "Akşam yemeği"
+   ]
+  },
+  {
+   "kazanim": "FB.4.2.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Enerji",
+   "metin": "Ekmek, makarna ve pirinç bize [enerji] verir."
+  },
+  {
+   "kazanim": "FB.4.2.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Büyüme",
+   "metin": "Proteinler vücudun [büyümesini|büyüme] ve onarımını sağlar."
+  },
+  {
+   "kazanim": "FB.4.2.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Vücudumuzun büyük bölümü [su|sudan] oluşur; her gün yeterli su içmeliyiz."
+  },
+  {
+   "kazanim": "FB.4.3.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kanıtlar",
+   "ciftler": [
+    "Ufukta önce geminin direğinin görünmesi = Dünya’nın yuvarlak olması",
+    "Ay tutulmasında Dünya’nın gölgesi = Yuvarlak görünür",
+    "Uzaydan çekilen fotoğraflar = Dünya’nın küreye benzediğini gösterir",
+    "Dünya’nın çevresini dolaşan gemiler = Başladıkları yere dönebilir"
+   ]
+  },
+  {
+   "kazanim": "FB.4.3.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Küre = Dünya’nın şekline benzeyen geometrik cisim",
+    "Ufuk = Gökyüzü ile yerin birleşiyormuş gibi göründüğü çizgi",
+    "Gözlem = Duyularla bilgi toplamak",
+    "Tahmin = Gözleme dayalı öngörü"
+   ]
+  },
+  {
+   "kazanim": "FB.4.3.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Gemi gözlemi",
+   "yonerge": "Uzaklaşan bir gemiyi gözlerken gördüklerini sırala.",
+   "sira": [
+    "Geminin tamamını görürsün.",
+    "Önce geminin alt kısmı kaybolur.",
+    "Sonra gövdenin tamamı kaybolur.",
+    "En son direğin ucu kaybolur."
+   ]
+  },
+  {
+   "kazanim": "FB.4.3.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Dünya’nın şekline ilişkin model yapmanın adımlarını sırala.",
+   "sira": [
+    "Hamurdan bir top yap.",
+    "Topun üzerine bir kibrit çöpü dik.",
+    "Bir kâğıt gemiyi topun üzerinde kaydır.",
+    "Gemi uzaklaştıkça çöpün kaybolduğunu gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.4.3.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Şekil",
+   "metin": "Dünya’nın şekli [küreye|küre] benzer."
+  },
+  {
+   "kazanim": "FB.4.3.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Gemi",
+   "metin": "Uzaklaşan bir geminin önce alt kısmının kaybolması, Dünya’nın [yuvarlak] olduğunu gösterir."
+  },
+  {
+   "kazanim": "FB.4.3.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Fotoğraf",
+   "metin": "Uzaydan çekilen [fotoğraflar|fotoğraf] Dünya’nın şeklini açıkça gösterir."
+  },
+  {
+   "kazanim": "FB.4.3.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Katmanlar",
+   "ciftler": [
+    "Taş küre = Dünya’nın en dıştaki katı katmanı",
+    "Su küre = Okyanus, deniz, göl ve akarsular",
+    "Hava küre = Dünya’yı saran hava tabakası",
+    "Çekirdek = Dünya’nın en iç kısmı"
+   ]
+  },
+  {
+   "kazanim": "FB.4.3.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Dağlar = Taş küre",
+    "Göller = Su küre",
+    "Bulutlar = Hava küre",
+    "Mağma = Ateş küre"
+   ]
+  },
+  {
+   "kazanim": "FB.4.3.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "İçten dışa",
+   "yonerge": "Dünya’nın katmanlarını içten dışa sırala.",
+   "sira": [
+    "Çekirdek",
+    "Ateş küre",
+    "Taş küre",
+    "Hava küre"
+   ]
+  },
+  {
+   "kazanim": "FB.4.3.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Dünya’nın yapısını gösteren modelin adımlarını sırala.",
+   "sira": [
+    "Çekirdek için küçük bir top yap.",
+    "Üzerini ateş küreyi gösteren başka renkte hamurla kapla.",
+    "En dışa taş küreyi gösteren ince bir kat ekle.",
+    "Modeli ikiye kesip katmanları göster."
+   ]
+  },
+  {
+   "kazanim": "FB.4.3.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kara",
+   "metin": "Kayalar ve topraktan oluşan dış katmana [taş küre|taşküre] denir."
+  },
+  {
+   "kazanim": "FB.4.3.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Dünya yüzeyinin büyük bölümü [su] ile kaplıdır."
+  },
+  {
+   "kazanim": "FB.4.3.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Hava",
+   "metin": "Dünya’yı saran gaz tabakasına [hava küre|atmosfer] denir."
+  },
+  {
+   "kazanim": "FB.4.3.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Hareketler",
+   "ciftler": [
+    "Dönme hareketi = Dünya’nın kendi ekseni etrafında dönmesi",
+    "Dolanma hareketi = Dünya’nın Güneş etrafında dolanması",
+    "Gece ve gündüz = Dönme hareketinin sonucu",
+    "Bir yıl = Dolanma hareketinin süresi"
+   ]
+  },
+  {
+   "kazanim": "FB.4.3.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Süreler",
+   "ciftler": [
+    "24 saat = Dünya’nın kendi etrafında bir tur",
+    "365 gün 6 saat = Dünya’nın Güneş etrafında bir tur",
+    "Sabah = Güneş’in doğduğu taraf",
+    "Akşam = Güneş’in battığı taraf"
+   ]
+  },
+  {
+   "kazanim": "FB.4.3.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Bir gün",
+   "yonerge": "Bir günün bölümlerini sırala.",
+   "sira": [
+    "Sabah",
+    "Öğle",
+    "Akşam",
+    "Gece"
+   ]
+  },
+  {
+   "kazanim": "FB.4.3.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Gölge gözlemi",
+   "yonerge": "Gün içinde bir çubuğun gölgesini gözlemlemenin adımlarını sırala.",
+   "sira": [
+    "Bahçeye dik bir çubuk yerleştir.",
+    "Sabah gölgenin yerini işaretle.",
+    "Öğle ve akşam yeniden işaretle.",
+    "Gölgenin yer değiştirmesinden Dünya’nın döndüğünü tahmin et."
+   ]
+  },
+  {
+   "kazanim": "FB.4.3.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Gece gündüz",
+   "metin": "Gece ve gündüz, Dünya’nın kendi ekseni etrafında [dönmesi|dönme] ile oluşur."
+  },
+  {
+   "kazanim": "FB.4.3.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yıl",
+   "metin": "Dünya, Güneş’in etrafında bir turunu yaklaşık bir [yılda|yıl] tamamlar."
+  },
+  {
+   "kazanim": "FB.4.3.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Gün",
+   "metin": "Dünya kendi ekseni etrafında bir turunu yaklaşık [24] saatte tamamlar."
+  },
+  {
+   "kazanim": "FB.4.3.3",
+   "sinif": 4,
+   "tur": "STEPS",
+   "baslik": "Gün hesabı",
+   "problem": "Dünya kendi ekseni etrafında bir turu 24 saatte tamamlar. 3 tur kaç saat sürer?",
+   "adimlar": [
+    "24 × 3 = 72"
+   ]
+  },
+  {
+   "kazanim": "FB.4.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Hâl değişimi",
+   "ciftler": [
+    "Erime = Katıdan sıvıya geçiş",
+    "Donma = Sıvıdan katıya geçiş",
+    "Buharlaşma = Sıvıdan gaza geçiş",
+    "Yoğuşma = Gazdan sıvıya geçiş"
+   ]
+  },
+  {
+   "kazanim": "FB.4.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Güneşte eriyen kar = Erime",
+    "Buzdolabında donan su = Donma",
+    "Kuruyan çamaşır = Buharlaşma",
+    "Soğuk camda biriken damlalar = Yoğuşma"
+   ]
+  },
+  {
+   "kazanim": "FB.4.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Su",
+   "yonerge": "Isıtılan buz parçasında olanları sırala.",
+   "sira": [
+    "Buz katıdır.",
+    "Buz erir ve su olur.",
+    "Su kaynar.",
+    "Su buharı oluşur."
+   ]
+  },
+  {
+   "kazanim": "FB.4.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Soğutma",
+   "yonerge": "Soğutulan su buharında olanları sırala.",
+   "sira": [
+    "Su buharı soğur.",
+    "Su buharı yoğuşarak su olur.",
+    "Su soğumaya devam eder.",
+    "Su donarak buz olur."
+   ]
+  },
+  {
+   "kazanim": "FB.4.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Erime",
+   "metin": "Katı bir maddenin sıvı hâle geçmesine [erime] denir."
+  },
+  {
+   "kazanim": "FB.4.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Buharlaşma",
+   "metin": "Islak çamaşırların kuruması [buharlaşma] ile olur."
+  },
+  {
+   "kazanim": "FB.4.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Donma",
+   "metin": "Sıvının katı hâle geçmesine [donma] denir."
+  },
+  {
+   "kazanim": "FB.4.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Isının etkisi",
+   "ciftler": [
+    "Isınan tereyağı = Erir",
+    "Soğuyan su = Donabilir",
+    "Isıtılan su = Buharlaşır",
+    "Soğuk cama değen buhar = Yoğuşur"
+   ]
+  },
+  {
+   "kazanim": "FB.4.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Deney malzemeleri",
+   "ciftler": [
+    "Termometre = Sıcaklığı ölçer",
+    "Isıtıcı = Isı verir",
+    "Buz = Katı madde örneği",
+    "Kronometre = Süreyi ölçer"
+   ]
+  },
+  {
+   "kazanim": "FB.4.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Buzun erimesini gözleme deneyini sırala.",
+   "sira": [
+    "Buz parçalarını bir kaba koy.",
+    "Kabın sıcaklığını termometreyle ölç.",
+    "Kabı ılık bir yere koy.",
+    "Buzun erime süresini kaydet."
+   ]
+  },
+  {
+   "kazanim": "FB.4.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Çikolata",
+   "yonerge": "Güneşte bırakılan çikolatada olanları sırala.",
+   "sira": [
+    "Çikolata katıdır.",
+    "Güneş çikolatayı ısıtır.",
+    "Çikolata yumuşar ve erir.",
+    "Gölgeye alınınca yeniden katılaşır."
+   ]
+  },
+  {
+   "kazanim": "FB.4.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Isı alma",
+   "metin": "Maddeler ısı [alınca|aldığında] erir ya da buharlaşır."
+  },
+  {
+   "kazanim": "FB.4.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Isı verme",
+   "metin": "Maddeler ısı [verince|verdiğinde] donar ya da yoğuşur."
+  },
+  {
+   "kazanim": "FB.4.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Ölçüm",
+   "metin": "Deneyde sıcaklığı [termometre] ile ölçeriz."
+  },
+  {
+   "kazanim": "FB.4.5.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kutuplar",
+   "ciftler": [
+    "N = Kuzey kutbu",
+    "S = Güney kutbu",
+    "Aynı kutuplar = Birbirini iter",
+    "Zıt kutuplar = Birbirini çeker"
+   ]
+  },
+  {
+   "kazanim": "FB.4.5.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Etkileşim",
+   "ciftler": [
+    "N ile N = İtme",
+    "S ile S = İtme",
+    "N ile S = Çekme",
+    "S ile N = Çekme"
+   ]
+  },
+  {
+   "kazanim": "FB.4.5.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Mıknatıs kutuplarını inceleme deneyini sırala.",
+   "sira": [
+    "İki çubuk mıknatısı masaya koy.",
+    "Aynı kutuplarını birbirine yaklaştır.",
+    "Ne olduğunu gözle.",
+    "Zıt kutuplarını yaklaştırıp sonucu karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FB.4.5.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Genelleme",
+   "yonerge": "Tümevarımsal akıl yürütmenin adımlarını sırala.",
+   "sira": [
+    "Farklı mıknatıs çiftleriyle deney yap.",
+    "Her sonucu tabloya yaz.",
+    "Sonuçlardaki ortak durumu bul.",
+    "Aynı kutupların ittiği, zıt kutupların çektiği genellemesine var."
+   ]
+  },
+  {
+   "kazanim": "FB.4.5.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İtme",
+   "metin": "Mıknatısların aynı kutupları birbirini [iter]."
+  },
+  {
+   "kazanim": "FB.4.5.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Çekme",
+   "metin": "Mıknatısların zıt kutupları birbirini [çeker]."
+  },
+  {
+   "kazanim": "FB.4.5.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kutup",
+   "metin": "Her mıknatısın bir kuzey ve bir [güney] kutbu vardır."
+  },
+  {
+   "kazanim": "FB.4.5.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çeker mi?",
+   "ciftler": [
+    "Demir çivi = Mıknatıs çeker",
+    "Ataş = Mıknatıs çeker",
+    "Tahta kalem = Mıknatıs çekmez",
+    "Plastik silgi = Mıknatıs çekmez"
+   ]
+  },
+  {
+   "kazanim": "FB.4.5.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Maddeler",
+   "ciftler": [
+    "Demir = Mıknatıstan etkilenir",
+    "Nikel = Mıknatıstan etkilenir",
+    "Kâğıt = Mıknatıstan etkilenmez",
+    "Cam = Mıknatıstan etkilenmez"
+   ]
+  },
+  {
+   "kazanim": "FB.4.5.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin ve deney",
+   "yonerge": "Mıknatısın çektiği maddeleri bulma etkinliğini sırala.",
+   "sira": [
+    "Malzemeleri masaya diz.",
+    "Her birinin mıknatısla çekilip çekilmeyeceğini tahmin et.",
+    "Mıknatısı tek tek yaklaştır.",
+    "Tahminlerini sonuçlarla karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FB.4.5.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Ayırma",
+   "yonerge": "Karışmış toplu iğne ve kumu ayırmanın adımlarını sırala.",
+   "sira": [
+    "Karışımı bir tabağa yay.",
+    "Mıknatısı kâğıda sar.",
+    "Mıknatısı karışımın üzerinde gezdir.",
+    "Kâğıdı mıknatıstan ayırarak iğneleri topla."
+   ]
+  },
+  {
+   "kazanim": "FB.4.5.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Demir",
+   "metin": "Mıknatıs, [demir] içeren maddeleri çeker."
+  },
+  {
+   "kazanim": "FB.4.5.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Etkilenmez",
+   "metin": "Tahta ve plastik, mıknatıstan [etkilenmez]."
+  },
+  {
+   "kazanim": "FB.4.5.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Ayırma",
+   "metin": "Demir tozunu kumdan [mıknatıs|mıknatısla] ile ayırabiliriz."
+  },
+  {
+   "kazanim": "FB.4.5.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kullanım alanları",
+   "ciftler": [
+    "Buzdolabı kapağı = Kapının sıkıca kapanmasını sağlar",
+    "Pusula = Yön bulmamıza yardım eder",
+    "Hurdalıkta vinç = Demir parçaları kaldırır",
+    "Çanta kapağı = Kolay açılıp kapanmasını sağlar"
+   ]
+  },
+  {
+   "kazanim": "FB.4.5.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Sorgulama",
+   "ciftler": [
+    "Pusula iğnesi = Küçük bir mıknatıstır",
+    "Hoparlör = İçinde mıknatıs bulunur",
+    "Hızlı tren = Mıknatıs etkisiyle raylarda süzülebilir",
+    "Kredi kartı = Mıknatısa yaklaştırılmamalıdır"
+   ]
+  },
+  {
+   "kazanim": "FB.4.5.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Pusula",
+   "yonerge": "Pusulayla yön bulmanın adımlarını sırala.",
+   "sira": [
+    "Pusulayı düz bir yere koy.",
+    "İğnenin durmasını bekle.",
+    "İğnenin kuzeyi gösteren ucuna bak.",
+    "Diğer yönleri buna göre bul."
+   ]
+  },
+  {
+   "kazanim": "FB.4.5.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Proje",
+   "yonerge": "Mıknatıslı bir buzdolabı süsü tasarlamanın adımlarını sırala.",
+   "sira": [
+    "Süsün şeklini çiz.",
+    "Kartondan kes ve boya.",
+    "Arkasına küçük bir mıknatıs yapıştır.",
+    "Buzdolabına yapıştırıp dene."
+   ]
+  },
+  {
+   "kazanim": "FB.4.5.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Pusula",
+   "metin": "Pusulanın iğnesi küçük bir [mıknatıstır|mıknatıs] ve kuzey-güney yönünü gösterir."
+  },
+  {
+   "kazanim": "FB.4.5.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Buzdolabı",
+   "metin": "Buzdolabının kapısında kapının sıkı kapanmasını sağlayan [mıknatıs] vardır."
+  },
+  {
+   "kazanim": "FB.4.5.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Dikkat",
+   "metin": "Mıknatıslar elektronik cihazlara ve kartlara [zarar] verebilir."
+  },
+  {
+   "kazanim": "FB.4.6.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Devre elemanları",
+   "ciftler": [
+    "Pil = Enerji kaynağı",
+    "Ampul = Işık verir",
+    "Kablo = Elemanları bağlar",
+    "Anahtar = Devreyi açar ve kapatır"
+   ]
+  },
+  {
+   "kazanim": "FB.4.6.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Devre durumu",
+   "ciftler": [
+    "Kapalı devre = Ampul yanar",
+    "Açık devre = Ampul yanmaz",
+    "Kopuk kablo = Akım geçmez",
+    "Biten pil = Ampul yanmaz"
+   ]
+  },
+  {
+   "kazanim": "FB.4.6.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kurulum",
+   "yonerge": "Basit bir elektrik devresi kurmanın adımlarını sırala.",
+   "sira": [
+    "Pili pil yatağına yerleştir.",
+    "Ampulü duya tak.",
+    "Kabloları pil yatağı ve duya bağla.",
+    "Anahtarı kapatıp ampulü yak."
+   ]
+  },
+  {
+   "kazanim": "FB.4.6.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Güvenlik",
+   "yonerge": "Elektrikle çalışırken güvenlik adımlarını sırala.",
+   "sira": [
+    "Islak elle elektrikli araçlara dokunma.",
+    "Prizlere metal bir şey sokma.",
+    "Hasarlı kabloları büyüklerine bildir.",
+    "Deneylerde yalnız pil kullan."
+   ]
+  },
+  {
+   "kazanim": "FB.4.6.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kapalı",
+   "metin": "Ampulün yanması için devrenin [kapalı] olması gerekir."
+  },
+  {
+   "kazanim": "FB.4.6.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Pil",
+   "metin": "Basit devrede enerjiyi [pil] sağlar."
+  },
+  {
+   "kazanim": "FB.4.6.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Güvenlik",
+   "metin": "Deneylerde şehir elektriği yerine [pil] kullanırız."
+  },
+  {
+   "kazanim": "FB.4.6.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kaynaklar",
+   "ciftler": [
+    "Güneş = Yenilenebilir",
+    "Rüzgâr = Yenilenebilir",
+    "Kömür = Yenilenemez",
+    "Petrol = Yenilenemez"
+   ]
+  },
+  {
+   "kazanim": "FB.4.6.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Etkiler",
+   "ciftler": [
+    "Kömür yakmak = Hava kirliliğine yol açar",
+    "Güneş paneli = Temiz enerji üretir",
+    "Rüzgâr türbini = Rüzgârın gücünden elektrik üretir",
+    "Doğal gaz = Tükenebilen bir kaynaktır"
+   ]
+  },
+  {
+   "kazanim": "FB.4.6.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Eleştirel düşünme",
+   "yonerge": "Bir enerji kaynağını değerlendirmenin adımlarını sırala.",
+   "sira": [
+    "Kaynağın tükenip tükenmediğini sorgula.",
+    "Çevreye etkisini araştır.",
+    "Maliyetini ve kullanışlılığını düşün.",
+    "Kanıtlarına dayanarak görüşünü yaz."
+   ]
+  },
+  {
+   "kazanim": "FB.4.6.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Rüzgârdan elektriğe",
+   "yonerge": "Rüzgâr türbininde elektrik üretimini sırala.",
+   "sira": [
+    "Rüzgâr eser.",
+    "Türbinin kanatları döner.",
+    "Dönen kanatlar jeneratörü çalıştırır.",
+    "Elektrik üretilir."
+   ]
+  },
+  {
+   "kazanim": "FB.4.6.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yenilenebilir",
+   "metin": "Güneş ve rüzgâr gibi tükenmeyen kaynaklara [yenilenebilir] enerji kaynağı denir."
+  },
+  {
+   "kazanim": "FB.4.6.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yenilenemez",
+   "metin": "Kömür ve petrol kullandıkça tükenen [yenilenemez] kaynaklardır."
+  },
+  {
+   "kazanim": "FB.4.6.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Çevre",
+   "metin": "Yenilenebilir kaynaklar çevreyi daha [az] kirletir."
+  },
+  {
+   "kazanim": "FB.4.7.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Görme",
+   "ciftler": [
+    "Işık kaynağı = Kendi ışığını üreten cisim",
+    "Göz = Cisimlerden gelen ışığı algılar",
+    "Karanlık oda = Işık olmadığı için cisimler görülmez",
+    "Yansıyan ışık = Cisimleri görmemizi sağlar"
+   ]
+  },
+  {
+   "kazanim": "FB.4.7.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Güneş = Işık kaynağı",
+    "Mum alevi = Işık kaynağı",
+    "Kitap = Işık kaynağı değil",
+    "Ay = Işık kaynağı değil"
+   ]
+  },
+  {
+   "kazanim": "FB.4.7.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Görme olayı",
+   "yonerge": "Bir topu görmemizi sağlayan olayları sırala.",
+   "sira": [
+    "Işık kaynağı ışık yayar.",
+    "Işık topa çarpar.",
+    "Toptan yansıyan ışık gözümüze gelir.",
+    "Topu görürüz."
+   ]
+  },
+  {
+   "kazanim": "FB.4.7.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Kutu deneyinin adımlarını sırala.",
+   "sira": [
+    "Bir kutunun içine renkli bir oyuncak koy.",
+    "Kutuyu kapatıp küçük delikten bak.",
+    "Kutunun kapağını biraz açarak içeri ışık al.",
+    "Işık girince oyuncağın göründüğünü fark et."
+   ]
+  },
+  {
+   "kazanim": "FB.4.7.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Gerekli",
+   "metin": "Cisimleri görebilmek için [ışık|ışığa] gereklidir."
+  },
+  {
+   "kazanim": "FB.4.7.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yansıma",
+   "metin": "Cisimlerden [yansıyan] ışık gözümüze ulaşınca görürüz."
+  },
+  {
+   "kazanim": "FB.4.7.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Karanlık",
+   "metin": "Tamamen karanlık bir odada cisimleri [göremeyiz|göremeyiz]."
+  },
+  {
+   "kazanim": "FB.4.7.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Doğal mı yapay mı?",
+   "ciftler": [
+    "Güneş = Doğal ışık kaynağı",
+    "Ateş böceği = Doğal ışık kaynağı",
+    "Lamba = Yapay ışık kaynağı",
+    "Mum = Yapay ışık kaynağı"
+   ]
+  },
+  {
+   "kazanim": "FB.4.7.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Özellikler",
+   "ciftler": [
+    "Doğal ışık kaynağı = İnsan yapımı değildir",
+    "Yapay ışık kaynağı = İnsanlar tarafından yapılmıştır",
+    "Yıldızlar = Doğal ışık kaynağı",
+    "El feneri = Yapay ışık kaynağı"
+   ]
+  },
+  {
+   "kazanim": "FB.4.7.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Tarih boyunca",
+   "yonerge": "Yapay ışık kaynaklarını eskiden yeniye sırala.",
+   "sira": [
+    "Kamp ateşi",
+    "Gaz lambası",
+    "Ampul",
+    "LED lamba"
+   ]
+  },
+  {
+   "kazanim": "FB.4.7.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştırma",
+   "yonerge": "İki ışık kaynağını karşılaştırmanın adımlarını sırala.",
+   "sira": [
+    "Kaynakları belirle.",
+    "Doğal mı yapay mı olduğunu yaz.",
+    "Benzer ve farklı yönlerini tabloya yaz.",
+    "Sonucunu cümleyle anlat."
+   ]
+  },
+  {
+   "kazanim": "FB.4.7.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Doğal",
+   "metin": "Güneş ve yıldızlar [doğal] ışık kaynaklarıdır."
+  },
+  {
+   "kazanim": "FB.4.7.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yapay",
+   "metin": "İnsanların yaptığı lamba ve el feneri [yapay] ışık kaynaklarıdır."
+  },
+  {
+   "kazanim": "FB.4.7.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Canlı",
+   "metin": "Ateş böceği ışık üreten [canlı|canlılara] bir örnektir."
+  },
+  {
+   "kazanim": "FB.4.7.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Işık kirliliği",
+   "ciftler": [
+    "Gökyüzünü gereksiz aydınlatmak = Yıldızların görünmesini engeller",
+    "Yanıp sönen parlak ışıklar = Canlıların uykusunu bozar",
+    "Yavru deniz kaplumbağaları = Yapay ışık yüzünden yönlerini şaşırabilir",
+    "Göçmen kuşlar = Parlak ışıklar yüzünden yollarını kaybedebilir"
+   ]
+  },
+  {
+   "kazanim": "FB.4.7.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çözümler",
+   "ciftler": [
+    "Aşağıya bakan sokak lambası = Işığı yalnız gereken yere verir",
+    "Hareket sensörlü lamba = Gerekmediğinde söner",
+    "Gece perdeyi kapatmak = Işığın dışarı taşmasını azaltır",
+    "Gereksiz ışıkları kapatmak = Enerji tasarrufu sağlar"
+   ]
+  },
+  {
+   "kazanim": "FB.4.7.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Problem çözme",
+   "yonerge": "Işık kirliliği problemini çözmenin adımlarını sırala.",
+   "sira": [
+    "Problemi tanımla.",
+    "Problemin nedenlerini araştır.",
+    "Çözüm önerileri üret.",
+    "En uygun çözümü uygula ve sonucunu değerlendir."
+   ]
+  },
+  {
+   "kazanim": "FB.4.7.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Evde önlem",
+   "yonerge": "Evde gece ışık kirliliğini azaltma adımlarını sırala.",
+   "sira": [
+    "Kullanılmayan odaların ışığını kapat.",
+    "Balkon ışığını gereksiz yere yakma.",
+    "Perdeleri kapat.",
+    "Gerekirse loş ışık kullan."
+   ]
+  },
+  {
+   "kazanim": "FB.4.7.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tanım",
+   "metin": "Yapay ışığın gereğinden fazla ve yanlış kullanılmasına ışık [kirliliği] denir."
+  },
+  {
+   "kazanim": "FB.4.7.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yıldız",
+   "metin": "Işık kirliliği nedeniyle şehirlerde [yıldızları|yıldızlar] görmek zorlaşır."
+  },
+  {
+   "kazanim": "FB.4.7.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tasarruf",
+   "metin": "Gereksiz ışıkları kapatmak [enerji] tasarrufu sağlar."
+  },
+  {
+   "kazanim": "FB.4.8.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Sürdürülebilir yaşam",
+   "ciftler": [
+    "Su tasarrufu = Diş fırçalarken musluğu kapatmak",
+    "Enerji tasarrufu = Odadan çıkarken ışığı kapatmak",
+    "Geri dönüşüm = Atıkları ayrı kutulara atmak",
+    "Yeşil alan = Ağaç dikmek"
+   ]
+  },
+  {
+   "kazanim": "FB.4.8.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Sorgulama",
+   "ciftler": [
+    "Yağmur suyunu toplamak = Bahçe sulamada kullanılabilir",
+    "Güneş paneli = Temiz enerji sağlar",
+    "Bisiklet kullanmak = Hava kirliliğini azaltır",
+    "Bez çanta = Plastik atığı azaltır"
+   ]
+  },
+  {
+   "kazanim": "FB.4.8.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Proje",
+   "yonerge": "Okul bahçesinde sürdürülebilir bir alan kurmanın adımlarını sırala.",
+   "sira": [
+    "Bahçedeki sorunları gözle.",
+    "Çözüm için fikirler topla.",
+    "Bir plan çiz ve görev dağıt.",
+    "Planı uygula ve sonuçlarını değerlendir."
+   ]
+  },
+  {
+   "kazanim": "FB.4.8.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Su döngüsü",
+   "yonerge": "Yağmur suyunu kullanmanın adımlarını sırala.",
+   "sira": [
+    "Çatıya oluk yerleştir.",
+    "Suyu bir depoda topla.",
+    "Depoyu kapalı tut.",
+    "Suyu bitkileri sulamak için kullan."
+   ]
+  },
+  {
+   "kazanim": "FB.4.8.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Sürdürülebilir",
+   "metin": "Kaynakları gelecek nesilleri de düşünerek kullanmaya [sürdürülebilir] yaşam denir."
+  },
+  {
+   "kazanim": "FB.4.8.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Diş fırçalarken musluğu kapatarak [su] tasarrufu yaparız."
+  },
+  {
+   "kazanim": "FB.4.8.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Ağaç",
+   "metin": "Ağaç dikmek havayı [temizler|temizlemeye] ve canlılara yaşam alanı sağlar."
+  }
+ ]
+}
