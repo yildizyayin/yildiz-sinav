@@ -1,0 +1,1121 @@
+{
+ "paket": "11. sınıf Matematik · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "MAT.11.1.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "İlişki",
+   "ciftler": [
+    "Pozitif ilişki = Biri artarken diğeri de artar",
+    "Negatif ilişki = Biri artarken diğeri azalır",
+    "İlişki yok = Noktalar dağınık",
+    "Doğrusal ilişki = Noktalar bir doğru çevresinde"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.1.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Ders çalışma süresi ve not = Pozitif ilişki",
+    "Araç hızı ve varış süresi = Negatif ilişki",
+    "Ayakkabı numarası ve zekâ = İlişki yok",
+    "Boy ve kilo = Genellikle pozitif ilişki"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.1.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Serpme",
+   "yonerge": "Serpme diyagramı çizmeyi sırala.",
+   "sira": [
+    "Değişkenleri belirle.",
+    "Eksenleri ölçekle.",
+    "Her veri çiftini nokta olarak işaretle.",
+    "Noktaların dağılımını yorumla."
+   ]
+  },
+  {
+   "kazanim": "MAT.11.1.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Korelasyon",
+   "yonerge": "Korelasyon katsayılarını en güçlü negatiften en güçlü pozitife sırala.",
+   "sira": [
+    "−0,9",
+    "−0,3",
+    "0",
+    "0,4",
+    "0,95"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.1.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Diyagram",
+   "metin": "İki nicel değişkeni noktalarla gösteren grafiğe [serpme] diyagramı denir."
+  },
+  {
+   "kazanim": "MAT.11.1.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Katsayı",
+   "metin": "Korelasyon katsayısı −1 ile [1] arasında değer alır."
+  },
+  {
+   "kazanim": "MAT.11.1.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Güç",
+   "metin": "Katsayı ±1’e yaklaştıkça doğrusal ilişki [güçlenir|güçlü] ve noktalar doğruya yaklaşır."
+  },
+  {
+   "kazanim": "MAT.11.1.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Eleştiri",
+   "ciftler": [
+    "Korelasyon = Nedensellik değildir",
+    "Uç değer = Korelasyonu bozabilir",
+    "Kısıtlı aralık = İlişkiyi gizleyebilir",
+    "Gizli değişken = Sahte ilişki yaratabilir"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.1.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Buz satışı ve güneş yanığı = Gizli değişken: sıcaklık",
+    "Ayakkabı numarası ve okuma hızı (çocuklar) = Gizli değişken: yaş",
+    "İtfaiyeci sayısı ve hasar = Gizli değişken: yangın büyüklüğü",
+    "Tek uç nokta ile güçlü görünen ilişki = Uç değer etkisi"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.1.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Değerlendirme",
+   "yonerge": "Bir korelasyon iddiasını değerlendirmeyi sırala.",
+   "sira": [
+    "Serpme diyagramını incele.",
+    "Uç değerleri kontrol et.",
+    "Olası gizli değişkenleri düşün.",
+    "Nedensellik iddiasını sorgula."
+   ]
+  },
+  {
+   "kazanim": "MAT.11.1.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Kanıt",
+   "yonerge": "Nedenselliği güçlendiren kanıtları zayıftan güçlüye sırala.",
+   "sira": [
+    "Tek bir gözlem",
+    "Güçlü korelasyon",
+    "Gizli değişkenler kontrol edilmiş korelasyon",
+    "Kontrollü deney"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.1.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Neden",
+   "metin": "Korelasyon [nedensellik] anlamına gelmez."
+  },
+  {
+   "kazanim": "MAT.11.1.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Deney",
+   "metin": "Neden-sonuç ilişkisini en güçlü [kontrollü] deney gösterir."
+  },
+  {
+   "kazanim": "MAT.11.1.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Uç",
+   "metin": "Tek bir [uç] değer korelasyon katsayısını büyük ölçüde değiştirebilir."
+  },
+  {
+   "kazanim": "MAT.11.2.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Dörtgen",
+   "ciftler": [
+    "İç açılar toplamı = 360°",
+    "Köşegen sayısı = 2",
+    "Dış açılar toplamı = Kenar sayısından bağımsız 360°",
+    "Alan (köşegenler dik) = Köşegenler çarpımının yarısı"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Bağ",
+   "ciftler": [
+    "Köşegen dörtgeni = İki üçgene ayırır",
+    "Orta noktaları birleştirme = Paralelkenar oluşturur",
+    "Üçgen benzerliği = Dörtgende oran bulmayı sağlar",
+    "Alan toplamı = Üçgen alanlarının toplamı"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Açı",
+   "yonerge": "Dörtgenin iç açılar toplamını üçgenden çıkarmayı sırala.",
+   "sira": [
+    "Bir köşegen çiz.",
+    "Dörtgen iki üçgene ayrılır.",
+    "Her üçgenin iç açıları 180°.",
+    "Toplam 360°"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Orta nokta",
+   "yonerge": "Varignon paralelkenarını göstermeyi sırala.",
+   "sira": [
+    "Dörtgenin kenar orta noktalarını bul.",
+    "Orta noktaları sırayla birleştir.",
+    "Karşı kenarların paralel olduğunu göster.",
+    "Oluşan şekil paralelkenardır."
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Toplam",
+   "metin": "Dörtgenin iç açıları toplamı [360] derecedir."
+  },
+  {
+   "kazanim": "MAT.11.2.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Köşegen",
+   "metin": "Bir dörtgende [2] köşegen vardır."
+  },
+  {
+   "kazanim": "MAT.11.2.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Varignon",
+   "metin": "Kenar orta noktalarının birleştirilmesiyle her zaman bir [paralelkenar] oluşur."
+  },
+  {
+   "kazanim": "MAT.11.2.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Özel dörtgen",
+   "ciftler": [
+    "Kare = Köşegenler eş, dik ve birbirini ortalar",
+    "Dikdörtgen = Köşegenler eş ve birbirini ortalar",
+    "Eşkenar dörtgen = Köşegenler dik ve birbirini ortalar",
+    "Paralelkenar = Köşegenler birbirini ortalar"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Simetri",
+   "ciftler": [
+    "Kare = 4 simetri ekseni",
+    "Dikdörtgen = 2 simetri ekseni",
+    "Eşkenar dörtgen = 2 köşegen boyunca simetri",
+    "İkizkenar yamuk = 1 simetri ekseni"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hiyerarşi",
+   "yonerge": "Dörtgenleri genelden özele sırala.",
+   "sira": [
+    "Dörtgen",
+    "Yamuk",
+    "Paralelkenar",
+    "Dikdörtgen",
+    "Kare"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Kare",
+   "yonerge": "Bir dörtgenin kare olduğunu göstermeyi sırala.",
+   "sira": [
+    "Karşılıklı kenarların paralel olduğunu göster.",
+    "Bir açısının dik olduğunu göster.",
+    "Komşu iki kenarın eş olduğunu göster.",
+    "Kare olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kare",
+   "metin": "Kare hem dikdörtgen hem [eşkenar dörtgendir|eşkenar dörtgen] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.11.2.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Yamuk",
+   "metin": "İkizkenar yamuğun [1|bir] simetri ekseni vardır."
+  },
+  {
+   "kazanim": "MAT.11.2.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Paralel",
+   "metin": "Köşegenleri birbirini ortalayan dörtgen [paralelkenardır|paralelkenar] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.11.2.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Çokgen",
+   "ciftler": [
+    "Dışbükey = Tüm iç açılar 180°’den küçük",
+    "İçbükey = En az bir iç açı 180°’den büyük",
+    "Düzgün çokgen = Kenar ve açıları eş",
+    "Yıldız biçimli çokgen = İçbükey örneği"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Test",
+   "ciftler": [
+    "Köşegenler içeride = Dışbükey",
+    "Bir köşegen dışarıda = İçbükey",
+    "İki iç noktayı birleştiren parça dışarı taşıyor = İçbükeylik işareti",
+    "Her kenarın uzantısı çokgenin dışında kalıyor = Dışbükeylik işareti"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir çokgeni sınıflandırmayı sırala.",
+   "sira": [
+    "İç açılarını incele.",
+    "180°’den büyük açı var mı bak.",
+    "Köşegenlerin içeride olup olmadığını kontrol et.",
+    "İçbükey ya da dışbükey olarak adlandır."
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Örnek",
+   "yonerge": "Şekilleri dışbükeyden içbükeye sırala.",
+   "sira": [
+    "Düzgün altıgen",
+    "Dikdörtgen",
+    "Ok başı biçimli dörtgen",
+    "Beş köşeli yıldız"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "İçbükey",
+   "metin": "En az bir iç açısı 180°’den büyük çokgene [içbükey] çokgen denir."
+  },
+  {
+   "kazanim": "MAT.11.2.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Dışbükey",
+   "metin": "Bütün köşegenleri çokgenin içinde kalan çokgen [dışbükeydir|dışbükey] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.11.2.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Düzgün",
+   "metin": "Düzgün çokgenler her zaman [dışbükeydir|dışbükey] olarak bulunur."
+  },
+  {
+   "kazanim": "MAT.11.2.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Bağıntı",
+   "ciftler": [
+    "İç açılar toplamı = (n − 2) × 180°",
+    "Köşegen sayısı = n(n − 3)/2",
+    "Dış açılar toplamı = Kenar sayısından bağımsız 360°",
+    "Düzgün çokgenin bir dış açısı = 360°/n"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Beşgen iç açılar toplamı = 540°",
+    "Altıgen köşegen sayısı = 9",
+    "Düzgün sekizgen bir dış açı = 45°",
+    "Düzgün altıgen bir iç açı = 120°"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "İç açı",
+   "yonerge": "Düzgün onikigenin bir iç açısını bulmayı sırala.",
+   "sira": [
+    "İç açılar toplamı: 10 × 180°",
+    "1 800°",
+    "12’ye böl.",
+    "150°"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Köşegen",
+   "yonerge": "Çokgenleri köşegen sayısına göre azdan çoğa sırala.",
+   "sira": [
+    "Dörtgen",
+    "Beşgen",
+    "Altıgen",
+    "Sekizgen"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Dış açı",
+   "metin": "Her dışbükey çokgenin dış açıları toplamı [360] derecedir."
+  },
+  {
+   "kazanim": "MAT.11.2.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Köşegen",
+   "metin": "Beşgende [5] köşegen vardır."
+  },
+  {
+   "kazanim": "MAT.11.2.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kenar",
+   "metin": "Bir dış açısı 30° olan düzgün çokgen [12] kenarlıdır."
+  },
+  {
+   "kazanim": "MAT.11.2.4",
+   "sinif": 11,
+   "tur": "STEPS",
+   "baslik": "İç açı",
+   "problem": "Düzgün dokuzgenin bir iç açısı kaç derecedir?",
+   "adimlar": [
+    "(9 − 2) × 180 = 1260",
+    "1260 ÷ 9 = 140"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Problem",
+   "ciftler": [
+    "Düzgün altıgen alanı = 6 eşkenar üçgen alanı",
+    "Eşkenar dörtgen alanı = Köşegenler çarpımının yarısı",
+    "Yamuk alanı = Tabanlar ortalaması × yükseklik",
+    "Paralelkenar alanı = Taban × yükseklik"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Kenarı 2 olan düzgün altıgen = 6√3",
+    "Köşegenleri 6 ve 8 eşkenar dörtgen = 24",
+    "Tabanlar 4 ve 10, yükseklik 5 = 35",
+    "Taban 9, yükseklik 4 paralelkenar = 36"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Altıgen",
+   "yonerge": "Kenarı a olan düzgün altıgenin alanını bulmayı sırala.",
+   "sira": [
+    "Merkezden köşelere çiz.",
+    "6 eş eşkenar üçgen oluşur.",
+    "Bir üçgenin alanı a²√3/4",
+    "6 ile çarp."
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Strateji",
+   "yonerge": "Çokgen problemi çözme stratejisini sırala.",
+   "sira": [
+    "Şekli çiz ve verilenleri yaz.",
+    "Uygun parçalara ayır.",
+    "Bilinen bağıntıları uygula.",
+    "Sonucu kontrol et."
+   ]
+  },
+  {
+   "kazanim": "MAT.11.2.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Eşkenar",
+   "metin": "Kenarı 4 olan eşkenar üçgenin alanı [4√3] olur."
+  },
+  {
+   "kazanim": "MAT.11.2.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Altıgen",
+   "metin": "Düzgün altıgen [6|altı] eşkenar üçgene ayrılabilir."
+  },
+  {
+   "kazanim": "MAT.11.2.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Yamuk",
+   "metin": "Tabanları 6 ve 10, yüksekliği 3 olan yamuğun alanı [24] olur."
+  },
+  {
+   "kazanim": "MAT.11.2.5",
+   "sinif": 11,
+   "tur": "STEPS",
+   "baslik": "Alan",
+   "problem": "Köşegenleri 10 ve 14 olan eşkenar dörtgenin alanı kaçtır?",
+   "adimlar": [
+    "10 × 14 = 140",
+    "140 ÷ 2 = 70"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Periyot",
+   "ciftler": [
+    "sin x = 2π",
+    "cos 3x = 2π/3",
+    "tan x = π",
+    "sin(x/2) = 4π"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Değer",
+   "ciftler": [
+    "sin(π/2) = 1",
+    "cos π = −1",
+    "sin(π/6) = 1/2",
+    "cos(π/2) = 0"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Dönüşüm",
+   "yonerge": "2sin x + 1 grafiğini sin x’ten elde etmeyi sırala.",
+   "sira": [
+    "sin x grafiğini çiz.",
+    "Dikey yönde 2 kat uzat.",
+    "1 birim yukarı ötele.",
+    "Görüntü kümesi [−1, 3]"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Sıralama",
+   "yonerge": "Değerleri küçükten büyüğe sırala.",
+   "sira": [
+    "cos π",
+    "sin 0",
+    "sin(π/6)",
+    "cos 0"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Periyot",
+   "metin": "sin x fonksiyonunun esas periyodu [2π] olur."
+  },
+  {
+   "kazanim": "MAT.11.3.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Görüntü",
+   "metin": "sin x fonksiyonunun görüntü kümesi [−1|-1] ile 1 arasıdır."
+  },
+  {
+   "kazanim": "MAT.11.3.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Tan",
+   "metin": "tan x fonksiyonu x [π/2] + kπ değerlerinde tanımsızdır."
+  },
+  {
+   "kazanim": "MAT.11.3.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Denklem",
+   "ciftler": [
+    "sin x: 1/2 (0 ile 2π arası) = π/6 ve 5π/6",
+    "cos x: 0 (0 ile 2π arası) = π/2 ve 3π/2",
+    "tan x: 1 (0 ile π arası) = π/4",
+    "sin x: −1 (0 ile 2π arası) = 3π/2"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Model",
+   "ciftler": [
+    "Dönme dolap yüksekliği = Sinüs fonksiyonu",
+    "Gelgit seviyesi = Periyodik fonksiyon",
+    "Mevsimlik sıcaklık = Kosinüs modeli",
+    "Ses dalgası = Sinüs dalgası"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Çözüm",
+   "yonerge": "2cos x − 1: 0 denklemini [0, 2π) aralığında çözmeyi sırala.",
+   "sira": [
+    "cos x: 1/2",
+    "Birinci bölge çözümü: π/3",
+    "Dördüncü bölge çözümü: 5π/3",
+    "Çözüm kümesi {π/3, 5π/3}"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Problem",
+   "yonerge": "Periyodik bir modeli kurmayı sırala.",
+   "sira": [
+    "En büyük ve en küçük değeri bul.",
+    "Genliği ve orta değeri hesapla.",
+    "Periyodu belirle.",
+    "sin ya da cos modelini yaz."
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Genlik",
+   "metin": "En büyük değeri 9, en küçük değeri 1 olan sinüs modelinin genliği [4] olur."
+  },
+  {
+   "kazanim": "MAT.11.3.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Orta",
+   "metin": "Aynı modelin orta değeri [5] olur."
+  },
+  {
+   "kazanim": "MAT.11.3.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Periyodik",
+   "metin": "Belirli aralıklarla tekrar eden fonksiyonlara [periyodik] fonksiyon denir."
+  },
+  {
+   "kazanim": "MAT.11.3.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Üstel",
+   "ciftler": [
+    "2ˣ = Artan üstel",
+    "(1/2)ˣ = Azalan üstel",
+    "aˣ grafiği = (0, 1) noktasından geçer",
+    "aˣ görüntü kümesi = Pozitif gerçek sayılar"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Dönüşüm",
+   "ciftler": [
+    "2ˣ + 3 = 3 birim yukarı, asimptot y: 3",
+    "2ˣ⁻¹ = 1 birim sağa",
+    "−2ˣ = x eksenine göre yansıma",
+    "2⁻ˣ = y eksenine göre yansıma"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Büyüme",
+   "yonerge": "x: 3 için değerleri küçükten büyüğe sırala.",
+   "sira": [
+    "(1/2)ˣ",
+    "x",
+    "x²",
+    "3ˣ"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Her yıl %10 artan bir nüfusu modellemeyi sırala.",
+   "sira": [
+    "Başlangıç değerini P₀ al.",
+    "Artış çarpanı 1,1",
+    "t yıl sonra P₀ × 1,1ᵗ",
+    "Değerleri hesapla ve yorumla."
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Nokta",
+   "metin": "Her aˣ grafiği (0, [1]) noktasından geçer."
+  },
+  {
+   "kazanim": "MAT.11.3.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Asimptot",
+   "metin": "2ˣ fonksiyonunun yatay asimptotu y: [0] doğrusudur."
+  },
+  {
+   "kazanim": "MAT.11.3.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Azalan",
+   "metin": "0 < a < 1 ise aˣ fonksiyonu [azalandır|azalan] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.11.3.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Ters",
+   "ciftler": [
+    "2ˣ’in tersi = log₂x",
+    "10ˣ’in tersi = log x",
+    "eˣ’in tersi = ln x",
+    "3ˣ’in tersi = log₃x"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Dönüşüm",
+   "ciftler": [
+    "2³: 8 ise = log₂8: 3",
+    "10²: 100 ise = log 100: 2",
+    "5⁰: 1 ise = log₅1: 0",
+    "3⁻¹: 1/3 ise = log₃(1/3): −1"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Ters",
+   "yonerge": "2ˣ fonksiyonunun tersini bulmayı sırala.",
+   "sira": [
+    "y: 2ˣ yaz.",
+    "x’i yalnız bırak: x: log₂y",
+    "x ile y’nin yerini değiştir.",
+    "f⁻¹(x): log₂x"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Grafik",
+   "yonerge": "Üstel ve logaritmik grafiklerin ilişkisini sırala.",
+   "sira": [
+    "2ˣ grafiğini çiz.",
+    "y: x doğrusunu çiz.",
+    "2ˣ’i bu doğruya göre yansıt.",
+    "Elde edilen log₂x grafiğidir."
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Simetri",
+   "metin": "aˣ ve logₐx grafikleri y: [x] doğrusuna göre simetriktir."
+  },
+  {
+   "kazanim": "MAT.11.3.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Log",
+   "metin": "log₂32 [5] olur."
+  },
+  {
+   "kazanim": "MAT.11.3.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ters",
+   "metin": "Logaritma fonksiyonu üstel fonksiyonun [tersidir|tersi] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.11.3.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "log(ab) = log a + log b",
+    "log(a/b) = log a − log b",
+    "log aⁿ = n log a",
+    "logₐa = 1"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Değer",
+   "ciftler": [
+    "log 1000 = 3",
+    "log₂16 = 4",
+    "ln e = 1",
+    "log₅1 = 0"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Sıralama",
+   "yonerge": "Değerleri küçükten büyüğe sırala.",
+   "sira": [
+    "log₂1",
+    "log₂4",
+    "log₂16",
+    "log₂64"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "log 50 + log 2 işlemini yapmayı sırala.",
+   "sira": [
+    "Çarpım kuralını uygula.",
+    "log(50 × 2)",
+    "log 100",
+    "2"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Tanım",
+   "metin": "logₐx fonksiyonunda x [pozitif|sıfırdan büyük] olmalıdır."
+  },
+  {
+   "kazanim": "MAT.11.3.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Bir",
+   "metin": "logₐ1 her zaman [0] olur."
+  },
+  {
+   "kazanim": "MAT.11.3.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Artan",
+   "metin": "a > 1 ise logₐx fonksiyonu [artandır|artan] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.11.3.5",
+   "sinif": 11,
+   "tur": "STEPS",
+   "baslik": "Log",
+   "problem": "log₃81 kaçtır?",
+   "adimlar": [
+    "81 sayısı 3’ün kaçıncı kuvvetidir? = 4",
+    "log₃81 = 4"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Model",
+   "ciftler": [
+    "Bileşik faiz = A₀(1 + r)ᵗ",
+    "Radyoaktif bozunma = Yarı ömür modeli",
+    "Bakteri çoğalması = Üstel büyüme",
+    "Deprem büyüklüğü = Logaritmik ölçek"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Ölçek",
+   "ciftler": [
+    "Richter 6 ile 5 = 10 kat genlik",
+    "pH 3 ile pH 5 = 100 kat asidik",
+    "Desibel 10 artış = 10 kat şiddet",
+    "Yarı ömür 2 kez geçti = Madde dörtte birine iner"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Çözüm",
+   "yonerge": "2ˣ⁺¹: 32 denklemini çözmeyi sırala.",
+   "sira": [
+    "32’yi 2’nin kuvveti olarak yaz: 2⁵",
+    "Üsleri eşitle: x + 1 ile 5 eşit",
+    "x: 4",
+    "Kontrol et."
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Yarı ömür",
+   "yonerge": "Yarı ömrü 5 yıl olan 80 g maddenin miktarını sırala.",
+   "sira": [
+    "Başlangıç: 80 g",
+    "5 yıl sonra: 40 g",
+    "10 yıl sonra: 20 g",
+    "15 yıl sonra: 10 g"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Bakteri",
+   "metin": "Her saat ikiye katlanan 100 bakteri 3 saat sonra [800] olur."
+  },
+  {
+   "kazanim": "MAT.11.3.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Richter",
+   "metin": "Richter ölçeği [logaritmik] bir ölçektir."
+  },
+  {
+   "kazanim": "MAT.11.3.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Faiz",
+   "metin": "Faizin anaparaya eklenerek yeniden faiz getirmesine [bileşik] faiz denir."
+  },
+  {
+   "kazanim": "MAT.11.3.6",
+   "sinif": 11,
+   "tur": "STEPS",
+   "baslik": "Çözüm",
+   "problem": "3ˣ⁻² denklemi 81’e eşitse x kaçtır?",
+   "adimlar": [
+    "81 sayısı 3’ün kaçıncı kuvvetidir? = 4",
+    "x − 2 ile 4 eşitse x = 6"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Bileşke",
+   "ciftler": [
+    "f(x): x + 1, g(x): 2x ise f(g(x)) = 2x + 1",
+    "Aynı f, g için g(f(x)) = 2x + 2",
+    "f(f(x)), f(x): x + 1 = x + 2",
+    "f(f⁻¹(x)) = x"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "Bileşke değişmeli mi = Genelde hayır",
+    "Bileşke birleşmeli mi = Evet",
+    "Birim fonksiyon = I(x): x",
+    "f ∘ f⁻¹ = Birim fonksiyon"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "f(x): x², g(x): x − 3 için (f ∘ g)(5) hesaplamayı sırala.",
+   "sira": [
+    "Önce g(5): 2",
+    "Sonra f(2)",
+    "2²",
+    "4"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Sıra",
+   "yonerge": "(f ∘ g ∘ h)(x) hesabında uygulama sırasını düzenle.",
+   "sira": [
+    "h",
+    "g",
+    "f"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Değişme",
+   "metin": "Bileşke işleminin genellikle [değişme] özelliği yoktur."
+  },
+  {
+   "kazanim": "MAT.11.3.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "f ∘ f⁻¹ bileşkesi [birim] fonksiyondur."
+  },
+  {
+   "kazanim": "MAT.11.3.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Değer",
+   "metin": "f(x): 3x ve g(x): x + 2 ise f(g(1)) [9] olur."
+  },
+  {
+   "kazanim": "MAT.11.3.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "İşlem",
+   "ciftler": [
+    "(f + g)(x) = f(x) + g(x)",
+    "(f · g)(x) = f(x) × g(x)",
+    "(f/g)(x) = f(x)/g(x), g(x) sıfır değil",
+    "(f − g)(x) = f(x) − g(x)"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Tanım kümesi",
+   "ciftler": [
+    "f + g = Ortak tanım kümesi",
+    "f/g = Ortak küme, g sıfır olan noktalar hariç",
+    "√x + 1/x = x > 0",
+    "f · g = Ortak tanım kümesi, ek kısıt yok"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "f(x): x² ve g(x): x + 1 için (f/g)(2) hesaplamayı sırala.",
+   "sira": [
+    "f(2): 4",
+    "g(2): 3",
+    "Böl: 4/3",
+    "g(2) sıfır olmadığı için tanımlı."
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Tanım",
+   "yonerge": "f(x): √x ve g(x): x − 4 için f/g’nin tanım kümesini bulmayı sırala.",
+   "sira": [
+    "f için x ≥ 0",
+    "g sıfır olmamalı: x ≠ 4",
+    "Kesiştir.",
+    "[0, ∞) − {4}"
+   ]
+  },
+  {
+   "kazanim": "MAT.11.3.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sıfır",
+   "metin": "Bölüm fonksiyonunda paydadaki fonksiyon [sıfır|0] olamaz."
+  },
+  {
+   "kazanim": "MAT.11.3.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Toplam",
+   "metin": "f(x): 2x ve g(x): 3x ise (f + g)(1) [5] olur."
+  },
+  {
+   "kazanim": "MAT.11.3.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ortak",
+   "metin": "İşlem fonksiyonlarının tanım kümesi [ortak] tanım kümesidir."
+  }
+ ]
+}

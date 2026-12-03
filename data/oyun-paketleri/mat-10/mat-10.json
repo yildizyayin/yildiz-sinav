@@ -1,0 +1,1590 @@
+{
+ "paket": "10. sınıf Matematik · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "MAT.10.1.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Oran",
+   "ciftler": [
+    "sin 30° = 1/2",
+    "cos 30° = √3/2",
+    "tan 45° = 1",
+    "sin 0° = 0"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Tanım",
+   "ciftler": [
+    "Sinüs = Karşı dik kenar ÷ hipotenüs",
+    "Kosinüs = Komşu dik kenar ÷ hipotenüs",
+    "Tanjant = Karşı ÷ komşu",
+    "Kotanjant = Komşu ÷ karşı"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Değer",
+   "yonerge": "sin değerlerini küçükten büyüğe sırala.",
+   "sira": [
+    "sin 0°",
+    "sin 30°",
+    "sin 45°",
+    "sin 60°",
+    "sin 90°"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "3-4-5 üçgeninde 3’ün karşısındaki açının sinüsünü bulmayı sırala.",
+   "sira": [
+    "Hipotenüs 5",
+    "Karşı dik kenar 3",
+    "sin: 3/5",
+    "cos: 4/5"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Özdeşlik",
+   "metin": "sin²x + cos²x toplamı her zaman [1] olur."
+  },
+  {
+   "kazanim": "MAT.10.1.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Tümler",
+   "metin": "sin 20° ile cos [70]° eşittir."
+  },
+  {
+   "kazanim": "MAT.10.1.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Tan",
+   "metin": "tan x, sin x’in cos x’e [bölümüdür|bölümü|oranıdır] ve cos x sıfır olamaz."
+  },
+  {
+   "kazanim": "MAT.10.1.1",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Yükseklik",
+   "problem": "20 m uzaklıktan 30°’lik açıyla görülen kulenin tepesi için tan 30° yaklaşık 0,577 alınırsa kule yaklaşık kaç m? (bir ondalık)",
+   "adimlar": [
+    "20 × 0,577 = 11,54",
+    "Yaklaşık = 11,5"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Eleman",
+   "ciftler": [
+    "Kenarortay = Köşeyi karşı kenarın ortasına birleştirir",
+    "Açıortay = Açıyı iki eş parçaya böler",
+    "Yükseklik = Köşeden karşı kenara dik iner",
+    "Orta dikme = Kenarı dik ortalar"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Merkez",
+   "ciftler": [
+    "Ağırlık merkezi = Kenarortayların kesişimi",
+    "İç teğet çember merkezi = Açıortayların kesişimi",
+    "Çevrel çember merkezi = Orta dikmelerin kesişimi",
+    "Diklik merkezi = Yüksekliklerin kesişimi"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Ağırlık",
+   "yonerge": "Ağırlık merkezinin kenarortayı böldüğü oranı bulmayı sırala.",
+   "sira": [
+    "Kenarortayı çiz.",
+    "Ağırlık merkezini işaretle.",
+    "Köşeye uzaklık ile kenara uzaklığı karşılaştır.",
+    "Oran 2’ye 1"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Dik üçgen",
+   "yonerge": "Dik üçgende hipotenüse ait kenarortay özelliğini sırala.",
+   "sira": [
+    "Hipotenüsün orta noktasını bul.",
+    "Dik açılı köşeyle birleştir.",
+    "Kenarortay uzunluğunu ölç.",
+    "Hipotenüsün yarısına eşit olduğunu gör."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Oran",
+   "metin": "Ağırlık merkezi kenarortayı köşeden itibaren [2:1|2/1|2’ye 1] oranında böler."
+  },
+  {
+   "kazanim": "MAT.10.1.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Dik",
+   "metin": "Dik üçgende hipotenüse ait kenarortay hipotenüsün [yarısına|yarısı] eşittir."
+  },
+  {
+   "kazanim": "MAT.10.1.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Teğet",
+   "metin": "Açıortayların kesişimi iç [teğet] çemberin merkezidir."
+  },
+  {
+   "kazanim": "MAT.10.1.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Değişim",
+   "ciftler": [
+    "Taban 2 katı = Alan 2 katı",
+    "Yükseklik 3 katı = Alan 3 katı",
+    "Taban ve yükseklik 2 katı = Alan 4 katı",
+    "Taban yarı, yükseklik 2 katı = Alan aynı"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Taban 8, yükseklik 5 = Alan 20",
+    "Taban 10, yükseklik 6 = Alan 30",
+    "Taban 12, yükseklik 3 = Alan 18",
+    "Taban 7, yükseklik 4 = Alan 14"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "İlişki",
+   "yonerge": "Taban sabitken yüksekliğe göre alan değişimini incelemeyi sırala.",
+   "sira": [
+    "Tabanı sabit tut.",
+    "Yüksekliği iki katına çıkar.",
+    "Yeni alanı hesapla.",
+    "Alanın da iki katına çıktığını gör."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Aynı taban",
+   "yonerge": "Aynı tabana ve aynı paralel doğruya köşesi olan üçgenleri incelemeyi sırala.",
+   "sira": [
+    "Bir taban çiz.",
+    "Tabana paralel bir doğru çiz.",
+    "Doğru üzerinde farklı köşeler seç.",
+    "Alanların eşit olduğunu fark et."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Alan",
+   "metin": "Üçgenin alanı taban ile yüksekliğin çarpımının [yarısıdır|yarısı] olarak bulunur."
+  },
+  {
+   "kazanim": "MAT.10.1.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Orantı",
+   "metin": "Taban sabitken alan yükseklikle [doğru] orantılıdır."
+  },
+  {
+   "kazanim": "MAT.10.1.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Eş",
+   "metin": "Aynı taban ve eşit yükseklikli üçgenlerin alanları [eşittir|eşit] olarak bulunur."
+  },
+  {
+   "kazanim": "MAT.10.1.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Teorem",
+   "ciftler": [
+    "Sinüs teoremi = a/sin A, b/sin B ve c/sin C oranları eşit",
+    "Kosinüs teoremi = a² ile b² + c² − 2bc cos A eşit",
+    "Çevrel çember = a/sin A oranı 2R’ye eşit",
+    "Dik açıda kosinüs teoremi = Pisagor’a dönüşür"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kullanım",
+   "ciftler": [
+    "İki açı ve bir kenar = Sinüs teoremi",
+    "İki kenar ve aradaki açı = Kosinüs teoremi",
+    "Üç kenar biliniyorsa açı = Kosinüs teoreminden cos A hesaplanır",
+    "Çevrel çember yarıçapı = a/sin A oranının yarısı"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Kosinüs",
+   "yonerge": "b 3, c 5, A 60° iken a’yı bulmayı sırala.",
+   "sira": [
+    "a² için 9 + 25 − 2 × 3 × 5 × 1/2",
+    "34 − 15",
+    "a² sonucu 19",
+    "a: √19"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Doğrulama",
+   "yonerge": "Kosinüs teoremini doğrulamayı sırala.",
+   "sira": [
+    "Bir üçgen çiz ve kenarlarını ölç.",
+    "Bir açısını açıölçerle ölç.",
+    "Formülde yerine koy.",
+    "İki tarafın yaklaşık eşit olduğunu gör."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.1.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Pisagor",
+   "metin": "A 90° iken cos A [0] olduğundan kosinüs teoremi Pisagor’a dönüşür."
+  },
+  {
+   "kazanim": "MAT.10.1.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sinüs",
+   "metin": "İki açı ve bir kenar biliniyorsa [sinüs] teoremi kullanılır."
+  },
+  {
+   "kazanim": "MAT.10.1.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Çevrel",
+   "metin": "a/sin A oranı çevrel çember yarıçapının [2] katına eşittir."
+  },
+  {
+   "kazanim": "MAT.10.2.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Tablo",
+   "ciftler": [
+    "İki yönlü tablo = İki kategorik değişkeni gösterir",
+    "Marjinal toplam = Satır ya da sütun toplamı",
+    "Koşullu oran = Bir grup içindeki oran",
+    "Gruplanmış sütun grafiği = İki değişkeni karşılaştırır"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.2.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "İlişki",
+   "ciftler": [
+    "Koşullu oranlar farklı = İlişki olabilir",
+    "Koşullu oranlar aynı = İlişki yok denebilir",
+    "Örneklem küçük = Dikkatli yorumlanmalı",
+    "İlişki = Nedensellik anlamına gelmez"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.2.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Analiz",
+   "yonerge": "İki kategorik değişken arasındaki ilişkiyi incelemeyi sırala.",
+   "sira": [
+    "Veriyi iki yönlü tabloya yerleştir.",
+    "Satır ya da sütun yüzdelerini hesapla.",
+    "Koşullu oranları karşılaştır.",
+    "İlişkililiğe dair karar ver."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.2.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Koşullu",
+   "yonerge": "40 kızın 30’u, 60 erkeğin 30’u spor yapıyor; ilişkiyi incelemeyi sırala.",
+   "sira": [
+    "Kızlarda oran: 30/40",
+    "Erkeklerde oran: 30/60",
+    "Oranlar 0,75 ve 0,5",
+    "Cinsiyet ile spor yapma arasında ilişki olabilir."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.2.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Marjinal",
+   "metin": "Satır ve sütun toplamlarına [marjinal] toplam denir."
+  },
+  {
+   "kazanim": "MAT.10.2.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Neden",
+   "metin": "İki değişken arasında ilişki olması [nedensellik] anlamına gelmez."
+  },
+  {
+   "kazanim": "MAT.10.2.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Oran",
+   "metin": "50 kişilik grupta 20 kişinin oranı [0,4|%40|2/5] olur."
+  },
+  {
+   "kazanim": "MAT.10.2.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Eleştiri",
+   "ciftler": [
+    "Karıştırıcı değişken = Gizli üçüncü etken",
+    "Taraflı örneklem = Sonucu çarpıtır",
+    "Yanlış oran = Toplam yerine sayı kullanmak",
+    "Nedensellik iddiası = İlişkiden fazlası"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.2.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "\"Dondurma satışı arttıkça boğulma artıyor\" = Gizli etken: yaz mevsimi",
+    "\"Ankete katılanların %80’i memnun\" = Kimler katıldı?",
+    "\"Kızlar daha çok kitap okuyor, 5 kişiye sorduk\" = Örneklem küçük",
+    "\"Bu ilacı alanlar iyileşti\" = Kontrol grubu yok"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.2.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Değerlendir",
+   "yonerge": "Bir haberdeki istatistiksel iddiayı değerlendirmeyi sırala.",
+   "sira": [
+    "İddiayı belirle.",
+    "Tabloyu ve oranları incele.",
+    "Örneklemi ve olası gizli etkenleri sorgula.",
+    "İddianın veriyle desteklenip desteklenmediğine karar ver."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.2.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Ölçüt",
+   "yonerge": "İddiaları güvenilirliği azdan çoğa sırala.",
+   "sira": [
+    "5 kişiye dayalı iddia",
+    "100 gönüllüye dayalı iddia",
+    "1 000 rastgele kişiye dayalı iddia"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.2.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Gizli",
+   "metin": "Görünen ilişkiyi açıklayan üçüncü etkene [karıştırıcı|gizli] değişken denir."
+  },
+  {
+   "kazanim": "MAT.10.2.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Rastgele",
+   "metin": "Örneklem [rastgele] seçilirse taraflılık azalır."
+  },
+  {
+   "kazanim": "MAT.10.2.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Kontrol",
+   "metin": "Bir etkiyi kanıtlamak için [kontrol] grubu gerekir."
+  },
+  {
+   "kazanim": "MAT.10.3.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Bölen",
+   "ciftler": [
+    "12’nin pozitif bölen sayısı = 6",
+    "36’nın pozitif bölen sayısı = 9",
+    "2³ × 3² sayısının bölen sayısı = 12",
+    "17’nin pozitif bölen sayısı = 2"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.3.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Asal çarpan",
+   "ciftler": [
+    "60 = 2² × 3 × 5",
+    "72 = 2³ × 3²",
+    "100 = 2² × 5²",
+    "84 = 2² × 3 × 7"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.3.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Bölen sayısı",
+   "yonerge": "360’ın pozitif bölen sayısını bulmayı sırala.",
+   "sira": [
+    "Asal çarpanlara ayır: 2³ × 3² × 5",
+    "Her üsse 1 ekle: 4, 3, 2",
+    "Çarp: 4 × 3 × 2",
+    "24 bölen"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.3.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Tam kare",
+   "yonerge": "Bir sayının tam kare olup olmadığını asal çarpanlardan anlamayı sırala.",
+   "sira": [
+    "Sayıyı asal çarpanlarına ayır.",
+    "Üslere bak.",
+    "Hepsi çiftse tam karedir.",
+    "Örnek: 144, 2⁴ × 3²"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.3.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Bölen",
+   "metin": "2⁴ × 5 sayısının pozitif bölen sayısı [10] olur."
+  },
+  {
+   "kazanim": "MAT.10.3.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Tek",
+   "metin": "Pozitif bölen sayısı tek olan sayılar [tam kare|tam kare sayılar] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.10.3.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Asal",
+   "metin": "Pozitif bölen sayısı 2 olan sayılar [asal|asaldır] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.10.3.1",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Bölen",
+   "problem": "180’in pozitif bölen sayısı kaçtır?",
+   "adimlar": [
+    "180’in asal çarpan üsleri 2, 2, 1; üslerin birer fazlası 3, 3, 2. 3 × 3 kaçtır? = 9",
+    "9 × 2 = 18"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.3.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "EBOB EKOK",
+   "ciftler": [
+    "EBOB(12, 18) = 6",
+    "EKOK(4, 6) = 12",
+    "EBOB(15, 25) = 5",
+    "EKOK(8, 12) = 24"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.3.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "İlişki",
+   "ciftler": [
+    "EBOB × EKOK = İki sayının çarpımı",
+    "Aralarında asal = EBOB 1",
+    "EKOK(a, b) a’ya bölünür = Ortak kat",
+    "EBOB, her iki sayıyı böler = Ortak bölen"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.3.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "EKOK",
+   "yonerge": "EKOK(18, 24) bulmayı sırala.",
+   "sira": [
+    "18 = 2 × 3²",
+    "24 = 2³ × 3",
+    "Her asalın en büyük üssünü al: 2³ × 3²",
+    "EKOK 72"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.3.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Problem",
+   "yonerge": "24 ve 36 m’lik ipler eşit ve en uzun parçalara bölünecek; parça sayısını bul.",
+   "sira": [
+    "EBOB(24, 36): 12",
+    "24 ÷ 12: 2",
+    "36 ÷ 12: 3",
+    "Toplam 5 parça"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.3.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Asal",
+   "metin": "EBOB’u 1 olan sayılara aralarında [asal] sayılar denir."
+  },
+  {
+   "kazanim": "MAT.10.3.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Çarpım",
+   "metin": "EBOB(a, b) × EKOK(a, b), a ile b’nin [çarpımına|çarpımı] eşittir."
+  },
+  {
+   "kazanim": "MAT.10.3.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "EKOK",
+   "metin": "EKOK(6, 10) [30] olur."
+  },
+  {
+   "kazanim": "MAT.10.3.2",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Zil",
+   "problem": "İki zil 12 ve 18 dakikada bir çalıyor. Birlikte çaldıktan en az kaç dakika sonra yine birlikte çalarlar?",
+   "adimlar": [
+    "12 ve 18’in EKOK’u kaçtır? = 36",
+    "Süre (dakika) = 36"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.3.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kalan",
+   "ciftler": [
+    "47’nin 5’e bölümünden kalan = 2",
+    "100’ün 8’e bölümünden kalan = 4",
+    "2¹⁰’un 3’e bölümünden kalan = 1",
+    "123’ün 9’a bölümünden kalan = 6"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.3.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kural",
+   "ciftler": [
+    "9’a bölümden kalan = Rakamlar toplamının 9’a bölümünden kalan",
+    "5’e bölümden kalan = Son rakamın 5’e bölümünden kalan",
+    "4’e bölümden kalan = Son iki basamağın 4’e bölümünden kalan",
+    "2’ye bölümden kalan = Son rakamın 2’ye bölümünden kalan"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.3.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Örüntü",
+   "yonerge": "3¹⁰⁰’ün 10’a bölümünden kalanı bulmayı sırala.",
+   "sira": [
+    "3’ün kuvvetlerinin son rakamı: 3, 9, 7, 1",
+    "Örüntü 4’lü tekrar eder.",
+    "100, 4’e tam bölünür.",
+    "Kalan 1"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.3.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Bölme",
+   "yonerge": "a sayısının 6’ya bölümünden kalan 4 ise 2a’nın 6’ya bölümünden kalanı bulmayı sırala.",
+   "sira": [
+    "a: 6k + 4",
+    "2a: 12k + 8",
+    "8’in 6’ya bölümünden kalan 2",
+    "Kalan 2"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.3.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Dokuz",
+   "metin": "4 572’nin 9’a bölümünden kalan [0] olur."
+  },
+  {
+   "kazanim": "MAT.10.3.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Son rakam",
+   "metin": "7⁴’ün son rakamı [1] olur."
+  },
+  {
+   "kazanim": "MAT.10.3.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Tek",
+   "metin": "Tek sayıların 2’ye bölümünden kalan [1] olur."
+  },
+  {
+   "kazanim": "MAT.10.3.3",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Kalan",
+   "problem": "2 023’ün 9’a bölümünden kalan kaçtır?",
+   "adimlar": [
+    "Rakamlar toplamı = 7",
+    "7’nin 9’a bölümünden kalan = 7"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Fonksiyon",
+   "ciftler": [
+    "Her x’e bir y = Fonksiyon",
+    "Bir x’e iki y = Fonksiyon değil",
+    "Dikey doğru testi = Grafiğin fonksiyon olup olmadığını sınar",
+    "Tanım kümesi = Girdilerin kümesi"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Nitel",
+   "ciftler": [
+    "Artan = x arttıkça y artar",
+    "Azalan = x arttıkça y azalır",
+    "Sıfır yeri = Grafiğin x eksenini kestiği yer",
+    "Simetri = Çift fonksiyon y eksenine göre simetrik"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Test",
+   "yonerge": "Bir grafiğin fonksiyon olup olmadığını sınamayı sırala.",
+   "sira": [
+    "Grafiği çiz.",
+    "Dikey doğrular çiz.",
+    "Her doğrunun grafiği en fazla bir noktada kestiğine bak.",
+    "Öyleyse fonksiyondur."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Tanım",
+   "yonerge": "f(x) için √(x − 2) ifadesinin tanım kümesini bulmayı sırala.",
+   "sira": [
+    "Kök içi negatif olamaz.",
+    "x − 2 ≥ 0",
+    "x ≥ 2",
+    "Tanım kümesi [2, ∞)"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Görüntü",
+   "metin": "Fonksiyonun aldığı çıktı değerlerinin kümesine görüntü [kümesi] denir."
+  },
+  {
+   "kazanim": "MAT.10.4.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Çift",
+   "metin": "y eksenine göre simetrik fonksiyonlara [çift] fonksiyon denir."
+  },
+  {
+   "kazanim": "MAT.10.4.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sıfır",
+   "metin": "Grafiğin x eksenini kestiği noktalara fonksiyonun [sıfırları|sıfır yerleri|kökleri] denir."
+  },
+  {
+   "kazanim": "MAT.10.4.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Dönüşüm",
+   "ciftler": [
+    "x² + 3 = 3 birim yukarı",
+    "(x − 2)² = 2 birim sağa",
+    "−x² = Kollar aşağı",
+    "2x² = Daha dar parabol"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Tepe",
+   "ciftler": [
+    "(x − 1)² + 4 = Tepe (1, 4)",
+    "(x + 3)² = Tepe (−3, 0)",
+    "x² − 5 = Tepe (0, −5)",
+    "−(x − 2)² + 1 = Tepe (2, 1)"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Çizim",
+   "yonerge": "(x − 2)² − 3 grafiğini çizmeyi sırala.",
+   "sira": [
+    "x² parabolünü çiz.",
+    "2 birim sağa ötele.",
+    "3 birim aşağı ötele.",
+    "Tepe noktası (2, −3)"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Genişlik",
+   "yonerge": "Parabolleri darlıktan genişliğe sırala.",
+   "sira": [
+    "4x²",
+    "2x²",
+    "x²",
+    "x²/2"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Tepe",
+   "metin": "(x + 1)² + 2 parabolünün tepe noktası (−1, [2]) olur."
+  },
+  {
+   "kazanim": "MAT.10.4.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Kol",
+   "metin": "Başkatsayı negatifse parabolün kolları [aşağı] doğrudur."
+  },
+  {
+   "kazanim": "MAT.10.4.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Simetri",
+   "metin": "x² parabolü [y] eksenine göre simetriktir."
+  },
+  {
+   "kazanim": "MAT.10.4.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Dönüşüm",
+   "ciftler": [
+    "√x + 2 = 2 birim yukarı",
+    "√(x − 3) = 3 birim sağa",
+    "−√x = x eksenine göre yansıma",
+    "√(−x) = y eksenine göre yansıma"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "√x tanım kümesi = [0, ∞)",
+    "√x görüntü kümesi = Negatif olmayan gerçek sayılar",
+    "√x artan mı = Evet, artan",
+    "√x başlangıç noktası = (0, 0)"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Çizim",
+   "yonerge": "√(x + 4) − 1 grafiğini çizmeyi sırala.",
+   "sira": [
+    "√x grafiğini çiz.",
+    "4 birim sola ötele.",
+    "1 birim aşağı ötele.",
+    "Başlangıç noktası (−4, −1)"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Değer",
+   "yonerge": "√x değerlerini küçükten büyüğe sırala.",
+   "sira": [
+    "√1",
+    "√4",
+    "√9",
+    "√16"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Tanım",
+   "metin": "√(x − 5) fonksiyonunun tanım kümesi x ≥ [5] olur."
+  },
+  {
+   "kazanim": "MAT.10.4.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Başlangıç",
+   "metin": "√x + 3 grafiğinin başlangıç noktası (0, [3]) olur."
+  },
+  {
+   "kazanim": "MAT.10.4.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Artan",
+   "metin": "Karekök fonksiyonu tanım kümesinde [artandır|artan] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.10.4.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "1/x tanım kümesi = x sıfır hariç gerçek sayılar",
+    "Dikey asimptot = x ekseni yerine y ekseni",
+    "Yatay asimptot = x ekseni",
+    "Grafik = 1. ve 3. bölgede iki kol"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Dönüşüm",
+   "ciftler": [
+    "1/(x − 2) = Dikey asimptot x: 2",
+    "1/x + 3 = Yatay asimptot y: 3",
+    "−1/x = 2. ve 4. bölgede kollar",
+    "2/x = Kollar orijinden uzaklaşır"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Asimptot",
+   "yonerge": "1/(x + 1) − 2 grafiğinin asimptotlarını bulmayı sırala.",
+   "sira": [
+    "1/x grafiğini düşün.",
+    "1 birim sola ötele: dikey asimptot x: −1",
+    "2 birim aşağı ötele: yatay asimptot y: −2",
+    "Grafiği çiz."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Değer",
+   "yonerge": "1/x değerlerini x 1, 2, 4, 8 için büyükten küçüğe sırala.",
+   "sira": [
+    "1",
+    "1/2",
+    "1/4",
+    "1/8"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Asimptot",
+   "metin": "Grafiğin yaklaştığı ama değmediği doğruya [asimptot] denir."
+  },
+  {
+   "kazanim": "MAT.10.4.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Tanım",
+   "metin": "1/x fonksiyonu x [0|sıfır] için tanımsızdır."
+  },
+  {
+   "kazanim": "MAT.10.4.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Ters",
+   "metin": "x arttıkça 1/x [azalır] ve sıfıra yaklaşır."
+  },
+  {
+   "kazanim": "MAT.10.4.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Tür",
+   "ciftler": [
+    "x = Doğrusal referans",
+    "x² = Karesel referans",
+    "√x = Karekök referans",
+    "1/x = Rasyonel referans"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Grafik",
+   "ciftler": [
+    "Düz doğru = Doğrusal",
+    "Parabol = Karesel",
+    "Yarım parabol = Karekök",
+    "Hiperbol = Rasyonel"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Tanıma",
+   "yonerge": "Bir grafiğin hangi referans fonksiyondan türediğini bulmayı sırala.",
+   "sira": [
+    "Grafiğin biçimine bak.",
+    "Referans türünü belirle.",
+    "Öteleme ve yansımaları tespit et.",
+    "Fonksiyonun kuralını yaz."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Büyüme",
+   "yonerge": "x 4 için fonksiyon değerlerini küçükten büyüğe sırala.",
+   "sira": [
+    "1/x",
+    "√x",
+    "x",
+    "x²"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Parabol",
+   "metin": "Karesel fonksiyonun grafiğine [parabol] denir."
+  },
+  {
+   "kazanim": "MAT.10.4.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Hiperbol",
+   "metin": "1/x fonksiyonunun grafiğine [hiperbol] denir."
+  },
+  {
+   "kazanim": "MAT.10.4.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Yarım",
+   "metin": "√x grafiği yatay yatmış yarım bir [parabol] gibidir."
+  },
+  {
+   "kazanim": "MAT.10.4.6",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Model",
+   "ciftler": [
+    "Serbest düşüş mesafesi = Karesel model",
+    "Hız sabitken yol = Doğrusal model",
+    "Kare alanından kenar = Karekök model",
+    "Sabit iş, işçi sayısı-süre = Rasyonel model"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.6",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Problem",
+   "ciftler": [
+    "120 km, hız v ise süre = 120/v",
+    "Kenarı x karenin alanı = x²",
+    "Alanı A karenin kenarı = √A",
+    "Saatte 60 km, t saatte yol = 60t"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.6",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Problem",
+   "yonerge": "Fonksiyonla modellenen problemi çözmeyi sırala.",
+   "sira": [
+    "Değişkenleri belirle.",
+    "Uygun referans fonksiyonu seç.",
+    "Kuralı yaz.",
+    "Çöz ve bağlamda yorumla."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.6",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Ters orantı",
+   "yonerge": "12 işçinin 10 günde bitirdiği iş, 15 işçi için kaç gün? Adımları sırala.",
+   "sira": [
+    "Toplam iş: 12 × 10 = 120 işçi-gün",
+    "Yeni süre: 120/15",
+    "8 gün",
+    "Model rasyonel fonksiyondur."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.4.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Rasyonel",
+   "metin": "İşçi sayısı ile süre arasındaki ters orantı [rasyonel] fonksiyonla modellenir."
+  },
+  {
+   "kazanim": "MAT.10.4.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Karekök",
+   "metin": "Alanı 49 m² olan karenin kenarı [7] m olur."
+  },
+  {
+   "kazanim": "MAT.10.4.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Karesel",
+   "metin": "Düşen bir cismin aldığı yol zamanla [karesel] olarak artar."
+  },
+  {
+   "kazanim": "MAT.10.4.6",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Süre",
+   "problem": "240 km yolu saatte 80 km hızla giden araç kaç saatte alır?",
+   "adimlar": [
+    "240 ÷ 80 = 3",
+    "Süre = 3"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.5.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Strateji",
+   "ciftler": [
+    "Çarpma ilkesi = Ardışık seçimlerin sayılarını çarpmak",
+    "Toplama ilkesi = Ayrık durumları toplamak",
+    "Permütasyon = Sıralı seçim",
+    "Kombinasyon = Sırasız seçim"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.5.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "3 gömlek, 4 pantolon = 12 kombin",
+    "5 kişi sıraya = 120",
+    "5’ten 2 seçim, sırasız = 10",
+    "4’ten 2 seçim, sıralı = 12"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.5.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Çarpma",
+   "yonerge": "0, 1, 2, 3, 4 rakamlarıyla rakamları farklı üç basamaklı sayı sayısını bulmayı sırala.",
+   "sira": [
+    "Yüzler: 0 olamaz, 4 seçenek",
+    "Onlar: kalan 4 seçenek",
+    "Birler: kalan 3 seçenek",
+    "4 × 4 × 3 = 48"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.5.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Faktöriyel",
+   "yonerge": "Faktöriyel değerlerini küçükten büyüğe sırala.",
+   "sira": [
+    "0!",
+    "2!",
+    "3!",
+    "4!",
+    "5!"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.5.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Faktöriyel",
+   "metin": "5! [120] olur."
+  },
+  {
+   "kazanim": "MAT.10.5.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Kombinasyon",
+   "metin": "6 kişiden 2 kişilik bir komisyon [15] farklı biçimde seçilir."
+  },
+  {
+   "kazanim": "MAT.10.5.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sıfır",
+   "metin": "0! değeri [1] olarak kabul edilir."
+  },
+  {
+   "kazanim": "MAT.10.5.1",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Şifre",
+   "problem": "Rakamları farklı 4 basamaklı kaç şifre (0 başta olabilir) oluşturulabilir?",
+   "adimlar": [
+    "10 × 9 = 90",
+    "90 × 8 × 7 = 5040"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.5.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Yapı",
+   "ciftler": [
+    "Girdi al = Okuma adımı",
+    "Hesapla = İşlem adımı",
+    "Eğer = Karar adımı",
+    "Tekrarla = Döngü"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.5.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Fonksiyonel",
+   "ciftler": [
+    "f(g(x)) = Bileşke",
+    "Önce g, sonra f = Bileşkenin işlem sırası",
+    "f⁻¹ = Ters fonksiyon",
+    "Adım adım değerlendirme = Algoritmik hesap"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.5.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Bileşke",
+   "yonerge": "f(x): 2x + 1, g(x): x² için f(g(3)) bulmayı sırala.",
+   "sira": [
+    "Önce g(3): 9",
+    "Sonra f(9)",
+    "2 × 9 + 1",
+    "19"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.5.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Ters",
+   "yonerge": "f(x): 3x − 6 fonksiyonunun tersini bulmayı sırala.",
+   "sira": [
+    "y: 3x − 6 yaz.",
+    "x’i yalnız bırak: x: (y + 6)/3",
+    "x ve y’yi değiştir.",
+    "f⁻¹(x): (x + 6)/3"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.5.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Bileşke",
+   "metin": "f(g(x)) ifadesinde önce [g] uygulanır."
+  },
+  {
+   "kazanim": "MAT.10.5.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Değer",
+   "metin": "f(x): x + 4 ise f(f(1)) [9] olur."
+  },
+  {
+   "kazanim": "MAT.10.5.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Ters",
+   "metin": "Bir fonksiyonun tersi girdiyle çıktının [yerini|yer] değiştirir."
+  },
+  {
+   "kazanim": "MAT.10.6.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Uzaklık",
+   "ciftler": [
+    "(0, 0) ile (3, 4) = 5",
+    "(1, 2) ile (7, 10) = 10",
+    "(−1, 0) ile (2, 0) = 3",
+    "(0, 0) ile (5, 12) = 13"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.6.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Orta nokta",
+   "ciftler": [
+    "(2, 4) ile (6, 8) = (4, 6)",
+    "(−2, 0) ile (2, 4) = (0, 2)",
+    "(1, 1) ile (5, 7) = (3, 4)",
+    "(0, 0) ile (10, 6) = (5, 3)"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.6.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Uzaklık",
+   "yonerge": "A(1, 1) ile B(7, 9) arasındaki uzaklığı bulmayı sırala.",
+   "sira": [
+    "x farkı: 6",
+    "y farkı: 8",
+    "Kareler toplamı: 36 + 64",
+    "√100 = 10"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.6.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Bölme",
+   "yonerge": "A(0, 0), B(6, 9) doğru parçasını 1:2 oranında bölen noktayı bulmayı sırala.",
+   "sira": [
+    "Toplam pay: 3",
+    "x: 6 × 1/3 = 2",
+    "y: 9 × 1/3 = 3",
+    "Nokta (2, 3)"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.6.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Orta",
+   "metin": "(4, −2) ile (8, 6) noktalarının orta noktası (6, [2]) olur."
+  },
+  {
+   "kazanim": "MAT.10.6.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Uzaklık",
+   "metin": "(2, 3) ile (5, 7) arasındaki uzaklık [5] olur."
+  },
+  {
+   "kazanim": "MAT.10.6.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Orijin",
+   "metin": "(−6, 8) noktasının orijine uzaklığı [10] olur."
+  },
+  {
+   "kazanim": "MAT.10.6.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Eğim",
+   "ciftler": [
+    "(1, 2) ve (3, 6) = Eğim 2",
+    "(0, 5) ve (5, 0) = Eğim −1",
+    "(2, 3) ve (6, 3) = Eğim 0",
+    "Dikey doğru = Eğim tanımsız"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.6.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Durum",
+   "ciftler": [
+    "Eğimler eşit = Paralel",
+    "Eğimlerin çarpımı −1 = Dik",
+    "Eğim pozitif = Artan doğru",
+    "Eğim negatif = Azalan doğru"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.6.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Denklem",
+   "yonerge": "(2, 1) noktasından geçen, eğimi 3 olan doğrunun denklemini bulmayı sırala.",
+   "sira": [
+    "Nokta-eğim biçimi: y − 1 ile 3(x − 2) eşit",
+    "Dağıt: y − 1 ile 3x − 6 eşit",
+    "y’yi yalnız bırak.",
+    "y: 3x − 5"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.6.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Dik",
+   "yonerge": "Eğimi 2 olan doğruya dik doğrunun eğimini bulmayı sırala.",
+   "sira": [
+    "Diklik koşulu: eğimler çarpımı −1",
+    "2 × m ile −1 eşit",
+    "m: −1/2",
+    "Kontrol et."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.6.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Paralel",
+   "metin": "Paralel doğruların eğimleri [eşittir|eşit] olarak bulunur."
+  },
+  {
+   "kazanim": "MAT.10.6.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Dik",
+   "metin": "Eğimi 4 olan doğruya dik doğrunun eğimi [−1/4|-1/4] olur."
+  },
+  {
+   "kazanim": "MAT.10.6.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Kesim",
+   "metin": "y: 2x + 7 doğrusu y eksenini (0, [7]) noktasında keser."
+  },
+  {
+   "kazanim": "MAT.10.6.2",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Eğim",
+   "problem": "(1, 3) ve (5, 11) noktalarından geçen doğrunun eğimi kaçtır?",
+   "adimlar": [
+    "y farkı (11 − 3) kaçtır? = 8",
+    "8 ÷ 4 = 2"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.7.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Koşullu",
+   "ciftler": [
+    "P(A|B) = B olduğunda A’nın olasılığı",
+    "P(A ∩ B) ÷ P(B) = P(A|B)",
+    "Bağımsız olaylar = P(A|B) ile P(A) eşit",
+    "Örnek uzayın daralması = Koşullu olasılığın özü"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.7.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Zar çift geldi, 2’den büyük olma = 2/3",
+    "Zar 4’ten büyük geldi, çift olma = 1/2",
+    "İki çocuktan biri kız, ikisi de kız = 1/3",
+    "Kart kırmızı, as olma = 1/13"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.7.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "Zar 3’ten büyük geldiğine göre asal olma olasılığını bulmayı sırala.",
+   "sira": [
+    "Yeni örnek uzay: {4, 5, 6}",
+    "Asal olanlar: {5}",
+    "Olasılık 1/3",
+    "Sonucu yorumla."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.7.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Tablo",
+   "yonerge": "İki yönlü tablodan koşullu olasılık bulmayı sırala.",
+   "sira": [
+    "Koşul olan grubu belirle.",
+    "O grubun toplamını al.",
+    "İstenen durumun o gruptaki sayısını bul.",
+    "Oranı hesapla."
+   ]
+  },
+  {
+   "kazanim": "MAT.10.7.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Daralma",
+   "metin": "Koşullu olasılıkta örnek uzay [daralır|küçülür] ve yalnız koşulu sağlayanlar kalır."
+  },
+  {
+   "kazanim": "MAT.10.7.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Bağımsız",
+   "metin": "P(A|B) ile P(A) eşitse A ve B [bağımsız] olaylardır."
+  },
+  {
+   "kazanim": "MAT.10.7.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Zar",
+   "metin": "Zar tek geldiğine göre 3 olma olasılığı [1/3] olur."
+  },
+  {
+   "kazanim": "MAT.10.7.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Bağımlı",
+   "ciftler": [
+    "Torbadan geri koymadan çekme = Bağımlı olaylar",
+    "Geri koyarak çekme = Bağımsız olaylar",
+    "Ağaç diyagramı = Ardışık olayları gösterir",
+    "Çarpma kuralı = P(A ∩ B) için P(A) × P(B|A)"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.7.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "3 kırmızı 2 mavi, geri koymadan iki kırmızı = 3/10",
+    "Geri koyarak iki kırmızı = 9/25",
+    "52 karttan iki as, geri koymadan = 1/221",
+    "İki zar ikisi de 6 = 1/36"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.7.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Ağaç",
+   "yonerge": "4 beyaz 6 siyah toptan geri koymadan iki beyaz çekme olasılığını sırala.",
+   "sira": [
+    "İlk çekilişte beyaz: 4/10",
+    "Kalan 3 beyaz, 9 top",
+    "İkinci beyaz: 3/9",
+    "Çarp: 12/90, yani 2/15"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.7.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştır",
+   "yonerge": "Olasılıkları küçükten büyüğe sırala (5 topun 2’si kırmızı, iki kırmızı çekme).",
+   "sira": [
+    "Geri koymadan: 1/10",
+    "Geri koyarak: 4/25",
+    "Tek çekilişte kırmızı: 2/5"
+   ]
+  },
+  {
+   "kazanim": "MAT.10.7.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Bağımlı",
+   "metin": "Birinin sonucu diğerini etkileyen olaylara [bağımlı] olaylar denir."
+  },
+  {
+   "kazanim": "MAT.10.7.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Ağaç",
+   "metin": "Ardışık olayların olasılıklarını göstermek için [ağaç] diyagramı kullanılır."
+  },
+  {
+   "kazanim": "MAT.10.7.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Çarpma",
+   "metin": "Ardışık olayların birlikte gerçekleşme olasılığı olasılıkların [çarpımıdır|çarpımı] olarak bulunur."
+  },
+  {
+   "kazanim": "MAT.10.7.2",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Kart",
+   "problem": "10 kartın 3’ü yıldızlı. Geri koymadan çekilen iki kartın ikisinin de yıldızlı olma olasılığı kaçta birdir?",
+   "adimlar": [
+    "3/10 × 2/9 = 6/90",
+    "Payda (1/x biçiminde x) = 15"
+   ]
+  }
+ ]
+}
