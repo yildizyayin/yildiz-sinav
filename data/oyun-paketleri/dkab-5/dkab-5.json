@@ -1,0 +1,1292 @@
+{
+ "paket": "5. sınıf Din Kültürü ve Ahlak Bilgisi · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "DKAB.5.1.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Düzen",
+   "ciftler": [
+    "Gece ve gündüz = Dünyanın kendi ekseninde dönmesi",
+    "Mevsimler = Dünyanın Güneş etrafında dönmesi",
+    "Gelgit = Ay’ın çekim etkisi",
+    "Su döngüsü = Buharlaşma, yağış, akış"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Ölçü",
+   "ciftler": [
+    "Dünya’nın Güneş’e uzaklığı = Canlı yaşamına uygun",
+    "Atmosfer = Zararlı ışınlardan koruma",
+    "Yerçekimi = Her şeyi yerinde tutma",
+    "Oksijen oranı = Solunuma uygun"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Su döngüsü",
+   "yonerge": "Su döngüsünü sırala.",
+   "sira": [
+    "Denizlerden su buharlaşır.",
+    "Bulutlar oluşur.",
+    "Yağmur ve kar yağar.",
+    "Sular akarak denizlere döner."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Akıl yürütme",
+   "yonerge": "Evrendeki düzenden çıkarım yapmanın adımlarını sırala.",
+   "sira": [
+    "Bir düzeni gözlemle.",
+    "Bu düzenin ölçülü olduğunu fark et.",
+    "Düzende bir aksama olsaydı ne olacağını düşün.",
+    "Düzenin bir yaratıcısı olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Gece",
+   "metin": "Gece ve gündüz Dünya’nın kendi [ekseninde|ekseni] dönmesiyle oluşur."
+  },
+  {
+   "kazanim": "DKAB.5.1.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ölçü",
+   "metin": "Evrendeki her şey belli bir [ölçüyle|ölçü] yaratılmıştır."
+  },
+  {
+   "kazanim": "DKAB.5.1.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Atmosfer",
+   "metin": "Dünya’yı zararlı ışınlardan koruyan hava katmanına [atmosfer] denir."
+  },
+  {
+   "kazanim": "DKAB.5.1.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Gözlem",
+   "ciftler": [
+    "Arıların peteği = Altıgen düzen",
+    "Kuşların göçü = Yönlerini şaşırmadan yolculuk",
+    "Tohumun filizlenmesi = Hayatın yenilenmesi",
+    "İnsan bedeni = Organların uyumu"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Ayet",
+   "ciftler": [
+    "\"O, yedi göğü tabaka tabaka yarattı.\" = Evrendeki düzen",
+    "Gökyüzü ve yer = Allah’ın varlığının delilleri",
+    "\"Göklerde ve yerde iki ilah olsaydı düzen bozulurdu.\" = Allah’ın birliği",
+    "Gece ile gündüzün art arda gelmesi = Akıl sahipleri için işaretler"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Tohum",
+   "yonerge": "Tohumun ağaca dönüşmesini sırala.",
+   "sira": [
+    "Tohum toprağa düşer.",
+    "Su ile filizlenir.",
+    "Fidan olur.",
+    "Meyve veren ağaca dönüşür."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Gözleme dayalı tahmin yürütmenin adımlarını sırala.",
+   "sira": [
+    "Doğada bir düzeni gözlemle.",
+    "Bu düzenin nasıl işlediğini incele.",
+    "Düzenin sürekliliğini fark et.",
+    "Allah’ın varlığı ve birliğine dair tahmin yürüt."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Petek",
+   "metin": "Arılar peteklerini [altıgen] biçiminde yapar."
+  },
+  {
+   "kazanim": "DKAB.5.1.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Birlik",
+   "metin": "Evrendeki tek düzen Allah’ın [birliğine|birliği] işaret eder."
+  },
+  {
+   "kazanim": "DKAB.5.1.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Uyum",
+   "metin": "İnsan bedenindeki organlar [uyum] içinde çalışır."
+  },
+  {
+   "kazanim": "DKAB.5.1.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Esmaü’l-Hüsna",
+   "ciftler": [
+    "Er-Rahman = Dünyada bütün canlılara merhamet eden",
+    "El-Halık = Yaratan",
+    "Er-Rezzak = Rızık veren",
+    "El-Alîm = Her şeyi bilen"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "İsim 2",
+   "ciftler": [
+    "Es-Semi = Her şeyi işiten",
+    "El-Basîr = Her şeyi gören",
+    "El-Gafûr = Bağışlayan",
+    "El-Adl = Adaletli olan"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Allah’ın güzel isimleri hakkında bilgi toplamanın adımlarını sırala.",
+   "sira": [
+    "Bir isim seç.",
+    "Anlamını araştır.",
+    "Bu ismin evrendeki yansımalarını bul.",
+    "Kısa bir kart hazırla."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Yansıma",
+   "yonerge": "Rezzak isminin yansımasını sırala.",
+   "sira": [
+    "Allah yağmuru yağdırır.",
+    "Toprak ürün verir.",
+    "Canlılar beslenir.",
+    "Biz de nimeti paylaşırız."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "İsimler",
+   "metin": "Allah’ın güzel isimlerine [Esmaü’l-Hüsna|Esmaül Hüsna] denir."
+  },
+  {
+   "kazanim": "DKAB.5.1.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Halık",
+   "metin": "\"Yaratan\" anlamındaki isim [Halık|El-Halık] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.5.1.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Alîm",
+   "metin": "Her şeyi bilen anlamındaki isim [Alîm|Alim|El-Alîm] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.5.1.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "İhlas",
+   "ciftler": [
+    "Kul hüvallâhü ehad = De ki: O Allah birdir",
+    "Allâhü’s-samed = Allah sameddir, her şey O’na muhtaçtır",
+    "Lem yelid ve lem yûled = O doğurmamış ve doğmamıştır",
+    "Ve lem yekün lehû küfüven ehad = Hiçbir şey O’na denk değildir"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "İhlas = Samimiyet ve içtenlik",
+    "Ayet sayısı = 4",
+    "Konusu = Allah’ın birliği",
+    "Samed = Hiçbir şeye muhtaç olmayan"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "İhlas suresinin anlamını sırala.",
+   "sira": [
+    "De ki: O Allah birdir.",
+    "Allah sameddir.",
+    "O doğurmamış ve doğmamıştır.",
+    "Hiçbir şey O’na denk değildir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "İhlas suresini okuma sırasına göre düzenle.",
+   "sira": [
+    "Kul hüvallâhü ehad",
+    "Allâhü’s-samed",
+    "Lem yelid ve lem yûled",
+    "Ve lem yekün lehû küfüven ehad"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.1.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ayet",
+   "metin": "İhlas suresi [4|dört] ayettir."
+  },
+  {
+   "kazanim": "DKAB.5.1.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Konu",
+   "metin": "İhlas suresinin ana konusu Allah’ın [birliğidir|birliği] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.5.1.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Anlam",
+   "metin": "\"İhlas\" kelimesi [samimiyet|içtenlik] anlamına gelir."
+  },
+  {
+   "kazanim": "DKAB.5.2.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Namaz",
+   "ciftler": [
+    "Farz = Yapılması kesin emredilen",
+    "Vacip = Farz kadar kesin olmayan ama gerekli",
+    "Sünnet = Peygamberimizin yaptığı",
+    "Vakit = Namazın kılındığı zaman dilimi"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Vakit",
+   "ciftler": [
+    "Sabah namazı = Güneş doğmadan",
+    "Öğle namazı = Güneş tepeden batıya kayınca",
+    "İkindi namazı = Öğleden sonra",
+    "Yatsı namazı = Gece karanlığında"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Vakitler",
+   "yonerge": "Beş vakit namazı gün içindeki sırasına koy.",
+   "sira": [
+    "Sabah",
+    "Öğle",
+    "İkindi",
+    "Akşam",
+    "Yatsı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Hazırlık",
+   "yonerge": "Namaza hazırlığı sırala.",
+   "sira": [
+    "Beden ve elbise temizliği",
+    "Abdest alma",
+    "Kıbleye yönelme",
+    "Niyet etme"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Beş",
+   "metin": "Günde [beş|5] vakit namaz kılınır."
+  },
+  {
+   "kazanim": "DKAB.5.2.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kıble",
+   "metin": "Namaz kılarken [Kâbe’ye|Kabe’ye|Kıbleye] yönelinir."
+  },
+  {
+   "kazanim": "DKAB.5.2.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Farz",
+   "metin": "Yapılması kesin olarak emredilen ibadetlere [farz] denir."
+  },
+  {
+   "kazanim": "DKAB.5.2.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Hareket",
+   "ciftler": [
+    "Kıyam = Ayakta durmak",
+    "Rükû = Eğilmek",
+    "Secde = Alnı yere koymak",
+    "Ka’de = Oturmak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Söz",
+   "ciftler": [
+    "İftitah tekbiri = Allahu ekber diyerek başlamak",
+    "Kıraat = Ayakta Kur’an okumak",
+    "Selam = Sağa ve sola selam vererek bitirmek",
+    "Teşehhüt = Oturuşta Tahiyyat okumak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Rekât",
+   "yonerge": "Bir rekâtın hareketlerini sırala.",
+   "sira": [
+    "Kıyam",
+    "Rükû",
+    "Kavme (doğrulma)",
+    "Secde",
+    "İkinci secde"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Bitiş",
+   "yonerge": "Namazın bitişini sırala.",
+   "sira": [
+    "Son oturuşa geçilir.",
+    "Tahiyyat, Salli, Barik ve Rabbena okunur.",
+    "Sağa selam verilir.",
+    "Sola selam verilir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Başlama",
+   "metin": "Namaza \"Allahu ekber\" diyerek başlamaya iftitah [tekbiri|tekbir] denir."
+  },
+  {
+   "kazanim": "DKAB.5.2.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Eğilme",
+   "metin": "Namazda eğilmeye [rükû|rüku] denir."
+  },
+  {
+   "kazanim": "DKAB.5.2.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Secde",
+   "metin": "Alnı yere koyarak yapılan harekete [secde] denir."
+  },
+  {
+   "kazanim": "DKAB.5.2.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Düzen = Günü vakitlere göre planlama",
+    "Temizlik = Abdestle beden temizliği",
+    "Huzur = Allah’ı anmanın verdiği iç rahatlığı",
+    "Kardeşlik = Cemaatle omuz omuza durmak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Ayet",
+   "ciftler": [
+    "\"Namaz hayasızlıktan ve kötülükten alıkoyar.\" = Ahlaka etkisi",
+    "\"Kalpler ancak Allah’ı anmakla huzur bulur.\" = Manevi etki",
+    "Cemaat = Toplumsal birlik",
+    "Cuma namazı = Haftalık buluşma"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Düşünme",
+   "yonerge": "Namazın hayata etkisini düşünmenin adımlarını sırala.",
+   "sira": [
+    "Namazın vakitlerini düşün.",
+    "Günün düzenine etkisini fark et.",
+    "Davranışlara etkisini düşün.",
+    "Toplumsal etkisini değerlendir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Cuma",
+   "yonerge": "Cuma namazına gidişi sırala.",
+   "sira": [
+    "Gusül abdesti alınır.",
+    "Temiz giysiler giyilir.",
+    "Camiye erken gidilir.",
+    "Hutbe dinlenir ve namaz kılınır."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Huzur",
+   "metin": "Kalpler ancak Allah’ı anmakla [huzur] bulur."
+  },
+  {
+   "kazanim": "DKAB.5.2.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Cemaat",
+   "metin": "Namazın birlikte kılınmasına [cemaat] ile namaz denir."
+  },
+  {
+   "kazanim": "DKAB.5.2.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Cuma",
+   "metin": "Haftada bir cemaatle kılınan namaz [Cuma] namazıdır."
+  },
+  {
+   "kazanim": "DKAB.5.2.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Tahiyyat",
+   "ciftler": [
+    "Et-tahiyyâtü lillâhi ve’s-salavâtü ve’t-tayyibât = Bütün tazimler, dualar ve güzel sözler Allah’adır",
+    "Es-selâmü aleyke eyyühe’n-nebiyyü = Ey Peygamber! Allah’ın selamı senin üzerine olsun",
+    "Es-selâmü aleynâ ve alâ ibâdillâhi’s-sâlihîn = Selam bizim üzerimize ve Allah’ın salih kullarının üzerine olsun",
+    "Eşhedü en lâ ilâhe illallah = Şahitlik ederim ki Allah’tan başka ilah yoktur"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Tahiyyat = Selamlama, saygı",
+    "Oturuş = Okunduğu yer",
+    "Salih kul = İyi ve dürüst insan",
+    "Şehadet = Duanın sonundaki tanıklık"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Tahiyyat duasının anlamını sırala.",
+   "sira": [
+    "Bütün tazimler, dualar ve güzel sözler Allah’adır.",
+    "Ey Peygamber! Allah’ın selamı, rahmeti ve bereketi senin üzerine olsun.",
+    "Selam bizim ve salih kulların üzerine olsun.",
+    "Şahitlik ederim ki Allah’tan başka ilah yoktur ve Muhammed O’nun kulu ve elçisidir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Tahiyyat duasını okuma sırasına göre düzenle.",
+   "sira": [
+    "Et-tahiyyâtü lillâhi ve’s-salavâtü ve’t-tayyibât",
+    "Es-selâmü aleyke eyyühe’n-nebiyyü ve rahmetullâhi ve berakâtüh",
+    "Es-selâmü aleynâ ve alâ ibâdillâhi’s-sâlihîn",
+    "Eşhedü en lâ ilâhe illallah ve eşhedü enne Muhammeden abdühû ve resûlüh"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.2.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Yer",
+   "metin": "Tahiyyat duası namazda [oturuşta|oturuş|ka’dede] okunur."
+  },
+  {
+   "kazanim": "DKAB.5.2.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Selam",
+   "metin": "Tahiyyat’ta Peygamberimize [selam] gönderilir."
+  },
+  {
+   "kazanim": "DKAB.5.2.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Salih",
+   "metin": "İyi ve dürüst kullara [salih] kul denir."
+  },
+  {
+   "kazanim": "DKAB.5.3.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Yapı",
+   "ciftler": [
+    "Ayet = Kur’an’ın en küçük bölümü",
+    "Sure = Ayetlerden oluşan bölüm",
+    "Cüz = Yaklaşık 20 sayfalık bölüm",
+    "Hizb = Cüzün dörtte biri"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Sayı",
+   "ciftler": [
+    "Sure sayısı = 114",
+    "Cüz sayısı = 30",
+    "En uzun sure = Bakara",
+    "En kısa sure = Kevser"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Büyüklük",
+   "yonerge": "Kur’an’ın bölümlerini küçükten büyüğe sırala.",
+   "sira": [
+    "Ayet",
+    "Hizb",
+    "Cüz",
+    "Mushaf (Kur’an’ın tamamı)"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Sıra",
+   "yonerge": "Kur’an’ın başındaki sureleri sırala.",
+   "sira": [
+    "Fatiha",
+    "Bakara",
+    "Âl-i İmran",
+    "Nisa"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Sure",
+   "metin": "Kur’an-ı Kerim [114] sureden oluşur."
+  },
+  {
+   "kazanim": "DKAB.5.3.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Cüz",
+   "metin": "Kur’an-ı Kerim [30] cüzdür."
+  },
+  {
+   "kazanim": "DKAB.5.3.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ayet",
+   "metin": "Kur’an’ın en küçük bölümüne [ayet] denir."
+  },
+  {
+   "kazanim": "DKAB.5.3.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "Vahiy = Allah’ın peygamberine bildirmesi",
+    "Cebrail = Vahiy meleği",
+    "Kadir Gecesi = İndirilmeye başlandığı gece",
+    "23 yıl = İndirilme süresi"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Yer",
+   "ciftler": [
+    "Hira Mağarası = İlk vahyin geldiği yer",
+    "Mekke = Mekki surelerin indiği şehir",
+    "Medine = Medeni surelerin indiği şehir",
+    "İlk inen ayetler = Alak suresinin ilk ayetleri"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Vahiy",
+   "yonerge": "İlk vahyin gelişini sırala.",
+   "sira": [
+    "Peygamberimiz Hira Mağarası’nda düşünüyordu.",
+    "Cebrail geldi.",
+    "\"Oku!\" emri geldi.",
+    "Alak suresinin ilk ayetleri indi."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Koruma",
+   "yonerge": "Kur’an’ın korunmasını sırala.",
+   "sira": [
+    "Ayetler indikçe yazıldı ve ezberlendi.",
+    "Hz. Ebubekir döneminde bir araya getirildi.",
+    "Hz. Osman döneminde çoğaltıldı.",
+    "Günümüze aynen ulaştı."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Hira",
+   "metin": "İlk vahiy [Hira] Mağarası’nda geldi."
+  },
+  {
+   "kazanim": "DKAB.5.3.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Oku",
+   "metin": "İlk inen ayet \"[Oku]!\" emriyle başlar."
+  },
+  {
+   "kazanim": "DKAB.5.3.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kadir",
+   "metin": "Kur’an’ın indirilmeye başlandığı gece [Kadir] Gecesi’dir."
+  },
+  {
+   "kazanim": "DKAB.5.3.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Konu",
+   "ciftler": [
+    "İnanç = Allah’a ve ahirete iman",
+    "İbadet = Namaz, oruç, zekât, hac",
+    "Ahlak = Doğruluk, adalet, merhamet",
+    "Kıssa = Peygamberlerin hayatından öğütler"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "İhlas suresi = İnanç",
+    "\"Namazı kılın, zekâtı verin.\" = İbadet",
+    "\"Anne babaya iyilik edin.\" = Ahlak",
+    "Hz. Yusuf’un hayatı = Kıssa"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Kur’an ayetlerini konularına göre sınıflandırmayı sırala.",
+   "sira": [
+    "Ayeti oku.",
+    "Ne anlattığını belirle.",
+    "Ana konu başlığını seç.",
+    "Ayeti o gruba yerleştir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Konu",
+   "yonerge": "Kur’an’ın ana konularını kalpten davranışa doğru sırala.",
+   "sira": [
+    "İnanç",
+    "İbadet",
+    "Ahlak",
+    "Toplumsal ilişkiler"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kıssa",
+   "metin": "Peygamberlerin hayatından anlatılan öğütlü olaylara [kıssa] denir."
+  },
+  {
+   "kazanim": "DKAB.5.3.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ahlak",
+   "metin": "\"Anne babaya iyilik edin.\" ayeti [ahlak] konusuyla ilgilidir."
+  },
+  {
+   "kazanim": "DKAB.5.3.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "İbadet",
+   "metin": "Namaz, oruç ve zekât [ibadet] konusuna girer."
+  },
+  {
+   "kazanim": "DKAB.5.3.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kevser",
+   "ciftler": [
+    "İnnâ a’taynâke’l-kevser = Şüphesiz biz sana Kevser’i verdik",
+    "Fesalli li-rabbike ve’nhar = Rabbin için namaz kıl ve kurban kes",
+    "İnne şânieke hüve’l-ebter = Asıl soyu kesik olan sana buğzedendir",
+    "Kevser = Bol nimet, cennette bir ırmak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Ayet sayısı = 3",
+    "En kısa sure = Kevser",
+    "İndiği yer = Mekke",
+    "Teselli = Peygamberimizin oğlu vefat edince indi"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Kevser suresinin anlamını sırala.",
+   "sira": [
+    "Şüphesiz biz sana Kevser’i verdik.",
+    "Öyleyse Rabbin için namaz kıl.",
+    "Ve kurban kes.",
+    "Asıl soyu kesik olan, sana buğzedendir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Kevser suresini okuma sırasına göre düzenle.",
+   "sira": [
+    "İnnâ a’taynâke’l-kevser",
+    "Fesalli li-rabbike ve’nhar",
+    "İnne şânieke hüve’l-ebter"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.3.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ayet",
+   "metin": "Kevser suresi [3|üç] ayettir."
+  },
+  {
+   "kazanim": "DKAB.5.3.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kısa",
+   "metin": "Kur’an’ın en kısa suresi [Kevser] suresidir."
+  },
+  {
+   "kazanim": "DKAB.5.3.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kurban",
+   "metin": "Kevser suresinde namaz kılmak ve [kurban] kesmek emredilir."
+  },
+  {
+   "kazanim": "DKAB.5.4.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "Sıdk = Doğruluk",
+    "Emanet = Güvenilirlik",
+    "Fetanet = Akıllılık",
+    "İsmet = Günahtan korunmuşluk"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.4.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Görev",
+   "ciftler": [
+    "Tebliğ = Vahyi insanlara bildirmek",
+    "Örnek olmak = Dini yaşayarak göstermek",
+    "Açıklamak = Vahyi anlatmak",
+    "Uyarmak = İyiye çağırıp kötüden sakındırmak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.4.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Akıl yürütme",
+   "yonerge": "Peygamber gönderilmesinin gerekliliği üzerine akıl yürütmeyi sırala.",
+   "sira": [
+    "İnsan doğru yolu bilmek ister.",
+    "Akıl her şeyi tek başına bilemez.",
+    "Allah rehber olarak peygamber gönderir.",
+    "Peygamber vahyi bildirip örnek olur."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.4.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "İlk son",
+   "yonerge": "Peygamberleri tarih sırasına koy.",
+   "sira": [
+    "Hz. Âdem",
+    "Hz. Nuh",
+    "Hz. İbrahim",
+    "Hz. Musa",
+    "Hz. İsa",
+    "Hz. Muhammed"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.4.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "İlk",
+   "metin": "İlk peygamber Hz. [Âdem|Adem] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.5.4.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Son",
+   "metin": "Son peygamber Hz. [Muhammed] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.5.4.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Tebliğ",
+   "metin": "Vahyi insanlara bildirmeye [tebliğ] denir."
+  },
+  {
+   "kazanim": "DKAB.5.4.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kıssa",
+   "ciftler": [
+    "Hz. Yusuf = Kardeşlerini affetti",
+    "Hz. Eyüp = Sabır",
+    "Hz. İbrahim = Allah’a teslimiyet",
+    "Hz. Musa = Zulme karşı durmak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.4.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Öğüt",
+   "ciftler": [
+    "Affetmek = Kini bırakmak",
+    "Sabretmek = Zorlukta yılmamak",
+    "Doğruluk = Her durumda doğruyu söylemek",
+    "Tevekkül = Çalıştıktan sonra Allah’a güvenmek"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.4.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Yusuf",
+   "yonerge": "Hz. Yusuf kıssasını sırala.",
+   "sira": [
+    "Kardeşleri onu kuyuya attı.",
+    "Mısır’a götürüldü.",
+    "Mısır’da yönetici oldu.",
+    "Kardeşlerini affetti."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.4.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Sentez",
+   "yonerge": "Kıssalardan öğüt çıkarmanın adımlarını sırala.",
+   "sira": [
+    "Kıssayı oku.",
+    "Olayların sırasını belirle.",
+    "Peygamberin davranışını incele.",
+    "Kendi hayatın için bir öğüt yaz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.4.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Af",
+   "metin": "Kardeşlerini affeden peygamber Hz. [Yusuf] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.5.4.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Tevekkül",
+   "metin": "Çalıştıktan sonra sonucu Allah’a bırakmaya [tevekkül] denir."
+  },
+  {
+   "kazanim": "DKAB.5.4.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kıssa",
+   "metin": "Kur’an’da peygamberlerin hayatından anlatılan olaylara [kıssa] denir."
+  },
+  {
+   "kazanim": "DKAB.5.4.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kureyş",
+   "ciftler": [
+    "Li-îlâfi Kureyş = Kureyş’e kolaylaştırıldığı için",
+    "Îlâfihim rihlete’ş-şitâi ve’s-sayf = Kış ve yaz yolculuğu onlara kolaylaştırıldığı için",
+    "Felya’büdû rabbe hâze’l-beyt = Bu evin (Kâbe’nin) Rabbine ibadet etsinler",
+    "Ellezî at’amehüm min cû’in ve âmenehüm min havf = O ki onları açlıktan doyurdu ve korkudan emin kıldı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.4.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Kureyş = Mekke’deki kabile",
+    "Kış yolculuğu = Yemen’e",
+    "Yaz yolculuğu = Şam’a",
+    "Ayet sayısı = 4"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.4.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Kureyş suresinin anlamını sırala.",
+   "sira": [
+    "Kureyş’e kolaylaştırıldığı için",
+    "Kış ve yaz yolculuğu kolaylaştırıldığı için",
+    "Bu evin Rabbine ibadet etsinler.",
+    "O ki onları açlıktan doyurdu, korkudan emin kıldı."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.4.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Kureyş suresini okuma sırasına göre düzenle.",
+   "sira": [
+    "Li-îlâfi Kureyş",
+    "Îlâfihim rihlete’ş-şitâi ve’s-sayf",
+    "Felya’büdû rabbe hâze’l-beyt",
+    "Ellezî at’amehüm min cû’in ve âmenehüm min havf"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.4.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kabile",
+   "metin": "Kureyş, [Mekke’deki|Mekke] bir kabiledir."
+  },
+  {
+   "kazanim": "DKAB.5.4.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ev",
+   "metin": "Surede geçen \"bu ev\" [Kâbe’dir|Kâbe|Kabe] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.5.4.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ayet",
+   "metin": "Kureyş suresi [4|dört] ayettir."
+  },
+  {
+   "kazanim": "DKAB.5.5.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Mimari",
+   "ciftler": [
+    "Cami = Müslümanların ibadet yeri",
+    "Medrese = Eğitim kurumu",
+    "Kervansaray = Yolcuların konaklama yeri",
+    "Darüşşifa = Hastane"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.5.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Unsur",
+   "ciftler": [
+    "Kubbe = Yapının üstündeki yarım küre örtü",
+    "Minare = Ezanın okunduğu kule",
+    "Çini = Süslemede kullanılan renkli seramik",
+    "Hat = Güzel yazı sanatı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.5.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Çözümleme",
+   "yonerge": "Dinin mimariye etkisini çözümlemenin adımlarını sırala.",
+   "sira": [
+    "Bir yapı seç.",
+    "Kullanım amacını belirle.",
+    "Mimari unsurlarını incele.",
+    "Dinî inancın bu unsurlara etkisini açıkla."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.5.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Külliye",
+   "yonerge": "Bir külliyedeki yapıları ibadetten hizmete doğru sırala.",
+   "sira": [
+    "Cami",
+    "Medrese",
+    "İmaret",
+    "Kervansaray"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.5.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Külliye",
+   "metin": "Cami çevresinde kurulan yapılar topluluğuna [külliye] denir."
+  },
+  {
+   "kazanim": "DKAB.5.5.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Minare",
+   "metin": "Ezanın okunduğu yüksek kuleye [minare] denir."
+  },
+  {
+   "kazanim": "DKAB.5.5.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Çini",
+   "metin": "Renkli desenli seramik süslemeye [çini] denir."
+  },
+  {
+   "kazanim": "DKAB.5.5.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Bölüm",
+   "ciftler": [
+    "Mihrap = İmamın namaz kıldırdığı yer",
+    "Minber = Cuma hutbesinin okunduğu merdivenli yer",
+    "Kürsü = Vaaz verilen yer",
+    "Şadırvan = Abdest alınan yer"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.5.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Bölüm 2",
+   "ciftler": [
+    "Mahfil = Müezzinin bulunduğu yüksek yer",
+    "Son cemaat yeri = Caminin giriş önündeki bölüm",
+    "Avlu = Caminin çevresindeki açık alan",
+    "Kubbe = Caminin üst örtüsü"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.5.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Giriş",
+   "yonerge": "Camiye girerken geçilen yerleri sırala.",
+   "sira": [
+    "Avlu",
+    "Şadırvan",
+    "Son cemaat yeri",
+    "Harim (iç mekân)"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.5.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Cuma",
+   "yonerge": "Cuma namazında kullanılan bölümleri sırala.",
+   "sira": [
+    "Müezzin mahfilde ezan okur.",
+    "İmam minberde hutbe okur.",
+    "İmam mihraba geçer.",
+    "Cemaatle namaz kılınır."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.5.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Mihrap",
+   "metin": "İmamın namaz kıldırdığı yere [mihrap] denir."
+  },
+  {
+   "kazanim": "DKAB.5.5.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Minber",
+   "metin": "Hutbenin okunduğu merdivenli yere [minber] denir."
+  },
+  {
+   "kazanim": "DKAB.5.5.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Şadırvan",
+   "metin": "Caminin avlusunda abdest alınan yere [şadırvan] denir."
+  },
+  {
+   "kazanim": "DKAB.5.5.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Cami",
+   "ciftler": [
+    "Selimiye Camii = Edirne, Mimar Sinan",
+    "Süleymaniye Camii = İstanbul, Mimar Sinan",
+    "Sultanahmet Camii = Mavi camii olarak bilinir",
+    "Divriği Ulu Camii = Sivas, UNESCO listesinde"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.5.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Dönem",
+   "ciftler": [
+    "Divriği Ulu Camii = Selçuklu dönemi",
+    "Selimiye Camii = Osmanlı klasik dönemi",
+    "Bursa Ulu Camii = Erken Osmanlı",
+    "Ahmet Hamdi Akseki Camii = Cumhuriyet dönemi"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.5.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştırma",
+   "yonerge": "İki camiyi karşılaştırmanın adımlarını sırala.",
+   "sira": [
+    "İki cami seç.",
+    "Yapılış dönemlerini belirle.",
+    "Mimari özelliklerini incele.",
+    "Benzerlik ve farklarını tabloya yaz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.5.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Camileri yapım dönemine göre sırala.",
+   "sira": [
+    "Divriği Ulu Camii",
+    "Bursa Ulu Camii",
+    "Süleymaniye Camii",
+    "Selimiye Camii"
+   ]
+  },
+  {
+   "kazanim": "DKAB.5.5.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Sinan",
+   "metin": "Selimiye Camii’ni Mimar [Sinan] yaptı."
+  },
+  {
+   "kazanim": "DKAB.5.5.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Mavi",
+   "metin": "Mavi çinileriyle bilinen ve \"Mavi Cami\" denen yapı [Sultanahmet] Camii’dir."
+  },
+  {
+   "kazanim": "DKAB.5.5.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "UNESCO",
+   "metin": "Sivas’taki Divriği Ulu Camii [UNESCO] Dünya Mirası listesindedir."
+  }
+ ]
+}

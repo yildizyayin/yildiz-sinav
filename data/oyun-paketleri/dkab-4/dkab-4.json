@@ -1,0 +1,1719 @@
+{
+ "paket": "4. sınıf Din Kültürü ve Ahlak Bilgisi · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "DKAB.4.1.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "İfadeler",
+   "ciftler": [
+    "Bismillah = Bir işe başlarken söylenir",
+    "Elhamdülillah = Şükür ve memnuniyet bildirir",
+    "İnşallah = Gelecekle ilgili dilekte söylenir",
+    "Maşallah = Beğenilen bir güzellik karşısında söylenir"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Durum",
+   "ciftler": [
+    "Hapşıran kişiye = Çok yaşa",
+    "Selam veren kişiye = Ve aleyküm selam",
+    "Bir işi bitirdiğimizde = Elhamdülillah",
+    "Yemeğe başlarken = Bismillahirrahmanirrahim"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Gün",
+   "yonerge": "Bir gün içinde dinî ifadeleri kullanma sırasını düzenle.",
+   "sira": [
+    "Sabah uyanınca \"Elhamdülillah\" denir.",
+    "Kahvaltıya başlarken \"Bismillah\" denir.",
+    "Okulda arkadaşa \"Selamünaleyküm\" denir.",
+    "Yatarken \"Allah rahatlık versin\" denir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Selam",
+   "yonerge": "Selamlaşmanın adımlarını sırala.",
+   "sira": [
+    "Karşılaşan kişilerden biri selam verir.",
+    "\"Selamünaleyküm\" der.",
+    "Diğeri \"Aleykümselam\" diye karşılık verir.",
+    "Hâl hatır sorulur."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Başlarken",
+   "metin": "Bir işe başlarken \"[Bismillah]\" deriz."
+  },
+  {
+   "kazanim": "DKAB.4.1.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Şükür",
+   "metin": "Allah’a şükrümüzü \"[Elhamdülillah]\" diyerek ifade ederiz."
+  },
+  {
+   "kazanim": "DKAB.4.1.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Gelecek",
+   "metin": "Gelecekte yapmayı düşündüğümüz bir iş için \"[İnşallah]\" deriz."
+  },
+  {
+   "kazanim": "DKAB.4.1.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Temizlik",
+   "ciftler": [
+    "Abdest = İbadet için yapılan temizlik",
+    "Gusül = Bütün vücudun yıkanması",
+    "Diş fırçalamak = Ağız temizliği",
+    "Çevre temizliği = Yaşanılan yeri temiz tutmak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Söz",
+   "ciftler": [
+    "\"Temizlik imandandır.\" = Hz. Muhammed’in sözü",
+    "Temiz giysi = Beden temizliğinin parçası",
+    "Ellerimizi yıkamak = Yemekten önce ve sonra",
+    "Misvak = Peygamberimizin diş temizliğinde kullandığı dal"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Abdest",
+   "yonerge": "Abdestin başlangıç adımlarını sırala.",
+   "sira": [
+    "Niyet edilip besmele çekilir.",
+    "Eller bileklere kadar yıkanır.",
+    "Ağza su verilir.",
+    "Burna su verilir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Gün",
+   "yonerge": "Gün içindeki temizlik alışkanlıklarını sırala.",
+   "sira": [
+    "Sabah yüzümüzü yıkarız.",
+    "Kahvaltıdan önce elimizi yıkarız.",
+    "Yemekten sonra dişimizi fırçalarız.",
+    "Akşam duş alırız."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İman",
+   "metin": "\"Temizlik [imandandır|imandan].\" sözü Peygamberimize aittir."
+  },
+  {
+   "kazanim": "DKAB.4.1.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Abdest",
+   "metin": "Namaz için yapılan temizliğe [abdest] denir."
+  },
+  {
+   "kazanim": "DKAB.4.1.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Misvak",
+   "metin": "Peygamberimiz dişlerini [misvak] ile temizlerdi."
+  },
+  {
+   "kazanim": "DKAB.4.1.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Şükür",
+   "ciftler": [
+    "Sağlığımız = Allah’ın verdiği bir nimet",
+    "Ailemiz = Sevgi ve güven kaynağı",
+    "Yiyeceklerimiz = Yemekten sonra şükrederiz",
+    "Doğa = Allah’ın yarattığı güzellikler"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Davranış",
+   "ciftler": [
+    "Nimeti israf etmemek = Fiilî şükür",
+    "Elhamdülillah demek = Sözlü şükür",
+    "İhtiyaç sahibine yardım = Nimeti paylaşmak",
+    "Teşekkür etmek = İnsanlara karşı minnet"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Şükür",
+   "yonerge": "Bir nimete şükretmenin adımlarını sırala.",
+   "sira": [
+    "Nimeti fark et.",
+    "Kalben değerini bil.",
+    "Dilinle \"Elhamdülillah\" de.",
+    "Nimeti yerinde kullan ve paylaş."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Yemek",
+   "yonerge": "Yemek adabını sırala.",
+   "sira": [
+    "Ellerimizi yıkarız.",
+    "Besmele ile başlarız.",
+    "İsraf etmeden yeriz.",
+    "Şükrederek kalkarız."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Şükür",
+   "metin": "Verilen nimetler için Allah’a teşekkür etmeye [şükür] denir."
+  },
+  {
+   "kazanim": "DKAB.4.1.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İsraf",
+   "metin": "Nimetleri boşa harcamaya [israf] denir."
+  },
+  {
+   "kazanim": "DKAB.4.1.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Paylaşmak",
+   "metin": "Nimetleri ihtiyaç sahipleriyle [paylaşmak] da şükürdür."
+  },
+  {
+   "kazanim": "DKAB.4.1.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Beslenme",
+   "ciftler": [
+    "Helal = Dinimizin izin verdiği",
+    "Haram = Dinimizin yasakladığı",
+    "Dengeli beslenme = Her besinden yeterince yemek",
+    "Ölçülü yemek = Aşırıya kaçmamak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Söz",
+   "ciftler": [
+    "\"Yiyiniz, içiniz fakat israf etmeyiniz.\" = Kur’an’da geçen öğüt",
+    "Midenin üçte biri = Yemek, su ve hava için ayrılması tavsiyesi",
+    "Kul hakkı = Başkasının yiyeceğini izinsiz almamak",
+    "Sağlıklı beslenme = Bedenimize verdiğimiz önem"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Helal ve sağlıklı beslenme hakkında bilgi toplamanın adımlarını sırala.",
+   "sira": [
+    "Konuyu belirle.",
+    "Güvenilir kaynaklardan bilgi topla.",
+    "Bilgileri bir tabloya düzenle.",
+    "Sınıfta paylaş."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Öğün",
+   "yonerge": "Sağlıklı bir günün öğünlerini sırala.",
+   "sira": [
+    "Kahvaltı",
+    "Ara öğün meyve",
+    "Öğle yemeği",
+    "Akşam yemeği"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Helal",
+   "metin": "Dinimizin izin verdiği şeylere [helal] denir."
+  },
+  {
+   "kazanim": "DKAB.4.1.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Haram",
+   "metin": "Dinimizin yasakladığı şeylere [haram] denir."
+  },
+  {
+   "kazanim": "DKAB.4.1.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Ölçü",
+   "metin": "Peygamberimiz yemekte [ölçülü] olmayı tavsiye etmiştir."
+  },
+  {
+   "kazanim": "DKAB.4.1.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Sübhaneke",
+   "ciftler": [
+    "Sübhânekellâhümme ve bi hamdik = Allah’ım! Sen eksik sıfatlardan uzaksın, seni överim",
+    "Ve tebârakesmük = Senin adın mübarektir",
+    "Ve teâlâ ceddük = Senin şanın yücedir",
+    "Ve lâ ilâhe ğayrük = Senden başka ilah yoktur"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Sübhaneke = Namazın her rekâtında değil, ilk rekâtta okunur",
+    "Dua = Allah’a yalvarma",
+    "Anlam = Duanın Türkçe karşılığı",
+    "Ezber = Duayı akılda tutmak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sıra",
+   "yonerge": "Sübhaneke duasının anlamını sırala.",
+   "sira": [
+    "Allah’ım! Sen eksik sıfatlardan uzaksın.",
+    "Seni daima överim.",
+    "Senin adın mübarektir, şanın yücedir.",
+    "Senden başka ilah yoktur."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Sübhaneke duasının bölümlerini sırala.",
+   "sira": [
+    "Sübhânekellâhümme ve bi hamdik",
+    "Ve tebârakesmük",
+    "Ve teâlâ ceddük",
+    "Ve lâ ilâhe ğayrük"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.1.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Son",
+   "metin": "Sübhaneke duası \"Senden başka [ilah] yoktur.\" anlamıyla biter."
+  },
+  {
+   "kazanim": "DKAB.4.1.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Ad",
+   "metin": "Sübhaneke duasında \"Senin adın [mübarektir|mübarek]\" denir."
+  },
+  {
+   "kazanim": "DKAB.4.1.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Namaz",
+   "metin": "Sübhaneke duası namazın [ilk|birinci] rekâtında okunur."
+  },
+  {
+   "kazanim": "DKAB.4.2.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Allah’ın birliği",
+   "ciftler": [
+    "Tevhit = Allah’ın bir olduğuna inanmak",
+    "Yaratıcı = Her şeyi yaratan Allah",
+    "Eşi benzeri yok = Allah’ın hiçbir şeye benzememesi",
+    "Ezelî ve ebedî = Başlangıcı ve sonu olmayan"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Yücelik",
+   "ciftler": [
+    "Gökyüzü = Allah’ın sanatının bir örneği",
+    "Mevsimler = Düzenli değişim",
+    "Canlılar = Sayısız çeşitlilik",
+    "İnsan = En güzel biçimde yaratılmış varlık"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Düşün",
+   "yonerge": "Evrendeki düzenden Allah’ın birliğine giden düşünceyi sırala.",
+   "sira": [
+    "Evrendeki düzeni gözlemlerim.",
+    "Her şeyin bir ölçüyle yaratıldığını görürüm.",
+    "Bu düzenin tesadüf olmadığını düşünürüm.",
+    "Her şeyi bir olan Allah’ın yarattığını anlarım."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Mevsim",
+   "yonerge": "Mevsimlerin düzenli değişimini sırala.",
+   "sira": [
+    "İlkbahar",
+    "Yaz",
+    "Sonbahar",
+    "Kış"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Bir",
+   "metin": "Allah’ın bir olduğuna inanmaya [tevhit|tevhid] denir."
+  },
+  {
+   "kazanim": "DKAB.4.2.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yaratıcı",
+   "metin": "Her şeyi yaratan [Allah’tır|Allah] ve O’nun eşi benzeri yoktur."
+  },
+  {
+   "kazanim": "DKAB.4.2.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Sure",
+   "metin": "Allah’ın birliğini anlatan kısa sure [İhlas] suresidir."
+  },
+  {
+   "kazanim": "DKAB.4.2.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Sevgi işareti",
+   "ciftler": [
+    "Rahman = Dünyada bütün canlılara merhamet eden",
+    "Rahim = Ahirette müminlere merhamet eden",
+    "Nimetler = Allah’ın sevgisinin göstergesi",
+    "Tövbeyi kabul etmesi = Bağışlayıcılığı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Gözlem",
+   "ciftler": [
+    "Annenin yavrusuna şefkati = Merhametin yansıması",
+    "Yağmurun yağması = Canlılara hayat",
+    "Güneşin doğması = Işık ve sıcaklık",
+    "Sağlık = Değeri bilinmesi gereken nimet"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Gözleme dayalı tahmin yapmanın adımlarını sırala.",
+   "sira": [
+    "Çevremdeki nimetleri gözlemlerim.",
+    "Bu nimetlerin bize faydalarını düşünürüm.",
+    "Nimetlerin bir sevgi işareti olduğunu tahmin ederim.",
+    "Tahminimi arkadaşlarımla paylaşırım."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Yağmur",
+   "yonerge": "Yağmurun canlılara faydasını sırala.",
+   "sira": [
+    "Yağmur yağar.",
+    "Toprak suyu emer.",
+    "Bitkiler büyür.",
+    "İnsanlar ve hayvanlar beslenir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Rahman",
+   "metin": "Dünyada bütün canlılara merhamet eden anlamındaki ismi [Rahman] olur."
+  },
+  {
+   "kazanim": "DKAB.4.2.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Besmele",
+   "metin": "Besmele \"Rahman ve [Rahim] olan Allah’ın adıyla\" anlamına gelir."
+  },
+  {
+   "kazanim": "DKAB.4.2.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Nimet",
+   "metin": "Allah’ın bize verdiği iyilik ve güzelliklere [nimet] denir."
+  },
+  {
+   "kazanim": "DKAB.4.2.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Dua",
+   "ciftler": [
+    "Dua = Allah’a yalvarmak ve istekte bulunmak",
+    "Sabah duası = Güne iyi başlamak için",
+    "Yolculuk duası = Güvenli yolculuk için",
+    "Hasta için dua = Şifa dilemek"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Adap",
+   "ciftler": [
+    "Elleri açmak = Dua ederken yapılabilir",
+    "İçtenlik = Kalpten dua etmek",
+    "Başkaları için dua = Kardeşlik bağı",
+    "Her dilde dua = Allah her dili bilir"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Adap",
+   "yonerge": "Dua etmenin adımlarını sırala.",
+   "sira": [
+    "Allah’ı anarak başla.",
+    "Ona şükret.",
+    "Dileğini içtenlikle söyle.",
+    "\"Amin\" diyerek bitir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "İhtiyaç",
+   "yonerge": "Dua etme ihtiyacı hakkında düşünmeyi sırala.",
+   "sira": [
+    "Bir zorlukla karşılaşırım.",
+    "Gücümün yetmediği şeyleri fark ederim.",
+    "Allah’tan yardım isterim.",
+    "İçimde huzur hissederim."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Amin",
+   "metin": "Dua sonunda \"Kabul eyle.\" anlamında \"[Amin]\" denir."
+  },
+  {
+   "kazanim": "DKAB.4.2.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Dil",
+   "metin": "Allah’a her [dilde] dua edilebilir."
+  },
+  {
+   "kazanim": "DKAB.4.2.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Dua",
+   "metin": "Allah’a yalvarmaya ve istekte bulunmaya [dua] denir."
+  },
+  {
+   "kazanim": "DKAB.4.2.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kelime",
+   "ciftler": [
+    "Kelime-i tevhit = Lâ ilâhe illallah Muhammedün resûlullah",
+    "Kelime-i şehadet = Eşhedü en lâ ilâhe illallah ve eşhedü enne Muhammeden abdühû ve resûlüh",
+    "Lâ ilâhe illallah = Allah’tan başka ilah yoktur",
+    "Muhammedün resûlullah = Muhammed Allah’ın elçisidir"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Anlam",
+   "ciftler": [
+    "Tevhit = Birleme",
+    "Şehadet = Tanıklık",
+    "Eşhedü = Şahitlik ederim",
+    "Abdühû ve resûlüh = O’nun kulu ve elçisidir"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Şehadet",
+   "yonerge": "Kelime-i şehadetin anlamını sırala.",
+   "sira": [
+    "Ben şahitlik ederim ki",
+    "Allah’tan başka ilah yoktur.",
+    "Yine şahitlik ederim ki",
+    "Muhammed O’nun kulu ve elçisidir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Kelime-i tevhit hakkında bilgi toplamanın adımlarını sırala.",
+   "sira": [
+    "Kelime-i tevhidi oku.",
+    "Anlamını öğren.",
+    "Hangi inancı ifade ettiğini araştır.",
+    "Öğrendiklerini deftere yaz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tevhit",
+   "metin": "\"Lâ ilâhe illallah\" cümlesi \"Allah’tan başka [ilah] yoktur\" demektir."
+  },
+  {
+   "kazanim": "DKAB.4.2.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Şehadet",
+   "metin": "Şehadet kelimesi \"[tanıklık|şahitlik]\" anlamına gelir."
+  },
+  {
+   "kazanim": "DKAB.4.2.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Elçi",
+   "metin": "\"Muhammedün resûlullah\" cümlesi \"Muhammed Allah’ın [elçisidir|elçisi|peygamberidir]\" demektir."
+  },
+  {
+   "kazanim": "DKAB.4.2.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "İman esası",
+   "ciftler": [
+    "Allah’a iman = Birinci iman esası",
+    "Meleklere iman = Görünmeyen varlıklara inanç",
+    "Kitaplara iman = Kutsal kitaplara inanç",
+    "Ahirete iman = Öldükten sonra dirilişe inanç"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kitap",
+   "ciftler": [
+    "Tevrat = Hz. Musa",
+    "Zebur = Hz. Davud",
+    "İncil = Hz. İsa",
+    "Kur’an-ı Kerim = Hz. Muhammed"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Amentü",
+   "yonerge": "Amentü’de sayılan iman esaslarını sırala.",
+   "sira": [
+    "Allah’a",
+    "Meleklerine",
+    "Kitaplarına",
+    "Peygamberlerine",
+    "Ahiret gününe",
+    "Kadere, hayır ve şerrin Allah’tan olduğuna"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Amentü duasını okuma sırasına göre düzenle.",
+   "sira": [
+    "Âmentü billâhi",
+    "ve melâiketihî",
+    "ve kütübihî",
+    "ve rusülihî",
+    "ve’l-yevmi’l-âhiri"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.2.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Sayı",
+   "metin": "Amentü duasında [altı|6] iman esası yer alır."
+  },
+  {
+   "kazanim": "DKAB.4.2.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Son",
+   "metin": "Kur’an-ı Kerim Hz. [Muhammed’e|Muhammed] indirilmiştir."
+  },
+  {
+   "kazanim": "DKAB.4.2.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Âmentü",
+   "metin": "\"Âmentü\" kelimesi \"[inandım|iman ettim]\" anlamına gelir."
+  },
+  {
+   "kazanim": "DKAB.4.3.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Peygamber",
+   "ciftler": [
+    "Hz. Muhammed = Torunları Hasan ve Hüseyin’i severdi",
+    "Hz. Yakup = Oğlu Hz. Yusuf’a sevgisi",
+    "Hz. İbrahim = Oğlu Hz. İsmail ile Kâbe’yi yaptı",
+    "Hz. Zekeriya = Çocuk sahibi olmak için dua etti"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Davranış",
+   "ciftler": [
+    "Çocuklara selam vermek = Peygamberimizin âdeti",
+    "Çocuklarla oynamak = Sevgi göstermek",
+    "Başlarını okşamak = Şefkat",
+    "Güzel isim koymak = Çocuğun hakkı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Peygamberlerin çocuk sevgisiyle ilgili bilgi toplamanın adımlarını sırala.",
+   "sira": [
+    "Bir peygamber seç.",
+    "Hayatında çocuklarla ilgili olayları araştır.",
+    "Olayı kısaca yaz.",
+    "Sınıfta paylaş."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Olay",
+   "yonerge": "Peygamberimizin namazda torununa gösterdiği şefkati sırala.",
+   "sira": [
+    "Peygamberimiz secdeye vardı.",
+    "Torunu sırtına bindi.",
+    "Peygamberimiz secdeyi uzattı.",
+    "Torunu inince kalktı."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Torun",
+   "metin": "Peygamberimizin torunları Hasan ve [Hüseyin] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.4.3.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Selam",
+   "metin": "Peygamberimiz çocuklara önce [selam] verirdi."
+  },
+  {
+   "kazanim": "DKAB.4.3.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yusuf",
+   "metin": "Hz. Yakup oğlu Hz. [Yusuf’u|Yusuf] çok severdi."
+  },
+  {
+   "kazanim": "DKAB.4.3.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Sevgi",
+   "ciftler": [
+    "Hz. Muhammed = Taif’te kendisine kötülük edenler için dua etti",
+    "Hz. Nuh = Toplumunu uzun yıllar uyardı",
+    "Hz. Musa = Kavmini zulümden kurtardı",
+    "Hz. Yusuf = Kıtlıkta halkını doyurdu"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Değer",
+   "ciftler": [
+    "Merhamet = Toplumuna acıma ve şefkat",
+    "Sabır = Zorluklara katlanma",
+    "Affetme = Kötülüğü bağışlama",
+    "Adalet = Herkese hakkını verme"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Taif",
+   "yonerge": "Taif olayını sırala.",
+   "sira": [
+    "Peygamberimiz Taif’e gitti.",
+    "Halkı onu taşladı.",
+    "Melek, Taiflileri cezalandırmayı önerdi.",
+    "Peygamberimiz onlar için hidayet duası etti."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Yusuf",
+   "yonerge": "Hz. Yusuf’un kıtlıktaki çalışmalarını sırala.",
+   "sira": [
+    "Bolluk yıllarında ürün depolandı.",
+    "Kıtlık yılları geldi.",
+    "Depolardaki ürünler dağıtıldı.",
+    "Halk açlıktan kurtuldu."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Taif",
+   "metin": "Peygamberimiz kendisini taşlayan [Taif] halkı için dua etti."
+  },
+  {
+   "kazanim": "DKAB.4.3.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yusuf",
+   "metin": "Kıtlık yıllarında halkını doyuran peygamber Hz. [Yusuf] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.4.3.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Merhamet",
+   "metin": "Peygamberler toplumlarına karşı [merhametli|merhamet] davranmıştır."
+  },
+  {
+   "kazanim": "DKAB.4.3.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çevre",
+   "ciftler": [
+    "\"Kıyamet kopuyor olsa bile elinizdeki fidanı dikin.\" = Ağaç dikmeye teşvik",
+    "Hz. Nuh’un gemisi = Hayvanların korunması",
+    "Suyu israf etmemek = Akan nehirde bile ölçülü kullanmak",
+    "Hayvanlara iyi davranmak = Susamış köpeğe su veren kişi kıssası"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Davranış",
+   "ciftler": [
+    "Fidan dikmek = Sadaka-i cariye",
+    "Yola eziyet vereni kaldırmak = İmanın bir şubesi",
+    "Kuşları yuvasından almamak = Hayvan hakkı",
+    "Su kaynaklarını kirletmemek = Çevre hakkı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Akıl yürütme",
+   "yonerge": "Peygamberlerin çevre sevgisine ilişkin akıl yürütmeyi sırala.",
+   "sira": [
+    "Bir hadis ya da kıssa seç.",
+    "İçindeki çevre mesajını bul.",
+    "Bu mesajın sebebini düşün.",
+    "Kendi hayatına nasıl uygulayacağını yaz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Fidan",
+   "yonerge": "Fidan dikmenin adımlarını sırala.",
+   "sira": [
+    "Uygun yer seç.",
+    "Çukur kaz.",
+    "Fidanı yerleştir ve toprağı bastır.",
+    "Can suyunu ver."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Fidan",
+   "metin": "Peygamberimiz kıyamet kopsa bile elimizdeki [fidanı|fidan] dikmemizi öğütledi."
+  },
+  {
+   "kazanim": "DKAB.4.3.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İsraf",
+   "metin": "Peygamberimiz akan nehirde abdest alırken bile suyu [israf] etmemeyi öğütledi."
+  },
+  {
+   "kazanim": "DKAB.4.3.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Nuh",
+   "metin": "Hayvanları gemisine alan peygamber Hz. [Nuh] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.4.3.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Meslek",
+   "ciftler": [
+    "Hz. Davud = Demircilik",
+    "Hz. Nuh = Marangozluk, gemi yapımı",
+    "Hz. Muhammed = Ticaret ve çobanlık",
+    "Hz. İdris = Terzilik"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Söz",
+   "ciftler": [
+    "\"Hiç kimse elinin emeğinden daha hayırlı bir lokma yememiştir.\" = Emeğe değer",
+    "Çalışmak = İbadet sayılır",
+    "Tembellik = Peygamberimizin Allah’a sığınarak uzak durduğu hâl",
+    "Alın teri = Helal kazanç"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Çıkarım",
+   "yonerge": "Peygamberlerin çalışmayı sevdiğine dair çıkarım yapmayı sırala.",
+   "sira": [
+    "Peygamberlerin mesleklerini listele.",
+    "Her birinin nasıl çalıştığını araştır.",
+    "Ortak noktayı bul.",
+    "Çalışmanın değerli olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Gemi",
+   "yonerge": "Hz. Nuh’un gemi yapma sürecini sırala.",
+   "sira": [
+    "Allah’tan gemi yapma emri aldı.",
+    "Ağaçlar kesildi.",
+    "Gemi inşa edildi.",
+    "İnananlar ve hayvanlar gemiye bindi."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Demirci",
+   "metin": "Demircilik yapan peygamber Hz. [Davud] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.4.3.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Terzi",
+   "metin": "Terzilik yapan peygamber Hz. [İdris] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.4.3.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Emek",
+   "metin": "Kendi emeğimizle kazandığımız lokma en [hayırlı|hayırlı lokma] olandır."
+  },
+  {
+   "kazanim": "DKAB.4.3.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Salli Barik",
+   "ciftler": [
+    "Allâhümme salli alâ Muhammedin = Allah’ım! Muhammed’e rahmet eyle",
+    "Allâhümme bârik alâ Muhammedin = Allah’ım! Muhammed’e bereket ver",
+    "Kemâ salleyte alâ İbrâhîme = İbrahim’e rahmet ettiğin gibi",
+    "İnneke hamîdün mecîd = Şüphesiz sen övülmeye layıksın, şanı yücesin"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Salavat = Peygamberimize dua",
+    "Salli = Rahmet etmek",
+    "Barik = Bereket vermek",
+    "Namaz = Oturuşta Tahiyyat’tan sonra okunur"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Salli",
+   "yonerge": "Salli duasının anlamını sırala.",
+   "sira": [
+    "Allah’ım! Muhammed’e ve ailesine rahmet eyle.",
+    "İbrahim’e ve ailesine rahmet ettiğin gibi.",
+    "Şüphesiz sen övülmeye layıksın.",
+    "Şanı yüce olansın."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Namaz",
+   "yonerge": "Namazın son oturuşunda okunan duaları sırala.",
+   "sira": [
+    "Tahiyyat",
+    "Salli",
+    "Barik",
+    "Rabbena"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.3.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Salavat",
+   "metin": "Peygamberimize dua etmeye [salavat] denir."
+  },
+  {
+   "kazanim": "DKAB.4.3.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Bereket",
+   "metin": "\"Bârik\" kelimesi \"[bereket|bereket ver]\" anlamıyla ilgilidir."
+  },
+  {
+   "kazanim": "DKAB.4.3.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İbrahim",
+   "metin": "Salli ve Barik dualarında Hz. [İbrahim] de anılır."
+  },
+  {
+   "kazanim": "DKAB.4.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Adalet",
+   "ciftler": [
+    "Adalet = Herkese hakkını vermek",
+    "Haksızlık = Hakkı olmayanı almak",
+    "Eşit paylaşım = Adaletli davranış",
+    "Kul hakkı = Başkasının hakkına girmemek"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Hz. Ömer = Adaletiyle tanınan halife",
+    "Oyunda sıraya uymak = Adaletli davranış",
+    "Kopya çekmek = Haksızlık",
+    "Doğru tanıklık = Adaletin şartı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgulama",
+   "yonerge": "Bir durumun adaletli olup olmadığını sorgulamanın adımlarını sırala.",
+   "sira": [
+    "Olayı dinle.",
+    "Herkesin hakkını belirle.",
+    "Hakkın verilip verilmediğine bak.",
+    "Adaletli çözüm öner."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Paylaşım",
+   "yonerge": "Bir pastayı adaletle paylaştırmanın adımlarını sırala.",
+   "sira": [
+    "Kaç kişi olduğunu say.",
+    "Pastayı eşit dilimlere böl.",
+    "Herkese bir dilim ver.",
+    "Kimsenin hakkının yenmediğinden emin ol."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Adalet",
+   "metin": "Herkese hakkını vermeye [adalet] denir."
+  },
+  {
+   "kazanim": "DKAB.4.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Ömer",
+   "metin": "Adaletiyle tanınan halife Hz. [Ömer] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.4.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kul",
+   "metin": "Başkasının hakkına [kul] hakkı denir ve korunmalıdır."
+  },
+  {
+   "kazanim": "DKAB.4.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Sabır",
+   "ciftler": [
+    "Sabır = Zorluklara katlanmak",
+    "Hz. Eyüp = Hastalığa sabır",
+    "Hz. Yakup = Oğlundan ayrılığa sabır",
+    "Oruç = Sabrı öğreten ibadet"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Durum",
+   "ciftler": [
+    "Sırada beklemek = Sabır",
+    "Ödevi bitirmek = İşte sebat",
+    "Öfkelenince susmak = Öfkeye sabır",
+    "Hastalıkta umutlu olmak = Belaya sabır"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Fidan",
+   "yonerge": "Sabrı fidandan ağaca gelişim ile düşün, sırala.",
+   "sira": [
+    "Fidanı dikeriz.",
+    "Her gün sularız.",
+    "Yıllar geçer.",
+    "Meyvesini yeriz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Öfke",
+   "yonerge": "Öfkelendiğinde sabretmenin adımlarını sırala.",
+   "sira": [
+    "Dur ve derin nefes al.",
+    "Hemen konuşma.",
+    "Ayaktaysan otur.",
+    "Sakinleşince konuş."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Eyüp",
+   "metin": "Hastalığa sabrıyla bilinen peygamber Hz. [Eyüp|Eyyub] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.4.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Sabır",
+   "metin": "Zorluklara katlanıp yılmamaya [sabır] denir."
+  },
+  {
+   "kazanim": "DKAB.4.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Oruç",
+   "metin": "Sabrı en çok öğreten ibadetlerden biri [oruçtur|oruç] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.4.4.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Yardım",
+   "ciftler": [
+    "Zekât = Malın belli bir kısmını vermek",
+    "Sadaka = Gönülden yapılan yardım",
+    "Fitre = Ramazan’da verilen yardım",
+    "Güler yüz = Peygamberimize göre sadaka"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "İlişki",
+   "ciftler": [
+    "Yardımlaşma = Sevgi bağlarını güçlendirir",
+    "Bencillik = İlişkileri zayıflatır",
+    "Komşuya yardım = Komşuluk hakkı",
+    "Yetime yardım = Peygamberimizin övdüğü davranış"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Yardımseverliğin etkisini gözleme dayalı tahmin etmeyi sırala.",
+   "sira": [
+    "Yardım edilen bir durumu gözlemle.",
+    "Yardım edenin ve edilenin hislerini düşün.",
+    "İlişkilerine etkisini tahmin et.",
+    "Tahminini arkadaşlarınla tartış."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Ramazan",
+   "yonerge": "Ramazanda yardımlaşma örneklerini sırala.",
+   "sira": [
+    "Ramazan başlar.",
+    "İftar sofraları paylaşılır.",
+    "Bayramdan önce fitre verilir.",
+    "Bayramda büyükler ziyaret edilir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Güler",
+   "metin": "Peygamberimiz güler [yüzün|yüz] de sadaka olduğunu söyledi."
+  },
+  {
+   "kazanim": "DKAB.4.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Fitre",
+   "metin": "Ramazan’da bayramdan önce verilen yardıma [fitre] denir."
+  },
+  {
+   "kazanim": "DKAB.4.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Zekât",
+   "metin": "Zengin Müslümanın malının belli bir kısmını vermesine [zekât|zekat] denir."
+  },
+  {
+   "kazanim": "DKAB.4.4.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Fatiha",
+   "ciftler": [
+    "Elhamdü lillâhi rabbi’l-âlemîn = Hamd, âlemlerin Rabbi Allah’a mahsustur",
+    "Er-rahmâni’r-rahîm = O, Rahman ve Rahim’dir",
+    "Mâliki yevmi’d-dîn = Din gününün sahibidir",
+    "İyyâke na’büdü ve iyyâke neste’în = Yalnız sana kulluk eder, yalnız senden yardım dileriz"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Fatiha = Kur’an’ın ilk suresi",
+    "Ayet sayısı = 7",
+    "Anlamı = Açış, başlangıç",
+    "Namazda = Her rekâtta okunur"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sıra",
+   "yonerge": "Fatiha suresinin anlamını sırala.",
+   "sira": [
+    "Hamd, âlemlerin Rabbi Allah’a mahsustur.",
+    "O, Rahman ve Rahim’dir.",
+    "Din gününün sahibidir.",
+    "Yalnız sana kulluk eder, yalnız senden yardım dileriz.",
+    "Bizi doğru yola ilet."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Fatiha suresinin ayetlerini sırala.",
+   "sira": [
+    "Elhamdü lillâhi rabbi’l-âlemîn",
+    "Er-rahmâni’r-rahîm",
+    "Mâliki yevmi’d-dîn",
+    "İyyâke na’büdü ve iyyâke neste’în",
+    "İhdine’s-sırâta’l-müstakîm"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Ayet",
+   "metin": "Fatiha suresi [7|yedi] ayettir."
+  },
+  {
+   "kazanim": "DKAB.4.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İlk",
+   "metin": "Kur’an-ı Kerim’in ilk suresi [Fatiha] suresidir."
+  },
+  {
+   "kazanim": "DKAB.4.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yol",
+   "metin": "Fatiha suresinde \"Bizi doğru [yola] ilet.\" diye dua ederiz."
+  },
+  {
+   "kazanim": "DKAB.4.5.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Hak",
+   "ciftler": [
+    "Yaşama hakkı = En temel hak",
+    "Eğitim hakkı = Okula gitmek",
+    "Sağlık hakkı = Tedavi olmak",
+    "Oyun hakkı = Dinlenmek ve oynamak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "İslam",
+   "ciftler": [
+    "Canın korunması = Temel amaç",
+    "Aklın korunması = Zararlı alışkanlıklardan uzak durmak",
+    "Malın korunması = Hırsızlığın yasaklanması",
+    "Neslin korunması = Ailenin korunması"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sentez",
+   "yonerge": "Kişisel hakları sentezlemenin adımlarını sırala.",
+   "sira": [
+    "Haklarını listele.",
+    "Her hakkın neden önemli olduğunu düşün.",
+    "Hakları gruplandır.",
+    "Bir hak afişi hazırla."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Hak",
+   "yonerge": "Bir hakkı kullanırken dikkat edilecekleri sırala.",
+   "sira": [
+    "Hakkımı bilirim.",
+    "Başkasının hakkını da düşünürüm.",
+    "Hakkımı kurallara uygun kullanırım.",
+    "Hakkım çiğnenirse büyüklerime söylerim."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Temel",
+   "metin": "En temel hak [yaşama] hakkıdır."
+  },
+  {
+   "kazanim": "DKAB.4.5.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Akıl",
+   "metin": "Zararlı alışkanlıklardan uzak durmak [aklın|akıl] korunmasıdır."
+  },
+  {
+   "kazanim": "DKAB.4.5.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Hak",
+   "metin": "Kişiye tanınan yetki ve imkânlara [hak] denir."
+  },
+  {
+   "kazanim": "DKAB.4.5.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Mahremiyet",
+   "ciftler": [
+    "İzin istemek = Odaya girmeden kapıyı çalmak",
+    "Kişisel eşya = İzinsiz kullanılmaz",
+    "Mektup ve mesaj = İzinsiz okunmaz",
+    "Beden = Kimse izinsiz dokunamaz"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Durum",
+   "ciftler": [
+    "Arkadaşının günlüğü = Okunmaz",
+    "Fotoğraf paylaşımı = İzin alınır",
+    "Şifre = Kişiye özeldir",
+    "Rahatsız edici dokunuş = Bir büyüğe anlatılır"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "İzin",
+   "yonerge": "Bir odaya girmenin adabını sırala.",
+   "sira": [
+    "Kapıyı çal.",
+    "Selam ver.",
+    "İzin iste.",
+    "İzin verilirse gir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Koruma",
+   "yonerge": "Mahremiyetini korumanın adımlarını sırala.",
+   "sira": [
+    "Bedenimin bana ait olduğunu bilirim.",
+    "Hoşlanmadığım durumda \"hayır\" derim.",
+    "Oradan uzaklaşırım.",
+    "Güvendiğim bir büyüğe anlatırım."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İzin",
+   "metin": "Başkasının odasına girmeden önce [izin] isteriz."
+  },
+  {
+   "kazanim": "DKAB.4.5.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Mahrem",
+   "metin": "Kişiye özel olan ve korunması gereken alana [mahremiyet] denir."
+  },
+  {
+   "kazanim": "DKAB.4.5.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Hayır",
+   "metin": "Hoşlanmadığımız bir dokunuşa \"[hayır]\" deriz ve bir büyüğe anlatırız."
+  },
+  {
+   "kazanim": "DKAB.4.5.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Sorumluluk",
+   "ciftler": [
+    "İman etmek = Allah’a karşı temel sorumluluk",
+    "İbadet etmek = Kulluk görevi",
+    "Şükretmek = Nimetlere karşılık",
+    "Emanetleri korumak = Beden ve sağlık"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "İbadet",
+   "ciftler": [
+    "Namaz = Bedenle yapılan ibadet",
+    "Oruç = Ramazan ayında tutulan ibadet",
+    "Zekât = Malla yapılan ibadet",
+    "Hac = Hem malla hem bedenle yapılan ibadet"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Çözümleme",
+   "yonerge": "Allah’a karşı sorumlulukları çözümlemeyi sırala.",
+   "sira": [
+    "Sorumlulukları listele.",
+    "İnançla ilgili olanları ayır.",
+    "İbadetle ilgili olanları ayır.",
+    "Davranışla ilgili olanları ayır."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Emanet",
+   "yonerge": "Bedenimizi bir emanet olarak korumanın adımlarını sırala.",
+   "sira": [
+    "Sağlıklı besleniriz.",
+    "Temiz oluruz.",
+    "Uykumuzu düzenli alırız.",
+    "Zararlı alışkanlıklardan uzak dururuz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kulluk",
+   "metin": "Allah’a karşı en temel sorumluluk O’na [iman] etmektir."
+  },
+  {
+   "kazanim": "DKAB.4.5.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Emanet",
+   "metin": "Bedenimiz bize verilmiş bir [emanettir|emanet] olarak görülür."
+  },
+  {
+   "kazanim": "DKAB.4.5.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Hac",
+   "metin": "Hem malla hem bedenle yapılan ibadet [hac] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.4.5.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Sorumluluk",
+   "ciftler": [
+    "Anne babaya = Saygı ve itaat",
+    "Komşuya = Rahatsız etmemek",
+    "Arkadaşa = Sözünde durmak",
+    "Yaşlılara = Yardım etmek"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Söz",
+   "ciftler": [
+    "\"Büyüklerimize saygı, küçüklerimize sevgi\" = Peygamberimizin öğüdü",
+    "\"Komşusu açken tok yatan bizden değildir.\" = Komşuluk hakkı",
+    "Emanete hıyanet etmemek = Güvenilirlik",
+    "Doğru sözlü olmak = Hz. Muhammed’in el-Emin olması"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Özet",
+   "yonerge": "İnsanlara karşı sorumlulukları yakından uzağa doğru sırala.",
+   "sira": [
+    "Aile",
+    "Akrabalar",
+    "Komşular",
+    "Toplum"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Davranış",
+   "yonerge": "Bir arkadaşa verilen sözü tutmanın adımlarını sırala.",
+   "sira": [
+    "Söz vermeden önce düşün.",
+    "Söz verdiğini unutma.",
+    "Zamanında yerine getir.",
+    "Yapamayacaksan önceden haber ver."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Emin",
+   "metin": "Peygamberimize güvenilir olduğu için \"el-[Emin]\" denirdi."
+  },
+  {
+   "kazanim": "DKAB.4.5.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Komşu",
+   "metin": "\"Komşusu açken tok yatan bizden [değildir|değil].\""
+  },
+  {
+   "kazanim": "DKAB.4.5.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Saygı",
+   "metin": "Büyüklerimize [saygı] göstermeli, küçüklerimizi sevmeliyiz."
+  },
+  {
+   "kazanim": "DKAB.4.5.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Rabbena",
+   "ciftler": [
+    "Rabbenâ âtinâ fi’d-dünyâ haseneten = Rabbimiz! Bize dünyada iyilik ver",
+    "Ve fi’l-âhireti haseneten = Ahirette de iyilik ver",
+    "Ve kınâ azâbe’n-nâr = Bizi cehennem azabından koru",
+    "Rabbenağfirlî ve li-vâlideyye = Rabbimiz! Beni ve anne babamı bağışla"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Rabbena = Rabbimiz",
+    "Hasene = İyilik, güzellik",
+    "Vâlideyn = Anne baba",
+    "Mü’minîn = İnananlar"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sıra",
+   "yonerge": "Rabbenağfirlî duasının anlamını sırala.",
+   "sira": [
+    "Rabbimiz!",
+    "Hesap gününde",
+    "Beni, anne babamı",
+    "Ve bütün müminleri bağışla."
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Rabbena âtina duasını okuma sırasına göre düzenle.",
+   "sira": [
+    "Rabbenâ âtinâ fi’d-dünyâ haseneten",
+    "Ve fi’l-âhireti haseneten",
+    "Ve kınâ azâbe’n-nâr"
+   ]
+  },
+  {
+   "kazanim": "DKAB.4.5.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Rab",
+   "metin": "\"Rabbena\" kelimesi \"[Rabbimiz]\" anlamına gelir."
+  },
+  {
+   "kazanim": "DKAB.4.5.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Anne",
+   "metin": "Rabbenağfirlî duasında [anne babamız|anne baba] için de bağışlanma dileriz."
+  },
+  {
+   "kazanim": "DKAB.4.5.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Hasene",
+   "metin": "\"Hasene\" kelimesi [iyilik|güzellik] anlamına gelir."
+  }
+ ]
+}
