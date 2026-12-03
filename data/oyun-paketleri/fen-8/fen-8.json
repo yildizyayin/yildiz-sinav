@@ -1,0 +1,2976 @@
+{
+ "paket": "8. sınıf Fen Bilimleri · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "FB.8.1.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "İklim mi hava olayı mı?",
+   "ciftler": [
+    "Hava olayı = Kısa sürede ve dar alanda görülen atmosfer olayı",
+    "İklim = Uzun yıllar boyunca geniş bir alandaki ortalama hava koşulları",
+    "Meteoroloji = Hava olaylarını inceleyen bilim",
+    "Klimatoloji = İklimi inceleyen bilim"
+   ]
+  },
+  {
+   "kazanim": "FB.8.1.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Bugün İzmir’de yağmur var = Hava olayı",
+    "Akdeniz kıyılarında yazlar sıcak ve kurak geçer = İklim",
+    "Yarın kar bekleniyor = Hava olayı",
+    "Karadeniz kıyıları her mevsim yağışlıdır = İklim"
+   ]
+  },
+  {
+   "kazanim": "FB.8.1.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Hava durumu",
+   "yonerge": "Bir hava tahmininin hazırlanmasını sırala.",
+   "sira": [
+    "Meteoroloji istasyonları veri toplar.",
+    "Veriler bilgisayarda işlenir.",
+    "Uzmanlar verileri yorumlar.",
+    "Hava tahmini duyurulur."
+   ]
+  },
+  {
+   "kazanim": "FB.8.1.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Süre",
+   "yonerge": "Kavramları kapsadığı süreye göre kısadan uzuna sırala.",
+   "sira": [
+    "Bir saatlik sağanak",
+    "Bir haftalık hava durumu",
+    "Bir bölgenin iklimi"
+   ]
+  },
+  {
+   "kazanim": "FB.8.1.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Hava olayı",
+   "metin": "Kısa sürede değişen atmosfer olaylarına hava [olayı|olayları] denir."
+  },
+  {
+   "kazanim": "FB.8.1.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "İklim",
+   "metin": "Uzun yıllar boyunca geniş bir alanın ortalama hava koşullarına [iklim] denir."
+  },
+  {
+   "kazanim": "FB.8.1.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Bilim",
+   "metin": "İklimi inceleyen bilim dalına [klimatoloji] denir."
+  },
+  {
+   "kazanim": "FB.8.2.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Basit makineler",
+   "ciftler": [
+    "Kaldıraç = Makas",
+    "Makara = Bayrak direği",
+    "Eğik düzlem = Rampa",
+    "Çıkrık = Kuyudan su çekme düzeneği"
+   ]
+  },
+  {
+   "kazanim": "FB.8.2.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Özellikler",
+   "ciftler": [
+    "Sabit makara = Kuvvetin yönünü değiştirir",
+    "Hareketli makara = Kuvvetten kazanç sağlar",
+    "Eğik düzlem = Yükü daha az kuvvetle yükseltir",
+    "Vida = Sarmal eğik düzlem"
+   ]
+  },
+  {
+   "kazanim": "FB.8.2.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflandırma",
+   "yonerge": "Basit makineleri sınıflandırmanın adımlarını sırala.",
+   "sira": [
+    "Aracı incele.",
+    "Hangi parçanın kuvveti ilettiğini bul.",
+    "Basit makine türünü belirle.",
+    "Tabloya yaz."
+   ]
+  },
+  {
+   "kazanim": "FB.8.2.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kuvvet",
+   "yonerge": "Aynı yükü kaldırmak için gereken kuvveti küçükten büyüğe sırala.",
+   "sira": [
+    "Uzun eğik düzlem",
+    "Kısa eğik düzlem",
+    "Doğrudan kaldırmak"
+   ]
+  },
+  {
+   "kazanim": "FB.8.2.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Altın kural",
+   "metin": "Basit makinelerde kuvvetten kazanç varsa [yoldan] kayıp vardır."
+  },
+  {
+   "kazanim": "FB.8.2.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Sabit makara",
+   "metin": "Sabit makara kuvvetten kazanç sağlamaz, kuvvetin [yönünü|yön] değiştirir."
+  },
+  {
+   "kazanim": "FB.8.2.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Vida",
+   "metin": "Vida, sarmal biçimde dolanmış bir [eğik düzlemdir|eğik düzlem]."
+  },
+  {
+   "kazanim": "FB.8.2.1",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Kaldıraç",
+   "problem": "Bir kaldıraçta yük kolu 1 m, kuvvet kolu 4 m’dir. 200 N’luk yükü dengelemek için kaç N kuvvet gerekir?",
+   "adimlar": [
+    "200 × 1 = 200",
+    "200 ÷ 4 = 50"
+   ]
+  },
+  {
+   "kazanim": "FB.8.2.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Günlük hayat",
+   "ciftler": [
+    "Kapı kolu = Çıkrık",
+    "Tornavida = Çıkrık",
+    "El arabası = Kaldıraç",
+    "Yokuşa yapılan yol = Eğik düzlem"
+   ]
+  },
+  {
+   "kazanim": "FB.8.2.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Tasarım",
+   "ciftler": [
+    "Amaç = Model ile çözülecek iş",
+    "Malzeme = Modeli yapmak için seçilen araçlar",
+    "Deneme = Modelin çalışıp çalışmadığını görmek",
+    "İyileştirme = Modeli daha verimli hâle getirmek"
+   ]
+  },
+  {
+   "kazanim": "FB.8.2.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Yük kaldıran bir makara modeli tasarlamanın adımlarını sırala.",
+   "sira": [
+    "Çözülecek problemi belirle.",
+    "Modelin taslağını çiz.",
+    "Malzemelerle modeli kur.",
+    "Modeli dene ve iyileştir."
+   ]
+  },
+  {
+   "kazanim": "FB.8.2.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Rampa",
+   "yonerge": "Engelli rampası tasarımını sırala.",
+   "sira": [
+    "Merdivenin yüksekliğini ölç.",
+    "Rampanın eğimini belirle.",
+    "Rampa uzunluğunu hesapla.",
+    "Güvenlik tutamaklarını ekle."
+   ]
+  },
+  {
+   "kazanim": "FB.8.2.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "İş kolaylığı",
+   "metin": "Basit makineler işi [kolaylaştırır] ama işten kazanç sağlamaz."
+  },
+  {
+   "kazanim": "FB.8.2.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Rampa",
+   "metin": "Rampalar [eğik düzlem|eğik düzleme] örneğidir."
+  },
+  {
+   "kazanim": "FB.8.2.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "İyileştirme",
+   "metin": "Tasarım sürecinde model denenir ve [iyileştirilir|geliştirilir]."
+  },
+  {
+   "kazanim": "FB.8.3.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "DNA",
+   "ciftler": [
+    "Nükleotit = DNA’nın yapı birimi",
+    "Çift sarmal = DNA’nın şekli",
+    "Gen = Bir özelliği belirleyen DNA parçası",
+    "Kromozom = DNA’nın paketlenmiş hâli"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Bazlar",
+   "ciftler": [
+    "Adenin = Timin ile eşleşir",
+    "Guanin = Sitozin ile eşleşir",
+    "Timin = Adenin ile eşleşir",
+    "Sitozin = Guanin ile eşleşir"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Büyükten küçüğe",
+   "yonerge": "Yapıları büyükten küçüğe sırala.",
+   "sira": [
+    "Kromozom",
+    "Gen",
+    "Nükleotit"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "DNA modeli yapmanın adımlarını sırala.",
+   "sira": [
+    "İki uzun şeridi DNA’nın iki zinciri olarak hazırla.",
+    "Bazları renkli kartlarla göster.",
+    "Adenin-timin ve guanin-sitozin eşleşmelerini yerleştir.",
+    "Şeritleri sarmal biçiminde bük."
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Eşleşme",
+   "metin": "DNA’da adenin her zaman [timin] ile eşleşir."
+  },
+  {
+   "kazanim": "FB.8.3.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Şekil",
+   "metin": "DNA’nın şekli [çift sarmal|çift sarmaldır] olarak bilinir."
+  },
+  {
+   "kazanim": "FB.8.3.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Gen",
+   "metin": "Bir özelliği belirleyen DNA parçasına [gen] denir."
+  },
+  {
+   "kazanim": "FB.8.3.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Mitoz ve mayoz",
+   "ciftler": [
+    "Mitoz = Büyüme ve onarım için yapılan bölünme",
+    "Mayoz = Üreme hücrelerini oluşturan bölünme",
+    "Mitozda oluşan hücre sayısı = 2",
+    "Mayozda oluşan hücre sayısı = 4"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kromozom",
+   "ciftler": [
+    "Mitoz sonunda = Kromozom sayısı aynı kalır",
+    "Mayoz sonunda = Kromozom sayısı yarıya iner",
+    "İnsan vücut hücresi = 46 kromozom",
+    "İnsan üreme hücresi = 23 kromozom"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Mitoz",
+   "yonerge": "Mitozun temel aşamalarını sırala.",
+   "sira": [
+    "Kromozomlar kendini eşler.",
+    "Kromozomlar ortada dizilir.",
+    "Kromozomlar kutuplara çekilir.",
+    "İki yeni hücre oluşur."
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştırma",
+   "yonerge": "Mitoz ve mayozu karşılaştırmanın adımlarını sırala.",
+   "sira": [
+    "Hangi hücrelerde görüldüğünü yaz.",
+    "Oluşan hücre sayısını karşılaştır.",
+    "Kromozom sayısındaki değişimi karşılaştır.",
+    "Sonuçları tabloya yerleştir."
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Mayoz",
+   "metin": "Üreme hücreleri [mayoz] bölünme ile oluşur."
+  },
+  {
+   "kazanim": "FB.8.3.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Onarım",
+   "metin": "Yara iyileşmesi [mitoz] bölünme ile olur."
+  },
+  {
+   "kazanim": "FB.8.3.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Yarı",
+   "metin": "Mayozda kromozom sayısı [yarıya] iner."
+  },
+  {
+   "kazanim": "FB.8.3.3",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Kromozom",
+   "problem": "İnsanda vücut hücresinde 46 kromozom bulunur. Mayoz sonucu oluşan bir üreme hücresinde kaç kromozom bulunur?",
+   "adimlar": [
+    "46 ÷ 2 = 23"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kalıtım kavramları",
+   "ciftler": [
+    "Kalıtım = Özelliklerin anne babadan yavruya aktarılması",
+    "Baskın gen = Etkisini her zaman gösteren gen",
+    "Çekinik gen = Yalnız eşi de çekinikse etkisini gösteren gen",
+    "Genotip = Bireyin gen yapısı"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "AA = Homozigot baskın",
+    "Aa = Heterozigot",
+    "aa = Homozigot çekinik",
+    "Fenotip = Dışarıdan görünen özellik"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Aktarım",
+   "yonerge": "Özelliğin yavruya aktarılmasını sırala.",
+   "sira": [
+    "Anne ve babada genler bulunur.",
+    "Üreme hücreleri genlerin birer kopyasını taşır.",
+    "Döllenmede genler birleşir.",
+    "Yavru anne ve babasından birer gen almış olur."
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Gen-özellik",
+   "yonerge": "Kavramları küçükten büyüğe sırala.",
+   "sira": [
+    "Gen",
+    "Kromozom",
+    "Çekirdek",
+    "Hücre"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Baskın",
+   "metin": "Etkisini her zaman gösteren gene [baskın] gen denir."
+  },
+  {
+   "kazanim": "FB.8.3.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Fenotip",
+   "metin": "Bireyin dışarıdan görünen özelliklerine [fenotip] denir."
+  },
+  {
+   "kazanim": "FB.8.3.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Çekinik",
+   "metin": "Çekinik özellik yalnız iki gen de [çekinik] olursa görülür."
+  },
+  {
+   "kazanim": "FB.8.3.5",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Çaprazlama",
+   "ciftler": [
+    "AA × aa = Yavruların hepsi Aa",
+    "Aa × Aa = 1 AA, 2 Aa, 1 aa",
+    "Aa × aa = Yarısı Aa, yarısı aa",
+    "AA × AA = Yavruların hepsi AA"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.5",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Olasılık",
+   "ciftler": [
+    "Aa × Aa çaprazlamasında çekinik fenotip = 1/4",
+    "Aa × Aa çaprazlamasında baskın fenotip = 3/4",
+    "Aa × aa çaprazlamasında çekinik fenotip = 1/2",
+    "AA × aa çaprazlamasında çekinik fenotip = 0"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.5",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Punnett",
+   "yonerge": "Punnett karesiyle çaprazlama yapmanın adımlarını sırala.",
+   "sira": [
+    "Anne ve babanın genotiplerini yaz.",
+    "Üreme hücrelerinin taşıyabileceği genleri belirle.",
+    "Genleri karenin kenarlarına yerleştir.",
+    "Kutuları doldurup olasılıkları hesapla."
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.5",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sonuç",
+   "yonerge": "Aa × Aa çaprazlamasında genotipleri sırala.",
+   "sira": [
+    "AA",
+    "Aa",
+    "Aa",
+    "aa"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Heterozigot",
+   "metin": "Aa × Aa çaprazlamasında heterozigot (Aa) yavru olasılığı [1/2|%50|2/4] olarak bulunur."
+  },
+  {
+   "kazanim": "FB.8.3.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Çekinik",
+   "metin": "Aa × Aa çaprazlamasında aa olma olasılığı [1/4|%25] olarak bulunur."
+  },
+  {
+   "kazanim": "FB.8.3.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Baskın",
+   "metin": "AA × aa çaprazlamasında yavruların hepsi [baskın] özelliği gösterir."
+  },
+  {
+   "kazanim": "FB.8.3.5",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Olasılık",
+   "problem": "Aa × Aa çaprazlamasından 8 yavru oluyor. Beklenen çekinik fenotipli yavru sayısı kaçtır?",
+   "adimlar": [
+    "Çekinik fenotip olasılığının paydası kaç? (1/…) = 4",
+    "8 ÷ 4 = 2"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.6",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Akraba evliliği",
+   "ciftler": [
+    "Akraba evliliği = Yakın akrabalar arasındaki evlilik",
+    "Risk = Çekinik genetik hastalıkların ortaya çıkma olasılığı artar",
+    "Neden = Akrabalarda aynı çekinik genin bulunma olasılığı yüksektir",
+    "Genetik danışmanlık = Riskleri öğrenme yolu"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.6",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Talasemi = Çekinik kalıtsal kan hastalığı",
+    "Albinizm = Çekinik kalıtsal renk pigmenti eksikliği",
+    "Taşıyıcı = Hastalık genini taşıyan ama hasta olmayan kişi",
+    "Evlilik öncesi test = Taşıyıcılığı ortaya çıkarabilir"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.6",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Risk",
+   "yonerge": "Akraba evliliğinde riskin artmasını sırala.",
+   "sira": [
+    "Ortak atadan gelen bir çekinik gen vardır.",
+    "İki akraba bu geni taşıyabilir.",
+    "Çocuk iki çekinik geni birden alabilir.",
+    "Kalıtsal hastalık ortaya çıkabilir."
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.6",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Tartışma",
+   "yonerge": "Bir bilimsel konuyu tartışmanın adımlarını sırala.",
+   "sira": [
+    "Konu hakkında güvenilir bilgi topla.",
+    "Görüşünü kanıtlarla destekle.",
+    "Farklı görüşleri saygıyla dinle.",
+    "Ortak sonuçları özetle."
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Risk",
+   "metin": "Akraba evliliklerinde çekinik genetik [hastalıkların|hastalık] görülme olasılığı artar."
+  },
+  {
+   "kazanim": "FB.8.3.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Taşıyıcı",
+   "metin": "Hastalık genini taşıyan ama hasta olmayan kişiye [taşıyıcı] denir."
+  },
+  {
+   "kazanim": "FB.8.3.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Önlem",
+   "metin": "Evlilik öncesi genetik [testler|test] riskleri ortaya koyabilir."
+  },
+  {
+   "kazanim": "FB.8.3.7",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Mutasyon",
+   "ciftler": [
+    "Mutasyon = Genlerde ya da kromozomlarda oluşan kalıcı değişiklik",
+    "Mutajen = Mutasyona yol açabilen etken",
+    "Kalıtsal mutasyon = Üreme hücrelerinde olup yavruya geçen mutasyon",
+    "Modifikasyon = Çevrenin etkisiyle oluşan, kalıtsal olmayan değişiklik"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.7",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Radyasyon = Mutajen",
+    "Bazı kimyasallar = Mutajen",
+    "Güneşte bronzlaşma = Modifikasyon",
+    "Albino tavşan = Mutasyon sonucu oluşabilir"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.7",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kalıtsal mutasyon",
+   "yonerge": "Yavruya geçen mutasyonu sırala.",
+   "sira": [
+    "Bir mutajen üreme hücresini etkiler.",
+    "Üreme hücresinin DNA’sı değişir.",
+    "Döllenme olur.",
+    "Değişiklik yavruya aktarılır."
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.7",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Mutasyon hakkında bilgi toplamanın adımlarını sırala.",
+   "sira": [
+    "Araştırma sorunu belirle.",
+    "Güvenilir bilimsel kaynakları tara.",
+    "Mutasyon ile modifikasyonu karşılaştır.",
+    "Bulgularını sun."
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.7",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Tanım",
+   "metin": "Genlerde oluşan kalıcı değişikliklere [mutasyon] denir."
+  },
+  {
+   "kazanim": "FB.8.3.7",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Modifikasyon",
+   "metin": "Çevre etkisiyle oluşan ve yavruya geçmeyen değişikliğe [modifikasyon] denir."
+  },
+  {
+   "kazanim": "FB.8.3.7",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Mutajen",
+   "metin": "Radyasyon bir [mutajen|mutajendir] örneğidir."
+  },
+  {
+   "kazanim": "FB.8.3.8",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Adaptasyon",
+   "ciftler": [
+    "Kutup ayısının kalın kürkü = Soğuğa uyum",
+    "Devenin hörgücü = Çöle uyum",
+    "Kaktüsün diken şeklindeki yaprakları = Su kaybını azaltma",
+    "Bukalemunun renk değiştirmesi = Saklanmaya uyum"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.8",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Adaptasyon = Canlının yaşadığı çevrede hayatta kalmasını sağlayan özellik",
+    "Doğal seçilim = Çevreye uygun bireylerin hayatta kalıp çoğalması",
+    "Varyasyon = Aynı türün bireyleri arasındaki farklar",
+    "Kamuflaj = Çevreye benzeyerek gizlenme"
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.8",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Doğal seçilim",
+   "yonerge": "Doğal seçilimi sırala.",
+   "sira": [
+    "Bir türün bireyleri arasında farklılıklar vardır.",
+    "Çevreye uygun bireyler daha çok hayatta kalır.",
+    "Bu bireyler daha çok yavru bırakır.",
+    "Uygun özellik zamanla toplulukta yaygınlaşır."
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.8",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Çıkarım",
+   "yonerge": "Bilimsel çıkarım yapmanın adımlarını sırala.",
+   "sira": [
+    "Canlının özelliğini gözle.",
+    "Yaşadığı ortamı incele.",
+    "Özelliğin ortamda ne işe yaradığını düşün.",
+    "Özelliğin bir uyum olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "FB.8.3.8",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Uyum",
+   "metin": "Canlının yaşadığı ortama uygun özelliklerine [adaptasyon|uyum] denir."
+  },
+  {
+   "kazanim": "FB.8.3.8",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kaktüs",
+   "metin": "Kaktüsün yapraklarının diken şeklinde olması [su] kaybını azaltır."
+  },
+  {
+   "kazanim": "FB.8.3.8",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kamuflaj",
+   "metin": "Çevresine benzeyerek gizlenmeye [kamuflaj] denir."
+  },
+  {
+   "kazanim": "FB.8.4.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Ses",
+   "ciftler": [
+    "Titreşim = Sesin kaynağı",
+    "Ses kaynağı = Titreşerek ses oluşturan cisim",
+    "Gitar teli = Titreşerek ses çıkarır",
+    "Ses telleri = Konuşurken titreşir"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Davul derisi = Titreşen ses kaynağı",
+    "Diyapazon = Belirli frekansta titreşen araç",
+    "Hoparlör zarı = Titreşerek ses üretir",
+    "Arı kanatları = Vızıltının kaynağı"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Ses oluşumu",
+   "yonerge": "Bir davulun ses çıkarmasını sırala.",
+   "sira": [
+    "Davula vurulur.",
+    "Davul derisi titreşir.",
+    "Titreşim havadaki tanecikleri titreştirir.",
+    "Ses kulağımıza ulaşır."
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem",
+   "yonerge": "Diyapazonla deneyi sırala.",
+   "sira": [
+    "Diyapazona vur.",
+    "Diyapazonu suya yaklaştır.",
+    "Suyun sıçradığını gözle.",
+    "Sesin titreşimle oluştuğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kaynak",
+   "metin": "Ses, cisimlerin [titreşmesiyle|titreşimi] oluşur."
+  },
+  {
+   "kazanim": "FB.8.4.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Konuşma",
+   "metin": "Konuşurken gırtlaktaki ses [telleri|tellerimiz] titreşir."
+  },
+  {
+   "kazanim": "FB.8.4.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Durma",
+   "metin": "Titreşim durunca ses de [durur|kesilir]."
+  },
+  {
+   "kazanim": "FB.8.4.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Ortamlar",
+   "ciftler": [
+    "Katı = Sesi en hızlı iletir",
+    "Sıvı = Sesi iletir",
+    "Gaz = Sesi en yavaş iletir",
+    "Boşluk = Sesi iletmez"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Rayı dinleyerek treni duymak = Katıda iletim",
+    "Yüzerken suyun altında ses duymak = Sıvıda iletim",
+    "Arkadaşının sesini duymak = Havada iletim",
+    "Uzayda patlama sesi duyulmaz = Boşlukta iletim olmaz"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Hız",
+   "yonerge": "Sesin yayılma süratini küçükten büyüğe sırala.",
+   "sira": [
+    "Hava",
+    "Su",
+    "Demir"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Sesin boşlukta yayılmadığını gösteren deneyi sırala.",
+   "sira": [
+    "Çalar saati fanusun içine koy.",
+    "Saatin sesini dinle.",
+    "Fanustaki havayı pompayla boşalt.",
+    "Sesin azalıp kaybolduğunu gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Boşluk",
+   "metin": "Ses [boşlukta|uzayda] yayılmaz."
+  },
+  {
+   "kazanim": "FB.8.4.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Katı",
+   "metin": "Ses en hızlı [katı|katılarda] ortamda yayılır."
+  },
+  {
+   "kazanim": "FB.8.4.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ortam",
+   "metin": "Sesin yayılması için maddesel bir [ortam] gerekir."
+  },
+  {
+   "kazanim": "FB.8.4.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Frekans",
+   "ciftler": [
+    "Frekans = Bir saniyedeki titreşim sayısı",
+    "Hertz (Hz) = Frekans birimi",
+    "Yüksek frekans = İnce ses",
+    "Düşük frekans = Kalın ses"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Kuş cıvıltısı = İnce ses",
+    "Davul = Kalın ses",
+    "Kısa gitar teli = İnce ses",
+    "Uzun gitar teli = Kalın ses"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "İnce kalın",
+   "yonerge": "Sesleri kalından inceye sırala.",
+   "sira": [
+    "Fil",
+    "İnsan",
+    "Kuş"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Tel uzunluğu ile ses ilişkisi deneyini sırala.",
+   "sira": [
+    "Bir teli gergin biçimde bağla.",
+    "Telin farklı uzunluklarını titreştir.",
+    "Seslerin inceliğini karşılaştır.",
+    "Kısa telin daha ince ses çıkardığı sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "İnce",
+   "metin": "Frekansı yüksek olan sesler [ince] işitilir."
+  },
+  {
+   "kazanim": "FB.8.4.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kalın",
+   "metin": "Frekansı düşük olan sesler [kalın] işitilir."
+  },
+  {
+   "kazanim": "FB.8.4.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "Frekansın birimi [Hertz|Hz] olarak yazılır."
+  },
+  {
+   "kazanim": "FB.8.4.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Değişkenler",
+   "ciftler": [
+    "Şiddet = Sesin yüksek ya da alçak olması",
+    "Desibel (dB) = Ses şiddeti birimi",
+    "Uzaklık artarsa = Ses şiddeti azalır",
+    "Genlik artarsa = Ses şiddeti artar"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "İşitme",
+   "ciftler": [
+    "Fısıltı = Düşük şiddetli ses",
+    "Uçak motoru = Yüksek şiddetli ses",
+    "Uzun süre yüksek ses = İşitme kaybına yol açabilir",
+    "Kulaklık sesi kısık = İşitmeyi korur"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Şiddet",
+   "yonerge": "Sesleri şiddeti düşükten yükseğe sırala.",
+   "sira": [
+    "Fısıltı",
+    "Normal konuşma",
+    "Trafik gürültüsü",
+    "Uçak motoru"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Hipotez",
+   "yonerge": "Uzaklığın sese etkisi hipotezini sınamanın adımlarını sırala.",
+   "sira": [
+    "Hipotezini yaz.",
+    "Ses kaynağından farklı uzaklıklarda dur.",
+    "Ses şiddetini ölçer uygulamayla ölç.",
+    "Sonuçları hipotezinle karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Uzaklık",
+   "metin": "Ses kaynağından uzaklaştıkça sesin şiddeti [azalır]."
+  },
+  {
+   "kazanim": "FB.8.4.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "Ses şiddetinin birimi [desibel|dB] olarak yazılır."
+  },
+  {
+   "kazanim": "FB.8.4.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Koruma",
+   "metin": "Kulaklıkla müzik dinlerken sesi [kısık|düşük] tutmalıyız."
+  },
+  {
+   "kazanim": "FB.8.4.5",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Etkileşim",
+   "ciftler": [
+    "Yansıma = Sesin bir yüzeye çarpıp geri dönmesi",
+    "Yankı = Yansıyan sesin ayrı olarak duyulması",
+    "Soğurma = Sesin madde tarafından tutulması",
+    "İletim = Sesin maddenin içinden geçmesi"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.5",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Maddeler",
+   "ciftler": [
+    "Sert ve düz yüzey = Sesi iyi yansıtır",
+    "Yumuşak ve gözenekli yüzey = Sesi iyi soğurur",
+    "Perde ve halı = Sesi soğurur",
+    "Mağara duvarı = Yankı oluşturabilir"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.5",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Yankı",
+   "yonerge": "Mağarada yankı oluşmasını sırala.",
+   "sira": [
+    "Bağırırız.",
+    "Ses dalgaları mağara duvarına ulaşır.",
+    "Ses duvardan yansır.",
+    "Yansıyan sesi bir süre sonra yeniden duyarız."
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.5",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Soğurma",
+   "yonerge": "Maddeleri sesi en çok yansıtandan en çok soğurana doğru sırala.",
+   "sira": [
+    "Mermer",
+    "Tahta",
+    "Halı",
+    "Sünger"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Yankı",
+   "metin": "Yansıyan sesin ayrı olarak duyulmasına [yankı] denir."
+  },
+  {
+   "kazanim": "FB.8.4.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Soğurma",
+   "metin": "Yumuşak ve gözenekli maddeler sesi [soğurur]."
+  },
+  {
+   "kazanim": "FB.8.4.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Yansıma",
+   "metin": "Sert ve düz yüzeyler sesi iyi [yansıtır]."
+  },
+  {
+   "kazanim": "FB.8.4.6",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Önlemler",
+   "ciftler": [
+    "Yalıtımlı pencere = Dışarıdaki gürültüyü azaltır",
+    "Ağaçlandırma = Yol gürültüsünü azaltır",
+    "Kulak tıkacı = Kulağı korur",
+    "Ses bariyeri = Otoyol gürültüsünü azaltır"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.6",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kaynaklar",
+   "ciftler": [
+    "Trafik = Ses kirliliği kaynağı",
+    "Şantiye = Ses kirliliği kaynağı",
+    "Yüksek müzik = Ses kirliliği kaynağı",
+    "Uçak = Ses kirliliği kaynağı"
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.6",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Okul",
+   "yonerge": "Okulda ses kirliliğini azaltma projesini sırala.",
+   "sira": [
+    "Gürültülü yerleri belirle.",
+    "Gürültüyü ölç.",
+    "Önlemler öner ve uygula.",
+    "Yeniden ölçüp sonucu karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.6",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Etki",
+   "yonerge": "Ses kirliliğinin etkilerini sırala.",
+   "sira": [
+    "Uzun süre gürültüye maruz kalınır.",
+    "Dikkat dağılır.",
+    "Uyku düzeni bozulur.",
+    "İşitme kaybı riski artar."
+   ]
+  },
+  {
+   "kazanim": "FB.8.4.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Tanım",
+   "metin": "İstenmeyen ve rahatsız eden seslere ses [kirliliği] denir."
+  },
+  {
+   "kazanim": "FB.8.4.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ağaç",
+   "metin": "Yol kenarına [ağaç] dikmek gürültüyü azaltır."
+  },
+  {
+   "kazanim": "FB.8.4.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Sağlık",
+   "metin": "Ses kirliliği [işitme|duyma] kaybına yol açabilir."
+  },
+  {
+   "kazanim": "FB.8.5.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Sınıflandırma",
+   "ciftler": [
+    "Demir = Metal",
+    "Oksijen = Ametal",
+    "Silisyum = Yarı metal",
+    "Helyum = Soy gaz"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Özellikler",
+   "ciftler": [
+    "Metal = Isı ve elektriği iyi iletir",
+    "Ametal = Isı ve elektriği iyi iletmez",
+    "Soy gaz = Tepkimeye girmeye çok isteksizdir",
+    "Yarı metal = Hem metal hem ametal özelliği gösterir"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Tabloda yer",
+   "yonerge": "Periyodik tabloda soldan sağa genel sırayı sırala.",
+   "sira": [
+    "Metaller",
+    "Yarı metaller",
+    "Ametaller",
+    "Soy gazlar"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir elementi sınıflandırmanın adımlarını sırala.",
+   "sira": [
+    "Elementin periyodik tablodaki yerini bul.",
+    "Parlaklık ve iletkenlik özelliklerine bak.",
+    "Metal, ametal, yarı metal ya da soy gaz diye belirle.",
+    "Tabloya yaz."
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "İletken",
+   "metin": "Metaller elektriği iyi [iletir]."
+  },
+  {
+   "kazanim": "FB.8.5.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Soy gaz",
+   "metin": "Periyodik tablonun en sağ sütunundaki elementler [soy gaz|soy gazlar] olarak bilinir."
+  },
+  {
+   "kazanim": "FB.8.5.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ametal",
+   "metin": "Oksijen ve azot birer [ametaldir|ametal] örneğidir."
+  },
+  {
+   "kazanim": "FB.8.5.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Fiziksel mi kimyasal mı?",
+   "ciftler": [
+    "Buzun erimesi = Fiziksel değişim",
+    "Kâğıdın yanması = Kimyasal değişim",
+    "Camın kırılması = Fiziksel değişim",
+    "Demirin paslanması = Kimyasal değişim"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Özellikler",
+   "ciftler": [
+    "Fiziksel değişim = Maddenin kimliği değişmez",
+    "Kimyasal değişim = Yeni madde oluşur",
+    "Renk değişimi ve gaz çıkışı = Kimyasal değişim belirtisi",
+    "Şekil değişimi = Fiziksel değişim belirtisi"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem",
+   "yonerge": "Bir değişimin türünü tahmin etmenin adımlarını sırala.",
+   "sira": [
+    "Değişimi dikkatlice gözle.",
+    "Yeni bir madde oluşup oluşmadığına bak.",
+    "Renk, koku ya da gaz çıkışını not et.",
+    "Fiziksel ya da kimyasal olduğuna karar ver."
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Pasta",
+   "yonerge": "Kek yapımındaki değişimleri sırala.",
+   "sira": [
+    "Unu elemek fizikseldir.",
+    "Yumurta ve şekeri karıştırmak fizikseldir.",
+    "Fırında pişmek kimyasaldır.",
+    "Keki dilimlemek fizikseldir."
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Fiziksel",
+   "metin": "Maddenin yalnız şekli ya da hâli değişiyorsa [fiziksel] değişimdir."
+  },
+  {
+   "kazanim": "FB.8.5.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kimyasal",
+   "metin": "Yeni bir madde oluşuyorsa [kimyasal] değişimdir."
+  },
+  {
+   "kazanim": "FB.8.5.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Pas",
+   "metin": "Demirin paslanması [kimyasal] bir değişimdir."
+  },
+  {
+   "kazanim": "FB.8.5.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Tepkime",
+   "ciftler": [
+    "Girenler = Tepkimeye giren maddeler",
+    "Ürünler = Tepkimede oluşan maddeler",
+    "Kütlenin korunumu = Girenlerin kütlesi ürünlere eşittir",
+    "Yanma = Oksijenle gerçekleşen tepkime"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Yanma = Ürünlerden biri karbondioksit",
+    "Asit ile baz = Tuz ve su oluşur",
+    "Paslanma = Demir oksijen ve nemle tepkime verir",
+    "Fotosentez = Bitkilerde gerçekleşen tepkime"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kütle",
+   "yonerge": "Kapalı kapta tepkime deneyini sırala.",
+   "sira": [
+    "Kapalı kabın kütlesini ölç.",
+    "Tepkimeyi kap içinde başlat.",
+    "Tepkime bitince kütleyi yeniden ölç.",
+    "Kütlenin değişmediğini gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Yanma",
+   "yonerge": "Bir mumun yanmasını sırala.",
+   "sira": [
+    "Fitil tutuşturulur.",
+    "Mum eriyip buharlaşır.",
+    "Mum buharı oksijenle tepkimeye girer.",
+    "Karbondioksit, su buharı, ısı ve ışık oluşur."
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Korunum",
+   "metin": "Kimyasal tepkimelerde toplam kütle [korunur]."
+  },
+  {
+   "kazanim": "FB.8.5.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ürün",
+   "metin": "Tepkimede oluşan yeni maddelere [ürün|ürünler] denir."
+  },
+  {
+   "kazanim": "FB.8.5.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Yanma",
+   "metin": "Yanma tepkimesi için [oksijen] gerekir."
+  },
+  {
+   "kazanim": "FB.8.5.3",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Kütle",
+   "problem": "12 g karbon ile 32 g oksijen tamamen tepkimeye giriyor. Oluşan karbondioksit kaç gramdır?",
+   "adimlar": [
+    "12 + 32 = 44"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Günlük hayat",
+   "ciftler": [
+    "Ekmeğin kabarması = Mayalanma tepkimesi",
+    "Sütün ekşimesi = Kimyasal değişim",
+    "Elmanın kararması = Oksijenle tepkime",
+    "Havai fişek = Yanma tepkimesi"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Etkiler",
+   "ciftler": [
+    "Paslanma = Araçlara ve köprülere zarar verir",
+    "Yanma = Isınma ve enerji sağlar",
+    "Asit yağmuru = Tarihi yapılara zarar verir",
+    "Sindirim = Vücudumuzda gerçekleşen tepkimeler"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Paslanma",
+   "yonerge": "Paslanmayı önleme yollarını sırala.",
+   "sira": [
+    "Demiri kuru tut.",
+    "Yüzeyini boya.",
+    "Yağ ile kapla.",
+    "Paslanmaz çelik kullan."
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Hamur",
+   "yonerge": "Hamurun mayalanmasını sırala.",
+   "sira": [
+    "Un, su ve maya karıştırılır.",
+    "Maya şekeri ayrıştırır.",
+    "Karbondioksit gazı oluşur.",
+    "Gaz kabarcıkları hamuru kabartır."
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Maya",
+   "metin": "Hamurun kabarmasını [maya|mayanın] oluşturduğu karbondioksit sağlar."
+  },
+  {
+   "kazanim": "FB.8.5.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Elma",
+   "metin": "Kesilen elmanın kararması [oksijenle|oksijen] gerçekleşen bir tepkimedir."
+  },
+  {
+   "kazanim": "FB.8.5.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Boya",
+   "metin": "Demir eşyaları boyamak [paslanmayı|paslanma] önler."
+  },
+  {
+   "kazanim": "FB.8.5.5",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Asit ve baz",
+   "ciftler": [
+    "Asit = Tadı ekşi",
+    "Baz = Tadı acı",
+    "Asit = Turnusol kâğıdını kırmızıya çevirir",
+    "Baz = Turnusol kâğıdını maviye çevirir"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.5",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Limon suyu = Asit",
+    "Sirke = Asit",
+    "Sabunlu su = Baz",
+    "Çamaşır sodası = Baz"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.5",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Güvenlik",
+   "yonerge": "Laboratuvarda asit ve bazla çalışmanın adımlarını sırala.",
+   "sira": [
+    "Gözlük ve eldiven tak.",
+    "Maddeleri asla tatma ya da koklama.",
+    "Az miktarda ve dikkatle kullan.",
+    "Çalışma bitince ellerini yıka."
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.5",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "pH",
+   "yonerge": "Maddeleri asitlik yönünden en asitten en baziğe sırala.",
+   "sira": [
+    "Limon suyu",
+    "Saf su",
+    "Sabunlu su"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Tat",
+   "metin": "Asitlerin tadı [ekşi], bazların tadı acıdır."
+  },
+  {
+   "kazanim": "FB.8.5.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Turnusol",
+   "metin": "Bazlar kırmızı turnusol kâğıdını [maviye|mavi] çevirir."
+  },
+  {
+   "kazanim": "FB.8.5.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kayganlık",
+   "metin": "Bazlar ele [kaygan] bir his verir."
+  },
+  {
+   "kazanim": "FB.8.5.6",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Ayıraçlar",
+   "ciftler": [
+    "Turnusol kâğıdı = Asit ve bazı ayırt eder",
+    "Kırmızı lahana suyu = Doğal ayıraç",
+    "Fenolftalein = Bazik ortamda pembe olur",
+    "pH kâğıdı = Asitlik derecesini gösterir"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.6",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Renkler",
+   "ciftler": [
+    "Kırmızı lahana suyu + limon = Kırmızıya döner",
+    "Kırmızı lahana suyu + sabunlu su = Yeşile döner",
+    "Mavi turnusol + sirke = Kırmızı olur",
+    "Kırmızı turnusol + çamaşır sodası = Mavi olur"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.6",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Lahana ayıracı",
+   "yonerge": "Kırmızı lahana ayıracı hazırlamayı sırala.",
+   "sira": [
+    "Kırmızı lahanayı doğra.",
+    "Sıcak suda bekleterek rengini çıkar.",
+    "Suyu süz.",
+    "Ayıracı farklı maddelere damlatıp renkleri gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.6",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Test",
+   "yonerge": "Bir maddenin asit mi baz mı olduğunu bulmanın adımlarını sırala.",
+   "sira": [
+    "Maddeden küçük bir örnek al.",
+    "Ayıraç damlat ya da turnusol kâğıdı batır.",
+    "Renk değişimini gözle.",
+    "Asit ya da baz olduğuna karar ver."
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ayıraç",
+   "metin": "Asit ve bazları renk değişimiyle ayırt eden maddelere [ayıraç|belirteç] denir."
+  },
+  {
+   "kazanim": "FB.8.5.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Doğal",
+   "metin": "Kırmızı lahana suyu [doğal] bir ayıraçtır."
+  },
+  {
+   "kazanim": "FB.8.5.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Fenolftalein",
+   "metin": "Fenolftalein bazik ortamda [pembe] renk alır."
+  },
+  {
+   "kazanim": "FB.8.5.7",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "pH",
+   "ciftler": [
+    "pH 7 = Nötr",
+    "pH 7’den küçük = Asidik",
+    "pH 7’den büyük = Bazik",
+    "pH 1 = Kuvvetli asit"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.7",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Mide asidi = pH yaklaşık 2",
+    "Saf su = pH 7",
+    "Deniz suyu = pH yaklaşık 8",
+    "Çamaşır suyu = pH yaklaşık 12"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.7",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Ölçek",
+   "yonerge": "pH değerlerini asitten baza doğru sırala.",
+   "sira": [
+    "pH 2",
+    "pH 5",
+    "pH 7",
+    "pH 9",
+    "pH 12"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.7",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Akıl yürütme",
+   "yonerge": "pH ile ilgili tümevarımsal akıl yürütmeyi sırala.",
+   "sira": [
+    "Farklı maddelerin pH değerlerini ölç.",
+    "Tat ve turnusol özellikleriyle karşılaştır.",
+    "Ortak düzenliliği bul.",
+    "pH 7’nin altının asidik, üstünün bazik olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.7",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Nötr",
+   "metin": "Saf suyun pH değeri [7] olup nötrdür."
+  },
+  {
+   "kazanim": "FB.8.5.7",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Asit",
+   "metin": "pH değeri 7’den küçük olan maddeler [asidik|asit] özellik gösterir."
+  },
+  {
+   "kazanim": "FB.8.5.7",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Baz",
+   "metin": "pH değeri 7’den büyük olan maddeler [bazik|baz] özellik gösterir."
+  },
+  {
+   "kazanim": "FB.8.5.8",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Etkiler",
+   "ciftler": [
+    "Asit + metal = Bazı metalleri aşındırır",
+    "Asit + kireç taşı = Gaz çıkışı olur",
+    "Baz + yağ = Sabun oluşumuna yardım eder",
+    "Asit + baz = Nötrleşme olur"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.8",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Günlük hayat",
+   "ciftler": [
+    "Mide ilacı = Fazla mide asidini nötrleştirir",
+    "Kireç sökücü = Asidik maddedir",
+    "Arı sokması (asidik) = Karbonatlı su iyi gelebilir",
+    "Asit yağmuru = Mermer heykelleri aşındırır"
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.8",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Sirkenin yumurta kabuğuna etkisi deneyini sırala.",
+   "sira": [
+    "Bir kaba sirke koy.",
+    "İçine yumurta kabuğu parçası bırak.",
+    "Gaz kabarcıklarını gözle.",
+    "Kabuğun zamanla aşındığını kaydet."
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.8",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Nötrleşme",
+   "yonerge": "Asit ile bazın karıştırılmasını sırala.",
+   "sira": [
+    "Asidik bir çözelti hazırla.",
+    "Ayıraç damlat.",
+    "Azar azar baz ekle.",
+    "Renk değişince nötrleşmenin olduğunu gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.8.5.8",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Nötrleşme",
+   "metin": "Asit ile bazın tepkimesine [nötrleşme] denir."
+  },
+  {
+   "kazanim": "FB.8.5.8",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kireç",
+   "metin": "Asitler kireç taşıyla tepkimeye girince [gaz|karbondioksit] çıkar."
+  },
+  {
+   "kazanim": "FB.8.5.8",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Mermer",
+   "metin": "Asit yağmurları mermer yapıları [aşındırır]."
+  },
+  {
+   "kazanim": "FB.8.6.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Bağlama",
+   "ciftler": [
+    "Seri bağlama = Ampuller art arda bağlanır",
+    "Paralel bağlama = Ampuller ayrı kollara bağlanır",
+    "Seri bağlı bir ampul sökülürse = Diğerleri de söner",
+    "Paralel bağlı bir ampul sökülürse = Diğerleri yanmaya devam eder"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Parlaklık",
+   "ciftler": [
+    "Seri bağlı ampul sayısı artarsa = Parlaklık azalır",
+    "Paralel bağlı ampul sayısı artarsa = Her ampulün parlaklığı değişmez",
+    "Ev aydınlatması = Paralel bağlıdır",
+    "Eski yılbaşı ışıkları = Seri bağlı olabilir"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Seri ve paralel bağlama deneyini sırala.",
+   "sira": [
+    "İki ampulü seri bağlayıp parlaklığı gözle.",
+    "Bir ampulü sökerek diğerinin söndüğünü gözle.",
+    "Ampulleri paralel bağlayıp parlaklığı gözle.",
+    "Bir ampulü sökerek diğerinin yandığını gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Parlaklık",
+   "yonerge": "Aynı pille kurulan devrelerde bir ampulün parlaklığını en azdan en çoğa sırala.",
+   "sira": [
+    "Üç ampul seri",
+    "İki ampul seri",
+    "Tek ampul"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Seri",
+   "metin": "Seri bağlı ampullerden biri sökülürse diğerleri [söner]."
+  },
+  {
+   "kazanim": "FB.8.6.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Paralel",
+   "metin": "Evlerdeki lambalar [paralel] bağlıdır."
+  },
+  {
+   "kazanim": "FB.8.6.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Parlaklık",
+   "metin": "Seri bağlı ampul sayısı arttıkça ampullerin parlaklığı [azalır]."
+  },
+  {
+   "kazanim": "FB.8.6.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Akım",
+   "ciftler": [
+    "Elektrik akımı = Yüklerin iletkendeki düzenli hareketi",
+    "Amper = Akım birimi",
+    "Ampermetre = Akımı ölçer",
+    "Ampermetre = Devreye seri bağlanır"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Ölçüm",
+   "ciftler": [
+    "Ampermetrenin gösterdiği değer artarsa = Devreden daha çok akım geçiyor",
+    "Akım yoksa = Ampul yanmaz",
+    "Seri devrede akım = Her noktada aynıdır",
+    "Pil sayısı artarsa = Akım artar"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Ölçme",
+   "yonerge": "Ampermetreyle akım ölçmenin adımlarını sırala.",
+   "sira": [
+    "Devreyi aç.",
+    "Ampermetreyi devreye seri bağla.",
+    "Devreyi kapat.",
+    "Ampermetrenin gösterdiği değeri oku."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Akım değerleri",
+   "yonerge": "Akımları küçükten büyüğe sırala.",
+   "sira": [
+    "0,2 A",
+    "0,5 A",
+    "1 A",
+    "2 A"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "Elektrik akımının birimi [amper|A] olarak yazılır."
+  },
+  {
+   "kazanim": "FB.8.6.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Araç",
+   "metin": "Akımı [ampermetre] ile ölçeriz."
+  },
+  {
+   "kazanim": "FB.8.6.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Bağlama",
+   "metin": "Ampermetre devreye [seri] bağlanır."
+  },
+  {
+   "kazanim": "FB.8.6.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Gerilim",
+   "ciftler": [
+    "Potansiyel fark = Gerilim",
+    "Volt = Gerilim birimi",
+    "Voltmetre = Gerilimi ölçer",
+    "Voltmetre = Devreye paralel bağlanır"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Kalem pil = 1,5 V",
+    "Ev prizi = 220 V",
+    "İki kalem pil seri = 3 V",
+    "Telefon şarj aleti çıkışı = Düşük gerilim"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Ölçme",
+   "yonerge": "Voltmetreyle gerilim ölçmenin adımlarını sırala.",
+   "sira": [
+    "Ölçülecek devre elemanını belirle.",
+    "Voltmetreyi elemanın uçlarına paralel bağla.",
+    "Devreyi kapat.",
+    "Voltmetrenin değerini oku."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Gerilim",
+   "yonerge": "Gerilimleri küçükten büyüğe sırala.",
+   "sira": [
+    "Tek kalem pil",
+    "İki kalem pil seri",
+    "Araba aküsü",
+    "Ev prizi"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "Gerilimin birimi [volt|V] olarak yazılır."
+  },
+  {
+   "kazanim": "FB.8.6.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Araç",
+   "metin": "Gerilimi [voltmetre] ile ölçeriz."
+  },
+  {
+   "kazanim": "FB.8.6.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Bağlama",
+   "metin": "Voltmetre devre elemanına [paralel] bağlanır."
+  },
+  {
+   "kazanim": "FB.8.6.3",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Pil",
+   "problem": "1,5 V’luk 4 pil seri bağlanıyor. Toplam gerilim kaç volttur?",
+   "adimlar": [
+    "1,5 × 4 = 6"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Ohm kanunu",
+   "ciftler": [
+    "Gerilim artarsa = Akım artar (direnç sabitken)",
+    "Gerilim / akım = Direnç",
+    "Direnç artarsa = Akım azalır (gerilim sabitken)",
+    "Ohm = Direnç birimi"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Değerler",
+   "ciftler": [
+    "6 V ve 2 A = 3 Ω",
+    "12 V ve 3 A = 4 Ω",
+    "10 V ve 5 A = 2 Ω",
+    "9 V ve 3 A = 3 Ω"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Akım-gerilim ilişkisi deneyini sırala.",
+   "sira": [
+    "Sabit dirençli bir devre kur.",
+    "Pil sayısını artırarak gerilimi değiştir.",
+    "Her seferinde akım ve gerilimi ölç.",
+    "Gerilim/akım oranının sabit kaldığını gör."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Akım",
+   "yonerge": "Aynı dirençte akımları küçükten büyüğe sırala.",
+   "sira": [
+    "3 V",
+    "6 V",
+    "9 V"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "İlişki",
+   "metin": "Direnç sabitken gerilim arttıkça akım [artar]."
+  },
+  {
+   "kazanim": "FB.8.6.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Oran",
+   "metin": "Gerilimin akıma oranı [direnci|direnç] verir."
+  },
+  {
+   "kazanim": "FB.8.6.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ters",
+   "metin": "Gerilim sabitken direnç arttıkça akım [azalır]."
+  },
+  {
+   "kazanim": "FB.8.6.4",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Direnç",
+   "problem": "12 V’luk gerilimde 3 A akım geçen bir direncin değeri kaç ohm’dur?",
+   "adimlar": [
+    "12 ÷ 3 = 4"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.5",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Tasarım",
+   "ciftler": [
+    "Problem = Aydınlatma ihtiyacı",
+    "Malzeme = Pil, LED, kablo, anahtar",
+    "Model = Çalışan aydınlatma aracı",
+    "Sunum = Tasarımı tanıtmak"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.5",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Seçimler",
+   "ciftler": [
+    "LED = Az enerjiyle çok ışık",
+    "Güneş paneli = Şarj için temiz enerji",
+    "Anahtar = Gereksiz yanmayı önler",
+    "Yansıtıcı = Işığı yönlendirir"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.5",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Tasarım süreci",
+   "yonerge": "Özgün bir aydınlatma aracı tasarlamanın adımlarını sırala.",
+   "sira": [
+    "İhtiyacı belirle.",
+    "Tasarımın taslağını çiz.",
+    "Devreyi kur ve aracı yap.",
+    "Dene, iyileştir ve sun."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.5",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Devre",
+   "yonerge": "Aydınlatma aracının devresini kurmayı sırala.",
+   "sira": [
+    "Pili pil yatağına tak.",
+    "LED’i uygun yönde bağla.",
+    "Anahtarı devreye ekle.",
+    "Anahtarı kapatıp LED’in yandığını gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "LED",
+   "metin": "LED lambalar az [enerjiyle|enerji] çok ışık verir."
+  },
+  {
+   "kazanim": "FB.8.6.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Anahtar",
+   "metin": "Gereksiz yanmayı önlemek için devreye [anahtar] eklenir."
+  },
+  {
+   "kazanim": "FB.8.6.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "İyileştirme",
+   "metin": "Tasarım denendikten sonra [iyileştirilir|geliştirilir]."
+  },
+  {
+   "kazanim": "FB.8.6.6",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Dönüşümler",
+   "ciftler": [
+    "Ampul = Elektrik → ışık",
+    "Ütü = Elektrik → ısı",
+    "Hoparlör = Elektrik → ses",
+    "Vantilatör = Elektrik → hareket"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.6",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Elektrikli ocak = Isı enerjisi",
+    "Mikser = Hareket enerjisi",
+    "Zil = Ses enerjisi",
+    "Masa lambası = Işık enerjisi"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.6",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Elektrikli cihazları sınıflandırmanın adımlarını sırala.",
+   "sira": [
+    "Cihazı belirle.",
+    "Çalışırken ne ürettiğini gözle.",
+    "Elektriğin dönüştüğü enerjiyi belirle.",
+    "Cihazı uygun gruba yerleştir."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.6",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Saç kurutma makinesi",
+   "yonerge": "Saç kurutma makinesinde enerji dönüşümünü sırala.",
+   "sira": [
+    "Elektrik enerjisi makineye gelir.",
+    "Motor dönerek hareket enerjisi üretir.",
+    "Rezistans ısı enerjisi üretir.",
+    "Sıcak hava dışarı üflenir."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ütü",
+   "metin": "Ütü elektrik enerjisini [ısı] enerjisine dönüştürür."
+  },
+  {
+   "kazanim": "FB.8.6.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Hoparlör",
+   "metin": "Hoparlör elektrik enerjisini [ses] enerjisine dönüştürür."
+  },
+  {
+   "kazanim": "FB.8.6.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Vantilatör",
+   "metin": "Vantilatör elektrik enerjisini [hareket|kinetik] enerjisine dönüştürür."
+  },
+  {
+   "kazanim": "FB.8.6.7",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Model öğeleri",
+   "ciftler": [
+    "Elektrik → ısı = Rezistanslı ısıtıcı modeli",
+    "Elektrik → ışık = Lamba modeli",
+    "Elektrik → ses = Zil modeli",
+    "Elektrik → hareket = Motorlu pervane modeli"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.7",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Model = Olayı basitçe gösteren yapı",
+    "Motor = Elektrikle hareket üretir",
+    "Buzzer = Elektrikle ses üretir",
+    "Rezistans = Elektrikle ısınan tel"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.7",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Pervane",
+   "yonerge": "Motorlu pervane modeli yapmanın adımlarını sırala.",
+   "sira": [
+    "Küçük bir motor ve pil hazırla.",
+    "Pervaneyi motorun miline tak.",
+    "Motoru pile kablolarla bağla.",
+    "Pervanenin döndüğünü gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.7",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Zil",
+   "yonerge": "Basit zil devresi modelini sırala.",
+   "sira": [
+    "Pil ve buzzer hazırla.",
+    "Buzzer’ın uçlarını pile bağla.",
+    "Araya bir anahtar ekle.",
+    "Anahtara basınca ses çıktığını gözle."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.7",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Motor",
+   "metin": "Elektrik motoru elektrik enerjisini [hareket|kinetik] enerjisine dönüştürür."
+  },
+  {
+   "kazanim": "FB.8.6.7",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Buzzer",
+   "metin": "Buzzer elektrik enerjisini [ses] enerjisine dönüştürür."
+  },
+  {
+   "kazanim": "FB.8.6.7",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Rezistans",
+   "metin": "Elektrikli ısıtıcılarda ısınan tele [rezistans|direnç teli] denir."
+  },
+  {
+   "kazanim": "FB.8.6.8",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Santraller",
+   "ciftler": [
+    "Hidroelektrik santrali = Akan suyun enerjisi",
+    "Rüzgâr santrali = Rüzgârın enerjisi",
+    "Termik santral = Kömür ya da doğal gaz",
+    "Güneş santrali = Güneş ışığı"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.8",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Yenilenebilir mi?",
+   "ciftler": [
+    "Jeotermal santral = Yenilenebilir",
+    "Termik santral = Yenilenemez",
+    "Rüzgâr santrali = Yenilenebilir",
+    "Nükleer santral = Yenilenemez"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.8",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Hidroelektrik",
+   "yonerge": "Hidroelektrik santralinde elektrik üretimini sırala.",
+   "sira": [
+    "Barajda su birikir.",
+    "Su yüksekten türbinlere akar.",
+    "Türbinler döner.",
+    "Jeneratör elektrik üretir."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.8",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Termik",
+   "yonerge": "Termik santralde elektrik üretimini sırala.",
+   "sira": [
+    "Kömür yakılır.",
+    "Su ısıtılıp buhara dönüşür.",
+    "Buhar türbini döndürür.",
+    "Jeneratör elektrik üretir."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.8",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Hidro",
+   "metin": "Akan sudan elektrik üreten santrale [hidroelektrik] santrali denir."
+  },
+  {
+   "kazanim": "FB.8.6.8",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Jeotermal",
+   "metin": "Yer altındaki sıcak sudan elektrik üreten santrale [jeotermal] santral denir."
+  },
+  {
+   "kazanim": "FB.8.6.8",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Jeneratör",
+   "metin": "Santrallerde dönen türbin [jeneratörü|jeneratör] çalıştırarak elektrik üretir."
+  },
+  {
+   "kazanim": "FB.8.6.9",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Avantaj ve dezavantaj",
+   "ciftler": [
+    "Rüzgâr santrali avantajı = Temiz ve tükenmez",
+    "Rüzgâr santrali dezavantajı = Rüzgâr her zaman esmez",
+    "Termik santral dezavantajı = Hava kirliliği",
+    "Hidroelektrik dezavantajı = Baraj alanındaki yaşamı etkiler"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.9",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Değerlendirme",
+   "ciftler": [
+    "Güneş santrali avantajı = Sera gazı yaymaz",
+    "Güneş santrali dezavantajı = Gece üretim yapmaz",
+    "Nükleer santral dezavantajı = Radyoaktif atık",
+    "Jeotermal avantajı = Sürekli enerji sağlar"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.9",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Tartışma",
+   "yonerge": "Santral seçimini tartışmanın adımlarını sırala.",
+   "sira": [
+    "Bölgenin kaynaklarını araştır.",
+    "Her santralin avantajlarını listele.",
+    "Dezavantajlarını listele.",
+    "Kanıtlara dayanarak bir öneri sun."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.9",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Etki",
+   "yonerge": "Termik santralin çevreye etkisini sırala.",
+   "sira": [
+    "Kömür yakılır.",
+    "Bacadan gazlar yayılır.",
+    "Hava kirlenir.",
+    "Solunum hastalıkları ve asit yağmuru riski artar."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.9",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Termik",
+   "metin": "Termik santraller [hava] kirliliğine yol açabilir."
+  },
+  {
+   "kazanim": "FB.8.6.9",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Rüzgâr",
+   "metin": "Rüzgâr santralleri [temiz|yenilenebilir] enerji üretir."
+  },
+  {
+   "kazanim": "FB.8.6.9",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Nükleer",
+   "metin": "Nükleer santrallerin en önemli sorunlarından biri radyoaktif [atıklardır|atık] olarak bilinir."
+  },
+  {
+   "kazanim": "FB.8.6.10",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Tasarruf",
+   "ciftler": [
+    "LED ampul = Daha az enerji harcar",
+    "Enerji etiketi A sınıfı = Verimli cihaz",
+    "Bekleme modu = Gizli enerji tüketimi",
+    "Gün ışığı = Ücretsiz aydınlatma"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.10",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Davranışlar",
+   "ciftler": [
+    "Odadan çıkarken ışığı kapatmak = Tasarruf",
+    "Şarj aletini prizde bırakmak = İsraf",
+    "Çamaşır makinesini yarım çalıştırmak = İsraf",
+    "Buzdolabı kapağını açık bırakmamak = Tasarruf"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.10",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Ev planı",
+   "yonerge": "Evde elektrik tasarrufu planını sırala.",
+   "sira": [
+    "Fatura tüketimini incele.",
+    "Gereksiz tüketimleri belirle.",
+    "Tasarruf önlemlerini uygula.",
+    "Sonraki faturayla karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.10",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Tüketim",
+   "yonerge": "Cihazları bir saatlik enerji tüketimi azdan çoğa sırala.",
+   "sira": [
+    "LED lamba",
+    "Televizyon",
+    "Ütü",
+    "Elektrikli fırın"
+   ]
+  },
+  {
+   "kazanim": "FB.8.6.10",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "LED",
+   "metin": "Akkor ampul yerine [LED] ampul kullanmak enerji tasarrufu sağlar."
+  },
+  {
+   "kazanim": "FB.8.6.10",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Etiket",
+   "metin": "Enerji etiketinde [A] sınıfı cihazlar daha verimlidir."
+  },
+  {
+   "kazanim": "FB.8.6.10",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Bekleme",
+   "metin": "Cihazları bekleme modunda bırakmak gizli enerji [tüketimine|tüketimi] yol açar."
+  },
+  {
+   "kazanim": "FB.8.7.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Fotosentez",
+   "ciftler": [
+    "Karbondioksit = Fotosentezde kullanılan gaz",
+    "Su = Köklerle alınan madde",
+    "Işık = Fotosentezin enerji kaynağı",
+    "Klorofil = Işığı soğuran yeşil madde"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Ürünler",
+   "ciftler": [
+    "Besin (glikoz) = Fotosentez ürünü",
+    "Oksijen = Fotosentez ürünü",
+    "Yaprak = Fotosentezin yoğun yapıldığı organ",
+    "Kloroplast = Fotosentezin yapıldığı yapı"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Fotosentez",
+   "yonerge": "Fotosentez sürecini sırala.",
+   "sira": [
+    "Kökler toprağın suyunu alır.",
+    "Yapraklar havadan karbondioksit alır.",
+    "Klorofil ışık enerjisini soğurur.",
+    "Besin ve oksijen üretilir."
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Besin zinciri",
+   "yonerge": "Fotosentezin besin zincirindeki önemini sırala.",
+   "sira": [
+    "Güneş ışık verir.",
+    "Bitki fotosentezle besin üretir.",
+    "Otçul bitkiyi yer.",
+    "Etçil otçulu yer."
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ürün",
+   "metin": "Fotosentez sonucunda besin ve [oksijen] üretilir."
+  },
+  {
+   "kazanim": "FB.8.7.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Klorofil",
+   "metin": "Işığı soğuran yeşil renkli maddeye [klorofil] denir."
+  },
+  {
+   "kazanim": "FB.8.7.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Önem",
+   "metin": "Fotosentez, besin zincirindeki bütün canlıların [besin|enerji] kaynağıdır."
+  },
+  {
+   "kazanim": "FB.8.7.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Faktörler",
+   "ciftler": [
+    "Işık şiddeti artarsa = Fotosentez hızı belli bir düzeye kadar artar",
+    "Karbondioksit artarsa = Fotosentez hızı belli bir düzeye kadar artar",
+    "Sıcaklık çok artarsa = Fotosentez hızı düşer",
+    "Su azalırsa = Fotosentez yavaşlar"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Deney",
+   "ciftler": [
+    "Bağımsız değişken = Işık şiddeti",
+    "Bağımlı değişken = Çıkan oksijen kabarcığı sayısı",
+    "Kontrol edilen = Bitki türü ve su miktarı",
+    "Su bitkisi = Oksijen kabarcıklarını gözlemeyi kolaylaştırır"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Işığın fotosenteze etkisi deneyini sırala.",
+   "sira": [
+    "Hipotezini yaz.",
+    "Su bitkisini lambadan farklı uzaklıklara koy.",
+    "Bir dakikadaki kabarcık sayısını say.",
+    "Sonuçları hipotezinle karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Hız",
+   "yonerge": "Aynı bitkide fotosentez hızını azdan çoğa sırala.",
+   "sira": [
+    "Karanlıkta",
+    "Loş ışıkta",
+    "Parlak ışıkta"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Işık",
+   "metin": "Işık şiddeti arttıkça fotosentez hızı belli bir düzeye kadar [artar]."
+  },
+  {
+   "kazanim": "FB.8.7.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Gaz",
+   "metin": "Fotosentez hızını ölçmek için çıkan [oksijen] kabarcıkları sayılabilir."
+  },
+  {
+   "kazanim": "FB.8.7.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Sıcaklık",
+   "metin": "Çok yüksek sıcaklıkta fotosentez hızı [düşer|azalır]."
+  },
+  {
+   "kazanim": "FB.8.7.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Solunum",
+   "ciftler": [
+    "Oksijenli solunum = Oksijen kullanılarak enerji elde edilir",
+    "Oksijensiz solunum = Oksijen kullanılmadan enerji elde edilir",
+    "Mitokondri = Oksijenli solunumun yapıldığı yapı",
+    "ATP = Hücrenin kullandığı enerji molekülü"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Maya ile hamur kabarması = Oksijensiz solunum (fermantasyon)",
+    "Yoğurt mayalanması = Oksijensiz solunum",
+    "Koşarken kaslarda yorgunluk = Oksijensiz solunum",
+    "İnsan hücreleri = Genellikle oksijenli solunum"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Oksijenli solunum",
+   "yonerge": "Oksijenli solunumu sırala.",
+   "sira": [
+    "Besin hücreye gelir.",
+    "Oksijen hücreye ulaşır.",
+    "Mitokondride besin parçalanır.",
+    "Enerji, karbondioksit ve su oluşur."
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştırma",
+   "yonerge": "Fotosentez ve solunumu karşılaştırmanın adımlarını sırala.",
+   "sira": [
+    "Her birinde kullanılan maddeleri yaz.",
+    "Oluşan ürünleri yaz.",
+    "Hangi canlılarda görüldüğünü belirle.",
+    "Farkları tabloda göster."
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Mitokondri",
+   "metin": "Oksijenli solunum hücrede [mitokondride|mitokondri] gerçekleşir."
+  },
+  {
+   "kazanim": "FB.8.7.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ürün",
+   "metin": "Oksijenli solunumda enerji, karbondioksit ve [su] oluşur."
+  },
+  {
+   "kazanim": "FB.8.7.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Herkes",
+   "metin": "Solunum, bitkiler dahil bütün [canlılarda|canlılar] gerçekleşir."
+  },
+  {
+   "kazanim": "FB.8.7.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Döngüler",
+   "ciftler": [
+    "Su döngüsü = Buharlaşma, yoğuşma, yağış",
+    "Karbon döngüsü = Fotosentez ve solunumla karbonun dolaşımı",
+    "Oksijen döngüsü = Fotosentezle üretilip solunumla kullanılır",
+    "Azot döngüsü = Bakteriler azotu bitkilerin kullanabileceği hâle getirir"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Şema okuma",
+   "ciftler": [
+    "Ok yukarı buhar = Buharlaşma",
+    "Bulut = Yoğuşma",
+    "Yağmur = Yağış",
+    "Bitkinin karbondioksit alması = Fotosentez"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Su döngüsü",
+   "yonerge": "Su döngüsünü sırala.",
+   "sira": [
+    "Buharlaşma",
+    "Yoğuşma",
+    "Yağış",
+    "Toplanma"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Karbon döngüsü",
+   "yonerge": "Karbon döngüsünün bir yolunu sırala.",
+   "sira": [
+    "Bitki karbondioksiti fotosentezle alır.",
+    "Hayvan bitkiyi yer.",
+    "Hayvan solunumla karbondioksit verir.",
+    "Karbondioksit yeniden havaya karışır."
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Yoğuşma",
+   "metin": "Su buharının bulut oluşturmasına [yoğuşma] denir."
+  },
+  {
+   "kazanim": "FB.8.7.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Karbon",
+   "metin": "Karbon döngüsünde bitkiler karbondioksiti [fotosentez] yoluyla alır."
+  },
+  {
+   "kazanim": "FB.8.7.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Azot",
+   "metin": "Azotu bitkilerin kullanabileceği hâle getiren canlılar [bakterilerdir|bakteriler] olarak bilinir."
+  },
+  {
+   "kazanim": "FB.8.7.5",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Önem",
+   "ciftler": [
+    "Su döngüsü = Tatlı suyun yenilenmesini sağlar",
+    "Oksijen döngüsü = Soluduğumuz havayı yeniler",
+    "Karbon döngüsü = İklimin dengesine katkı yapar",
+    "Azot döngüsü = Bitkilerin protein yapmasını sağlar"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.5",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Bozulma",
+   "ciftler": [
+    "Ormansızlaşma = Karbon döngüsünü bozar",
+    "Fosil yakıt kullanımı = Havadaki karbondioksiti artırır",
+    "Su kirliliği = Su döngüsünü olumsuz etkiler",
+    "Aşırı gübre = Azot döngüsünü bozar"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.5",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Ormansızlaşma",
+   "yonerge": "Ormansızlaşmanın etkilerini sırala.",
+   "sira": [
+    "Ağaçlar kesilir.",
+    "Fotosentez azalır.",
+    "Havadaki karbondioksit artar.",
+    "Küresel ısınma hızlanır."
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.5",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Koruma",
+   "yonerge": "Madde döngülerini korumanın adımlarını sırala.",
+   "sira": [
+    "Ağaç dik.",
+    "Fosil yakıt kullanımını azalt.",
+    "Suyu kirletme.",
+    "Gübreyi bilinçli kullan."
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Yenilenme",
+   "metin": "Su döngüsü sayesinde tatlı su [yenilenir]."
+  },
+  {
+   "kazanim": "FB.8.7.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ağaç",
+   "metin": "Ağaçlar fotosentezle havadaki [karbondioksiti|karbondioksit] azaltır."
+  },
+  {
+   "kazanim": "FB.8.7.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Denge",
+   "metin": "Madde döngüleri doğadaki [dengenin|denge] sürmesini sağlar."
+  },
+  {
+   "kazanim": "FB.8.7.6",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Nedenler",
+   "ciftler": [
+    "Fosil yakıtlar = Sera gazlarını artırır",
+    "Ormansızlaşma = Karbondioksit tutan alanları azaltır",
+    "Hayvancılık = Metan gazı salınımına katkı yapar",
+    "Sera etkisi = Atmosferin ısıyı tutması"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.6",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Sonuçlar",
+   "ciftler": [
+    "Buzulların erimesi = Deniz seviyesinin yükselmesi",
+    "Kuraklık = Tarımın zarar görmesi",
+    "Aşırı yağışlar = Sel riski",
+    "Sıcak hava dalgaları = Sağlık sorunları"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.6",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sera etkisi",
+   "yonerge": "Sera etkisinin artmasını sırala.",
+   "sira": [
+    "Fosil yakıtlar yakılır.",
+    "Havadaki karbondioksit artar.",
+    "Atmosfer daha çok ısı tutar.",
+    "Ortalama sıcaklık yükselir."
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.6",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Tartışma",
+   "yonerge": "İklim değişikliğini tartışmanın adımlarını sırala.",
+   "sira": [
+    "Bilimsel verileri incele.",
+    "Nedenleri ve sonuçları listele.",
+    "Farklı görüşleri karşılaştır.",
+    "Çözüm önerilerini kanıtlarla savun."
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Sera",
+   "metin": "Atmosferin ısıyı tutmasına [sera] etkisi denir."
+  },
+  {
+   "kazanim": "FB.8.7.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Buzul",
+   "metin": "Küresel ısınma sonucu buzullar [erir]."
+  },
+  {
+   "kazanim": "FB.8.7.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Gaz",
+   "metin": "Karbondioksit ve metan birer [sera] gazıdır."
+  },
+  {
+   "kazanim": "FB.8.7.7",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Problemler ve çözümler",
+   "ciftler": [
+    "Kuraklık = Damla sulama ve su tasarrufu",
+    "Orman yangınları = Erken uyarı ve ağaçlandırma",
+    "Sel = Dere yataklarına yapılaşmamak",
+    "Sıcak hava dalgası = Şehirlerde yeşil alanları artırmak"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.7",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Uyum = İklim değişikliğinin etkilerine hazırlanmak",
+    "Azaltım = Sera gazı salınımını azaltmak",
+    "Karbon ayak izi = Bir kişinin neden olduğu sera gazı miktarı",
+    "Yenilenebilir enerji = Azaltıma katkı yapar"
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.7",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Problem çözme",
+   "yonerge": "Ülkemizdeki bir iklim problemini çözme adımlarını sırala.",
+   "sira": [
+    "Problemi belirle.",
+    "Verileri ve nedenleri araştır.",
+    "Çözüm önerileri geliştir.",
+    "Çözümü uygula ve sonucunu değerlendir."
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.7",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Ayak izi",
+   "yonerge": "Karbon ayak izini azaltma adımlarını sırala.",
+   "sira": [
+    "Günlük enerji kullanımını hesapla.",
+    "Toplu taşıma ya da bisiklet kullan.",
+    "Elektriği tasarruflu kullan.",
+    "Atıkları azalt ve geri dönüştür."
+   ]
+  },
+  {
+   "kazanim": "FB.8.7.7",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ayak izi",
+   "metin": "Bir kişinin yol açtığı sera gazı miktarına karbon [ayak izi] denir."
+  },
+  {
+   "kazanim": "FB.8.7.7",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kuraklık",
+   "metin": "Kuraklıkla mücadelede [damla] sulama su tasarrufu sağlar."
+  },
+  {
+   "kazanim": "FB.8.7.7",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Enerji",
+   "metin": "Yenilenebilir [enerji] kullanmak sera gazlarını azaltır."
+  }
+ ]
+}
