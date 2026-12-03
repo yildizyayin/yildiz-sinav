@@ -1,0 +1,1754 @@
+{
+ "paket": "8. sınıf Matematik · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "MAT.8.1.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Üslü ifade",
+   "ciftler": [
+    "2 üssü 3 = 8",
+    "3 üssü 2 = 9",
+    "10 üssü 0 = 1",
+    "5 üssü 1 = 5"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Negatif üs",
+   "ciftler": [
+    "2 üssü −1 = 1/2",
+    "10 üssü −2 = 1/100",
+    "3 üssü −2 = 1/9",
+    "5 üssü −1 = 0,2"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sıralama",
+   "yonerge": "Değerleri küçükten büyüğe sırala.",
+   "sira": [
+    "10 üssü −2",
+    "10 üssü −1",
+    "10 üssü 0",
+    "10 üssü 1",
+    "10 üssü 2"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Çarpma",
+   "yonerge": "2 üssü 3 ile 2 üssü 4 çarpımını bulmanın adımlarını sırala.",
+   "sira": [
+    "Tabanların aynı olduğunu gör: 2",
+    "Üsleri topla: 3 + 4 = 7",
+    "Sonucu yaz: 2 üssü 7",
+    "Hesapla: 128"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Sıfır",
+   "metin": "Sıfırdan farklı her sayının sıfırıncı kuvveti [1] olur."
+  },
+  {
+   "kazanim": "MAT.8.1.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Çarpma",
+   "metin": "Tabanları aynı üslü ifadeler çarpılırken üsler [toplanır] ve taban aynen yazılır."
+  },
+  {
+   "kazanim": "MAT.8.1.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Bilimsel",
+   "metin": "4 500 000 sayısı bilimsel gösterimle 4,5 × 10 üssü [6] olarak yazılır."
+  },
+  {
+   "kazanim": "MAT.8.1.1",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Üs",
+   "problem": "3 üssü 4 kaçtır?",
+   "adimlar": [
+    "3 × 3 = 9",
+    "9 × 3 = 27",
+    "27 × 3 = 81"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Karekök",
+   "ciftler": [
+    "√16 = 4",
+    "√49 = 7",
+    "√100 = 10",
+    "√144 = 12"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Tahmin",
+   "ciftler": [
+    "√20 = 4 ile 5 arasında",
+    "√50 = 7 ile 8 arasında",
+    "√90 = 9 ile 10 arasında",
+    "√3 = 1 ile 2 arasında"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sıralama",
+   "yonerge": "Kareköklü ifadeleri küçükten büyüğe sırala.",
+   "sira": [
+    "√5",
+    "√10",
+    "4",
+    "√20",
+    "5"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sadeleştirme",
+   "yonerge": "√72 ifadesini sadeleştirmenin adımlarını sırala.",
+   "sira": [
+    "72’yi tam kare çarpanla yaz: 36 × 2",
+    "√36 × √2 olarak ayır.",
+    "√36 = 6",
+    "Sonuç 6√2"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Tam kare",
+   "metin": "√81 = [9] olur."
+  },
+  {
+   "kazanim": "MAT.8.1.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Arası",
+   "metin": "√30 sayısı 5 ile [6] arasındadır."
+  },
+  {
+   "kazanim": "MAT.8.1.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Sadeleştir",
+   "metin": "√50 = [5]√2 olur."
+  },
+  {
+   "kazanim": "MAT.8.1.2",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Kare",
+   "problem": "Alanı 196 cm² olan karenin bir kenarı kaç cm’dir?",
+   "adimlar": [
+    "196 hangi sayının karesidir? = 14",
+    "Kenar uzunluğu = 14"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Sayılar",
+   "ciftler": [
+    "√2 = İrrasyonel",
+    "0,75 = Rasyonel, 3/4",
+    "π = İrrasyonel, devirsiz sonsuz",
+    "√9 = Rasyonel, 3’e eşit"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Rasyonel sayı = a/b biçiminde yazılabilir",
+    "İrrasyonel sayı = a/b biçiminde yazılamaz",
+    "Devirli ondalık = Rasyonel sayıdır",
+    "Gerçek sayılar = Rasyonel ve irrasyonellerin birleşimi"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Karar",
+   "yonerge": "Bir sayının rasyonel olup olmadığına karar vermenin adımlarını sırala.",
+   "sira": [
+    "Sayıyı incele.",
+    "Kesir olarak yazılabiliyor mu bak.",
+    "Ondalık açılımı sonlu ya da devirli mi kontrol et.",
+    "Evetse rasyonel, değilse irrasyonel de."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kökler",
+   "yonerge": "Karekökleri tam sayı olanlardan olmayanlara doğru sırala.",
+   "sira": [
+    "√4",
+    "√25",
+    "√7"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Pi",
+   "metin": "π sayısı [irrasyonel] bir sayıdır."
+  },
+  {
+   "kazanim": "MAT.8.1.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Devirli",
+   "metin": "0,333… devirli ondalığı [1/3] kesrine eşittir."
+  },
+  {
+   "kazanim": "MAT.8.1.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Tam kare",
+   "metin": "√36 sayısı [rasyonel] bir sayıdır."
+  },
+  {
+   "kazanim": "MAT.8.1.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Aralık",
+   "ciftler": [
+    "[2, 5] = 2 ve 5 dâhil",
+    "(2, 5) = 2 ve 5 hariç",
+    "[2, 5) = 2 dâhil, 5 hariç",
+    "(2, 5] = 2 hariç, 5 dâhil"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Konum",
+   "ciftler": [
+    "√2 = 1 ile 2 arasında",
+    "√10 = 3 ile 4 arasında",
+    "π = 3 ile 4 arasında, 3’e yakın",
+    "−√5 = −3 ile −2 arasında"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sayı doğrusu",
+   "yonerge": "Gerçek sayıları sayı doğrusunda soldan sağa sırala.",
+   "sira": [
+    "−2",
+    "−√2",
+    "0",
+    "√3",
+    "2"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Gösterim",
+   "yonerge": "Bir aralığı sayı doğrusunda göstermenin adımlarını sırala.",
+   "sira": [
+    "Uç noktaları işaretle.",
+    "Dâhil olan uçları dolu daire yap.",
+    "Hariç olan uçları boş daire yap.",
+    "Aradaki bölgeyi boya."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.1.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Dâhil",
+   "metin": "Köşeli parantez uç noktanın [dâhil|dahil] olduğunu gösterir."
+  },
+  {
+   "kazanim": "MAT.8.1.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Hariç",
+   "metin": "Normal parantez uç noktanın [hariç] olduğunu gösterir."
+  },
+  {
+   "kazanim": "MAT.8.1.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Konum",
+   "metin": "√17 sayısı 4 ile [5] arasında yer alır."
+  },
+  {
+   "kazanim": "MAT.8.2.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Koordinat",
+   "ciftler": [
+    "(3, 2) = 1. bölge",
+    "(−3, 2) = 2. bölge",
+    "(−3, −2) = 3. bölge",
+    "(3, −2) = 4. bölge"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Apsis = x koordinatı",
+    "Ordinat = y koordinatı",
+    "Orijin = (0, 0) noktası",
+    "Eksenler = Birbirine dik iki sayı doğrusu"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "İşaretleme",
+   "yonerge": "(4, −3) noktasını işaretlemenin adımlarını sırala.",
+   "sira": [
+    "Orijinden başla.",
+    "x ekseninde 4 birim sağa git.",
+    "y ekseninde 3 birim aşağı in.",
+    "Noktayı işaretle."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Bölgeler",
+   "yonerge": "Bölgeleri saat yönünün tersine sırala.",
+   "sira": [
+    "1. bölge (+, +)",
+    "2. bölge (−, +)",
+    "3. bölge (−, −)",
+    "4. bölge (+, −)"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Apsis",
+   "metin": "(5, 7) noktasının apsisi [5] olur."
+  },
+  {
+   "kazanim": "MAT.8.2.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ordinat",
+   "metin": "(−2, 9) noktasının ordinatı [9] olur."
+  },
+  {
+   "kazanim": "MAT.8.2.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Orijin",
+   "metin": "Eksenlerin kesiştiği noktaya [orijin|başlangıç noktası] denir."
+  },
+  {
+   "kazanim": "MAT.8.2.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Fonksiyon",
+   "ciftler": [
+    "Taksi açılış 20 TL, km 5 TL = 5x + 20",
+    "Tanesi 3 TL simit = 3x",
+    "100 L depodan saatte 10 L harcama = 100 − 10x",
+    "Saatte 60 km giden araç = 60x"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Eğim = x bir artınca y’nin değişimi",
+    "Sabit terim = Başlangıç değeri",
+    "Doğrusal ilişki = Grafiği doğru olan ilişki",
+    "Tablo = x ve y değer çiftleri"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Tablo",
+   "yonerge": "y = 2x + 1 fonksiyonunda x = 0, 1, 2, 3 için y değerlerini sırala.",
+   "sira": [
+    "1",
+    "3",
+    "5",
+    "7"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Modelleme",
+   "yonerge": "Bir durumu doğrusal fonksiyonla modellemenin adımlarını sırala.",
+   "sira": [
+    "Değişkenleri belirle.",
+    "Başlangıç değerini bul.",
+    "Birim artıştaki değişimi bul.",
+    "y = (değişim) × x + (başlangıç) biçiminde yaz."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Değer",
+   "metin": "y = 4x − 3 fonksiyonunda x = 5 için y [17] olur."
+  },
+  {
+   "kazanim": "MAT.8.2.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Eğim",
+   "metin": "y = 7x + 2 doğrusunun eğimi [7] olur."
+  },
+  {
+   "kazanim": "MAT.8.2.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Başlangıç",
+   "metin": "Aylık ücret 50 TL sabit artı dakikası 2 TL ise sabit terim [50] olur."
+  },
+  {
+   "kazanim": "MAT.8.2.2",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Taksi",
+   "problem": "Açılışı 25 TL, km’si 8 TL olan taksiyle 12 km gidilirse kaç TL ödenir?",
+   "adimlar": [
+    "8 × 12 = 96",
+    "96 + 25 = 121"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Durum",
+   "ciftler": [
+    "Eğimleri eşit, sabit terimleri farklı = Paralel",
+    "Eğimleri farklı = Kesişen",
+    "Eğimleri ve sabit terimleri eşit = Çakışık",
+    "Eğimi 0 olan doğru = x eksenine paralel"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "x + 1 ve x + 5 doğruları = Hiç kesişmez",
+    "x ve −x doğruları = Orijinde kesişir",
+    "3x ve 3x doğruları = Tam üst üste gelir",
+    "2x ve x + 2 doğruları = (2, 4) noktasında kesişir"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kesişim",
+   "yonerge": "y = x + 2 ile y = 2x doğrularının kesişim noktasını bulmanın adımlarını sırala.",
+   "sira": [
+    "y değerlerini eşitle: x + 2 = 2x",
+    "x = 2",
+    "y = 2 × 2 = 4",
+    "Kesişim noktası (2, 4)"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Karar",
+   "yonerge": "İki doğrunun birbirine göre durumunu belirlemenin adımlarını sırala.",
+   "sira": [
+    "İki denklemi y = mx + n biçiminde yaz.",
+    "Eğimleri karşılaştır.",
+    "Eğimler farklıysa kesişir de.",
+    "Eğimler eşitse sabit terimlere bak."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Paralel",
+   "metin": "Eğimleri eşit, sabit terimleri farklı doğrular [paralel] olur."
+  },
+  {
+   "kazanim": "MAT.8.2.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kesişen",
+   "metin": "y = 2x + 1 ile y = −x + 4 doğruları x = [1] noktasında kesişir."
+  },
+  {
+   "kazanim": "MAT.8.2.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Çakışık",
+   "metin": "Aynı denklemi gösteren iki doğru [çakışık] doğrulardır."
+  },
+  {
+   "kazanim": "MAT.8.2.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Algoritma",
+   "ciftler": [
+    "Girdi x = Fonksiyona verilen değer",
+    "Çıktı y = Hesaplanan değer",
+    "Döngü = Birçok x için tekrar",
+    "Karar adımı = Koşula göre yol seçme"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Çıktı",
+   "ciftler": [
+    "3x − 1 ifadesinde x 4 iken y = 11",
+    "−2x + 5 ifadesinde x 3 iken y = −1",
+    "x/2 + 4 ifadesinde x 6 iken y = 7",
+    "10 − x ifadesinde x 2 iken y = 8"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Tablo",
+   "yonerge": "y = 3x + 2 için 1’den 4’e kadar tablo oluşturan algoritmayı sırala.",
+   "sira": [
+    "Başla, x = 1 al.",
+    "y = 3x + 2 hesapla ve yaz.",
+    "x’i 1 artır.",
+    "x 4’ten büyükse dur, değilse 2. adıma dön."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Problem",
+   "yonerge": "\"Hangi aydan sonra A tarifesi B’den ucuz olur?\" problemini çözen algoritmayı sırala.",
+   "sira": [
+    "İki tarifenin fonksiyonunu yaz.",
+    "Ay sayısını 1’den başlat.",
+    "Her ay iki tutarı hesaplayıp karşılaştır.",
+    "A ucuz olunca ay sayısını yaz ve dur."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.2.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Çıktı",
+   "metin": "y = 5x − 7 algoritmasında x = 3 için çıktı [8] olur."
+  },
+  {
+   "kazanim": "MAT.8.2.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Döngü",
+   "metin": "Aynı adımların tekrar tekrar uygulanmasına [döngü] denir."
+  },
+  {
+   "kazanim": "MAT.8.2.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Girdi",
+   "metin": "y = 2x + 6 algoritmasının çıktısı 20 ise girdi [7] olur."
+  },
+  {
+   "kazanim": "MAT.8.3.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Açı kenar",
+   "ciftler": [
+    "En büyük açı = En uzun kenarın karşısında",
+    "En küçük açı = En kısa kenarın karşısında",
+    "Eşit açılar = Eşit kenarların karşısında",
+    "Dik açı = Hipotenüsün karşısında"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Açıları 30, 60, 90 derece = 90 derecenin karşısı en uzun kenar",
+    "Açıları 50, 60, 70 derece = 50 derecenin karşısı en kısa kenar",
+    "Açıları 60, 60, 60 derece = Bütün kenarlar eşit",
+    "Açıları 70, 70, 40 derece = İki kenar eşit"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kenar sırası",
+   "yonerge": "Açıları 40, 60, 80 derece olan üçgende karşılarındaki kenarları kısadan uzuna sırala.",
+   "sira": [
+    "40 derecenin karşısı",
+    "60 derecenin karşısı",
+    "80 derecenin karşısı"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Açı sırası",
+   "yonerge": "Kenarları 5, 7, 9 cm olan üçgende karşılarındaki açıları küçükten büyüğe sırala.",
+   "sira": [
+    "5 cm’nin karşısı",
+    "7 cm’nin karşısı",
+    "9 cm’nin karşısı"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Büyük",
+   "metin": "Üçgende en büyük açının karşısında en [uzun] kenar bulunur."
+  },
+  {
+   "kazanim": "MAT.8.3.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Küçük",
+   "metin": "Üçgende en kısa kenarın karşısında en [küçük] açı bulunur."
+  },
+  {
+   "kazanim": "MAT.8.3.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Dik",
+   "metin": "Dik üçgende en uzun kenar [hipotenüs] olarak adlandırılır."
+  },
+  {
+   "kazanim": "MAT.8.3.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Üçgen eşitsizliği",
+   "ciftler": [
+    "3, 4, 5 = Üçgen olur",
+    "2, 3, 6 = Üçgen olmaz",
+    "5, 5, 5 = Eşkenar üçgen olur",
+    "1, 2, 3 = Üçgen olmaz, düz çizgi"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Aralık",
+   "ciftler": [
+    "Kenarlar 3 ve 7 ise üçüncü kenar = 4 ile 10 arası",
+    "Kenarlar 5 ve 8 ise üçüncü kenar = 3 ile 13 arası",
+    "Kenarlar 6 ve 6 ise üçüncü kenar = 0 ile 12 arası",
+    "Kenarlar 2 ve 9 ise üçüncü kenar = 7 ile 11 arası"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kontrol",
+   "yonerge": "4, 6, 9 cm uzunluklarıyla üçgen olup olmayacağını kontrol etmeyi sırala.",
+   "sira": [
+    "En uzun kenarı bul: 9",
+    "Diğer ikisini topla: 4 + 6 = 10",
+    "10, 9’dan büyük mü bak.",
+    "Büyük olduğu için üçgen olur."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Aralık",
+   "yonerge": "Kenarları 4 ve 10 olan üçgenin üçüncü kenarının aralığını bulmayı sırala.",
+   "sira": [
+    "Farkı bul: 10 − 4 = 6",
+    "Toplamı bul: 10 + 4 = 14",
+    "Üçüncü kenar 6 ile 14 arasındadır.",
+    "Uç değerler dâhil değildir."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kural",
+   "metin": "Bir üçgende iki kenarın toplamı üçüncü kenardan [büyüktür|büyük] olmalıdır."
+  },
+  {
+   "kazanim": "MAT.8.3.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Tam sayı",
+   "metin": "Kenarları 3 ve 5 olan üçgenin üçüncü kenarı en büyük tam sayı olarak [7] olabilir."
+  },
+  {
+   "kazanim": "MAT.8.3.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Olmaz",
+   "metin": "2, 4 ve 7 uzunluklarıyla üçgen [olmaz|oluşmaz] çünkü 2 + 4 < 7."
+  },
+  {
+   "kazanim": "MAT.8.3.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Eşlik",
+   "ciftler": [
+    "KKK = Üç kenarı eş",
+    "KAK = İki kenar ve aradaki açı eş",
+    "AKA = İki açı ve aradaki kenar eş",
+    "Eş üçgenler = Tüm kenar ve açıları eş"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Yetmez",
+   "ciftler": [
+    "Üç açı eş = Benzerlik var, eşlik garanti değil",
+    "İki kenar ve aradaki olmayan açı = Eşlik garanti değil",
+    "Tek kenar eş = Yetmez",
+    "İki açı eş = Benzer olur"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "KAK",
+   "yonerge": "KAK ile eş üçgen çizmenin adımlarını sırala.",
+   "sira": [
+    "Birinci kenarı çiz.",
+    "Uç noktada verilen açıyı çiz.",
+    "Açının koluna ikinci kenarı ölçerek yerleştir.",
+    "Uçları birleştirerek üçgeni tamamla."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Karar",
+   "yonerge": "İki üçgenin eş olup olmadığına karar vermeyi sırala.",
+   "sira": [
+    "Eş olduğu bilinen elemanları işaretle.",
+    "Bunların KKK, KAK ya da AKA’ya uyup uymadığına bak.",
+    "Uyuyorsa eş de.",
+    "Eş elemanları sırasıyla eşle."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "KKK",
+   "metin": "Üç kenarı eş olan üçgenler [KKK] kuralıyla eştir."
+  },
+  {
+   "kazanim": "MAT.8.3.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "KAK",
+   "metin": "İki kenar ve aradaki açının eş olması [KAK] eşlik kuralıdır."
+  },
+  {
+   "kazanim": "MAT.8.3.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Benzer",
+   "metin": "Yalnızca üç açısı eş olan üçgenler [benzer] olur ama eş olmayabilir."
+  },
+  {
+   "kazanim": "MAT.8.3.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Benzerlik",
+   "ciftler": [
+    "Açıları eş = Benzer üçgenler (AAA)",
+    "Kenarları orantılı = Benzer üçgenler (KKK)",
+    "Benzerlik oranı = Karşılık gelen kenarların oranı",
+    "Benzerlik oranı 1 = Eş üçgenler"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Kenarlar 3, 4, 5 ve oran 2 = 6, 8, 10",
+    "Kenarlar 2, 3, 4 ve oran 3 = 6, 9, 12",
+    "Kenarlar 5, 12, 13 ve oran 1/5 = 1; 2,4; 2,6",
+    "Kenarlar 6, 8, 10 ve oran 1/2 = 3, 4, 5"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kenar bulma",
+   "yonerge": "Benzer üçgenlerde bilinmeyen kenarı bulmanın adımlarını sırala.",
+   "sira": [
+    "Karşılık gelen kenarları eşle.",
+    "Bilinen bir çift ile benzerlik oranını bul.",
+    "Bilinmeyen kenarı oranla çarp.",
+    "Sonucu kontrol et."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Gölge",
+   "yonerge": "Gölge ile ağaç boyu bulmayı sırala.",
+   "sira": [
+    "1 m’lik çubuğun gölgesini ölç: 2 m",
+    "Ağacın gölgesini ölç: 10 m",
+    "Benzerlik oranı 5",
+    "Ağacın boyu 5 m"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Oran",
+   "metin": "Kenarları 4, 6 ve 8 olan üçgene benzer bir üçgenin kısa kenarı 2 ise oran [1/2|0,5] olur."
+  },
+  {
+   "kazanim": "MAT.8.3.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Açı",
+   "metin": "Benzer üçgenlerin karşılık gelen açıları [eş|eşit] olur."
+  },
+  {
+   "kazanim": "MAT.8.3.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kenar",
+   "metin": "Benzerlik oranı 3 ise 5 cm’lik kenara karşılık gelen kenar [15] cm olur."
+  },
+  {
+   "kazanim": "MAT.8.3.4",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Bayrak",
+   "problem": "1,5 m boyundaki Elif’in gölgesi 2 m iken bayrak direğinin gölgesi 12 m. Direk kaç m’dir?",
+   "adimlar": [
+    "12 ÷ 2 = 6",
+    "1,5 × 6 = 9"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.5",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Pisagor",
+   "ciftler": [
+    "3, 4 = Hipotenüs 5",
+    "6, 8 = Hipotenüs 10",
+    "5, 12 = Hipotenüs 13",
+    "8, 15 = Hipotenüs 17"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.5",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Hipotenüs = Dik açının karşısındaki kenar",
+    "Dik kenarlar = Dik açıyı oluşturan kenarlar",
+    "a² + b² = c²",
+    "Pisagor üçlüsü = Bağıntıyı sağlayan tam sayılar"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.5",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "Dik kenarları 9 ve 12 olan üçgenin hipotenüsünü bulmayı sırala.",
+   "sira": [
+    "Kareleri al: 81 ve 144",
+    "Topla: 225",
+    "Karekökünü al: √225",
+    "Hipotenüs 15"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.5",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kontrol",
+   "yonerge": "7, 24, 25 uzunluklarının dik üçgen olup olmadığını kontrol etmeyi sırala.",
+   "sira": [
+    "En uzun kenarı c al: 25",
+    "a² + b² = 49 + 576 = 625",
+    "c² = 625",
+    "Eşit olduğu için dik üçgendir."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Hipotenüs",
+   "metin": "Dik kenarları 6 ve 8 olan üçgenin hipotenüsü [10] olur."
+  },
+  {
+   "kazanim": "MAT.8.3.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Dik kenar",
+   "metin": "Hipotenüsü 13, bir dik kenarı 5 olan üçgenin diğer dik kenarı [12] olur."
+  },
+  {
+   "kazanim": "MAT.8.3.5",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Bağıntı",
+   "metin": "Dik üçgende dik kenarların kareleri toplamı [hipotenüsün] karesine eşittir."
+  },
+  {
+   "kazanim": "MAT.8.3.5",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Merdiven",
+   "problem": "10 m’lik merdiven duvardan 6 m uzağa yaslanıyor. Merdiven duvarın kaç m yüksekliğine ulaşır?",
+   "adimlar": [
+    "10 × 10 − 6 × 6 = 64",
+    "√64 = 8"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.6",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Problemler",
+   "ciftler": [
+    "Dikdörtgen 6 × 8 köşegeni = 10",
+    "Kenarı 3 ve 4 olan üçgen, üçüncü kenar tam sayı en büyük = 6",
+    "Eşkenar üçgen her açısı = 60 derece",
+    "9 ve 40 dik kenarlı üçgen hipotenüsü = 41"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.6",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Araç",
+   "ciftler": [
+    "Köşegen uzunluğu = Pisagor bağıntısı",
+    "Kenar sınırları = Üçgen eşitsizliği",
+    "En uzun kenarı bulma = Açı kenar ilişkisi",
+    "Yükseklik bulma = Pisagor ile parçalı üçgen"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.6",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Köşegen",
+   "yonerge": "12 m × 5 m dikdörtgen bahçenin köşegen uzunluğunu bul.",
+   "sira": [
+    "Köşegen bir dik üçgenin hipotenüsüdür.",
+    "12² + 5² = 144 + 25",
+    "169",
+    "√169 = 13 m"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.6",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Strateji",
+   "yonerge": "Üçgen problemlerinde çözüm stratejisini sırala.",
+   "sira": [
+    "Şekli çiz ve verilenleri yaz.",
+    "Dik açı varsa Pisagor’u düşün.",
+    "Kenar sınırı soruluyorsa üçgen eşitsizliğini kullan.",
+    "Sonucu mantık açısından kontrol et."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.3.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Köşegen",
+   "metin": "Kenarları 9 cm ve 12 cm olan dikdörtgenin köşegeni [15] cm olur."
+  },
+  {
+   "kazanim": "MAT.8.3.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Eşitsizlik",
+   "metin": "Kenarları 7 ve 10 olan üçgenin üçüncü kenarı en küçük tam sayı olarak [4] olabilir."
+  },
+  {
+   "kazanim": "MAT.8.3.6",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kare",
+   "metin": "Kenarı 1 olan karenin köşegeni [√2] olur."
+  },
+  {
+   "kazanim": "MAT.8.3.6",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Gemi",
+   "problem": "Bir gemi 8 km kuzeye, sonra 15 km doğuya gidiyor. Başladığı yere kuş uçuşu kaç km uzaktadır?",
+   "adimlar": [
+    "8 × 8 + 15 × 15 = 289",
+    "√289 = 17"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.4.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Açınım",
+   "ciftler": [
+    "Dikdörtgenler prizması = 6 dikdörtgen",
+    "Kare dik piramit = 1 kare ve 4 üçgen",
+    "Dik dairesel silindir = 2 daire ve 1 dikdörtgen",
+    "Dik dairesel koni = 1 daire ve 1 daire dilimi"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.4.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Elemanlar",
+   "ciftler": [
+    "Prizmanın yan yüzleri = Dikdörtgen",
+    "Piramidin yan yüzleri = Üçgen",
+    "Silindirin yanal yüzeyi = Açılınca dikdörtgen olan eğri yüzey",
+    "Koninin yanal yüzeyi = Daire dilimi"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.4.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Silindir",
+   "yonerge": "Silindir açınımı çizmenin adımlarını sırala.",
+   "sira": [
+    "Taban dairesini çiz.",
+    "Uzunluğu taban çevresine eşit dikdörtgen çiz.",
+    "Dikdörtgenin yüksekliğini silindirin yüksekliği yap.",
+    "Diğer taban dairesini karşı kenara ekle."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.4.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Yüz sayısı",
+   "yonerge": "Cisimleri yüz sayısı azdan çoğa sırala.",
+   "sira": [
+    "Üçgen piramit",
+    "Kare piramit",
+    "Üçgen prizma",
+    "Dikdörtgenler prizması"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.4.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Koni",
+   "metin": "Koninin açınımında yanal yüzey bir daire [dilimi|dilimidir] şeklindedir."
+  },
+  {
+   "kazanim": "MAT.8.4.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Piramit",
+   "metin": "Kare dik piramidin açınımında [4] üçgen bulunur."
+  },
+  {
+   "kazanim": "MAT.8.4.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Silindir",
+   "metin": "Silindir açınımındaki dikdörtgenin bir kenarı taban [çevresine|çevresi] eşittir."
+  },
+  {
+   "kazanim": "MAT.8.4.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Alan (π = 3 al)",
+   "ciftler": [
+    "Taban alanı = π × r × r",
+    "Yanal alan = 2 × π × r × h",
+    "Yüzey alanı = 2 taban alanı + yanal alan",
+    "Yanal yüzey açınımı = Dikdörtgen"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.4.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Hesap (π yerine 3)",
+   "ciftler": [
+    "r 2, h 5 yanal alan = 60",
+    "r 1, h 4 yanal alan = 24",
+    "r 2, h 5 yüzey alanı = 84",
+    "r 3, h 10 yanal alan = 180"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.4.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Yüzey alanı",
+   "yonerge": "r = 5, h = 10 silindirin yüzey alanını bul (π yerine 3).",
+   "sira": [
+    "Taban alanı: 3 × 5 × 5 = 75",
+    "İki taban: 150",
+    "Yanal alan: 2 × 3 × 5 × 10 = 300",
+    "Yüzey alanı 450"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.4.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Mantık",
+   "yonerge": "Yanal alan bağıntısını açınımdan çıkarmayı sırala.",
+   "sira": [
+    "Silindiri yanal yüzeyinden kes.",
+    "Yanal yüzeyi düz bir dikdörtgen olarak aç.",
+    "Dikdörtgenin kenarları 2πr ve h olur.",
+    "Yanal alan = 2πrh"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.4.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Yanal",
+   "metin": "Yarıçapı 4, yüksekliği 5 olan silindirin yanal alanı (π yerine 3) [120] olur."
+  },
+  {
+   "kazanim": "MAT.8.4.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Taban",
+   "metin": "Yarıçapı 3 olan silindirin bir taban alanı (π yerine 3) [27] olur."
+  },
+  {
+   "kazanim": "MAT.8.4.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Açınım",
+   "metin": "Silindirin yanal yüzeyi açılınca [dikdörtgen] olur."
+  },
+  {
+   "kazanim": "MAT.8.4.2",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Kutu",
+   "problem": "Yarıçapı 5 cm, yüksekliği 12 cm olan kutunun yan yüzüne etiket sarılacak. Etiket kaç cm² olur? (π yerine 3)",
+   "adimlar": [
+    "2 × 3 × 5 = 30",
+    "30 × 12 = 360"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.4.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Hacim",
+   "ciftler": [
+    "Silindir hacmi = Taban alanı × yükseklik",
+    "Taban alanı = π × r × r",
+    "r 2, h 10 hacim (π yerine 3) = 120",
+    "r 5, h 4 hacim (π yerine 3) = 300"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.4.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Birim",
+   "ciftler": [
+    "1 dm³ = 1 litre",
+    "1 cm³ = 1 mL",
+    "1 m³ = 1 000 litre",
+    "1 000 cm³ = 1 dm³"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.4.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Bağıntı",
+   "yonerge": "Silindirin hacim bağıntısını prizmadan çıkarmayı sırala.",
+   "sira": [
+    "Prizmanın hacmi taban alanı × yüksekliktir.",
+    "Silindirin tabanı dairedir.",
+    "Daire alanı πr² olarak bulunur.",
+    "Silindir hacmi πr² × h"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.4.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "r = 10 cm, h = 20 cm silindirin kaç litre su aldığını bul (π yerine 3).",
+   "sira": [
+    "Taban alanı: 3 × 10 × 10 = 300",
+    "Hacim: 300 × 20 = 6 000 cm³",
+    "1 000 cm³ = 1 L",
+    "6 L su alır."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.4.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Hacim",
+   "metin": "Yarıçapı 3, yüksekliği 10 olan silindirin hacmi (π yerine 3) [270] olur."
+  },
+  {
+   "kazanim": "MAT.8.4.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Litre",
+   "metin": "2 000 cm³ [2] litredir."
+  },
+  {
+   "kazanim": "MAT.8.4.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kat",
+   "metin": "Silindirin yüksekliği iki katına çıkarsa hacmi [iki|2] katına çıkar."
+  },
+  {
+   "kazanim": "MAT.8.4.3",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Depo",
+   "problem": "Yarıçapı 1 m, yüksekliği 2 m olan silindir depo kaç litre su alır? (π yerine 3)",
+   "adimlar": [
+    "3 × 1 × 1 × 2 = 6 (m³)",
+    "6 × 1000 = 6000"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.5.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Öteleme",
+   "ciftler": [
+    "Öteleme = Şeklin kaydırılması",
+    "Öteleme sonrası şekil = Boyutu ve yönü aynı kalır",
+    "Öteleme miktarı = Yatay ve dikey kayma",
+    "Görüntü = Ötelenen şeklin yeni konumu"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.5.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Ayrım",
+   "ciftler": [
+    "Öteleme = Kaydırma",
+    "Yansıma = Ayna görüntüsü",
+    "Dönme = Bir nokta etrafında çevirme",
+    "Ölçekleme = Büyütme ya da küçültme"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.5.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Öteleme",
+   "yonerge": "Bir üçgeni 3 birim sağa, 2 birim yukarı ötelemeyi sırala.",
+   "sira": [
+    "Köşeleri belirle.",
+    "Her köşeyi 3 birim sağa kaydır.",
+    "Sonra 2 birim yukarı kaydır.",
+    "Yeni köşeleri birleştir."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.5.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kontrol",
+   "yonerge": "Ötelemenin doğruluğunu kontrol etmeyi sırala.",
+   "sira": [
+    "Bir köşe ile görüntüsü arasındaki kaymayı ölç.",
+    "Diğer köşeler için de ölç.",
+    "Bütün kaymaların aynı olduğunu gör.",
+    "Şeklin boyutunun değişmediğini kontrol et."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.5.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Boyut",
+   "metin": "Ötelemede şeklin boyutu ve yönü [değişmez] ve aynı kalır."
+  },
+  {
+   "kazanim": "MAT.8.5.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kayma",
+   "metin": "Ötelemede her nokta [aynı] miktarda kayar."
+  },
+  {
+   "kazanim": "MAT.8.5.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Tanım",
+   "metin": "Bir şeklin yönünü değiştirmeden kaydırılmasına [öteleme] denir."
+  },
+  {
+   "kazanim": "MAT.8.5.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Koordinat",
+   "ciftler": [
+    "(2, 3), 4 birim sağa = (6, 3)",
+    "(2, 3), 5 birim aşağı = (2, −2)",
+    "(−1, 4), 3 birim sola = (−4, 4)",
+    "(0, 0), 2 sağa 2 yukarı = (2, 2)"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.5.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kural",
+   "ciftler": [
+    "Sağa öteleme = Apsis artar",
+    "Sola öteleme = Apsis azalır",
+    "Yukarı öteleme = Ordinat artar",
+    "Aşağı öteleme = Ordinat azalır"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.5.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "A(1, −2) noktasını 3 birim sola, 4 birim yukarı ötele.",
+   "sira": [
+    "Apsisten 3 çıkar: 1 − 3 = −2",
+    "Ordinata 4 ekle: −2 + 4 = 2",
+    "Görüntü A'(−2, 2)",
+    "Grafikte kontrol et."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.5.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sıra",
+   "yonerge": "B(0, 0) noktasını ardışık ötelemelerle izle: önce 2 sağa, sonra 3 yukarı, sonra 1 sola.",
+   "sira": [
+    "(0, 0)",
+    "(2, 0)",
+    "(2, 3)",
+    "(1, 3)"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.5.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Apsis",
+   "metin": "(5, 1) noktası 2 birim sola ötelenirse apsis [3] olur."
+  },
+  {
+   "kazanim": "MAT.8.5.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ordinat",
+   "metin": "(−3, −4) noktası 6 birim yukarı ötelenirse ordinat [2] olur."
+  },
+  {
+   "kazanim": "MAT.8.5.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kural",
+   "metin": "Yatay ötelemede yalnızca [apsis] değişir."
+  },
+  {
+   "kazanim": "MAT.8.5.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Dönüşüm",
+   "ciftler": [
+    "x eksenine göre yansıma = (a, b) → (a, −b)",
+    "y eksenine göre yansıma = (a, b) → (−a, b)",
+    "2 birim sağa öteleme = (a, b) → (a + 2, b)",
+    "3 birim aşağı öteleme = (a, b) → (a, b − 3)"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.5.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Ardışık",
+   "ciftler": [
+    "(1, 2), x eksenine yansıt = (1, −2)",
+    "(1, −2), 3 birim sağa ötele = (4, −2)",
+    "(3, 1), y eksenine yansıt = (−3, 1)",
+    "(−3, 1), 2 birim yukarı ötele = (−3, 3)"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.5.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Ardışık",
+   "yonerge": "A(2, 1) noktasını önce y eksenine göre yansıt, sonra 4 birim aşağı ötele.",
+   "sira": [
+    "Yansıma: apsisin işaretini değiştir: (−2, 1)",
+    "Öteleme: ordinattan 4 çıkar",
+    "Sonuç: (−2, −3)",
+    "Grafikte kontrol et."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.5.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sıra önemi",
+   "yonerge": "Dönüşüm sırasının sonuca etkisini incelemeyi sırala.",
+   "sira": [
+    "Noktaya önce yansıma sonra öteleme uygula.",
+    "Aynı noktaya önce öteleme sonra yansıma uygula.",
+    "İki sonucu karşılaştır.",
+    "Sıranın sonucu değiştirebildiğini söyle."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.5.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Yansıma",
+   "metin": "(4, −5) noktasının x eksenine göre yansıması (4, [5]) olur."
+  },
+  {
+   "kazanim": "MAT.8.5.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ardışık",
+   "metin": "(1, 1) noktası y eksenine göre yansıtılıp 3 birim sağa ötelenirse (2, [1]) olur."
+  },
+  {
+   "kazanim": "MAT.8.5.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Sıra",
+   "metin": "Ardışık dönüşümlerde sıra değişirse sonuç [değişebilir] ve farklı olabilir."
+  },
+  {
+   "kazanim": "MAT.8.6.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Grafik seçimi",
+   "ciftler": [
+    "Kategoriler arası karşılaştırma = Sütun grafiği",
+    "Zamana göre değişim = Çizgi grafiği",
+    "Bütünün parçaları = Daire grafiği",
+    "Sürekli verinin dağılımı = Histogram"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.6.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Ölçüler",
+   "ciftler": [
+    "2, 4, 6, 8, 10 ortalaması = 6",
+    "3, 7, 7, 9 modu = 7",
+    "1, 3, 5, 7, 9 medyanı = 5",
+    "12, 20, 15 açıklığı = 8"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.6.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Süreç",
+   "yonerge": "İstatistiksel araştırma döngüsünü sırala.",
+   "sira": [
+    "Soru oluştur.",
+    "Veri toplama planı yap ve veri topla.",
+    "Veriyi uygun grafikle göster.",
+    "Veriyi yorumla ve karar ver."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.6.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Histogram",
+   "yonerge": "Histogram oluşturmanın adımlarını sırala.",
+   "sira": [
+    "Açıklığı bul.",
+    "Grup sayısını ve genişliğini belirle.",
+    "Her grubun sıklığını say.",
+    "Bitişik sütunlarla çiz."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.6.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Histogram",
+   "metin": "Sürekli verilerin gruplanarak gösterildiği grafiğe [histogram] denir."
+  },
+  {
+   "kazanim": "MAT.8.6.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Çizgi",
+   "metin": "Bir hafta boyunca sıcaklık değişimini göstermek için [çizgi] grafiği uygundur."
+  },
+  {
+   "kazanim": "MAT.8.6.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Mod",
+   "metin": "4, 5, 5, 6, 5, 7 verisinin modu [5] olur."
+  },
+  {
+   "kazanim": "MAT.8.6.1",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Ortalama",
+   "problem": "5 öğrencinin boyları 150, 155, 160, 145, 140 cm. Ortalama boy kaç cm’dir?",
+   "adimlar": [
+    "150 + 155 + 160 + 145 + 140 = 750",
+    "750 ÷ 5 = 150"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.6.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Değerlendirme",
+   "ciftler": [
+    "Örneklem büyüklüğü = Genellemenin gücünü etkiler",
+    "Taraflı soru = Yanıtları yönlendirir",
+    "Uç değer = Ortalamayı saptırır",
+    "Eksen ölçeği = Algıyı değiştirir"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.6.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "İddia",
+   "ciftler": [
+    "\"Öğrencilerin çoğu…\" = Örneklem tüm okulu temsil etmeli",
+    "\"İki kat arttı\" = Eksen sıfırdan başlıyor mu bak",
+    "\"Ortalama gelir yüksek\" = Medyana da bak",
+    "\"Anket sonucu\" = Soru yönlendirici mi bak"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.6.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Eleştiri",
+   "yonerge": "Bir araştırma raporunu eleştirel değerlendirmeyi sırala.",
+   "sira": [
+    "Araştırma sorusunu belirle.",
+    "Örneklem ve veri toplama yöntemini incele.",
+    "Grafik ve ölçüleri kontrol et.",
+    "Sonucun veriyle desteklenip desteklenmediğine karar ver."
+   ]
+  },
+  {
+   "kazanim": "MAT.8.6.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Güvenilirlik",
+   "yonerge": "Örneklemleri güvenilirliği azdan çoğa sırala (okul genelini temsil için).",
+   "sira": [
+    "1 sınıftan 5 öğrenci",
+    "1 sınıfın tamamı",
+    "Her sınıftan rastgele 10 öğrenci"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.6.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Rastgele",
+   "metin": "Örneklem [rastgele] seçilirse taraflılık azalır."
+  },
+  {
+   "kazanim": "MAT.8.6.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Yönlendirme",
+   "metin": "\"Bu harika etkinliğe katılmak ister misin?\" sorusu [yönlendirici|taraflı] bir sorudur."
+  },
+  {
+   "kazanim": "MAT.8.6.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Medyan",
+   "metin": "Uç değer bulunan gelir verisinde [medyan|ortanca] daha iyi bir ölçüdür."
+  },
+  {
+   "kazanim": "MAT.8.7.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Yaklaşımlar",
+   "ciftler": [
+    "Öznel olasılık = Kişisel tahmin ve deneyim",
+    "Deneysel olasılık = Deney sonuçlarına dayalı",
+    "Teorik olasılık = Eşit olasılıklı çıktılara dayalı",
+    "Göreli sıklık = Deneysel olasılığın hesaplanışı"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.7.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "\"Bence yarın maçı kazanırız\" = Öznel",
+    "100 atışta 48 tura = Deneysel",
+    "Zarda 3 gelme 1/6 = Teorik",
+    "Hava durumunda %70 yağmur = Geçmiş veriye dayalı tahmin"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.7.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Teorik",
+   "yonerge": "Torbada 2 kırmızı, 3 mavi, 5 yeşil top varken mavi çekme olasılığını bul.",
+   "sira": [
+    "Toplam top: 10",
+    "İstenen durum: 3 mavi",
+    "Olasılık: 3/10",
+    "Sonuç 0,3"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.7.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Yaklaşma",
+   "yonerge": "Deney sayısı arttıkça deneysel olasılığın teorik olasılığa yaklaşmasını sırala.",
+   "sira": [
+    "10 atışta 6 tura",
+    "100 atışta 54 tura",
+    "1 000 atışta 508 tura",
+    "Teorik olasılık 1/2"
+   ]
+  },
+  {
+   "kazanim": "MAT.8.7.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Teorik",
+   "metin": "Hilesiz zarda çift sayı gelme olasılığı [1/2|3/6] olur."
+  },
+  {
+   "kazanim": "MAT.8.7.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Deneysel",
+   "metin": "50 atışta 20 kez 6 gelirse deneysel olasılık [2/5|20/50|0,4] olur."
+  },
+  {
+   "kazanim": "MAT.8.7.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Öznel",
+   "metin": "Kişisel deneyime dayanan tahmine [öznel] olasılık denir."
+  },
+  {
+   "kazanim": "MAT.8.7.1",
+   "sinif": 8,
+   "tur": "STEPS",
+   "baslik": "Torba",
+   "problem": "Torbada 4 kırmızı, 6 beyaz top var. Kırmızı çekme olasılığı yüzde kaçtır?",
+   "adimlar": [
+    "4 ÷ 10 = 0,4",
+    "0,4 × 100 = 40"
+   ]
+  }
+ ]
+}
