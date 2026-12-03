@@ -1,0 +1,1008 @@
+{
+ "paket": "8. sınıf T.C. İnkılap Tarihi ve Atatürkçülük · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "İTA.8.1.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Durum",
+   "ciftler": [
+    "Siyasi = Toprak kayıpları ve isyanlar",
+    "Ekonomik = Dış borçlar ve Duyun-u Umumiye",
+    "Sosyal = Farklı fikir akımları",
+    "Askerî = Savaşlarda yenilgiler"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.1.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Fikir akımı",
+   "ciftler": [
+    "Osmanlıcılık = Tüm halkları Osmanlı kimliğinde birleştirmek",
+    "İslamcılık = Müslümanları birleştirmek",
+    "Türkçülük = Türkleri birleştirmek",
+    "Batıcılık = Batı’nın bilim ve tekniğini almak"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.1.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Neden sonuç",
+   "yonerge": "Dış borçlanmanın sonuçlarını sırala.",
+   "sira": [
+    "Osmanlı dış borç aldı.",
+    "Borçlar ödenemedi.",
+    "Duyun-u Umumiye kuruldu.",
+    "Gelirlerin bir kısmı yabancı denetimine geçti."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.1.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Hayat",
+   "yonerge": "Mustafa Kemal’in doğduğu dönemle ilgili olayları sırala.",
+   "sira": [
+    "1876’da I. Meşrutiyet ilan edildi.",
+    "1877-78 Osmanlı-Rus Savaşı yaşandı.",
+    "1881’de Mustafa Kemal Selanik’te doğdu.",
+    "1908’de II. Meşrutiyet ilan edildi."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.1.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Doğum",
+   "metin": "Mustafa Kemal [1881] yılında Selanik’te doğdu."
+  },
+  {
+   "kazanim": "İTA.8.1.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Borç",
+   "metin": "Osmanlı’nın dış borçlarını yönetmek için kurulan kuruma Duyun-u [Umumiye] denir."
+  },
+  {
+   "kazanim": "İTA.8.1.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Akım",
+   "metin": "Batı’nın bilim ve tekniğinin alınmasını savunan fikir akımına [Batıcılık] denir."
+  },
+  {
+   "kazanim": "İTA.8.1.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Hayat dönemi",
+   "ciftler": [
+    "Selanik = Doğduğu şehir",
+    "Manastır Askerî İdadisi = Okuduğu askerî lise",
+    "Harbiye = Askerî okulda kurmay yüzbaşı oldu",
+    "Çanakkale = Komutan olarak ün kazandığı cephe"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.1.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kişi",
+   "ciftler": [
+    "Ali Rıza Efendi = Babası",
+    "Zübeyde Hanım = Annesi",
+    "Makbule Hanım = Kız kardeşi",
+    "Matematik öğretmeni Mustafa Bey = Ona \"Kemal\" adını verdi"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.1.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Okullar",
+   "yonerge": "Mustafa Kemal’in eğitim hayatını sırala.",
+   "sira": [
+    "Şemsi Efendi Okulu",
+    "Selanik Askerî Rüştiyesi",
+    "Manastır Askerî İdadisi",
+    "Harbiye ve Harp Akademisi"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.1.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Görev",
+   "yonerge": "Mustafa Kemal’in hayatındaki dönemleri sırala.",
+   "sira": [
+    "Çocukluk ve eğitim",
+    "Komutanlık",
+    "Millî Mücadele önderliği",
+    "Cumhurbaşkanlığı"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.1.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kemal",
+   "metin": "Mustafa Kemal’e \"Kemal\" adını matematik öğretmeni Mustafa [Bey] verdi."
+  },
+  {
+   "kazanim": "İTA.8.1.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Anne",
+   "metin": "Mustafa Kemal’in annesi [Zübeyde] Hanım’dır."
+  },
+  {
+   "kazanim": "İTA.8.1.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Okul",
+   "metin": "Mustafa Kemal ilk öğrenimine Şemsi Efendi [Okulu’nda|Okulu] devam etti."
+  },
+  {
+   "kazanim": "İTA.8.1.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "İleri görüşlülük = Geleceği öngörebilme",
+    "Liderlik = Halkı bir hedef etrafında toplama",
+    "Vatanseverlik = Vatanını her şeyin üstünde tutma",
+    "Çok yönlülük = Askerlik, siyaset, kültürde başarı"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.1.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Çanakkale’de \"Ben size taarruzu değil ölmeyi emrediyorum\" = Fedakârlık ve kararlılık",
+    "Harf İnkılabında halka harf öğretmesi = Öğretmenlik yönü",
+    "Samsun’a çıkması = Cesaret ve kararlılık",
+    "Geometri kitabı yazması = Bilime önem"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.1.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Özetleme",
+   "yonerge": "Bir kişilik özelliğini örnekle özetlemenin adımlarını sırala.",
+   "sira": [
+    "Özelliği seç.",
+    "Bu özelliği gösteren bir olay bul.",
+    "Olayı kısaca anlat.",
+    "Özelliğin olaydaki etkisini yaz."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.1.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kararlılık",
+   "yonerge": "Mustafa Kemal’in Millî Mücadele’deki kararlılığını gösteren olayları sırala.",
+   "sira": [
+    "Samsun’a çıktı.",
+    "Amasya Genelgesi’ni yayımladı.",
+    "Kongreleri topladı.",
+    "TBMM’nin açılmasını sağladı."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.1.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Lider",
+   "metin": "Bir topluluğu ortak bir hedef etrafında toplayan kişiye [lider] denir."
+  },
+  {
+   "kazanim": "İTA.8.1.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Geometri",
+   "metin": "Atatürk geometri terimlerini Türkçeleştirmek için [Geometri] kitabını yazdı."
+  },
+  {
+   "kazanim": "İTA.8.1.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "İleri",
+   "metin": "Geleceği önceden görebilmeye ileri [görüşlülük] denir."
+  },
+  {
+   "kazanim": "İTA.8.2.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Neden",
+   "ciftler": [
+    "Sömürgecilik yarışı = Hammadde ve pazar arayışı",
+    "Sanayi İnkılabı = Üretimde artış ve rekabet",
+    "Bloklaşma = İtilaf ve İttifak devletleri",
+    "Saraybosna suikastı = Savaşın başlama nedeni"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Blok",
+   "ciftler": [
+    "İtilaf Devletleri = İngiltere, Fransa, Rusya",
+    "İttifak Devletleri = Almanya, Avusturya-Macaristan",
+    "Osmanlı Devleti = İttifak tarafında savaştı",
+    "İtalya = Önce İttifak, sonra İtilaf tarafına geçti"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Süreç",
+   "yonerge": "Birinci Dünya Savaşı’na giden süreci sırala.",
+   "sira": [
+    "Sanayi İnkılabı ile hammadde ihtiyacı arttı.",
+    "Sömürge yarışı kızıştı.",
+    "Devletler bloklara ayrıldı.",
+    "Saraybosna suikastıyla savaş başladı."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Olayları tarih sırasına koy.",
+   "sira": [
+    "Saraybosna suikastı (1914)",
+    "Osmanlı’nın savaşa girmesi (1914)",
+    "Çanakkale Zaferi (1915)",
+    "Mondros Mütarekesi (1918)"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Suikast",
+   "metin": "Savaşın başlama nedeni [Saraybosna] suikastıdır."
+  },
+  {
+   "kazanim": "İTA.8.2.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Sömürge",
+   "metin": "Güçlü devletlerin başka ülkeleri hammadde için ele geçirmesine [sömürgecilik] denir."
+  },
+  {
+   "kazanim": "İTA.8.2.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Blok",
+   "metin": "İngiltere, Fransa ve Rusya’nın oluşturduğu bloğa [İtilaf] Devletleri denir."
+  },
+  {
+   "kazanim": "İTA.8.2.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Gerekçe",
+   "ciftler": [
+    "Kaybedilen toprakları geri almak = Savaşa girme beklentisi",
+    "Yalnızlıktan kurtulmak = Bir bloğa katılma isteği",
+    "Kapitülasyonları kaldırmak = Ekonomik bağımsızlık beklentisi",
+    "Almanya’nın desteği = İttifak tarafına yakınlık"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Olay",
+   "ciftler": [
+    "Goeben ve Breslau = Osmanlı’ya katılan Alman gemileri",
+    "Karadeniz baskını = Osmanlı’nın savaşa fiilen girişi",
+    "Tarafsızlık isteği = İtilaf tarafından kabul görmedi",
+    "İttihat ve Terakki = Savaşa giriş kararını veren yönetim"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Süreç",
+   "yonerge": "Osmanlı’nın savaşa girme sürecini sırala.",
+   "sira": [
+    "Osmanlı tarafsızlığını ilan etti.",
+    "Almanya ile gizli antlaşma yapıldı.",
+    "Alman gemileri Osmanlı donanmasına katıldı.",
+    "Karadeniz’de Rus limanları bombalandı."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Alternatif",
+   "yonerge": "Alternatif fikir üretmenin adımlarını sırala.",
+   "sira": [
+    "Dönemin koşullarını incele.",
+    "Alınan kararı ve sonucunu belirle.",
+    "Farklı bir seçenek düşün.",
+    "Bu seçeneğin olası sonuçlarını gerekçelendir."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Gemi",
+   "metin": "Osmanlı donanmasına katılan Alman gemileri Goeben ve [Breslau] olarak bilinir."
+  },
+  {
+   "kazanim": "İTA.8.2.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Taraf",
+   "metin": "Osmanlı Devleti savaşa [İttifak] Devletleri yanında girdi."
+  },
+  {
+   "kazanim": "İTA.8.2.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kapitülasyon",
+   "metin": "Yabancılara verilen ekonomik ayrıcalıklara [kapitülasyon] denir."
+  },
+  {
+   "kazanim": "İTA.8.2.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Cephe",
+   "ciftler": [
+    "Kafkas Cephesi = Sarıkamış’ta soğuktan büyük kayıp",
+    "Kanal Cephesi = Süveyş Kanalı’nı ele geçirme amacı",
+    "Çanakkale Cephesi = İtilaf donanması geçemedi",
+    "Irak Cephesi = Kut’ül Amare Zaferi"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Sonuç",
+   "ciftler": [
+    "Çanakkale Zaferi = Rusya’ya yardım ulaşamadı",
+    "Sarıkamış = Ağır asker kaybı",
+    "Kut’ül Amare = İngilizlere karşı önemli zafer",
+    "Suriye-Filistin = Bu topraklar kaybedildi"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Çanakkale",
+   "yonerge": "Çanakkale Cephesi’ndeki olayları sırala.",
+   "sira": [
+    "İtilaf donanması boğazı geçmeye çalıştı.",
+    "18 Mart 1915’te deniz savaşında yenildi.",
+    "Kara savaşları başladı.",
+    "İtilaf kuvvetleri çekilmek zorunda kaldı."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgulama",
+   "yonerge": "Bir cephenin savaşın gidişatına etkisini sorgulamayı sırala.",
+   "sira": [
+    "Cephenin açılma amacını belirle.",
+    "Cephedeki sonucu öğren.",
+    "Bu sonucun diğer devletlere etkisini incele.",
+    "Savaşın gidişatına etkisini yorumla."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Deniz",
+   "metin": "Çanakkale Deniz Savaşı [18] Mart 1915’te kazanıldı."
+  },
+  {
+   "kazanim": "İTA.8.2.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Sarıkamış",
+   "metin": "Kafkas Cephesi’nde askerlerin soğuktan donarak şehit olduğu yer [Sarıkamış] olarak bilinir."
+  },
+  {
+   "kazanim": "İTA.8.2.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kut",
+   "metin": "Irak Cephesi’nde kazanılan zafer Kut’ül [Amare] Zaferi’dir."
+  },
+  {
+   "kazanim": "İTA.8.2.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Antlaşma",
+   "ciftler": [
+    "Mondros = Osmanlı",
+    "Versay = Almanya",
+    "Sevr = Osmanlı, uygulanamadı",
+    "Brest-Litovsk = Rusya"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Sonuç",
+   "ciftler": [
+    "İmparatorluklar = Yıkıldı",
+    "Milletler Cemiyeti = Barışı korumak için kuruldu",
+    "Yeni devletler = Yıkılan imparatorlukların yerinde ortaya çıktı",
+    "Sömürge yarışı = Galip devletlerin lehine devam etti"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Tablo",
+   "yonerge": "Bir savaş sonuçları tablosunu yorumlamayı sırala.",
+   "sira": [
+    "Tablonun başlığını oku.",
+    "Sütun ve satırları incele.",
+    "En dikkat çeken veriyi bul.",
+    "Sonuçla ilgili çıkarım yaz."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Antlaşmaları tarih sırasına koy.",
+   "sira": [
+    "Brest-Litovsk (Mart 1918)",
+    "Mondros Mütarekesi (Ekim 1918)",
+    "Versay (1919)",
+    "Sevr (1920)"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.2.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Cemiyet",
+   "metin": "Barışı korumak amacıyla savaştan sonra Milletler [Cemiyeti] kuruldu."
+  },
+  {
+   "kazanim": "İTA.8.2.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Sevr",
+   "metin": "Osmanlı ile imzalanan ama uygulanamayan antlaşma [Sevr] Antlaşması’dır."
+  },
+  {
+   "kazanim": "İTA.8.2.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Yıkılan",
+   "metin": "Savaş sonunda Osmanlı, Rus, Alman ve Avusturya-Macaristan [imparatorlukları|imparatorluk] yıkıldı."
+  },
+  {
+   "kazanim": "İTA.8.3.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Tutum",
+   "ciftler": [
+    "Osmanlı yönetimi = İtilaf Devletleriyle iyi geçinme",
+    "Mustafa Kemal = Milletin kendi gücüyle kurtuluşu",
+    "Bazı aydınlar = Manda ve himaye fikri",
+    "Halk = Kuva-yı Milliye ile direniş"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Madde",
+   "ciftler": [
+    "7. madde = İtilaf Devletleri güvenlik gerekçesiyle her yeri işgal edebilir",
+    "24. madde = Doğu illerinde karışıklıkta işgal",
+    "Ordunun terhisi = Silah ve cephane teslimi",
+    "Boğazlar = İtilaf Devletlerine açılması"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştırma",
+   "yonerge": "Mondros’a karşı tutumları karşılaştırmanın adımlarını sırala.",
+   "sira": [
+    "Her grubun tutumunu belirle.",
+    "Tutumların gerekçesini yaz.",
+    "Benzerlik ve farkları bul.",
+    "Hangisinin sonuca ulaştığını yorumla."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "İşgal",
+   "yonerge": "Mondros sonrası olayları sırala.",
+   "sira": [
+    "Mondros Mütarekesi imzalandı.",
+    "İşgaller başladı.",
+    "Halk cemiyetler kurdu.",
+    "Kuva-yı Milliye ile direniş başladı."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Mondros",
+   "metin": "Osmanlı Devleti’nin I. Dünya Savaşı’ndan çekildiği antlaşma [Mondros] Mütarekesi’dir."
+  },
+  {
+   "kazanim": "İTA.8.3.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Kuva",
+   "metin": "Halkın işgallere karşı kurduğu silahlı direniş birliklerine Kuva-yı [Milliye] denir."
+  },
+  {
+   "kazanim": "İTA.8.3.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Manda",
+   "metin": "Bir devletin başka bir devletin koruması altına girmesine [manda] denir."
+  },
+  {
+   "kazanim": "İTA.8.3.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Hazırlık",
+   "ciftler": [
+    "Amasya Genelgesi = Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır",
+    "Erzurum Kongresi = Bölgesel toplanıp ulusal kararlar aldı",
+    "Sivas Kongresi = Bütün cemiyetler birleştirildi",
+    "Misak-ı Millî = Son Osmanlı Mebusan Meclisi’nin kabul ettiği millî ant"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Amasya Genelgesi = Millî egemenlik vurgusu",
+    "Sivas Kongresi = Manda ve himaye reddedildi",
+    "Erzurum Kongresi = İlk kez ulusal sınırlar dile getirildi",
+    "Misak-ı Millî = Millî sınırlar belirlendi"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Hazırlık dönemi olaylarını sırala.",
+   "sira": [
+    "Samsun’a çıkış",
+    "Amasya Genelgesi",
+    "Erzurum Kongresi",
+    "Sivas Kongresi",
+    "Misak-ı Millî’nin kabulü"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sivas",
+   "yonerge": "Sivas Kongresi’nin önemini sırala.",
+   "sira": [
+    "Bütün yurttan delegeler katıldı.",
+    "Cemiyetler tek çatı altında birleşti.",
+    "Manda ve himaye reddedildi.",
+    "Temsil Heyeti tüm yurdu temsil etti."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Genelge",
+   "metin": "\"Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.\" ifadesi [Amasya] Genelgesi’ndedir."
+  },
+  {
+   "kazanim": "İTA.8.3.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Manda",
+   "metin": "Manda ve himayenin kesin olarak reddedildiği kongre [Sivas] Kongresi’dir."
+  },
+  {
+   "kazanim": "İTA.8.3.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ant",
+   "metin": "Son Osmanlı Mebusan Meclisi’nin kabul ettiği millî ant Misak-ı [Millî] olarak bilinir."
+  },
+  {
+   "kazanim": "İTA.8.3.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Savaş",
+   "ciftler": [
+    "I. İnönü = Meclis’in düzenli orduya güveni arttı",
+    "Sakarya Meydan Muharebesi = Türk ordusu savunmadan taarruza geçti",
+    "Büyük Taarruz = Yunan ordusu yenildi",
+    "Kars Antlaşması = Doğu sınırı kesinleşti"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Cephe",
+   "ciftler": [
+    "Doğu Cephesi = Ermenilere karşı, Gümrü Antlaşması",
+    "Güney Cephesi = Fransızlara karşı, Ankara Antlaşması",
+    "Batı Cephesi = Yunanlara karşı",
+    "Mudanya Ateşkesi = Batı Cephesi’nin sonu"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Batı",
+   "yonerge": "Batı Cephesi’ndeki savaşları tarih sırasına koy.",
+   "sira": [
+    "I. İnönü",
+    "II. İnönü",
+    "Kütahya-Eskişehir",
+    "Sakarya",
+    "Büyük Taarruz"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Sakarya",
+   "yonerge": "Sakarya Savaşı’nın neden ve sonuçlarını sırala.",
+   "sira": [
+    "Kütahya-Eskişehir yenilgisi yaşandı.",
+    "Mustafa Kemal Başkomutan oldu.",
+    "Sakarya’da Yunan ordusu durduruldu.",
+    "Mustafa Kemal’e mareşallik ve gazilik unvanı verildi."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Başkomutan",
+   "metin": "Büyük Taarruz [26] Ağustos 1922’de başladı."
+  },
+  {
+   "kazanim": "İTA.8.3.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Gazi",
+   "metin": "Sakarya Zaferi’nden sonra Mustafa Kemal’e mareşal rütbesi ve [gazi|gazilik] unvanı verildi."
+  },
+  {
+   "kazanim": "İTA.8.3.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ateşkes",
+   "metin": "Batı Cephesi’ni sona erdiren ateşkes [Mudanya] Ateşkesi’dir."
+  },
+  {
+   "kazanim": "İTA.8.3.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Kahraman",
+   "ciftler": [
+    "Kara Fatma = Kuva-yı Milliye’de savaşan kadın kahraman",
+    "Şahin Bey = Antep savunması",
+    "Sütçü İmam = Maraş’ta ilk kurşun",
+    "Halide Edip = Sultanahmet mitinginde konuşma"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.4",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Halk",
+   "ciftler": [
+    "Kağnılar = Cepheye cephane taşıdı",
+    "Kadınlar = Ordu için çorap, giysi hazırladı",
+    "Gençler = Gönüllü olarak cepheye koştu",
+    "Köylüler = Tekâlif-i Milliye ile malzeme verdi"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Ürün",
+   "yonerge": "Millî Mücadele kahramanları sergisi hazırlamayı sırala.",
+   "sira": [
+    "Kahramanları seç.",
+    "Hayatlarını ve fedakârlıklarını araştır.",
+    "Görsel ve kısa metin hazırla.",
+    "Sergiyi okulda paylaş."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.4",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Antep",
+   "yonerge": "Antep savunmasının sonucunu sırala.",
+   "sira": [
+    "Şehir Fransızlarca kuşatıldı.",
+    "Halk uzun süre direndi.",
+    "Şahin Bey şehit oldu.",
+    "TBMM şehre \"Gazi\" unvanı verdi."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.3.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Maraş",
+   "metin": "Maraş’ta işgalcilere ilk kurşunu [Sütçü İmam] attı."
+  },
+  {
+   "kazanim": "İTA.8.3.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Gazi",
+   "metin": "TBMM Antep’e \"[Gazi]\" unvanını verdi."
+  },
+  {
+   "kazanim": "İTA.8.3.4",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Halk",
+   "metin": "Millî Mücadele bir [halk|millet] savaşıdır, herkes katkı sağlamıştır."
+  },
+  {
+   "kazanim": "İTA.8.4.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Gelişme",
+   "ciftler": [
+    "Saltanatın kaldırılması = 1 Kasım 1922",
+    "Lozan Barış Antlaşması = 24 Temmuz 1923",
+    "Ankara’nın başkent olması = 13 Ekim 1923",
+    "Cumhuriyetin ilanı = 29 Ekim 1923"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.4.1",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Lozan",
+   "ciftler": [
+    "Kapitülasyonlar = Kaldırıldı",
+    "Boğazlar = Uluslararası komisyona bırakıldı",
+    "Musul = Sonraya bırakıldı",
+    "Nüfus mübadelesi = Türk ve Rum halkları karşılıklı yer değiştirdi"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.4.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Cumhuriyete giden gelişmeleri tarih sırasına koy.",
+   "sira": [
+    "Mudanya Ateşkesi",
+    "Saltanatın kaldırılması",
+    "Lozan Barış Antlaşması",
+    "Ankara’nın başkent olması",
+    "Cumhuriyetin ilanı"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.4.1",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Lozan",
+   "yonerge": "Lozan Konferansı sürecini sırala.",
+   "sira": [
+    "Görüşmeler başladı.",
+    "Anlaşmazlıklar yüzünden kesildi.",
+    "Görüşmeler yeniden başladı.",
+    "24 Temmuz 1923’te antlaşma imzalandı."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.4.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Başkent",
+   "metin": "Ankara [13] Ekim 1923’te başkent oldu."
+  },
+  {
+   "kazanim": "İTA.8.4.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Lozan",
+   "metin": "Türkiye’nin bağımsızlığını uluslararası alanda tanıtan antlaşma [Lozan] Barış Antlaşması’dır."
+  },
+  {
+   "kazanim": "İTA.8.4.1",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "İsmet",
+   "metin": "Lozan’da Türk heyetine İsmet [Paşa|İnönü] başkanlık etti."
+  },
+  {
+   "kazanim": "İTA.8.4.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "İnkılap",
+   "ciftler": [
+    "Halifeliğin kaldırılması = 1924",
+    "Tekke ve zaviyelerin kapatılması = 1925",
+    "Türk Medeni Kanunu = 1926",
+    "Harf İnkılabı = 1928"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.4.2",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "Alan",
+   "ciftler": [
+    "Siyasi = Saltanatın kaldırılması",
+    "Hukuk = Medeni Kanun",
+    "Eğitim = Tevhid-i Tedrisat",
+    "Ekonomi = İzmir İktisat Kongresi"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.4.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Neden sonuç",
+   "yonerge": "Harf İnkılabının neden ve sonuçlarını sırala.",
+   "sira": [
+    "Arap harfleri Türkçeye uygun değildi.",
+    "Okuma yazma oranı düşüktü.",
+    "Yeni Türk harfleri kabul edildi.",
+    "Millet Mektepleri açıldı, okuryazarlık arttı."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.4.2",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "İnkılapları tarih sırasına koy.",
+   "sira": [
+    "Saltanatın kaldırılması",
+    "Halifeliğin kaldırılması",
+    "Medeni Kanun",
+    "Harf İnkılabı",
+    "Soyadı Kanunu"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.4.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Tevhid",
+   "metin": "Eğitim ve öğretimin birleştirilmesini sağlayan kanuna Tevhid-i [Tedrisat] denir."
+  },
+  {
+   "kazanim": "İTA.8.4.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Medeni",
+   "metin": "Kadın ve erkeğe eşit haklar tanıyan kanun Türk [Medeni] Kanunu’dur."
+  },
+  {
+   "kazanim": "İTA.8.4.2",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Halife",
+   "metin": "Halifelik [1924] yılında kaldırıldı."
+  },
+  {
+   "kazanim": "İTA.8.4.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "İlke",
+   "ciftler": [
+    "Cumhuriyetçilik = Cumhuriyetin ilanı",
+    "Laiklik = Halifeliğin kaldırılması",
+    "Halkçılık = Kanun önünde eşitlik",
+    "Milliyetçilik = Türk Tarih Kurumu’nun kurulması"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.4.3",
+   "sinif": 8,
+   "tur": "PAIRS",
+   "baslik": "İlke 2",
+   "ciftler": [
+    "Devletçilik = Sümerbank, Etibank",
+    "İnkılapçılık = Çağdaşlaşma yönünde sürekli yenilenme",
+    "Kadın hakları = Halkçılık ilkesiyle ilişkili",
+    "Türk Dil Kurumu = Milliyetçilik ilkesiyle ilişkili"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.4.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Ürün",
+   "yonerge": "İlke ve inkılaplar arasındaki ilişkiyi gösteren kavram haritası hazırlamayı sırala.",
+   "sira": [
+    "Altı ilkeyi yaz.",
+    "Her ilkeye uygun inkılapları bul.",
+    "İlkeleri inkılaplara oklarla bağla.",
+    "Haritayı sınıfa sun."
+   ]
+  },
+  {
+   "kazanim": "İTA.8.4.3",
+   "sinif": 8,
+   "tur": "SEQUENCE",
+   "baslik": "Kuruluş",
+   "yonerge": "Kültür kurumlarını kuruluş sırasına koy.",
+   "sira": [
+    "Türk Tarih Kurumu (1931)",
+    "Türk Dil Kurumu (1932)",
+    "İstanbul Üniversitesi (1933)"
+   ]
+  },
+  {
+   "kazanim": "İTA.8.4.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Laik",
+   "metin": "Halifeliğin kaldırılması [laiklik] ilkesiyle ilgilidir."
+  },
+  {
+   "kazanim": "İTA.8.4.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Devlet",
+   "metin": "Devletin ekonomik yatırımlar yapmasını öngören ilke [devletçilik] olarak bilinir."
+  },
+  {
+   "kazanim": "İTA.8.4.3",
+   "sinif": 8,
+   "tur": "CLOZE",
+   "baslik": "Ok",
+   "metin": "Atatürk ilkelerinin sembolü altı [ok] olarak bilinir."
+  }
+ ]
+}
