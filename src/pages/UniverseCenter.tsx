@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { api } from '../api';
 import { useAuth } from '../auth';
 import { ContentPack } from '../components/universe/ContentPack';
+import { BundleReview } from '../components/universe/BundleReview';
 
 /**
  * Öğrenme Evreni merkezi (owner, 11 Nov 2026). Content: write activities for a verified outcome and approve them
@@ -51,16 +52,17 @@ const FIELDS: Record<string, Array<[string, string, string]>> = {
 export function UniverseCenter() {
   const { user } = useAuth();
   const admin = user?.role === 'SUPER_ADMIN';
-  const [tab, setTab] = useState<'CONTENT' | 'GAPS' | 'TEMPLATES' | 'USAGE'>('CONTENT');
+  const [tab, setTab] = useState<'CONTENT' | 'BUNDLES' | 'GAPS' | 'TEMPLATES' | 'USAGE'>('CONTENT');
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
   return <div className="page" style={{ display: 'grid', gap: 16 }}>
     <div className="page-head"><div><span className="eyebrow">Öğrenme Evreni</span><h1>Evren Merkezi</h1><p className="muted">Etkinlikler yalnız doğrulanmış MEB kazanımına bağlanır; kullanım hakkı belirsiz içerik onaylanamaz.</p></div></div>
-    <div className="segmented" role="tablist">{([['CONTENT', 'İçerik'], ...(admin ? [['GAPS', 'Eksik içerik'], ['TEMPLATES', 'Oyun türleri'], ['USAGE', 'Kullanım']] : [])] as Array<[any, string]>).map(([k, l]) =>
+    <div className="segmented" role="tablist">{([['CONTENT', 'İçerik'], ...(admin ? [['BUNDLES', 'Kazanım paketleri'], ['GAPS', 'Eksik içerik'], ['TEMPLATES', 'Oyun türleri'], ['USAGE', 'Kullanım']] : [])] as Array<[any, string]>).map(([k, l]) =>
       <button key={k} role="tab" aria-selected={tab === k} className={tab === k ? 'active' : ''} onClick={() => { setTab(k); setError(''); setNotice(''); }}>{l}</button>)}</div>
     {error && <div className="alert error">{error}</div>}
     {notice && <div className="alert success" role="status">{notice}</div>}
     {tab === 'CONTENT' && <Content admin={admin} onError={setError} onNotice={setNotice} />}
+    {tab === 'BUNDLES' && admin && <BundleReview onError={setError} onNotice={setNotice} />}
     {tab === 'GAPS' && admin && <Gaps onError={setError} />}
     {tab === 'TEMPLATES' && admin && <Templates onError={setError} onNotice={setNotice} />}
     {tab === 'USAGE' && admin && <Usage onError={setError} />}

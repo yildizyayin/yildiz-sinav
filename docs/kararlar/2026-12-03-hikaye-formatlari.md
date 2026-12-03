@@ -39,7 +39,7 @@ Her hikâyeye üç şey eklenir:
 - **Matematik:** "Problem dedektifleri". İşlem adımları; kararlar tipik hatalar üzerine.
 - **Sosyal Bilgiler:** Harita macerası ve zaman yolculuğu. Kronoloji sıralama.
 - **İnkılap Tarihi ve Tarih:** Arşiv belgeseli ve "danışman olsaydın" kararı; ardından gerçekte ne olduğu. Lisede kaynak eleştirisi de eklenir.
-- **İngilizce:** Yurt dışından gelen yeni bir sınıf arkadaşıyla gerçek hayat diyalogları. Diyaloglar İngilizce seslendirilir, Nibiru gerektiğinde Türkçe ipucu verir.
+- **Yabancı diller (İngilizce, Almanca ve diğerleri):** *Güncelleme, aynı gün:* video ve ayrı oyun içeriği **üretilmez**. Kurumların yabancı dilleri farklı olduğu için bu ayrı bir iş yükü. Yalnız temel soru havuzuna soru eklenir. Havuzdaki onaylı sorular Bilgi Görevi ve Süreli Meydan Okuma oyunlarını zaten kendiliğinden açar.
 - **Türk Dili ve Edebiyatı:** Kitap kulübü ya da edebiyat podcast'i.
 - **Matematik (lise):** Gerçek hayat modeli.
 - **Fizik:** Tahmin et, gözle, açıkla.
@@ -60,7 +60,7 @@ Her hikâyeye üç şey eklenir:
 - Görünüşü tamamen hayalîdir; hiçbir gerçek kişinin fotoğrafına ya da görünüşüne dayanmaz.
 - İçerikte gerçek kulüp, okul ya da kişisel bilgi kullanılmaz.
 
-**5–8. sınıf:** Nibiru Hoca, Ela, Kaan, kedi Kuantum. İngilizce için yurt dışından gelen yeni bir öğrenci eklenecek.
+**5–8. sınıf:** Nibiru Hoca, Ela, Kaan, kedi Kuantum. (Yabancı dil hikâyesi yapılmayacağı için İngilizce karakteri eklenmeyecek.)
 
 **9–12. sınıf:** Zeynep, Arda, Deniz, Mert ve hologram Nibiru.
 
@@ -69,3 +69,24 @@ Her hikâyeye üç şey eklenir:
 - Toplu üretimden önce videolar Cloudflare R2'ye taşınacak.
 - **Maliyet:** İlk 10 GB ücretsiz, fazlası ayda GB başına 0,015 dolar. İndirme trafiği ücretsiz. Toplam beklenti ayda birkaç doları geçmez.
 - R2 kaynağı oluşturulmadan önce sahibe sorulur.
+
+## Oyun üretimi (3 Aralık 2026)
+**Standart paket:** Her kazanım için
+- 2 eşleştirme;
+- 2 sıralama;
+- 3 boşluk doldurma;
+- sayısal derslerde 1–2 işlem adımı.
+
+Bu paket Eşleştirme, Hafıza Kartları, Sırala, Boşluk Doldurma ve Kazanım Finali oyunlarını açar. Onaylı sorular ayrıca Bilgi Görevi ve Süreli Meydan Okuma oyunlarını açar.
+
+**Kapsam:**
+- **Din Kültürü:** Oyun **üretilir** (yalnız metin; onaydan geçer). Konu videosu yine yok.
+- **Yabancı diller:** Oyun ve video üretilmez; yalnız soru havuzu.
+
+**Üretim ve onay:**
+- **Yazan:** Paketleri Claude yazar (`data/oyun-paketleri/`). İlk iş 5–8 Fen, ardından diğer dersler.
+- **Onay:** Kazanım bazında, Evren Merkezi > "Kazanım paketleri" ekranından. Etkinlikler cevaplarıyla görülür. İşaretliler onaylanır, işareti kaldırılanlar reddedilir. Her etkinlik sunucuda tek tek kontrol edilir.
+
+**Öncelik:** 5–8 Fen → 5–8 Matematik, Sosyal Bilgiler, İnkılap ve Din Kültürü → Türkçe → lise → 4. sınıf.
+
+**1–3. sınıflar:** Müfredatlarının yüklenmesi ve oyunların küçük yaşa uyarlanması sıraya alındı. İlkokulda daha özenli hareket edilecek.
