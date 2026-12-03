@@ -1,0 +1,1151 @@
+{
+ "paket": "12. sınıf T.C. İnkılap Tarihi ve Atatürkçülük · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "İTA.12.1.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Unsur",
+   "ciftler": [
+    "Selanik = Farklı kültürlerin bir arada yaşadığı liman kenti",
+    "Askerî eğitim = Disiplin ve planlı çalışma",
+    "Okuma alışkanlığı = Fikir dünyasının gelişmesi",
+    "Balkan Savaşları = Vatan sevgisinin pekişmesi"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Annesinin desteği = Kararlılık",
+    "Namık Kemal okumaları = Vatan ve hürriyet fikri",
+    "Harbiye yılları = Siyasi bilinç",
+    "Trablusgarp tecrübesi = Komutanlık yeteneği"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Çözümleme",
+   "yonerge": "Kişilik özelliklerinin oluşumunu çözümlemenin adımlarını sırala.",
+   "sira": [
+    "Yetiştiği çevreyi incele.",
+    "Aldığı eğitimi belirle.",
+    "Yaşadığı olayları tespit et.",
+    "Bunların kişiliğine etkisini açıkla."
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Görevler",
+   "yonerge": "Mustafa Kemal’in Millî Mücadele öncesi görev yerlerini tarih sırasına koy.",
+   "sira": [
+    "Trablusgarp",
+    "Sofya askerî ataşeliği",
+    "Çanakkale",
+    "Doğu Cephesi"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Şehir",
+   "metin": "Mustafa Kemal’in doğduğu Selanik çok [kültürlü|kültürlü bir] şehirdi."
+  },
+  {
+   "kazanim": "İTA.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Şair",
+   "metin": "Mustafa Kemal’in gençlik yıllarında etkilendiği hürriyet şairi Namık [Kemal] olarak bilinir."
+  },
+  {
+   "kazanim": "İTA.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Trablus",
+   "metin": "Mustafa Kemal [Trablusgarp’ta|Trablusgarp] İtalyanlara karşı savaştı."
+  },
+  {
+   "kazanim": "İTA.12.1.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Cemiyet",
+   "ciftler": [
+    "Müdafaa-i Hukuk cemiyetleri = Yararlı cemiyetler",
+    "Mavri Mira = Zararlı cemiyet",
+    "Kuva-yı Milliye = Silahlı halk direnişi",
+    "Wilson Prensipleri Cemiyeti = Amerikan mandasını savunan cemiyet"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Belge",
+   "ciftler": [
+    "Havza Genelgesi = Mitinglerle işgallerin protestosu",
+    "Amasya Genelgesi = Millî Mücadele’nin gerekçesi ve yöntemi",
+    "Erzurum Kongresi = Millî sınırlar içinde vatan bir bütündür",
+    "Sivas Kongresi = Cemiyetlerin birleştirilmesi"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Hazırlık dönemi gelişmelerini tarih sırasına koy.",
+   "sira": [
+    "İzmir’in işgali",
+    "Samsun’a çıkış",
+    "Havza Genelgesi",
+    "Amasya Genelgesi",
+    "Erzurum Kongresi"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Bakış açısı",
+   "yonerge": "Bir olaya farklı bakış açıları geliştirmenin adımlarını sırala.",
+   "sira": [
+    "Olayı belirle.",
+    "Farklı grupların tutumunu araştır.",
+    "Her tutumun gerekçesini yaz.",
+    "Kendi gerekçeli görüşünü oluştur."
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "İzmir",
+   "metin": "İzmir’in işgali [15] Mayıs 1919’da gerçekleşti."
+  },
+  {
+   "kazanim": "İTA.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Havza",
+   "metin": "Mitinglerle işgallerin protesto edilmesini isteyen belge [Havza] Genelgesi’dir."
+  },
+  {
+   "kazanim": "İTA.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Zararlı",
+   "metin": "Rumların kurduğu ve Pontus devleti amaçlayan cemiyet [Mavri Mira] olarak bilinir."
+  },
+  {
+   "kazanim": "İTA.12.1.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Gelişme",
+   "ciftler": [
+    "TBMM’nin açılması = Millî egemenliğe dayalı yönetim",
+    "1921 Anayasası = Teşkilat-ı Esasiye",
+    "Düzenli ordu = Kuva-yı Milliye’nin yerini aldı",
+    "Mudanya Ateşkesi = Doğu Trakya savaşmadan alındı"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Antlaşma",
+   "ciftler": [
+    "Gümrü = Ermenistan ile ilk antlaşma",
+    "Moskova = Sovyet Rusya ile dostluk",
+    "Ankara = Fransa ile",
+    "Kars = Kafkas cumhuriyetleriyle"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Antlaşmaları tarih sırasına koy.",
+   "sira": [
+    "Gümrü (1920)",
+    "Moskova (Mart 1921)",
+    "Ankara (Ekim 1921)",
+    "Mudanya (1922)",
+    "Lozan (1923)"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Etki",
+   "yonerge": "Sakarya Zaferi’nin etkilerini sırala.",
+   "sira": [
+    "Yunan ilerleyişi durduruldu.",
+    "Kars Antlaşması ile doğu sınırı kesinleşti.",
+    "Fransa ile Ankara Antlaşması imzalandı.",
+    "TBMM’nin uluslararası itibarı arttı."
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Anayasa",
+   "metin": "1921 Anayasası’nın adı Teşkilat-ı [Esasiye] Kanunu’dur."
+  },
+  {
+   "kazanim": "İTA.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "İlk",
+   "metin": "TBMM’nin imzaladığı ilk uluslararası antlaşma [Gümrü] Antlaşması’dır."
+  },
+  {
+   "kazanim": "İTA.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Trakya",
+   "metin": "Doğu Trakya savaşılmadan [Mudanya] Ateşkesi ile alındı."
+  },
+  {
+   "kazanim": "İTA.12.1.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "İç gelişme",
+   "ciftler": [
+    "Terakkiperver Cumhuriyet Fırkası = İlk muhalefet partisi",
+    "Serbest Cumhuriyet Fırkası = 1930’da kurulan muhalefet",
+    "Şeyh Said İsyanı = 1925’te çıkan isyan",
+    "Menemen Olayı = 1930’da inkılaplara karşı tepki"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kurum",
+   "ciftler": [
+    "Cumhuriyet Halk Fırkası = Atatürk’ün kurduğu parti",
+    "Takrir-i Sükûn Kanunu = İsyan sonrası çıkarılan kanun",
+    "İstiklal Mahkemeleri = Olağanüstü mahkemeler",
+    "1924 Anayasası = Cumhuriyet’in ilk anayasası"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "İç siyasi gelişmeleri tarih sırasına koy.",
+   "sira": [
+    "Cumhuriyet Halk Fırkası’nın kuruluşu (1923)",
+    "Terakkiperver Cumhuriyet Fırkası (1924)",
+    "Şeyh Said İsyanı (1925)",
+    "Serbest Cumhuriyet Fırkası (1930)"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Ürün",
+   "yonerge": "Kurumsallaşma sürecini anlatan zaman şeridi hazırlamayı sırala.",
+   "sira": [
+    "Önemli gelişmeleri seç.",
+    "Tarihlerini doğrula.",
+    "Şeride sırayla yerleştir.",
+    "Her gelişmenin kurumsallaşmaya etkisini yaz."
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Parti",
+   "metin": "Cumhuriyet’in ilk muhalefet partisi Terakkiperver Cumhuriyet [Fırkası] olarak bilinir."
+  },
+  {
+   "kazanim": "İTA.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Anayasa",
+   "metin": "Cumhuriyet döneminin ilk anayasası [1924] Anayasası’dır."
+  },
+  {
+   "kazanim": "İTA.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kurucu",
+   "metin": "Serbest Cumhuriyet Fırkası’nı Ali Fethi [Okyar|Bey] kurdu."
+  },
+  {
+   "kazanim": "İTA.12.1.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Dış gelişme",
+   "ciftler": [
+    "Musul sorunu = 1926 Ankara Antlaşması ile Irak’a bırakıldı",
+    "Nüfus mübadelesi = Yunanistan ile",
+    "Montrö Boğazlar Sözleşmesi = 1936, boğazlar Türkiye denetimine",
+    "Hatay = 1939’da Türkiye’ye katıldı"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Pakt",
+   "ciftler": [
+    "Balkan Antantı = 1934, Balkan devletleriyle",
+    "Sadabat Paktı = 1937, Orta Doğu devletleriyle",
+    "Milletler Cemiyeti üyeliği = 1932",
+    "Türk-Sovyet dostluğu = 1925 Tarafsızlık Antlaşması"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Dış politika gelişmelerini tarih sırasına koy.",
+   "sira": [
+    "Musul sorununun çözümü (1926)",
+    "Milletler Cemiyeti’ne giriş (1932)",
+    "Balkan Antantı (1934)",
+    "Montrö (1936)",
+    "Hatay’ın katılması (1939)"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Öncelik",
+   "yonerge": "Yeni devletin dış politika önceliklerini sırala.",
+   "sira": [
+    "Lozan’dan kalan sorunları çözmek",
+    "Sınır güvenliğini sağlamak",
+    "Bölgesel iş birlikleri kurmak",
+    "Barışçı politikayla kalkınmaya odaklanmak"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "İlke",
+   "metin": "Atatürk’ün dış politika ilkesi \"Yurtta sulh, cihanda [sulh]\" olarak bilinir."
+  },
+  {
+   "kazanim": "İTA.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Montrö",
+   "metin": "Boğazların denetimini Türkiye’ye veren sözleşme [Montrö] Boğazlar Sözleşmesi’dir."
+  },
+  {
+   "kazanim": "İTA.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Hatay",
+   "metin": "Hatay [1939] yılında Türkiye’ye katıldı."
+  },
+  {
+   "kazanim": "İTA.12.2.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Siyasi inkılap",
+   "ciftler": [
+    "Saltanatın kaldırılması = 1922",
+    "Cumhuriyetin ilanı = 1923",
+    "Halifeliğin kaldırılması = 1924",
+    "Kadınlara milletvekili seçme ve seçilme hakkı = 1934"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Sonuç",
+   "ciftler": [
+    "Saltanatın kaldırılması = Osmanlı Devleti hukuken sona erdi",
+    "Cumhuriyetin ilanı = Rejimin adı kondu",
+    "Halifeliğin kaldırılması = Laikliğe giden yol açıldı",
+    "Çok partili deneme = Demokrasi arayışı"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Siyasi inkılapları tarih sırasına koy.",
+   "sira": [
+    "Saltanatın kaldırılması",
+    "Cumhuriyetin ilanı",
+    "Halifeliğin kaldırılması",
+    "Laikliğin anayasaya girmesi (1937)"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Neden sonuç",
+   "yonerge": "Cumhuriyetin ilanının neden ve sonuçlarını sırala.",
+   "sira": [
+    "Devletin rejimi belirsizdi.",
+    "Hükûmet bunalımı yaşandı.",
+    "29 Ekim 1923’te cumhuriyet ilan edildi.",
+    "Mustafa Kemal ilk cumhurbaşkanı oldu."
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Laiklik",
+   "metin": "Laiklik ilkesi [1937] yılında anayasaya girdi."
+  },
+  {
+   "kazanim": "İTA.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Cumhurbaşkanı",
+   "metin": "İlk cumhurbaşkanı Mustafa [Kemal|Kemal Atatürk] oldu."
+  },
+  {
+   "kazanim": "İTA.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Başbakan",
+   "metin": "Cumhuriyet’in ilk başbakanı İsmet [Paşa|İnönü] oldu."
+  },
+  {
+   "kazanim": "İTA.12.2.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Toplumsal",
+   "ciftler": [
+    "Şapka Kanunu = 1925",
+    "Soyadı Kanunu = 1934",
+    "Uluslararası takvimin yürürlüğe girmesi = 1 Ocak 1926",
+    "Ölçü birimleri (metre, kilogram) = 1931"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Hukuk ve sağlık",
+   "ciftler": [
+    "Türk Medeni Kanunu = Kadın-erkek eşitliği, resmî nikâh",
+    "Türk Ceza Kanunu = Çağdaş ceza hukuku",
+    "Umumi Hıfzıssıhha Kanunu = Halk sağlığının korunması",
+    "Sıtma ile mücadele = Bulaşıcı hastalıklarla savaş"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Gündelik",
+   "yonerge": "Ölçü birimi değişikliğinin günlük hayata etkisini sırala.",
+   "sira": [
+    "Farklı yerel ölçüler kullanılıyordu.",
+    "Metre ve kilogram kabul edildi.",
+    "Ticarette ortak ölçü kullanıldı.",
+    "Dünya ile uyum sağlandı."
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Toplumsal inkılapları tarih sırasına koy.",
+   "sira": [
+    "Şapka Kanunu",
+    "Türk Medeni Kanunu",
+    "Ölçü birimleri kanunu",
+    "Soyadı Kanunu"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Medeni",
+   "metin": "Resmî nikâhı ve tek eşliliği getiren kanun Türk [Medeni] Kanunu’dur."
+  },
+  {
+   "kazanim": "İTA.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Hıfzıssıhha",
+   "metin": "Halk sağlığını koruyan 1930 tarihli kanun Umumi [Hıfzıssıhha] Kanunu’dur."
+  },
+  {
+   "kazanim": "İTA.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Takvim",
+   "metin": "1925’te uluslararası [takvim|miladi takvim] ve saat kabul edildi."
+  },
+  {
+   "kazanim": "İTA.12.2.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Ekonomi",
+   "ciftler": [
+    "İzmir İktisat Kongresi = Misak-ı İktisadi",
+    "Aşar vergisi = 1925’te kaldırıldı",
+    "Teşvik-i Sanayi = Özel girişime destek",
+    "Devletçilik = 1929 krizi sonrası devlet yatırımları"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kurum",
+   "ciftler": [
+    "Sümerbank = Dokuma ve sanayi",
+    "Etibank = Madencilik",
+    "Merkez Bankası = 1930",
+    "Ziraat Bankası = Çiftçiye kredi"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Dönem",
+   "yonerge": "Atatürk dönemi ekonomi politikasının evrelerini sırala.",
+   "sira": [
+    "Özel girişime destek dönemi",
+    "1929 Dünya Ekonomik Krizi",
+    "Devletçilik politikasına geçiş",
+    "Beş yıllık sanayi planları"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Neden sonuç",
+   "yonerge": "Devletçiliğe geçişin neden ve sonuçlarını sırala.",
+   "sira": [
+    "Özel sermaye yetersiz kaldı.",
+    "1929 krizi ekonomiyi sarstı.",
+    "Devlet sanayi yatırımı yaptı.",
+    "Fabrikalar kuruldu, istihdam arttı."
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Aşar",
+   "metin": "Köylüden ürünün onda biri olarak alınan [aşar] vergisi kaldırıldı."
+  },
+  {
+   "kazanim": "İTA.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kriz",
+   "metin": "Devletçiliğe geçişte [1929] Dünya Ekonomik Krizi etkili oldu."
+  },
+  {
+   "kazanim": "İTA.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Banka",
+   "metin": "Türkiye Cumhuriyet Merkez Bankası [1930] yılında kuruldu."
+  },
+  {
+   "kazanim": "İTA.12.2.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Eğitim kültür",
+   "ciftler": [
+    "Tevhid-i Tedrisat = 1924, eğitim birliği",
+    "Harf İnkılabı = 1928",
+    "Türk Tarih Kurumu = 1931",
+    "Türk Dil Kurumu = 1932"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Değişim süreklilik",
+   "ciftler": [
+    "Medreseler = Kapatıldı, modern okullar açıldı",
+    "Millet Mektepleri = Yetişkin eğitimi",
+    "Halkevleri = Kültürün yaygınlaşması",
+    "Darülfünun = 1933’te İstanbul Üniversitesine dönüştü"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Eğitim inkılaplarını tarih sırasına koy.",
+   "sira": [
+    "Tevhid-i Tedrisat",
+    "Harf İnkılabı",
+    "Millet Mektepleri",
+    "Üniversite Reformu"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Değişim",
+   "yonerge": "Harf İnkılabında değişim ve sürekliliği incelemeyi sırala.",
+   "sira": [
+    "Eski durumu belirle: Arap harfleri",
+    "Değişeni belirle: Latin kökenli yeni harfler",
+    "Süreni belirle: Türkçe dilin kendisi",
+    "Etkiyi yorumla: okuryazarlık artışı"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Tevhid",
+   "metin": "Eğitimde birliği sağlayan kanun Tevhid-i [Tedrisat] Kanunu’dur."
+  },
+  {
+   "kazanim": "İTA.12.2.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Halkevleri",
+   "metin": "Kültür ve sanatı halka yaymak için [Halkevleri|Halkevi] açıldı."
+  },
+  {
+   "kazanim": "İTA.12.2.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Üniversite",
+   "metin": "Darülfünun 1933’te [İstanbul] Üniversitesine dönüştürüldü."
+  },
+  {
+   "kazanim": "İTA.12.2.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "İlke kaynağı",
+   "ciftler": [
+    "Cumhuriyetçilik = Millî egemenlik",
+    "Milliyetçilik = Millî Mücadele’nin ruhu",
+    "Halkçılık = Kanun önünde eşitlik",
+    "Laiklik = Din ve devlet işlerinin ayrılması"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Modernleşme",
+   "ciftler": [
+    "Tanzimat = Hukukta Batı etkisi",
+    "Meşrutiyet = Meclis deneyimi",
+    "Millî Mücadele = Millî egemenlik bilinci",
+    "Cumhuriyet = Çağdaşlaşmanın kurumsallaşması"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Süreç",
+   "yonerge": "Türk modernleşme sürecini sırala.",
+   "sira": [
+    "Tanzimat Fermanı",
+    "I. Meşrutiyet",
+    "II. Meşrutiyet",
+    "Cumhuriyet inkılapları"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "İlke",
+   "yonerge": "Altı ilkenin 1937’de anayasaya girişine giden süreci sırala.",
+   "sira": [
+    "İnkılaplar yapıldı.",
+    "İlkeler CHF programında belirlendi.",
+    "İlkeler benimsendi ve yaygınlaştı.",
+    "1937’de anayasaya girdi."
+   ]
+  },
+  {
+   "kazanim": "İTA.12.2.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Altı",
+   "metin": "Atatürk ilkeleri [altı|6] tanedir."
+  },
+  {
+   "kazanim": "İTA.12.2.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Çağdaş",
+   "metin": "Atatürk inkılaplarının amacı Türk toplumunu [çağdaş] uygarlık düzeyine çıkarmaktır."
+  },
+  {
+   "kazanim": "İTA.12.2.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Halk",
+   "metin": "Kanun önünde eşitliği ve sınıfsız toplumu öngören ilke [halkçılık] olarak bilinir."
+  },
+  {
+   "kazanim": "İTA.12.3.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Neden",
+   "ciftler": [
+    "Versay’ın ağır şartları = Almanya’da hoşnutsuzluk",
+    "1929 Ekonomik Krizi = Totaliter rejimlerin güçlenmesi",
+    "Milletler Cemiyeti’nin etkisizliği = Saldırganlık önlenemedi",
+    "Almanya’nın Polonya’yı işgali = Savaşın başlaması"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Sonuç",
+   "ciftler": [
+    "Birleşmiş Milletler = 1945’te kuruldu",
+    "İki kutuplu dünya = ABD ve SSCB",
+    "Atom bombası = Hiroşima ve Nagazaki",
+    "Avrupa’nın ekonomik yıkımı = Marshall Planı"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "II. Dünya Savaşı olaylarını tarih sırasına koy.",
+   "sira": [
+    "Polonya’nın işgali (1939)",
+    "Pearl Harbor baskını (1941)",
+    "Normandiya çıkarması (1944)",
+    "Savaşın sona ermesi (1945)"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Neden",
+   "yonerge": "Savaşa giden süreci sırala.",
+   "sira": [
+    "Versay Antlaşması imzalandı.",
+    "1929 krizi yaşandı.",
+    "Totaliter rejimler güçlendi.",
+    "Almanya Polonya’ya saldırdı."
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Başlangıç",
+   "metin": "II. Dünya Savaşı [1939] yılında başladı."
+  },
+  {
+   "kazanim": "İTA.12.3.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "BM",
+   "metin": "Savaştan sonra [1945] yılında Birleşmiş Milletler kuruldu."
+  },
+  {
+   "kazanim": "İTA.12.3.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kutup",
+   "metin": "Savaş sonrası dünya ABD ve SSCB etrafında iki [kutuplu|kutup] hâle geldi."
+  },
+  {
+   "kazanim": "İTA.12.3.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Sorun",
+   "ciftler": [
+    "Savaşa girme baskısı = Denge politikası",
+    "Ekonomik sıkıntı = Millî Korunma Kanunu",
+    "Gıda kıtlığı = Ekmek karnesi",
+    "Bütçe açığı ve karaborsa = Varlık Vergisi (1942)"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Politika",
+   "ciftler": [
+    "Tarafsızlık = Savaşın büyük kısmında uygulandı",
+    "1945 Şubat = Almanya ve Japonya’ya sembolik savaş ilanı",
+    "Adana Görüşmesi = Churchill ile görüşme",
+    "Kahire Konferansı = Müttefiklerin savaşa katılma çağrısı"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Denge",
+   "yonerge": "Türkiye’nin denge politikasını sırala.",
+   "sira": [
+    "Savaş başladı.",
+    "Türkiye tarafsız kaldı.",
+    "Her iki tarafla diplomatik ilişki sürdürdü.",
+    "Savaşın sonunda BM kurucu toplantısına katılabilmek için savaş ilan etti."
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Alternatif",
+   "yonerge": "Bir dış politika sorununa alternatif çözüm üretmeyi sırala.",
+   "sira": [
+    "Sorunu tanımla.",
+    "Dönemin koşullarını incele.",
+    "Farklı seçenekleri listele.",
+    "Seçeneklerin olası sonuçlarını karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Tarafsız",
+   "metin": "Türkiye II. Dünya Savaşı’nın büyük bölümünde [tarafsız] kaldı."
+  },
+  {
+   "kazanim": "İTA.12.3.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Karne",
+   "metin": "Gıda sıkıntısı nedeniyle ekmek [karnesi|karne] uygulaması başladı."
+  },
+  {
+   "kazanim": "İTA.12.3.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Cumhurbaşkanı",
+   "metin": "II. Dünya Savaşı yıllarında Türkiye’nin cumhurbaşkanı İsmet [İnönü] olarak bilinir."
+  },
+  {
+   "kazanim": "İTA.12.3.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Gelişme",
+   "ciftler": [
+    "Truman Doktrini = 1947, ABD yardımı",
+    "Marshall Planı = Avrupa’ya ekonomik yardım",
+    "NATO üyeliği = 1952",
+    "Kore Savaşı = Türk tugayının katılımı"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Dönem",
+   "ciftler": [
+    "Kıbrıs Barış Harekâtı = 1974",
+    "Johnson Mektubu = 1964",
+    "Bağdat Paktı = 1955",
+    "Avrupa Ekonomik Topluluğu’na ortaklık başvurusu = 1959"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Soğuk Savaş dönemi dış politika olaylarını tarih sırasına koy.",
+   "sira": [
+    "Truman Doktrini",
+    "Kore Savaşı’na katılım",
+    "NATO üyeliği",
+    "Johnson Mektubu",
+    "Kıbrıs Barış Harekâtı"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Değişim",
+   "yonerge": "Dış politikadaki değişimin nedenlerini sırala.",
+   "sira": [
+    "SSCB’nin Boğazlar ve doğu illeri üzerindeki talepleri",
+    "Batı ile yakınlaşma",
+    "NATO’ya katılım",
+    "Kıbrıs sorunu ile çok yönlü politika arayışı"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "NATO",
+   "metin": "Türkiye NATO’ya [1952] yılında üye oldu."
+  },
+  {
+   "kazanim": "İTA.12.3.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kore",
+   "metin": "Türkiye Kore Savaşı’na asker gönderdi ve [NATO’ya|NATO] üyeliği kolaylaştı."
+  },
+  {
+   "kazanim": "İTA.12.3.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kıbrıs",
+   "metin": "Kıbrıs Barış Harekâtı [1974] yılında yapıldı."
+  },
+  {
+   "kazanim": "İTA.12.3.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Gelişme",
+   "ciftler": [
+    "1946 = Çok partili ilk seçim",
+    "1950 = İktidarın seçimle değişmesi",
+    "1961 Anayasası = Anayasa Mahkemesi kuruldu",
+    "1982 Anayasası = Hâlen yürürlükteki anayasa"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Müdahale",
+   "ciftler": [
+    "27 Mayıs 1960 = Cumhuriyet tarihinin ilk askerî darbesi",
+    "12 Mart 1971 = Muhtıra",
+    "12 Eylül 1980 = 1982 Anayasası’na giden askerî darbe",
+    "15 Temmuz 2016 = Darbe girişimi halk tarafından püskürtüldü"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Demokratikleşme sürecindeki gelişmeleri tarih sırasına koy.",
+   "sira": [
+    "Çok partili hayata geçiş",
+    "1950 seçimleri",
+    "1961 Anayasası",
+    "1982 Anayasası"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Etki",
+   "yonerge": "Darbelerin demokrasiye etkisini sırala.",
+   "sira": [
+    "Seçilmiş hükûmet görevden alındı.",
+    "Meclis kapatıldı ya da işlevsizleşti.",
+    "Hak ve özgürlükler kısıtlandı.",
+    "Demokrasinin gelişimi kesintiye uğradı."
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Çok parti",
+   "metin": "Türkiye’de ilk çok partili seçim [1946] yılında yapıldı."
+  },
+  {
+   "kazanim": "İTA.12.3.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Mahkeme",
+   "metin": "Anayasa Mahkemesi [1961] Anayasası ile kuruldu."
+  },
+  {
+   "kazanim": "İTA.12.3.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "1950",
+   "metin": "1950 seçimleriyle iktidar ilk kez [seçimle|seçim] el değiştirdi."
+  },
+  {
+   "kazanim": "İTA.12.3.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Sosyal",
+   "ciftler": [
+    "Köyden kente göç = Kentleşme ve gecekondu",
+    "Yurt dışına işçi göçü = 1961 Almanya anlaşması",
+    "Televizyon = Yaygınlaşan kitle iletişimi",
+    "Nüfus artışı = Hizmet ihtiyacı"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Ekonomik",
+   "ciftler": [
+    "Planlı kalkınma = Beş yıllık kalkınma planları",
+    "24 Ocak Kararları = 1980, dışa açık ekonomi",
+    "Türk lirası = 2005’te altı sıfır atıldı",
+    "Gümrük Birliği = 1996"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Göç",
+   "yonerge": "Köyden kente göçün sonuçlarını sırala.",
+   "sira": [
+    "Tarımda makineleşme oldu.",
+    "Kırsalda iş azaldı.",
+    "İnsanlar kentlere göç etti.",
+    "Kentlerde konut ve altyapı sorunu oluştu."
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Ekonomik gelişmeleri tarih sırasına koy.",
+   "sira": [
+    "Birinci Beş Yıllık Kalkınma Planı (1963)",
+    "24 Ocak Kararları (1980)",
+    "Gümrük Birliği (1996)",
+    "YTL’ye geçiş (2005)"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Almanya",
+   "metin": "Yurt dışına işçi göçü [1961] yılında Almanya ile yapılan anlaşmayla başladı."
+  },
+  {
+   "kazanim": "İTA.12.3.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Gecekondu",
+   "metin": "Kentlere göçle oluşan izinsiz ve hızlı yapılan konutlara [gecekondu] denir."
+  },
+  {
+   "kazanim": "İTA.12.3.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Gümrük",
+   "metin": "Türkiye Avrupa Birliği ile [Gümrük] Birliği’ne 1996’da girdi."
+  },
+  {
+   "kazanim": "İTA.12.3.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Gelişme",
+   "ciftler": [
+    "TRT = 1964, kamu yayıncısı",
+    "TÜBİTAK = 1963, bilimsel araştırma kurumu",
+    "Aziz Sancar = 2015 Nobel Kimya Ödülü",
+    "Orhan Pamuk = 2006 Nobel Edebiyat Ödülü"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Spor",
+   "ciftler": [
+    "Naim Süleymanoğlu = Halter, olimpiyat şampiyonu",
+    "2002 Dünya Kupası = Millî futbol takımı üçüncü oldu",
+    "Hamza Yerlikaya = Güreş, olimpiyat şampiyonu",
+    "Galatasaray UEFA Kupası = 2000"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Bilim ve kültür gelişmelerini tarih sırasına koy.",
+   "sira": [
+    "TÜBİTAK’ın kuruluşu (1963)",
+    "TRT’nin kuruluşu (1964)",
+    "Orhan Pamuk’un Nobel’i (2006)",
+    "Aziz Sancar’ın Nobel’i (2015)"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Teknoloji",
+   "yonerge": "Türkiye’nin uzay ve teknoloji alanındaki gelişmelerini sırala.",
+   "sira": [
+    "İlk haberleşme uydusu Türksat 1B (1994)",
+    "Göktürk-2 gözlem uydusu (2012)",
+    "Türksat 5A (2021)",
+    "Türkiye’nin ilk insanlı uzay görevi (2024)"
+   ]
+  },
+  {
+   "kazanim": "İTA.12.3.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Nobel",
+   "metin": "Türkiye’ye ilk bilim Nobel’ini Aziz [Sancar] kazandırdı."
+  },
+  {
+   "kazanim": "İTA.12.3.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "TRT",
+   "metin": "Türkiye Radyo Televizyon Kurumu [1964] yılında kuruldu."
+  },
+  {
+   "kazanim": "İTA.12.3.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Halter",
+   "metin": "\"Cep Herkülü\" olarak bilinen halterci Naim [Süleymanoğlu] olarak bilinir."
+  }
+ ]
+}

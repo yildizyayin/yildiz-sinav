@@ -1,0 +1,1220 @@
+{
+ "paket": "4. sınıf Sosyal Bilgiler · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "SB.4.1.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Dersin katkısı",
+   "ciftler": [
+    "Harita okumak = Yön ve konum bulmayı öğrenir",
+    "Tarih öğrenmek = Geçmişi anlamamızı sağlar",
+    "Hak ve sorumluluk = İyi bir vatandaş olmayı öğretir",
+    "Ekonomi bilgisi = Bilinçli tüketici olmamızı sağlar"
+   ]
+  },
+  {
+   "kazanim": "SB.4.1.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Alanlar",
+   "ciftler": [
+    "Tarih = Geçmişteki olaylar",
+    "Coğrafya = Yeryüzü ve insan",
+    "Vatandaşlık = Hak ve sorumluluklar",
+    "Ekonomi = Üretim ve tüketim"
+   ]
+  },
+  {
+   "kazanim": "SB.4.1.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Öğrenme",
+   "yonerge": "Sosyal bilgilerde bir konuyu araştırmanın adımlarını sırala.",
+   "sira": [
+    "Merak ettiğin soruyu belirle.",
+    "Kaynaklardan bilgi topla.",
+    "Bilgileri düzenle.",
+    "Öğrendiklerini arkadaşlarınla paylaş."
+   ]
+  },
+  {
+   "kazanim": "SB.4.1.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Katkı",
+   "yonerge": "Sosyal bilgilerin katkısını yakından uzağa sırala.",
+   "sira": [
+    "Kendimi tanırım.",
+    "Ailemi ve okulumu tanırım.",
+    "Yaşadığım yeri tanırım.",
+    "Ülkemi ve dünyayı tanırım."
+   ]
+  },
+  {
+   "kazanim": "SB.4.1.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Geçmiş",
+   "metin": "Geçmişte yaşanan olayları inceleyen bilime [tarih] denir."
+  },
+  {
+   "kazanim": "SB.4.1.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yeryüzü",
+   "metin": "Yeryüzünü ve insanla ilişkisini inceleyen bilime [coğrafya] denir."
+  },
+  {
+   "kazanim": "SB.4.1.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Vatandaş",
+   "metin": "Hak ve sorumluluklarını bilen kişi iyi bir [vatandaş] olur."
+  },
+  {
+   "kazanim": "SB.4.1.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Bireysel özellik",
+   "ciftler": [
+    "Boy, göz rengi = Fiziksel özellik",
+    "Resim yapmayı sevmek = İlgi",
+    "Sakin olmak = Kişilik özelliği",
+    "Hızlı koşmak = Yetenek"
+   ]
+  },
+  {
+   "kazanim": "SB.4.1.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Saygı",
+   "ciftler": [
+    "Arkadaşının farklı fikri = Dinlemek ve saygı göstermek",
+    "Farklı giyim tarzı = Alay etmemek",
+    "Farklı ilgi alanı = Merak edip sormak",
+    "Özel gereksinimli arkadaş = Destek olmak ve dışlamamak"
+   ]
+  },
+  {
+   "kazanim": "SB.4.1.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Tanıma",
+   "yonerge": "Kendini tanıtmanın adımlarını sırala.",
+   "sira": [
+    "Fiziksel özelliklerini söyle.",
+    "İlgi alanlarını anlat.",
+    "Yeteneklerinden bahset.",
+    "Hedeflerini paylaş."
+   ]
+  },
+  {
+   "kazanim": "SB.4.1.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Çatışma",
+   "yonerge": "Farklı fikirli bir arkadaşla anlaşmanın adımlarını sırala.",
+   "sira": [
+    "Onu sözünü kesmeden dinle.",
+    "Kendi fikrini nazikçe anlat.",
+    "Ortak noktaları bul.",
+    "Birlikte karar ver."
+   ]
+  },
+  {
+   "kazanim": "SB.4.1.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Fark",
+   "metin": "Her insanın kendine özgü özellikleri vardır, bu yüzden herkes [farklıdır|farklı] ve değerlidir."
+  },
+  {
+   "kazanim": "SB.4.1.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Saygı",
+   "metin": "Farklılıklara [saygı] göstermek birlikte yaşamayı kolaylaştırır."
+  },
+  {
+   "kazanim": "SB.4.1.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İlgi",
+   "metin": "Bir kişinin hoşlandığı ve merak ettiği şeylere [ilgi] alanı denir."
+  },
+  {
+   "kazanim": "SB.4.1.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Birlik",
+   "ciftler": [
+    "Bayram ziyaretleri = Akrabalık bağlarını güçlendirir",
+    "İmece = Birlikte iş yapma geleneği",
+    "Komşuya yardım = Dayanışma",
+    "Millî bayram kutlamaları = Ortak sevinç"
+   ]
+  },
+  {
+   "kazanim": "SB.4.1.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Fikir",
+   "ciftler": [
+    "Okul bahçesi kirli = Birlikte temizlik günü",
+    "Yeni gelen öğrenci yalnız = Ona arkadaş olmak",
+    "Sınıfta kitap az = Kitap bağışı kampanyası",
+    "Yaşlı komşu hasta = Alışverişine yardım etmek"
+   ]
+  },
+  {
+   "kazanim": "SB.4.1.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Proje",
+   "yonerge": "Okulda bir yardımlaşma etkinliği düzenlemenin adımlarını sırala.",
+   "sira": [
+    "İhtiyacı belirle.",
+    "Sınıfça fikir üret.",
+    "Görev paylaşımı yap.",
+    "Etkinliği gerçekleştir ve değerlendir."
+   ]
+  },
+  {
+   "kazanim": "SB.4.1.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Halkalar",
+   "yonerge": "Birlik içinde olduğumuz grupları küçükten büyüğe sırala.",
+   "sira": [
+    "Aile",
+    "Sınıf",
+    "Mahalle",
+    "Ülke"
+   ]
+  },
+  {
+   "kazanim": "SB.4.1.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İmece",
+   "metin": "Köylerde herkesin bir araya gelip ortak iş yapmasına [imece] denir."
+  },
+  {
+   "kazanim": "SB.4.1.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Dayanışma",
+   "metin": "Zor zamanlarda birbirine destek olmaya [dayanışma] denir."
+  },
+  {
+   "kazanim": "SB.4.1.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Bayram",
+   "metin": "Millî [bayramlar|bayram] toplumsal birliğimizi güçlendirir."
+  },
+  {
+   "kazanim": "SB.4.2.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Yönler",
+   "ciftler": [
+    "Kuzey = Güneşin öğle vakti tersine düşen yön",
+    "Güney = Öğle vakti Güneş’in bulunduğu yön",
+    "Doğu = Güneş’in doğduğu yön",
+    "Batı = Güneş’in battığı yön"
+   ]
+  },
+  {
+   "kazanim": "SB.4.2.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Harita",
+   "ciftler": [
+    "Lejant = Harita işaretlerinin açıklaması",
+    "Pusula = Yön bulma aracı",
+    "Ölçek = Haritadaki küçültme oranı",
+    "Ara yön = İki ana yön arası, kuzeydoğu gibi"
+   ]
+  },
+  {
+   "kazanim": "SB.4.2.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kroki",
+   "yonerge": "Okul ile evin arasındaki yolu anlatan kroki çizmenin adımlarını sırala.",
+   "sira": [
+    "Kâğıda yön okunu çiz.",
+    "Evini işaretle.",
+    "Yol üzerindeki önemli yerleri ekle.",
+    "Okulunu işaretle ve yolu çiz."
+   ]
+  },
+  {
+   "kazanim": "SB.4.2.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Pusula",
+   "yonerge": "Pusula gülünde yönleri kuzeyden başlayıp saat yönünde sırala.",
+   "sira": [
+    "Kuzey",
+    "Kuzeydoğu",
+    "Doğu",
+    "Güneydoğu",
+    "Güney"
+   ]
+  },
+  {
+   "kazanim": "SB.4.2.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Doğu",
+   "metin": "Güneş [doğu] yönünden doğar."
+  },
+  {
+   "kazanim": "SB.4.2.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Batı",
+   "metin": "Güneş [batı] yönünden batar."
+  },
+  {
+   "kazanim": "SB.4.2.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Lejant",
+   "metin": "Haritadaki işaretlerin anlamını gösteren bölüme [lejant|açıklama] denir."
+  },
+  {
+   "kazanim": "SB.4.2.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Doğa insan",
+   "ciftler": [
+    "Barajlar = İnsanın doğayı değiştirmesi",
+    "Seller = Doğanın insanı etkilemesi",
+    "Teraslama = Eğimli arazide tarım",
+    "Kalın giysi = Soğuk iklime uyum"
+   ]
+  },
+  {
+   "kazanim": "SB.4.2.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çevre",
+   "ciftler": [
+    "Dağ, ova, akarsu = Doğal unsur",
+    "Köprü, yol, bina = Beşerî unsur",
+    "Orman = Doğal ve korunması gereken unsur",
+    "Park = İnsan yapımı yeşil alan"
+   ]
+  },
+  {
+   "kazanim": "SB.4.2.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Etki",
+   "yonerge": "Ağaç kesiminin sonuçlarını sırala.",
+   "sira": [
+    "Ağaçlar kesilir.",
+    "Toprak çıplak kalır.",
+    "Yağmurla toprak taşınır.",
+    "Erozyon ve sel riski artar."
+   ]
+  },
+  {
+   "kazanim": "SB.4.2.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Uyum",
+   "yonerge": "Soğuk bir bölgede insanların doğaya uyumunu sırala.",
+   "sira": [
+    "Kalın duvarlı evler yaparlar.",
+    "Kalın giysiler giyerler.",
+    "Kışlık yiyecek depolarlar.",
+    "Kış sporları yaparlar."
+   ]
+  },
+  {
+   "kazanim": "SB.4.2.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Doğal",
+   "metin": "İnsan eli değmeden oluşan unsurlara [doğal] unsur denir."
+  },
+  {
+   "kazanim": "SB.4.2.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Beşerî",
+   "metin": "İnsanların yaptığı yol, köprü gibi unsurlara [beşerî] unsur denir."
+  },
+  {
+   "kazanim": "SB.4.2.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Erozyon",
+   "metin": "Toprağın su ve rüzgârla taşınmasına [erozyon] denir."
+  },
+  {
+   "kazanim": "SB.4.2.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Afet önlemi",
+   "ciftler": [
+    "Deprem = Dolapları duvara sabitlemek",
+    "Sel = Dere yataklarına ev yapmamak",
+    "Yangın = Ormanda ateş yakmamak",
+    "Çığ = Kar uyarılarına uymak"
+   ]
+  },
+  {
+   "kazanim": "SB.4.2.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Afet = Can ve mal kaybına yol açan olay",
+    "Afet çantası = Acil durum için hazır çanta",
+    "Toplanma alanı = Afet sonrası buluşma yeri",
+    "Tatbikat = Afet anını prova etmek"
+   ]
+  },
+  {
+   "kazanim": "SB.4.2.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Deprem",
+   "yonerge": "Deprem anında yapılacakları sırala.",
+   "sira": [
+    "Sakin ol.",
+    "Çök.",
+    "Kapan.",
+    "Tutun."
+   ]
+  },
+  {
+   "kazanim": "SB.4.2.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Çanta",
+   "yonerge": "Afet çantası hazırlamanın adımlarını sırala.",
+   "sira": [
+    "Su ve dayanıklı yiyecek koy.",
+    "El feneri ve pil ekle.",
+    "İlk yardım malzemesi koy.",
+    "Çantayı kolay ulaşılır yere bırak."
+   ]
+  },
+  {
+   "kazanim": "SB.4.2.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Hareket",
+   "metin": "Deprem sırasında \"çök, kapan, [tutun]\" hareketi yapılır."
+  },
+  {
+   "kazanim": "SB.4.2.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Alan",
+   "metin": "Afetten sonra ailece buluşulan güvenli yere toplanma [alanı] denir."
+  },
+  {
+   "kazanim": "SB.4.2.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Prova",
+   "metin": "Afet anını önceden prova etmeye [tatbikat] denir."
+  },
+  {
+   "kazanim": "SB.4.3.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Oyuncaklar",
+   "ciftler": [
+    "Eskiden = Bez bebek, tahta araba",
+    "Günümüzde = Elektronik oyuncaklar",
+    "Eskiden oyunlar = Sokakta ve grupça",
+    "Günümüzde oyunlar = Çoğunlukla ekran başında"
+   ]
+  },
+  {
+   "kazanim": "SB.4.3.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Geleneksel oyunlar",
+   "ciftler": [
+    "Saklambaç = Birinin sayıp diğerlerinin saklandığı oyun",
+    "Seksek = Yere çizilen karelerde zıplama",
+    "Mendil kapmaca = İki takımın ortadaki mendili kapması",
+    "Çelik çomak = Sopayla küçük çubuğa vurma"
+   ]
+  },
+  {
+   "kazanim": "SB.4.3.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Değişim",
+   "yonerge": "Oyuncakların zaman içindeki değişimini eskiden yeniye sırala.",
+   "sira": [
+    "Tahtadan elle yapılan oyuncaklar",
+    "Fabrikada yapılan plastik oyuncaklar",
+    "Pilli oyuncaklar",
+    "Tablet ve bilgisayar oyunları"
+   ]
+  },
+  {
+   "kazanim": "SB.4.3.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Araştırma",
+   "yonerge": "Büyüklerinin çocukluk oyunlarını araştırmanın adımlarını sırala.",
+   "sira": [
+    "Soru listesi hazırla.",
+    "Büyüğünle görüş.",
+    "Cevapları not et.",
+    "Kendi oyunlarınla karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "SB.4.3.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Eski",
+   "metin": "Eskiden oyuncaklar çoğunlukla [tahta|tahtadan] ve bezden yapılırdı."
+  },
+  {
+   "kazanim": "SB.4.3.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Ortak",
+   "metin": "Geçmişte de günümüzde de çocuklar oyun [oynamayı|oynar] sever."
+  },
+  {
+   "kazanim": "SB.4.3.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Seksek",
+   "metin": "Yere çizilen karelerde zıplanarak oynanan oyuna [seksek] denir."
+  },
+  {
+   "kazanim": "SB.4.3.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Aile tarihi",
+   "ciftler": [
+    "Soy ağacı = Aile bireylerini gösteren şema",
+    "Aile albümü = Fotoğraflarla aile geçmişi",
+    "Sözlü tarih = Büyüklerin anlattıkları",
+    "Aile yadigârı = Kuşaktan kuşağa geçen eşya"
+   ]
+  },
+  {
+   "kazanim": "SB.4.3.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Akrabalık",
+   "ciftler": [
+    "Annemin annesi = Anneanne",
+    "Babamın annesi = Babaanne",
+    "Annemin kardeşi = Teyze ya da dayı",
+    "Babamın kız kardeşi = Hala"
+   ]
+  },
+  {
+   "kazanim": "SB.4.3.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Soy ağacı",
+   "yonerge": "Soy ağacı hazırlamanın adımlarını sırala.",
+   "sira": [
+    "Kendini en alta yaz.",
+    "Anne ve babanı ekle.",
+    "Büyükanne ve büyükbabalarını ekle.",
+    "Fotoğraf ve bilgilerle süsle."
+   ]
+  },
+  {
+   "kazanim": "SB.4.3.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kuşaklar",
+   "yonerge": "Aile kuşaklarını en yaşlıdan en gence sırala.",
+   "sira": [
+    "Büyük dedem",
+    "Dedem",
+    "Babam",
+    "Ben"
+   ]
+  },
+  {
+   "kazanim": "SB.4.3.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Ağaç",
+   "metin": "Aile bireylerini kuşaklara göre gösteren şemaya soy [ağacı|ağaç] denir."
+  },
+  {
+   "kazanim": "SB.4.3.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yadigâr",
+   "metin": "Kuşaktan kuşağa aktarılan eşyaya aile [yadigârı|yadigarı] denir."
+  },
+  {
+   "kazanim": "SB.4.3.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Hala",
+   "metin": "Babanın kız kardeşine [hala] denir."
+  },
+  {
+   "kazanim": "SB.4.3.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Miras ögesi",
+   "ciftler": [
+    "Cami, köprü, han = Tarihî yapı",
+    "Halk oyunları = Somut olmayan miras",
+    "Yöresel yemekler = Kültürel miras",
+    "El sanatları = Geleneksel miras"
+   ]
+  },
+  {
+   "kazanim": "SB.4.3.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Koruma",
+   "ciftler": [
+    "Tarihî yapıya yazı yazmamak = Korumak",
+    "Müzeyi ziyaret etmek = Tanımak",
+    "Yöresel türküleri öğrenmek = Yaşatmak",
+    "Büyüklerden masal dinlemek = Aktarmak"
+   ]
+  },
+  {
+   "kazanim": "SB.4.3.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Tanıma",
+   "yonerge": "Yakın çevredeki bir miras ögesini tanıtmanın adımlarını sırala.",
+   "sira": [
+    "Ögeyi seç.",
+    "Hakkında bilgi topla.",
+    "Fotoğraf ya da resmini hazırla.",
+    "Sınıfa tanıt."
+   ]
+  },
+  {
+   "kazanim": "SB.4.3.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Önem",
+   "yonerge": "Ortak mirası tanımanın faydalarını sırala.",
+   "sira": [
+    "Geçmişimizi öğreniriz.",
+    "Kültürümüzü tanırız.",
+    "Aidiyet duygumuz güçlenir.",
+    "Mirası gelecek kuşaklara aktarırız."
+   ]
+  },
+  {
+   "kazanim": "SB.4.3.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Ortak",
+   "metin": "Bir toplumun geçmişten bugüne aktardığı değerlere ortak [miras] denir."
+  },
+  {
+   "kazanim": "SB.4.3.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Müze",
+   "metin": "Tarihî eserlerin sergilendiği yere [müze] denir."
+  },
+  {
+   "kazanim": "SB.4.3.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Aktarma",
+   "metin": "Mirası korumak, onu gelecek [kuşaklara|nesillere] aktarmamızı sağlar."
+  },
+  {
+   "kazanim": "SB.4.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Millî Mücadele",
+   "ciftler": [
+    "Mustafa Kemal Samsun’a çıktı = 19 Mayıs 1919",
+    "TBMM açıldı = 23 Nisan 1920",
+    "Büyük Taarruz başladı = 26 Ağustos 1922",
+    "Cumhuriyet ilan edildi = 29 Ekim 1923"
+   ]
+  },
+  {
+   "kazanim": "SB.4.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Fedakârlık",
+   "ciftler": [
+    "Kara Fatma = Cephede savaşan kadın kahraman",
+    "Şerife Bacı = Cephane taşıyan kahraman",
+    "Halkın kağnılarla taşıması = Cepheye malzeme desteği",
+    "Kadınların çorap, yiyecek hazırlaması = Ordunun ihtiyaçlarına destek"
+   ]
+  },
+  {
+   "kazanim": "SB.4.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Olaylar",
+   "yonerge": "Millî Mücadele olaylarını tarih sırasına koy.",
+   "sira": [
+    "Samsun’a çıkış",
+    "TBMM’nin açılması",
+    "Büyük Taarruz",
+    "Cumhuriyetin ilanı"
+   ]
+  },
+  {
+   "kazanim": "SB.4.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Destek",
+   "yonerge": "Halkın cepheye destek zincirini sırala.",
+   "sira": [
+    "Köyde yiyecek ve giysi toplanır.",
+    "Kağnılara yüklenir.",
+    "Zorlu yollardan cepheye taşınır.",
+    "Askerlere ulaştırılır."
+   ]
+  },
+  {
+   "kazanim": "SB.4.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Samsun",
+   "metin": "Mustafa Kemal 19 Mayıs 1919’da [Samsun’a|Samsun] çıkarak Millî Mücadele’yi başlattı."
+  },
+  {
+   "kazanim": "SB.4.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Meclis",
+   "metin": "Türkiye Büyük Millet Meclisi 23 Nisan [1920] tarihinde açıldı."
+  },
+  {
+   "kazanim": "SB.4.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Şerife",
+   "metin": "Cephane taşırken donarak şehit olan kadın kahramanımız Şerife [Bacı] olarak anılır."
+  },
+  {
+   "kazanim": "SB.4.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Değişimler",
+   "ciftler": [
+    "Harf İnkılabı = Okuma yazmanın kolaylaşması",
+    "Soyadı Kanunu = Herkesin bir soyadı olması",
+    "Kadınlara seçme ve seçilme hakkı = Kadınların yönetime katılması",
+    "Ölçü birimlerinin değişmesi = Metre, kilogram kullanımı"
+   ]
+  },
+  {
+   "kazanim": "SB.4.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kurumlar",
+   "ciftler": [
+    "Cumhuriyet = Halkın kendi yöneticilerini seçmesi",
+    "Millet Mektepleri = Yetişkinlere okuma yazma",
+    "Karma eğitim = Kız ve erkeklerin birlikte okuması",
+    "Yeni Türk harfleri = Latin kökenli alfabe"
+   ]
+  },
+  {
+   "kazanim": "SB.4.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Hayat",
+   "yonerge": "Harf İnkılabının hayatımıza etkisini sırala.",
+   "sira": [
+    "Yeni harfler kabul edildi.",
+    "Millet Mektepleri açıldı.",
+    "Okuma yazma oranı arttı.",
+    "Kitap ve gazete okuyan sayısı çoğaldı."
+   ]
+  },
+  {
+   "kazanim": "SB.4.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Yıllar",
+   "yonerge": "Cumhuriyetin ilk yıllarındaki gelişmeleri tarih sırasına koy.",
+   "sira": [
+    "Cumhuriyetin ilanı (1923)",
+    "Harf İnkılabı (1928)",
+    "Soyadı Kanunu (1934)",
+    "Kadınlara milletvekili seçme ve seçilme hakkı (1934)"
+   ]
+  },
+  {
+   "kazanim": "SB.4.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Soyadı",
+   "metin": "Mustafa Kemal’e Atatürk soyadı Soyadı [Kanunu] ile verildi."
+  },
+  {
+   "kazanim": "SB.4.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Harf",
+   "metin": "Yeni Türk harfleri [1928] yılında kabul edildi."
+  },
+  {
+   "kazanim": "SB.4.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Seçim",
+   "metin": "Cumhuriyet yönetiminde halk yöneticilerini [seçer|seçimle belirler] ve yönetime katılır."
+  },
+  {
+   "kazanim": "SB.4.4.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Okulda katılım",
+   "ciftler": [
+    "Sınıf başkanı seçimi = Oy kullanma",
+    "Okul meclisi = Öğrenci temsilcileri",
+    "Öneri kutusu = Fikir bildirme",
+    "Sınıf kuralları = Birlikte belirleme"
+   ]
+  },
+  {
+   "kazanim": "SB.4.4.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Demokrasi",
+   "ciftler": [
+    "Oy = Seçimde tercihimizi bildirme",
+    "Çoğunluk = En çok oyu alan karar",
+    "Azınlığa saygı = Farklı oy verenlerin fikrine saygı",
+    "Aday = Seçilmek isteyen kişi"
+   ]
+  },
+  {
+   "kazanim": "SB.4.4.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Seçim",
+   "yonerge": "Sınıf başkanı seçiminin adımlarını sırala.",
+   "sira": [
+    "Adaylar belirlenir.",
+    "Adaylar fikirlerini anlatır.",
+    "Gizli oy kullanılır.",
+    "Oylar sayılır ve sonuç açıklanır."
+   ]
+  },
+  {
+   "kazanim": "SB.4.4.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Öneri",
+   "yonerge": "Okula bir öneri sunmanın adımlarını sırala.",
+   "sira": [
+    "Sorunu belirle.",
+    "Çözüm fikri üret.",
+    "Sınıfta tartış.",
+    "Öneriyi okul meclisine ilet."
+   ]
+  },
+  {
+   "kazanim": "SB.4.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Oy",
+   "metin": "Seçimlerde tercihimizi [oy] vererek bildiririz."
+  },
+  {
+   "kazanim": "SB.4.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Gizli",
+   "metin": "Oyu kimsenin görmeden kullanmasına [gizli] oy denir."
+  },
+  {
+   "kazanim": "SB.4.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Meclis",
+   "metin": "Öğrencilerin temsil edildiği kurula okul [meclisi] denir."
+  },
+  {
+   "kazanim": "SB.4.5.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Grafik",
+   "ciftler": [
+    "Sütun grafiği = Miktarları sütunlarla karşılaştırır",
+    "Yatay eksen = Kategoriler",
+    "Dikey eksen = Miktarlar",
+    "Başlık = Grafiğin konusu"
+   ]
+  },
+  {
+   "kazanim": "SB.4.5.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kaynak",
+   "ciftler": [
+    "Su = Musluğu açık bırakmamak",
+    "Elektrik = Gereksiz lambayı söndürmek",
+    "Kâğıt = İki yüzünü de kullanmak",
+    "Doğal gaz = Kapı ve pencereleri yalıtmak"
+   ]
+  },
+  {
+   "kazanim": "SB.4.5.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Grafik okuma",
+   "yonerge": "Su tüketimi grafiğini yorumlamanın adımlarını sırala.",
+   "sira": [
+    "Başlığı oku.",
+    "Eksenlerin neyi gösterdiğine bak.",
+    "En yüksek ve en düşük sütunu bul.",
+    "Tasarruf için çıkarım yap."
+   ]
+  },
+  {
+   "kazanim": "SB.4.5.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Tasarruf",
+   "yonerge": "Ailece su tasarrufu planı yapmanın adımlarını sırala.",
+   "sira": [
+    "Su faturasındaki tüketimi incele.",
+    "Suyun en çok harcandığı yerleri belirle.",
+    "Tasarruf kuralları koy.",
+    "Bir ay sonra faturayı karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "SB.4.5.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Grafik",
+   "metin": "Miktarları sütunlarla karşılaştıran grafiğe [sütun] grafiği denir."
+  },
+  {
+   "kazanim": "SB.4.5.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tasarruf",
+   "metin": "Kaynakları gereğinden fazla kullanmamaya [tasarruf] denir."
+  },
+  {
+   "kazanim": "SB.4.5.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Doğal",
+   "metin": "Su, toprak ve orman [doğal] kaynaklardır."
+  },
+  {
+   "kazanim": "SB.4.5.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "İstek ihtiyaç",
+   "ciftler": [
+    "Su = İhtiyaç",
+    "Yeni model oyuncak = İstek",
+    "Barınma = Temel ihtiyaç",
+    "Pahalı marka ayakkabı = İsteğe dayalı seçim"
+   ]
+  },
+  {
+   "kazanim": "SB.4.5.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Bilinçli seçim",
+   "ciftler": [
+    "Önce ihtiyaç = Bütçeyi doğru kullanmak",
+    "Fiyat karşılaştırması = Uygun ürünü seçmek",
+    "Etiket okumak = Ürünü tanımak",
+    "Harçlık biriktirmek = Geleceğe hazırlık"
+   ]
+  },
+  {
+   "kazanim": "SB.4.5.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Seçim",
+   "yonerge": "Bilinçli alışveriş yapmanın adımlarını sırala.",
+   "sira": [
+    "İhtiyaç listesi hazırla.",
+    "Fiyatları karşılaştır.",
+    "Son kullanma tarihine bak.",
+    "Fişini al."
+   ]
+  },
+  {
+   "kazanim": "SB.4.5.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Öncelik",
+   "yonerge": "Harcamaları öncelikten başlayarak sırala.",
+   "sira": [
+    "Beslenme",
+    "Barınma giderleri",
+    "Okul malzemesi",
+    "Oyuncak"
+   ]
+  },
+  {
+   "kazanim": "SB.4.5.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İhtiyaç",
+   "metin": "Yaşamak için mutlaka gerekli olan şeylere [ihtiyaç] denir."
+  },
+  {
+   "kazanim": "SB.4.5.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İstek",
+   "metin": "Olmadan da yaşayabileceğimiz ama sahip olmak istediğimiz şeylere [istek] denir."
+  },
+  {
+   "kazanim": "SB.4.5.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Birikim",
+   "metin": "Harçlığın bir kısmını ayırmaya [biriktirme|tasarruf] denir."
+  },
+  {
+   "kazanim": "SB.4.5.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Süreç",
+   "ciftler": [
+    "Üretim = Ürünün yapılması",
+    "Dağıtım = Ürünün satış yerlerine ulaşması",
+    "Tüketim = Ürünün kullanılması",
+    "Pazarlama = Ürünün tanıtılıp satılması"
+   ]
+  },
+  {
+   "kazanim": "SB.4.5.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Meslek",
+   "ciftler": [
+    "Çiftçi = Buğdayı üretir",
+    "Tır şoförü = Ürünü taşır",
+    "Market çalışanı = Ürünü satar",
+    "Fırıncı = Undan ekmek yapar"
+   ]
+  },
+  {
+   "kazanim": "SB.4.5.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Ekmek",
+   "yonerge": "Ekmeğin sofraya gelişini sırala.",
+   "sira": [
+    "Çiftçi buğday eker.",
+    "Buğday hasat edilir.",
+    "Değirmende un olur.",
+    "Fırında ekmek yapılır.",
+    "Markette satılır."
+   ]
+  },
+  {
+   "kazanim": "SB.4.5.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Süt",
+   "yonerge": "Sütün yolculuğunu sırala.",
+   "sira": [
+    "İnek sağılır.",
+    "Süt fabrikaya taşınır.",
+    "Fabrikada işlenip paketlenir.",
+    "Marketten alınıp tüketilir."
+   ]
+  },
+  {
+   "kazanim": "SB.4.5.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Üretim",
+   "metin": "Bir ürünün ortaya çıkarılmasına [üretim] denir."
+  },
+  {
+   "kazanim": "SB.4.5.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Dağıtım",
+   "metin": "Ürünlerin satış yerlerine ulaştırılmasına [dağıtım] denir."
+  },
+  {
+   "kazanim": "SB.4.5.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tüketici",
+   "metin": "Ürünleri satın alıp kullanan kişiye [tüketici] denir."
+  },
+  {
+   "kazanim": "SB.4.6.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Güvenlik",
+   "ciftler": [
+    "Şifre = Kimseyle paylaşılmaz",
+    "Tanımadığın kişi = Mesajına cevap verme",
+    "Kişisel bilgi = Ev adresi ve telefon paylaşılmaz",
+    "Rahatsız edici içerik = Bir büyüğüne haber ver"
+   ]
+  },
+  {
+   "kazanim": "SB.4.6.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Siber zorbalık = İnternette birini incitmek",
+    "Güçlü şifre = Harf, rakam ve işaret içeren şifre",
+    "Ekran süresi = Cihaz başında geçen zaman",
+    "Dijital ayak izi = İnternette bıraktığımız izler"
+   ]
+  },
+  {
+   "kazanim": "SB.4.6.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Güvenli kullanım",
+   "yonerge": "İnternette güvenli davranışları sırala.",
+   "sira": [
+    "Cihazı bir büyüğünün izniyle kullan.",
+    "Güçlü bir şifre belirle.",
+    "Kişisel bilgilerini paylaşma.",
+    "Şüpheli bir durumda büyüğüne haber ver."
+   ]
+  },
+  {
+   "kazanim": "SB.4.6.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Zorbalık",
+   "yonerge": "Siber zorbalıkla karşılaşınca yapılacakları sırala.",
+   "sira": [
+    "Cevap verme.",
+    "Mesajın ekran görüntüsünü al.",
+    "Bir büyüğüne anlat.",
+    "Kişiyi engelle ve bildir."
+   ]
+  },
+  {
+   "kazanim": "SB.4.6.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Şifre",
+   "metin": "Şifremizi en yakın arkadaşımızla bile [paylaşmamalıyız|paylaşmayız] çünkü kişiseldir."
+  },
+  {
+   "kazanim": "SB.4.6.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İz",
+   "metin": "İnternette paylaştığımız her şey dijital [ayak izi|iz] bırakır."
+  },
+  {
+   "kazanim": "SB.4.6.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Haber",
+   "metin": "İnternette rahatsız olduğumuz bir durumda bir [büyüğümüze|büyüğe] haber veririz."
+  },
+  {
+   "kazanim": "SB.4.6.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Bilim insanı",
+   "ciftler": [
+    "Aziz Sancar = DNA onarımı çalışmalarıyla Nobel aldı",
+    "Cahit Arf = Matematikçi, Arf değişmezi",
+    "Marie Curie = Radyoaktivite üzerine çalıştı",
+    "Thomas Edison = Ampulü geliştirdi"
+   ]
+  },
+  {
+   "kazanim": "SB.4.6.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çocukluk",
+   "ciftler": [
+    "Merak = Bilim insanlarının çocuklukta ortak özelliği",
+    "Soru sormak = Keşfin başlangıcı",
+    "Kitap okumak = Bilgiyi artırır",
+    "Deney yapmak = Gözlemle öğrenmek"
+   ]
+  },
+  {
+   "kazanim": "SB.4.6.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Bağlam",
+   "yonerge": "Bir bilim insanının çocukluğunu araştırmanın adımlarını sırala.",
+   "sira": [
+    "Bilim insanını seç.",
+    "Doğduğu yer ve dönemi öğren.",
+    "Çocukluğundaki ilgi alanlarını araştır.",
+    "Bu ilgilerin buluşlarına etkisini yorumla."
+   ]
+  },
+  {
+   "kazanim": "SB.4.6.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Yolculuk",
+   "yonerge": "Bir bilim insanının hayat yolculuğunu sırala.",
+   "sira": [
+    "Çocukken merak eder.",
+    "Okuyarak ve deneyerek öğrenir.",
+    "Bir alanda uzmanlaşır.",
+    "Buluş ya da keşif yapar."
+   ]
+  },
+  {
+   "kazanim": "SB.4.6.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Nobel",
+   "metin": "Türk bilim insanı Aziz [Sancar] Nobel Kimya Ödülü aldı."
+  },
+  {
+   "kazanim": "SB.4.6.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Merak",
+   "metin": "Bilim insanlarının çocukluktan beri ortak özelliği [merak|meraklı olmak] olmuştur."
+  },
+  {
+   "kazanim": "SB.4.6.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Deney",
+   "metin": "Bir düşünceyi denemek için yapılan çalışmaya [deney] denir."
+  }
+ ]
+}
