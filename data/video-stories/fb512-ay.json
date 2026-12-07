@@ -5,7 +5,12 @@
   "title": "Ay’ın Sırları",
   "summary": "Nibiru Hoca, Ela ve Kaan bir gece gözleminde Ay’ın ışığını, özelliklerini ve neden hep aynı yüzünü gördüğümüzü bilim insanları gibi çıkarıyor. Senin seçimlerin hikâyeyi değiştirir.",
   "rights": "OWNED",
-  "onay": { "durum": "APPROVED", "kim": "Sahip", "tarih": "2026-12-07", "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden" },
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
   "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim animasyonudur; ölçekler gerçek değildir.",
   "graph": {
     "start": "s1",
@@ -14,11 +19,11 @@
         "title": "Gece gözlemi",
         "media": "/video-hikaye/fb512/s1.mp4",
         "poster": "/video-hikaye/fb512/s1.jpg",
-        "duration": 23.6,
+        "duration": 23.1,
         "cues": [
           {
             "id": "c1",
-            "at": 15.3,
+            "at": 14.8,
             "rewindTo": 0,
             "kind": "LETTERS",
             "prompt": "Ay, Dünya’nın tek doğal neyidir? Harflerden kelimeyi kur.",
@@ -85,7 +90,7 @@
         "title": "Dünya’nın ışığı mı?",
         "media": "/video-hikaye/fb512/s2c.mp4",
         "poster": "/video-hikaye/fb512/s2c.jpg",
-        "duration": 16.4,
+        "duration": 16,
         "cues": [],
         "next": "s3"
       },
@@ -93,12 +98,12 @@
         "title": "Ay’da bir gün",
         "media": "/video-hikaye/fb512/s3.mp4",
         "poster": "/video-hikaye/fb512/s3.jpg",
-        "duration": 40.7,
+        "duration": 40.1,
         "cues": [
           {
             "id": "c2",
-            "at": 11.2,
-            "rewindTo": 3.9,
+            "at": 11.0,
+            "rewindTo": 3.7,
             "kind": "CLOZE",
             "prompt": "Boşluğu doldur.",
             "public": {
@@ -123,8 +128,8 @@
           },
           {
             "id": "c3",
-            "at": 32.8,
-            "rewindTo": 26.0,
+            "at": 32.5,
+            "rewindTo": 25.8,
             "kind": "NUMBER",
             "prompt": "Dünya’da 60 N ağırlığındaki bir çanta, Ay’da yaklaşık kaç N gelir? Sonucu yaz.",
             "public": {
@@ -143,8 +148,8 @@
           },
           {
             "id": "c4",
-            "at": 38.9,
-            "rewindTo": 3.9,
+            "at": 38.3,
+            "rewindTo": 3.7,
             "kind": "CHOICE",
             "prompt": "Ay’daki ayak izleri milyonlarca yıl bozulmadan kalabilir. Bunun nedeni hangisidir?",
             "public": {
@@ -200,7 +205,7 @@
         "title": "Ay hiç dönmese?",
         "media": "/video-hikaye/fb512/s4b.mp4",
         "poster": "/video-hikaye/fb512/s4b.jpg",
-        "duration": 17.8,
+        "duration": 17.3,
         "cues": [],
         "next": "s4a"
       },
@@ -208,12 +213,12 @@
         "title": "Dönme ve dolanma",
         "media": "/video-hikaye/fb512/s4a.mp4",
         "poster": "/video-hikaye/fb512/s4a.jpg",
-        "duration": 33.5,
+        "duration": 32.7,
         "cues": [
           {
             "id": "c5",
-            "at": 17.8,
-            "rewindTo": 11.3,
+            "at": 17.5,
+            "rewindTo": 11.0,
             "kind": "SEQUENCE",
             "prompt": "Cümleyi tamamla: parçalara doğru sırayla dokun.",
             "public": {
@@ -251,8 +256,8 @@
           },
           {
             "id": "c6",
-            "at": 26.2,
-            "rewindTo": 18.0,
+            "at": 25.7,
+            "rewindTo": 17.7,
             "kind": "STEPS",
             "prompt": "Ay, 27 günde kendi etrafında yaklaşık 360° döner. 9 günde yaklaşık kaç derece döner? İşlem yap.",
             "public": {
@@ -293,7 +298,7 @@
         "title": "Neler öğrendik?",
         "media": "/video-hikaye/fb512/s5.mp4",
         "poster": "/video-hikaye/fb512/s5.jpg",
-        "duration": 31.6,
+        "duration": 30.8,
         "cues": [],
         "end": true
       }

@@ -5,7 +5,12 @@
   "title": "Güneş’in Sırrı",
   "summary": "Ela ile Kaan, Güneş’in ne olduğunu, yapısını ve kendi ekseni etrafında dönüp dönmediğini gözlem kulübünde araştırıyor. Senin seçimlerin hikâyeyi değiştirir.",
   "rights": "OWNED",
-  "onay": { "durum": "APPROVED", "kim": "Sahip", "tarih": "2026-12-07", "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden" },
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
   "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Gerçek gözlem görüntüsü değildir; temsilî öğretim animasyonudur.",
   "graph": {
     "start": "s1",
@@ -14,12 +19,12 @@
         "title": "Gözlem kulübü",
         "media": "/video-hikaye/fb511/s1.mp4",
         "poster": "/video-hikaye/fb511/s1.jpg",
-        "duration": 31.8,
+        "duration": 31.1,
         "cues": [
           {
             "id": "c1",
-            "at": 28,
-            "rewindTo": 10.7,
+            "at": 27.5,
+            "rewindTo": 10.5,
             "kind": "CHOICE",
             "prompt": "Güneş’i incelemenin güvenli yolu hangisi?",
             "public": {
@@ -85,7 +90,7 @@
         "title": "Gezegen olabilir mi?",
         "media": "/video-hikaye/fb511/s2b.mp4",
         "poster": "/video-hikaye/fb511/s2b.jpg",
-        "duration": 17.5,
+        "duration": 17.2,
         "cues": [],
         "next": "s3"
       },
@@ -93,7 +98,7 @@
         "title": "Ateş olabilir mi?",
         "media": "/video-hikaye/fb511/s2c.mp4",
         "poster": "/video-hikaye/fb511/s2c.jpg",
-        "duration": 18.6,
+        "duration": 18.5,
         "cues": [],
         "next": "s3"
       },
@@ -101,11 +106,11 @@
         "title": "Güneş’in yapısı",
         "media": "/video-hikaye/fb511/s3.mp4",
         "poster": "/video-hikaye/fb511/s3.jpg",
-        "duration": 28,
+        "duration": 27.2,
         "cues": [
           {
             "id": "c2",
-            "at": 5.4,
+            "at": 5.2,
             "rewindTo": 0,
             "kind": "CLOZE",
             "prompt": "Boşluğu doldur.",
@@ -128,8 +133,8 @@
           },
           {
             "id": "c3",
-            "at": 11.5,
-            "rewindTo": 5.8,
+            "at": 11.2,
+            "rewindTo": 5.6,
             "kind": "LETTERS",
             "prompt": "Işık ve ısının üretildiği en iç bölümün adını harflerden kur.",
             "public": {
@@ -154,8 +159,8 @@
           },
           {
             "id": "c4",
-            "at": 21.6,
-            "rewindTo": 11.7,
+            "at": 21.0,
+            "rewindTo": 11.4,
             "kind": "NUMBER",
             "prompt": "Güneş’in çapı boyunca yan yana yaklaşık kaç Dünya dizilir? Sonucu yaz.",
             "public": {
@@ -197,7 +202,7 @@
         "title": "Gökyüzündeki yolu",
         "media": "/video-hikaye/fb511/s4b.mp4",
         "poster": "/video-hikaye/fb511/s4b.jpg",
-        "duration": 17.1,
+        "duration": 16.8,
         "cues": [],
         "next": "s4a"
       },
@@ -205,12 +210,12 @@
         "title": "Güneş lekeleri",
         "media": "/video-hikaye/fb511/s4a.mp4",
         "poster": "/video-hikaye/fb511/s4a.jpg",
-        "duration": 32.1,
+        "duration": 31.3,
         "cues": [
           {
             "id": "c5",
-            "at": 19.3,
-            "rewindTo": 12.9,
+            "at": 18.8,
+            "rewindTo": 12.8,
             "kind": "SEQUENCE",
             "prompt": "Cümleyi tamamla: parçalara doğru sırayla dokun.",
             "public": {
@@ -248,8 +253,8 @@
           },
           {
             "id": "c6",
-            "at": 25.7,
-            "rewindTo": 12.9,
+            "at": 25.1,
+            "rewindTo": 12.8,
             "kind": "STEPS",
             "prompt": "Bir leke 5 günde, Güneş’in çevresinin 72 derecelik kısmı kadar ilerledi. Tam bir tur 360 derecedir. İşlem yap.",
             "public": {
@@ -290,7 +295,7 @@
         "title": "Neler öğrendik?",
         "media": "/video-hikaye/fb511/s5.mp4",
         "poster": "/video-hikaye/fb511/s5.jpg",
-        "duration": 27.8,
+        "duration": 27.5,
         "cues": [],
         "end": true
       }
