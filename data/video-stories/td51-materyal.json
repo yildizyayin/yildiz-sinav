@@ -1,0 +1,333 @@
+{
+  "id": "vstory_td51_materyal",
+  "outcomeCode": "T.D.5.1",
+  "gradeLevel": 5,
+  "title": "Doğru Materyali Seç",
+  "summary": "Ela ile Kaan ebru sanatını anlatmak için video arıyor. Nibiru Hoca ile birlikte amaca uygun, güvenilir, yaşa ve süreye uygun materyali seçmeyi öğreniyorlar. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Ekrandaki videolar ve kaynaklar temsilîdir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Ödev zamanı",
+        "media": "/video-hikaye/td51/s1.mp4",
+        "poster": "/video-hikaye/td51/s1.jpg",
+        "duration": 30.6,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 18.2,
+            "rewindTo": 10.6,
+            "kind": "LETTERS",
+            "prompt": "Dinlediğimiz ya da izlediğimiz video, ses kaydı ya da belgesele ne denir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "R",
+                "A",
+                "M",
+                "L",
+                "E",
+                "T",
+                "Y",
+                "A"
+              ]
+            },
+            "answer": {
+              "word": "MATERYAL"
+            },
+            "show": "MATERYAL",
+            "explain": "Dinlediğimiz ya da izlediğimiz video, ses kaydı, belgesel ya da konuşmanın her biri bir materyaldir.",
+            "voice": "/video-hikaye/td51/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/td51/ses/x-c1-dc537a224914.mp3"
+          }
+        ],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence işe nereden başlamalıyız?",
+          "options": [
+            {
+              "id": "first",
+              "text": "İlk çıkan videoyu açmak",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            },
+            {
+              "id": "goal",
+              "text": "Önce amacımızı belirlemek",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "popular",
+              "text": "En çok izlenen videoyu açmak",
+              "to": "s2c",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/td51/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Önce amaç",
+        "media": "/video-hikaye/td51/s2a.mp4",
+        "poster": "/video-hikaye/td51/s2a.jpg",
+        "duration": 17.4,
+        "next": "s3",
+        "cues": []
+      },
+      "s2b": {
+        "title": "İlk çıkan video",
+        "media": "/video-hikaye/td51/s2b.mp4",
+        "poster": "/video-hikaye/td51/s2b.jpg",
+        "duration": 16.3,
+        "next": "s3",
+        "cues": []
+      },
+      "s2c": {
+        "title": "En çok izlenen",
+        "media": "/video-hikaye/td51/s2c.mp4",
+        "poster": "/video-hikaye/td51/s2c.jpg",
+        "duration": 18.1,
+        "next": "s3",
+        "cues": []
+      },
+      "s3": {
+        "title": "Üç materyal",
+        "media": "/video-hikaye/td51/s3.mp4",
+        "poster": "/video-hikaye/td51/s3.jpg",
+        "duration": 39.5,
+        "cues": [
+          {
+            "id": "c2",
+            "at": 18.2,
+            "rewindTo": 5.0,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Bir materyalin güvenilir olup olmadığını anlamak için onu [b1] hazırladığına bakarız."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "kimin"
+                  ]
+                }
+              }
+            },
+            "show": "kimin",
+            "explain": "Bir materyali kimin hazırladığına bakarız; bilinen ve güvenilir bir kaynak daha doğru bilgi verir.",
+            "voice": "/video-hikaye/td51/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/td51/ses/x-c2-9c2599f5d26e.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 34.0,
+            "rewindTo": 5.0,
+            "kind": "NUMBER",
+            "prompt": "Hazırlık için 30 dakikanız var. 8 dakikalık belgeseli izlerseniz not almaya kaç dakika kalır?",
+            "public": {
+              "unit": "dakika"
+            },
+            "answer": {
+              "numeric": {
+                "value": 22,
+                "tolerance": 0
+              }
+            },
+            "show": "22 dakika",
+            "explain": "30 − 8 = 22. Belgeseli izledikten sonra not almaya 22 dakika kalır.",
+            "voice": "/video-hikaye/td51/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/td51/ses/x-c3-ca7b74808c8d.mp3"
+          }
+        ],
+        "decision": {
+          "id": "d2",
+          "prompt": "Sence Ela ile Kaan hangi materyali seçmeli?",
+          "options": [
+            {
+              "id": "doc",
+              "text": "Sanat müzesinin 8 dakikalık belgeseli",
+              "to": "s4a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "shock",
+              "text": "“ŞOK! Ebrunun Sırrı!!!” videosu",
+              "to": "s4b",
+              "fit": "MISCONCEPTION"
+            },
+            {
+              "id": "talk",
+              "text": "Uzmanlar için 2 saatlik konferans",
+              "to": "s4c",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/td51/ses/d2.mp3"
+        }
+      },
+      "s4b": {
+        "title": "Şok başlık",
+        "media": "/video-hikaye/td51/s4b.mp4",
+        "poster": "/video-hikaye/td51/s4b.jpg",
+        "duration": 17.7,
+        "next": "s4a",
+        "cues": []
+      },
+      "s4c": {
+        "title": "Uzun konferans",
+        "media": "/video-hikaye/td51/s4c.mp4",
+        "poster": "/video-hikaye/td51/s4c.jpg",
+        "duration": 18.2,
+        "next": "s4a",
+        "cues": []
+      },
+      "s4a": {
+        "title": "Doğru seçim",
+        "media": "/video-hikaye/td51/s4a.mp4",
+        "poster": "/video-hikaye/td51/s4a.jpg",
+        "duration": 28.8,
+        "next": "s5",
+        "cues": [
+          {
+            "id": "c4",
+            "at": 15.1,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Ela ile Kaan belgeseli neden seçti? En iyi gerekçe hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "En kısa video olduğu için"
+                },
+                {
+                  "key": "B",
+                  "text": "Amaca uygun, güvenilir, yaşa ve süreye uygun olduğu için"
+                },
+                {
+                  "key": "C",
+                  "text": "Başlığı en heyecanlı olduğu için"
+                },
+                {
+                  "key": "D",
+                  "text": "En çok izlenen video olduğu için"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Amaca uygun, güvenilir, yaşa ve süreye uygun olduğu için",
+            "explain": "Belgesel amaca uygun, güvenilir bir kaynaktan, yaşa uygun ve süresi yeterli. Kısa, heyecanlı ya da çok izlenen olmak tek başına yeterli değildir.",
+            "voice": "/video-hikaye/td51/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/td51/ses/x-c4-cc5788af4ab3.mp3"
+          },
+          {
+            "id": "c5",
+            "at": 24.0,
+            "rewindTo": 15.3,
+            "kind": "SEQUENCE",
+            "prompt": "Materyal seçme adımlarını doğru sıraya koy: parçalara sırayla dokun.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "En uygununu seç."
+                },
+                {
+                  "id": "w1",
+                  "text": "Amacını belirle."
+                },
+                {
+                  "id": "w4",
+                  "text": "Dinlerken not al."
+                },
+                {
+                  "id": "w2",
+                  "text": "Materyalleri karşılaştır."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Amacını belirle → Materyalleri karşılaştır → En uygununu seç → Dinlerken not al",
+            "explain": "Önce amaç belirlenir, sonra materyaller karşılaştırılır, en uygunu seçilir ve dinlerken not alınır.",
+            "voice": "/video-hikaye/td51/ses/c5.mp3",
+            "explainVoice": "/video-hikaye/td51/ses/x-c5-ab1ae2df4aad.mp3"
+          },
+          {
+            "id": "c6",
+            "at": 27.7,
+            "rewindTo": 24.2,
+            "kind": "STEPS",
+            "prompt": "Belgesel 8 dakika. Ela ile Kaan onu 2 kez izleyecek ve her izleyişten sonra 3 dakika not alacak. Toplam kaç dakika sürer?",
+            "public": {
+              "steps": [
+                {
+                  "id": "t1",
+                  "prompt": "8 × 2 ="
+                },
+                {
+                  "id": "t2",
+                  "prompt": "(bulduğun sayı) + 3 × 2 ="
+                }
+              ]
+            },
+            "answer": {
+              "steps": {
+                "t1": {
+                  "numeric": {
+                    "value": 16
+                  }
+                },
+                "t2": {
+                  "numeric": {
+                    "value": 22
+                  }
+                }
+              }
+            },
+            "show": "8 × 2 = 16 · 16 + 6 = 22 dakika",
+            "explain": "İki kez izlemek 16 dakika, iki kez not almak 6 dakika sürer: 16 + 6 = 22 dakika.",
+            "voice": "/video-hikaye/td51/ses/c6.mp3",
+            "explainVoice": "/video-hikaye/td51/ses/x-c6-b4c6948d81d7.mp3"
+          }
+        ]
+      },
+      "s5": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/td51/s5.mp4",
+        "poster": "/video-hikaye/td51/s5.jpg",
+        "duration": 23,
+        "end": true,
+        "cues": []
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
