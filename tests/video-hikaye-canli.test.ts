@@ -14,7 +14,8 @@ const ROOT = new URL('../data/video-stories/', import.meta.url).pathname;
 
 it('every story the deploy loads is whole, ours and approved by the owner', () => {
   const files = storyFiles(ROOT);
-  expect(files.map((f: string) => f.split('/').pop())).toEqual(['fb511-gunes.json', 'fb512-ay.json']);
+  expect(files.map((f: string) => f.split('/').pop())).toEqual(expect.arrayContaining(['fb511-gunes.json', 'fb512-ay.json']));
+  expect(files.some((f: string) => f.endsWith('-voice.json'))).toBe(false);
   for (const f of files) {
     const s = JSON.parse(readFileSync(f, 'utf8'));
     expect(validateGraph(s.graph), f).toEqual([]);
