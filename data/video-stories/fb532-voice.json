@@ -1,0 +1,318 @@
+{
+ "story": "fb532",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Hücreler bu kadar küçükse, nasıl oluyor da ben bu kadar büyüğüm?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Herhalde çok sayıda hücre bir araya geliyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru yoldasın Ela. Hücreler düzenli bir sırayla bir araya gelir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir soru: Kalbimiz bu sırada hangi düzeydedir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Kalp bir organdır. Farklı dokuların birlikte çalışmasıyla oluşur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Kalpte kas dokusu, sinir dokusu ve bağ dokusu birlikte görev yapar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Yani organ, dokulardan oluşan bir takım gibi!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence kalp bir doku!"
+     ],
+     [
+      "N",
+      "Bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Doku, benzer yapıdaki ve aynı görevi yapan hücrelerin topluluğudur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Kalpte ise birkaç farklı doku birlikte çalışır. Bu yüzden kalp bir organdır."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıralayalım: Hücreler bir araya gelir ve doku oluşur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Dokular birleşip organı, organlar birlikte çalışıp sistemi oluşturur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Kalp ve damarlar birlikte dolaşım sistemini oluşturuyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Sistemlerin uyum içinde çalışmasıyla da organizma, yani canlının kendisi oluşur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Hücreden organizmaya kadar her düzey bir öncekinden oluşuyor!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Canlıların yapı birimi hücredir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Benzer hücreler dokuyu, dokular organı oluşturur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Organlar sistemleri, sistemler de organizmayı oluşturur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Hücre, doku, organ, sistem ve organizma."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki hikâyede destek ve hareket sistemini tanıyacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Düzeyleri küçükten büyüğe doğru sırala!"
+  ],
+  "c2": [
+   "N",
+   "Hangisi bir doku örneğidir?"
+  ],
+  "c3": [
+   "N",
+   "Harfleri sırala! Kalp, mide ve akciğer hangi düzeydedir?"
+  ],
+  "c4": [
+   "N",
+   "Boşluğu doldur: Benzer yapıdaki ve aynı görevi yapan hücrelerin topluluğuna ne denir?"
+  ],
+  "d1": [
+   "N",
+   "Sence kalp hangi düzeydedir? Bir doku mu, yoksa bir organ mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru sıra: hücre, doku, organ, sistem ve organizma."
+  ],
+  "x-c2": [
+   "N",
+   "Kas dokusu bir doku örneğidir. Kalp bir organ, dolaşım ise bir sistemdir."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu organ. Kalp, mide ve akciğer birer organdır."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu doku. Benzer yapıdaki ve aynı görevi yapan hücrelerin topluluğuna doku denir."
+  ]
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "story": "fb524",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Oyuncak arabamı itince bazen çok uzağa gidiyor, bazen hemen duruyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Belki de üzerinde gittiği yüzeyle ilgilidir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bunu deneyle araştıralım: Arabayı aynı kuvvetle halı, tahta ve cam üzerinde iteceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sizce araba hangi yüzeyde en uzağa gider?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru tahmin! Cam en pürüzsüz yüzeydir; araba orada en uzağa gitti."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Halıda ise hemen durdu. Yüzey pürüzlendikçe hareketi zorlaştıran kuvvet artıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Bu kuvvete sürtünme kuvveti diyoruz!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence halıda en uzağa gider, yumuşak çünkü!"
+     ],
+     [
+      "N",
+      "Deneyelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Halıda araba hemen durdu; camda ise en uzağa gitti."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Pürüzlü yüzeyler hareketi daha çok zorlaştırır. Bu kuvvete sürtünme kuvveti denir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Birkaç gözlemden genel bir sonuca varalım: Yüzey ne kadar pürüzlüyse sürtünme o kadar büyüktür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Sürtünme yalnızca katı yüzeylerde mi olur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Hayır! Suda yüzerken suyun direncini, bisiklet sürerken havanın direncini hissederiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Kışın arabalara zincir takılıyor. O zaman sürtünme bazen işimize yarıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynen öyle. Sürtünme kaymamızı önler; ama makinelerde aşınmaya da yol açar."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Sürtünme kuvveti hareketi zorlaştırır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Yüzey pürüzlendikçe sürtünme artar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Suda su direnci, havada hava direnci vardır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Sürtünmenin yararları da zararları da vardır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Birkaç gözlemden genel sonuca varmak, tümevarımdır. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Yüzeyleri, arabanın gittiği yola göre en uzaktan en yakına sırala!"
+  ],
+  "c2": [
+   "N",
+   "Hadi hesaplayalım! Araba camda yüz yirmi santimetre, halıda otuz santimetre gitti. Camda kaç kat daha uzağa gitti?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Suda hareket eden cisimlere etki eden sürtünmeye ne denir?"
+  ],
+  "c4": [
+   "N",
+   "Hangisi sürtünmenin işimize yaradığı bir durumdur?"
+  ],
+  "d1": [
+   "N",
+   "Sence araba hangi yüzeyde en uzağa gider? Camda mı, halıda mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru sıra: cam, tahta, karton ve halı. Yüzey pürüzlendikçe araba daha erken durur."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu dört. Yüz yirmi bölü otuz, dört eder."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu su direnci. Suda hareket eden cisimlere su direnci etki eder."
+  ],
+  "x-c4": [
+   "N",
+   "Kışın lastiklere zincir takmak sürtünmeyi artırır ve kaymayı önler."
+  ]
+ }
+}

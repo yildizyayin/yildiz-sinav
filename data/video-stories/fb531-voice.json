@@ -1,0 +1,322 @@
+{
+ "story": "fb531",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Mikroskopta soğan zarına baktım. Hücreler tuğla gibi köşeli!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Ben de yanak hücreme baktım. Benimkiler daha yuvarlak!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika gözlem! Bitki ve hayvan hücrelerinin benzer ve farklı yönleri var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sizce köşeli hücrelerin şeklini ne veriyor olabilir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Bitki hücresinin dışında sağlam bir hücre duvarı vardır; hücreye şekil verir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Hayvan hücresinde hücre duvarı yoktur; bu yüzden şekli daha yuvarlaktır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Duvar sayesinde bitki hücreleri köşeli görünüyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence çekirdek köşeli olduğu için!"
+     ],
+     [
+      "N",
+      "Bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Çekirdek hem bitki hem hayvan hücresinde vardır; hücrenin şeklini o vermez."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bitki hücresine şekil veren, dıştaki sağlam hücre duvarıdır."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Her iki hücrede de hücre zarı, sitoplazma ve çekirdek bulunur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Bitki hücresindeki yeşil taneler ne?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Onlar kloroplast. Bitki besinini kloroplastlarda üretir; hayvan hücresinde kloroplast yoktur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Bitki hücresinde kocaman bir kesecik de var!"
+     ],
+     [
+      "N",
+      "O da büyük kofuldur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Mikroskopla incelerken önce küçük büyütmeyle başlar, sonra ayarlarla netleştiririz."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? İki hücrede de hücre zarı, sitoplazma ve çekirdek vardır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Bitki hücresinde hücre duvarı ve kloroplast da bulunur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Bitki hücresinin kofulu büyüktür; şekli köşelidir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Hayvan hücresi duvarsızdır; şekli daha yuvarlaktır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki hikâyede hücreden organizmaya yolculuk yapacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi yalnızca bitki hücresinde bulunur?"
+  ],
+  "c2": [
+   "N",
+   "Harfleri sırala! Hücrenin yönetim merkezi olan yapının adı nedir?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Bitki hücresine şekil veren ve onu koruyan yapı nedir?"
+  ],
+  "c4": [
+   "N",
+   "Mikroskopla inceleme adımlarını sıraya koy!"
+  ],
+  "d1": [
+   "N",
+   "Sence köşeli şekli ne veriyor? Çekirdek mi, yoksa hücre duvarı mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Kloroplast yalnızca bitki hücresinde bulunur; bitki besinini orada üretir."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu çekirdek. Çekirdek hücrenin yönetim merkezidir."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu hücre duvarı. Bitki hücresine şekil veren ve onu koruyan yapı hücre duvarıdır."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: Preparatı tablaya koy, en küçük büyütmeyi seç, kaba ayarla netleştir, ince ayarla netleştir."
+  ]
+ }
+}

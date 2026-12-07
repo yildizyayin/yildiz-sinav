@@ -1,0 +1,325 @@
+{
+ "story": "fb523",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Pazardan iki kilogram elma aldık, terazide tarttık!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Peki bu elmaları Ay’a götürsek yine iki kilogram mı olur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Güzel soru! Bunun için iki kavramı ayırmalıyız: kütle ve ağırlık."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sizce elmalar Ay’a götürülürse ne değişir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Kütle, bir cisimdeki madde miktarıdır ve cisim yer değiştirince değişmez."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Ağırlık ise cisme etki eden yer çekimi kuvvetidir. Ay’ın çekimi, Dünya’nınkinin yaklaşık altıda biridir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Yani elmalar Ay’da daha hafif gelir ama kütleleri aynı kalır!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence elmaların kütlesi azalır!"
+     ],
+     [
+      "N",
+      "Bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Elmalara bir şey eklemedik, bir şey de çıkarmadık. Madde miktarı, yani kütle, değişmez."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Değişen ağırlıktır; çünkü Ay’ın çekim kuvveti Dünya’nınkinden azdır."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Kütleyi eşit kollu terazi ile ölçeriz; birimi kilogram ya da gramdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Ağırlığı ise dinamometre ile ölçeriz. Ağırlık bir kuvvettir; birimi Newton’dur.",
+      "Ağırlığı ise dinamometre ile ölçeriz. Ağırlık bir kuvvettir; birimi Nivtın’dır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Dünya’da ağırlığım 600 Newton. Ay’da kaç Newton gelirim?",
+      "Dünya’da ağırlığım altı yüz nivtın. Ay’da kaç nivtın gelirim?"
+     ],
+     [
+      "N",
+      "Hesaplayalım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Ay’da yaklaşık 100 Newton gelirsin. Ama kütlen yine aynıdır.",
+      "Ay’da yaklaşık yüz nivtın gelirsin. Ama kütlen yine aynıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Kütle her yerde aynı; ağırlık ise bulunulan yere göre değişiyor!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Kütle, cisimdeki madde miktarıdır ve değişmez."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Kütle eşit kollu terazi ile ölçülür; birimi kilogram ya da gramdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Ağırlık, cisme etki eden yer çekimi kuvvetidir; dinamometre ile ölçülür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Ağırlık bulunulan yere göre değişir; Ay’da yaklaşık altıda birine iner."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki hikâyede sürtünme kuvvetini keşfedeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Kütle hangi araçla ölçülür?"
+  ],
+  "c2": [
+   "N",
+   "Hadi hesaplayalım! Dünya’da altı yüz nivtın gelen Kaan, Ay’da yaklaşık kaç nivtın gelir?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Ağırlık hangi araçla ölçülür?"
+  ],
+  "c4": [
+   "N",
+   "Harfleri sırala! Bir cisimdeki madde miktarına ne denir?"
+  ],
+  "d1": [
+   "N",
+   "Sence elmalar Ay’a götürülürse ne değişir? Kütlesi mi, ağırlığı mı, yoksa hiçbiri mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Kütle eşit kollu terazi ile ölçülür."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu yaklaşık yüz. Altı yüzün altıda biri yüz eder."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu dinamometre. Ağırlık bir kuvvettir ve dinamometreyle ölçülür."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu kütle. Bir cisimdeki madde miktarına kütle denir."
+  ]
+ }
+}
