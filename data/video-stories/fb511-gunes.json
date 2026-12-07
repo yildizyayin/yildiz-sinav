@@ -23,8 +23,8 @@
         "cues": [
           {
             "id": "c1",
-            "at": 30.3,
-            "rewindTo": 13.4,
+            "at": 27.5,
+            "rewindTo": 10.5,
             "kind": "CHOICE",
             "prompt": "Güneş’i incelemenin güvenli yolu hangisi?",
             "public": {
@@ -110,7 +110,7 @@
         "cues": [
           {
             "id": "c2",
-            "at": 4.3,
+            "at": 5.2,
             "rewindTo": 0,
             "kind": "CLOZE",
             "prompt": "Boşluğu doldur.",
@@ -133,8 +133,8 @@
           },
           {
             "id": "c3",
-            "at": 9.1,
-            "rewindTo": 4.6,
+            "at": 11.2,
+            "rewindTo": 5.6,
             "kind": "LETTERS",
             "prompt": "Işık ve ısının üretildiği en iç bölümün adını harflerden kur.",
             "public": {
@@ -159,8 +159,8 @@
           },
           {
             "id": "c4",
-            "at": 18.6,
-            "rewindTo": 9.3,
+            "at": 21.0,
+            "rewindTo": 11.4,
             "kind": "NUMBER",
             "prompt": "Güneş’in çapı boyunca yan yana yaklaşık kaç Dünya dizilir? Sonucu yaz.",
             "public": {
@@ -214,8 +214,8 @@
         "cues": [
           {
             "id": "c5",
-            "at": 19.8,
-            "rewindTo": 14.4,
+            "at": 18.8,
+            "rewindTo": 12.8,
             "kind": "SEQUENCE",
             "prompt": "Cümleyi tamamla: parçalara doğru sırayla dokun.",
             "public": {
@@ -253,8 +253,8 @@
           },
           {
             "id": "c6",
-            "at": 24.7,
-            "rewindTo": 14.4,
+            "at": 25.1,
+            "rewindTo": 12.8,
             "kind": "STEPS",
             "prompt": "Bir leke 5 günde, Güneş’in çevresinin 72 derecelik kısmı kadar ilerledi. Tam bir tur 360 derecedir. İşlem yap.",
             "public": {

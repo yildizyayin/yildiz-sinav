@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Sesli kurgunun sonuçlarını hikâyeye işler: python3 finalize.py <wav dir> <out dir> <repo>"""
+"""Sesli kurgunun sonuçlarını hikâyeye işler: python3 finalize.py <wav dir> <out dir> <repo> [slug] [hikâye json]
+
+DİKKAT: soru zamanlarını (at, rewindTo) ÇİZİM zamanı sayar ve sesli zamana çevirir. Daha önce işlenmiş bir hikâyede
+zamanlar zaten çevrilmiştir; yeniden işlemeden önce eski timing.json ile çizim zamanına geri çevirin (7 Ara 2026).
+"""
 import hashlib, json, os, shutil, subprocess, sys
 
 wav, out, repo = sys.argv[1:4]

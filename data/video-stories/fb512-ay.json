@@ -23,7 +23,7 @@
         "cues": [
           {
             "id": "c1",
-            "at": 16.2,
+            "at": 14.8,
             "rewindTo": 0,
             "kind": "LETTERS",
             "prompt": "Ay, Dünya’nın tek doğal neyidir? Harflerden kelimeyi kur.",
@@ -102,8 +102,8 @@
         "cues": [
           {
             "id": "c2",
-            "at": 11.1,
-            "rewindTo": 2.9,
+            "at": 11.0,
+            "rewindTo": 3.7,
             "kind": "CLOZE",
             "prompt": "Boşluğu doldur.",
             "public": {
@@ -128,8 +128,8 @@
           },
           {
             "id": "c3",
-            "at": 36.9,
-            "rewindTo": 29.7,
+            "at": 32.5,
+            "rewindTo": 25.8,
             "kind": "NUMBER",
             "prompt": "Dünya’da 60 N ağırlığındaki bir çanta, Ay’da yaklaşık kaç N gelir? Sonucu yaz.",
             "public": {
@@ -148,8 +148,8 @@
           },
           {
             "id": "c4",
-            "at": 40.1,
-            "rewindTo": 2.9,
+            "at": 38.3,
+            "rewindTo": 3.7,
             "kind": "CHOICE",
             "prompt": "Ay’daki ayak izleri milyonlarca yıl bozulmadan kalabilir. Bunun nedeni hangisidir?",
             "public": {
@@ -217,8 +217,8 @@
         "cues": [
           {
             "id": "c5",
-            "at": 17.0,
-            "rewindTo": 10.3,
+            "at": 17.5,
+            "rewindTo": 11.0,
             "kind": "SEQUENCE",
             "prompt": "Cümleyi tamamla: parçalara doğru sırayla dokun.",
             "public": {
@@ -256,8 +256,8 @@
           },
           {
             "id": "c6",
-            "at": 26.7,
-            "rewindTo": 17.2,
+            "at": 25.7,
+            "rewindTo": 17.7,
             "kind": "STEPS",
             "prompt": "Ay, 27 günde kendi etrafında yaklaşık 360° döner. 9 günde yaklaşık kaç derece döner? İşlem yap.",
             "public": {
