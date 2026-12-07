@@ -1,5 +1,5 @@
 {
- "story": "fb534",
+ "story": "fb534r",
  "voices": {
   "N": {
    "name": "Nibiru",
@@ -15,6 +15,11 @@
    "name": "Kaan",
    "voice": "Puck",
    "style": ""
+  },
+  "D": {
+   "name": "Doktor Defne",
+   "voice": "Kore",
+   "style": ""
   }
  },
  "scenes": {
@@ -26,8 +31,8 @@
     ],
     "lines": [
      [
-      "K",
-      "Çantam bugün çok ağır, sırtım ağrıdı!"
+      "E",
+      "Okul gazetesi için röportaj yapıyoruz! Konumuz: kemiklerimizi ve sırtımızı nasıl koruruz?"
      ]
     ]
    },
@@ -38,8 +43,8 @@
     ],
     "lines": [
      [
-      "E",
-      "Ben de bilgisayar başında kambur oturunca boynum ağrıyor."
+      "K",
+      "Kamera hazır! Ama hangi sorularla başlayacağız?"
      ]
     ]
    },
@@ -51,7 +56,7 @@
     "lines": [
      [
       "N",
-      "Destek ve hareket sistemimizin sağlığı için neler yapmalıyız? Gelin, güvenilir kaynaklardan bilgi toplayalım."
+      "İyi bir röportaj, iyi sorularla ve güvenilir bir kaynakla başlar. Bugünkü konuğunuz ortopedi uzmanı Doktor Defne Hanım."
      ]
     ]
    },
@@ -63,7 +68,7 @@
     "lines": [
      [
       "N",
-      "İlk soru: Okul çantası ne kadar ağır olmalı?"
+      "İlk soru şu olsun: Okul çantası ne kadar ağır olmalı? Sizce?"
      ]
     ]
    }
@@ -76,8 +81,8 @@
     ],
     "lines": [
      [
-      "N",
-      "Doğru! Sağlık uzmanları, çantanın vücut ağırlığımızın onda birini geçmemesini önerir."
+      "D",
+      "Çok doğru bir tahmin! Çanta, vücut ağırlığınızın onda birini geçmemeli."
      ]
     ]
    },
@@ -88,8 +93,8 @@
     ],
     "lines": [
      [
-      "N",
-      "Çantayı iki askısıyla, sırtımıza yakın taşımalıyız."
+      "D",
+      "Çantayı iki askısıyla, sırtınıza yakın taşımalısınız."
      ]
     ]
    },
@@ -115,11 +120,11 @@
     "lines": [
      [
       "K",
-      "Ağır çanta bizi güçlendirir!"
+      "Ağır çanta bizi güçlendirmez mi?"
      ],
      [
-      "N",
-      "Bakalım."
+      "D",
+      "Güzel soru, açıklayayım."
      ]
     ]
    },
@@ -130,8 +135,8 @@
     ],
     "lines": [
      [
-      "N",
-      "Çok ağır çanta omurgamızı ve omuzlarımızı zorlar, duruşumuzu bozar."
+      "D",
+      "Çok ağır çanta omurgayı ve omuzları zorlar, duruşu bozar."
      ]
     ]
    },
@@ -142,8 +147,8 @@
     ],
     "lines": [
      [
-      "N",
-      "Uzmanlar, çantanın vücut ağırlığımızın onda birini geçmemesini önerir."
+      "D",
+      "Çanta, vücut ağırlığınızın onda birini geçmemeli."
      ]
     ]
    }
@@ -156,8 +161,12 @@
     ],
     "lines": [
      [
-      "N",
-      "Bilgi toplarken önce sorumuzu belirler, sonra güvenilir kaynaklara başvururuz: doktorlar ve resmî sağlık kuruluşları gibi."
+      "E",
+      "Bilgi toplarken nelere dikkat etmeliyiz?"
+     ],
+     [
+      "D",
+      "Önce sorunuzu belirleyin, sonra doktorlar ve resmî sağlık kuruluşları gibi güvenilir kaynaklara başvurun."
      ]
     ]
    },
@@ -169,7 +178,7 @@
     "lines": [
      [
       "E",
-      "Kemikler için ne yemeliyiz?"
+      "Kemiklerimiz için ne yemeliyiz?"
      ]
     ]
    },
@@ -180,8 +189,8 @@
     ],
     "lines": [
      [
-      "N",
-      "Kalsiyumdan zengin süt, yoğurt ve peynir kemikleri güçlendirir. Güneş ışığı da vücudumuzun D vitamini üretmesine yardım eder."
+      "D",
+      "Kalsiyumdan zengin süt, yoğurt ve peynir kemikleri güçlendirir. Güneş ışığı da vücudun D vitamini üretmesine yardım eder."
      ]
     ]
    },
@@ -193,10 +202,10 @@
     "lines": [
      [
       "K",
-      "Bir de düzenli spor yapmalıyız!"
+      "Bir de düzenli spor yapmalıyız, değil mi?"
      ],
      [
-      "N",
+      "D",
       "Evet! Düzenli egzersiz kasları ve kemikleri güçlendirir."
      ]
     ]
@@ -208,8 +217,8 @@
     ],
     "lines": [
      [
-      "N",
-      "Dik oturmalı, uygun ayakkabı giymeli ve topladığımız bilgileri arkadaşlarımızla paylaşmalıyız."
+      "D",
+      "Dik oturun, uygun ayakkabı giyin. Topladığınız bilgileri de arkadaşlarınızla paylaşın."
      ]
     ]
    }
