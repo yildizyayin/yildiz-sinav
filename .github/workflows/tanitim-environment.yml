@@ -110,6 +110,12 @@ jobs:
           npx wrangler d1 execute DB --remote --file tmp/tanitim-content.sql --config wrangler.tanitim.resolved.json
           npx wrangler d1 execute DB --remote --file scripts/tanitim-exams.sql --config wrangler.tanitim.resolved.json
 
+      - name: Load video stories (owner 7 Dec 2026)
+        run: |
+          mkdir -p tmp
+          node scripts/video-stories-sql.mjs > tmp/video-stories.sql
+          npx wrangler d1 execute DB --remote --file tmp/video-stories.sql --config wrangler.tanitim.resolved.json
+
       - name: Load game packs (owner 3 Dec 2026)
         run: |
           mkdir -p tmp
