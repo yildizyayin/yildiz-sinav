@@ -733,3 +733,32 @@ Dış öneri üzerine 360 px'te kontrol edildi; tespitler doğrulandı. Yapılac
 - Cevaplarda kartlar: sonuç (net, değişim, son 6 sınav çizgisi), zorlanılan konular (çubuklar), rehber öğretmen onaylı veli notları.
 - 👍/👎 değerlendirme; Süper Admin > Nibiru Yönetimi'nde son 30 gün ve 👎 alan cevaplar (ad gösterilmez). Veli deneme seti: 30 tipik soru (tests/nibiru-parent-eval-set.test.ts).
 - Son rötuş: 5 tema (Gece mavisi, Gece, Gün ışığı, Orman, Lavanta), ilk açılışta 3 kartlık tanışma, gezegende okunmamış mesaj sayısı.
+
+## 7 Aralık 2026 · Sahip kararları ve güncel sıra
+
+### Genel sıra
+
+1. **Videolu hikâyeler (aktif):** Fen 5 → Fen 6 → Fen 7 → Türkçe, Matematik, Sosyal 5–6–7 → lise 9–10–11 → 8 ve 12 ön hazırlık → 2–3–4. Sahip onayıyla doğrudan canlıya (`onay` alanı, sahip kaydı); video içi soru sayısı 4. Biçim kazanım türüne göre seçilir (deney, çizgi roman, röportaj/haber, model, tahta). Seslendirme Gemini Tier 1 sınırıyla günde ~13 video; Tier 2 (100 $ ödeme + ilk ödemeden 3 gün) kararı sahipte.
+2. **Soru üretimi (videolar bittikten sonra):** aşağıdaki kurallarla.
+3. **Dejavu yeni tasarım:** tasarım panosu hazır (ortaokul ve lise ayrı; 5 kapak + kurum şablonu, lise için 3 kapak). Sıradaki yazılım işi: yeni sayfaların PDF'e taşınması, sınıf/kurum toplu üretiminin arka plana alınması, matbaa paketi (3 mm taşma, ayrı kapak, sayfa sayısı 4'ün katı), lisede hata türünün panelden kaydı.
+4. Son kabul (iki sistem, bütün roller) → anunex.com güncellemesi → broşür ve reklam materyalleri.
+
+### Soru üretimi kararları (7 Aralık 2026)
+
+- **Bağlam temelli üretim:** Soru yalnız kazanım koduyla değil; kazanımın tam metni, ön öğrenmeleri, hedef zorluk, soru biçimi (grafik, tablo, deney düzeneği, günlük hayat durumu, paragraf) ve sık yapılan yanlışla birlikte üretilir. Çeldiriciler sık yanlışlardan kurulur.
+- **Önceki sınıf ve ön öğrenmeler:** Kazanım düzeyinde, resmî Maarif öğretim programlarındaki "Ön öğrenmeler" bölümünden çıkarılır (`learning_edges` PREREQUISITE). Soru, kazanımından devralır; öğrenciye "Bu konuyu 5. sınıfta Fen Bilimlerinde FB.5.1.3'te görmüştün" biçiminde gösterilir. Sahip kontrol eder.
+- **Zorluk:** Ölçüte göre 1–5 verilir; öğrenci cevapları biriktikçe gerçek doğru cevap oranıyla düzeltilir.
+- **Son 5 yıl (2022–2026) sayımı kaldırıldı:** Eski sınavlar eski programa göre olduğu için yeni sistemde geçerliliği yok. `exam_5y_count` boş kalır.
+- **Sınavda çıkma olasılığı:** Yüzde verilmez. Yeni programa göre yapılan merkezi sınavlar çıktıkça (2027 ve sonrası) gerçek veriye dayanan derece ("Sık / Ara sıra / Nadir") ile doldurulur; o zamana kadar boş kalır.
+- **Pilot:** Tek kazanım, farklı biçimlerde 10 soru; sahip inceler, beğenirse aynı kalıpla kazanım kazanım ilerlenir.
+- **Kapılar aynen geçerli:** Üretilen soru İNCELEME durumunda bekler; insan onayı olmadan öğrenciye açılmaz. Telif/RESTRICTED kuralları değişmez.
+- **Toplu onay (sahip kararı, 7 Aralık 20:46):** Soru soru onay yerine kazanım bazlı toplu onay ekranı. Bekleyen sorular tek sayfada kısa kartlar hâlinde (soru, şıklar, doğru şık, kısa çözüm, makine kontrol sonuçları: cevap anahtarının ikinci bağımsız çözümü, benzer soru, sınıf düzeyi). Kontrolden geçenler işaretli, takılanlar işaretsiz ve uyarılı gelir; sahip göz gezdirir, beğenmediklerinin işaretini kaldırır, "Seçilenleri onayla" ile hepsini onaylar. İşaretsizler düzeltme kuyruğuna ya da toplu redde. Her toplu onay kim/ne zaman/hangi sorular olarak kaydedilir; sonradan hatalı çıkan soru tek tıkla geri çekilir ve kitap/teste bir daha girmez. Onay yine insan kararıdır (kapı gevşetilmedi, sayfa sayfa verilir). Videolarla paralel, 8 Aralık'tan itibaren yapılır.
+- **Ödevde öğretmen onayı:** Öğretmenin ödev verirken gördüğü soru o kurumun kullanımı için yeterli sayılır (kapsam: kurum). Dejavu toplu baskısından önce kurum yetkilisi örnek kitaba "baskıya onay" verir.
+- **Durum (7 Aralık, canlı salt okuma):** 312 onaylı, 3.093 incelemede soru. Dejavu ve Sıfır Hata kitapçığı onaylı soru sayısına bağlı.
+
+### Sahipten beklenenler
+
+- Gemini Tier 2 kararı.
+- Lisanslı Atatürk fotoğrafları (Türkçe teması; bayrak resmî ölçüyle çizilir, harita Natural Earth).
+- Canlıdaki T.O.5.5.14 kazanım kaydı hatasının düzeltilmesi için onay.
+- Rehberlik Onayları sayfasındaki taslaklar.
