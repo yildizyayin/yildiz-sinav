@@ -1,0 +1,190 @@
+{
+  "id": "vstory_fb533_kemikler",
+  "outcomeCode": "FB.5.3.3",
+  "gradeLevel": 5,
+  "title": "Kemikler Konuşuyor",
+  "summary": "Nibiru Akademi bölümü: Kaan topa vururken dizinin nasıl büküldüğünü merak ediyor; kemikler, eklemler ve kaslar sınıflandırılıyor. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Dizim nasıl büküldü?",
+        "media": "/video-hikaye/fb533/s1.mp4",
+        "poster": "/video-hikaye/fb533/s1.jpg",
+        "duration": 21.9,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence kafatası kemikleri arasındaki eklemler nasıldır?",
+          "options": [
+            {
+              "id": "fixed",
+              "text": "Hareketsiz",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "moving",
+              "text": "Hareketli",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb533/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Eklem çeşitleri",
+        "media": "/video-hikaye/fb533/s2a.mp4",
+        "poster": "/video-hikaye/fb533/s2a.jpg",
+        "duration": 17.6,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Hareketli mi?",
+        "media": "/video-hikaye/fb533/s2b.mp4",
+        "poster": "/video-hikaye/fb533/s2b.jpg",
+        "duration": 17,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Kemik ve kas çeşitleri",
+        "media": "/video-hikaye/fb533/s3.mp4",
+        "poster": "/video-hikaye/fb533/s3.jpg",
+        "duration": 36.7,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 9.1,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Hangisi yassı kemiğe örnektir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Uyluk kemiği"
+                },
+                {
+                  "key": "B",
+                  "text": "El bileği kemikleri"
+                },
+                {
+                  "key": "C",
+                  "text": "Kafatası kemikleri"
+                },
+                {
+                  "key": "D",
+                  "text": "Kaval kemiği"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Kafatası kemikleri",
+            "explain": "Kafatası kemikleri yassıdır; uyluk ve kaval kemiği uzun, el bileği kemikleri kısa kemiktir.",
+            "voice": "/video-hikaye/fb533/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb533/ses/x-c1-51266f610f85.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 14.0,
+            "rewindTo": 9.3,
+            "kind": "NUMBER",
+            "prompt": "Bir elimizde yaklaşık 27 kemik vardır. İki elimizde yaklaşık kaç kemik vardır?",
+            "public": {
+              "unit": "kemik"
+            },
+            "answer": {
+              "numeric": {
+                "value": 54,
+                "tolerance": 0
+              }
+            },
+            "show": "yaklaşık 54",
+            "explain": "27 × 2 = 54.",
+            "voice": "/video-hikaye/fb533/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb533/ses/x-c3-d819c21f126d.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 29.2,
+            "rewindTo": 0,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Dizimizdeki eklem [b1] bir eklemdir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "hareketli"
+                  ]
+                }
+              }
+            },
+            "show": "hareketli",
+            "explain": "Diz, dirsek ve omuz eklemleri hareketlidir; omurlar arası yarı hareketli, kafatası kemikleri arası hareketsizdir.",
+            "voice": "/video-hikaye/fb533/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb533/ses/x-c2-daae933e1dbc.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 35.7,
+            "rewindTo": 0,
+            "kind": "LETTERS",
+            "prompt": "Kemiklerin birleştiği yerlere ne denir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "L",
+                "E",
+                "M",
+                "K",
+                "E"
+              ]
+            },
+            "answer": {
+              "word": "EKLEM"
+            },
+            "show": "EKLEM",
+            "explain": "Kemiklerin birleştiği yerlere eklem denir.",
+            "voice": "/video-hikaye/fb533/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb533/ses/x-c4-b05225485976.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Bölüm özeti",
+        "media": "/video-hikaye/fb533/s4.mp4",
+        "poster": "/video-hikaye/fb533/s4.jpg",
+        "duration": 26.9,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

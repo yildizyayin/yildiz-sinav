@@ -48,16 +48,20 @@ function plan(sid) {
   p.on('pageerror', (e) => console.log('ERR', e.message));
   await p.goto('file://' + path.join(__dirname, RENDER)); await p.evaluate(() => window.ready);
   ORIG = await p.evaluate(() => Object.fromEntries(Object.entries(window.S).map(([k, v]) => [k, v.d])));
+  // sound effects a scene asks for at picture times: [[t, 'whoosh'], …] (files in ./sfx, made by us)
+  const SFX = await p.evaluate(() => Object.fromEntries(Object.entries(window.S).map(([k, v]) => [k, v.sfx || []])));
   const timing = {};
   for (const sid of Object.keys(spec.scenes)) {
     if (only.length && !only.includes(sid)) continue;
     const P = plan(sid); const n = Math.round(P.D * FPS);
     timing[sid] = { duration: Math.round(P.D * 10) / 10, map: (t) => Math.round(P.toNew(t) * 10) / 10, pts: P.pts };
+    const fx = (SFX[sid] || []).map(([pt, name, vol]) => ({ file: path.join(__dirname, 'sfx', `${name}.wav`), a: P.toNew(pt), vol: vol ?? 1 })).filter((x) => fs.existsSync(x.file) && x.a < P.D);
     const inputs = [], filters = []; P.lines.forEach((l, k) => { inputs.push('-i', l.file); filters.push(`[${k + 1}:a]highpass=f=70,lowpass=f=8500:poles=2,lowpass=f=9500:poles=2,volume=-2dB,aresample=44100,afade=t=in:st=0:d=0.05,afade=t=out:st=${Math.max(0, l.b - l.a - 0.05).toFixed(3)}:d=0.05,adelay=${Math.round(l.a * 1000)}:all=1[v${k}]`); });
     const bed = `aevalsrc='0.02*sin(2*PI*196*t)*(0.7+0.3*sin(2*PI*0.13*t))+0.014*sin(2*PI*246.94*t)*(0.7+0.3*sin(2*PI*0.09*t+1))+0.011*sin(2*PI*293.66*t)':s=44100:d=${P.D.toFixed(2)}`;
-    const mix = `[0:a]lowpass=f=900,afade=t=in:d=1.2,afade=t=out:st=${(P.D - 1.2).toFixed(2)}:d=1.2[bed];${filters.join(';')};[bed]${P.lines.map((_, k) => `[v${k}]`).join('')}amix=inputs=${P.lines.length + 1}:normalize=0:duration=first,alimiter=limit=0.85[aout]`;
+    fx.forEach((x, j) => { inputs.push('-i', x.file); filters.push(`[${P.lines.length + 1 + j}:a]aresample=44100,volume=${(.55 * x.vol).toFixed(2)},adelay=${Math.round(x.a * 1000)}:all=1[x${j}]`); });
+    const mix = `[0:a]lowpass=f=900,afade=t=in:d=1.2,afade=t=out:st=${(P.D - 1.2).toFixed(2)}:d=1.2[bed];${filters.join(';')};[bed]${P.lines.map((_, k) => `[v${k}]`).join('')}${fx.map((_, j) => `[x${j}]`).join('')}amix=inputs=${P.lines.length + 1 + fx.length}:normalize=0:duration=first,alimiter=limit=0.85[aout]`;
     const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'lavfi', '-i', bed, ...inputs, '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
-      '-filter_complex', mix, '-map', `${P.lines.length + 1}:v`, '-map', '[aout]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '28', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '96k', '-shortest', path.join(outDir, `${sid}.mp4`)]);
+      '-filter_complex', mix, '-map', `${P.lines.length + 1 + fx.length}:v`, '-map', '[aout]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '28', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '96k', '-shortest', path.join(outDir, `${sid}.mp4`)]);
     ff.stderr.on('data', (d) => process.stderr.write(d));
     const done = new Promise((r) => ff.on('close', r));
     for (let i = 0; i < n; i++) {
