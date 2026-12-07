@@ -1,0 +1,326 @@
+{
+ "story": "fb533",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Topa vururken dizim büküldü, kollarım hareket etti. Bunu nasıl yapıyoruz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Kemiklerimiz ve kaslarımız birlikte çalışıyor olmalı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Evet! Bunu destek ve hareket sistemi sağlar: kemikler, eklemler ve kaslar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir soru: Kafatası kemiklerimizin arasındaki eklemler nasıldır?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Kafatası kemikleri arasındaki eklemler hareketsizdir; beynimizi korurlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Diz, dirsek ve omuzdaki eklemler hareketli; omurlar arasındakiler ise yarı hareketlidir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Yani her eklem aynı ölçüde hareket etmiyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence onlar da hareketli!"
+     ],
+     [
+      "N",
+      "Bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Kafatası kemikleri birbirine sıkıca bağlıdır ve hareket etmez. Bunlar hareketsiz eklemlerdir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Diz ve dirsek hareketli, omurlar arası ise yarı hareketli eklemdir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Kemikleri şekillerine göre de ayırırız: Uyluk kemiği uzun, el bileğindekiler kısa, kafatası kemikleri yassıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir elimizde kaç kemik var acaba?"
+     ],
+     [
+      "N",
+      "Yaklaşık yirmi yedi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Kaslar da üçe ayrılır: İskelet kası istediğimizde çalışır, düz kas ve kalp kası ise biz istemeden çalışır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Midemizdeki kaslar biz düşünmeden çalışıyor, değil mi?"
+     ],
+     [
+      "N",
+      "Evet, onlar düz kastır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Kemikler arasında kaygan bir doku daha var: kıkırdak. Burnumuzun ucunda ve kulak kepçemizde de bulunur."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Destek ve hareket sistemi kemik, eklem ve kaslardan oluşur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Eklemler hareketli, yarı hareketli ve hareketsiz olabilir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Kemikler uzun, kısa ve yassı olarak sınıflandırılır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "İskelet kası isteğimizle, düz kas ve kalp kası isteğimiz dışında çalışır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki hikâyede bu sistemin sağlığını koruyacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi yassı kemiğe örnektir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Dizimizdeki eklem nasıl bir eklemdir?"
+  ],
+  "c3": [
+   "N",
+   "Hadi hesaplayalım! Bir elimizde yaklaşık yirmi yedi kemik var. İki elimizde yaklaşık kaç kemik vardır?"
+  ],
+  "c4": [
+   "N",
+   "Harfleri sırala! Kemiklerin birleştiği yerlere ne denir?"
+  ],
+  "d1": [
+   "N",
+   "Sence kafatası kemikleri arasındaki eklemler nasıldır? Hareketsiz mi, yoksa hareketli mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Kafatası kemikleri yassı kemiklerdir. Uyluk kemiği uzun, el bileği kemikleri kısa kemiktir."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu hareketli. Diz eklemi hareketli bir eklemdir."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu elli dört. Yirmi yedi çarpı iki, elli dört eder."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu eklem. Kemiklerin birleştiği yerlere eklem denir."
+  ]
+ }
+}

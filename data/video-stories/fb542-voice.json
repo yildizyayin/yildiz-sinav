@@ -1,0 +1,318 @@
+{
+ "story": "fb542",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Pencereden güneş içeri doluyor, ama banyonun buzlu camından içerisi görünmüyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Tahta kapıdan ise hiç ışık geçmiyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Maddeler ışığı farklı geçirir. Fenerle deneyip sınıflandıralım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence buzlu cam, ışığı geçirme durumuna göre nasıl bir maddedir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Buzlu cam yarı saydamdır: Işığın bir kısmını geçirir, arkası net görünmez."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Yağlı kâğıt ve tül perde de yarı saydam maddelerdir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Işık geçiyor ama bulanık görünüyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence buzlu cam saydamdır!"
+     ],
+     [
+      "N",
+      "Bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Saydam maddeler ışığın neredeyse tamamını geçirir; arkaları net görünür. Pencere camı gibi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Buzlu camdan ise ışığın bir kısmı geçer, arkası bulanık görünür. Buzlu cam yarı saydamdır."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Üç grubu sıralayalım: Saydam maddeler ışığı geçirir: pencere camı, temiz su ve hava."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Yarı saydamlar ışığın bir kısmını geçiriyor: buzlu cam, yağlı kâğıt, tül perde."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Opak maddeler ise ışığı geçirmez: tahta, metal ve karton gibi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Perdeyi tülden kalın kumaşa değiştirirsek oda kararır!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Evet! Kalın kumaş opaktır. Bu yüzden yatak odalarında kalın perde kullanırız."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Saydam maddeler ışığı geçirir; arkaları net görünür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Yarı saydam maddeler ışığın bir kısmını geçirir; arkaları bulanık görünür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Opak maddeler ışığı geçirmez."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu özelliklere göre maddeleri sınıflandırabiliriz."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki hikâyede gölgenin nasıl oluştuğunu keşfedeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi opak bir maddedir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Işığın bir kısmını geçiren maddelere ne denir?"
+  ],
+  "c3": [
+   "N",
+   "Hadi hesaplayalım! Lambadan gelen yüz birim ışığın kırk birimi tül perdeden geçiyor. Kaç birimi geçmiyor?"
+  ],
+  "c4": [
+   "N",
+   "Harfleri sırala! Işığı hiç geçirmeyen maddelere ne denir?"
+  ],
+  "d1": [
+   "N",
+   "Sence buzlu cam nasıl bir maddedir? Saydam mı, yoksa yarı saydam mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Tahta opak bir maddedir; ışığı geçirmez."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu yarı saydam. Işığın bir kısmını geçiren maddelere yarı saydam madde denir."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu altmış. Yüzden kırkı çıkarınca altmış kalır."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu opak. Işığı geçirmeyen maddelere opak madde denir."
+  ]
+ }
+}

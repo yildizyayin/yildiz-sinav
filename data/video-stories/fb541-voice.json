@@ -1,0 +1,322 @@
+{
+ "story": "fb541",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Karanlık odada el fenerini yakınca ışık dümdüz bir yol çizdi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Belki de ışık köşeleri dönebiliyordur!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir deneyle görelim: Ortasında delik olan üç kartonu aynı hizaya dizip arkalarına bir mum koyuyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Şimdi ortadaki kartonu biraz kaydırırsak, ışık yine görünür mü?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Delikler aynı hizada değilse ışık geçemez."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Çünkü ışık doğrusal bir yol izler; kıvrılıp delikleri dolaşamaz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Işık dümdüz gidiyor, köşe dönmüyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence ışık yine geçer!"
+     ],
+     [
+      "N",
+      "Deneyelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bakın, ortadaki karton kayınca ışık artık görünmüyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Işık doğrusal bir yol izler; deliklerin etrafından dolaşamaz."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Işık, bir kaynaktan çıkınca her yönde doğrusal yollar izleyerek yayılır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Ampulün ışığı odanın her yerine dağılıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Işık kaynakları doğal ya da yapay olabilir: Güneş ve ateş böceği doğal, ampul ve el feneri yapay ışık kaynağıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Ay da parlıyor; o da ışık kaynağı mı?"
+     ],
+     [
+      "N",
+      "Hayır! Ay, Güneş’in ışığını yansıtır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Işık çok hızlıdır: Bir saniyede yaklaşık üç yüz bin kilometre yol alır."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Işık, kaynaktan çıkınca her yönde yayılır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Işık doğrusal bir yol izler."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Işık kaynakları doğal ya da yapay olabilir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Ay bir ışık kaynağı değildir; Güneş’in ışığını yansıtır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki hikâyede maddelerin ışığı nasıl geçirdiğine bakacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi doğal bir ışık kaynağıdır?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Işık, kaynaktan çıkınca her yönde nasıl bir yol izler?"
+  ],
+  "c3": [
+   "N",
+   "Harfleri sırala! Görmemizi sağlayan, Güneş’ten ve ampulden yayılan şeyin adı nedir?"
+  ],
+  "c4": [
+   "N",
+   "Hadi hesaplayalım! Işık bir saniyede yaklaşık üç yüz bin kilometre yol alır. İki saniyede yaklaşık kaç kilometre yol alır?"
+  ],
+  "d1": [
+   "N",
+   "Sence ortadaki karton kayarsa ışık yine görünür mü? Görünmez mi, yoksa görünür mü? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Güneş doğal bir ışık kaynağıdır. Ampul ve el feneri ise yapaydır."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu doğrusal. Işık her yönde doğrusal yollar izleyerek yayılır."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu ışık."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu altı yüz bin. Üç yüz bin çarpı iki, altı yüz bin kilometre eder."
+  ]
+ }
+}
