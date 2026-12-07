@@ -1,0 +1,80 @@
+{
+  "story": "td51",
+  "voices": {
+    "N": { "name": "Nibiru", "voice": "Charon", "style": "" },
+    "E": { "name": "Ela", "voice": "Leda", "style": "" },
+    "K": { "name": "Kaan", "voice": "Puck", "style": "" }
+  },
+  "scenes": {
+    "s1": [
+      { "at": [0, 6], "lines": [["N", "Günaydın çocuklar! Bu hafta geleneklerimizi tanıtıyoruz. Ela ve Kaan, siz ebru sanatını anlatacaksınız."]] },
+      { "at": [6, 10], "lines": [["K", "Hemen internetten ilk çıkan videoyu açalım!"]] },
+      { "at": [10, 15], "lines": [["N", "Dur bakalım Kaan. Dinlediğimiz ya da izlediğimiz her video, ses kaydı ya da belgesel bir materyaldir."]] },
+      { "at": [15.5, 19.5], "lines": [["E", "Ama o kadar çok materyal var ki! Hangisini seçeceğiz?"]] },
+      { "at": [19.5, 26], "lines": [["N", "İşte asıl soru bu! İyi bir dinleyici materyalini rastgele seçmez. Sizce işe nereden başlamalıyız?"]] }
+    ],
+    "s2a": [
+      { "at": [0, 5], "lines": [["N", "Harika seçim! Önce amacımızı belirleriz: Ne öğrenmek istiyoruz?"]] },
+      { "at": [5, 10], "lines": [["E", "Ebrunun nasıl yapıldığını ve nereden geldiğini öğrenmek istiyoruz."]] },
+      { "at": [10, 16], "lines": [["N", "Amacımız belli olunca aramamızı da ona göre yaparız: ebru sanatı nasıl yapılır, tarihi nedir?"]] }
+    ],
+    "s2b": [
+      { "at": [0, 4], "lines": [["K", "İlk çıkan videoyu açtım!"], ["N", "Bakalım ne çıktı?"]] },
+      { "at": [4, 10], "lines": [["K", "Aaa, bu bir boya reklamı! Ebruyla hiç ilgisi yok."]] },
+      { "at": [10, 16], "lines": [["N", "İlk çıkan her zaman amacımıza uygun olmayabilir. Önce amacımızı belirlemeliyiz: Ne öğrenmek istiyoruz?"]] }
+    ],
+    "s2c": [
+      { "at": [0, 4], "lines": [["E", "En çok izlenen videoyu açalım, o en iyisidir!"], ["N", "Emin misin? Bakalım."]] },
+      { "at": [4, 10], "lines": [["N", "Bu video çok izlenmiş ama ebru hakkında değil; bir şaka videosu."]] },
+      { "at": [10, 16], "lines": [["N", "Çok izlenmek, bir materyalin amacımıza uygun olduğunu göstermez. Önce amacımızı belirlemeliyiz."]] }
+    ],
+    "s3": [
+      { "at": [0, 6], "lines": [["N", "Aramamız üç materyal buldu. Şimdi onları dedektif gibi inceleyelim."]] },
+      { "at": [6, 12], "lines": [["E", "Birincisi: bir sanat müzesinin hazırladığı, sekiz dakikalık bir ebru belgeseli."]] },
+      { "at": [12, 18], "lines": [["K", "İkincisi: Şok! Ebrunun kimsenin bilmediği sırrı! Kimin hazırladığı belli değil, kırk beş dakika sürüyor."]] },
+      { "at": [18.4, 24], "lines": [["N", "Üçüncüsü: üniversitedeki uzmanlar için hazırlanmış, iki saatlik bir konferans."]] },
+      { "at": [24, 30], "lines": [["N", "Seçerken dört soru sorarız: Amacıma uygun mu? Kim hazırlamış, güvenilir mi? Yaşıma uygun mu? Süresi yeterli mi?"]] },
+      { "at": [30.4, 36], "lines": [["K", "Hepsi ebru hakkında. Ama hangisi bizim için en uygunu?"]] }
+    ],
+    "s4b": [
+      { "at": [0, 4], "lines": [["K", "Şok başlıklı videoyu seçelim, çok merak ettim!"], ["N", "Merak güzel ama bakalım."]] },
+      { "at": [4, 10], "lines": [["N", "Bağıran başlıklar çoğu zaman tıklanmak için yazılır. Üstelik kimin hazırladığı belli değil."]] },
+      { "at": [10, 16], "lines": [["N", "Güvenilir bir kaynağın hazırladığı materyali seçmek daha doğru olur. Gelin, belgeseli seçelim."]] }
+    ],
+    "s4c": [
+      { "at": [0, 4], "lines": [["E", "Uzmanların konferansı en bilgilisi olmalı!"], ["N", "Bilgili, ama bakalım."]] },
+      { "at": [4, 10], "lines": [["N", "Bu konferans uzmanlar için hazırlanmış; iki saat sürüyor ve içinde çok zor kelimeler var."]] },
+      { "at": [10, 16], "lines": [["N", "Materyal yaşımıza ve zamanımıza da uygun olmalı. Gelin, belgeseli seçelim."]] }
+    ],
+    "s4a": [
+      { "at": [0, 6], "lines": [["N", "Doğru seçim! Belgesel amacımıza uygun, güvenilir bir kaynaktan, yaşınıza uygun ve süresi yeterli."]] },
+      { "at": [6, 12], "lines": [["E", "İzlerken önemli yerleri not alalım: Ebru, su üzerine boyayla yapılan bir sanattır."]] },
+      { "at": [12, 18], "lines": [["K", "Ben de şunu yazdım: Türk ebru sanatı UNESCO listesinde yer alıyor!"]] },
+      { "at": [18.4, 25], "lines": [["N", "Aferin! Materyal seçmek bir süreçtir: Önce amacı belirler, sonra materyalleri karşılaştırır, en uygununu seçeriz."]] },
+      { "at": [25.4, 32], "lines": [["E", "Notlarımız hazır! Artık sunumumuzu hazırlayabiliriz."]] }
+    ],
+    "s5": [
+      { "at": [1, 5], "caption": false, "lines": [["N", "Neler öğrendik? Dinlemeden ya da izlemeden önce amacımızı belirleriz."]] },
+      { "at": [5, 9], "caption": false, "lines": [["N", "Materyalin amacımıza uygun olup olmadığına bakarız."]] },
+      { "at": [9, 13], "caption": false, "lines": [["N", "Kimin hazırladığına bakarak güvenilir olanı seçeriz."]] },
+      { "at": [13, 17], "caption": false, "lines": [["N", "Yaşımıza ve zamanımıza uygun olanı tercih ederiz."]] },
+      { "at": [17, 24], "lines": [["N", "İyi bir dinleyici, ne dinleyeceğini bilerek seçer. Bir sonraki hikâyede görüşmek üzere!"]] }
+    ]
+  },
+  "clips": {
+    "c1": ["N", "Harfleri sırala! Dinlediğimiz ya da izlediğimiz video, ses kaydı ya da belgesele ne denir?"],
+    "c2": ["N", "Boşluğu doldur: Bir materyalin güvenilir olup olmadığını anlamak için neye bakarız?"],
+    "c3": ["N", "Hadi hesaplayalım! Hazırlık için otuz dakikanız var. Sekiz dakikalık belgeseli izlerseniz, not almaya kaç dakika kalır?"],
+    "c4": ["N", "Ela ile Kaan belgeseli neden seçti? Sence en iyi gerekçe hangisi?"],
+    "c5": ["N", "Materyal seçme adımlarını doğru sıraya koy!"],
+    "c6": ["N", "İşlem zamanı! Belgesel sekiz dakika. Ela ile Kaan onu iki kez izleyecek ve her izleyişten sonra üç dakika not alacak. Toplam kaç dakika sürer?"],
+    "d1": ["N", "Sence işe nereden başlamalıyız? İlk çıkan videoyu açmak mı, önce amacımızı belirlemek mi, yoksa en çok izlenen videoyu açmak mı? Seçimini yap!"],
+    "d2": ["N", "Sence Ela ile Kaan hangi materyali seçmeli? Belgeseli mi, şok başlıklı videoyu mu, yoksa uzun konferansı mı?"],
+    "x-c1": ["N", "Doğrusu materyal. Dinlediğimiz ya da izlediğimiz video, ses kaydı, belgesel ya da konuşmanın her biri bir materyaldir."],
+    "x-c2": ["N", "Doğrusu kimin. Bir materyali kimin hazırladığına bakarız; bilinen ve güvenilir bir kaynak daha doğru bilgi verir."],
+    "x-c3": ["N", "Doğrusu yirmi iki. Otuzdan sekizi çıkarınca yirmi iki dakika kalır."],
+    "x-c4": ["N", "Belgesel amaca uygun, güvenilir bir kaynaktan, yaşa uygun ve süresi yeterli olduğu için seçildi. Kısa, heyecanlı ya da çok izlenen olmak tek başına yeterli değildir."],
+    "x-c5": ["N", "Doğru sıra şöyle: Önce amacını belirle, sonra materyalleri karşılaştır, en uygununu seç ve dinlerken not al."],
+    "x-c6": ["N", "Sekiz çarpı iki, on altı dakika eder. Not almak da üç çarpı iki, altı dakika. On altı artı altı, yirmi iki dakika eder."]
+  }
+}
