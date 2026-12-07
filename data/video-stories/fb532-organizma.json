@@ -1,0 +1,214 @@
+{
+  "id": "vstory_fb532_organizma",
+  "outcomeCode": "FB.5.3.2",
+  "gradeLevel": 5,
+  "title": "Hücreden Organizmaya",
+  "summary": "Kaan, küçücük hücrelerden nasıl kocaman bir canlı oluştuğunu merak ediyor; hücre, doku, organ, sistem ve organizma düzeylerini keşfediyorlar. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim animasyonudur; ölçekler gösterim amaçlıdır.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Küçücük hücreler",
+        "media": "/video-hikaye/fb532/s1.mp4",
+        "poster": "/video-hikaye/fb532/s1.jpg",
+        "duration": 18,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence kalp hangi düzeydedir?",
+          "options": [
+            {
+              "id": "organ",
+              "text": "Organ",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "tissue",
+              "text": "Doku",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb532/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Kalp bir organ",
+        "media": "/video-hikaye/fb532/s2a.mp4",
+        "poster": "/video-hikaye/fb532/s2a.jpg",
+        "duration": 16.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Doku mu?",
+        "media": "/video-hikaye/fb532/s2b.mp4",
+        "poster": "/video-hikaye/fb532/s2b.jpg",
+        "duration": 15.3,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Hücreden organizmaya",
+        "media": "/video-hikaye/fb532/s3.mp4",
+        "poster": "/video-hikaye/fb532/s3.jpg",
+        "duration": 26.2,
+        "cues": [
+          {
+            "id": "c4",
+            "at": 3.8,
+            "rewindTo": 0,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Benzer yapıdaki ve aynı görevi yapan hücrelerin topluluğuna [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "doku"
+                  ]
+                }
+              }
+            },
+            "show": "doku",
+            "explain": "Benzer yapıdaki ve aynı görevi yapan hücrelerin topluluğuna doku denir.",
+            "voice": "/video-hikaye/fb532/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb532/ses/x-c4-f67c7f21fc91.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 9.6,
+            "rewindTo": 4.0,
+            "kind": "CHOICE",
+            "prompt": "Hangisi bir doku örneğidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kalp"
+                },
+                {
+                  "key": "B",
+                  "text": "Kas dokusu"
+                },
+                {
+                  "key": "C",
+                  "text": "Dolaşım sistemi"
+                },
+                {
+                  "key": "D",
+                  "text": "İnsan"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Kas dokusu",
+            "explain": "Kas dokusu bir dokudur; kalp organ, dolaşım sistem, insan ise organizmadır.",
+            "voice": "/video-hikaye/fb532/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb532/ses/x-c2-6e73dd48f3cf.mp3"
+          },
+          {
+            "id": "c1",
+            "at": 20.3,
+            "rewindTo": 0,
+            "kind": "SEQUENCE",
+            "prompt": "Düzeyleri küçükten büyüğe doğru sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "organ"
+                },
+                {
+                  "id": "w1",
+                  "text": "hücre"
+                },
+                {
+                  "id": "w5",
+                  "text": "organizma"
+                },
+                {
+                  "id": "w2",
+                  "text": "doku"
+                },
+                {
+                  "id": "w4",
+                  "text": "sistem"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4",
+                "w5"
+              ]
+            },
+            "show": "hücre → doku → organ → sistem → organizma",
+            "explain": "Hücreler dokuyu, dokular organı, organlar sistemi, sistemler de organizmayı oluşturur.",
+            "voice": "/video-hikaye/fb532/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb532/ses/x-c1-00eb2b389d6c.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 25.3,
+            "rewindTo": 4.0,
+            "kind": "LETTERS",
+            "prompt": "Kalp, mide ve akciğer hangi düzeydedir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "G",
+                "O",
+                "N",
+                "R",
+                "A"
+              ]
+            },
+            "answer": {
+              "word": "ORGAN"
+            },
+            "show": "ORGAN",
+            "explain": "Kalp, mide ve akciğer birer organdır.",
+            "voice": "/video-hikaye/fb532/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb532/ses/x-c3-3c2c0e3818df.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb532/s4.mp4",
+        "poster": "/video-hikaye/fb532/s4.jpg",
+        "duration": 26.4,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
