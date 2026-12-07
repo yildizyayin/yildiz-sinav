@@ -24,8 +24,12 @@ jobs:
           node-version: 22
       - name: Seslendir
         env:
-          GEMINI_API_KEY: ${{ secrets.PROD_GEMINI_API_KEY }}
+          # owner (7 Dec 2026): voice work runs on its own prepaid project when TTS_GEMINI_API_KEY is set, so it never
+          # shares quota or spend with live Nibiru; otherwise the old key is used. Only which one is printed, never the key.
+          GEMINI_API_KEY: ${{ secrets.TTS_GEMINI_API_KEY || secrets.PROD_GEMINI_API_KEY }}
+          TTS_KEY_SOURCE: ${{ secrets.TTS_GEMINI_API_KEY != '' && 'TTS_GEMINI_API_KEY (ayrı, ön ödemeli proje)' || 'PROD_GEMINI_API_KEY (canlı anahtar)' }}
         run: |
+          echo "Kullanılan anahtar: $TTS_KEY_SOURCE"
           for spec in data/video-stories/*-voice.json; do
             name=$(basename "$spec" -voice.json)
             node scripts/video-stories/voice.mjs "$spec" "voice-out/$name"
