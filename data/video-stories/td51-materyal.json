@@ -19,12 +19,12 @@
         "title": "Ödev zamanı",
         "media": "/video-hikaye/td51/s1.mp4",
         "poster": "/video-hikaye/td51/s1.jpg",
-        "duration": 30.6,
+        "duration": 30,
         "cues": [
           {
             "id": "c1",
-            "at": 18.2,
-            "rewindTo": 10.6,
+            "at": 20.6,
+            "rewindTo": 11.1,
             "kind": "LETTERS",
             "prompt": "Dinlediğimiz ya da izlediğimiz video, ses kaydı ya da belgesele ne denir? Harflerden kelimeyi kur.",
             "public": {
@@ -78,7 +78,7 @@
         "title": "Önce amaç",
         "media": "/video-hikaye/td51/s2a.mp4",
         "poster": "/video-hikaye/td51/s2a.jpg",
-        "duration": 17.4,
+        "duration": 16.9,
         "next": "s3",
         "cues": []
       },
@@ -86,7 +86,7 @@
         "title": "İlk çıkan video",
         "media": "/video-hikaye/td51/s2b.mp4",
         "poster": "/video-hikaye/td51/s2b.jpg",
-        "duration": 16.3,
+        "duration": 15.9,
         "next": "s3",
         "cues": []
       },
@@ -107,7 +107,7 @@
           {
             "id": "c2",
             "at": 18.2,
-            "rewindTo": 5.0,
+            "rewindTo": 4.2,
             "kind": "CLOZE",
             "prompt": "Boşluğu doldur.",
             "public": {
@@ -129,8 +129,8 @@
           },
           {
             "id": "c3",
-            "at": 34.0,
-            "rewindTo": 5.0,
+            "at": 37.1,
+            "rewindTo": 4.2,
             "kind": "NUMBER",
             "prompt": "Hazırlık için 30 dakikanız var. 8 dakikalık belgeseli izlerseniz not almaya kaç dakika kalır?",
             "public": {
@@ -199,7 +199,7 @@
         "cues": [
           {
             "id": "c4",
-            "at": 15.1,
+            "at": 13.1,
             "rewindTo": 0,
             "kind": "CHOICE",
             "prompt": "Ela ile Kaan belgeseli neden seçti? En iyi gerekçe hangisidir?",
@@ -233,8 +233,8 @@
           },
           {
             "id": "c5",
-            "at": 24.0,
-            "rewindTo": 15.3,
+            "at": 22.5,
+            "rewindTo": 13.2,
             "kind": "SEQUENCE",
             "prompt": "Materyal seçme adımlarını doğru sıraya koy: parçalara sırayla dokun.",
             "public": {
@@ -272,8 +272,8 @@
           },
           {
             "id": "c6",
-            "at": 27.7,
-            "rewindTo": 24.2,
+            "at": 25.5,
+            "rewindTo": 22.7,
             "kind": "STEPS",
             "prompt": "Belgesel 8 dakika. Ela ile Kaan onu 2 kez izleyecek ve her izleyişten sonra 3 dakika not alacak. Toplam kaç dakika sürer?",
             "public": {
