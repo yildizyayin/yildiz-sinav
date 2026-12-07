@@ -1,0 +1,214 @@
+{
+  "id": "vstory_fb531_hucre",
+  "outcomeCode": "FB.5.3.1",
+  "gradeLevel": 5,
+  "title": "Bitki ve Hayvan Hücresi",
+  "summary": "Ela soğan zarına, Kaan yanak hücresine mikroskopla bakıyor; bitki ve hayvan hücrelerini karşılaştırıyorlar. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim animasyonudur; ölçekler gösterim amaçlıdır.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Mikroskop başında",
+        "media": "/video-hikaye/fb531/s1.mp4",
+        "poster": "/video-hikaye/fb531/s1.jpg",
+        "duration": 18.9,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence bitki hücresinin köşeli şeklini ne veriyor?",
+          "options": [
+            {
+              "id": "nucleus",
+              "text": "Çekirdek",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            },
+            {
+              "id": "wall",
+              "text": "Hücre duvarı",
+              "to": "s2a",
+              "fit": "RIGHT"
+            }
+          ],
+          "voice": "/video-hikaye/fb531/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Hücre duvarı",
+        "media": "/video-hikaye/fb531/s2a.mp4",
+        "poster": "/video-hikaye/fb531/s2a.jpg",
+        "duration": 16,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Çekirdek mi?",
+        "media": "/video-hikaye/fb531/s2b.mp4",
+        "poster": "/video-hikaye/fb531/s2b.jpg",
+        "duration": 14.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Hücrenin yapısı",
+        "media": "/video-hikaye/fb531/s3.mp4",
+        "poster": "/video-hikaye/fb531/s3.jpg",
+        "duration": 28.7,
+        "cues": [
+          {
+            "id": "c2",
+            "at": 5.1,
+            "rewindTo": 0,
+            "kind": "LETTERS",
+            "prompt": "Hücrenin yönetim merkezi olan yapının adı nedir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "R",
+                "Ç",
+                "K",
+                "E",
+                "D",
+                "İ",
+                "E",
+                "K"
+              ]
+            },
+            "answer": {
+              "word": "ÇEKİRDEK"
+            },
+            "show": "ÇEKİRDEK",
+            "explain": "Çekirdek hücrenin yönetim merkezidir; hem bitki hem hayvan hücresinde bulunur.",
+            "voice": "/video-hikaye/fb531/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb531/ses/x-c2-9abc6fcebc64.mp3"
+          },
+          {
+            "id": "c1",
+            "at": 15.7,
+            "rewindTo": 8.5,
+            "kind": "CHOICE",
+            "prompt": "Hangisi yalnızca bitki hücresinde bulunur?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Çekirdek"
+                },
+                {
+                  "key": "B",
+                  "text": "Hücre zarı"
+                },
+                {
+                  "key": "C",
+                  "text": "Kloroplast"
+                },
+                {
+                  "key": "D",
+                  "text": "Sitoplazma"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Kloroplast",
+            "explain": "Kloroplast yalnızca bitki hücresinde bulunur; bitki besinini orada üretir.",
+            "voice": "/video-hikaye/fb531/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb531/ses/x-c1-fa26f649bdfe.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 21.4,
+            "rewindTo": 0,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Bitki hücresine şekil veren ve onu koruyan yapı hücre [b1]."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "duvarı",
+                    "duvarıdır",
+                    "duvar"
+                  ]
+                }
+              }
+            },
+            "show": "hücre duvarı",
+            "explain": "Bitki hücresine şekil veren ve onu koruyan yapı hücre duvarıdır.",
+            "voice": "/video-hikaye/fb531/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb531/ses/x-c3-4f0f83d08ead.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 27.7,
+            "rewindTo": 21.6,
+            "kind": "SEQUENCE",
+            "prompt": "Mikroskopla inceleme adımlarını sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Kaba ayarla netleştir."
+                },
+                {
+                  "id": "w1",
+                  "text": "Preparatı tablaya koy."
+                },
+                {
+                  "id": "w4",
+                  "text": "İnce ayarla netleştir."
+                },
+                {
+                  "id": "w2",
+                  "text": "En küçük büyütmeyi seç."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Tablaya koy → küçük büyütme → kaba ayar → ince ayar",
+            "explain": "Önce preparat konur, küçük büyütme seçilir, kaba ayarla sonra ince ayarla netleştirilir.",
+            "voice": "/video-hikaye/fb531/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb531/ses/x-c4-70c0cd88d6ed.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb531/s4.mp4",
+        "poster": "/video-hikaye/fb531/s4.jpg",
+        "duration": 26.3,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
