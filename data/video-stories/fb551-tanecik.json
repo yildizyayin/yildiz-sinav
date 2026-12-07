@@ -1,0 +1,193 @@
+{
+  "id": "vstory_fb551_tanecik",
+  "outcomeCode": "FB.5.5.1",
+  "gradeLevel": 5,
+  "title": "Taneciklerin Dünyası",
+  "summary": "Ela suya şeker atıyor, şeker kayboluyor! Büyüteçle maddenin içine bakıp taneciklerin boşluklu ve hareketli yapısını keşfediyorlar. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Taneciklerin Dünyası",
+        "media": "/video-hikaye/fb551/s1.mp4",
+        "poster": "/video-hikaye/fb551/s1.jpg",
+        "duration": 19.2,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence şekerin tanecikleri nereye gitti?",
+          "options": [
+            {
+              "id": "gone",
+              "text": "Yok oldu",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            },
+            {
+              "id": "gaps",
+              "text": "Su tanecikleri arasındaki boşluklara dağıldı",
+              "to": "s2a",
+              "fit": "RIGHT"
+            }
+          ],
+          "voice": "/video-hikaye/fb551/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb551/s2a.mp4",
+        "poster": "/video-hikaye/fb551/s2a.jpg",
+        "duration": 15.2,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb551/s2b.mp4",
+        "poster": "/video-hikaye/fb551/s2b.jpg",
+        "duration": 14.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb551/s3.mp4",
+        "poster": "/video-hikaye/fb551/s3.jpg",
+        "duration": 36.7,
+        "cues": [
+          {
+            "id": "c2",
+            "at": 7.8,
+            "rewindTo": 0,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Maddeler çok küçük [b1] oluşur."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "taneciklerden",
+                    "tanecik",
+                    "taneciklerdan"
+                  ]
+                }
+              }
+            },
+            "show": "taneciklerden",
+            "explain": "Maddeler gözle göremeyeceğimiz kadar küçük taneciklerden oluşur.",
+            "voice": "/video-hikaye/fb551/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb551/ses/x-c2-252fd48b4039.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 14.6,
+            "rewindTo": 8.0,
+            "kind": "NUMBER",
+            "prompt": "100 mL suya 20 mL şeker eklenince toplam 115 mL oldu. Beklenenden kaç mL az?",
+            "public": {
+              "unit": "mL"
+            },
+            "answer": {
+              "numeric": {
+                "value": 5,
+                "tolerance": 0
+              }
+            },
+            "show": "5 mL",
+            "explain": "100 + 20 = 120; 120 − 115 = 5. Şeker tanecikleri boşluklara yerleşti.",
+            "voice": "/video-hikaye/fb551/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb551/ses/x-c4-f7504b4cb974.mp3"
+          },
+          {
+            "id": "c1",
+            "at": 29.7,
+            "rewindTo": 23.9,
+            "kind": "CHOICE",
+            "prompt": "Taneciklerin en serbest hareket ettiği hâl hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Katı"
+                },
+                {
+                  "key": "B",
+                  "text": "Sıvı"
+                },
+                {
+                  "key": "C",
+                  "text": "Gaz"
+                },
+                {
+                  "key": "D",
+                  "text": "Hepsi aynı"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Gaz",
+            "explain": "Gazlarda tanecikler çok uzak ve hızlıdır; her yöne serbestçe hareket eder.",
+            "voice": "/video-hikaye/fb551/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb551/ses/x-c1-ff0f8f49dd40.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 35.7,
+            "rewindTo": 29.9,
+            "kind": "LETTERS",
+            "prompt": "Şeker tanecikleri su tanecikleri arasındaki neye yerleşir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "L",
+                "Ş",
+                "O",
+                "B",
+                "K",
+                "U"
+              ]
+            },
+            "answer": {
+              "word": "BOŞLUK"
+            },
+            "show": "BOŞLUK",
+            "explain": "Tanecikler arasında boşluk vardır.",
+            "voice": "/video-hikaye/fb551/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb551/ses/x-c3-c09253cb0101.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb551/s4.mp4",
+        "poster": "/video-hikaye/fb551/s4.jpg",
+        "duration": 27.1,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
