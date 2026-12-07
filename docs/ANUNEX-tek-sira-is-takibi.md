@@ -752,6 +752,8 @@ Dış öneri üzerine 360 px'te kontrol edildi; tespitler doğrulandı. Yapılac
 - **Sınavda çıkma olasılığı:** Yüzde verilmez. Yeni programa göre yapılan merkezi sınavlar çıktıkça (2027 ve sonrası) gerçek veriye dayanan derece ("Sık / Ara sıra / Nadir") ile doldurulur; o zamana kadar boş kalır.
 - **Pilot:** Tek kazanım, farklı biçimlerde 10 soru; sahip inceler, beğenirse aynı kalıpla kazanım kazanım ilerlenir.
 - **Kapılar aynen geçerli:** Üretilen soru İNCELEME durumunda bekler; insan onayı olmadan öğrenciye açılmaz. Telif/RESTRICTED kuralları değişmez.
+- **Toplu onay (sahip kararı, 7 Aralık 20:46):** Soru soru onay yerine kazanım bazlı toplu onay ekranı. Bekleyen sorular tek sayfada kısa kartlar hâlinde (soru, şıklar, doğru şık, kısa çözüm, makine kontrol sonuçları: cevap anahtarının ikinci bağımsız çözümü, benzer soru, sınıf düzeyi). Kontrolden geçenler işaretli, takılanlar işaretsiz ve uyarılı gelir; sahip göz gezdirir, beğenmediklerinin işaretini kaldırır, "Seçilenleri onayla" ile hepsini onaylar. İşaretsizler düzeltme kuyruğuna ya da toplu redde. Her toplu onay kim/ne zaman/hangi sorular olarak kaydedilir; sonradan hatalı çıkan soru tek tıkla geri çekilir ve kitap/teste bir daha girmez. Onay yine insan kararıdır (kapı gevşetilmedi, sayfa sayfa verilir). Videolarla paralel, 8 Aralık'tan itibaren yapılır.
+- **Ödevde öğretmen onayı:** Öğretmenin ödev verirken gördüğü soru o kurumun kullanımı için yeterli sayılır (kapsam: kurum). Dejavu toplu baskısından önce kurum yetkilisi örnek kitaba "baskıya onay" verir.
 - **Durum (7 Aralık, canlı salt okuma):** 312 onaylı, 3.093 incelemede soru. Dejavu ve Sıfır Hata kitapçığı onaylı soru sayısına bağlı.
 
 ### Sahipten beklenenler
