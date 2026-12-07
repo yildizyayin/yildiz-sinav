@@ -113,8 +113,14 @@ jobs:
       - name: Load game packs (owner 3 Dec 2026)
         run: |
           mkdir -p tmp
-          node scripts/oyun-paketleri-sql.mjs > tmp/oyun-paketleri.sql
-          npx wrangler d1 execute DB --remote --file tmp/oyun-paketleri.sql --config wrangler.tanitim.resolved.json
+          rm -rf tmp/oyun-paketleri
+          node scripts/oyun-paketleri-sql.mjs --parca tmp/oyun-paketleri
+          for f in tmp/oyun-paketleri/*.sql; do
+            echo "== $f"
+            # The statements are idempotent, so a part that failed is simply run again once.
+            npx wrangler d1 execute DB --remote --file "$f" --config wrangler.tanitim.resolved.json \
+              || { sleep 10; npx wrangler d1 execute DB --remote --file "$f" --config wrangler.tanitim.resolved.json; }
+          done
 
       - name: Deploy the showcase Worker
         run: npx wrangler deploy --config wrangler.tanitim.resolved.json --var RELEASE_SHA:${{ github.sha }}
