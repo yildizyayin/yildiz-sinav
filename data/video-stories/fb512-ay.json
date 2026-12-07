@@ -1,0 +1,312 @@
+{
+  "id": "vstory_fb512_ay",
+  "outcomeCode": "FB.5.1.2",
+  "gradeLevel": 5,
+  "title": "Ay’ın Sırları",
+  "summary": "Nibiru Hoca, Ela ve Kaan bir gece gözleminde Ay’ın ışığını, özelliklerini ve neden hep aynı yüzünü gördüğümüzü bilim insanları gibi çıkarıyor. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim animasyonudur; ölçekler gerçek değildir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Gece gözlemi",
+        "media": "/video-hikaye/fb512/s1.mp4",
+        "poster": "/video-hikaye/fb512/s1.jpg",
+        "duration": 23.6,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 15.3,
+            "rewindTo": 0,
+            "kind": "LETTERS",
+            "prompt": "Ay, Dünya’nın tek doğal neyidir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "D",
+                "U",
+                "Y",
+                "U"
+              ]
+            },
+            "answer": {
+              "word": "UYDU"
+            },
+            "show": "UYDU",
+            "explain": "Ay, Dünya’nın tek doğal uydusudur; Dünya’nın etrafında dolanır.",
+            "voice": "/video-hikaye/fb512/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb512/ses/x-c1-22ff7544a945.mp3"
+          }
+        ],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence Ay’ın ışığı nereden geliyor?",
+          "options": [
+            {
+              "id": "own",
+              "text": "Ay’ın kendi ışığı var",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            },
+            {
+              "id": "sun",
+              "text": "Güneş’in ışığını yansıtıyor",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "earth",
+              "text": "Dünya’nın ışığını yansıtıyor",
+              "to": "s2c",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb512/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Ay ışığı yansıtır",
+        "media": "/video-hikaye/fb512/s2a.mp4",
+        "poster": "/video-hikaye/fb512/s2a.jpg",
+        "duration": 13.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Ay ışık üretir mi?",
+        "media": "/video-hikaye/fb512/s2b.mp4",
+        "poster": "/video-hikaye/fb512/s2b.jpg",
+        "duration": 14.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2c": {
+        "title": "Dünya’nın ışığı mı?",
+        "media": "/video-hikaye/fb512/s2c.mp4",
+        "poster": "/video-hikaye/fb512/s2c.jpg",
+        "duration": 16.4,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Ay’da bir gün",
+        "media": "/video-hikaye/fb512/s3.mp4",
+        "poster": "/video-hikaye/fb512/s3.jpg",
+        "duration": 40.7,
+        "cues": [
+          {
+            "id": "c2",
+            "at": 11.2,
+            "rewindTo": 3.9,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Ay’da [b1] olmadığı için gökyüzü gündüz bile siyah görünür."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "atmosfer",
+                    "hava",
+                    "atmosferi",
+                    "havası"
+                  ]
+                }
+              }
+            },
+            "show": "atmosfer (hava)",
+            "explain": "Ay’da hava yoktur; ışığı saçacak hava olmadığı için gökyüzü gündüz bile siyah görünür.",
+            "voice": "/video-hikaye/fb512/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb512/ses/x-c2-5edba31201f9.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 32.8,
+            "rewindTo": 26.0,
+            "kind": "NUMBER",
+            "prompt": "Dünya’da 60 N ağırlığındaki bir çanta, Ay’da yaklaşık kaç N gelir? Sonucu yaz.",
+            "public": {
+              "unit": "N"
+            },
+            "answer": {
+              "numeric": {
+                "value": 10,
+                "tolerance": 0
+              }
+            },
+            "show": "yaklaşık 10 N",
+            "explain": "Ay’ın çekimi Dünya’nınkinin yaklaşık altıda biridir: 60 ÷ 6 = 10.",
+            "voice": "/video-hikaye/fb512/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb512/ses/x-c3-1ce18c30d009.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 38.9,
+            "rewindTo": 3.9,
+            "kind": "CHOICE",
+            "prompt": "Ay’daki ayak izleri milyonlarca yıl bozulmadan kalabilir. Bunun nedeni hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Ay’ın toprağı taş gibi serttir."
+                },
+                {
+                  "key": "B",
+                  "text": "Ay’da hava, rüzgâr ve yağmur yoktur."
+                },
+                {
+                  "key": "C",
+                  "text": "Ay’da hiç ışık yoktur."
+                },
+                {
+                  "key": "D",
+                  "text": "Ay’da her zaman gecedir."
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Ay’da hava, rüzgâr ve yağmur yoktur.",
+            "explain": "Atmosfer olmadığı için izleri silecek rüzgâr, yağmur ya da su yoktur; izler çok uzun süre kalır.",
+            "voice": "/video-hikaye/fb512/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb512/ses/x-c4-e303a66a0f7b.mp3"
+          }
+        ],
+        "decision": {
+          "id": "d2",
+          "prompt": "Neden Ay’ın hep aynı yüzünü görürüz?",
+          "options": [
+            {
+              "id": "still",
+              "text": "Ay kendi ekseni etrafında hiç dönmez",
+              "to": "s4b",
+              "fit": "MISCONCEPTION"
+            },
+            {
+              "id": "equal",
+              "text": "Ay’ın dönmesi ile dolanması aynı sürede olur",
+              "to": "s4a",
+              "fit": "RIGHT"
+            }
+          ],
+          "voice": "/video-hikaye/fb512/ses/d2.mp3"
+        }
+      },
+      "s4b": {
+        "title": "Ay hiç dönmese?",
+        "media": "/video-hikaye/fb512/s4b.mp4",
+        "poster": "/video-hikaye/fb512/s4b.jpg",
+        "duration": 17.8,
+        "cues": [],
+        "next": "s4a"
+      },
+      "s4a": {
+        "title": "Dönme ve dolanma",
+        "media": "/video-hikaye/fb512/s4a.mp4",
+        "poster": "/video-hikaye/fb512/s4a.jpg",
+        "duration": 33.5,
+        "cues": [
+          {
+            "id": "c5",
+            "at": 17.8,
+            "rewindTo": 11.3,
+            "kind": "SEQUENCE",
+            "prompt": "Cümleyi tamamla: parçalara doğru sırayla dokun.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "dolanırken"
+                },
+                {
+                  "id": "w1",
+                  "text": "Ay,"
+                },
+                {
+                  "id": "w4",
+                  "text": "kendi ekseni etrafında da döner."
+                },
+                {
+                  "id": "w2",
+                  "text": "Dünya’nın etrafında"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Ay, Dünya’nın etrafında dolanırken kendi ekseni etrafında da döner.",
+            "explain": "Ay iki hareket yapar: Dünya’nın etrafında dolanır ve kendi ekseni etrafında döner.",
+            "voice": "/video-hikaye/fb512/ses/c5.mp3",
+            "explainVoice": "/video-hikaye/fb512/ses/x-c5-342bb66d5def.mp3"
+          },
+          {
+            "id": "c6",
+            "at": 26.2,
+            "rewindTo": 18.0,
+            "kind": "STEPS",
+            "prompt": "Ay, 27 günde kendi etrafında yaklaşık 360° döner. 9 günde yaklaşık kaç derece döner? İşlem yap.",
+            "public": {
+              "steps": [
+                {
+                  "id": "t1",
+                  "prompt": "27 ÷ 9 ="
+                },
+                {
+                  "id": "t2",
+                  "prompt": "360 ÷ (bulduğun sayı) ="
+                }
+              ]
+            },
+            "answer": {
+              "steps": {
+                "t1": {
+                  "numeric": {
+                    "value": 3
+                  }
+                },
+                "t2": {
+                  "numeric": {
+                    "value": 120
+                  }
+                }
+              }
+            },
+            "show": "27 ÷ 9 = 3 · 360 ÷ 3 = 120°",
+            "explain": "9 gün, 27 günün üçte biridir. 360 derecenin üçte biri de 120 derecedir.",
+            "voice": "/video-hikaye/fb512/ses/c6.mp3",
+            "explainVoice": "/video-hikaye/fb512/ses/x-c6-b19c00ea59b0.mp3"
+          }
+        ],
+        "next": "s5"
+      },
+      "s5": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb512/s5.mp4",
+        "poster": "/video-hikaye/fb512/s5.jpg",
+        "duration": 31.6,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
