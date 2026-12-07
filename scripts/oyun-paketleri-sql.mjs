@@ -9,8 +9,9 @@
  *    approved by the platform Super Admin; anything else is saved for review.
  * Plain text fields are built exactly as the Evren Merkezi pack screen builds them (tests compare the two).
  * Usage: node scripts/oyun-paketleri-sql.mjs [packs dir] > tmp/oyun-paketleri.sql
+ *    or: node scripts/oyun-paketleri-sql.mjs --parca tmp/oyun-paketleri [packs dir]   (small files for the deploy)
  */
-import { readdirSync, readFileSync, statSync } from 'node:fs';
+import { mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const YEAR = '2027-2028';
@@ -68,8 +69,30 @@ AND NOT EXISTS(SELECT 1 FROM lu_game_contents c WHERE c.outcome_id=o.id AND c.co
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const dir = process.argv[2] || new URL('../data/oyun-paketleri/', import.meta.url).pathname;
-  const sql = [];
-  for (const f of packFiles(dir)) sql.push(`-- ${f.split('/data/')[1] || f}`, ...packSql(JSON.parse(readFileSync(f, 'utf8')), f));
-  process.stdout.write(sql.join('\n') + '\n');
+  const args = process.argv.slice(2);
+  const at = args.indexOf('--parca');
+  const outDir = at >= 0 ? args.splice(at, 2)[1] : null;
+  const dir = args[0] || new URL('../data/oyun-paketleri/', import.meta.url).pathname;
+  if (!outDir) {
+    const sql = [];
+    for (const f of packFiles(dir)) sql.push(`-- ${f.split('/data/')[1] || f}`, ...packSql(JSON.parse(readFileSync(f, 'utf8')), f));
+    process.stdout.write(sql.join('\n') + '\n');
+  } else {
+    // One big file (11+ MB) made `wrangler d1 execute --file` finish the import and then fail while polling
+    // ("Not currently importing anything", 3 Dec 2026). Small files of whole statements avoid that; the SQL is
+    // idempotent, so a part can simply be run again.
+    const MAX = 400_000;
+    mkdirSync(outDir, { recursive: true });
+    let part = [], size = 0, n = 0;
+    const flush = () => { if (!part.length) return; n += 1; writeFileSync(join(outDir, `${String(n).padStart(3, '0')}.sql`), part.join('\n') + '\n'); part = []; size = 0; };
+    for (const f of packFiles(dir)) {
+      for (const st of packSql(JSON.parse(readFileSync(f, 'utf8')), f)) {
+        const len = Buffer.byteLength(st);
+        if (size && size + len > MAX) flush();
+        part.push(st); size += len + 1;
+      }
+    }
+    flush();
+    process.stdout.write(`${n} parça yazıldı: ${outDir}\n`);
+  }
 }

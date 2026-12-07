@@ -136,8 +136,14 @@ jobs:
       - name: Load game packs (owner 3 Dec 2026)
         run: |
           mkdir -p tmp
-          node scripts/oyun-paketleri-sql.mjs > tmp/oyun-paketleri.sql
-          npx wrangler d1 execute DB --remote --file tmp/oyun-paketleri.sql --config wrangler.production.resolved.json
+          rm -rf tmp/oyun-paketleri
+          node scripts/oyun-paketleri-sql.mjs --parca tmp/oyun-paketleri
+          for f in tmp/oyun-paketleri/*.sql; do
+            echo "== $f"
+            # The statements are idempotent, so a part that failed is simply run again once.
+            npx wrangler d1 execute DB --remote --file "$f" --config wrangler.production.resolved.json \
+              || { sleep 10; npx wrangler d1 execute DB --remote --file "$f" --config wrangler.production.resolved.json; }
+          done
 
       - name: Deploy isolated production Worker and resources
         run: npx wrangler deploy --config wrangler.production.resolved.json --var ENVIRONMENT:production --var PRODUCT_NAME:"Anunex — Nibiru AI Destekli Ölçme ve Analiz Platformu" --var TURNSTILE_SITE_KEY:$PROD_TURNSTILE_SITE_KEY --var RELEASE_SHA:${{ github.sha }}
