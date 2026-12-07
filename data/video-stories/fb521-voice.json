@@ -1,0 +1,325 @@
+{
+ "story": "fb521",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Bak Ela, topa vurunca top hızla gitti!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Ben de yayı çektim, yay uzadı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     15
+    ],
+    "lines": [
+     [
+      "N",
+      "İkiniz de kuvvet uyguladınız. Kuvvet, bir itme ya da çekmedir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Peki kuvvetin büyüklüğünü nasıl anlarız? Bu iki aynı yaydan biri 2 santimetre, diğeri 6 santimetre uzamış. Hangisine daha büyük kuvvet uygulandı?",
+      "Peki kuvvetin büyüklüğünü nasıl anlarız? Bu iki aynı yaydan biri iki santimetre, diğeri altı santimetre uzamış. Hangisine daha büyük kuvvet uygulandı?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Aynı yaya daha büyük kuvvet uygulanırsa yay daha çok uzar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Kuvvetin büyüklüğünü, cisimde oluşturduğu değişimin büyüklüğüyle tanımlarız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Demek ki uzama ne kadar fazlaysa, kuvvet de o kadar büyük!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence ikisine de aynı kuvvet uygulandı!"
+     ],
+     [
+      "N",
+      "Bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynı yaya daha büyük kuvvet uygulanırsa yay daha çok uzar. Altı santimetre uzayan yaya daha büyük kuvvet uygulanmıştır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Yani kuvvetin büyüklüğünü, oluşturduğu değişimin büyüklüğünden anlarız."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Kuvvetin etkilerine bakalım: Kuvvet duran bir cismi harekete geçirebilir, hareket edeni durdurabilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "K",
+      "Kaleci topu tutunca top durdu. Kafa vuruşunda ise topun yönü değişti!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Kuvvet cismin şeklini de değiştirebilir: Hamuru sıkınca şekli değişir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     24
+    ],
+    "lines": [
+     [
+      "N",
+      "Kuvvetin büyüklüğü dinamometre ile ölçülür. Birimi Newton’dur ve N harfiyle gösterilir.",
+      "Kuvvetin büyüklüğü dinamometre ile ölçülür. Birimi Nivtın’dır ve N harfiyle gösterilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.6,
+     30
+    ],
+    "lines": [
+     [
+      "E",
+      "Dinamometrenin içinde de bir yay var, değil mi?"
+     ],
+     [
+      "N",
+      "Evet! Bir sonraki hikâyede onu birlikte yapacağız."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Kuvvet, bir itme ya da çekmedir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Kuvvet cisimleri harekete geçirir, durdurur, yönlerini ve şekillerini değiştirir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Kuvvetin büyüklüğünü, oluşturduğu değişimin büyüklüğüyle tanımlarız."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Kuvvet dinamometre ile ölçülür; birimi Newton’dur.",
+      "Kuvvet dinamometre ile ölçülür; birimi Nivtın’dır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki hikâyede kendi dinamometremizi yapacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi kuvvetin etkilerinden biri değildir?"
+  ],
+  "c2": [
+   "N",
+   "Harfleri sırala! Kuvvetin biriminin adı nedir?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Kuvvetin büyüklüğü hangi araçla ölçülür?"
+  ],
+  "c4": [
+   "N",
+   "Hadi hesaplayalım! Bir yay bir newtonluk kuvvetle iki santimetre uzuyor. Dört newtonluk kuvvetle kaç santimetre uzar?"
+  ],
+  "d1": [
+   "N",
+   "Sence hangi yaya daha büyük kuvvet uygulandı? Altı santimetre uzayana mı, iki santimetre uzayana mı, yoksa ikisine eşit mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Kuvvet cismin rengini değiştirmez. Kuvvet; hareket ettirir, durdurur, yönünü ve şeklini değiştirir."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu Nivtın. Kuvvetin birimi Newton’dur ve N harfiyle gösterilir."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu dinamometre. Kuvvetin büyüklüğünü dinamometreyle ölçeriz."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu sekiz. Her newton iki santimetre uzatıyorsa, dört newton dört çarpı iki, sekiz santimetre uzatır."
+  ]
+ }
+}

@@ -1,0 +1,337 @@
+{
+ "story": "fb514",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Bugün Güneş, Dünya ve Ay’ın modelini yapacağız. Önce boyutları doğru seçmeliyiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Güneş’i portakal, Dünya’yı mandalina yaparız!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     15
+    ],
+    "lines": [
+     [
+      "E",
+      "Ama gerçekte boyutları bu kadar yakın mı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Hadi düşünelim: Dünya bir nohut kadar olsaydı, Güneş ne kadar büyük olurdu?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika! Güneş’in çapı, Dünya’nın çapının yaklaşık 109 katıdır.",
+      "Harika! Güneş’in çapı, Dünya’nın çapının yaklaşık yüz dokuz katıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Dünya bir santimetrelik nohut olursa, Güneş yaklaşık bir metrelik kocaman bir top olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Vay! Nohudun yanında kocaman bir top!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Portakal ve mandalina olsun!"
+     ],
+     [
+      "N",
+      "Gerçeğe uyuyor mu, bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Portakal, mandalinadan yalnızca biraz büyüktür. Oysa Güneş’in çapı Dünya’nınkinin yaklaşık 109 katıdır.",
+      "Portakal, mandalinadan yalnızca biraz büyüktür. Oysa Güneş’in çapı Dünya’nınkinin yaklaşık yüz dokuz katıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Model kurarken oranlara dikkat etmeliyiz. Dünya nohutsa, Güneş yaklaşık bir metrelik bir top olur."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Şimdi Ay’a bakalım. Dünya’nın çapı, Ay’ın çapının yaklaşık 4 katıdır.",
+      "Şimdi Ay’a bakalım. Dünya’nın çapı, Ay’ın çapının yaklaşık dört katıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Hacimce de Dünya’nın içine yaklaşık 50 Ay sığarmış!",
+      "Hacimce de Dünya’nın içine yaklaşık elli Ay sığarmış!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Peki hareketleri? Dünya kendi ekseni etrafında yaklaşık 24 saatte döner; gece ve gündüz böyle oluşur.",
+      "Peki hareketleri? Dünya kendi ekseni etrafında yaklaşık yirmi dört saatte döner; gece ve gündüz böyle oluşur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     24
+    ],
+    "lines": [
+     [
+      "N",
+      "Dünya, Güneş’in etrafında yaklaşık 365 günde dolanır. Ay da Dünya’nın etrafında yaklaşık 27 günde dolanır.",
+      "Dünya, Güneş’in etrafında yaklaşık üç yüz altmış beş günde dolanır. Ay da Dünya’nın etrafında yaklaşık yirmi yedi günde dolanır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     24,
+     30
+    ],
+    "lines": [
+     [
+      "K",
+      "Ay, Dünya ile birlikte Güneş’in etrafında da dolanıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     30,
+     34
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynen öyle, Kaan!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Güneş, Dünya ve Ay’ın büyüklükleri çok farklıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Güneş’in çapı Dünya’nınkinin yaklaşık 109 katı, Dünya’nınki de Ay’ınkinin yaklaşık 4 katıdır.",
+      "Güneş’in çapı Dünya’nınkinin yaklaşık yüz dokuz katı, Dünya’nınki de Ay’ınkinin yaklaşık dört katıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Dünya kendi ekseni etrafında döner; gece ve gündüz oluşur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Dünya Güneş’in, Ay da Dünya’nın etrafında dolanır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Modellerde oranları korumak, gerçeği anlamamızı kolaylaştırır. Bir sonraki hikâyede görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hadi hesaplayalım! Modelde Ay bir santimetre ise Dünya kaç santimetre olmalı?"
+  ],
+  "c2": [
+   "N",
+   "Gece ve gündüz hangi hareketle oluşur?"
+  ],
+  "c3": [
+   "N",
+   "Hareketleri süresi kısadan uzuna doğru sırala!"
+  ],
+  "c4": [
+   "N",
+   "İşlem zamanı! Dünya bir santimetrelik nohutsa Güneş kaç santimetre olur? Sonra Güneş’in çapının Ay’ınkinin yaklaşık kaç katı olduğunu bul."
+  ],
+  "d1": [
+   "N",
+   "Dünya bir nohut kadarsa, Güneş’i neyle gösterelim? Bir portakalla mı, yoksa yaklaşık bir metrelik bir topla mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu dört santimetre. Dünya’nın çapı Ay’ınkinin yaklaşık dört katıdır."
+  ],
+  "x-c2": [
+   "N",
+   "Gece ve gündüz, Dünya’nın kendi ekseni etrafında dönmesiyle oluşur."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru sıra: Dünya’nın kendi etrafında dönmesi, Ay’ın Dünya etrafında dolanması, Ay’ın evrelerinin tamamlanması ve Dünya’nın Güneş etrafında dolanması."
+  ],
+  "x-c4": [
+   "N",
+   "Bir çarpı yüz dokuz, yüz dokuz santimetre eder. Yüz dokuz çarpı dört de dört yüz otuz altı eder; yani yaklaşık dört yüz kat."
+  ]
+ }
+}

@@ -1,0 +1,331 @@
+{
+ "story": "fb522",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Bugün basit malzemelerle kendi dinamometremizi yapacağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     11
+    ],
+    "lines": [
+     [
+      "E",
+      "Masada lastik, ip, karton, plastik bardak ve ataşlar var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11,
+     16
+    ],
+    "lines": [
+     [
+      "K",
+      "Bardağı ipe bağlayıp asalım, bitti!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Acele etme Kaan. Bir dinamometrenin çalışması için hangi malzemeye ihtiyaç var? Sence ne kullanmalıyız?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Dinamometrenin kalbi esnek bir parçadır: yay ya da lastik."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Kuvvet arttıkça lastik daha çok uzar; kuvvet kalkınca eski hâline döner."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Uzama miktarını ölçerek kuvveti bulabiliriz!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "İp yeterli olur!"
+     ],
+     [
+      "N",
+      "Deneyelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bardağa ağırlık koyunca ip neredeyse hiç uzamıyor. Uzama olmayınca kuvveti okuyamayız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Dinamometre için esnek bir parça gerekir: yay ya da lastik."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Şimdi yapalım: Lastiği kartonun üstüne sabitleyelim, alt ucuna da bardağı asalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Bardak boşken lastiğin ucunu sıfır diye işaretliyorum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Şimdi bilinen ağırlıkları asıp her uzamayı işaretleyelim. Buna ölçeklendirme denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     24
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir newtonda lastik üç santimetre uzadı, iki newtonda altı santimetre!",
+      "Bir nivtında lastik üç santimetre uzadı, iki nivtında altı santimetre!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Dikkat: Lastiği çok zorlarsak bozulur. Büyük kuvvetler için kalın yaylı, küçük kuvvetler için ince yaylı dinamometre kullanılır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     32.2,
+     36
+    ],
+    "lines": [
+     [
+      "E",
+      "Dinamometremiz hazır!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Dinamometre, esnek bir parçanın uzamasıyla kuvveti ölçer."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Basit bir dinamometreyi lastik, karton ve bardakla yapabiliriz."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Bilinen ağırlıklarla uzamaları işaretleyerek ölçeklendiririz."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Büyük kuvvetler için kalın yaylı, küçük kuvvetler için ince yaylı dinamometre kullanılır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki hikâyede kütle ile ağırlığı karşılaştıracağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Dinamometre yapım adımlarını sıraya koy!"
+  ],
+  "c2": [
+   "N",
+   "Hadi hesaplayalım! Lastik bir newtonda üç santimetre uzuyor. On beş santimetre uzadıysa kaç newtonluk kuvvet uygulanmıştır?"
+  ],
+  "c3": [
+   "N",
+   "Dinamometreye neden bilinen ağırlıklar asıp işaret koyarız?"
+  ],
+  "c4": [
+   "N",
+   "Boşluğu doldur: Büyük kuvvetleri ölçmek için nasıl yaylı dinamometre kullanılır?"
+  ],
+  "d1": [
+   "N",
+   "Sence dinamometre için hangisini kullanmalıyız? Esnek bir lastiği mi, yoksa ipi mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru sıra: Lastiği kartona sabitle, ucuna bardağı as, boşken sıfırı işaretle, sonra bilinen ağırlıklarla ölçeği işaretle."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu beş. On beş bölü üç, beş eder."
+  ],
+  "x-c3": [
+   "N",
+   "Bilinen ağırlıklarla işaret koyarak her uzamanın kaç newtonluk kuvvete karşılık geldiğini belirleriz."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu kalın. Büyük kuvvetler için kalın yaylı, küçük kuvvetler için ince yaylı dinamometre kullanılır."
+  ]
+ }
+}

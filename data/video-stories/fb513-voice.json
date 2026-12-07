@@ -1,0 +1,324 @@
+{
+ "story": "fb513",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Geçen hafta Ay kocaman ve yuvarlaktı. Bu gece yarım görünüyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "E",
+      "Ay şekil mi değiştiriyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9,
+     15
+    ],
+    "lines": [
+     [
+      "N",
+      "Ay’ın kendisi hiç değişmez. Ama biz onu her gece farklı görürüz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sizce bunun nedeni ne olabilir? Model kurmadan önce bir tahmin yapalım."
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Güzel çıkarım! Güneş, Ay’ın her zaman yarısını aydınlatır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Ay, Dünya’nın etrafında dolanırken bu aydınlık yarının bize dönük kısmı değişir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Yani Ay değişmiyor, bizim gördüğümüz kısım değişiyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence Dünya’nın gölgesi Ay’ın üstüne düşüyor!"
+     ],
+     [
+      "N",
+      "Bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Dünya’nın gölgesi Ay’a düştüğünde buna Ay tutulması denir. Ay tutulması seyrek olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Evreler ise her ay görülür. Nedeni gölge değil; Ay’ın aydınlık yarısını farklı açılardan görmemizdir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Şimdi modelimizi kuralım: Lamba Güneş, top Ay, Ela’nın başı da Dünya olsun."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Topu etrafımda döndürdükçe aydınlık kısım bir azalıyor, bir çoğalıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     19
+    ],
+    "lines": [
+     [
+      "N",
+      "Ana evreler sırasıyla: Yeni Ay, İlk Dördün, Dolunay ve Son Dördün. Aralarında hilal ve şişkin Ay da görülür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Evreler yaklaşık 29,5 günde tamamlanır. Ana evreler arasında yaklaşık bir hafta vardır.",
+      "Evreler yaklaşık yirmi dokuz buçuk günde tamamlanır. Ana evreler arasında yaklaşık bir hafta vardır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "K",
+      "Yeni Ay’dan sonra görünen o ince yaya ne diyorduk?"
+     ],
+     [
+      "N",
+      "Onu birlikte bulalım!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Güneş, Ay’ın her zaman yarısını aydınlatır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Ay dolandıkça aydınlık yarının bize dönük kısmı değişir; buna Ay’ın evreleri denir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Ana evreler: Yeni Ay, İlk Dördün, Dolunay ve Son Dördün."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Evreler yaklaşık 29,5 günde tamamlanır.",
+      "Evreler yaklaşık yirmi dokuz buçuk günde tamamlanır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Ay tutulması ise Dünya’nın gölgesiyle olur ve seyrektir. Bir sonraki hikâyede görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Ana evreleri sıraya koy! Yeni Ay’dan başla."
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Güneş, Ay’ın her zaman ne kadarını aydınlatır?"
+  ],
+  "c3": [
+   "N",
+   "Dolunaydan yaklaşık bir hafta sonra Ay hangi evrede olur?"
+  ],
+  "c4": [
+   "N",
+   "Harfleri sırala! Yeni Ay’dan sonra görülen ince, yay biçimli evrenin adı nedir?"
+  ],
+  "d1": [
+   "N",
+   "Sence Ay neden farklı görünüyor? Dünya’nın gölgesi mi düşüyor, yoksa Ay’ın aydınlık yarısını farklı açılardan mı görüyoruz? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru sıra: Yeni Ay, İlk Dördün, Dolunay ve Son Dördün."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu yarısı. Güneş, Ay’ın her zaman yarısını aydınlatır."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu Son Dördün. Dolunaydan yaklaşık bir hafta sonra Son Dördün görülür."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu hilal. Yeni Ay’dan sonra ince, yay biçimli hilal görülür."
+  ]
+ }
+}
