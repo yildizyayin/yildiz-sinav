@@ -42,4 +42,7 @@ jobs:
           git add voice-out
           git diff --cached --quiet && { echo "Yeni ses yok."; exit 0; }
           git commit -m "Seslendirme: yeni satırlar"
-          git push
+          # the branch may have moved while voices were being made (owner's run of 7 Dec 2026 lost its voices this way):
+          # take the new commits first, then push; retry a few times
+          for i in 1 2 3; do git pull --rebase --no-edit origin "${GITHUB_REF_NAME}" && git push && exit 0; sleep 5; done
+          exit 1
