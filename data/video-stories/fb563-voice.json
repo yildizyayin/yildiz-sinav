@@ -1,0 +1,318 @@
+{
+ "story": "fb563",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Benim el fenerim seninkinden daha parlak yanıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Seninkinde iki pil var, benimkinde bir pil. Sebep bu olabilir mi?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Güzel gözlem! Bilim insanları önce bir hipotez kurar, sonra deneyle test eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Hipotezini seç: Devredeki pil sayısını artırırsak ampulün parlaklığı ne olur?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Hipotezin doğrulandı! Pil sayısı artınca ampul daha parlak yandı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Deneyde yalnızca pil sayısını değiştirdik; ampulü ve kabloları aynı bıraktık."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Yalnızca bir şeyi değiştirince sonucu neyin etkilediğini anlıyoruz!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence parlaklık değişmez!"
+     ],
+     [
+      "N",
+      "Test edelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Pil sayısını ikiye çıkarınca ampul daha parlak yandı. Bu hipotez doğrulanmadı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bilimde hipotez yanlış çıkabilir; deney bize doğruyu gösterir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Başka bir değişkeni deneyelim: Devredeki ampul sayısını artırırsak ne olur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Hipotezim şu: Ampul sayısı artarsa ampuller daha sönük yanar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Test ettik: Aynı pille iki ampul, tek ampule göre daha sönük yandı. Hipotezin doğrulandı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Yani pil sayısı artınca parlaklık artıyor, ampul sayısı artınca azalıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika! Hipotez kurmak, deneyle test etmek ve sonucu yorumlamak bilimsel yöntemin adımlarıdır."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Hipotez, test edilebilir bir tahmindir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Pil sayısı artarsa ampul daha parlak yanar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Ampul sayısı artarsa ampuller daha sönük yanar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Deneyde her seferinde yalnızca bir değişkeni değiştiririz."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde geri dönüşümün önemini keşfedeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi bir hipotezdir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Devredeki ampul sayısı artarsa ampullerin parlaklığına ne olur?"
+  ],
+  "c3": [
+   "N",
+   "Harfleri sırala! Deneyle test edilebilen bilimsel tahmine ne denir?"
+  ],
+  "c4": [
+   "N",
+   "Hadi düşünelim! Bir deneyde yalnızca pil sayısını değiştirdik. Kaç değişkeni değiştirmiş olduk?"
+  ],
+  "d1": [
+   "N",
+   "Sence pil sayısını artırırsak ampulün parlaklığı ne olur? Artar mı, değişmez mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Pil sayısı artarsa ampul daha parlak yanar, cümlesi test edilebilir bir tahmindir; yani bir hipotezdir."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu azalır. Ampul sayısı artarsa ampuller daha sönük yanar."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu hipotez."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu bir. Yalnızca pil sayısını değiştirdik."
+  ]
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "story": "fb552",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Çorbam çok sıcak! İçinde çok ısı var herhalde!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Isı ile sıcaklık aynı şey değil mi?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Çok güzel bir soru! Günlük hayatta karıştırırız ama bilimde ikisi farklıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sizce ısı ile sıcaklık aynı şey mi?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Isı bir enerjidir; sıcaklığı yüksek maddeden düşük maddeye aktarılır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıcaklık ise bir maddenin ne kadar sıcak ya da soğuk olduğunu gösterir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Yani ısı akan bir enerji, sıcaklık ise bir ölçü!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence ikisi aynı!"
+     ],
+     [
+      "N",
+      "Bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Isı, sıcak maddeden soğuk maddeye aktarılan enerjidir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıcaklık ise maddenin ne kadar sıcak ya da soğuk olduğunun ölçüsüdür. Yani ikisi farklıdır."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıcaklığı termometre ile ölçeriz; birimi santigrat derecedir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Isının birimi ne peki?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Isı bir enerji türüdür; birimi joule’dür. Isı kalorimetre denen kaplarla ölçülür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Sıcak çorbaya soğuk kaşığı daldırınca kaşık ısındı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Çünkü ısı, sıcak çorbadan soğuk kaşığa aktarıldı. Isı alan kaşığın sıcaklığı arttı."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Isı bir enerjidir; birimi joule’dür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıcaklık maddenin ne kadar sıcak ya da soğuk olduğunu gösterir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıcaklık termometreyle ölçülür; birimi santigrat derecedir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Isı, sıcaklığı yüksek maddeden düşük maddeye aktarılır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde sıcak ve soğuk suyu karıştıracağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Sıcaklık hangi araçla ölçülür?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Isının birimi nedir?"
+  ],
+  "c3": [
+   "N",
+   "Hadi hesaplayalım! Su yirmi santigrat dereceden otuz beş santigrat dereceye ısındı. Sıcaklık kaç derece arttı?"
+  ],
+  "c4": [
+   "N",
+   "Harfleri sırala! Isı bir ne türüdür?"
+  ],
+  "d1": [
+   "N",
+   "Sence ısı ile sıcaklık aynı şey mi? Aynı mı, yoksa farklı mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Sıcaklık termometre ile ölçülür."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu joule. Isının birimi joule’dür."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu on beş. Otuz beşten yirmiyi çıkarınca on beş kalır."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu enerji. Isı bir enerji türüdür."
+  ]
+ }
+}

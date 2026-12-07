@@ -1,0 +1,318 @@
+{
+ "story": "fb572",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Merhaba! Ben Ela, Nibiru Akademi haberlerinden bildiriyorum. Bugün bir geri dönüşüm tesisindeyiz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Burada her gün tonlarca atık işleniyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Kaynaklarımız sınırlıdır. Kâğıt, cam, metal ve plastiği yeniden kullanmak çok önemli."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir soru: Atık kâğıtları geri dönüştürürsek doğaya ne olur?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru çıkarım! Bir ton atık kâğıdın geri dönüşümüyle yaklaşık on yedi ağacın kesilmesi önlenir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Ayrıca su ve enerjiden de tasarruf edilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Geri dönüşüm, ormanlarımızı koruyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence hiçbir şey değişmez!"
+     ],
+     [
+      "N",
+      "Verilere bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir ton atık kâğıdın geri dönüşümüyle yaklaşık on yedi ağacın kesilmesi önlenir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Geri dönüşüm ağaçları, suyu ve enerjiyi korur."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "E",
+      "Tesiste atıklar önce türlerine göre ayrılıyor: kâğıt, cam, metal ve plastik."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Atıkları evde ve okulda ayrı toplarsak bu iş çok kolaylaşır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Ayrılan atıklar işlenip yeni ürünlere dönüşüyor. Cam şişe yeniden şişe oluyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Atık piller ise ayrı toplanmalıdır; doğaya karışırsa toprağa ve suya zarar verir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Nibiru Akademi haberleri için ben Ela. Geri dönüşüm, geleceğimiz için!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Kaynaklarımız sınırlıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Geri dönüşüm ağaçları, suyu ve enerjiyi korur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Atıkları türlerine göre ayrı toplamalıyız."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Atık piller ayrı toplanmalıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde okulumuzda atık yönetimini planlayacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hadi hesaplayalım! Bir ton atık kâğıt yaklaşık on yedi ağacı korur. İki ton atık kâğıt yaklaşık kaç ağacı korur?"
+  ],
+  "c2": [
+   "N",
+   "Hangisi geri dönüştürülebilir?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Kullanılmış kâğıt, cam, metal ve plastiğin yeniden işlenmesine ne denir?"
+  ],
+  "c4": [
+   "N",
+   "Geri dönüşüm sürecini sıraya koy!"
+  ],
+  "d1": [
+   "N",
+   "Sence atık kâğıtları geri dönüştürürsek doğaya ne olur? Ağaçlar korunur mu, yoksa hiçbir şey değişmez mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu otuz dört. On yedi çarpı iki, otuz dört eder."
+  ],
+  "x-c2": [
+   "N",
+   "Cam şişe geri dönüştürülebilir."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu geri dönüşüm."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: Ayrı topla, tesise taşı, ayrıştır ve işle, yeni ürün yap."
+  ]
+ }
+}

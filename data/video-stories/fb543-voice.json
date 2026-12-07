@@ -1,0 +1,318 @@
+{
+ "story": "fb543",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Duvara el feneri tutunca elimin gölgesi kocaman bir kuş oldu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Gölge nasıl oluşuyor acaba?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir deney yapalım: Fenerle perde arasına bir top koyacağız ve gölgesini gözleyeceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Önce tahmin edelim: Topu fenere yaklaştırırsak gölgesi ne olur?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru tahmin! Top fenere yaklaştıkça gölgesi büyür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Top perdeye yaklaştıkça ise gölgesi küçülür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Gölgenin büyüklüğünü uzaklık değiştiriyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence küçülür!"
+     ],
+     [
+      "N",
+      "Deneyelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bakın: Top fenere yaklaştıkça gölgesi büyüdü."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Top perdeye yaklaşınca ise gölge küçülür."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Neden gölge oluşur? Işık doğrusal yol izler. Opak bir cisim ışığın yolunu kesince arkasında karanlık bir bölge oluşur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Bu karanlık bölgeye tam gölge diyoruz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Tam gölge cismin şekline benzer ama cismin rengini ve ayrıntılarını göstermez."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Kırmızı topun gölgesi de kırmızı değil, koyu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Saydam cisimler ışığı geçirdiği için gölge oluşturmaz. Pencere camının gölgesi neredeyse görünmez."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Opak cisim ışığın yolunu kesince tam gölge oluşur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Cisim kaynağa yaklaşınca gölge büyür, perdeye yaklaşınca küçülür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Gölge cismin şekline benzer, rengini göstermez."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Saydam cisimler gölge oluşturmaz."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde maddenin doğasına yolculuk var. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi belirgin bir gölge oluşturmaz?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Gölge, ışığın nasıl bir yol izlemesi sonucu oluşur?"
+  ],
+  "c3": [
+   "N",
+   "Hadi hesaplayalım! Topun gölgesi on santimetre. Top fenere yaklaşınca gölge iki katına çıktı. Gölge şimdi kaç santimetre?"
+  ],
+  "c4": [
+   "N",
+   "Harfleri sırala! Opak cismin arkasında oluşan karanlık bölgeye ne denir?"
+  ],
+  "d1": [
+   "N",
+   "Sence top fenere yaklaşırsa gölgesi ne olur? Büyür mü, küçülür mü? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Pencere camı saydamdır; ışığı geçirdiği için belirgin bir gölge oluşturmaz."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu doğrusal. Işık doğrusal yol izlediği için opak cismin arkasında gölge oluşur."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu yirmi. On çarpı iki, yirmi santimetre eder."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu gölge."
+  ]
+ }
+}

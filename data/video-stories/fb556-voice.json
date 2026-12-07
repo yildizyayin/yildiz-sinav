@@ -1,0 +1,322 @@
+{
+ "story": "fb556",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Kışın evimizi ısıtmak için çok enerji harcıyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Isı duvarlardan ve pencerelerden kaçıyor olmalı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir model kuralım: İki kutu yapacağız; birinin içini strafor ile kaplayacağız. İkisine de aynı sıcaklıkta su koyacağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sizce hangi kutudaki su daha geç soğur?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru tahmin! Yirmi dakika sonra yalıtımlı kutudaki su daha sıcak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Strafor ısıyı kötü iletir; suyun ısısının dışarı kaçmasını yavaşlatır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Duvarlara yalıtım yapınca ev de böyle sıcak kalır!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence ikisi aynı anda soğur!"
+     ],
+     [
+      "N",
+      "Ölçelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Yirmi dakika sonra yalıtımsız kutudaki su daha çok soğumuş."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Strafor ısı yalıtkanıdır; ısının kaçmasını yavaşlatır. Bu yüzden yalıtımlı kutu daha geç soğudu."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Evlerde ısı yalıtımı için dış duvarlara yalıtım levhaları, çatıya cam yünü konur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Pencerelerde de çift cam kullanılıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Evet! İki cam arasındaki hava ısıyı kötü ilettiği için ısı kaybı azalır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Yalıtım sadece kışın mı işe yarıyor?"
+     ],
+     [
+      "N",
+      "Hayır, yazın da dışarıdaki sıcağın içeri girmesini azaltır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Isı yalıtımı enerji tasarrufu sağlar; hem bütçemizi hem doğayı korur."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Isı yalıtımı, ısı alışverişini azaltır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Strafor, cam yünü ve çift cam yalıtım sağlar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Yalıtım kışın ısı kaybını, yazın ısı girişini azaltır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Yalıtım enerji tasarrufu sağlar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde elektrik devrelerinin dünyasına giriyoruz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hadi hesaplayalım! Yalıtımsız kutuda su altmış dereceden kırk dereceye, yalıtımlı kutuda elli iki dereceye düştü. Yalıtımlı kutuda su kaç derece daha az soğudu?"
+  ],
+  "c2": [
+   "N",
+   "Hangisi ısı yalıtımında kullanılan bir malzemedir?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Pencerelerde ısı kaybını azaltmak için nasıl cam kullanılır?"
+  ],
+  "c4": [
+   "N",
+   "Model kurma adımlarını sıraya koy!"
+  ],
+  "d1": [
+   "N",
+   "Sence hangi kutudaki su daha geç soğur? Yalıtımlı kutudaki mi, yalıtımsız kutudaki mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu on iki. Yalıtımsız kutuda yirmi, yalıtımlı kutuda sekiz derece düştü. Yirmi eksi sekiz, on iki eder."
+  ],
+  "x-c2": [
+   "N",
+   "Strafor bir ısı yalıtım malzemesidir."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu çift cam."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: İki kutu hazırla, birini strafor ile kapla, ikisine aynı sıcaklıkta su koy ve bir süre sonra sıcaklıkları ölç."
+  ]
+ }
+}

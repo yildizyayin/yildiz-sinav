@@ -1,0 +1,318 @@
+{
+ "story": "fb553",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Annem banyo suyunu ayarlarken sıcak suya biraz soğuk su ekliyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Su ılık oluyor! Peki bu nasıl oluyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Deneyle bulalım: Bir kapta altmış derecelik, diğerinde yirmi derecelik eşit miktarda su var. İkisini karıştıracağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Önce tahmin edelim: Karışımın sıcaklığı yaklaşık kaç derece olur?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru tahmin! Termometre yaklaşık kırk dereceyi gösteriyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıcak su ısı verdi ve soğudu; soğuk su ısı aldı ve ısındı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Sonunda ikisi aynı sıcaklığa geldi!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence seksen derece olur; sıcaklıklar toplanır!"
+     ],
+     [
+      "N",
+      "Ölçelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Termometre yaklaşık kırk dereceyi gösteriyor. Sıcaklıklar toplanmaz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıcak su ısı verdi, soğuk su ısı aldı. Karışımın sıcaklığı ikisinin arasında bir değer oldu."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Isı her zaman sıcaklığı yüksek olan maddeden düşük olana doğru akar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Isı veren maddenin sıcaklığı düşüyor, ısı alanınki artıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu alışveriş, iki maddenin sıcaklığı eşitlenene kadar sürer."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Deneyi sırayla yazalım: Eşit su koy, sıcaklıkları ölç, karıştır, son sıcaklığı ölç!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika! Gözlemlerimizden çıkarım yaptık: Karışınca ısı alışverişi olur."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Sıcaklıkları farklı sıvılar karışınca ısı alışverişi olur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Isı, sıcak maddeden soğuk maddeye akar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Isı veren soğur, ısı alan ısınır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıcaklıklar eşitlenince alışveriş durur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde maddenin hâl değiştirmesini gözleyeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hadi hesaplayalım! Eşit miktarda altmış ve yirmi derecelik su karışınca son sıcaklık yaklaşık kaç derece olur?"
+  ],
+  "c2": [
+   "N",
+   "Isı hangi yönde akar?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Isı alan maddenin sıcaklığına ne olur?"
+  ],
+  "c4": [
+   "N",
+   "Deney adımlarını sıraya koy!"
+  ],
+  "d1": [
+   "N",
+   "Sence karışımın sıcaklığı yaklaşık kaç derece olur? Kırk mı, seksen mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu kırk. Altmış artı yirmi, seksen eder; ikiye bölünce kırk olur."
+  ],
+  "x-c2": [
+   "N",
+   "Isı, sıcaklığı yüksek maddeden düşük maddeye doğru akar."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu artar. Isı alan maddenin sıcaklığı artar."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: Eşit su koy, sıcaklıkları ölç, karıştır ve son sıcaklığı ölç."
+  ]
+ }
+}

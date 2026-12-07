@@ -1,0 +1,318 @@
+{
+ "story": "fb561",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "El fenerim yanmıyor! İçini açtım ama her şey birbirine karışmış."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Devre şemasına bakarsak hangi parçanın ne olduğunu anlarız!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Devre Dedektifleri iş başında! Bir elektrik devresinde pil, ampul, anahtar ve bağlantı kablosu bulunur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu elemanların her birinin şemada kullanılan bir sembolü var. Peki pil yatağının da sembolü var mı?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Pil yatağının ve duyun devre şemasında kullanılan bir sembolü yoktur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Pil, ampul, anahtar ve bağlantı kablosunun ise sembolleri vardır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Yani elemanları sembolü olanlar ve olmayanlar diye ayırabiliriz!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence pil yatağının da sembolü var!"
+     ],
+     [
+      "N",
+      "Şemaya bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Şemada pil yatağı ve duy için ayrı bir sembol kullanılmaz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Sembolü olan elemanlar pil, ampul, anahtar ve bağlantı kablosudur."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Sembolleri tanıyalım: Pilin sembolü uzun ve kısa iki çizgidir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Ampulün sembolü içinde çarpı olan bir daire!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Anahtarın sembolü açılıp kapanan bir çizgidir; bağlantı kablosu ise düz bir çizgiyle gösterilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Buldum! Anahtar açık kalmış; devre tamamlanmadığı için ampul yanmıyordu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika dedektiflik! Anahtar kapanınca devre tamamlanır ve ampul yanar."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Devrede pil, ampul, anahtar ve bağlantı kablosu bulunur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu elemanların devre şemasında sembolleri vardır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Pil yatağı ve duyun sembolü yoktur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Anahtar kapanınca devre tamamlanır, ampul yanar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde şemasını çizdiğimiz devreyi kuracağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisinin devre şemasında sembolü yoktur?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Devrede elektriği açıp kapatan elemana ne denir?"
+  ],
+  "c3": [
+   "N",
+   "Hadi hesaplayalım! Devrede iki pil, bir ampul, bir anahtar ve dört bağlantı kablosu var. Sembolü olan kaç eleman vardır?"
+  ],
+  "c4": [
+   "N",
+   "Harfleri sırala! İçinde çarpı olan daireyle gösterilen devre elemanı hangisidir?"
+  ],
+  "d1": [
+   "N",
+   "Sence pil yatağının devre şemasında sembolü var mı? Var mı, yok mu? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Duyun devre şemasında sembolü yoktur. Pil yatağının da sembolü yoktur."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu anahtar."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu sekiz. İki pil, bir ampul, bir anahtar ve dört kablo; toplam sekiz eleman."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu ampul."
+  ]
+ }
+}

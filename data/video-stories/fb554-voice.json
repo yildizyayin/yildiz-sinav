@@ -1,0 +1,318 @@
+{
+ "story": "fb554",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Buzlu limonata yaptım. Bak, bardağın dışı damla damla oldu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Bardak sızdırıyor olabilir mi?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Gözlem yapıp tahmin edelim. Maddeler ısı alınca ya da verince hâl değiştirebilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sizce bardağın dışındaki su damlaları nereden geldi?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika tahmin! Havada gözle göremediğimiz su buharı vardır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Su buharı soğuk bardağa değince ısı verir ve sıvı suya dönüşür. Buna yoğuşma denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Damlalar bardaktan değil, havadan geldi!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence bardak sızdırıyor!"
+     ],
+     [
+      "N",
+      "Kontrol edelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bardağın içindeki su azalmadı ve bardağın tabanı kuru. Demek sızıntı yok."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Havadaki su buharı soğuk bardağa değince ısı verip suya dönüştü. Buna yoğuşma denir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Isı alan buz erir ve suya dönüşür. Buna erime denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Su ısınmaya devam edince buharlaşıp gaz olur!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Isı veren su ise donar ve buza dönüşür. Buna donma denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Yani ısı alınca erime ve buharlaşma, ısı verince donma ve yoğuşma oluyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynen öyle. Suyun donduğu ve buzun eridiği sıcaklık sıfır santigrat derecedir. Su yüz santigrat derecede kaynar."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Maddeler ısı alınca ya da verince hâl değiştirebilir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Isı alınca erime ve buharlaşma olur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Isı verince donma ve yoğuşma olur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Soğuk bardağın dışındaki damlalar yoğuşmadır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde ısıyı iyi ve kötü ileten maddeleri tanıyacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi ısı alarak gerçekleşir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Gaz hâlindeki suyun sıvıya dönüşmesine ne denir?"
+  ],
+  "c3": [
+   "N",
+   "Hadi hesaplayalım! Buz sıfır derecede erir, su yüz derecede kaynar. Aradaki fark kaç derecedir?"
+  ],
+  "c4": [
+   "N",
+   "Harfleri sırala! Katının ısı alarak sıvıya dönüşmesine ne denir?"
+  ],
+  "d1": [
+   "N",
+   "Sence damlalar nereden geldi? Havadaki su buharı mı yoğuştu, yoksa bardak mı sızdırıyor? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Erime ısı alarak gerçekleşir. Donma ve yoğuşma ise ısı vererek olur."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu yoğuşma."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu yüz. Yüzden sıfırı çıkarınca yüz kalır."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu erime."
+  ]
+ }
+}

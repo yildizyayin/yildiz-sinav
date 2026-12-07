@@ -1,0 +1,318 @@
+{
+ "story": "fb573",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Sınıfımızın çöp kutusu her gün dolup taşıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Okulumuz için bir atık planı yapalım, ne dersin?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika fikir! Önce gözlem yapın: Hangi atıklar en çok çıkıyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir soru: Atıkları azaltmanın en etkili yolu sizce hangisi?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! En etkili yol önce atığı azaltmaktır: İhtiyacımızdan fazlasını almamak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Sonra yeniden kullanmak, en son da geri dönüştürmek gelir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Kâğıdın iki yüzünü kullanmak da azaltmak demek!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence her şeyi tek kutuya atalım!"
+     ],
+     [
+      "N",
+      "Bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Her şey tek kutuya atılırsa geri dönüşüm zorlaşır, atık azalmaz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "En etkili yol, önce atığı azaltmak; sonra yeniden kullanmak ve geri dönüştürmektir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "E",
+      "Okulda ayrı kutular kurduk: kâğıt, plastik, cam, metal ve atık pil."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "K",
+      "Kantinin meyve artıklarından kompost yapıp okul bahçesinde gübre olarak kullanıyoruz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika deneyimler! Her sınıf kendi gözlemlerini yazıp paylaşırsa plan daha iyi işler."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir hafta sonra çöp kutumuz yarı yarıya azaldı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Atık yönetimi küçük adımlarla başlar. Siz de evinizde ve okulunuzda deneyin!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Önce azalt, sonra yeniden kullan, sonra geri dönüştür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Atıkları türlerine göre ayrı kutulara atarız."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Meyve ve sebze artıklarından kompost yapılır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Deneyimlerimizi paylaşmak planı güçlendirir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Fen bilimleri beşinci sınıf yolculuğumuz burada tamamlandı. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Atıkları azaltmanın en etkili yolu hangisidir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Meyve ve sebze artıklarından gübre elde etmeye ne denir?"
+  ],
+  "c3": [
+   "N",
+   "Hadi hesaplayalım! Sınıfta her gün otuz kâğıt atılıyor. Kâğıtların iki yüzünü kullanırsak her gün kaç kâğıt atılır?"
+  ],
+  "c4": [
+   "N",
+   "Harfleri sırala! Kullanıldıktan sonra artık işe yaramadığı düşünülen maddelere ne denir?"
+  ],
+  "d1": [
+   "N",
+   "Sence atıkları azaltmanın en etkili yolu hangisi? İhtiyacımızdan fazlasını almamak mı, yoksa her şeyi tek kutuya atmak mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "En etkili yol, ihtiyacımızdan fazlasını almayarak atığı baştan azaltmaktır."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu kompost."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu on beş. Otuzun yarısı on beş eder."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu atık."
+  ]
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "story": "fb551",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Suya bir kaşık şeker attım, karıştırdım ve şeker kayboldu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Şeker yok mu oldu yani?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Maddelerin içine bir yolculuk yapalım. Her madde gözle göremeyeceğimiz kadar küçük taneciklerden oluşur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sizce şekerin tanecikleri nereye gitti?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika çıkarım! Şeker tanecikleri, su tanecikleri arasındaki boşluklara dağıldı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Şeker yok olmadı. Suyu tadarsak tatlı olduğunu anlarız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Demek tanecikler arasında boşluk var!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence şeker yok oldu!"
+     ],
+     [
+      "N",
+      "Tadına bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Su tatlı! Demek şeker yok olmamış; tanecikleri suyun içine dağılmış."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Şeker tanecikleri, su tanecikleri arasındaki boşluklara yerleşti."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Maddeler tanecikli, boşluklu ve hareketlidir. Ama hâllerine göre tanecikler farklı davranır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Katılarda tanecikler sıkı ve düzenli; yerlerinde titreşiyorlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıvılarda tanecikler biraz daha serbesttir; birbirlerinin üzerinden kayarlar. Bu yüzden sıvılar bulundukları kabın şeklini alır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Gazlarda tanecikler çok uzak ve çok hızlı; her yöne dağılıyorlar!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynen öyle! Tanecikler arası boşluk katılarda en az, gazlarda en fazladır."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Maddeler küçük taneciklerden oluşur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Tanecikler arasında boşluk vardır ve tanecikler hareket eder."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Katılarda tanecikler titreşir, sıvılarda kayar, gazlarda serbestçe hareket eder."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Boşluk katılarda en az, gazlarda en fazladır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde ısı ile sıcaklığı karşılaştıracağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Taneciklerin en serbest hareket ettiği hâl hangisidir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Maddeler çok küçük neyden oluşur?"
+  ],
+  "c3": [
+   "N",
+   "Harfleri sırala! Şeker tanecikleri su taneciklerinin arasındaki neye yerleşir?"
+  ],
+  "c4": [
+   "N",
+   "Hadi hesaplayalım! Yüz mililitre suya yirmi mililitre şeker eklenince toplam hacim yüz on beş mililitre oldu. Beklenenden kaç mililitre az?"
+  ],
+  "d1": [
+   "N",
+   "Sence şekerin tanecikleri nereye gitti? Yok mu oldu, yoksa su taneciklerinin arasındaki boşluklara mı dağıldı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Gaz hâlinde tanecikler en serbesttir; çok hızlı ve her yöne hareket ederler."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu tanecik. Maddeler gözle göremeyeceğimiz kadar küçük taneciklerden oluşur."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu boşluk. Şeker tanecikleri su tanecikleri arasındaki boşluklara yerleşir."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu beş. Yüz artı yirmi, yüz yirmi eder; yüz on beş, beş mililitre azdır. Çünkü tanecikler boşluklara yerleşti."
+  ]
+ }
+}

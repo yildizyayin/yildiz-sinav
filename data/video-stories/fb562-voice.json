@@ -1,0 +1,318 @@
+{
+ "story": "fb562",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Devre şemamızı çizdik: bir pil, bir ampul, bir anahtar ve bağlantı kabloları."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Şimdi bu şemaya göre devreyi kuralım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika! Şemadaki her sembolün yerine gerçek elemanı koyacağız. Ama önce bir tahmin yapalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Şemadaki anahtar açık çizilmişse, devreyi kurunca ampul yanar mı?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru tahmin! Anahtar açıkken devre tamamlanmaz; ampul yanmaz. Buna açık devre denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Anahtarı kapatınca devre tamamlanır ve ampul yanar. Buna kapalı devre denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Şemada ne varsa gerçek devrede de o oluyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence yine yanar!"
+     ],
+     [
+      "N",
+      "Kurup görelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Anahtar açıkken ampul yanmadı. Devre tamamlanmadığı için bu bir açık devredir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Anahtarı kapatınca devre tamamlanır, ampul yanar. Buna kapalı devre denir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Şema çizerken sembolleri kullanır, bağlantıları düz çizgilerle gösteririz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Sonra malzemeleri hazırlayıp şemaya göre tek tek bağlıyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Devreyi kurduktan sonra anahtarı kapatıp gözlem yaparız: Ampul yandı mı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Ampul yanmazsa bağlantıları şemayla karşılaştırırız!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynen öyle. Şema, devreyi doğru kurmamızı ve hatayı bulmamızı sağlar."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Devre şeması sembollerle çizilir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Şemaya göre devre kurarız."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Anahtar açıksa açık devre; ampul yanmaz."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Anahtar kapalıysa kapalı devre; ampul yanar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde ampulün parlaklığını neyin değiştirdiğini araştıracağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Devre kurma adımlarını sıraya koy!"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Akımın geçtiği, ampulün yandığı devreye ne denir?"
+  ],
+  "c3": [
+   "N",
+   "Hangisinde ampul yanmaz?"
+  ],
+  "c4": [
+   "N",
+   "Hadi hesaplayalım! Şemada bir pil, bir ampul, bir anahtar ve üç bağlantı kablosu var. Toplam kaç sembol çizilir?"
+  ],
+  "d1": [
+   "N",
+   "Sence şemadaki anahtar açıksa ampul yanar mı? Yanmaz mı, yanar mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru sıra: Şemayı çiz, malzemeleri hazırla, şemaya göre bağla, anahtarı kapatıp gözle."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu kapalı devre."
+  ],
+  "x-c3": [
+   "N",
+   "Anahtar açık olan devrede ampul yanmaz; bu bir açık devredir."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu altı. Bir artı bir artı bir artı üç, altı eder."
+  ]
+ }
+}

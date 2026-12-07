@@ -1,0 +1,318 @@
+{
+ "story": "fb555",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Sıcak çorbaya metal kaşık bıraktım, sapı çok ısınmış!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Benim tahta kaşığım hiç ısınmadı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Maddeler ısıyı farklı iletir. Bazıları ısıyı iyi iletir, bazıları kötü."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sizce metal mi, tahta mı ısıyı daha iyi iletir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Metaller ısıyı iyi iletir. Demir, bakır ve alüminyum bunlara örnektir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Tahta, plastik ve kumaş ise ısıyı kötü iletir. Bunlara ısı yalıtkanı denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Tencerelerin saplarının plastik olması bu yüzdenmiş!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence tahta daha iyi iletir!"
+     ],
+     [
+      "N",
+      "Ölçelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Metal kaşığın sapı kısa sürede ısındı; tahta kaşığınki ise ısınmadı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Metaller ısıyı iyi iletir. Tahta ise ısıyı kötü iletir; o bir ısı yalıtkanıdır."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Maddeleri ısı iletimine göre iki gruba ayıralım: ısıyı iyi iletenler ve kötü iletenler."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Tava, tencere ve ütü tabanı metal; ısıyı iyi iletiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Fırın eldiveni, tahta kaşık ve plastik saplar ısıyı kötü iletir; elimizi yanmaktan korur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Kışın giydiğimiz yün kazak da ısıyı kötü iletiyor; vücudumuzun ısısını korur!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika! Isıyı iyi ileten ve kötü ileten maddeleri yerinde kullanmak hayatımızı kolaylaştırır."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Metaller ısıyı iyi iletir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Tahta, plastik, kumaş ve yün ısıyı kötü iletir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Isıyı kötü ileten maddelere ısı yalıtkanı denir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Tencere sapları ve fırın eldivenleri bizi korur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde bir ısı yalıtımı modeli yapacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi ısıyı kötü iletir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Isıyı kötü ileten maddelere ne denir?"
+  ],
+  "c3": [
+   "N",
+   "Hadi hesaplayalım! Metal kaşığın sapı iki dakikada, tahta kaşığınki on dakikada ısındı. Tahta kaşık kaç kat daha geç ısındı?"
+  ],
+  "c4": [
+   "N",
+   "Harfleri sırala! Isıyı iyi ileten madde grubunun adı nedir?"
+  ],
+  "d1": [
+   "N",
+   "Sence ısıyı hangisi daha iyi iletir? Metal mi, tahta mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Plastik ısıyı kötü iletir. Demir, bakır ve alüminyum ise iyi iletir."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu yalıtkan. Isıyı kötü ileten maddelere ısı yalıtkanı denir."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu beş. On bölü iki, beş eder."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu metal. Metaller ısıyı iyi iletir."
+  ]
+ }
+}
