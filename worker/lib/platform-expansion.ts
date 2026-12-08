@@ -534,6 +534,8 @@ async function listQuestions(request:Request,env:Env,user:AuthUser):Promise<Resp
   const questionId=u.searchParams.get('questionId');if(questionId&&questionId.length>100)return badRequest('Geçersiz soru kimliği.','INVALID_QUESTION_ID');
   const wh=[reviewStatus==='ARCHIVED'?`q.review_status='ARCHIVED'`:`q.review_status<>'ARCHIVED'`],ps:any[]=[]; if(grade){wh.push('q.grade_level=?');ps.push(Number(grade));} if(subject){wh.push('q.subject_id=?');ps.push(subject);} if(q){wh.push('(q.stem_text LIKE ? OR q.topic LIKE ? OR q.subtopic LIKE ?)');const s=`%${q}%`;ps.push(s,s,s);}
   if(questionId){wh.push('q.id=?');ps.push(questionId);}
+  // Toplu onay (7 Dec 2026): one learning outcome's questions on one page.
+  const outcomeId=u.searchParams.get('outcomeId');if(outcomeId!==null){if(!outcomeId.trim()||outcomeId.length>100)return badRequest('Geçersiz kazanım kimliği.','INVALID_OUTCOME_ID');wh.push(`EXISTS(SELECT 1 FROM question_learning_links ol WHERE ol.question_id=q.id AND ol.node_id=?)`);ps.push('ln_'+outcomeId.trim());}
   // Onay önerisi listesi: one group (≤50) of the owner's recommended questions at a time.
   const questionIds=u.searchParams.get('questionIds');if(questionIds!==null){const list=questionIds.split(',').map(x=>x.trim()).filter(Boolean);if(!list.length||list.length>50||list.some(x=>x.length>100)||new Set(list).size!==list.length)return badRequest('Bir grupta 1–50 soru olabilir.','INVALID_QUESTION_IDS');wh.push(`q.id IN (${list.map(()=>'?').join(',')})`);ps.push(...list);}
   if(difficulty){const level=normalizeDifficultyLevel(difficulty);if(!level)return badRequest('Zorluk seviyesi 1 ile 6 arasında olmalıdır.','INVALID_DIFFICULTY');wh.push('COALESCE(q.difficulty_level,q.difficulty,3)=?');ps.push(level);}
