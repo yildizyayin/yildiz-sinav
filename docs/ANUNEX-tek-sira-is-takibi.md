@@ -762,3 +762,13 @@ Dış öneri üzerine 360 px'te kontrol edildi; tespitler doğrulandı. Yapılac
 - Lisanslı Atatürk fotoğrafları (Türkçe teması; bayrak resmî ölçüyle çizilir, harita Natural Earth).
 - Canlıdaki T.O.5.5.14 kazanım kaydı hatasının düzeltilmesi için onay.
 - Rehberlik Onayları sayfasındaki taslaklar.
+
+### Raporlama (8 Aralık 2026, sahip: "ekleyelim") — video işlerinden sonra
+
+Birleşik Karne bugün deneme, föy, soru havuzu, Nibiru mini testi, mini oyun, Dejavu ve yazılı (yalnız personel) kanıtlarını kazanım bazında topluyor. Kapatılacak eksikler:
+
+1. **Öğretmen ödevleri karneye kanıt olarak düşmüyor** (`assignment_attempts` yalnız ödev raporunda). Ödev cevapları Birleşik Karne kaynaklarına eklenecek.
+2. **Video içi sorular** karnede "oyun" kanıtı gibi sayılıyor. Video anlatımdır (2 Aralık kararı); video soruları karnede ayrı görünür, "öğrenildi" hesabına girmez — ölçen adım mini testtir.
+3. **Nibiru çalışması zaman çizelgesi** (açıldı → video → oyun → test geçti/geçemedi, kavram yanılgıları) öğretmen ve rehber için tek bakışta rapor olacak.
+4. **Veli haftalık özeti**ne puansız çalışma satırı ("bu hafta 2 kazanım çalışması bitirdi").
+5. **Dönem karnesi rol görünümleri** (öğrenci, veli, öğretmen, rehber, kurum yöneticisi): tasarım panosu 8 Aralık'ta hazırlandı; sahip onayından sonra uygulanır.
