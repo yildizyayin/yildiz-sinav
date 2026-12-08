@@ -1,0 +1,190 @@
+{
+  "id": "vstory_fb561_devre",
+  "outcomeCode": "FB.5.6.1",
+  "gradeLevel": 5,
+  "title": "Devre Dedektifleri",
+  "summary": "Nibiru Akademi bölümü: Kaan’ın el feneri yanmıyor! Devre elemanlarını sembolü olup olmamasına göre sınıflandırıp sorunu buluyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Devre Dedektifleri",
+        "media": "/video-hikaye/fb561/s1.mp4",
+        "poster": "/video-hikaye/fb561/s1.jpg",
+        "duration": 24.3,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence pil yatağının devre şemasında sembolü var mı?",
+          "options": [
+            {
+              "id": "no",
+              "text": "Yok",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "yes",
+              "text": "Var",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb561/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb561/s2a.mp4",
+        "poster": "/video-hikaye/fb561/s2a.jpg",
+        "duration": 17.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb561/s2b.mp4",
+        "poster": "/video-hikaye/fb561/s2b.jpg",
+        "duration": 14,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb561/s3.mp4",
+        "poster": "/video-hikaye/fb561/s3.jpg",
+        "duration": 26.9,
+        "cues": [
+          {
+            "id": "c4",
+            "at": 9.1,
+            "rewindTo": 5.4,
+            "kind": "LETTERS",
+            "prompt": "İçinde çarpı olan daireyle gösterilen devre elemanı hangisidir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "P",
+                "A",
+                "L",
+                "M",
+                "U"
+              ]
+            },
+            "answer": {
+              "word": "AMPUL"
+            },
+            "show": "AMPUL",
+            "explain": "Ampulün sembolü içinde çarpı olan bir dairedir.",
+            "voice": "/video-hikaye/fb561/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb561/ses/x-c4-905c6056b392.mp3"
+          },
+          {
+            "id": "c1",
+            "at": 15.4,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Hangisinin devre şemasında sembolü yoktur?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Pil"
+                },
+                {
+                  "key": "B",
+                  "text": "Ampul"
+                },
+                {
+                  "key": "C",
+                  "text": "Duy"
+                },
+                {
+                  "key": "D",
+                  "text": "Anahtar"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Duy",
+            "explain": "Duyun ve pil yatağının devre şemasında sembolü yoktur.",
+            "voice": "/video-hikaye/fb561/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb561/ses/x-c1-bd4826041e00.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 20.6,
+            "rewindTo": 15.6,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Devrede elektriği açıp kapatan elemana [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "anahtar"
+                  ]
+                }
+              }
+            },
+            "show": "anahtar",
+            "explain": "Anahtar devreyi açıp kapatır.",
+            "voice": "/video-hikaye/fb561/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb561/ses/x-c2-bc07da6d10d5.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 26.0,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Devrede 2 pil, 1 ampul, 1 anahtar ve 4 bağlantı kablosu var. Sembolü olan kaç eleman vardır?",
+            "public": {
+              "unit": "eleman"
+            },
+            "answer": {
+              "numeric": {
+                "value": 8,
+                "tolerance": 0
+              }
+            },
+            "show": "8",
+            "explain": "2 + 1 + 1 + 4 = 8.",
+            "voice": "/video-hikaye/fb561/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb561/ses/x-c3-72705a5949de.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb561/s4.mp4",
+        "poster": "/video-hikaye/fb561/s4.jpg",
+        "duration": 22.2,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

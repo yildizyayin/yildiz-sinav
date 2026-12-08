@@ -1,0 +1,202 @@
+{
+  "id": "vstory_fb614_model",
+  "outcomeCode": "FB.6.1.4",
+  "gradeLevel": 6,
+  "title": "Tutulmayı Masaya Getir",
+  "summary": "Ela ile Kaan el feneri, büyük top ve küçük topla Güneş ve Ay tutulmasının modelini kuruyor. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Tutulmayı Masaya Getir",
+        "media": "/video-hikaye/fb614/s1.mp4",
+        "poster": "/video-hikaye/fb614/s1.jpg",
+        "duration": 23,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence modelde Ay’ı temsil eden top, Dünya’yı temsil eden toptan büyük mü olmalı, küçük mü?",
+          "options": [
+            {
+              "id": "small",
+              "text": "Küçük olmalı",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "big",
+              "text": "Büyük olmalı",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb614/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb614/s2a.mp4",
+        "poster": "/video-hikaye/fb614/s2a.jpg",
+        "duration": 14.2,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb614/s2b.mp4",
+        "poster": "/video-hikaye/fb614/s2b.jpg",
+        "duration": 14.2,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb614/s3.mp4",
+        "poster": "/video-hikaye/fb614/s3.jpg",
+        "duration": 40.9,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 14.6,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Modelde el feneri neyi temsil eder?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Ay’ı"
+                },
+                {
+                  "key": "B",
+                  "text": "Dünya’yı"
+                },
+                {
+                  "key": "C",
+                  "text": "Güneş’i"
+                },
+                {
+                  "key": "D",
+                  "text": "Bir yıldızı"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Güneş’i",
+            "explain": "Işık kaynağı olan el feneri Güneş’i temsil eder.",
+            "voice": "/video-hikaye/fb614/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb614/ses/x-c1-fe6afaf4564f.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 24.0,
+            "rewindTo": 14.2,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Güneş’in yalnızca bir kısmının örtüldüğü tutulmaya [b1] tutulma denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "parçalı",
+                    "kısmi"
+                  ]
+                }
+              }
+            },
+            "show": "parçalı",
+            "explain": "Güneş’in bir kısmı örtülürse parçalı tutulma, tamamı örtülürse tam tutulma olur.",
+            "voice": "/video-hikaye/fb614/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb614/ses/x-c2-939b0e03d917.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 31.2,
+            "rewindTo": 24.2,
+            "kind": "SEQUENCE",
+            "prompt": "Ay tutulması modelindeki dizilişi fenerden başlayarak sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "w2",
+                  "text": "Büyük top (Dünya)"
+                },
+                {
+                  "id": "w1",
+                  "text": "El feneri (Güneş)"
+                },
+                {
+                  "id": "w3",
+                  "text": "Küçük top (Ay)"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            "show": "El feneri (Güneş) → Büyük top (Dünya) → Küçük top (Ay)",
+            "explain": "Ay tutulmasında Dünya, Güneş ile Ay’ın arasına girer.",
+            "voice": "/video-hikaye/fb614/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb614/ses/x-c3-9439031e46bd.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 39.8,
+            "rewindTo": 31.4,
+            "kind": "NUMBER",
+            "prompt": "Dünya’yı 20 cm’lik topla gösterdik. Ay, Dünya’nın yaklaşık dörtte biri büyüklüğündedir. Ay topu yaklaşık kaç cm olmalı?",
+            "public": {
+              "unit": "cm"
+            },
+            "answer": {
+              "numeric": {
+                "value": 5,
+                "tolerance": 0
+              }
+            },
+            "show": "5",
+            "explain": "20 ÷ 4 = 5 cm.",
+            "voice": "/video-hikaye/fb614/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb614/ses/x-c4-f681d8794413.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb614/s4.mp4",
+        "poster": "/video-hikaye/fb614/s4.jpg",
+        "duration": 25.8,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
