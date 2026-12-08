@@ -796,3 +796,16 @@ Sahip, panel görünümlü ilk taslakları "ilgi çekici değil" diye geri çevi
 6. İsteğe bağlı, sonra: 30 sn'lik dönem hikâyesi videosu (öğrenci başına üretim maliyeti nedeniyle sahip kararı).
 
 Sıra: video işleri bitince karne tarzları sırasıyla (2–4, 7–8, 9–10, 11–12) prototip → sahip onayı → uygulama; çıktı biçimleri prototiplerle birlikte.
+
+### Video hikâye tarzları ve kişiselleştirme (8 Aralık 2026 akşam, sahip kararları)
+
+- **Hassas kazanımlar yapılmaz:** FB.6.3.5 (üreme organları) ve FB.6.3.8 (ergenlik) için video hikâye yapılmayacak (sahip: tepkileri en aza indirmek). Bu kazanımlarda Nibiru çalışması hikâye adımı olmadan (oyun + mini test) ilerler; öğretmen sınıfta anlatır. İleriki sınıflarda (7–8, lise biyolojisi) benzer konular önce sahibe sorulur, onaysız başlanmaz.
+- **Tek düzelik bitecek: tarz kütüphanesi.** Her kazanım kendine en uygun tarzla yapılır; bir öğrenci aynı tarzı art arda iki kez görmez. Karakterler (Nibiru Hoca, Ela, Kaan, Kuantum) bütün tarzlarda ortak kalır.
+  - Ortak: **Canlı Kitap** (çizgi roman yerine: sayfa çevirme, kareden kareye kamera, okunan kelimenin parlaması, kitap içinde seçim; 7–8 için dikey webtoon), **dizi bölümü** (ünite boyunca süren sezon, bölüm sonu merak), deney, belgesel, haber/röportaj, tahta.
+  - Türkçe: radyo tiyatrosu/podcast, kayıp sayfa gizemi (paragraf), kelime atölyesi, okul gazetesi.
+  - Matematik: kaçış odası, hata avcısı (Kaan'ın çözümündeki hatayı bul), gerçek hayat projesi, görsel ispat.
+  - Sosyal Bilgiler: zaman yolculuğu muhabiri, "o gün orada olsaydın" günlüğü, harita keşfi, iki görüş masası (dengeli, hassas konular dışında).
+  - Türkiye için öncelik: dizi kurgusu, telefona uygun kısa bölüm, aileyle izlenebilirlik, yerel mekânlar ve mizah, bölüm sonunda kısa "LGS'de böyle sorulur" anı.
+  - Bu değerlendirme ortaokul içindir; ilkokul ve lise ayrı tasarlanacak.
+- **Karakter öğrenciyi tanır (yazılı isim + hafıza birlikte):** Balonda öğrencinin yalnız adı yazılır ("Öner, bu soruyu sen cevaplar mısın?"), ses genel kalır ("Peki sen…"); soyadı hiç kullanılmaz; isim sese dönüştürülmez, Gemini'ye öğrenci verisi gitmez. Hafıza: karakter öğrencinin kendi geçmişine değinir ("Geçen hafta ışık konusunu 5/5 bitirmiştin"), cümleler sistemdeki verilerden üretilir. Veli izniyle açılır, kapatılabilir.
+- **Sıra:** Fen 6–7 mevcut planla biter; Türkçe/Matematik/Sosyal'e geçmeden önce Canlı Kitap ve kaçış odası örnek bölümleri sahibe gösterilir, onaydan sonra kütüphaneyle üretime geçilir.
