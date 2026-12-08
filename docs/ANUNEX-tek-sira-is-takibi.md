@@ -772,3 +772,27 @@ Birleşik Karne bugün deneme, föy, soru havuzu, Nibiru mini testi, mini oyun, 
 3. **Nibiru çalışması zaman çizelgesi** (açıldı → video → oyun → test geçti/geçemedi, kavram yanılgıları) öğretmen ve rehber için tek bakışta rapor olacak.
 4. **Veli haftalık özeti**ne puansız çalışma satırı ("bu hafta 2 kazanım çalışması bitirdi").
 5. **Dönem karnesi rol görünümleri** (öğrenci, veli, öğretmen, rehber, kurum yöneticisi): tasarım panosu 8 Aralık'ta hazırlandı; sahip onayından sonra uygulanır.
+
+### Öğrenci karnesi tarzları (8 Aralık 2026 akşam, sahip kararları) — video işlerinden sonra
+
+Sahip, panel görünümlü ilk taslakları "ilgi çekici değil" diye geri çevirdi; hareketli **Evrenim** prototipini (5–6) onayladı. İlke: öğrenci karnesi açılışta öğrencinin kendi canlı dünyasıdır; sayılar dokununca açılır. Rehber ve kurum raporları sade, veri yoğun standart paneldir.
+
+- **2–4:** Canlı bahçe. Anlatıcı **Bebek Nibi** (Aras yerine; Aras 1–4 video hikâyelerinin karakteri olarak kalır). Neredeyse yazısız, dokununca konuşur.
+- **5–6:** Evrenim dünyası (onaylı prototip): kazanımlar bölgelere yapı olarak yerleşir (Fen Ormanı, Matematik Şehri, Türkçe Vadisi, Sosyal Limanı), dönem hikâyesi oynatılır.
+- **7–8:** Sezon haritası. Kazanım durakları, deneme kontrol noktaları. **İnsan avatarı ve kıyafet yok**; ödüller öğrencinin keşif aracına parça olarak eklenir (renk seçimi serbest). 8. sınıfta LGS rotası.
+- **9–10:** Gezilebilir gece gökyüzü (takımyıldızlar), alan aynası (ilgi anketi + performans, öneri değil ayna), meslek keşfi, yansıma defteri; dönem sonu poster.
+- **11–12 ve mezun:** **Görev özeti** (uzay görevi dönüş raporu; spor teması yok, cinsiyet çağrışımı yok) + performans analizi, hedef program A/B/C.
+- 5–6 sonrası sınıflarda raporda konuşan karakter yok.
+- Ortak kurallar: sıralama ve başkasıyla kıyas yok (meydan okumalar isteğe bağlı, sınıfça ortak hedef, yalnız kendi katkısı görünür — onaylandı); föy kartı yalnız föy kullanan kurumda; deneme kendi net + puan çizgisi; hayalindeki meslek öğrencinin seçimi; hedef okul/program ders öğretmeni ve kurum yöneticisine görünmez.
+- Rehber: görüşme dosyası (öneri olarak kalsın, yalnız rehber ve yetkili idare görür). Hedef tabanları için kaynak sonra belirlenecek ([TABAN] yer tutucu).
+
+**Çıktı planı (karar bekliyor):**
+
+1. **Dönem karnesi PDF (A4, kendiliğinden):** Kapak = öğrencinin dünyasının o tarihteki görüntüsü (en dolu açıdan) + ad + kurum logosu. İç sayfalar: kazanımlar haritası (ders ders, parça adlarıyla), hazineler (video, oyun, mini test, soru, ödev; föy yalnız varsa), deneme çizgisi, meslek kartı, veli için 3 satır öneri. Siyah-beyaz baskıda da okunur (renk yanında desen/simge). Son sayfada canlı sürüme götüren QR.
+2. **Yaşa göre biçim:** 2–4 tek sayfa "buzdolabı sayfası" (bahçe resmi + Nibi'nin notu); 5–8 kapak + 3–4 sayfa; 9–12 analiz ağırlıklı 4–6 sayfa; 9–10 için A3 takımyıldız posteri.
+3. **Paylaşım görseli:** Yıl sonu hikâyesi kartları telefon boyutunda resim; okul adı ve isim kapatılabilir.
+4. **Toplu çıktı:** Kurum sınıf ya da okul seçer, tüm karneler tek PDF (Dejavu toplu baskı altyapısıyla aynı kuyruk, kurum logolu kapak).
+5. **Rehber ve kurum:** görüşme özeti PDF (rehber), yönetim raporu PDF (kurum).
+6. İsteğe bağlı, sonra: 30 sn'lik dönem hikâyesi videosu (öğrenci başına üretim maliyeti nedeniyle sahip kararı).
+
+Sıra: video işleri bitince karne tarzları sırasıyla (2–4, 7–8, 9–10, 11–12) prototip → sahip onayı → uygulama; çıktı biçimleri prototiplerle birlikte.
