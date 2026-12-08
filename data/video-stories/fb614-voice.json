@@ -1,0 +1,318 @@
+{
+ "story": "fb614",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Malzemeler hazır: bir el feneri, büyük bir top ve küçük bir top."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Tutulmayı sınıfta kendimiz yapacağız!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika! El feneri Güneş, toplar da Dünya ve Ay olacak. Önce doğru topları seçelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence Ay’ı temsil eden top, Dünya’yı temsil eden toptan büyük mü olmalı, küçük mü?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Ay, Dünya’dan küçüktür; çapı yaklaşık dörtte biri kadardır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu yüzden küçük top Ay’ı, büyük top Dünya’yı temsil eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Model gerçeğe ne kadar benzerse o kadar iyi!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence Ay büyük olmalı!"
+     ],
+     [
+      "N",
+      "Karşılaştıralım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Ay, Dünya’dan küçüktür; çapı yaklaşık dörtte biri kadardır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu yüzden modelde küçük top Ay’ı, büyük top Dünya’yı temsil etmeli."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Modelimizde el feneri Güneş’i, büyük top Dünya’yı, küçük top Ay’ı temsil ediyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Küçük topu fener ile büyük topun arasına koyduk. Büyük topa küçük bir gölge düştü: Güneş tutulması!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Gölgenin tam karanlık ortasında Güneş tamamen örtülür: tam tutulma. Kenardaki yarı karanlıkta ise parçalı tutulma görülür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Şimdi küçük topu büyük topun arkasına, gölgesine taşıyalım. İşte Ay tutulması modeli!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Dünya topumuz yirmi santimetre; Ay topu da yaklaşık dörtte biri. Ama gerçek uzaklıkları bu modelde gösteremiyoruz."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Modelde fener Güneş’i, büyük top Dünya’yı, küçük top Ay’ı temsil eder."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Ay, Güneş ile Dünya’nın arasına girince Güneş tutulması olur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Gölgenin tam karanlık yerinde tam, yarı karanlık yerinde parçalı tutulma görülür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Dünya, Güneş ile Ay’ın arasına girince Ay tutulması olur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde kuvvetlerin dünyasına gireceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Modelde el feneri neyi temsil eder?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Güneş’in yalnızca bir kısmının örtüldüğü tutulmaya ne denir?"
+  ],
+  "c3": [
+   "N",
+   "Ay tutulması modelindeki dizilişi fenerden başlayarak sırala!"
+  ],
+  "c4": [
+   "N",
+   "Hadi hesaplayalım! Dünya’yı yirmi santimetrelik topla gösterdik. Ay, Dünya’nın yaklaşık dörtte biri büyüklüğündedir. Ay topu yaklaşık kaç santimetre olmalı?"
+  ],
+  "d1": [
+   "N",
+   "Sence Ay’ı temsil eden top, Dünya’yı temsil eden toptan büyük mü olmalı, küçük mü? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu Güneş. Işık kaynağı olan fener Güneş’i temsil eder."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu parçalı tutulma."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru sıra: El feneri, büyük top, küçük top. Dünya ortadadır."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu beş. Yirmi bölü dört, beş eder."
+  ]
+ }
+}

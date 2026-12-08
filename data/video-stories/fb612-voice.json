@@ -1,0 +1,318 @@
+{
+ "story": "fb612",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Bilim şenliği için bir Güneş sistemi modeli yapacağız!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Sekiz tane aynı top aldım, hepsini boyayıp dizeriz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Model, gerçeği küçültüp basitleştirerek gösterir. Ama bazı özellikleri doğru yansıtmalı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence modelde bütün gezegenleri aynı büyüklükte toplarla mı göstermeliyiz?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Gezegenlerin büyüklükleri çok farklıdır; model de bunu göstermeli."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Dünya’yı bir santimetrelik boncukla gösterirsek Jüpiter yaklaşık on bir santimetre olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "O zaman Jüpiter için büyük bir top, Merkür için minik bir boncuk lazım!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence hepsi aynı olsun!"
+     ],
+     [
+      "N",
+      "Karşılaştıralım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Jüpiter, Dünya’dan yaklaşık on bir kat büyüktür. Aynı toplar bu farkı göstermez."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "İyi bir model, gezegenlerin büyüklük farkını yansıtmalıdır."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir ölçek seçelim: Dünya bir santimetre olursa Jüpiter yaklaşık on bir santimetre olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "En büyük top Jüpiter, sonra Satürn. En küçüğü de Merkür!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Peki Güneş? Güneş, Dünya’dan yaklaşık yüz dokuz kat büyük; yani bir metreden büyük bir top!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Gerçek uzaklıklar ise çok büyüktür; masadaki modelimizde onları gösteremeyiz. Bu, modelin bir sınırlılığıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Model kurarken önce bilgi topladık, ölçek seçtik, malzemeyi hazırladık ve modelin eksiklerini yazdık."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Model, gerçeğin küçültülmüş ya da basitleştirilmiş temsilidir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Gezegenlerin büyüklükleri farklıdır; en büyüğü Jüpiter’dir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Ölçek seçerek büyüklükleri orantılı gösterebiliriz."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Her modelin sınırlılıkları vardır; uzaklıklar gösterilemeyebilir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde gündüz ortasında gelen geceyi, yani tutulmaları keşfedeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hadi hesaplayalım! Dünya’yı bir santimetrelik boncukla gösterdik. Jüpiter, Dünya’dan yaklaşık on bir kat büyüktür. Jüpiter’i kaç santimetrelik topla göstermeliyiz?"
+  ],
+  "c2": [
+   "N",
+   "Modelde en büyük top hangi gezegeni temsil eder?"
+  ],
+  "c3": [
+   "N",
+   "Harfleri sırala! Bir şeyin küçültülmüş ya da basitleştirilmiş temsiline ne denir?"
+  ],
+  "c4": [
+   "N",
+   "Model kurma adımlarını sıraya koy!"
+  ],
+  "d1": [
+   "N",
+   "Sence modelde bütün gezegenleri aynı büyüklükte toplarla mı göstermeliyiz? Hayır mı, evet mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu on bir. Bir çarpı on bir, on bir eder."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu Jüpiter. Jüpiter Güneş sisteminin en büyük gezegenidir."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu model."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: Bilgi topla, ölçek seç, malzemeyi hazırla, modeli kur ve eksiklerini yaz."
+  ]
+ }
+}

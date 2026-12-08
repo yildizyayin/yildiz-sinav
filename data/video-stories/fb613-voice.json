@@ -1,0 +1,318 @@
+{
+ "story": "fb613",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Ela, baksana! Öğle vakti ama hava kararıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Haberlerde bugün Güneş tutulması olacağını söylemişlerdi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Sakın Güneş’e çıplak gözle bakmayın! Tutulmayı fener ve toplarla sınıfta keşfedelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir tahmin yapalım: Güneş tutulması olurken Ay nerededir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru tahmin! Ay, Güneş ile Dünya’nın arasına girer ve Güneş’i örter."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Ay’ın gölgesi Dünya’ya düşer. Gölgenin düştüğü yerlerde gündüz kararır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Ay küçük ama bize yakın; bu yüzden koca Güneş’i örtebiliyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence Ay, Dünya’nın arkasındadır!"
+     ],
+     [
+      "N",
+      "Deneyelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Ay, Dünya’nın arkasına geçince Güneş’i örtmez; aksine Dünya’nın gölgesine girer. Bu Ay tutulmasıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Güneş tutulmasında ise Ay, Güneş ile Dünya’nın arasına girer."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Güneş, Dünya ve Ay aynı doğru üzerine gelince tutulmalar olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Ay, Güneş ile Dünya’nın arasına girerse Güneş tutulması olur. Bu, yeni ay evresinde olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Dünya, Güneş ile Ay’ın arasına girerse Ay, Dünya’nın gölgesinde kalır: Ay tutulması! Bu da dolunayda olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Peki neden her ay tutulma olmuyor? Ay’ın yörüngesi biraz eğiktir; üçü her ay tam hizaya gelmez."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Ve unutmayın: Güneş tutulması yalnızca özel tutulma gözlüğüyle izlenir!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Tutulmalar, Güneş, Dünya ve Ay aynı doğru üzerine gelince olur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Güneş tutulmasında Ay, Güneş ile Dünya’nın arasındadır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Ay tutulmasında Dünya, Güneş ile Ay’ın arasındadır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Ay’ın yörüngesi eğik olduğu için her ay tutulma olmaz."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde tutulmaların modelini kendimiz kuracağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Güneş tutulmasındaki dizilişi Güneş’ten başlayarak sırala!"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Ay tutulması, Ay’ın hangi evresinde olur?"
+  ],
+  "c3": [
+   "N",
+   "Her ay tutulma olmamasının nedeni nedir?"
+  ],
+  "c4": [
+   "N",
+   "Güneş tutulması nasıl izlenmelidir?"
+  ],
+  "d1": [
+   "N",
+   "Sence Güneş tutulması olurken Ay nerededir? Güneş ile Dünya’nın arasında mı, Dünya’nın arkasında mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru sıra: Güneş, Ay, Dünya. Ay ortadadır."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu dolunay."
+  ],
+  "x-c3": [
+   "N",
+   "Ay’ın yörüngesi biraz eğik olduğu için üçü her ay tam hizaya gelmez."
+  ],
+  "x-c4": [
+   "N",
+   "Güneş’e asla çıplak gözle, güneş gözlüğüyle ya da dürbünle bakılmaz. Özel tutulma gözlüğü gerekir."
+  ]
+ }
+}
