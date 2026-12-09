@@ -1,0 +1,220 @@
+{
+  "id": "vstory_fb639_saglik",
+  "outcomeCode": "FB.6.3.9",
+  "gradeLevel": 6,
+  "title": "Doktor Defne ile Sağlıklı Beyin",
+  "summary": "Ela, Doktor Defne ile röportaj yapıyor: Sinir sistemimizi ve iç salgı bezlerimizi sağlıklı tutmak için neler yapmalıyız? Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Doktor Defne ile Sağlıklı Beyin",
+        "media": "/video-hikaye/fb639/s1.mp4",
+        "poster": "/video-hikaye/fb639/s1.jpg",
+        "duration": 20.3,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence gece geç saate kadar ekrana bakmak beynimizi nasıl etkiler?",
+          "options": [
+            {
+              "id": "bad",
+              "text": "Uykuyu bozar, dinlenmeyi engeller",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "good",
+              "text": "Beyni dinlendirir",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb639/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb639/s2a.mp4",
+        "poster": "/video-hikaye/fb639/s2a.jpg",
+        "duration": 16.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb639/s2b.mp4",
+        "poster": "/video-hikaye/fb639/s2b.jpg",
+        "duration": 13.3,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb639/s3.mp4",
+        "poster": "/video-hikaye/fb639/s3.jpg",
+        "duration": 33.9,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.8,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Sinir sistemi sağlığı için hangisi doğrudur?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Uykuyu azaltmak"
+                },
+                {
+                  "key": "B",
+                  "text": "Düzenli ve yeterli uyumak"
+                },
+                {
+                  "key": "C",
+                  "text": "Kahvaltıyı atlamak"
+                },
+                {
+                  "key": "D",
+                  "text": "Hiç hareket etmemek"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Düzenli ve yeterli uyumak",
+            "explain": "Düzenli ve yeterli uyku sinir sistemi için çok önemlidir.",
+            "voice": "/video-hikaye/fb639/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb639/ses/x-c1-259ef841fc10.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 11.9,
+            "rewindTo": 5.0,
+            "kind": "CHOICE",
+            "prompt": "Bisiklet sürerken başımızı korumak için ne kullanmalıyız?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Şapka"
+                },
+                {
+                  "key": "B",
+                  "text": "Kask"
+                },
+                {
+                  "key": "C",
+                  "text": "Bere"
+                },
+                {
+                  "key": "D",
+                  "text": "Gözlük"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Kask",
+            "explain": "Kask, beyni darbelere karşı korur.",
+            "voice": "/video-hikaye/fb639/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb639/ses/x-c2-24e64a62a2b9.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 18.0,
+            "rewindTo": 11.7,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Vücudumuzda iyot eksikliği olursa [b1] bezi düzgün çalışmaz."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "tiroit"
+                  ]
+                }
+              }
+            },
+            "show": "tiroit",
+            "explain": "İyot, tiroit bezinin hormon üretmesi için gereklidir; iyotlu tuz kullanmalıyız.",
+            "voice": "/video-hikaye/fb639/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb639/ses/x-c3-32520dad47c2.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 32.9,
+            "rewindTo": 25.0,
+            "kind": "SEQUENCE",
+            "prompt": "Bilgi toplama adımlarını sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Bilgileri not al"
+                },
+                {
+                  "id": "w1",
+                  "text": "Soruyu belirle"
+                },
+                {
+                  "id": "w4",
+                  "text": "Sonuçları paylaş"
+                },
+                {
+                  "id": "w2",
+                  "text": "Güvenilir kaynak seç"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Soruyu belirle → Güvenilir kaynak seç → Bilgileri not al → Sonuçları paylaş",
+            "explain": "Önce soru belirlenir, güvenilir kaynaktan bilgi toplanır, not alınır ve paylaşılır.",
+            "voice": "/video-hikaye/fb639/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb639/ses/x-c4-c08599b8a4fc.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb639/s4.mp4",
+        "poster": "/video-hikaye/fb639/s4.jpg",
+        "duration": 23.4,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

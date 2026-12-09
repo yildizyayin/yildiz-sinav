@@ -1,0 +1,222 @@
+{
+  "id": "vstory_fb631_ureme",
+  "outcomeCode": "FB.6.3.1",
+  "gradeLevel": 6,
+  "title": "Bir mi, İki mi?",
+  "summary": "Nibiru Akademi bölümü: Kaan bir patatesten yeni bir bitki çıktığını görünce şaşırıyor! Eşeyli ve eşeysiz üremeyi karşılaştırıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Bir mi, İki mi?",
+        "media": "/video-hikaye/fb631/s1.mp4",
+        "poster": "/video-hikaye/fb631/s1.jpg",
+        "duration": 16,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence patatesin filizinden yeni bir bitki oluşması hangi üreme türüdür?",
+          "options": [
+            {
+              "id": "asex",
+              "text": "Eşeysiz üreme",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "sex",
+              "text": "Eşeyli üreme",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb631/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb631/s2a.mp4",
+        "poster": "/video-hikaye/fb631/s2a.jpg",
+        "duration": 13.1,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb631/s2b.mp4",
+        "poster": "/video-hikaye/fb631/s2b.jpg",
+        "duration": 13.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb631/s3.mp4",
+        "poster": "/video-hikaye/fb631/s3.jpg",
+        "duration": 33.7,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 6.9,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Eşeysiz üremenin özelliği hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "İki ata canlı gerekir"
+                },
+                {
+                  "key": "B",
+                  "text": "Tek ata canlı yeterlidir"
+                },
+                {
+                  "key": "C",
+                  "text": "Üreme hücreleri birleşir"
+                },
+                {
+                  "key": "D",
+                  "text": "Yavrular atasından çok farklıdır"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Tek ata canlı yeterlidir",
+            "explain": "Eşeysiz üremede tek ata canlı yeterlidir.",
+            "voice": "/video-hikaye/fb631/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb631/ses/x-c1-08b970fcccac.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 12.3,
+            "rewindTo": 7.1,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Eşeysiz üremede oluşan yavrular ata canlıya [b1] olur."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "benzer",
+                    "tıpatıp benzer",
+                    "aynı"
+                  ]
+                }
+              }
+            },
+            "show": "benzer",
+            "explain": "Eşeysiz üremede yavrular atasının kalıtsal kopyasıdır.",
+            "voice": "/video-hikaye/fb631/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb631/ses/x-c2-df555ab18382.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 19.1,
+            "rewindTo": 12.1,
+            "kind": "CHOICE",
+            "prompt": "Hangisi eşeyli üremeye örnektir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Bira mayasının tomurcuklanması"
+                },
+                {
+                  "key": "B",
+                  "text": "Patatesin filizlenmesi"
+                },
+                {
+                  "key": "C",
+                  "text": "Kuşun yumurtadan çıkması"
+                },
+                {
+                  "key": "D",
+                  "text": "Deniz yıldızının kopan kolundan yenilenmesi"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Kuşun yumurtadan çıkması",
+            "explain": "Kuşlar eşeyli ürer; üreme hücreleri birleşir.",
+            "voice": "/video-hikaye/fb631/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb631/ses/x-c3-f0a8e18d924e.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 32.7,
+            "rewindTo": 25.8,
+            "kind": "SEQUENCE",
+            "prompt": "Eşeyli üremenin aşamalarını sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Zigot oluşur."
+                },
+                {
+                  "id": "w1",
+                  "text": "Üreme hücreleri oluşur."
+                },
+                {
+                  "id": "w4",
+                  "text": "Yeni canlı gelişir."
+                },
+                {
+                  "id": "w2",
+                  "text": "Üreme hücreleri birleşir (döllenme)."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Üreme hücreleri oluşur. → Üreme hücreleri birleşir (döllenme). → Zigot oluşur. → Yeni canlı gelişir.",
+            "explain": "Üreme hücreleri oluşur, döllenmeyle birleşir, zigot oluşur ve yeni canlı gelişir.",
+            "voice": "/video-hikaye/fb631/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb631/ses/x-c4-8247bc5ad996.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb631/s4.mp4",
+        "poster": "/video-hikaye/fb631/s4.jpg",
+        "duration": 21.1,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
