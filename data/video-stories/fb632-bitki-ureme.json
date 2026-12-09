@@ -1,0 +1,220 @@
+{
+  "id": "vstory_fb632_bitki",
+  "outcomeCode": "FB.6.3.2",
+  "gradeLevel": 6,
+  "title": "Çiçekten Meyveye",
+  "summary": "Ela’nın belgeseli: Bir elma çiçeği nasıl elmaya dönüşür? Bitkilerde üreme, büyüme ve gelişmeyi gözlemleyip çıkarım yapıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Çiçekten Meyveye",
+        "media": "/video-hikaye/fb632/s1.mp4",
+        "poster": "/video-hikaye/fb632/s1.jpg",
+        "duration": 20,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence arılar çiçekten çiçeğe dolaşırken bitkiye nasıl yardım eder?",
+          "options": [
+            {
+              "id": "pollen",
+              "text": "Polen taşıyarak tozlaşmayı sağlar",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "water",
+              "text": "Çiçeğe su taşır",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb632/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb632/s2a.mp4",
+        "poster": "/video-hikaye/fb632/s2a.jpg",
+        "duration": 14.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb632/s2b.mp4",
+        "poster": "/video-hikaye/fb632/s2b.jpg",
+        "duration": 16.2,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb632/s3.mp4",
+        "poster": "/video-hikaye/fb632/s3.jpg",
+        "duration": 35.4,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 6.4,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Çiçekli bitkilerde üreme organı hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kök"
+                },
+                {
+                  "key": "B",
+                  "text": "Gövde"
+                },
+                {
+                  "key": "C",
+                  "text": "Çiçek"
+                },
+                {
+                  "key": "D",
+                  "text": "Yaprak"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Çiçek",
+            "explain": "Çiçekli bitkilerin üreme organı çiçektir.",
+            "voice": "/video-hikaye/fb632/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb632/ses/x-c1-03f2c0eef1a4.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 14.7,
+            "rewindTo": 6.6,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Polenin dişi organın tepesine taşınmasına [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "tozlaşma"
+                  ]
+                }
+              }
+            },
+            "show": "tozlaşma",
+            "explain": "Polenin dişi organa taşınması tozlaşmadır.",
+            "voice": "/video-hikaye/fb632/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb632/ses/x-c2-51f6bd701210.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 20.2,
+            "rewindTo": 14.5,
+            "kind": "CHOICE",
+            "prompt": "Döllenmeden sonra yumurtalık neye dönüşür?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Yaprağa"
+                },
+                {
+                  "key": "B",
+                  "text": "Meyveye"
+                },
+                {
+                  "key": "C",
+                  "text": "Köke"
+                },
+                {
+                  "key": "D",
+                  "text": "Taç yaprağa"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Meyveye",
+            "explain": "Yumurtalık meyveye, tohum taslağı tohuma dönüşür.",
+            "voice": "/video-hikaye/fb632/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb632/ses/x-c3-dc0eb8b4c191.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 34.4,
+            "rewindTo": 27.7,
+            "kind": "SEQUENCE",
+            "prompt": "Bitkinin yaşam döngüsünü sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Fide"
+                },
+                {
+                  "id": "w1",
+                  "text": "Tohum"
+                },
+                {
+                  "id": "w4",
+                  "text": "Çiçekli bitki"
+                },
+                {
+                  "id": "w2",
+                  "text": "Çimlenme"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Tohum → Çimlenme → Fide → Çiçekli bitki",
+            "explain": "Tohum çimlenir, fide olur, büyüyüp çiçekli bitkiye dönüşür.",
+            "voice": "/video-hikaye/fb632/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb632/ses/x-c4-3cd1b55c9cc9.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb632/s4.mp4",
+        "poster": "/video-hikaye/fb632/s4.jpg",
+        "duration": 24,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
