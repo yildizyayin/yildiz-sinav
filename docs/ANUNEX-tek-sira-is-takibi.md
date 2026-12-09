@@ -819,3 +819,9 @@ Sıra: video işleri bitince karne tarzları sırasıyla (2–4, 7–8, 9–10, 
 - **Öğrenciyle büyüyen Nibi:** İlkokul Bebek Nibi → ortaokul Nibi → lise Nibiru fikri kabul; ortaokul ve lise sürümleri "sonra bakarız".
 - **Yeniden çizilen prototipler:** 2–4 karne bahçesi (yeni Bebek Nibi), Canlı Kitap "Kırmızı Elmanın Sırrı" (7 sayfa), Kaçış Odası "Eski Gözlemevi" (4 kilit). Ela, Kaan ve Nibiru Hoca aynı düz şekil diliyle.
 - **Pilot kurumlar (önümüzdeki hafta):** 3 kurum (ortaokul, lise, mezun/kurs) ürünü yıl sonuna kadar ücretsiz kullanacak; gerçek insan testi. Kapsam: öğrenci ve veli paneli, video hikâyeler (Fen 5–6), soru/deneme ve sonuçlar, rehber ve kurum paneli. Sahip: "şu anki işler öncelik; haftaya kurumlar için gerekenleri yaparız". Gerçek öğrenci verisi ilk kez girileceği için KVKK adımları (aydınlatma, veli izni) her şeyden önce sahiple tek tek konuşulacak.
+
+### Pilot ve KVKK sırası (9 Aralık 2026 akşam, sahip kararları)
+
+- **Pilot süresi:** Pilot kurumlar ürünü bu sezon, 31 Ağustos 2027'ye kadar ücretsiz kullanacak.
+- **KVKK:** "KVKK'ları sonra halledelim, şirket kurulduktan sonra." Aydınlatma metinleri, kurum veri işleme sözleşmesi, yurt dışı aktarım (standart sözleşme + 5 iş günü bildirim) ve avukat incelemesi şirket kurulunca yapılacak. Taslak plan: Claude Docs "Pilot Kurum Hazırlığı" belgesi.
+- **Fen 7 kalan hikâyeler:** 23 kazanım yazıldı; seslendirme 12 Aralık (14 hikâye: FB.7.3.4–7.3.9, 7.4.1–7.4.3, 7.5.1–7.5.3, 7.5.5–7.5.6) ve 13 Aralık (9 hikâye: FB.7.5.7–7.5.10, 7.6.1–7.6.3, 7.7.1–7.7.2).
