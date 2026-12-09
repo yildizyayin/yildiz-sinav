@@ -1,0 +1,318 @@
+{
+ "story": "fb623",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Okul koşusu başladı! Yüz metreyi yirmi saniyede koştum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Ben de doksan metreyi otuz saniyede koştum. Kim daha hızlı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bunu anlamak için sürat ve hız kavramlarını bilmemiz gerekiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence sürat ile hız aynı şey midir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Sürat, birim zamanda alınan yoldur; yalnızca büyüklüğü vardır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Hız ise birim zamandaki yer değiştirmedir; büyüklüğünün yanında yönü de vardır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Demek ki hızı söylerken yönünü de söylemeliyim!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence ikisi aynı!"
+     ],
+     [
+      "N",
+      "Yakından bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Sürat yalnızca ne kadar hızlı gittiğini söyler. Hız ise yönü de içerir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Saniyede beş metre bir sürattir. Doğuya doğru saniyede beş metre ise bir hızdır."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Sürat, alınan yolun geçen zamana bölümüdür. Ela yüz metreyi yirmi saniyede koştu: sürati saniyede beş metre."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Hız ise yönlüdür. Doğuya doğru saniyede beş metre dersek hızı tam anlatmış oluruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Ben doksan metreyi otuz saniyede koştum: saniyede üç metre. Ela benden süratliymiş!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Sürat ve hızın birimi aynıdır: saniyede metre ya da saatte kilometre."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Kısacası: hızın, süratten farklı olarak bir yönü vardır."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Sürat, alınan yolun geçen zamana bölümüdür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Hız, sürate ek olarak yön de içerir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Sürat ve hızın birimi metre bölü saniyedir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Hızı anlatırken büyüklük ve yön birlikte söylenir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde canlılarda üremeyi keşfedeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hadi hesaplayalım! Ela yüz metreyi yirmi saniyede koşuyor. Sürati saniyede kaç metredir?"
+  ],
+  "c2": [
+   "N",
+   "Hangisi hızı tam olarak anlatır?"
+  ],
+  "c3": [
+   "N",
+   "Kaan doksan metreyi otuz saniyede koşuyor. Sürati saniyede kaç metredir?"
+  ],
+  "c4": [
+   "N",
+   "Harfleri sırala! Hızın, süratten farklı olarak sahip olduğu özellik nedir?"
+  ],
+  "d1": [
+   "N",
+   "Sence sürat ile hız aynı şey midir? Hayır mı, evet mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu beş. Yüz bölü yirmi, beş eder."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu: doğuya doğru saniyede beş metre. Yön de verilmiş."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu üç. Doksan bölü otuz, üç eder."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu yön."
+  ]
+ }
+}

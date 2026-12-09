@@ -1,0 +1,318 @@
+{
+ "story": "fb643",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Lunaparktaki aynalar evine hoş geldin! Bu aynada çok uzun görünüyorum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Ben de şu aynada minicik ve kocaman bir yüzle görünüyorum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu aynalar farklı biçimlerde. Düz, çukur ve tümsek aynalar görüntüyü farklı gösterir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence yol kavşaklarındaki büyük, dışa bombeli aynalar hangi aynadır?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Onlar tümsek aynadır. Tümsek aynaların görüş alanı geniştir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu yüzden sürücüler kavşaktaki araçları kolayca görebilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Arabaların yan aynaları da tümsekmiş!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence çukur ayna!"
+     ],
+     [
+      "N",
+      "Yakından bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Kavşak aynaları dışa doğru bombelidir. Bunlar tümsek aynadır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Tümsek aynaların görüş alanı geniştir; bu yüzden kavşaklarda kullanılır."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Banyodaki aynalar düz aynadır. Görüntü cisimle aynı boyda ve düzdür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Tümsek aynalar dışa bombelidir; görüş alanları geniştir. Kavşaklarda ve araç yan aynalarında kullanılır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Diş hekiminin aynası çukur ayna! Dişi büyük gösteriyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Çukur aynalar içe doğru bombelidir; yakındaki cisimleri büyük gösterir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Araba farlarında ve el fenerlerinde de çukur ayna kullanılır; ışığı uzağa yönlendirir."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Düz aynada görüntü cisimle aynı boydadır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Tümsek aynanın görüş alanı geniştir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Çukur ayna yakındaki cismi büyük gösterir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Farlarda çukur ayna kullanılır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde ışığın soğurulmasını keşfedeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Banyodaki aynalar hangi ayna türüdür?"
+  ],
+  "c2": [
+   "N",
+   "Tümsek aynaların görüş alanı için ne söylenebilir?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Diş hekiminin kullandığı ve dişi büyük gösteren ayna nasıl bir aynadır?"
+  ],
+  "c4": [
+   "N",
+   "Araba farlarında hangi ayna kullanılır?"
+  ],
+  "d1": [
+   "N",
+   "Sence kavşaktaki dışa bombeli aynalar tümsek ayna mı, çukur ayna mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu düz ayna."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu: geniştir."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu çukur."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu çukur ayna."
+  ]
+ }
+}

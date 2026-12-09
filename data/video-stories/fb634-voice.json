@@ -1,0 +1,318 @@
+{
+ "story": "fb634",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Belgeselimiz okulun yanındaki gölette! Geçen ay burası iribaşlarla doluydu."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Ama bugün tek bir iribaş göremiyorum. Hepsi nereye gitti?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bazı hayvanlar büyürken vücutlarında büyük değişiklikler olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence iribaşlar nereye gitti?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! İribaşlar kurbağaya dönüştü. Bu büyük değişime başkalaşım denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Önce arka bacaklar, sonra ön bacaklar çıkar; kuyruk kaybolur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Bak, kenarda minik kurbağalar zıplıyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence balık oldular!"
+     ],
+     [
+      "N",
+      "Yakından bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "İribaşlar balık değildir; kurbağa yavrusudur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Büyüdükçe bacakları çıkar, kuyrukları kaybolur ve kurbağaya dönüşürler. Buna başkalaşım denir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Bazı hayvanlar gelişirken vücutlarında büyük değişiklikler olur. Buna başkalaşım denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Kurbağa: yumurta, iribaş, bacaklı iribaş ve kurbağa."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Kelebek de başkalaşım geçirir: yumurta, tırtıl, pupa ve kelebek!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Kedi, köpek ve insan gibi canlıların yavruları ise doğduklarında erginlerine benzer."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Bu canlılar başkalaşım geçirmez; yalnızca büyüyüp gelişir."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Bazı hayvanlar başkalaşım geçirir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Kurbağa: yumurta, iribaş, bacaklı iribaş, kurbağa."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Kelebek: yumurta, tırtıl, pupa, kelebek."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Bazı hayvanların yavruları erginlerine benzer."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde vücudumuzun haber ağını, sinir sistemini keşfedeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Kurbağanın gelişimi sırasında vücudunda büyük değişiklikler olmasına ne denir?"
+  ],
+  "c2": [
+   "N",
+   "Kurbağanın gelişimini sıraya koy!"
+  ],
+  "c3": [
+   "N",
+   "Kelebeğin gelişimini sıraya koy!"
+  ],
+  "c4": [
+   "N",
+   "Hangisi doğduğunda ergin hâline benzeyen bir hayvandır?"
+  ],
+  "d1": [
+   "N",
+   "Sence iribaşlar kurbağaya mı dönüştü, balık mı oldu? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu başkalaşım."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru sıra: yumurta, iribaş, bacaklı iribaş, kurbağa."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru sıra: yumurta, tırtıl, pupa, kelebek."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu kedi. Kedi başkalaşım geçirmez."
+  ]
+ }
+}

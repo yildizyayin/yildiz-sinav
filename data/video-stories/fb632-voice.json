@@ -1,0 +1,318 @@
+{
+ "story": "fb632",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Merhaba! Bugün belgeselimiz bir elma bahçesinde."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "İlkbaharda ağaç çiçeklerle doldu, arılar da çiçekten çiçeğe dolaşıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Çiçek, çiçekli bitkilerin üreme organıdır. Arılar da bu işte önemli bir rol oynar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence arılar çiçekten çiçeğe dolaşırken bitkiye nasıl yardım eder?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Arılar polenleri bir çiçekten diğerine taşır. Buna tozlaşma denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Tozlaşmadan sonra döllenme olur ve çiçek meyveye dönüşmeye başlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Yani arılar olmasa elma da olmazdı!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence çiçeğe su taşıyorlar!"
+     ],
+     [
+      "N",
+      "Yakından bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bitki suyu kökleriyle topraktan alır. Arılar ise polen taşır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Polenin dişi organa taşınmasına tozlaşma denir. Arılar bu işin kahramanıdır."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Çiçek; erkek organ, dişi organ, taç yaprak ve çanak yapraktan oluşur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Polenin dişi organın tepesine taşınmasına tozlaşma denir. Bunu rüzgâr, su ya da arılar sağlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Döllenmeden sonra yumurtalık meyveye, tohum taslağı da tohuma dönüşür!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Tohum uygun koşullarda çimlenir, fide olur ve büyüyüp yeni bir çiçekli bitkiye dönüşür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Yani bitkinin yaşam döngüsü: tohum, çimlenme, fide ve çiçekli bitki."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Çiçekli bitkilerin üreme organı çiçektir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Polenin dişi organa taşınmasına tozlaşma denir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Döllenmeden sonra yumurtalık meyveye dönüşür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Tohum çimlenir, fide olur ve bitki büyür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde tohumun çimlenmesini deneyle inceleyeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Çiçekli bitkilerde üreme organı hangisidir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Polenin dişi organın tepesine taşınmasına ne denir?"
+  ],
+  "c3": [
+   "N",
+   "Döllenmeden sonra yumurtalık neye dönüşür?"
+  ],
+  "c4": [
+   "N",
+   "Bitkinin yaşam döngüsünü sıraya koy!"
+  ],
+  "d1": [
+   "N",
+   "Sence arılar bitkiye polen taşıyarak mı, su taşıyarak mı yardım eder? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu çiçek."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu tozlaşma."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu: meyveye."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: tohum, çimlenme, fide, çiçekli bitki."
+  ]
+ }
+}

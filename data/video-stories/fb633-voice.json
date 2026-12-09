@@ -1,0 +1,318 @@
+{
+ "story": "fb633",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Fasulye tohumlarını dört kaba koydum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Biri ıslak pamukta, biri kuru pamukta, biri buzdolabında, biri de karanlık dolapta ve ıslak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika bir deney düzeneği! Önce bir hipotez kuralım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence kuru pamuktaki fasulye tohumu çimlenir mi?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru hipotez! Kuru pamuktaki tohum çimlenmedi. Tohumun suya ihtiyacı var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Islak pamuktaki tohum ise birkaç gün içinde çimlendi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Hipotezimiz deneyle doğrulandı!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence çimlenir!"
+     ],
+     [
+      "N",
+      "Deneyle test edelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir hafta sonra kuru pamuktaki tohum hiç değişmedi; çimlenmedi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Tohumun çimlenmesi için suya ihtiyaç vardır. Hipotezini deneyle düzelttik."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Çimlenme için su, uygun sıcaklık ve hava gerekir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Karanlık dolaptaki ıslak tohum da çimlendi! Demek ki çimlenme için ışık şart değil."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Buzdolabındaki tohum çimlenmedi; çünkü sıcaklık çok düşüktü."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir değişkenin etkisini araştırırken yalnızca onu değiştiririz; diğer koşulları aynı tutarız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Hipotez kurduk, deneyi düzenledik, gözlem yaptık ve sonucu hipotezle karşılaştırdık."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Çimlenme için su, uygun sıcaklık ve hava gerekir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Tohumun çimlenmesi için ışık şart değildir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Deneyde yalnız bir değişken değiştirilir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Sonuç, hipotezle karşılaştırılır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde hayvanların nasıl büyüyüp geliştiğini göreceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi çimlenme için gerekli değildir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Buzdolabındaki tohum çimlenmedi; çünkü ne uygun değildi?"
+  ],
+  "c3": [
+   "N",
+   "Suyun çimlenmeye etkisini araştırırken hangisini değiştirmeliyiz?"
+  ],
+  "c4": [
+   "N",
+   "Bilimsel çalışmanın adımlarını sıraya koy!"
+  ],
+  "d1": [
+   "N",
+   "Sence kuru pamuktaki fasulye tohumu çimlenir mi? Hayır mı, evet mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu ışık. Çimlenme için ışık şart değildir."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu sıcaklık."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu: su miktarını."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: hipotez kur, deneyi düzenle, gözlem yap, sonucu karşılaştır."
+  ]
+ }
+}

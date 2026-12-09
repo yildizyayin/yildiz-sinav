@@ -1,0 +1,323 @@
+{
+ "story": "fb639",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "D": {
+   "name": "Doktor Defne",
+   "voice": "Kore",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Merhaba! Bugün konuğumuz Doktor Defne. Hoş geldiniz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "D",
+      "Hoş bulduk Ela. Sinir sistemimiz ve hormonlarımız hakkında konuşmaya hazırım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "E",
+      "Sizce öğrenciler bu sistemleri sağlıklı tutmak için neye dikkat etmeli?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence gece geç saate kadar ekrana bakmak beynimizi nasıl etkiler?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "D",
+      "Çok doğru! Geç saatte ekrana bakmak uykuyu bozar; beyin dinlenemez."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "D",
+      "Beynimiz, düzenli ve yeterli uykuda dinlenir ve öğrendiklerimizi yerleştirir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Demek ki ekranı yatmadan önce kapatmalıyız!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence beyni dinlendirir!"
+     ],
+     [
+      "D",
+      "Aslında tam tersi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "D",
+      "Ekran ışığı uykuyu geciktirir ve beynin dinlenmesini engeller."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "D",
+      "Beynimiz düzenli ve yeterli uykuyla dinlenir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "D",
+      "Sinir sistemi için en önemlisi düzenli ve yeterli uykudur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Bisiklet sürerken ya da paten kayarken mutlaka kask takmalıyız. Kask beynimizi korur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "D",
+      "İyotlu tuz kullanmalıyız; çünkü iyot eksikliğinde tiroit bezi düzgün çalışmaz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "D",
+      "Dengeli beslenmek, spor yapmak ve stresle baş etmeyi öğrenmek de hormonlarımızı dengeler."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Bilgi toplarken önce soruyu belirledik, güvenilir kaynağa sorduk, not aldık ve şimdi paylaşıyoruz!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Düzenli ve yeterli uyku sinir sistemi için önemlidir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Kask beynimizi darbelere karşı korur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "İyotlu tuz tiroit bezinin çalışmasına yardım eder."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Dengeli beslenme ve spor hormonları dengeler."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde ışığın yansımasını keşfedeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Sinir sistemi sağlığı için hangisi doğrudur?"
+  ],
+  "c2": [
+   "N",
+   "Bisiklet sürerken başımızı korumak için ne kullanmalıyız?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: İyot eksikliği olursa hangi bez düzgün çalışmaz?"
+  ],
+  "c4": [
+   "N",
+   "Bilgi toplama adımlarını sıraya koy!"
+  ],
+  "d1": [
+   "N",
+   "Sence gece geç saate kadar ekrana bakmak uykuyu mu bozar, beyni mi dinlendirir? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu: düzenli ve yeterli uyumak."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu kask."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu tiroit."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: soruyu belirle, güvenilir kaynak seç, not al, sonuçları paylaş."
+  ]
+ }
+}

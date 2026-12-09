@@ -1,0 +1,318 @@
+{
+ "story": "fb642",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Açı ölçerin ortasına küçük bir ayna koyduk."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Lazeri aynaya gönderiyorum. Işın aynadan sekip başka yöne gidiyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynaya dik bir çizgi çizelim. Buna normal denir. Açıları ona göre ölçeceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Işık aynaya normalle otuz derecelik açı yaparak gelirse sence normalle kaç derecelik açı yaparak yansır?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Gelme açısı otuz derece, yansıma açısı da otuz derece."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Gelme açısı her zaman yansıma açısına eşittir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Lazeri hangi açıyla gönderirsek o açıyla yansıyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence altmış derece!"
+     ],
+     [
+      "N",
+      "Ölçelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Açı ölçer otuz dereceyi gösteriyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Gelme açısı yansıma açısına eşittir. Açılar normale göre ölçülür."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Yüzeye gelen ışına gelen ışın, yüzeyden dönen ışına yansıyan ışın denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Lazeri kırk derece ile gönderdik; yansıma açısı da kırk derece oldu. Gelme açısı yansıma açısına eşit."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Yüzeye dik çizilen hayalî çizgiye normal denir. Açıları hep normale göre ölçeriz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Gelen ışın ile yansıyan ışın arasındaki açı seksen dereceyse, gelme açısı kırk derecedir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir de: gelen ışın, normal ve yansıyan ışın aynı düzlemdedir. Bunlar yansıma kanunlarıdır."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Gelme açısı yansıma açısına eşittir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Açılar yüzeyin normaline göre ölçülür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Gelen ışın, normal ve yansıyan ışın aynı düzlemdedir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Bunlara yansıma kanunları denir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde lunaparkın sihirli aynalarına gideceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hadi hesaplayalım! Gelme açısı kırk derece ise yansıma açısı kaç derecedir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Yansıyan yüzeye dik olarak çizilen hayalî çizgiye ne denir?"
+  ],
+  "c3": [
+   "N",
+   "Gelen ışın ile yansıyan ışın arasındaki açı seksen derece ise gelme açısı kaç derecedir?"
+  ],
+  "c4": [
+   "N",
+   "Hangisi yansıma kanunlarından biridir?"
+  ],
+  "d1": [
+   "N",
+   "Işık normalle otuz derecelik açıyla gelirse sence otuz derece mi, altmış derece mi yansır? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu kırk. Gelme açısı yansıma açısına eşittir."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu normal."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu kırk. Seksen bölü iki, kırk eder."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu: gelen ışın, normal ve yansıyan ışın aynı düzlemdedir."
+  ]
+ }
+}

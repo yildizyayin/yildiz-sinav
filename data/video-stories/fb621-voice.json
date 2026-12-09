@@ -1,0 +1,318 @@
+{
+ "story": "fb621",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Halat çekme yarışı başlıyor! Kaan, benim tarafıma geç."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Tamam! Ben yirmi newton, sen otuz newton çekiyorsun."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "İkiniz aynı yöne çekiyorsunuz. Halata etki eden toplam kuvvete bileşke kuvvet denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Ela otuz, Kaan yirmi newton ile aynı yöne çekiyor. Sence ikisinin toplam etkisi kaç newtondur?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Aynı yöndeki kuvvetler toplanır: otuz artı yirmi, elli newton."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Bileşke kuvvetin yönü de iki kuvvetin ortak yönüdür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Birlikte çekince daha güçlüyüz!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence on newton!"
+     ],
+     [
+      "N",
+      "Bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Kuvvetler zıt yönlü olsaydı çıkarırdık. Ama ikiniz aynı yöne çekiyorsunuz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynı yöndeki kuvvetler toplanır: otuz artı yirmi, elli newton."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynı yöne etki eden kuvvetler toplanır. Otuz ile yirmi newton, elli newton eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Karşı takım kırk, biz yirmi beş newton çekersek kuvvetler zıt yönlü olur; çıkarırız: on beş newton."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Bileşkenin yönü büyük kuvvetin yönündedir. Yani halat karşı takıma kayar!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Bileşke kuvvet, cisme etki eden bütün kuvvetlerin yaptığı etkiyi tek başına yapan kuvvettir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "İki takım eşit kuvvetle çekerse bileşke sıfır olur ve halat hiç kımıldamaz."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Aynı yöndeki kuvvetler toplanır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Zıt yönlü kuvvetler çıkarılır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Bileşkenin yönü büyük kuvvetin yönündedir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Eşit ve zıt kuvvetlerin bileşkesi sıfırdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde kuvvetler dengede mi, onu deneyle göreceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hadi hesaplayalım! Aynı yöne otuz ve yirmi newtonluk iki kuvvet uygulanıyor. Bileşke kuvvet kaç newtondur?"
+  ],
+  "c2": [
+   "N",
+   "Zıt yönlere kırk ve yirmi beş newtonluk iki kuvvet uygulanıyor. Bileşke kuvvet kaç newtondur?"
+  ],
+  "c3": [
+   "N",
+   "Zıt yönlü iki kuvvetin bileşkesinin yönü nasıl bulunur?"
+  ],
+  "c4": [
+   "N",
+   "Boşluğu doldur: Eşit büyüklükte, zıt yönlü iki kuvvetin bileşkesi kaç newtondur?"
+  ],
+  "d1": [
+   "N",
+   "Ela otuz, Kaan yirmi newton ile aynı yöne çekiyor. Sence toplam etkileri elli newton mu, on newton mu? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu elli. Otuz artı yirmi, elli eder."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu on beş. Kırk eksi yirmi beş, on beş eder."
+  ],
+  "x-c3": [
+   "N",
+   "Bileşke, büyük kuvvetin yönündedir."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu sıfır. Eşit ve zıt kuvvetler birbirini dengeler."
+  ]
+ }
+}

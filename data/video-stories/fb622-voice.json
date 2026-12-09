@@ -1,0 +1,318 @@
+{
+ "story": "fb622",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Bu kutuyu sağa çekiyorum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Ben de sola çekiyorum. Dinamometreler aynı değeri gösteriyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir deney yapalım. Önce bir tahminde bulunalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "İki yandan eşit kuvvetle çekilen kutu sence ne yapar?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru tahmin! Kuvvetler eşit ve zıt yönlü; birbirini dengeliyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Dengelenmiş kuvvetler duran cismi harekete geçirmez. Kutu yerinde kalır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Gerçekten de kutu hiç kımıldamadı!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence hızla kayar!"
+     ],
+     [
+      "N",
+      "Deneyelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Kuvvetler eşit ve zıt yönlü olduğu için birbirini dengeler. Kutu yerinde kalır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Kutu, yalnızca kuvvetlerden biri büyük olursa hareket eder."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Kuvvetlerin bileşkesi sıfırsa kuvvetler dengelenmiştir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Duran kutu, dengelenmiş kuvvetlerle durmaya devam etti."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Ben kuvvetimi artırınca kutu benim tarafıma kaydı! Kuvvetler dengelenmemişti."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Sabit süratle doğrusal giden bir araba da dengelenmiş kuvvetlerin etkisindedir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Deneyde önce eşit kuvvetler uyguladık, sonra birini artırdık ve sonuçları tabloya yazdık."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Bileşkesi sıfır olan kuvvetler dengelenmiştir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Dengelenmiş kuvvetler duran cismi harekete geçirmez."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Dengelenmemiş kuvvetler cismi bileşke yönünde hareket ettirir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Sabit süratle giden cisimde kuvvetler dengelenmiştir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde sürat ile hızın farkını keşfedeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Bir cisme etki eden kuvvetler dengelenmişse ve cisim duruyorsa ne olur?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Kuvvetler dengelenmemişse cisim hangi kuvvetin yönünde hareket eder?"
+  ],
+  "c3": [
+   "N",
+   "Sabit süratle giden bir arabaya etki eden kuvvetler için ne söylenebilir?"
+  ],
+  "c4": [
+   "N",
+   "Deney adımlarını sıraya koy!"
+  ],
+  "d1": [
+   "N",
+   "İki yandan eşit kuvvetle çekilen kutu sence durur mu, yoksa bir yana mı kayar? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu: durmaya devam eder."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu büyük. Cisim büyük kuvvetin yönünde hareket eder."
+  ],
+  "x-c3": [
+   "N",
+   "Sabit süratle giden cisimde kuvvetler dengelenmiştir."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: iki yandan çek, eşit tut ve gözle, bir kuvveti artır, sonuçları yaz."
+  ]
+ }
+}

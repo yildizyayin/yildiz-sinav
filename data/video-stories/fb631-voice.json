@@ -1,0 +1,318 @@
+{
+ "story": "fb631",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Ela, bak! Mutfaktaki patates filiz vermiş."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Bunu toprağa dikersek yeni bir patates bitkisi çıkar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Canlılar türlerini devam ettirmek için ürer. Ama hep aynı yolla değil!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence patatesin filizinden yeni bir bitki oluşması hangi üreme türüdür?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Bu eşeysiz üremedir. Tek bir ata canlı yeterlidir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Eşeysiz üremede yavrular atasına tıpatıp benzer."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Yani yeni patates, eski patatesin kopyası gibi!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence eşeyli!"
+     ],
+     [
+      "N",
+      "Yakından bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Eşeyli üremede iki ata canlının üreme hücreleri birleşir. Patateste böyle bir şey yok."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Tek bir patatesten yeni bitki oluştu. Bu eşeysiz üremedir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Eşeysiz üremede tek ata canlı yeterlidir: patatesin filizlenmesi, bira mayasının tomurcuklanması gibi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Eşeysiz üremede oluşan yavrular ata canlıya tıpatıp benzer."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Eşeyli üremede ise iki ata canlının üreme hücreleri birleşir. Kuşlar, balıklar ve insanlar eşeyli ürer."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Eşeyli üremede yavrular atalarına benzer ama onların aynısı değildir. Bu, çeşitlilik sağlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Eşeyli üremede üreme hücreleri oluşur, döllenmeyle birleşir, zigot oluşur ve yeni canlı gelişir."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Eşeysiz üremede tek ata canlı yeterlidir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Eşeysiz üremede yavrular atasına tıpatıp benzer."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Eşeyli üremede üreme hücreleri birleşir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Eşeyli üreme canlılarda çeşitlilik sağlar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde çiçeklerin meyveye nasıl dönüştüğünü göreceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Eşeysiz üremenin özelliği hangisidir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Eşeysiz üremede oluşan yavrular ata canlıya nasıl olur?"
+  ],
+  "c3": [
+   "N",
+   "Hangisi eşeyli üremeye örnektir?"
+  ],
+  "c4": [
+   "N",
+   "Eşeyli üremenin aşamalarını sıraya koy!"
+  ],
+  "d1": [
+   "N",
+   "Sence patatesin filizinden yeni bir bitki oluşması eşeysiz üreme mi, eşeyli üreme mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu: tek ata canlı yeterlidir."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu benzer. Yavrular atasına tıpatıp benzer."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu: kuşun yumurtadan çıkması."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: üreme hücreleri oluşur, birleşir, zigot oluşur, yeni canlı gelişir."
+  ]
+ }
+}
