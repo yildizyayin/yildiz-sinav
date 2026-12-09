@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 360" width="460" height="360" font-family="Baloo 2, Nunito, Arial, sans-serif"><rect width="600" height="520" fill="#2A2560"/><rect x="0" y="390" width="600" height="130" fill="#7A4E2E"/>
+ <polygon points="300,0 200,390 400,390" fill="#FF3B30" opacity=".22"/><rect x="270" y="0" width="60" height="24" fill="#8FA2C8"/>
+ <g transform="translate(300 330)"><path d="M-90 0 Q0 -110 90 0 Q0 60 -90 0z" fill="#3DAA4E"/><path d="M-80 0 H80" stroke="#2B8A3A" stroke-width="5"/><text y="-14" text-anchor="middle" font-family="Baloo 2" font-weight="800" font-size="56" fill="#fff">?</text></g>
+ <g transform="translate(110 400) scale(0.9)">
+ <rect x="-42" y="-14" width="84" height="104" rx="30" fill="#FFC93C"/><rect x="-42" y="60" width="84" height="30" fill="#F2A900" opacity=".4"/>
+ <g transform="rotate(10 -40 -6)"><rect x="-50" y="-8" width="20" height="40" rx="10" fill="#FFC93C"/><rect x="-48" y="26" width="16" height="22" rx="8" fill="#F2BE90"/><circle cx="-40" cy="50" r="9" fill="#F2BE90"/></g><g transform="rotate(-40 40 -6)"><rect x="30" y="-8" width="20" height="40" rx="10" fill="#FFC93C"/><rect x="32" y="26" width="16" height="22" rx="8" fill="#F2BE90"/><circle cx="40" cy="50" r="9" fill="#F2BE90"/></g>
+ <rect x="-10" y="-30" width="20" height="20" fill="#F2BE90"/>
+ <circle cx="44" cy="-90" r="20" fill="#6B3A22"/><circle cx="34" cy="-100" r="7" fill="#FF7FA6"/>
+ <circle cx="0" cy="-74" r="48" fill="#6B3A22"/><circle cx="0" cy="-68" r="42" fill="#F2BE90"/>
+ <path d="M-46 -78 a46 46 0 0 1 92 0 q-30 -18 -54 2 q-18 -8 -38 -2z" fill="#6B3A22"/>
+ <circle cx="-16" cy="-66" r="13" fill="#fff" opacity=".4"/><circle cx="16" cy="-66" r="13" fill="#fff" opacity=".4"/>
+ <circle cx="-16" cy="-66" r="13" fill="none" stroke="#231A5C" stroke-width="3.5"/><circle cx="16" cy="-66" r="13" fill="none" stroke="#231A5C" stroke-width="3.5"/><rect x="-3" y="-68" width="6" height="3" fill="#231A5C"/>
+ <circle cx="-14" cy="-68" r="5" fill="#231A5C"/><circle cx="18" cy="-68" r="5" fill="#231A5C"/><circle cx="-12.4" cy="-69.8" r="1.6" fill="#fff"/><circle cx="19.6" cy="-69.8" r="1.6" fill="#fff"/><circle cx="3" cy="-40" r="4" fill="#231A5C"/><circle cx="-30" cy="-46" r="6" fill="#FF9BB0" opacity=".8"/><circle cx="30" cy="-46" r="6" fill="#FF9BB0" opacity=".8"/></g><g transform="translate(300 450)"><rect x="-135.5" y="-16" width="271" height="32" rx="16" fill="#FF3B30"/><text y="6" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="16" fill="#fff">kırmızı ışık altında yaprak</text></g></svg>
