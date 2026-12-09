@@ -30,6 +30,7 @@
     "@vitejs/plugin-react": "latest",
     "@zip.js/zip.js": "^2.7.57",
     "lucide-react": "latest",
+    "page-flip": "2.0.7",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "4.10.38",
     "qrcode-generator": "^1.4.4",

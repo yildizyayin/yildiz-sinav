@@ -139,6 +139,12 @@ jobs:
           node scripts/video-stories-sql.mjs > tmp/video-stories.sql
           npx wrangler d1 execute DB --remote --file tmp/video-stories.sql --config wrangler.production.resolved.json
 
+      - name: Load live books (owner 9 Dec 2026)
+        run: |
+          mkdir -p tmp
+          node scripts/live-books-sql.mjs > tmp/live-books.sql
+          npx wrangler d1 execute DB --remote --file tmp/live-books.sql --config wrangler.production.resolved.json
+
       - name: Load game packs (owner 3 Dec 2026)
         run: |
           mkdir -p tmp
