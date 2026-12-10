@@ -7,11 +7,14 @@ import { json, one, uuid } from './db';
  * account a one-time link (30 minutes) is sent. The answer never says whether the address is registered. The new
  * password is set by the person; every session closes; tied accounts of the same person take it too.
  * Students have no e-mail: their school gives a new temporary password.
+ * Sending (owner, 10 Dec 2026: "sadece cloudflare emaili kullanmamız daha doğru olur"): Cloudflare Email Service through
+ * the Worker's EMAIL binding, from bildirim@anunex.com. A failed send tells the platform editors at once (once an hour per
+ * reason) so a full quota is solved the same day; the screen always says the school can give a new password.
  */
 const LINK_MINUTES = 30;
 const PER_HOUR = 3;
 const fail = (status: number, code: string, message: string) => json({ ok: false, error: { code, message } }, status);
-const SENT = 'E-posta adresiniz kayıtlıysa şifre yenileme bağlantısı gönderildi. Gelen kutunuzu (ve istenmeyen klasörünü) kontrol edin; bağlantı 30 dakika geçerlidir.';
+const SENT = 'E-posta adresiniz kayıtlıysa şifre yenileme bağlantısı gönderildi. Gelen kutunuzu (ve istenmeyen klasörünü) kontrol edin; bağlantı 30 dakika geçerlidir. Birkaç dakika içinde gelmezse okul yöneticinizden yeni şifre isteyin.';
 
 async function sha256Hex(value: string) {
   const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(value));
@@ -19,13 +22,41 @@ async function sha256Hex(value: string) {
 }
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]!));
 
-export function emailResetEnabled(env: Env) { return Boolean(env.RESEND_API_KEY && env.MAIL_FROM_ADDRESS); }
+export const MAIL_FROM = { email: 'bildirim@anunex.com', name: 'ANUNEX' };
+// Cloudflare is the provider; a Resend key, if one is ever set, is only a fallback when the binding is missing.
+export function emailResetEnabled(env: Env) { return Boolean((env as any).EMAIL?.send || (env.RESEND_API_KEY && env.MAIL_FROM_ADDRESS)); }
 
 async function send(env: Env, to: string, name: string, link: string) {
   const text = [`Merhaba ${name},`, '', 'ANUNEX şifrenizi yenilemek için aşağıdaki bağlantıyı açın (30 dakika geçerli):', link, '', 'Bu isteği siz yapmadıysanız bu e-postayı yok sayın; şifreniz değişmez.'].join('\n');
   const html = `<p>Merhaba ${esc(name)},</p><p>ANUNEX şifrenizi yenilemek için aşağıdaki düğmeye basın. Bağlantı 30 dakika geçerlidir.</p><p><a href="${esc(link)}" style="display:inline-block;padding:10px 18px;background:#3346d3;color:#fff;border-radius:8px;text-decoration:none">Şifremi yenile</a></p><p style="color:#5d6675">Bu isteği siz yapmadıysanız bu e-postayı yok sayın; şifreniz değişmez.</p>`;
-  const r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ from: env.MAIL_FROM_ADDRESS, to: [to], subject: 'ANUNEX şifre yenileme', text, html }) });
-  return r.ok;
+  if ((env as any).EMAIL?.send) {
+    try { await (env as any).EMAIL.send({ from: MAIL_FROM, to, subject: 'ANUNEX şifre yenileme', text, html }); return { ok: true as const }; }
+    catch (e: any) { return { ok: false as const, code: String(e?.code || 'E_UNKNOWN') }; }
+  }
+  try {
+    const r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ from: env.MAIL_FROM_ADDRESS, to: [to], subject: 'ANUNEX şifre yenileme', text, html }) });
+    return r.ok ? { ok: true as const } : { ok: false as const, code: `RESEND_${r.status}` };
+  } catch { return { ok: false as const, code: 'RESEND_NETWORK' }; }
+}
+
+const WHY: Record<string, string> = {
+  E_DAILY_LIMIT_EXCEEDED: 'Cloudflare günlük e-posta kotası doldu. Cloudflare → Email Service → Limits sayfasından limit artışı isteyin.',
+  E_RATE_LIMIT_EXCEEDED: 'Cloudflare kısa süreli gönderim sınırına takıldı; birkaç dakika sonra düzelir.',
+  E_SENDER_DOMAIN_NOT_AVAILABLE: 'anunex.com Cloudflare Email Sending’e eklenmemiş ya da etkin değil.',
+  E_SENDER_DOMAIN_NOT_CONFIGURED: 'anunex.com için Email Sending ayarı yok (Compute → Email Service → Email Sending → Onboard Domain).',
+  E_EMAIL_SENDING_NOT_READY: 'anunex.com’un e-posta kurulumu henüz bitmemiş; biraz sonra tekrar denenir.',
+  E_ACCOUNT_SUSPENDED: 'Cloudflare hesabın e-posta gönderimini durdurmuş; Cloudflare panelinden nedenine bakın.',
+  E_RECIPIENT_PLAN_RESTRICTED: 'Cloudflare planı yalnız doğrulanmış adreslere izin veriyor (Workers Paid gerekiyor).',
+};
+
+/** A send that failed: the Super Admins hear it at once, at most once an hour for the same reason. */
+async function alertEditors(env: Env, code: string) {
+  const fresh = await one<any>(env.DB.prepare(`SELECT 1 x FROM notifications WHERE type='EMAIL_SEND_FAILED' AND entity_id=? AND created_at>=datetime('now','-1 hour') LIMIT 1`).bind(code));
+  if (fresh) return;
+  const admins = await (await import('./db')).all<any>(env.DB.prepare(`SELECT id FROM users WHERE role='SUPER_ADMIN' AND active=1 AND id NOT LIKE 'svc-%'`));
+  if (!admins.length) return;
+  await env.DB.batch(admins.map((a) => env.DB.prepare(`INSERT INTO notifications (id,recipient_user_id,institution_id,type,title,body,action_url,entity_type,entity_id) VALUES (?,?,NULL,'EMAIL_SEND_FAILED',?,?,NULL,'email_send',?)`)
+    .bind(uuid('ntf'), a.id, 'Şifre yenileme e-postası gönderilemedi', `${WHY[code] || 'E-posta servisi hata verdi.'} (kod: ${code})`, code)));
 }
 
 async function requestLink(request: Request, env: Env) {
@@ -44,8 +75,9 @@ async function requestLink(request: Request, env: Env) {
   const expires = new Date(Date.now() + LINK_MINUTES * 60000).toISOString();
   await env.DB.prepare(`INSERT INTO password_reset_tokens (id,user_id,token_hash,expires_at) VALUES (?,?,?,?)`).bind(uuid('prt'), u.id, await sha256Hex(raw), expires).run();
   const link = `${new URL(request.url).origin}/sifre-yenile#${raw}`;
-  const ok = await send(env, u.email, u.display_name || '', link).catch(() => false);
-  await env.DB.prepare(`INSERT INTO audit_logs (id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES (?,?,NULL,'PASSWORD_RESET_LINK','user',?,?)`).bind(uuid('aud'), u.id, u.id, JSON.stringify({ sent: ok })).run();
+  const sent = await send(env, u.email, u.display_name || '', link);
+  if (!sent.ok) await alertEditors(env, sent.code);
+  await env.DB.prepare(`INSERT INTO audit_logs (id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES (?,?,NULL,'PASSWORD_RESET_LINK','user',?,?)`).bind(uuid('aud'), u.id, u.id, JSON.stringify({ sent: sent.ok, code: sent.ok ? null : sent.code })).run();
   return json({ ok: true, message: SENT });
 }
 
