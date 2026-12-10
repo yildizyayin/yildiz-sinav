@@ -1,0 +1,208 @@
+{
+  "id": "vstory_fb656_model",
+  "outcomeCode": "FB.6.5.6",
+  "gradeLevel": 6,
+  "title": "Tanecik Kutuları",
+  "summary": "Ela ile Kaan aynı büyüklükte kutulara farklı sayıda boncuk koyarak bir yoğunluk modeli kuruyor. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Tanecik Kutuları",
+        "media": "/video-hikaye/fb656/s1.mp4",
+        "poster": "/video-hikaye/fb656/s1.jpg",
+        "duration": 19,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence aynı kutuya daha çok boncuk sığdırırsak yoğunluk ne olur?",
+          "options": [
+            {
+              "id": "up",
+              "text": "Artar",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "same",
+              "text": "Değişmez",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb656/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb656/s2a.mp4",
+        "poster": "/video-hikaye/fb656/s2a.jpg",
+        "duration": 11.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb656/s2b.mp4",
+        "poster": "/video-hikaye/fb656/s2b.jpg",
+        "duration": 11,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb656/s3.mp4",
+        "poster": "/video-hikaye/fb656/s3.jpg",
+        "duration": 31.2,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.5,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Modelde kutunun büyüklüğü neyi temsil eder?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kütleyi"
+                },
+                {
+                  "key": "B",
+                  "text": "Hacmi"
+                },
+                {
+                  "key": "C",
+                  "text": "Sıcaklığı"
+                },
+                {
+                  "key": "D",
+                  "text": "Rengi"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Hacmi",
+            "explain": "Kutunun büyüklüğü hacmi, boncuklar kütleyi temsil eder.",
+            "voice": "/video-hikaye/fb656/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb656/ses/x-c1-a070becb950e.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 10.9,
+            "rewindTo": 4.7,
+            "kind": "NUMBER",
+            "prompt": "Hacmi 10 cm³ olan kutuda 30 g boncuk var. Modelin yoğunluğu kaç g/cm³?",
+            "public": {
+              "unit": "g/cm³"
+            },
+            "answer": {
+              "numeric": {
+                "value": 3,
+                "tolerance": 0
+              }
+            },
+            "show": "3",
+            "explain": "30 ÷ 10 = 3.",
+            "voice": "/video-hikaye/fb656/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb656/ses/x-c2-427523ab301f.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 15.1,
+            "rewindTo": 10.7,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Aynı hacimde daha fazla kütle, daha [b1] yoğunluk demektir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "büyük",
+                    "yüksek",
+                    "fazla"
+                  ]
+                }
+              }
+            },
+            "show": "büyük",
+            "explain": "Hacim aynıyken kütle artarsa yoğunluk artar.",
+            "voice": "/video-hikaye/fb656/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb656/ses/x-c3-cb75ee171f14.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 30.2,
+            "rewindTo": 23.1,
+            "kind": "SEQUENCE",
+            "prompt": "Model kurma adımlarını sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Kutuları tart."
+                },
+                {
+                  "id": "w1",
+                  "text": "Eşit kutular seç."
+                },
+                {
+                  "id": "w4",
+                  "text": "Yoğunlukları karşılaştır."
+                },
+                {
+                  "id": "w2",
+                  "text": "Farklı sayıda boncuk koy."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Eşit kutular seç. → Farklı sayıda boncuk koy. → Kutuları tart. → Yoğunlukları karşılaştır.",
+            "explain": "Eşit hacimli kutulara farklı kütle konur, tartılır ve yoğunluklar karşılaştırılır.",
+            "voice": "/video-hikaye/fb656/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb656/ses/x-c4-252277e01256.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb656/s4.mp4",
+        "poster": "/video-hikaye/fb656/s4.jpg",
+        "duration": 22.2,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

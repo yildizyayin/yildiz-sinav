@@ -1,0 +1,215 @@
+{
+  "id": "vstory_fb641_yansima",
+  "outcomeCode": "FB.6.4.1",
+  "gradeLevel": 6,
+  "title": "Ayna mı, Kâğıt mı?",
+  "summary": "Ela ile Kaan el fenerini aynaya ve beyaz kâğıda tutuyor. Işığın farklı yüzeylerden yansımasını gözlemleyip çıkarım yapıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Ayna mı, Kâğıt mı?",
+        "media": "/video-hikaye/fb641/s1.mp4",
+        "poster": "/video-hikaye/fb641/s1.jpg",
+        "duration": 20.7,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence ışık, aynadan mı yoksa buruşuk kâğıttan mı tek bir yöne yansır?",
+          "options": [
+            {
+              "id": "mirror",
+              "text": "Aynadan",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "paper",
+              "text": "Buruşuk kâğıttan",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb641/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb641/s2a.mp4",
+        "poster": "/video-hikaye/fb641/s2a.jpg",
+        "duration": 13.3,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb641/s2b.mp4",
+        "poster": "/video-hikaye/fb641/s2b.jpg",
+        "duration": 15.2,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb641/s3.mp4",
+        "poster": "/video-hikaye/fb641/s3.jpg",
+        "duration": 29.9,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 9.7,
+            "rewindTo": 4.5,
+            "kind": "CHOICE",
+            "prompt": "Düzgün yansıma hangi yüzeyde olur?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Pürüzlü duvar"
+                },
+                {
+                  "key": "B",
+                  "text": "Durgun su yüzeyi"
+                },
+                {
+                  "key": "C",
+                  "text": "Buruşuk kâğıt"
+                },
+                {
+                  "key": "D",
+                  "text": "Kumaş"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Durgun su yüzeyi",
+            "explain": "Pürüzsüz, parlak yüzeylerde düzgün yansıma olur.",
+            "voice": "/video-hikaye/fb641/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb641/ses/x-c1-16f85e6f160a.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 16.7,
+            "rewindTo": 9.5,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Pürüzlü yüzeylerde ışık farklı yönlere yansır; buna [b1] yansıma denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "dağınık"
+                  ]
+                }
+              }
+            },
+            "show": "dağınık",
+            "explain": "Pürüzlü yüzeylerde dağınık yansıma olur.",
+            "voice": "/video-hikaye/fb641/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb641/ses/x-c2-1f8545891fc0.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 22.4,
+            "rewindTo": 16.9,
+            "kind": "CHOICE",
+            "prompt": "Etrafımızdaki cisimleri her yönden görebilmemizi sağlayan yansıma hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Düzgün yansıma"
+                },
+                {
+                  "key": "B",
+                  "text": "Dağınık yansıma"
+                },
+                {
+                  "key": "C",
+                  "text": "Kırılma"
+                },
+                {
+                  "key": "D",
+                  "text": "Soğurma"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Dağınık yansıma",
+            "explain": "Dağınık yansıma sayesinde cisimleri farklı açılardan görebiliriz.",
+            "voice": "/video-hikaye/fb641/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb641/ses/x-c3-cd944f72a68a.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 28.9,
+            "rewindTo": 22.6,
+            "kind": "CHOICE",
+            "prompt": "Hangisinde görüntümüzü net görürüz?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Halı"
+                },
+                {
+                  "key": "B",
+                  "text": "Parlak çelik tencere kapağı"
+                },
+                {
+                  "key": "C",
+                  "text": "Ağaç kabuğu"
+                },
+                {
+                  "key": "D",
+                  "text": "Tebeşir"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Parlak çelik tencere kapağı",
+            "explain": "Parlak ve pürüzsüz yüzeyde düzgün yansıma olduğu için görüntü net olur.",
+            "voice": "/video-hikaye/fb641/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb641/ses/x-c4-de19bca80e12.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb641/s4.mp4",
+        "poster": "/video-hikaye/fb641/s4.jpg",
+        "duration": 21,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

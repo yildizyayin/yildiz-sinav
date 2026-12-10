@@ -1,0 +1,201 @@
+{
+  "id": "vstory_fb662_parlaklik",
+  "outcomeCode": "FB.6.6.2",
+  "gradeLevel": 6,
+  "title": "Daha Parlak Yansın!",
+  "summary": "Ela ile Kaan ampulün parlaklığını değiştiren değişkenleri arıyor: pil sayısı mı, ampul sayısı mı? Deneyle bulup kaydediyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Daha Parlak Yansın!",
+        "media": "/video-hikaye/fb662/s1.mp4",
+        "poster": "/video-hikaye/fb662/s1.jpg",
+        "duration": 16.5,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence devreye ikinci pili seri bağlarsak ampul nasıl yanar?",
+          "options": [
+            {
+              "id": "bright",
+              "text": "Daha parlak",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "dim",
+              "text": "Daha sönük",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb662/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb662/s2a.mp4",
+        "poster": "/video-hikaye/fb662/s2a.jpg",
+        "duration": 12,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb662/s2b.mp4",
+        "poster": "/video-hikaye/fb662/s2b.jpg",
+        "duration": 10.6,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb662/s3.mp4",
+        "poster": "/video-hikaye/fb662/s3.jpg",
+        "duration": 28.8,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 3.6,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Pil sayısı artarsa ampulün parlaklığı ne olur?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Azalır"
+                },
+                {
+                  "key": "B",
+                  "text": "Artar"
+                },
+                {
+                  "key": "C",
+                  "text": "Değişmez"
+                },
+                {
+                  "key": "D",
+                  "text": "Ampul söner"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Artar",
+            "explain": "Seri bağlı pil sayısı artınca ampul daha parlak yanar.",
+            "voice": "/video-hikaye/fb662/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb662/ses/x-c1-5b47c93162ea.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 10.3,
+            "rewindTo": 3.8,
+            "kind": "CHOICE",
+            "prompt": "Devreye seri olarak ikinci ampul eklenirse parlaklık ne olur?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Artar"
+                },
+                {
+                  "key": "B",
+                  "text": "Azalır"
+                },
+                {
+                  "key": "C",
+                  "text": "Değişmez"
+                },
+                {
+                  "key": "D",
+                  "text": "İkisi de söner"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Azalır",
+            "explain": "Seri ampul sayısı artınca her ampulün parlaklığı azalır.",
+            "voice": "/video-hikaye/fb662/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb662/ses/x-c2-ce284d370c0d.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 16.4,
+            "rewindTo": 10.1,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Deneyde yalnız pil sayısını değiştirdik; pil sayısı [b1] değişkendir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "bağımsız"
+                  ]
+                }
+              }
+            },
+            "show": "bağımsız",
+            "explain": "Değiştirdiğimiz değişken bağımsız değişkendir; parlaklık bağımlı değişkendir.",
+            "voice": "/video-hikaye/fb662/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb662/ses/x-c3-63124880110a.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 27.8,
+            "rewindTo": 21.5,
+            "kind": "NUMBER",
+            "prompt": "1 pilde parlaklık 2 birim, 2 pilde 4 birim oldu. 3 pilde kaç birim olması beklenir?",
+            "public": {
+              "unit": "birim"
+            },
+            "answer": {
+              "numeric": {
+                "value": 6,
+                "tolerance": 0
+              }
+            },
+            "show": "6",
+            "explain": "Her pil 2 birim ekliyor: 3 × 2 = 6.",
+            "voice": "/video-hikaye/fb662/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb662/ses/x-c4-023598694482.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb662/s4.mp4",
+        "poster": "/video-hikaye/fb662/s4.jpg",
+        "duration": 20.7,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "id": "vstory_fb644_sogurma",
+  "outcomeCode": "FB.6.4.4",
+  "gradeLevel": 6,
+  "title": "Hangi Kâğıt Isındı?",
+  "summary": "Ela ile Kaan güneşe siyah ve beyaz kâğıt seriyor, altlarına termometre koyuyor. Işığın madde tarafından soğurulmasını gözlemliyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Hangi Kâğıt Isındı?",
+        "media": "/video-hikaye/fb644/s1.mp4",
+        "poster": "/video-hikaye/fb644/s1.jpg",
+        "duration": 18.8,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence güneşte bekleyen hangi kâğıdın altındaki termometre daha yüksek sıcaklık gösterir?",
+          "options": [
+            {
+              "id": "black",
+              "text": "Siyah kâğıdın",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "white",
+              "text": "Beyaz kâğıdın",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb644/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb644/s2a.mp4",
+        "poster": "/video-hikaye/fb644/s2a.jpg",
+        "duration": 12.6,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb644/s2b.mp4",
+        "poster": "/video-hikaye/fb644/s2b.jpg",
+        "duration": 11.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb644/s3.mp4",
+        "poster": "/video-hikaye/fb644/s3.jpg",
+        "duration": 27.9,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.0,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Işığın bir maddeye çarpıp onun tarafından tutulmasına ne denir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Yansıma"
+                },
+                {
+                  "key": "B",
+                  "text": "Soğurma"
+                },
+                {
+                  "key": "C",
+                  "text": "Kırılma"
+                },
+                {
+                  "key": "D",
+                  "text": "Yayılma"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Soğurma",
+            "explain": "Madde ışığı tutarsa buna soğurma denir.",
+            "voice": "/video-hikaye/fb644/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb644/ses/x-c1-c5c6137cafc5.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 10.5,
+            "rewindTo": 4.2,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Soğurulan ışık enerjisi çoğunlukla [b1] enerjisine dönüşür."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "ısı"
+                  ]
+                }
+              }
+            },
+            "show": "ısı",
+            "explain": "Soğurulan ışık maddeyi ısıtır; ışık enerjisi ısı enerjisine dönüşür.",
+            "voice": "/video-hikaye/fb644/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb644/ses/x-c2-dcec491a70dc.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 16.4,
+            "rewindTo": 10.3,
+            "kind": "NUMBER",
+            "prompt": "Siyah kâğıdın altı 38 °C, beyaz kâğıdın altı 29 °C oldu. Fark kaç °C?",
+            "public": {
+              "unit": "°C"
+            },
+            "answer": {
+              "numeric": {
+                "value": 9,
+                "tolerance": 0
+              }
+            },
+            "show": "9",
+            "explain": "38 − 29 = 9.",
+            "voice": "/video-hikaye/fb644/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb644/ses/x-c3-436ba5fba4fd.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 27.0,
+            "rewindTo": 22.3,
+            "kind": "CHOICE",
+            "prompt": "Yazın güneşli günlerde hangi renk giysi daha serin tutar?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Siyah"
+                },
+                {
+                  "key": "B",
+                  "text": "Lacivert"
+                },
+                {
+                  "key": "C",
+                  "text": "Beyaz"
+                },
+                {
+                  "key": "D",
+                  "text": "Koyu kahverengi"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Beyaz",
+            "explain": "Beyaz ışığın çoğunu yansıtır, az soğurur; daha serin tutar.",
+            "voice": "/video-hikaye/fb644/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb644/ses/x-c4-47c5e4fb4c4f.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb644/s4.mp4",
+        "poster": "/video-hikaye/fb644/s4.jpg",
+        "duration": 19.6,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
