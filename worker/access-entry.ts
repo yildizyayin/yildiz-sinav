@@ -403,6 +403,7 @@ async function resetAccessPassword(env: Env, actor: AuthUser, userId: string): P
   await (await import('./lib/person-links')).syncPersonPassword(env, userId, true);
   await audit(env.DB, actor.id, target.institution_id, 'ACCESS_PASSWORD_RESET', 'user', userId, { role: target.role });
   const institution = await one<any>(env.DB.prepare('SELECT name FROM institutions WHERE id=?').bind(target.institution_id));
+  await (await import('./lib/password-reset')).noticeStaffReset(env, userId, institution?.name || 'Okul');
   return Response.json({ ok: true, userId, role: target.role, name: target.display_name, username: target.username || target.email || null, password, institution: institution?.name || null });
 }
 
