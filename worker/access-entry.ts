@@ -328,7 +328,7 @@ async function setAccessUserStatus(request: Request, env: Env, actor: AuthUser, 
 type ParentRow = { studentNumber?: string; parentName?: string; phone?: string; relationship?: string };
 export function parentPlanKey(name: string, phone: string) { return `${name.toLocaleLowerCase('tr-TR').replace(/\s+/g, ' ').trim()}|${phone.replace(/\D/g, '').slice(-10)}`; }
 async function autoParentAccounts(request: Request, env: Env, actor: AuthUser): Promise<Response> {
-  const body = await request.json<{ institutionId?: string; rows?: ParentRow[]; preview?: boolean }>().catch(() => ({} as any));
+  const body = await request.json<{ institutionId?: string; rows?: ParentRow[]; preview?: boolean; invite?: boolean }>().catch(() => ({} as any));
   const institutionId = institutionFrom(actor, new URL(request.url), body.institutionId || null);
   if (!institutionId || !(await ensureInstitution(env, actor, institutionId))) return error(403, 'FORBIDDEN', 'Bu kuruma erişim yetkiniz bulunmuyor.');
   const rows = Array.isArray(body.rows) ? body.rows.slice(0, 2000) : [];
@@ -367,15 +367,21 @@ async function autoParentAccounts(request: Request, env: Env, actor: AuthUser): 
   }
   const clean = (p: any) => { const { _kids, ...rest } = p; return rest; };
   if (body.preview) return Response.json({ ok: true, preview: true, institution: { name: institution.name }, plan: plan.map(clean), problems, toCreate: plan.filter((p) => p.action === 'CREATE').length });
-  const created: Array<{ name: string; username: string; password: string; relationship: string; phone: string | null; students: string[] }> = [];
+  const created: Array<{ name: string; username: string; password: string | null; invite: boolean; relationship: string; phone: string | null; students: string[] }> = [];
   for (const p of plan.filter((x) => x.action === 'CREATE')) {
     const kids = (p as any)._kids as any[];
-    const password = generateTemporaryPassword(); const pd = await hashPassword(password); const userId = uuid('usr');
+    // Owner (10 Dec 2026, tek kişi çok kurum): a parent whose phone is already an account (another school, or a teacher
+    // here) is invited; the account waits with a password nobody knows until the owner of the phone accepts.
+    const links = body.invite === true ? await import('./lib/person-links') : null;
+    const owner = links ? await links.ownerOfPhone(env, p.phone, institutionId, 'PARENT') : null;
+    const invited = owner && !owner.ambiguous ? owner : null;
+    const password = invited ? null : generateTemporaryPassword(); const pd = await hashPassword(password || crypto.randomUUID() + crypto.randomUUID()); const userId = uuid('usr');
     const st: D1PreparedStatement[] = [env.DB.prepare(`INSERT INTO users (id,institution_id,role,display_name,email,phone,username,password_hash,password_salt,password_iterations,password_algo,must_change_password,active) VALUES (?,?,'PARENT',?,NULL,?,?,?,?,?,'PBKDF2-SHA256-v1',1,1)`).bind(userId, institutionId, p.name, normalizeMobile(p.phone) || p.phone, p.username, pd.hash, pd.salt, pd.iterations)];
     for (const k of kids) st.push(env.DB.prepare(`INSERT INTO parent_student_links (id,parent_user_id,student_id,relationship,active) VALUES (?,?,?,?,1)`).bind(uuid('plink'), userId, k.id, p.relationship));
     st.push(env.DB.prepare(`INSERT INTO audit_logs (id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES (?,?,?,'PARENT_ACCESS_CREATED','user',?,?)`).bind(uuid('aud'), actor.id, institutionId, userId, JSON.stringify({ studentIds: kids.map((k) => k.id), source: 'AUTO_LIST' })));
+    if (invited && links) st.push(...links.inviteStatements(env, { newUserId: userId, ownerUserId: invited.id, ownerInstitutionId: invited.institution_id, institutionId, institutionName: institution.name, role: 'PARENT', actorId: actor.id }));
     await env.DB.batch(st);
-    created.push({ name: p.name, username: p.username, password, relationship: p.relationship, phone: normalizeMobile(p.phone), students: kids.map((k) => `${k.first_name} ${k.last_name}`.trim()) });
+    created.push({ name: p.name, username: p.username, password, invite: Boolean(invited), relationship: p.relationship, phone: normalizeMobile(p.phone), students: kids.map((k) => `${k.first_name} ${k.last_name}`.trim()) });
   }
   return Response.json({ ok: true, institution: { name: institution.name }, created, skipped: plan.filter((p) => p.action === 'SKIP').length, problems }, { status: created.length ? 201 : 200 });
 }
@@ -394,6 +400,7 @@ async function resetAccessPassword(env: Env, actor: AuthUser, userId: string): P
     env.DB.prepare(`UPDATE users SET password_hash=?,password_salt=?,password_iterations=?,password_algo='PBKDF2-SHA256-v1',must_change_password=1,active=1,updated_at=CURRENT_TIMESTAMP WHERE id=?`).bind(p.hash, p.salt, p.iterations, userId),
     env.DB.prepare('UPDATE sessions SET revoked_at=CURRENT_TIMESTAMP WHERE user_id=? AND revoked_at IS NULL').bind(userId),
   ]);
+  await (await import('./lib/person-links')).syncPersonPassword(env, userId, true);
   await audit(env.DB, actor.id, target.institution_id, 'ACCESS_PASSWORD_RESET', 'user', userId, { role: target.role });
   const institution = await one<any>(env.DB.prepare('SELECT name FROM institutions WHERE id=?').bind(target.institution_id));
   return Response.json({ ok: true, userId, role: target.role, name: target.display_name, username: target.username || target.email || null, password, institution: institution?.name || null });

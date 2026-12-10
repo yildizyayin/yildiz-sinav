@@ -107,6 +107,7 @@ async function verifyCode(request: Request, env: Env) {
       env.DB.prepare(`UPDATE sessions SET revoked_at=CURRENT_TIMESTAMP WHERE user_id=? AND revoked_at IS NULL`).bind(account.id),
       env.DB.prepare(`INSERT INTO audit_logs(id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES(?,?,NULL,'PASSWORD_RESET_BY_SMS','user',?,'{}')`).bind(uuid('aud'), account.id, account.id),
     ]);
+    await (await import('./person-links')).syncPersonPassword(env, account.id, true);
   }
   await auth.recordLoginAttempt(env, `sms:${mobile}`, true, request);
   return auth.createSession(env, account.id, request, Boolean(body?.remember), purpose === 'LOGIN' && Boolean(account.must_change_password));

@@ -70,9 +70,10 @@ export function StudentBulkImport({ institutionId, onDone }: { institutionId?: s
       const parents = parseParentRows(text).filter((p) => p.parentName.trim());
       let parentList: any[] = [];
       if (parents.length) {
-        const r = await api<any>('/api/parent-access/auto', { method: 'POST', body: JSON.stringify({ ...inst, rows: parents, preview: false }) });
+        const r = await api<any>('/api/parent-access/auto', { method: 'POST', body: JSON.stringify({ ...inst, rows: parents, preview: false, invite: true }) });
         parentList = parentCards(r.institution?.name || institution, r.created || []);
         for (const p of r.problems || []) skipped.push(`Veli satırı ${p.row}: ${p.message}`);
+        for (const c of r.created || []) if (c.invite) skipped.push(`${c.name}: telefonu başka bir hesapta kayıtlı; davet gönderildi, kabul edince kendi şifresiyle girer (kart gerekmez).`);
       }
       setCards({ students: studentCards.length, parents: parentList.length, list: [...studentCards, ...parentList], skipped });
     } catch (e: any) { setError(e?.message || 'Hesaplar açılamadı.'); }
@@ -108,7 +109,7 @@ export function StudentBulkImport({ institutionId, onDone }: { institutionId?: s
     </div>}
     {cards && <div className="alert success" role="status" style={{ display: 'grid', gap: 8 }}>
       <span><strong>{cards.students}</strong> öğrenci ve <strong>{cards.parents}</strong> veli hesabı açıldı. Şifreler yalnız şimdi görünür; kartları hemen yazdırın.</span>
-      {cards.skipped.length > 0 && <details><summary>{cards.skipped.length} kayıt için hesap açılmadı</summary><ul style={{ fontSize: 13 }}>{cards.skipped.map((x, i) => <li key={i}>{x}</li>)}</ul></details>}
+      {cards.skipped.length > 0 && <details><summary>{cards.skipped.length} kayıt için not</summary><ul style={{ fontSize: 13 }}>{cards.skipped.map((x, i) => <li key={i}>{x}</li>)}</ul></details>}
       {cards.list.length > 0 && <button type="button" className="primary" onClick={() => printAccessCards(cards.list)}>Kartları yazdır ({cards.list.length})</button>}
     </div>}
   </section>;

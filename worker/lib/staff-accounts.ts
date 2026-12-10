@@ -38,7 +38,7 @@ export function roleFromText(value: unknown): string {
 
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 type Row = { displayName?: string; phone?: string; email?: string; role?: string };
-type Planned = { row: number; displayName: string; phone: string; email: string | null; role: string; username: string };
+type Planned = { row: number; displayName: string; phone: string; email: string | null; role: string; username: string; owner?: { id: string; institution_id: string | null } };
 
 async function institutionFor(env: Env, actor: AuthUser, requested: unknown) {
   const id = actor.role === 'SUPER_ADMIN' ? String(requested || '') : String(actor.institution_id || '');
@@ -46,7 +46,7 @@ async function institutionFor(env: Env, actor: AuthUser, requested: unknown) {
   return one<any>(env.DB.prepare('SELECT id,name,code FROM institutions WHERE id=?').bind(id));
 }
 
-async function plan(env: Env, actor: AuthUser, institution: any, rows: Row[]) {
+async function plan(env: Env, actor: AuthUser, institution: any, rows: Row[], invite: boolean) {
   const allowed = ROLES_BY_ACTOR[actor.role] || [];
   const prefix = String(institution.code || '').trim().toLowerCase().replace(/[^a-z0-9]+/g, '') || 'anx';
   const ok: Planned[] = [];
@@ -63,40 +63,47 @@ async function plan(env: Env, actor: AuthUser, institution: any, rows: Row[]) {
     if (email && emails.has(email)) { problems.push({ row: n, name: displayName, message: 'Bu e-posta dosyada iki kez yazılmış.' }); continue; }
     const same = await all<any>(env.DB.prepare(`SELECT id,institution_id FROM users WHERE role IN ('INSTITUTION_MANAGER','TEACHER','GUIDANCE_TEACHER') AND ${PHONE_DIGITS_SQL('phone')}=? LIMIT 5`).bind(phone.slice(1)));
     if (same.some((u) => u.institution_id === institution.id)) { problems.push({ row: n, name: displayName, message: 'Bu telefonla kurumunuzda zaten bir hesap var.' }); continue; }
-    if (same.length) { problems.push({ row: n, name: displayName, message: 'Bu telefon başka bir kurumda öğretmen olarak kayıtlı. Aynı kişinin birden çok kurumda çalışması yakında tek hesapla olacak; şimdilik ANUNEX’e bildirin.' }); continue; }
+    // Owner (10 Dec 2026, tek kişi çok kurum): a phone that is already someone's account elsewhere → an invitation
+    const owner = await (await import('./person-links')).ownerOfPhone(env, phone, institution.id, role);
+    if (owner?.ambiguous) { problems.push({ row: n, name: displayName, message: 'Bu telefon birden çok hesapta kayıtlı; ANUNEX’e bildirin.' }); continue; }
+    // callers that do not offer the invitation (the first version of this endpoint) keep the old answer
+    if (owner && !invite) { problems.push({ row: n, name: displayName, message: 'Bu telefon başka bir kurumda kayıtlı; kişiye davet göndermek için ekrandan ekleyin.' }); continue; }
     if (email && await one(env.DB.prepare('SELECT id FROM users WHERE lower(email)=lower(?) LIMIT 1').bind(email))) { problems.push({ row: n, name: displayName, message: 'Bu e-posta başka bir hesapta kullanılıyor; boş bırakabilirsiniz.' }); continue; }
     phones.add(phone); if (email) emails.add(email);
     const base = `${prefix}-${nameSlug(displayName)}`;
     let username = base;
     for (let k = 2; names.has(username) || await one(env.DB.prepare('SELECT id FROM users WHERE lower(username)=lower(?) LIMIT 1').bind(username)); k++) username = `${base}${k}`;
     names.add(username);
-    ok.push({ row: n, displayName, phone, email, role, username });
+    ok.push({ row: n, displayName, phone, email, role, username, ...(owner ? { owner: { id: owner.id, institution_id: owner.institution_id } } : {}) });
   }
   return { ok, problems };
 }
 
 async function createAccounts(request: Request, env: Env, actor: AuthUser) {
-  const body = await request.json<{ institutionId?: string; rows?: Row[]; preview?: boolean }>().catch(() => ({} as any));
+  const body = await request.json<{ institutionId?: string; rows?: Row[]; preview?: boolean; invite?: boolean }>().catch(() => ({} as any));
   const institution = await institutionFor(env, actor, body.institutionId);
   if (!institution) return fail(400, 'INSTITUTION_REQUIRED', 'Kurum seçilmelidir.');
   const rows = Array.isArray(body.rows) ? body.rows.slice(0, 300) : [];
   if (!rows.length) return fail(400, 'ROWS_REQUIRED', 'En az bir öğretmen satırı gerekli.');
-  const { ok, problems } = await plan(env, actor, institution, rows);
-  if (body.preview) return json({ ok: true, preview: true, toCreate: ok.length, rows: ok.map(({ password: _p, ...r }: any) => r), problems });
+  const { ok, problems } = await plan(env, actor, institution, rows, body.invite === true);
+  if (body.preview) return json({ ok: true, preview: true, toCreate: ok.length, rows: ok.map(({ owner, ...r }) => ({ ...r, invite: Boolean(owner) })), problems });
   const { hashPassword } = await import('./auth');
   const { generateTemporaryPassword } = await import('./account-notifications');
-  const created: Array<Planned & { id: string; password: string }> = [];
+  const { inviteStatements } = await import('./person-links');
+  const created: Array<Planned & { id: string; password: string | null }> = [];
   const st: D1PreparedStatement[] = [];
   for (const p of ok) {
-    const id = uuid('usr'), password = generateTemporaryPassword(), h = await hashPassword(password);
+    // an invited person keeps their own password: the new account gets one nobody knows until they accept
+    const id = uuid('usr'), password = p.owner ? null : generateTemporaryPassword(), h = await hashPassword(password || crypto.randomUUID() + crypto.randomUUID());
     st.push(env.DB.prepare(`INSERT INTO users (id,institution_id,role,display_name,email,phone,username,password_hash,password_salt,password_iterations,password_algo,must_change_password,active) VALUES (?,?,?,?,?,?,?,?,?,?,'PBKDF2-SHA256-v1',1,1)`)
       .bind(id, institution.id, p.role, p.displayName, p.email, p.phone, p.username, h.hash, h.salt, h.iterations));
     st.push(env.DB.prepare(`INSERT INTO audit_logs (id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES (?,?,?,'USER_CREATED','user',?,?)`)
       .bind(uuid('aud'), actor.id, institution.id, id, JSON.stringify({ role: p.role, source: 'STAFF_PHONE' })));
+    if (p.owner) st.push(...inviteStatements(env, { newUserId: id, ownerUserId: p.owner.id, ownerInstitutionId: p.owner.institution_id, institutionId: institution.id, institutionName: institution.name, role: p.role, actorId: actor.id }));
     created.push({ ...p, id, password });
   }
   if (st.length) await env.DB.batch(st);
-  return json({ ok: true, institution: institution.name, created: created.map((c) => ({ id: c.id, row: c.row, displayName: c.displayName, role: c.role, phone: c.phone, email: c.email, username: c.username, password: c.password })), problems }, created.length ? 201 : 200);
+  return json({ ok: true, institution: institution.name, created: created.map((c) => ({ id: c.id, row: c.row, displayName: c.displayName, role: c.role, phone: c.phone, email: c.email, username: c.username, password: c.password, invite: Boolean(c.owner) })), problems }, created.length ? 201 : 200);
 }
 
 async function resetPassword(env: Env, actor: AuthUser, userId: string) {
@@ -112,6 +119,7 @@ async function resetPassword(env: Env, actor: AuthUser, userId: string) {
     env.DB.prepare('UPDATE sessions SET revoked_at=CURRENT_TIMESTAMP WHERE user_id=? AND revoked_at IS NULL').bind(target.id),
     env.DB.prepare(`INSERT INTO audit_logs (id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES (?,?,?,'STAFF_PASSWORD_RESET','user',?,?)`).bind(uuid('aud'), actor.id, target.institution_id, target.id, JSON.stringify({ role: target.role })),
   ]);
+  await (await import('./person-links')).syncPersonPassword(env, target.id, true);
   return json({ ok: true, card: { institution: target.institution, displayName: target.display_name, role: target.role, phone: target.phone, email: target.email, username: target.username, password } });
 }
 
