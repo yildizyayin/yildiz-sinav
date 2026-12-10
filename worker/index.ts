@@ -22,6 +22,7 @@ import { calibrationWithinTolerance, nextCalibrationStatus, type CalibrationMetr
 import { startTrial } from './lib/license';
 import { generatedInstitutionCode, normalizeInstitutionCreateBody, type InstitutionCreateBody } from './lib/institution-onboarding';
 import { createAccountNotificationBatch } from './lib/account-notifications';
+import { PHONE_DIGITS_SQL, normalizeMobile } from './lib/staff-accounts';
 
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
@@ -148,7 +149,9 @@ async function login(request: Request, env: Env): Promise<Response> {
   let row: any = null;
   if (byName) row = byName.active && !isServiceAccountId(byName.id) && await verifyPassword(body.password, byName.password_salt, byName.password_hash, byName.password_iterations) ? byName : null;
   else {
-    const byPhone = await all<any>(env.DB.prepare(`SELECT u.*, i.status AS institution_status FROM users u LEFT JOIN institutions i ON i.id=u.institution_id WHERE u.phone=? AND u.active=1 LIMIT 5`).bind(identifier));
+    // Owner (10 Dec 2026): staff and parents sign in with their phone however they type it ("0543 …", "+90 543…").
+    const mobile = normalizeMobile(identifier);
+    const byPhone = await all<any>(env.DB.prepare(`SELECT u.*, i.status AS institution_status FROM users u LEFT JOIN institutions i ON i.id=u.institution_id WHERE (u.phone=? OR (? IS NOT NULL AND ${PHONE_DIGITS_SQL('u.phone')}=?)) AND u.active=1 LIMIT 5`).bind(identifier, mobile, mobile ? mobile.slice(1) : null));
     const fits: any[] = [];
     for (const c of byPhone) if (!isServiceAccountId(c.id) && await verifyPassword(body.password, c.password_salt, c.password_hash, c.password_iterations)) fits.push(c);
     if (fits.length > 1) { await recordLoginAttempt(env, identifier, false, request); return json({ ok: false, error: { code: 'PHONE_AMBIGUOUS', message: 'Bu telefon numarası birden fazla hesapta kayıtlı. Kullanıcı adınız veya e-postanızla giriş yapın.' } }, 401); }
