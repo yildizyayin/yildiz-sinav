@@ -1,8 +1,10 @@
 import { useRef, useState } from 'react';
-import { CheckCircle2, Download, FileUp } from 'lucide-react';
+import { CheckCircle2, Download, FileUp, KeyRound } from 'lucide-react';
 import { api } from '../api';
 import { ImportReviewRows } from './ImportReviewRows';
-import { SPREADSHEET_ACCEPT, downloadTemplate, spreadsheetAsCsvFile } from '../lib/spreadsheetFile';
+import { SPREADSHEET_ACCEPT, downloadTemplate, spreadsheetText } from '../lib/spreadsheetFile';
+import { parentCards, parseParentRows } from './ParentBulkAccounts';
+import { printAccessCards } from '../lib/printAccessCard';
 
 /**
  * Öğrenci toplu kayıt (owner, 30 Nov 2026: "öğrenci ve öğretmen toplu kayıt girişi yok, csv gözükmüyor").
@@ -10,6 +12,8 @@ import { SPREADSHEET_ACCEPT, downloadTemplate, spreadsheetAsCsvFile } from '../l
  * person) → save. Uses the A045 import, so nothing crosses into another institution and no number is created twice.
  */
 export const STUDENT_TEMPLATE = ['numara;ad_soyad;sınıf', '101;ÖRNEK ÖĞRENCİ;5/A', '102;DENEME ÖĞRENCİ;5/B'];
+/** Owner (10 Dec 2026): one list for students and their parents; the parent columns may be left empty. */
+export const STUDENT_PARENT_TEMPLATE = ['numara;ad_soyad;sınıf;veli_ad_soyad;veli_telefonu;yakınlık', '101;ÖRNEK ÖĞRENCİ;5/A;ÖRNEK VELİ;0532 000 00 01;Anne', '102;DENEME ÖĞRENCİ;5/B;DENEME VELİ;0532 000 00 02;Baba', '103;KARDEŞ ÖĞRENCİ;7/A;ÖRNEK VELİ;0532 000 00 01;Anne'];
 
 export function StudentBulkImport({ institutionId, onDone }: { institutionId?: string | null; onDone: (message: string) => void }) {
   const input = useRef<HTMLInputElement | null>(null);
@@ -17,12 +21,17 @@ export function StudentBulkImport({ institutionId, onDone }: { institutionId?: s
   const [remaining, setRemaining] = useState(0);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
+  const [text, setText] = useState('');
+  const [saved, setSaved] = useState(false);
+  const [cards, setCards] = useState<{ students: number; parents: number; list: any[]; skipped: string[] } | null>(null);
   const pick = async (file?: File) => {
     if (!file) return;
     setBusy(true); setError(''); setJob(null);
     try {
+      const csv = await spreadsheetText(file);
+      setText(csv); setSaved(false); setCards(null);
       const fd = new FormData();
-      fd.append('file', await spreadsheetAsCsvFile(file));
+      fd.append('file', new File([csv], file.name.replace(/\.(xlsx|xls)$/i, '.csv'), { type: 'text/csv' }));
       fd.append('sourceSystem', 'EXCEL_CSV');
       if (institutionId) fd.append('institutionId', institutionId);
       const r = await api<any>('/api/imports/preview', { method: 'POST', body: fd });
@@ -38,20 +47,49 @@ export function StudentBulkImport({ institutionId, onDone }: { institutionId?: s
       const r = await api<any>(`/api/imports/${job.importJobId}/commit`, { method: 'POST' });
       onDone(`${r.created || 0} öğrenci eklendi${r.reused ? `, ${r.reused} öğrenci zaten kayıtlıydı` : ''}${r.skipped ? `, ${r.skipped} satır atlandı` : ''}.`);
       setJob(null);
+      setSaved(true);
     } catch (e: any) { setError(e?.message || 'Kayıt tamamlanamadı.'); }
+    finally { setBusy(false); }
+  };
+  // Step 4 (owner, 10 Dec 2026): from the same list, the students' and parents' accounts and one set of cards.
+  const openAccounts = async () => {
+    if (!window.confirm('Öğrencilerin ve velilerin giriş hesapları açılacak. Şifreler yalnız bir kez gösterilir; kartları hemen yazdırın. Devam edilsin mi?')) return;
+    setBusy(true); setError('');
+    try {
+      const inst = institutionId ? { institutionId } : {};
+      const list = await api<any>(`/api/access-accounts${institutionId ? `?institutionId=${encodeURIComponent(institutionId)}` : ''}`);
+      const waiting: string[] = (list.students || []).filter((x: any) => !x.student_user_id).map((x: any) => x.id);
+      const studentCards: any[] = [], skipped: string[] = [];
+      let institution = '';
+      for (let i = 0; i < waiting.length; i += 500) {
+        const r = await api<any>('/api/students/access-accounts/auto', { method: 'POST', body: JSON.stringify({ ...inst, studentIds: waiting.slice(i, i + 500) }) });
+        institution = r.institution?.name || institution;
+        for (const c of r.created || []) studentCards.push({ institution, name: c.name, role: 'STUDENT', username: c.username, password: c.password, note: `${c.gradeLevel ?? ''}${c.section ? `/${c.section}` : ''} · No ${c.studentNumber}` });
+        for (const k of r.skipped || []) if (!/zaten açık/.test(k.reason)) skipped.push(`${k.name}: ${k.reason}`);
+      }
+      const parents = parseParentRows(text).filter((p) => p.parentName.trim());
+      let parentList: any[] = [];
+      if (parents.length) {
+        const r = await api<any>('/api/parent-access/auto', { method: 'POST', body: JSON.stringify({ ...inst, rows: parents, preview: false }) });
+        parentList = parentCards(r.institution?.name || institution, r.created || []);
+        for (const p of r.problems || []) skipped.push(`Veli satırı ${p.row}: ${p.message}`);
+      }
+      setCards({ students: studentCards.length, parents: parentList.length, list: [...studentCards, ...parentList], skipped });
+    } catch (e: any) { setError(e?.message || 'Hesaplar açılamadı.'); }
     finally { setBusy(false); }
   };
   const s = job?.summary;
   return <section className="bulk-import card" aria-label="Öğrenci toplu kayıt">
     <div className="bulk-import-head">
       <div><span className="eyebrow">Toplu kayıt</span><h2>Öğrenci listesini Excel ya da CSV ile ekleyin</h2>
-        <p className="muted">Şablonu indirin, okulunuzun listesini yapıştırıp kaydedin ve dosyayı seçin. Şubeler yoksa kendiliğinden açılır.</p></div>
+        <p className="muted">Öğrenci ve veli tek listede: numara, ad soyad, sınıf; varsa veli adı, veli telefonu ve yakınlık. Şubeler yoksa kendiliğinden açılır. TC, öğrenci telefonu ya da e-posta istenmez.</p></div>
     </div>
     <ol className="bulk-import-steps">
-      <li><span>1</span><button type="button" className="secondary" onClick={() => downloadTemplate('ogrenci-sablonu.csv', STUDENT_TEMPLATE)}><Download size={16} /> Şablonu indir</button></li>
+      <li><span>1</span><button type="button" className="secondary" onClick={() => downloadTemplate('ogrenci-veli-sablonu.csv', STUDENT_PARENT_TEMPLATE)}><Download size={16} /> Şablonu indir</button></li>
       <li><span>2</span><button type="button" className="primary" disabled={busy} onClick={() => input.current?.click()}><FileUp size={16} /> {busy && !job ? 'Okunuyor…' : 'Dosya seç (Excel veya CSV)'}</button>
         <input ref={input} type="file" accept={SPREADSHEET_ACCEPT} hidden onChange={(e) => void pick(e.target.files?.[0])} /></li>
       <li><span>3</span><strong>Önizle ve kaydet</strong></li>
+      <li><span>4</span><strong>Hesapları aç, kartları yazdır</strong></li>
     </ol>
     {error && <div className="alert error" role="alert">{error}</div>}
     {s && <div className="bulk-import-preview">
@@ -63,6 +101,15 @@ export function StudentBulkImport({ institutionId, onDone }: { institutionId?: s
       </div>
       <ImportReviewRows jobId={job.importJobId} onRemaining={setRemaining} />
       <button type="button" className="primary" disabled={busy || remaining > 0} onClick={() => void commit()}><CheckCircle2 size={16} /> {remaining > 0 ? `Önce ${remaining} satırı kontrol edin` : busy ? 'Kaydediliyor…' : `${s.total} satırı kaydet`}</button>
+    </div>}
+    {saved && !cards && <div className="bulk-import-preview">
+      <p style={{ margin: 0 }}>Liste kaydedildi. Şimdi öğrencilerin{parseParentRows(text).some((p) => p.parentName.trim()) ? ' ve velilerin' : ''} giriş hesaplarını açıp kartları yazdırın.</p>
+      <button type="button" className="primary" disabled={busy} onClick={() => void openAccounts()}><KeyRound size={16} /> {busy ? 'Açılıyor…' : 'Hesapları aç ve kartları hazırla'}</button>
+    </div>}
+    {cards && <div className="alert success" role="status" style={{ display: 'grid', gap: 8 }}>
+      <span><strong>{cards.students}</strong> öğrenci ve <strong>{cards.parents}</strong> veli hesabı açıldı. Şifreler yalnız şimdi görünür; kartları hemen yazdırın.</span>
+      {cards.skipped.length > 0 && <details><summary>{cards.skipped.length} kayıt için hesap açılmadı</summary><ul style={{ fontSize: 13 }}>{cards.skipped.map((x, i) => <li key={i}>{x}</li>)}</ul></details>}
+      {cards.list.length > 0 && <button type="button" className="primary" onClick={() => printAccessCards(cards.list)}>Kartları yazdır ({cards.list.length})</button>}
     </div>}
   </section>;
 }

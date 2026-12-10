@@ -11,7 +11,7 @@ import { printAccessCards } from '../lib/printAccessCard';
 export const PARENT_TEMPLATE = ['numara;veli_ad_soyad;telefon;yakinlik', '214;AYŞE ARSLAN;05xx xxx xx xx;Anne', '215;AYŞE ARSLAN;05xx xxx xx xx;Anne', '101;MEHMET YILMAZ;;Baba'];
 const TR: Record<string, string> = { ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' };
 const norm = (s: string) => s.toLocaleLowerCase('tr-TR').replace(/[çğıöşü]/g, (c) => TR[c]).replace(/[^a-z0-9]/g, '');
-const COLS: Record<string, string[]> = { studentNumber: ['numara', 'ogrencinumarasi', 'öğrencinumarası', 'no', 'okulno'], parentName: ['veliadsoyad', 'veliadisoyadi', 'veli', 'veliadı', 'veliadi', 'adsoyad'], phone: ['telefon', 'velitelefon', 'gsm', 'cep', 'ceptelefonu'], relationship: ['yakinlik', 'yakınlık', 'yakinlikderecesi', 'yakınlıkderecesi'] };
+const COLS: Record<string, string[]> = { studentNumber: ['numara', 'ogrencinumarasi', 'öğrencinumarası', 'no', 'okulno'], parentName: ['veliadsoyad', 'veliadisoyadi', 'veli', 'veliadı', 'veliadi', 'adsoyad'], phone: ['velitelefonu', 'velitelefon', 'velicep', 'veligsm', 'telefon', 'gsm', 'cep', 'ceptelefonu'], relationship: ['yakinlik', 'yakınlık', 'yakinlikderecesi', 'yakınlıkderecesi'] };
 
 /** Semicolon or comma CSV (Turkish Excel writes ";"), header names in any common spelling. */
 export function parseParentRows(text: string) {
@@ -19,10 +19,18 @@ export function parseParentRows(text: string) {
   if (lines.length < 2) return [];
   const sep = lines[0].includes(';') ? ';' : ',';
   const head = lines[0].split(sep).map((h) => norm(h.replace(/^"|"$/g, '')));
-  const idx = Object.fromEntries(Object.entries(COLS).map(([k, names]) => [k, head.findIndex((h) => names.map(norm).includes(h))]));
+  // names in priority order: in the one-file list (owner, 10 Dec 2026) "veli_ad_soyad" wins over the student's "ad_soyad"
+  const idx = Object.fromEntries(Object.entries(COLS).map(([k, names]) => [k, names.map(norm).map((n) => head.indexOf(n)).find((i) => i >= 0) ?? -1]));
   if (idx.studentNumber < 0 || idx.parentName < 0) return [];
   return lines.slice(1).map((l) => { const c = l.split(sep).map((x) => x.replace(/^"|"$/g, '').trim()); const v = (k: string) => (idx[k] >= 0 ? c[idx[k]] || '' : '');
     return { studentNumber: v('studentNumber'), parentName: v('parentName'), phone: v('phone'), relationship: v('relationship') }; }).filter((r) => r.studentNumber || r.parentName);
+}
+
+/** Owner (10 Dec 2026): a parent with a phone signs in with it; the user name stays on the card as a fallback. */
+export function parentCards(institution: string | undefined, created: any[]) {
+  const pretty = (p: string) => p.replace(/^(\d{4})(\d{3})(\d{2})(\d{2})$/, '$1 $2 $3 $4');
+  return created.map((c: any) => ({ institution, name: c.name, role: 'PARENT', username: c.phone ? pretty(c.phone) : c.username, password: c.password,
+    note: `${c.relationship} · ${c.students.join(', ')}${c.phone ? ` · Telefonunuzla girin (yedek kullanıcı adı: ${c.username})` : ''}` }));
 }
 
 export function ParentBulkAccounts({ institutionId, superAdmin }: { institutionId: string | null; superAdmin: boolean }) {
@@ -37,7 +45,7 @@ export function ParentBulkAccounts({ institutionId, superAdmin }: { institutionI
     catch (e: any) { setError(e?.message || 'Dosya okunamadı.'); } finally { setBusy(false); if (input.current) input.current.value = ''; }
   };
   const create = async () => { if (!rows) return; setBusy(true); setError(''); try { setDone(await call(false, rows)); setPlan(null); } catch (e: any) { setError(e?.message || 'Hesaplar açılamadı.'); } finally { setBusy(false); } };
-  const print = () => done && printAccessCards(done.created.map((c: any) => ({ institution: done.institution?.name, name: c.name, role: 'PARENT', username: c.username, password: c.password, note: `${c.relationship} · ${c.students.join(', ')}` })));
+  const print = () => done && printAccessCards(parentCards(done.institution?.name, done.created));
   return <section className="parent-bulk" aria-label="Veli hesapları">
     <h3 style={{ display: 'flex', alignItems: 'center', gap: 8, margin: '18px 0 6px' }}><UsersRound size={18} /> Veli hesapları</h3>
     <p className="muted" style={{ marginTop: 0 }}>Okulunuzun veli listesinden hesapları tek seferde açın. Aynı veli birden fazla çocukta yazılıysa (aynı ad ve telefon) tek hesap açılır ve bütün çocuklarına bağlanır.</p>
