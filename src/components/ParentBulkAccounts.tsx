@@ -29,7 +29,7 @@ export function parseParentRows(text: string) {
 /** Owner (10 Dec 2026): a parent with a phone signs in with it; the user name stays on the card as a fallback. */
 export function parentCards(institution: string | undefined, created: any[]) {
   const pretty = (p: string) => p.replace(/^(\d{4})(\d{3})(\d{2})(\d{2})$/, '$1 $2 $3 $4');
-  return created.map((c: any) => ({ institution, name: c.name, role: 'PARENT', username: c.phone ? pretty(c.phone) : c.username, password: c.password,
+  return created.filter((c: any) => c.password).map((c: any) => ({ institution, name: c.name, role: 'PARENT', username: c.phone ? pretty(c.phone) : c.username, password: c.password,
     note: `${c.relationship} · ${c.students.join(', ')}${c.phone ? ` · Telefonunuzla girin (yedek kullanıcı adı: ${c.username})` : ''}` }));
 }
 

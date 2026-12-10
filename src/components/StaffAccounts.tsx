@@ -10,7 +10,7 @@ import { printAccessCards } from '../lib/printAccessCard';
  */
 export const STAFF_PHONE_TEMPLATE = ['ad soyad;telefon;e-posta;rol', 'AYŞE KAYA;0532 000 00 00;;Öğretmen', 'MEHMET DEMİR;0533 000 00 00;mehmet@ornek.com;Rehber öğretmen'];
 type Row = { displayName: string; phone: string; email: string; role: string };
-type Created = { id: string; displayName: string; role: string; phone: string; email: string | null; username: string; password: string };
+type Created = { id: string; displayName: string; role: string; phone: string; email: string | null; username: string; password: string | null; invite?: boolean };
 const TR: Record<string, string> = { ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' };
 const norm = (s: string) => s.toLocaleLowerCase('tr-TR').replace(/[çğıöşü]/g, (c) => TR[c]).replace(/[^a-z0-9]/g, '');
 const COLS: Record<keyof Row, string[]> = { displayName: ['adsoyad', 'adisoyadi', 'ogretmen', 'isim'], phone: ['telefon', 'ceptelefonu', 'cep', 'gsm', 'tel'], email: ['eposta', 'email', 'mail'], role: ['rol', 'gorev', 'unvan'] };
@@ -29,9 +29,9 @@ export function parseStaffRows(text: string): Row[] {
 }
 
 export function staffCards(institution: string, list: Created[]) {
-  return list.map((c) => (c.phone
-    ? { institution, name: c.displayName, role: c.role, username: prettyPhone(c.phone), password: c.password, note: `Telefonunuzla girin${c.email ? ` (ya da ${c.email})` : ''}. Yedek kullanıcı adı: ${c.username}` }
-    : { institution, name: c.displayName, role: c.role, username: c.username || c.email || '', password: c.password }));
+  return list.filter((c) => c.password).map((c) => (c.phone
+    ? { institution, name: c.displayName, role: c.role, username: prettyPhone(c.phone), password: c.password!, note: `Telefonunuzla girin${c.email ? ` (ya da ${c.email})` : ''}. Yedek kullanıcı adı: ${c.username}` }
+    : { institution, name: c.displayName, role: c.role, username: c.username || c.email || '', password: c.password! }));
 }
 
 export function StaffAccounts({ institutionId, roles, onDone }: { institutionId: string; roles: string[]; onDone: () => void }) {
@@ -43,7 +43,7 @@ export function StaffAccounts({ institutionId, roles, onDone }: { institutionId:
   const [error, setError] = useState('');
   const input = useRef<HTMLInputElement | null>(null);
   const roleNames = [roles.includes('TEACHER') && 'Öğretmen', roles.includes('GUIDANCE_TEACHER') && 'Rehber öğretmen', roles.includes('INSTITUTION_MANAGER') && 'Kurum yöneticisi'].filter(Boolean) as string[];
-  const call = (list: Row[], preview: boolean) => api<any>('/api/staff-accounts', { method: 'POST', body: JSON.stringify({ institutionId, rows: list, preview }) });
+  const call = (list: Row[], preview: boolean) => api<any>('/api/staff-accounts', { method: 'POST', body: JSON.stringify({ institutionId, rows: list, preview, invite: true }) });
   const run = async (list: Row[]) => {
     setBusy(true); setError('');
     try { const r = await call(list, false); setDone({ institution: r.institution, created: r.created || [], problems: r.problems || [] }); setRows(null); setPlan(null); setForm({ displayName: '', phone: '', email: '', role: form.role }); onDone(); }
@@ -76,12 +76,14 @@ export function StaffAccounts({ institutionId, roles, onDone }: { institutionId:
     </div>
     {plan && rows && <div style={{ display: 'grid', gap: 8 }}>
       <strong>{plan.toCreate} öğretmenin hesabı açılacak{plan.problems?.length ? ` · ${plan.problems.length} satır açılmayacak` : ''}.</strong>
+      {plan.rows?.some((r: any) => r.invite) && <span className="muted">{plan.rows.filter((r: any) => r.invite).length} kişinin telefonu başka bir kurumda kayıtlı: onlara davet gider; kabul edince kendi telefon ve şifreleriyle girerler.</span>}
       {plan.problems?.length > 0 && <ul className="muted" style={{ margin: 0 }}>{plan.problems.map((p: any) => <li key={p.row}>Satır {p.row + 1}{p.name ? ` (${p.name})` : ''}: {p.message}</li>)}</ul>}
       <button type="button" className="primary" disabled={busy || !plan.toCreate} onClick={() => void run(rows)}>Hesapları aç</button>
     </div>}
     {done && <div className="alert success" style={{ display: 'grid', gap: 8 }}>
       <span>{done.created.length} öğretmenin hesabı açıldı.{done.problems.length ? ` ${done.problems.length} satır açılmadı: ${done.problems.map((p) => `${p.name || 'satır ' + (p.row + 1)} (${p.message})`).join('; ')}` : ''}</span>
-      {done.created.length > 0 && <><span>Geçici şifreler yalnızca şimdi görünür. Kartları hemen yazdırın.</span><button type="button" className="primary" onClick={print}><Printer size={16} /> Kartları yazdır</button></>}
+      {done.created.some((c) => c.invite) && <span>{done.created.filter((c) => c.invite).map((c) => c.displayName).join(', ')}: telefonu başka bir kurumda kayıtlı olduğu için davet gönderildi. Kabul edince mevcut şifresiyle girer; kart gerekmez.</span>}
+      {done.created.some((c) => c.password) && <><span>Geçici şifreler yalnızca şimdi görünür. Kartları hemen yazdırın.</span><button type="button" className="primary" onClick={print}><Printer size={16} /> Kartları yazdır</button></>}
     </div>}
   </div>;
 }

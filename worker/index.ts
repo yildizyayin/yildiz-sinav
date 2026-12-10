@@ -23,6 +23,7 @@ import { startTrial } from './lib/license';
 import { generatedInstitutionCode, normalizeInstitutionCreateBody, type InstitutionCreateBody } from './lib/institution-onboarding';
 import { createAccountNotificationBatch } from './lib/account-notifications';
 import { PHONE_DIGITS_SQL, normalizeMobile } from './lib/staff-accounts';
+import { markUsed, pickLinkedAccount, syncPersonPassword } from './lib/person-links';
 
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
@@ -154,6 +155,9 @@ async function login(request: Request, env: Env): Promise<Response> {
     const byPhone = await all<any>(env.DB.prepare(`SELECT u.*, i.status AS institution_status FROM users u LEFT JOIN institutions i ON i.id=u.institution_id WHERE (u.phone=? OR (? IS NOT NULL AND ${PHONE_DIGITS_SQL('u.phone')}=?)) AND u.active=1 LIMIT 5`).bind(identifier, mobile, mobile ? mobile.slice(1) : null));
     const fits: any[] = [];
     for (const c of byPhone) if (!isServiceAccountId(c.id) && await verifyPassword(body.password, c.password_salt, c.password_hash, c.password_iterations)) fits.push(c);
+    // Owner (10 Dec 2026): accounts tied as one person share the password; sign in to the one used last.
+    const linked = fits.length > 1 ? await pickLinkedAccount(env, fits) : null;
+    if (linked) fits.splice(0, fits.length, linked);
     if (fits.length > 1) { await recordLoginAttempt(env, identifier, false, request); return json({ ok: false, error: { code: 'PHONE_AMBIGUOUS', message: 'Bu telefon numarası birden fazla hesapta kayıtlı. Kullanıcı adınız veya e-postanızla giriş yapın.' } }, 401); }
     row = fits[0] || null;
   }
@@ -170,6 +174,7 @@ async function login(request: Request, env: Env): Promise<Response> {
     if (student?.status === 'GUEST') return json({ ok: false, error: { code: 'GUEST_NO_LOGIN', message: 'Misafir öğrencilerin sistem girişi bulunmaz.' } }, 403);
   }
   await recordLoginAttempt(env, identifier, true, request);
+  await markUsed(env, row.id);
   return createSession(env, row.id, request, Boolean(body.remember), Boolean(row.must_change_password));
 }
 
@@ -185,6 +190,7 @@ async function changePassword(request: Request, env: Env, user: AuthUser): Promi
   await env.DB.prepare(`UPDATE users SET password_hash=?,password_salt=?,password_iterations=?,password_algo='PBKDF2-SHA256-v1',must_change_password=0,updated_at=CURRENT_TIMESTAMP WHERE id=?`)
     .bind(passwordData.hash, passwordData.salt, passwordData.iterations, user.id).run();
   await revokeOtherSessions(env, request, user.id);
+  await syncPersonPassword(env, user.id, true);
   await audit(env.DB, user.id, user.institution_id, 'PASSWORD_CHANGED', 'user', user.id, { forced: Boolean(user.must_change_password) });
   return json({ ok: true, mustChangePassword: false });
 }
