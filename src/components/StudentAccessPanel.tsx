@@ -2,7 +2,6 @@ import { useEffect, useState } from 'react';
 import { KeyRound } from 'lucide-react';
 import { api, qs } from '../api';
 import { StudentAccessCards } from './StudentAccessCards';
-import { ParentBulkAccounts } from './ParentBulkAccounts';
 
 /**
  * Giriş hesapları (owner, 30 Nov 2026: "bu öğrencilere şifre vesaire nasıl atayacağız?"). On the Students page itself:
@@ -25,6 +24,6 @@ export function StudentAccessPanel({ institutionId, superAdmin, refresh, openNow
     </summary>
     <p className="muted" style={{ marginTop: 0 }}>Kullanıcı adı kurum kodu ile öğrenci numarasından oluşur; geçici şifre ilk girişte değiştirilir. Şifresini unutan öğrenci ya da veli için öğrencinin adına basın → <strong>Şifreyi sıfırla</strong>.</p>
     <StudentAccessCards institutionId={institutionId || ''} students={students} sendInstitution={superAdmin} onDone={() => void load()} />
-    <ParentBulkAccounts institutionId={institutionId} superAdmin={superAdmin} />
+    <p className="muted" style={{ marginBottom: 14 }}>Velileri eklemek için yukarıdaki toplu kayıtta aynı listeyi veli sütunlarıyla yükleyin; kayıtlı öğrenciler atlanır, yalnız yeni veliler eklenir.</p>
   </details>;
 }
