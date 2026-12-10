@@ -1,0 +1,216 @@
+{
+  "id": "vstory_fb655_buz",
+  "outcomeCode": "FB.6.5.5",
+  "gradeLevel": 6,
+  "title": "Donmuş Gölün Altında",
+  "summary": "Ela’nın belgeseli: Kışın göller donar ama balıklar yaşamaya devam eder. Suyun katı ve sıvı hâlinin yoğunluklarını karşılaştırıp canlılar için önemini çıkarıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Donmuş Gölün Altında",
+        "media": "/video-hikaye/fb655/s1.mp4",
+        "poster": "/video-hikaye/fb655/s1.jpg",
+        "duration": 16.8,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence kışın göl dibine kadar donar mı?",
+          "options": [
+            {
+              "id": "top",
+              "text": "Hayır, yalnız üstü donar",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "all",
+              "text": "Evet, tamamen donar",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb655/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb655/s2a.mp4",
+        "poster": "/video-hikaye/fb655/s2a.jpg",
+        "duration": 13.6,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb655/s2b.mp4",
+        "poster": "/video-hikaye/fb655/s2b.jpg",
+        "duration": 14.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb655/s3.mp4",
+        "poster": "/video-hikaye/fb655/s3.jpg",
+        "duration": 31.3,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.3,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Buz suyun üzerinde neden yüzer?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Buzun yoğunluğu sudan büyük"
+                },
+                {
+                  "key": "B",
+                  "text": "Buzun yoğunluğu sudan küçük"
+                },
+                {
+                  "key": "C",
+                  "text": "Buz sudan sıcak"
+                },
+                {
+                  "key": "D",
+                  "text": "Buzun kütlesi yok"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Buzun yoğunluğu sudan küçük",
+            "explain": "Su donarken genleşir; buzun yoğunluğu sudan küçüktür.",
+            "voice": "/video-hikaye/fb655/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb655/ses/x-c1-0f8dff13dd20.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 11.4,
+            "rewindTo": 5.5,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Su donarken hacmi [b1]."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "artar",
+                    "büyür"
+                  ]
+                }
+              }
+            },
+            "show": "artar",
+            "explain": "Su donarken hacmi artar; bu yüzden şişedeki su donunca şişeyi çatlatabilir.",
+            "voice": "/video-hikaye/fb655/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb655/ses/x-c2-79f4da3d68d0.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 17.3,
+            "rewindTo": 11.2,
+            "kind": "CHOICE",
+            "prompt": "Gölün üstündeki buz tabakası canlılara nasıl yardım eder?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Suyu ısıtır"
+                },
+                {
+                  "key": "B",
+                  "text": "Alttaki suyu yalıtır, donmasını önler"
+                },
+                {
+                  "key": "C",
+                  "text": "Balıklara besin verir"
+                },
+                {
+                  "key": "D",
+                  "text": "Işığı artırır"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Alttaki suyu yalıtır, donmasını önler",
+            "explain": "Buz alttaki suyu yalıtır; canlılar sıvı suda yaşamaya devam eder.",
+            "voice": "/video-hikaye/fb655/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb655/ses/x-c3-3b5864340c74.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 30.3,
+            "rewindTo": 24.9,
+            "kind": "CHOICE",
+            "prompt": "Hangisi suyun donarken genleşmesinin sonucudur?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kışın su borularının patlaması"
+                },
+                {
+                  "key": "B",
+                  "text": "Suyun kaynaması"
+                },
+                {
+                  "key": "C",
+                  "text": "Tuzun erimesi"
+                },
+                {
+                  "key": "D",
+                  "text": "Yağmurun yağması"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Kışın su borularının patlaması",
+            "explain": "Borudaki su donunca genleşir ve boruyu patlatabilir.",
+            "voice": "/video-hikaye/fb655/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb655/ses/x-c4-6c15e0ec0473.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb655/s4.mp4",
+        "poster": "/video-hikaye/fb655/s4.jpg",
+        "duration": 17.4,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
