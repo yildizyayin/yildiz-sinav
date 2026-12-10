@@ -2,6 +2,7 @@ import managementApp from './management-entry';
 import type { AuthUser, Env, Role } from './types';
 import { getAuthUser, hashPassword } from './lib/auth';
 import { all, audit, one, uuid } from './lib/db';
+import { normalizeMobile } from './lib/staff-accounts';
 import { createAccountNotificationBatch, generateTemporaryPassword, type AccountNotificationRecipient } from './lib/account-notifications';
 
 export function canManageAccessAccounts(role: Role): boolean {
@@ -366,15 +367,15 @@ async function autoParentAccounts(request: Request, env: Env, actor: AuthUser): 
   }
   const clean = (p: any) => { const { _kids, ...rest } = p; return rest; };
   if (body.preview) return Response.json({ ok: true, preview: true, institution: { name: institution.name }, plan: plan.map(clean), problems, toCreate: plan.filter((p) => p.action === 'CREATE').length });
-  const created: Array<{ name: string; username: string; password: string; relationship: string; students: string[] }> = [];
+  const created: Array<{ name: string; username: string; password: string; relationship: string; phone: string | null; students: string[] }> = [];
   for (const p of plan.filter((x) => x.action === 'CREATE')) {
     const kids = (p as any)._kids as any[];
     const password = generateTemporaryPassword(); const pd = await hashPassword(password); const userId = uuid('usr');
-    const st: D1PreparedStatement[] = [env.DB.prepare(`INSERT INTO users (id,institution_id,role,display_name,email,phone,username,password_hash,password_salt,password_iterations,password_algo,must_change_password,active) VALUES (?,?,'PARENT',?,NULL,?,?,?,?,?,'PBKDF2-SHA256-v1',1,1)`).bind(userId, institutionId, p.name, p.phone, p.username, pd.hash, pd.salt, pd.iterations)];
+    const st: D1PreparedStatement[] = [env.DB.prepare(`INSERT INTO users (id,institution_id,role,display_name,email,phone,username,password_hash,password_salt,password_iterations,password_algo,must_change_password,active) VALUES (?,?,'PARENT',?,NULL,?,?,?,?,?,'PBKDF2-SHA256-v1',1,1)`).bind(userId, institutionId, p.name, normalizeMobile(p.phone) || p.phone, p.username, pd.hash, pd.salt, pd.iterations)];
     for (const k of kids) st.push(env.DB.prepare(`INSERT INTO parent_student_links (id,parent_user_id,student_id,relationship,active) VALUES (?,?,?,?,1)`).bind(uuid('plink'), userId, k.id, p.relationship));
     st.push(env.DB.prepare(`INSERT INTO audit_logs (id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES (?,?,?,'PARENT_ACCESS_CREATED','user',?,?)`).bind(uuid('aud'), actor.id, institutionId, userId, JSON.stringify({ studentIds: kids.map((k) => k.id), source: 'AUTO_LIST' })));
     await env.DB.batch(st);
-    created.push({ name: p.name, username: p.username, password, relationship: p.relationship, students: kids.map((k) => `${k.first_name} ${k.last_name}`.trim()) });
+    created.push({ name: p.name, username: p.username, password, relationship: p.relationship, phone: normalizeMobile(p.phone), students: kids.map((k) => `${k.first_name} ${k.last_name}`.trim()) });
   }
   return Response.json({ ok: true, institution: { name: institution.name }, created, skipped: plan.filter((p) => p.action === 'SKIP').length, problems }, { status: created.length ? 201 : 200 });
 }
