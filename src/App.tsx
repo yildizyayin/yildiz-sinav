@@ -144,6 +144,8 @@ const PrivacyNotices=lazy(()=>import('./pages/PrivacyNotices').then(module=>({de
 const PrivacyProcessors=lazy(()=>import('./pages/PrivacyProcessors').then(module=>({default:module.PrivacyProcessors})));
 const SecuritySettings=lazy(()=>import('./pages/SecuritySettings').then(module=>({default:module.SecuritySettings})));
 const ChangePassword=lazy(()=>import('./pages/ChangePassword').then(module=>({default:module.ChangePassword})));
+const ForgotPassword=lazy(()=>import('./pages/PasswordReset').then(module=>({default:module.ForgotPassword})));
+const ResetPassword=lazy(()=>import('./pages/PasswordReset').then(module=>({default:module.ResetPassword})));
 
 const ALL_ROLES: Role[] = ['SUPER_ADMIN','INSTITUTION_MANAGER','TEACHER','GUIDANCE_TEACHER','STUDENT','PARENT'];
 /** Owner (9 Nov): a page whose feature is off for the institution says so instead of loading and failing. */
@@ -167,6 +169,8 @@ function AppContent(){
  if(isSolutionHost||location.pathname.startsWith('/c/'))return <Suspense fallback={<div className="boot">Video yükleniyor…</div>}><Routes><Route path="/c/:code" element={<PublicVideo/>}/>{isSolutionHost&&<Route path="/:code" element={<PublicVideo/>}/>}<Route path="*" element={<PublicVideo/>}/></Routes></Suspense>;
  // S044: the online exam page needs no account (students join with the code their teacher gives).
  if(location.pathname==='/sinav'||location.pathname.startsWith('/sinav/'))return <Suspense fallback={<div className="boot">Sınav yükleniyor…</div>}><Routes><Route path="/sinav" element={<QuickExamTake/>}/><Route path="/sinav/:code" element={<QuickExamTake/>}/></Routes></Suspense>;
+ // owner, 10 Dec 2026: "şifremi unuttum" by e-mail opens without an account (the link carries a one-time key)
+ if(location.pathname==='/sifremi-unuttum'||location.pathname==='/sifre-yenile')return <Suspense fallback={<div className="boot">Yükleniyor…</div>}><Routes><Route path="/sifremi-unuttum" element={<ForgotPassword/>}/><Route path="/sifre-yenile" element={<ResetPassword/>}/></Routes></Suspense>;
  if(loading)return <div className="boot">Anunex yükleniyor…</div>;
  if((location.pathname==='/nibiru-direct'||(!user&&location.pathname==='/nibiru'))&&!user?.must_change_password)return <NibiruDirect/>;
  // Tahta kumandası: a teacher who scans the board's QR before signing in comes back to the remote after login
