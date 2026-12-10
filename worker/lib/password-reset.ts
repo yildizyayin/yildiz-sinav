@@ -26,17 +26,21 @@ export const MAIL_FROM = { email: 'bildirim@anunex.com', name: 'ANUNEX' };
 // Cloudflare is the provider; a Resend key, if one is ever set, is only a fallback when the binding is missing.
 export function emailResetEnabled(env: Env) { return Boolean((env as any).EMAIL?.send || (env.RESEND_API_KEY && env.MAIL_FROM_ADDRESS)); }
 
-async function send(env: Env, to: string, name: string, link: string) {
-  const text = [`Merhaba ${name},`, '', 'ANUNEX şifrenizi yenilemek için aşağıdaki bağlantıyı açın (30 dakika geçerli):', link, '', 'Bu isteği siz yapmadıysanız bu e-postayı yok sayın; şifreniz değişmez.'].join('\n');
-  const html = `<p>Merhaba ${esc(name)},</p><p>ANUNEX şifrenizi yenilemek için aşağıdaki düğmeye basın. Bağlantı 30 dakika geçerlidir.</p><p><a href="${esc(link)}" style="display:inline-block;padding:10px 18px;background:#3346d3;color:#fff;border-radius:8px;text-decoration:none">Şifremi yenile</a></p><p style="color:#5d6675">Bu isteği siz yapmadıysanız bu e-postayı yok sayın; şifreniz değişmez.</p>`;
+async function deliver(env: Env, to: string, subject: string, text: string, html: string) {
   if ((env as any).EMAIL?.send) {
-    try { await (env as any).EMAIL.send({ from: MAIL_FROM, to, subject: 'ANUNEX şifre yenileme', text, html }); return { ok: true as const }; }
+    try { await (env as any).EMAIL.send({ from: MAIL_FROM, to, subject, text, html }); return { ok: true as const }; }
     catch (e: any) { return { ok: false as const, code: String(e?.code || 'E_UNKNOWN') }; }
   }
   try {
-    const r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ from: env.MAIL_FROM_ADDRESS, to: [to], subject: 'ANUNEX şifre yenileme', text, html }) });
+    const r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, 'Content-Type': 'application/json' }, body: JSON.stringify({ from: env.MAIL_FROM_ADDRESS, to: [to], subject, text, html }) });
     return r.ok ? { ok: true as const } : { ok: false as const, code: `RESEND_${r.status}` };
   } catch { return { ok: false as const, code: 'RESEND_NETWORK' }; }
+}
+
+async function send(env: Env, to: string, name: string, link: string) {
+  const text = [`Merhaba ${name},`, '', 'ANUNEX şifrenizi yenilemek için aşağıdaki bağlantıyı açın (30 dakika geçerli):', link, '', 'Bu isteği siz yapmadıysanız bu e-postayı yok sayın; şifreniz değişmez.'].join('\n');
+  const html = `<p>Merhaba ${esc(name)},</p><p>ANUNEX şifrenizi yenilemek için aşağıdaki düğmeye basın. Bağlantı 30 dakika geçerlidir.</p><p><a href="${esc(link)}" style="display:inline-block;padding:10px 18px;background:#3346d3;color:#fff;border-radius:8px;text-decoration:none">Şifremi yenile</a></p><p style="color:#5d6675">Bu isteği siz yapmadıysanız bu e-postayı yok sayın; şifreniz değişmez.</p>`;
+  return deliver(env, to, 'ANUNEX şifre yenileme', text, html);
 }
 
 const WHY: Record<string, string> = {
@@ -101,6 +105,25 @@ async function useLink(request: Request, env: Env) {
   ]);
   await (await import('./person-links')).syncPersonPassword(env, row.user_id, true);
   return json({ ok: true, message: 'Şifreniz yenilendi. Yeni şifrenizle giriş yapabilirsiniz.' });
+}
+
+/**
+ * Owner (10 Dec 2026, "bunun için en doğru yolu yap"): when a school gives someone a new temporary password, the person is
+ * told on every account they have (a person tied to several schools learns that school X reset it) and, if an e-mail is
+ * on file, by e-mail too, so a reset nobody asked for is noticed. No other school learns anything.
+ */
+export async function noticeStaffReset(env: Env, userId: string, schoolName: string) {
+  const { linkedUserIds } = await import('./person-links');
+  const ids = [userId, ...(await linkedUserIds(env, userId))];
+  const rows = await (await import('./db')).all<any>(env.DB.prepare(`SELECT id,institution_id,email,display_name FROM users WHERE id IN (${ids.map(() => '?').join(',')}) AND active=1`).bind(...ids));
+  const body = `${schoolName} yönetimi şifrenizi sıfırladı ve size yeni geçici şifre verdi. Bu isteği siz yapmadıysanız hemen ${schoolName} ile görüşün.`;
+  if (rows.length) await env.DB.batch(rows.map((r) => env.DB.prepare(`INSERT INTO notifications (id,recipient_user_id,institution_id,type,title,body,action_url,entity_type,entity_id) VALUES (?,?,?,'PASSWORD_RESET_NOTICE','Şifreniz sıfırlandı',?,NULL,'user',?)`).bind(uuid('ntf'), r.id, r.institution_id, body, userId)));
+  const email = rows.find((r) => r.email)?.email;
+  if (!email || !emailResetEnabled(env)) return;
+  const name = rows[0]?.display_name || '';
+  const text = [`Merhaba ${name},`, '', body, '', 'Yeni geçici şifreyle ilk girişte kendi şifrenizi belirleyeceksiniz.'].join('\n');
+  const r = await deliver(env, email, 'ANUNEX şifreniz sıfırlandı', text, text.split('\n').map((l) => `<p>${esc(l)}</p>`).join(''));
+  if (!r.ok) await alertEditors(env, r.code);
 }
 
 export async function handlePasswordReset(request: Request, env: Env): Promise<Response | null> {

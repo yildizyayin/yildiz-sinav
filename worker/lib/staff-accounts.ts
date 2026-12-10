@@ -120,6 +120,7 @@ async function resetPassword(env: Env, actor: AuthUser, userId: string) {
     env.DB.prepare(`INSERT INTO audit_logs (id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES (?,?,?,'STAFF_PASSWORD_RESET','user',?,?)`).bind(uuid('aud'), actor.id, target.institution_id, target.id, JSON.stringify({ role: target.role })),
   ]);
   await (await import('./person-links')).syncPersonPassword(env, target.id, true);
+  await (await import('./password-reset')).noticeStaffReset(env, target.id, target.institution || 'Okul');
   return json({ ok: true, card: { institution: target.institution, displayName: target.display_name, role: target.role, phone: target.phone, email: target.email, username: target.username, password } });
 }
 
