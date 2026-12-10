@@ -15,7 +15,7 @@ const FEATURE_OPTIONS = [
 const initialForm = {
   sourceType: 'MANUAL', mebCode: '', code: '', name: '', city: '', district: '', institutionType: 'PRIVATE_SCHOOL', ownership: 'PRIVATE',
   educationLevel: '', officialUrl: '', address: '', contactName: '', contactPhone: '', contactEmail: '', academicYear: '2026-2027',
-  studentLimit: '500', userLimit: '0', packageCode: 'STANDARD', features: ['EXAM_CENTER', 'GUIDANCE_TESTS'], startTrial: true,
+  studentLimit: '500', userLimit: '0', packageCode: 'STANDARD', features: ['EXAM_CENTER', 'GUIDANCE_TESTS'], startTrial: false, // owner (10 Dec 2026): the 7-day trial is the owner's choice per institution, never on by default
   managerDisplayName: '', managerEmail: '', managerUsername: '', managerPhone: '', managerPassword: '',
 };
 
@@ -125,7 +125,7 @@ export function Institutions() {
           <label>Paket<select value={form.packageCode} onChange={(e) => update('packageCode', e.target.value)}><option value="STANDARD">Standard</option><option value="PREMIUM">Premium</option><option value="CUSTOM">Özel paket</option></select></label>
           <label>Öğrenci lisans limiti *<input type="number" min="1" value={form.studentLimit} onChange={(e) => update('studentLimit', e.target.value)} required /></label>
           <label>Kullanıcı limiti<input type="number" min="0" value={form.userLimit} onChange={(e) => update('userLimit', e.target.value)} /><small className="field-help">0: ayrıca sınır uygulanmaz.</small></label>
-          <label className="check"><input type="checkbox" checked={form.startTrial} onChange={(e) => update('startTrial', e.target.checked)} /> 7 günlük denemeyi başlat</label>
+          <label className="check"><input type="checkbox" checked={form.startTrial} onChange={(e) => update('startTrial', e.target.checked)} /> 7 günlük denemeyi başlat <small className="muted">(işaretlenmezse kurum süre sınırı olmadan açılır; lisansı Lisanslar ekranından siz yönetirsiniz)</small></label>
         </div>
         <div className="feature-checks">{FEATURE_OPTIONS.map(([key, label]) => <label className="check" key={key}><input type="checkbox" checked={form.features.includes(key)} onChange={() => toggleFeature(key)} /> {label}</label>)}</div>
 
