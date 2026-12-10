@@ -12,7 +12,7 @@ import { NibiruMark } from '../components/NibiruMark';
 export function Login() {
   const navigate = useNavigate();
   const { user, refresh } = useAuth();
-  const [config, setConfig] = useState<{ productName:string; turnstileSiteKey:string; superAdminMfaEnabled?:boolean; smsLoginEnabled?:boolean } | null>(null);
+  const [config, setConfig] = useState<{ productName:string; turnstileSiteKey:string; superAdminMfaEnabled?:boolean; smsLoginEnabled?:boolean; emailResetEnabled?:boolean } | null>(null);
   const [identifier, setIdentifier] = useState('');
   const [password, setPassword] = useState('');
   const [mfaCode, setMfaCode] = useState('');
@@ -73,7 +73,7 @@ export function Login() {
       <label>Kullanıcı adı / e-posta / telefon<input value={identifier} onChange={e=>setIdentifier(e.target.value)} autoComplete="username" required/></label>
       <label>Şifre<div className="password-input"><input type={show?'text':'password'} value={password} onChange={e=>setPassword(e.target.value)} autoComplete="current-password" required/><button type="button" aria-label={show?'Şifreyi gizle':'Şifreyi göster'} onClick={()=>setShow(v=>!v)}>{show?<EyeOff size={18}/>:<Eye size={18}/>}</button></div></label>
       {(config?.superAdminMfaEnabled||mfaAsked) && <label>Süper Admin doğrulama kodu <span className="muted">(yalnız yönetici hesabı)</span><input value={mfaCode} onChange={e=>setMfaCode(e.target.value.replace(/\D/g,'').slice(0,6))} inputMode="numeric" autoComplete="one-time-code" placeholder="6 haneli kod" maxLength={6}/></label>}
-      <div className="form-row"><label className="check"><input type="checkbox" checked={remember} onChange={e=>setRemember(e.target.checked)}/> Beni hatırla</label>{config?.smsLoginEnabled?<button type="button" className="link-button" onClick={()=>{setError('');setMode('RESET')}}>Şifremi unuttum</button>:<span className="muted">Şifre yardımı için kurum yöneticinizle iletişime geçin.</span>}</div>
+      <div className="form-row"><label className="check"><input type="checkbox" checked={remember} onChange={e=>setRemember(e.target.checked)}/> Beni hatırla</label>{config?.smsLoginEnabled?<button type="button" className="link-button" onClick={()=>{setError('');setMode('RESET')}}>Şifremi unuttum</button>:config?.emailResetEnabled?<button type="button" className="link-button" onClick={()=>navigate('/sifremi-unuttum')}>E-postayla şifre yenile</button>:<span className="muted">Şifre yardımı için kurum yöneticinizle iletişime geçin.</span>}</div>
       <Turnstile key={challengeRevision} siteKey={config?.turnstileSiteKey || ''} onToken={onToken}/>
       {config?.turnstileSiteKey&&!token&&!loading&&<p className="muted" role="status">Güvenlik doğrulaması bekleniyor.</p>}
       {error && <div className="alert error">{error}</div>}

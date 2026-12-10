@@ -40,6 +40,7 @@ export default {
           environment: env.ENVIRONMENT || 'development',
           superAdminMfaEnabled: await anySuperAdminMfaActive(env),
           smsLoginEnabled: smsOtpEnabled(env),
+          emailResetEnabled: Boolean(env.RESEND_API_KEY && env.MAIL_FROM_ADDRESS),
         });
       }
       if (url.pathname === '/api/auth/login') return request.method === 'POST' ? login(request, env) : methodNotAllowed();
