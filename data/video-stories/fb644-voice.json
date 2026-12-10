@@ -1,0 +1,318 @@
+{
+ "story": "fb644",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Güneşli bir gün! Bir siyah, bir beyaz kâğıdı yan yana serdik."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Altlarına birer termometre koydum. Yarım saat bekleyeceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Işık bir maddeye çarptığında yansıyabilir ya da madde tarafından tutulabilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence güneşte bekleyen hangi kâğıdın altındaki termometre daha yüksek sıcaklık gösterir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Siyah kâğıdın altındaki termometre daha yüksek gösterdi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Siyah kâğıt ışığın çoğunu tuttu. Buna soğurma denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Soğurulan ışık kâğıdı ısıttı!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence beyaz kâğıt!"
+     ],
+     [
+      "N",
+      "Ölçelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Beyaz kâğıt ışığın çoğunu yansıttı, az soğurdu."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Siyah kâğıt ise ışığı soğurdu ve daha çok ısındı."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Işığın madde tarafından tutulmasına soğurma denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Soğurulan ışık enerjisi çoğunlukla ısı enerjisine dönüşür. Bu yüzden siyah kâğıt ısındı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Siyah kâğıdın altı otuz sekiz, beyaz kâğıdın altı yirmi dokuz derece. Fark dokuz derece!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Koyu renkli cisimler ışığı daha çok, açık renkli cisimler daha az soğurur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Yazın beyaz giysiler bizi daha serin tutar, çünkü ışığı yansıtır."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Madde ışığı tutarsa buna soğurma denir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Soğurulan ışık ısıya dönüşür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Koyu renkler ışığı daha çok soğurur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Açık renkler ışığı daha çok yansıtır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde beyaz ışığın sırrını prizmayla çözeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Işığın bir maddeye çarpıp onun tarafından tutulmasına ne denir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Soğurulan ışık enerjisi çoğunlukla hangi enerjiye dönüşür?"
+  ],
+  "c3": [
+   "N",
+   "Hadi hesaplayalım! Siyah kâğıdın altı otuz sekiz, beyaz kâğıdın altı yirmi dokuz derece oldu. Fark kaç derece?"
+  ],
+  "c4": [
+   "N",
+   "Yazın güneşli günlerde hangi renk giysi daha serin tutar?"
+  ],
+  "d1": [
+   "N",
+   "Sence güneşte hangi kâğıdın altındaki termometre daha yüksek gösterir? Siyah mı, beyaz mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu soğurma."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu ısı enerjisi."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu dokuz. Otuz sekiz eksi yirmi dokuz, dokuz eder."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu beyaz. Beyaz ışığı yansıtır."
+  ]
+ }
+}

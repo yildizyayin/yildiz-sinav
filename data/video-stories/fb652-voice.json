@@ -1,0 +1,318 @@
+{
+ "story": "fb652",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Kaba buz parçaları koyduk, termometreyi yerleştirdik."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Isıtmaya başlıyorum. Her dakika sıcaklığı yazacağım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Termometre şu an eksi beş dereceyi gösteriyor. Buz ısındıkça neler olacak?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence buz erirken termometre ne gösterir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Buz erirken sıcaklık sıfır derecede sabit kaldı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Verilen ısı, buzu eritmek için kullanıldı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Buz bitince sıcaklık yeniden yükselmeye başladı!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence sürekli yükselir!"
+     ],
+     [
+      "N",
+      "Tabloya bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Buz erirken üç dakika boyunca termometre hep sıfırı gösterdi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Hâl değişimi sırasında saf maddenin sıcaklığı sabit kalır."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Saf su deniz seviyesinde yüz derecede kaynar. Kaynarken de sıcaklık sabit kalır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Suyu dondurucuya koyunca sıfır derecede dondu. Erime noktası ile donma noktası aynı maddede eşittir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Grafikte iki düz çizgi var: biri sıfırda, biri yüzde. Bunlar erime ve kaynama noktaları!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Erime, donma ve kaynama noktaları her madde için farklıdır. Bu yüzden ayırt edici özelliktir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Deneyde buzu koyduk, ısıttık, her dakika ölçtük ve grafiği çizdik."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Hâl değişiminde saf maddenin sıcaklığı sabit kalır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Su sıfır derecede erir, yüz derecede kaynar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Erime ve donma noktası eşittir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu noktalar ayırt edici özelliktir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde yoğunluğu tahtada hesaplayacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hadi hatırlayalım! Saf su deniz seviyesinde kaç derecede kaynar?"
+  ],
+  "c2": [
+   "N",
+   "Erime noktası ile donma noktası için ne söylenebilir?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Erime, donma ve kaynama noktaları maddeler için nasıl bir özelliktir?"
+  ],
+  "c4": [
+   "N",
+   "Deney adımlarını sıraya koy!"
+  ],
+  "d1": [
+   "N",
+   "Sence buz erirken termometre sabit mi kalır, sürekli mi yükselir? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu yüz."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu: aynı maddede eşittir."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu ayırt edici."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: buzu koy, ısıt, her dakika ölç, grafiği çiz."
+  ]
+ }
+}

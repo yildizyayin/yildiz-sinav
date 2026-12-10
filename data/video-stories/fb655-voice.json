@@ -1,0 +1,318 @@
+{
+ "story": "fb655",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Ela'nın belgeseline hoş geldiniz! Kış geldi, göl donmuş."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Buzun üstünden bakınca aşağıda balıklar yüzüyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Peki balıklar bu soğukta nasıl yaşıyor? Önce bir tahmin yapalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence kışın göl dibine kadar donar mı?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Genellikle yalnızca üst kısmı donar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Buz suyun üzerinde yüzer ve bir örtü gibi alttaki suyu korur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Balıklar altta sıvı suda yaşamaya devam eder!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence tamamen donar!"
+     ],
+     [
+      "N",
+      "Gölün içine bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Buz yalnızca üstte. Altta sıvı su var ve balıklar orada yüzüyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Buz sudan az yoğun olduğu için yüzer ve alttaki suyu korur."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Su donarken genleşir. Bu yüzden buzun yoğunluğu sudan küçüktür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Su donarken hacmi artar. Su dolu bir şişe dondurucuda çatlayabilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Gölün üstündeki buz tabakası alttaki suyu yalıtır, donmasını engeller."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Çoğu madde katı hâlde sıvı hâlinden daha yoğundur. Su ise bu konuda çok özeldir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Kışın su borularının patlaması da suyun donarken genleşmesinin sonucudur."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Buzun yoğunluğu sudan küçüktür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Su donarken hacmi artar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Buz alttaki suyu yalıtır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Canlılar buzun altında yaşar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde boncuklarla bir yoğunluk modeli kuracağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Buz suyun üzerinde neden yüzer?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Su donarken hacmi ne olur?"
+  ],
+  "c3": [
+   "N",
+   "Gölün üstündeki buz tabakası canlılara nasıl yardım eder?"
+  ],
+  "c4": [
+   "N",
+   "Hangisi suyun donarken genleşmesinin sonucudur?"
+  ],
+  "d1": [
+   "N",
+   "Sence kışın göl dibine kadar donar mı? Yalnız üstü mü donar? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu: buzun yoğunluğu sudan küçüktür."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu artar."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu: alttaki suyu yalıtır."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu: kışın su borularının patlaması."
+  ]
+ }
+}

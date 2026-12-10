@@ -1,0 +1,318 @@
+{
+ "story": "fb654",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir kavanoza önce bal, sonra su, sonra yağ dökeceğim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Yavaş yavaş dökelim ki karışmasın."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıvılar kaba girdikçe nasıl dizileceklerini tahmin edelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence yağ, su ve bal aynı kaba dökülünce en üstte hangisi durur?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! En üstte yağ, ortada su, en altta bal."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Yoğunluğu en küçük olan sıvı en üste çıkar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Katman katman, çok güzel görünüyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence bal üstte durur!"
+     ],
+     [
+      "N",
+      "Bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bal hemen dibe çöktü. Yoğunluğu en büyük olan o."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Yoğunluğu küçük olan üste, büyük olan alta yerleşir. En üstte yağ var."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir cisim sıvıda batıyorsa yoğunluğu sıvınınkinden büyüktür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Mantar tıpa yüzdü. Yoğunluğu sudan küçük olan cisim yüzer."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Taşın hacmini dereceli silindirle bulduk: su elliden altmış beşe çıktı, taşın hacmi on beş santimetre küp."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Kütleyi terazide, hacmi dereceli silindirde ölçüp yoğunluğu hesaplayabiliriz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Buzun yoğunluğu sudan küçük olduğu için buz suda yüzer."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Yoğunluğu küçük olan sıvı üste çıkar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıvıdan yoğun cisim batar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıvıdan az yoğun cisim yüzer."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Hacim dereceli silindirle ölçülür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde donmuş bir gölün altına dalacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Bir cisim suda batıyorsa yoğunluğu için ne söylenebilir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Yoğunluğu sıvıdan küçük olan cisim sıvıda ne yapar?"
+  ],
+  "c3": [
+   "N",
+   "Hadi hesaplayalım! Dereceli silindirde su elliden altmış beş mililitreye çıktı. Taşın hacmi kaç santimetre küptür?"
+  ],
+  "c4": [
+   "N",
+   "Su dolu kaba buz bırakılırsa ne olur?"
+  ],
+  "d1": [
+   "N",
+   "Sence en üstte yağ mı durur, bal mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu: sudan büyüktür."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu yüzer."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu on beş. Altmış beş eksi elli."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu: yüzer."
+  ]
+ }
+}

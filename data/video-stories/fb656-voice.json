@@ -1,0 +1,318 @@
+{
+ "story": "fb656",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Elimizde aynı büyüklükte üç kutu var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Birine beş, birine on, birine yirmi boncuk koyuyorum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu kutularla bir yoğunluk modeli kuruyoruz. Kutu hacmi, boncuklar da kütleyi temsil ediyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence aynı kutuya daha çok boncuk sığdırırsak yoğunluk ne olur?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Yoğunluk artar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Hacim aynı kaldı, kütle arttı. Birim hacimdeki kütle arttı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "En çok boncuklu kutu en yoğun model!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence değişmez!"
+     ],
+     [
+      "N",
+      "Tartalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Kutular aynı büyüklükte ama tartınca farklı geliyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynı hacimde daha fazla kütle, daha büyük yoğunluk demektir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Modelde kutunun büyüklüğü hacmi, boncuklar kütleyi temsil eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Hacmi on santimetre küp olan kutuda otuz gram boncuk var. Yoğunluk üç."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Aynı hacimde daha fazla kütle, daha büyük yoğunluk demektir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Modeller, göremediğimiz tanecik yapısını anlamamıza yardım eder. Yoğun maddede tanecikler daha sıkıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Modeli kurarken eşit kutular seçtik, farklı boncuk koyduk, tarttık ve karşılaştırdık."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Kutu hacmi, boncuk kütleyi temsil eder."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Yoğunluk = kütle ÷ hacim."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynı hacimde fazla kütle, büyük yoğunluk."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Modeller görünmeyeni anlamamızı sağlar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde hangi maddelerin elektriği ilettiğini deneyle bulacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Modelde kutunun büyüklüğü neyi temsil eder?"
+  ],
+  "c2": [
+   "N",
+   "Hadi hesaplayalım! Hacmi on santimetre küp olan kutuda otuz gram boncuk var. Yoğunluk kaçtır?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Aynı hacimde daha fazla kütle, nasıl bir yoğunluk demektir?"
+  ],
+  "c4": [
+   "N",
+   "Model kurma adımlarını sıraya koy!"
+  ],
+  "d1": [
+   "N",
+   "Sence aynı kutuya daha çok boncuk koyarsak yoğunluk artar mı, değişmez mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu hacim."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu üç. Otuz bölü on."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu büyük."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: eşit kutular seç, boncuk koy, tart, karşılaştır."
+  ]
+ }
+}

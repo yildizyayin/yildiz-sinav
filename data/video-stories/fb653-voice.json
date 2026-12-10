@@ -1,0 +1,318 @@
+{
+ "story": "fb653",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Tahtaya iki küp çizdim. İkisinin de bir kenarı iki santimetre."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Biri tahta, biri demir. Ama aynı büyüklükteler!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "E",
+      "Terazide tartınca bakalım ne olacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence aynı boyuttaki demir küp ile tahta küpün kütlesi eşit midir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Demir küp çok daha ağır çıktı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Hacimleri aynı ama birim hacimdeki kütleleri farklı. Buna yoğunluk denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Demirin yoğunluğu tahtadan büyük!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence eşit!"
+     ],
+     [
+      "N",
+      "Tartalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Terazi demir tarafına düştü. Kütleleri eşit değil."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynı hacimdeki farklı maddelerin kütlesi farklıdır; çünkü yoğunlukları farklıdır."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Yoğunluk, kütlenin hacme bölümüdür. Kütlesi kırk gram, hacmi yirmi santimetre küp olan maddenin yoğunluğu iki."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Kütleyi bulmak için yoğunluk ile hacmi çarparız: üç çarpı on, otuz gram."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Hacmi bulmak için kütleyi yoğunluğa böleriz: altmış dört bölü sekiz, sekiz santimetre küp."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Yoğunluğun birimi gram bölü santimetre küptür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir demir çivi ile demir köprünün yoğunluğu aynıdır. Yoğunluk madde miktarına bağlı değildir."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Yoğunluk = kütle ÷ hacim."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Kütle = yoğunluk × hacim."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Hacim = kütle ÷ yoğunluk."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynı maddenin yoğunluğu her yerde aynıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde katman katman sıvılarla yoğunluk deneyi yapacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hadi hesaplayalım! Kütlesi kırk gram, hacmi yirmi santimetre küp olan maddenin yoğunluğu kaçtır?"
+  ],
+  "c2": [
+   "N",
+   "Yoğunluğu üç, hacmi on santimetre küp olan cismin kütlesi kaç gramdır?"
+  ],
+  "c3": [
+   "N",
+   "Yoğunluğu sekiz olan altmış dört gramlık cismin hacmi kaç santimetre küptür?"
+  ],
+  "c4": [
+   "N",
+   "Bir demir çivi ile demir köprünün yoğunlukları için ne söylenebilir?"
+  ],
+  "d1": [
+   "N",
+   "Sence aynı boyuttaki demir ve tahta küpün kütlesi eşit mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu iki. Kırk bölü yirmi."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu otuz. Üç çarpı on."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu sekiz. Altmış dört bölü sekiz."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu: eşittir."
+  ]
+ }
+}

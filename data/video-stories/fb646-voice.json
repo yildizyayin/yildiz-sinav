@@ -1,0 +1,318 @@
+{
+ "story": "fb646",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Karanlık odada kırmızı elmaya beyaz ışık tuttum. Kıpkırmızı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Şimdi yeşil ışık tut bakalım… Aaa, elma simsiyah oldu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "İlginç bir gözlem. Önce elmanın neden kırmızı göründüğünü düşünelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence kırmızı elma neden kırmızı görünür?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Elma beyaz ışıktaki kırmızıyı yansıtır, diğer renkleri soğurur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Gözümüze yalnızca kırmızı ışık gelir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Yani rengini ışıktan alıyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence elma kırmızı ışık üretiyor!"
+     ],
+     [
+      "N",
+      "Işığı kapatalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Karanlıkta elmayı hiç göremiyoruz. Demek ki ışık üretmiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Elma, üzerine gelen beyaz ışıktaki kırmızıyı yansıtır; bu yüzden kırmızı görünür."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Beyaz cisim bütün renkleri yansıtır; bu yüzden beyaz görünür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Siyah cisim ise bütün renkleri soğurur. Gözümüze ışık gelmez, siyah görünür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Elmaya yeşil ışık tutunca elma yeşili soğurdu. Yansıtacak kırmızı olmadığı için siyah göründü!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Renkli cisimler kendi renklerini yansıtır, diğer renkleri soğurur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Yaprak yeşil ışığı yansıttığı için yeşil görünür."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Beyaz cisim bütün renkleri yansıtır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Siyah cisim bütün renkleri soğurur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Renkli cisim kendi rengini yansıtır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Cismin rengi üzerine düşen ışığa bağlıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde güneşle çalışan bir okulu ziyaret edeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Beyaz bir kâğıt neden beyaz görünür?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Siyah cisim bütün renkleri ne yapar?"
+  ],
+  "c3": [
+   "N",
+   "Kırmızı elmaya yalnız yeşil ışık tutulursa nasıl görünür?"
+  ],
+  "c4": [
+   "N",
+   "Harfleri sırala! Yaprak hangi rengi yansıttığı için yeşil görünür?"
+  ],
+  "d1": [
+   "N",
+   "Sence kırmızı elma, kırmızı ışığı yansıttığı için mi, yoksa kırmızı ışık ürettiği için mi kırmızı görünür? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu: bütün renkleri yansıtır."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu soğurur."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu siyah."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu yeşil."
+  ]
+ }
+}

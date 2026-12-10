@@ -1,0 +1,318 @@
+{
+ "story": "fb663",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Odamdaki lambanın düğmesini çeviriyorum… Işık yavaş yavaş kısılıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Açma kapama düğmesi gibi değil. Işığı istediğin kadar ayarlıyorsun."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu düğmenin içinde özel bir devre elemanı var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence düğmeyi çevirince ne değişiyor?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Düğmeyi çevirince devredeki direnç değişiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu elemana ayarlanabilir direnç, yani reosta denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Direnç artınca ışık kısılıyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence ampul değişiyor!"
+     ],
+     [
+      "N",
+      "İçine bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Ampul aynı ampul. Düğmenin içinde uzun bir tel ve kayan bir uç var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Uç kaydıkça devredeki direnç değişiyor. Buna ayarlanabilir direnç denir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Ayarlanabilir direnç, devredeki direnci istediğimiz gibi değiştirmemizi sağlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Direnç artınca devreden geçen akım azalır ve ampul sönükleşir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayan uç telin uzun kısmına gelince direnç arttı. Telin uzunluğu arttıkça direnç artıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Ses açma kısma düğmeleri ve ışık ayar düğmeleri ayarlanabilir dirençle çalışır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Direnç azalınca ampul yeniden parlıyor."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Ayarlanabilir direnç direnci değiştirir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Direnç artarsa parlaklık azalır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Tel uzadıkça direnç artar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Ses ve ışık ayar düğmeleri böyle çalışır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde biyoçeşitliliğin dünyasına gireceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Boşluğu doldur: Devredeki direnci değiştirmeye yarayan elemana ayarlanabilir ne denir?"
+  ],
+  "c2": [
+   "N",
+   "Devredeki direnç artarsa ampulün parlaklığı ne olur?"
+  ],
+  "c3": [
+   "N",
+   "Ayarlanabilir direnç hangisinde kullanılır?"
+  ],
+  "c4": [
+   "N",
+   "Harfleri sırala! Ayarlanabilir dirençte telin hangi özelliği direnci artırır?"
+  ],
+  "d1": [
+   "N",
+   "Sence düğmeyi çevirince devredeki direnç mi değişiyor, ampul mü? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu direnç."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu: azalır."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu: ses açma kısma düğmesi."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu uzunluk."
+  ]
+ }
+}

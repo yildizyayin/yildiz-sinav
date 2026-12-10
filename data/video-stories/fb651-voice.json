@@ -1,0 +1,318 @@
+{
+ "story": "fb651",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Bu metal top halkadan rahatça geçiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Şimdi topu ispirto ocağında birkaç dakika ısıtalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Isıtmadan önce bir tahminde bulunalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence ısıtılan metal top halkadan yine geçer mi?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Isınan top halkadan geçemedi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Top ısı aldı ve hacmi arttı. Buna genleşme denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Soğuyunca bakalım… Şimdi yine geçti!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence yine geçer!"
+     ],
+     [
+      "N",
+      "Hadi birlikte deneyelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Top halkada takıldı! Isınınca hacmi artmış."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Isı alan maddeler genleşir; ısı veren maddeler büzülür."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Maddelerin ısı alarak hacminin artmasına genleşme denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Top soğuyunca ısı verdi, hacmi azaldı ve halkadan yeniden geçti. Bu da büzülmedir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Tren raylarının arasındaki boşluklar bu yüzden bırakılıyor; yazın raylar genleşince eğilmesin diye."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Katılar, sıvılar ve gazlar ısı alınca genleşir, ısı verince büzülür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Termometredeki sıvı da ısınınca genleşip borudan yükselir."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Isı alan madde genleşir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Isı veren madde büzülür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Raylarda genleşme payı bırakılır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Termometre genleşmeyle çalışır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde buzu ısıtıp kaynama noktasına kadar izleyeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Boşluğu doldur: Maddelerin ısı alarak hacminin artmasına ne denir?"
+  ],
+  "c2": [
+   "N",
+   "Soğutulan top halkadan neden yeniden geçti?"
+  ],
+  "c3": [
+   "N",
+   "Tren raylarının arasında boşluk bırakılmasının nedeni nedir?"
+  ],
+  "c4": [
+   "N",
+   "Termometredeki sıvının yükselmesi hangi olaya dayanır?"
+  ],
+  "d1": [
+   "N",
+   "Sence ısıtılan metal top halkadan yine geçer mi? Geçmez mi, geçer mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu genleşme."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu: büzülmüştür."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu: yazın genleşen raylar eğilmesin diye."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu genleşme."
+  ]
+ }
+}

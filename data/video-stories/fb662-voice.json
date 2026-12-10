@@ -1,0 +1,318 @@
+{
+ "story": "fb662",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Ampulümüz bir pille yanıyor ama biraz sönük."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Daha parlak yanması için ne yapabiliriz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Değişkenleri tek tek deneyelim. Önce pil sayısını değiştirelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence devreye ikinci pili seri bağlarsak ampul nasıl yanar?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Ampul daha parlak yandı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Seri bağlı pil sayısı artınca ampulün parlaklığı artar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Üçüncü pille daha da parladı!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence daha sönük!"
+     ],
+     [
+      "N",
+      "Bağlayalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Ampul daha parlak yandı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Pil sayısı artınca ampulün parlaklığı artar."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Pil sayısı artınca ampulün parlaklığı artar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Şimdi pili aynı tutup ikinci ampulü seri ekledik. İki ampul de daha sönük yandı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Yalnız pil sayısını değiştirdik. Pil sayısı bağımsız değişken, parlaklık bağımlı değişken."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir değişkenin etkisini görmek için diğerlerini sabit tutarız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir pilde iki, iki pilde dört birim parlaklık ölçtük. Üç pilde altı birim bekliyoruz."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Pil sayısı artarsa parlaklık artar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Seri ampul sayısı artarsa parlaklık azalır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Değiştirilen değişken bağımsız değişkendir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Diğer değişkenler sabit tutulur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde ışığı kısan gizemli düğmeyi çözeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Pil sayısı artarsa ampulün parlaklığı ne olur?"
+  ],
+  "c2": [
+   "N",
+   "Devreye seri olarak ikinci ampul eklenirse parlaklık ne olur?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Deneyde yalnız pil sayısını değiştirdik; pil sayısı nasıl bir değişkendir?"
+  ],
+  "c4": [
+   "N",
+   "Hadi hesaplayalım! Bir pilde iki, iki pilde dört birim. Üç pilde kaç birim beklenir?"
+  ],
+  "d1": [
+   "N",
+   "Sence ikinci pili eklersek ampul daha parlak mı, daha sönük mü yanar? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu: artar."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu: azalır."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu bağımsız."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu altı."
+  ]
+ }
+}
