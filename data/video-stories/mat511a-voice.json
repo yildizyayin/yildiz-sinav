@@ -1,0 +1,623 @@
+{
+ "story": "mat511a",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Arkadaşlar, bir izlenme kaldı! Sadece bir tane!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     9
+    ],
+    "lines": [
+     [
+      "K",
+      "Sayaç 999 999'da! Kim basacak?",
+      "Sayaç dokuz yüz doksan dokuz bin dokuz yüz doksan dokuzda! Kim basacak?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9,
+     14
+    ],
+    "lines": [
+     [
+      "K",
+      "Veee… OLDUUU! Rekor kırıldı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14,
+     19
+    ],
+    "lines": [
+     [
+      "K",
+      "Durun durun… Sohbet karıştı. Biri on milyon diyor, biri yüz bin. Kaç oldu bu?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19,
+     26
+    ],
+    "lines": [
+     [
+      "N",
+      "Merhaba Kaan, ben Nibiru! Hadi izleyicilere soralım."
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru, bir milyon! Peki nasıl emin olduk?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     14
+    ],
+    "lines": [
+     [
+      "N",
+      "Sayıyı sağdan üçer üçer ayırdık. En soldaki grup milyonlar bölüğü, orada bir var: bir milyon!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir, sıfır, sıfır… yedi rakam var! On milyon olmalı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Rakam saymak yetmez Kaan, onları gruplamalıyız. Sayıyı sağdan üçer üçer ayıralım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13,
+     20
+    ],
+    "lines": [
+     [
+      "N",
+      "En soldaki grup milyonlar bölüğü, orada bir var. Yani bir milyon! On milyon olsaydı orada on yazardı."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     7
+    ],
+    "lines": [
+     [
+      "N",
+      "Büyük sayıların sırrı bir envanterde saklı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7,
+     15
+    ],
+    "lines": [
+     [
+      "N",
+      "Her kutu bir basamak, her raf bir bölük. Bir rafa üç kutu sığar: birler, onlar, yüzler."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15,
+     22
+    ],
+    "lines": [
+     [
+      "K",
+      "Raf dolunca yeni raf açılıyor! Binler bölüğü, sonra milyonlar bölüğü!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22,
+     30
+    ],
+    "lines": [
+     [
+      "N",
+      "Sağdan sola: birler bölüğü, binler bölüğü, milyonlar bölüğü, milyarlar bölüğü."
+     ]
+    ]
+   },
+   {
+    "at": [
+     30,
+     38
+    ],
+    "lines": [
+     [
+      "K",
+      "Şimdi 45 678 912'yi envantere yerleştiriyorum!",
+      "Şimdi kırk beş milyon altı yüz yetmiş sekiz bin dokuz yüz on ikiyi envantere yerleştiriyorum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     38,
+     46
+    ],
+    "lines": [
+     [
+      "N",
+      "Rakamlar yerini buldu. Şimdi sıra sende!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "K",
+      "Kanalın toplam izlenmesine bakın!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "K",
+      "İki yüz otuz dört milyon… yok yok, karıştı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     20
+    ],
+    "lines": [
+     [
+      "N",
+      "Önce sağdan üçer üçer ayır. Sonra soldan başla, her bölüğü kendi adıyla oku."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20,
+     26
+    ],
+    "lines": [
+     [
+      "N",
+      "Milyonlar bölüğünde yirmi üç var: yirmi üç milyon."
+     ]
+    ]
+   },
+   {
+    "at": [
+     26,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Binler bölüğünde dört yüz beş: dört yüz beş bin. Birler bölüğünde yüz yirmi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     32,
+     40
+    ],
+    "lines": [
+     [
+      "K",
+      "Yirmi üç milyon dört yüz beş bin yüz yirmi! Sohbet tebrik yağdırıyor!"
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "K",
+      "Uyarı geldi! Etkinlikte dört yüz bin elli yıldız tozu toplandı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     14
+    ],
+    "lines": [
+     [
+      "K",
+      "Hemen yazayım: 4050. Tamam mı?",
+      "Hemen yazayım: dört, sıfır, beş, sıfır. Tamam mı?"
+     ]
+    ]
+   }
+  ],
+  "s5a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Yakaladın! Kaan dört bin elli yazmış, biz dört yüz bin elli istiyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğrusu 400 050.",
+      "Doğrusu dört yüz bin elli: dört, sıfır, sıfır, sıfır, beş, sıfır."
+     ]
+    ]
+   }
+  ],
+  "s5b": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence de doğru!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Dikkat! 4050 dört bin elli okunur. Dört yüz bin elli için binler rafında dört yüz olmalı.",
+      "Dikkat! Dört, sıfır, beş, sıfır dört bin elli okunur. Dört yüz bin elli için binler rafında dört yüz olmalı."
+     ]
+    ]
+   }
+  ],
+  "s6": [
+   {
+    "at": [
+     0,
+     8
+    ],
+    "lines": [
+     [
+      "N",
+      "Okunuşta geçmeyen basamaklar boş kalmaz, oraya sıfır koyarız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Binler rafına dört yüz: dört, sıfır, sıfır. Birler rafına elli: sıfır, beş, sıfır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "K",
+      "Dört yüz bin elli: 400 050! Şimdi oldu!",
+      "Dört yüz bin elli! Şimdi oldu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22,
+     34
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıra sende: on beş milyon üç yüz bini rakamla yaz."
+     ]
+    ]
+   }
+  ],
+  "s7": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir rekor daha! ANUNEX evreninin yıldız tozu sayacı!",
+      "Bir rekor daha! Anuneks evreninin yıldız tozu sayacı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "K",
+      "999 999 999… ve… BİR MİLYAR!",
+      "Dokuz yüz doksan dokuz milyon dokuz yüz doksan dokuz bin dokuz yüz doksan dokuz… ve… bir milyar!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     20
+    ],
+    "lines": [
+     [
+      "N",
+      "Yeni raf açıldı: milyarlar bölüğü! Bin tane milyon bir araya gelince bir milyar olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20,
+     27
+    ],
+    "lines": [
+     [
+      "K",
+      "Bak, yıldız haritasında 3 250 000 000 yıldız var!",
+      "Bak, yıldız haritasında üç milyar iki yüz elli milyon yıldız var!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     27,
+     36
+    ],
+    "lines": [
+     [
+      "N",
+      "İki soru, sonra yayını kapatıyoruz!"
+     ]
+    ]
+   }
+  ],
+  "s8": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Bugün rekoru kırdık, bir de sayı okumayı öğrendik!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Sağdan üçerli ayır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Her bölüğü kendi adıyla oku."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Boş basamağa sıfır yaz."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     21
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir milyar, bin milyondur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     21,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir sonraki yayında görüşürüz!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "d1": [
+   "N",
+   "Sayaç şimdi kaç gösteriyor? Seçimini yap!"
+  ],
+  "d2": [
+   "N",
+   "Kaan'ın yazdığı doğru mu? Seçimini yap!"
+  ],
+  "c1": [
+   "N",
+   "Kırk beş milyon altı yüz yetmiş sekiz bin dokuz yüz on iki sayısında dört rakamı hangi basamakta?"
+  ],
+  "c2": [
+   "N",
+   "Bu sayıyı okumanın adımlarını doğru sıraya diz!"
+  ],
+  "c3": [
+   "N",
+   "On beş milyon üç yüz bin sayısını rakamla yaz."
+  ],
+  "c4": [
+   "N",
+   "Boşluğu doldur: Bir milyar kaç milyondur?"
+  ],
+  "c5": [
+   "N",
+   "Üç milyar iki yüz elli milyon sayısının milyarlar bölüğünde hangi sayı var?"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu on milyonlar basamağı. Dört, milyonlar rafının ikinci kutusunda."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru sıra: önce sağdan üçerli ayır, sonra milyonlar, binler ve birler bölüğünü oku."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu: milyonlar rafında on beş, binler rafında üç yüz, birler rafında üç sıfır."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu bin. Bir milyar, bin milyondur."
+  ],
+  "x-c5": [
+   "N",
+   "Doğrusu üç. Milyarlar rafında yalnızca üç var."
+  ]
+ }
+}

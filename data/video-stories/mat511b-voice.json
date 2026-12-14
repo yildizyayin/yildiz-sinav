@@ -1,0 +1,606 @@
+{
+ "story": "mat511b",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "İyi akşamlar sevgili izleyiciler! Okullar arası dev finale hoş geldiniz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Yıldız Kartalları ile Mavi Şimşekler sahaya çıkıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "E",
+      "Tabelaya bakın, stadyum tıklım tıklım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     26
+    ],
+    "lines": [
+     [
+      "N",
+      "Ela, bu sayıyı izleyicilerimize doğru okuyalım. Tabelada ne yazıyor?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "E",
+      "Elli iki bin üç yüz kırk! Tam isabet!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     14
+    ],
+    "lines": [
+     [
+      "N",
+      "Sağdan üçer üçer ayırdık: binler bölüğünde elli iki, birler bölüğünde üç yüz kırk."
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "E",
+      "Beş milyon mu? O kadar kişi bu stadyuma sığmaz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Sağdan üçer üçer ayıralım: elli iki ve üç yüz kırk."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Sadece iki bölük var, milyonlar bölüğü boş. Elli iki bin üç yüz kırk!"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     7
+    ],
+    "lines": [
+     [
+      "N",
+      "Devre arasında taktik tahtasına geçelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7,
+     15
+    ],
+    "lines": [
+     [
+      "N",
+      "Her oyuncu bir basamak, her hat bir bölük. Bir hatta üç oyuncu oynar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15,
+     22
+    ],
+    "lines": [
+     [
+      "E",
+      "Defans birler bölüğü, orta saha binler bölüğü, forvet milyonlar bölüğü!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22,
+     29
+    ],
+    "lines": [
+     [
+      "N",
+      "Hat dolunca yeni hat kurulur. Kale arkasında bekleyen yedek hat: milyarlar bölüğü."
+     ]
+    ]
+   },
+   {
+    "at": [
+     29,
+     37
+    ],
+    "lines": [
+     [
+      "E",
+      "Maçı ekrandan 45 678 912 kişi izliyor!",
+      "Maçı ekrandan kırk beş milyon altı yüz yetmiş sekiz bin dokuz yüz on iki kişi izliyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     37,
+     46
+    ],
+    "lines": [
+     [
+      "N",
+      "Rakamlar formalarını giydi, sahaya dizildi. Şimdi soru sende!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "E",
+      "İstatistik kartı geldi! Finali ekrandan izleyenlerin sayısı…"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Yirmi üç bin… dört yüz… Bölükler karıştı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     20
+    ],
+    "lines": [
+     [
+      "N",
+      "Önce sağdan üçer üçer ayır, sonra soldan başla, her bölüğü kendi adıyla oku."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20,
+     28
+    ],
+    "lines": [
+     [
+      "N",
+      "Yirmi üç milyon, dört yüz beş bin, yüz yirmi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     28,
+     34
+    ],
+    "lines": [
+     [
+      "E",
+      "Yirmi üç milyon dört yüz beş bin yüz yirmi! Ne kalabalık!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     34,
+     44
+    ],
+    "lines": [
+     [
+      "N",
+      "Şimdi iki analiz sorusu. Tahmin yok, cevabı bölükler söyler!"
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0,
+     7
+    ],
+    "lines": [
+     [
+      "E",
+      "Duyuru: Kulüp müzesini bu yıl dört yüz bin elli kişi ziyaret etti!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7,
+     14
+    ],
+    "lines": [
+     [
+      "N",
+      "Tabela görevlisi hemen yazdı: 4050. Doğru mu?",
+      "Tabela görevlisi hemen yazdı: dört, sıfır, beş, sıfır. Doğru mu?"
+     ]
+    ]
+   }
+  ],
+  "s5a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "E",
+      "Hayır! 4050, dört bin elli okunur.",
+      "Hayır! Dört, sıfır, beş, sıfır, dört bin elli okunur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğrusu 400 050.",
+      "Doğrusu dört yüz bin elli: dört, sıfır, sıfır, sıfır, beş, sıfır."
+     ]
+    ]
+   }
+  ],
+  "s5b": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Bence doğru!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Dikkat! 4050 dört bin elli okunur. Dört yüz bin elli için orta sahada dört yüz olmalı.",
+      "Dikkat! Dört, sıfır, beş, sıfır dört bin elli okunur. Dört yüz bin elli için orta sahada dört yüz olmalı."
+     ]
+    ]
+   }
+  ],
+  "s6": [
+   {
+    "at": [
+     0,
+     8
+    ],
+    "lines": [
+     [
+      "N",
+      "Okunuşta geçmeyen basamaklar boş kalmaz, oraya sıfır koyarız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Orta sahaya dört yüz: dört, sıfır, sıfır. Defansa elli: sıfır, beş, sıfır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "E",
+      "Dört yüz bin elli: 400 050! Tabela düzeldi!",
+      "Dört yüz bin elli! Tabela düzeldi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22,
+     34
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıra sende: yedi milyarı rakamla yaz."
+     ]
+    ]
+   }
+  ],
+  "s7": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Son dakika… Kartallar atakta… ve GOOOL!",
+      "Son dakika… Kartallar atakta… ve gooool!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Final bütün dünyada 3 250 000 000 kişi tarafından izlendi!",
+      "Final bütün dünyada üç milyar iki yüz elli milyon kişi tarafından izlendi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     20
+    ],
+    "lines": [
+     [
+      "N",
+      "Yedek hat sahaya giriyor: milyarlar bölüğü! Bin tane milyon, bir milyar eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20,
+     28
+    ],
+    "lines": [
+     [
+      "E",
+      "İnanılmaz bir gece! Ama kupa töreninden önce iki soru var!"
+     ]
+    ]
+   }
+  ],
+  "s8": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Kupa Kartalların! Bir de maç istatistiklerine bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Sağdan üçerli ayır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Her bölüğü kendi adıyla oku."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Boş basamağa sıfır yaz."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     21
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir milyar, bin milyondur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     21,
+     25
+    ],
+    "lines": [
+     [
+      "E",
+      "Yayın kabininden iyi geceler!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "d1": [
+   "N",
+   "Tabeladaki sayı nasıl okunur? Seçimini yap!"
+  ],
+  "d2": [
+   "N",
+   "Tabeladaki sayı doğru mu? Seçimini yap!"
+  ],
+  "c1": [
+   "N",
+   "Kırk beş milyon altı yüz yetmiş sekiz bin dokuz yüz on iki sayısında beş rakamı hangi basamakta?"
+  ],
+  "c2": [
+   "N",
+   "Bu sayıyı okumanın adımlarını doğru sıraya diz!"
+  ],
+  "c3": [
+   "N",
+   "Kartlardaki sayıları küçükten büyüğe sırala!"
+  ],
+  "c4": [
+   "N",
+   "Yedi milyar sayısını rakamla yaz."
+  ],
+  "c5": [
+   "N",
+   "Boşluğu doldur: Bir milyar kaç milyondur?"
+  ],
+  "c6": [
+   "N",
+   "Üç milyar iki yüz elli milyon sayısının milyarlar bölüğünde hangi sayı var?"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu milyonlar basamağı. Beş, forvet hattının en sağındaki oyuncu. Milyonlar bölüğü ise hattın adı."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru sıra: önce sağdan üçerli ayır, sonra milyonlar, binler ve birler bölüğünü oku."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru sıra: dokuz yüz doksan dokuz bin dokuz yüz doksan dokuz, bir milyon, on milyon beş yüz bin, bir milyar."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu yedi ve dokuz sıfır: milyarlar bölüğünde yedi, diğer üç bölükte sıfırlar."
+  ],
+  "x-c5": [
+   "N",
+   "Doğrusu bin. Bir milyar, bin milyondur."
+  ],
+  "x-c6": [
+   "N",
+   "Doğrusu üç. Milyarlar bölüğünde yalnızca üç var."
+  ]
+ }
+}
