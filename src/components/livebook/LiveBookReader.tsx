@@ -10,8 +10,8 @@ import './live-book.css';
  * them). A tap on a picture goes to the server, which says right or wrong; the key never comes to the browser.
  * The pages are built once, outside React's tree, because the flip library moves them around.
  */
-export type PublicTask = { id: string; kind: 'HOTSPOT' | 'CHOICE' | 'EXPLORE'; prompt: string; need: number; hotspots: { id: string; x: number; y: number; w: number; h: number }[]; options: { id: string; text: string; art?: string | null; say?: string | null }[] };
-export type PublicBook = { cover: { title: string; subtitle?: string; art: string }; back: { art: string; text?: string } | null; pages: { id: string; art: string; text: string; task: PublicTask | null }[] };
+export type PublicTask = { id: string; kind: 'HOTSPOT' | 'CHOICE' | 'EXPLORE'; prompt: string; hint?: string | null; need: number; hotspots: { id: string; x: number; y: number; w: number; h: number }[]; options: { id: string; text: string; art?: string | null; say?: string | null }[] };
+export type PublicBook = { cover: { title: string; subtitle?: string; art: string }; back: { art: string; text?: string } | null; lab?: { scene: string } | null; pages: { id: string; art: string; text: string; task: PublicTask | null }[] };
 export type TapResult = { correct: boolean; message: string; found: number; need: number; done: boolean };
 export type ReaderHandle = { next: () => void; prev: () => void };
 

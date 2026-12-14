@@ -12,19 +12,23 @@ import { featureEnabledFor } from './platform-feature-policy';
  * what was tapped. Staff preview; the platform editor (Süper Admin) approves; a teacher gives an approved book to a
  * class as homework and its students get a notification with the link. A student opens only books given to their
  * class. A finished book becomes Öğrenme Evreni evidence of the outcome once (first tries count).
+ * Keşif Lab (owner, 14 Dec 2026: "laboratuvar … bugün yapalım"): a book with `lab` is a 3D laboratory page of ours
+ * (/kesif-lab/…html) instead of drawn pages; its tasks are CHOICE tasks whose options are the model's parts. The same
+ * approval, homework, grading, evidence and report apply; the lab page only sends which part was tapped.
  */
 export type Spot = { id: string; x: number; y: number; w: number; h: number };
 export type Opt = { id: string; text: string; art?: string; say?: string };
-export type Task = { id: string; kind: 'HOTSPOT' | 'CHOICE' | 'EXPLORE'; prompt: string; need?: number; hotspots?: Spot[]; options?: Opt[];
+export type Task = { id: string; kind: 'HOTSPOT' | 'CHOICE' | 'EXPLORE'; prompt: string; hint?: string; need?: number; hotspots?: Spot[]; options?: Opt[];
   key?: { correct: string[]; messages: Record<string, string> } };
-export type Page = { id: string; art: string; text: string; task?: Task };
-export type Book = { cover: { title: string; subtitle?: string; art: string }; back?: { art: string; text?: string }; pages: Page[] };
+export type Page = { id: string; art?: string; text: string; task?: Task };
+export type Book = { cover: { title: string; subtitle?: string; art: string }; back?: { art: string; text?: string }; lab?: { scene: string }; pages: Page[] };
 
 const fail = (status: number, code: string, message: string) => json({ ok: false, error: { code, message } }, status);
 const STAFF = ['SUPER_ADMIN', 'INSTITUTION_MANAGER', 'TEACHER', 'GUIDANCE_TEACHER'];
 const ASSIGNERS = ['INSTITUTION_MANAGER', 'TEACHER'];
 const parse = (v: unknown, f: any = null) => { try { return v ? JSON.parse(String(v)) : f; } catch { return f; } };
-const ART = /^\/canli-kitap\/[a-z0-9/_-]+\.(svg|png|jpg|webp)$/;
+const ART = /^\/(canli-kitap|kesif-lab)\/[a-z0-9/_-]+\.(svg|png|jpg|webp)$/;
+const SCENE = /^\/kesif-lab\/[a-z0-9-]+\.html$/;
 const GRADED = (t?: Task) => !!t && t.kind !== 'EXPLORE';
 
 /** Checks a book before it is saved or approved: our own pictures, every task answerable, ids unique. */
@@ -32,12 +36,14 @@ export function validateBook(b: Book): string[] {
   const errors: string[] = [];
   if (!b?.cover?.title || !ART.test(String(b?.cover?.art || ''))) errors.push('Kapak başlığı ve resmi gerekli.');
   if (b?.back && !ART.test(String(b.back.art || ''))) errors.push('Arka kapak resmi ANUNEX’in kendi deposunda olmalı.');
+  if (b?.lab && !SCENE.test(String(b.lab.scene || ''))) errors.push('Laboratuvar sahnesi ANUNEX’in kendi deposunda olmalı.');
   const pages = b?.pages || [];
   if (pages.length < 2) errors.push('Kitapta en az iki sayfa olmalı.');
   const ids = new Set<string>();
   for (const p of pages) {
     if (ids.has(p.id)) errors.push(`${p.id}: sayfa kimliği tekrar ediyor.`); ids.add(p.id);
-    if (!ART.test(String(p.art || ''))) errors.push(`${p.id}: resim ANUNEX’in kendi deposunda olmalı.`);
+    if ((!b.lab || p.art) && !ART.test(String(p.art || ''))) errors.push(`${p.id}: resim ANUNEX’in kendi deposunda olmalı.`);
+    if (b.lab && p.task && p.task.kind !== 'CHOICE') errors.push(`${p.id}: laboratuvar görevi modelde bir parça seçtirir (CHOICE).`);
     if (!String(p.text || '').trim()) errors.push(`${p.id}: sayfa metni boş.`);
     const t = p.task; if (!t) continue;
     if (ids.has(t.id)) errors.push(`${t.id}: görev kimliği tekrar ediyor.`); ids.add(t.id);
@@ -60,9 +66,9 @@ export function validateBook(b: Book): string[] {
 /** What the browser may see: no key, no feedback of graded tasks (an EXPLORE task is not graded, so it keeps its own). */
 export function publicBook(b: Book) {
   return {
-    cover: b.cover, back: b.back || null,
-    pages: b.pages.map((p) => ({ id: p.id, art: p.art, text: p.text, task: p.task ? {
-      id: p.task.id, kind: p.task.kind, prompt: p.task.prompt, need: GRADED(p.task) ? (p.task.need || 1) : 0,
+    cover: b.cover, back: b.back || null, lab: b.lab ? { scene: b.lab.scene } : null,
+    pages: b.pages.map((p) => ({ id: p.id, art: p.art || null, text: p.text, task: p.task ? {
+      id: p.task.id, kind: p.task.kind, prompt: p.task.prompt, hint: p.task.hint || null, need: GRADED(p.task) ? (p.task.need || 1) : 0,
       hotspots: (p.task.hotspots || []).map(({ id, x, y, w, h }) => ({ id, x, y, w, h })),
       options: (p.task.options || []).map((o) => (p.task!.kind === 'EXPLORE' ? { id: o.id, text: o.text, art: o.art || null, say: o.say || null } : { id: o.id, text: o.text })),
     } : null })),
@@ -101,7 +107,7 @@ async function bookFor(env: Env, user: AuthUser, id: string): Promise<any> {
 }
 
 const card = (b: any) => { const bk = parse(b.book_json, { pages: [] }) as Book; return { id: b.id, title: b.title, summary: b.summary, status: b.status, gradeLevel: b.grade_level,
-  outcome: { code: b.outcome_code, title: b.outcome_title }, cover: bk.cover?.art || null, pages: (bk.pages || []).length, tasks: (bk.pages || []).filter((p) => GRADED(p.task)).length, due: b.due_date || null }; };
+  outcome: { code: b.outcome_code, title: b.outcome_title }, cover: bk.cover?.art || null, lab: Boolean(bk.lab), pages: (bk.pages || []).length, tasks: (bk.pages || []).filter((p) => GRADED(p.task)).length, due: b.due_date || null }; };
 
 async function listBooks(env: Env, user: AuthUser) {
   if (user.role === 'STUDENT') {
@@ -249,8 +255,9 @@ export async function handleLiveBooks(request: Request, env: Env): Promise<Respo
     const students = await all<any>(env.DB.prepare(`SELECT u.id FROM student_enrollments e JOIN users u ON u.student_id=e.student_id AND u.role='STUDENT' AND u.active=1 WHERE e.class_id=? AND e.status='ACTIVE'`).bind(cls.id));
     const st: D1PreparedStatement[] = [env.DB.prepare(`INSERT INTO live_book_assignments(id,institution_id,class_id,book_id,assigned_by,due_date) VALUES(?,?,?,?,?,?)`).bind(id, user.institution_id, cls.id, book.id, user.id, due)];
     // the message names the book only — no names, no results
+    const isLab = Boolean(parse(book.book_json, {})?.lab);
     for (const s of students) st.push(env.DB.prepare(`INSERT INTO notifications(id,recipient_user_id,institution_id,type,title,body,action_url,entity_type,entity_id) VALUES(?,?,?,?,?,?,?,?,?)`)
-      .bind(crypto.randomUUID(), s.id, user.institution_id, 'LIVE_BOOK', 'Yeni Canlı Kitap ödevin var', `“${book.title}” kitabını ${due.split('-').reverse().join('.')} tarihine kadar oku.`, `/canli-kitap/${book.id}`, 'live_book', book.id));
+      .bind(crypto.randomUUID(), s.id, user.institution_id, 'LIVE_BOOK', isLab ? 'Yeni Keşif Lab ödevin var' : 'Yeni Canlı Kitap ödevin var', isLab ? `“${book.title}” laboratuvarını ${due.split('-').reverse().join('.')} tarihine kadar tamamla.` : `“${book.title}” kitabını ${due.split('-').reverse().join('.')} tarihine kadar oku.`, `/canli-kitap/${book.id}`, 'live_book', book.id));
     await env.DB.batch(st);
     return json({ ok: true, assignmentId: id, notified: students.length }, 201);
   }
