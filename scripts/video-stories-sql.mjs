@@ -12,6 +12,7 @@
  */
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { styleOf } from './content-styles.mjs';
 
 const YEAR = '2027-2028';
 const q = (v) => (v === null || v === undefined ? 'NULL' : `'${String(v).replace(/'/g, "''")}'`);
@@ -26,14 +27,15 @@ export function storySql(story, file = 'story') {
   const grade = Number(story.gradeLevel);
   const approved = story.onay?.durum === 'APPROVED';
   const graph = JSON.stringify({ ...story.graph, note: story.note ?? null });
+  const style = styleOf(story, 'SINIF_MACERASI', file);
   const outcome = `FROM outcomes o JOIN curriculum_versions cv ON cv.id=o.curriculum_version_id
 WHERE o.code=${q(story.outcomeCode)} AND o.grade_level=${grade} AND o.active=1 AND cv.verified=1 AND cv.academic_year='${YEAR}'`;
   return [
-    `INSERT INTO video_stories(id,outcome_id,grade_level,title,summary,graph_json,rights,status,approved_by,approved_at)
-SELECT ${q(story.id)},o.id,o.grade_level,${q(story.title)},${q(story.summary ?? null)},${q(graph)},${q(story.rights)},${approved ? `'APPROVED',(SELECT id FROM users WHERE role='SUPER_ADMIN' AND active=1 AND email IS NOT NULL ORDER BY created_at LIMIT 1),CURRENT_TIMESTAMP` : `'REVIEW',NULL,NULL`}
+    `INSERT INTO video_stories(id,outcome_id,grade_level,title,summary,graph_json,rights,style,status,approved_by,approved_at)
+SELECT ${q(story.id)},o.id,o.grade_level,${q(story.title)},${q(story.summary ?? null)},${q(graph)},${q(story.rights)},${q(style)},${approved ? `'APPROVED',(SELECT id FROM users WHERE role='SUPER_ADMIN' AND active=1 AND email IS NOT NULL ORDER BY created_at LIMIT 1),CURRENT_TIMESTAMP` : `'REVIEW',NULL,NULL`}
 ${outcome}
 ORDER BY o.id LIMIT 1
-ON CONFLICT(id) DO UPDATE SET title=excluded.title,summary=excluded.summary,graph_json=excluded.graph_json,updated_at=CURRENT_TIMESTAMP;`,
+ON CONFLICT(id) DO UPDATE SET title=excluded.title,summary=excluded.summary,graph_json=excluded.graph_json,style=excluded.style,updated_at=CURRENT_TIMESTAMP;`,
     `INSERT OR IGNORE INTO video_story_outcomes(story_id,academic_year,outcome_id,grade_level,relation,status,decided_at)
 SELECT v.id,cv.academic_year,o.id,o.grade_level,'SAME','CONFIRMED',CURRENT_TIMESTAMP
 FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id JOIN curriculum_versions cv ON cv.id=o.curriculum_version_id

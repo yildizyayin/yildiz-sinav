@@ -3,6 +3,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { api } from '../api';
 import { useAuth } from '../auth';
 import { AssignStory, StoryAssignmentList, StoryRequests } from '../components/nibiru/StoryAssignments';
+import { StyleReport } from '../components/videostory/StyleReport';
 
 /**
  * Videolu Hikâyeler, for staff (owner, 1 Dec 2026). The stories of each grade, a preview, and how the teacher's own
@@ -22,11 +23,14 @@ export function VideoStories() {
   const [refresh, setRefresh] = useState(0);
   useEffect(() => { const code = params.get('outcome'); if (code && stories) { const hit = stories.find((x) => x.status === 'APPROVED' && x.outcome?.code === code); if (hit) setAssign(hit.id); } }, [params, stories]);
   const [error, setError] = useState('');
+  const [styles, setStyles] = useState(false);
   useEffect(() => { api<any>('/api/video-stories').then((r) => setStories(r.stories || [])).catch((e) => setError(e?.message || 'Yüklenemedi.')); }, []);
   return <div className="page" style={{ display: 'grid', gap: 16 }}>
     <div className="page-head"><div><span className="eyebrow">Öğrenme Evreni</span><h1>Videolu Hikâyeler</h1>
       <p className="muted" style={{ margin: 0 }}>Kazanım videosu durur, öğrenciye soru sorar; öğrencinin seçimleri hikâyeyi değiştirir. Fen hikâyelerini öğrenci tek başına açamaz: Nibiru zorlandığı ya da kaçırdığı konuda çalışma açar, öğretmen ödev olarak verir ya da öğrenci ister ve öğretmen onaylar.</p></div></div>
     {error && <div className="alert error" role="alert">{error}</div>}
+    {editor && <div><button type="button" className="secondary" onClick={() => setStyles(!styles)}>{styles ? 'Tarz raporunu kapat' : 'Tarz raporu'}</button></div>}
+    {editor && styles && <StyleReport />}
     {teacher && <StoryRequests onChange={() => setRefresh((n) => n + 1)} />}
     {teacher && assign && stories?.some((s) => s.id === assign) && <AssignStory story={stories.find((s) => s.id === assign)!} onDone={() => setRefresh((n) => n + 1)} onClose={() => setAssign('')} />}
     {teacher && <StoryAssignmentList refresh={refresh} openId={params.get('odev')} />}
@@ -36,7 +40,7 @@ export function VideoStories() {
         {s.poster && <img src={s.poster} alt="" style={{ width: '100%', aspectRatio: '16/9', objectFit: 'cover', display: 'block' }} />}
         <div style={{ display: 'grid', gap: 8, padding: '0 16px 16px' }}>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}><strong style={{ fontSize: 18 }}>{s.title}</strong>{s.status !== 'APPROVED' && <span className="status warn">İnceleme bekliyor</span>}</div>
-          <span className="muted">{s.gradeLevel}. sınıf · {s.outcome.code} · {s.minutes} dk · {s.questions} soru</span>
+          <span className="muted">{s.gradeLevel}. sınıf · {s.outcome.code} · {s.styleLabel} · {s.minutes} dk · {s.questions} soru</span>
           <span style={{ fontSize: 14 }}>{s.outcome.title}</span>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}><Link className="primary" to={`/hikaye/${encodeURIComponent(s.id)}`}>{s.status === 'APPROVED' ? 'İzle' : 'İzle ve onayla'}</Link>
             {teacher && s.status === 'APPROVED' && <button type="button" className="primary" onClick={() => setAssign(s.id)}>Ödev ver</button>}

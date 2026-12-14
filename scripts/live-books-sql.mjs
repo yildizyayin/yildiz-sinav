@@ -10,6 +10,7 @@
  */
 import { readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { styleOf } from './content-styles.mjs';
 
 const YEAR = '2027-2028';
 const q = (v) => (v === null || v === undefined ? 'NULL' : `'${String(v).replace(/'/g, "''")}'`);
@@ -23,12 +24,13 @@ export function bookSql(book, file = 'book') {
   if (!['OWNED', 'LICENSED'].includes(book.rights)) throw new Error(`${file}: çizimlerin hakkı bizde olmalı (rights).`);
   const grade = Number(book.gradeLevel);
   const approved = book.onay?.durum === 'APPROVED';
-  return `INSERT INTO live_books(id,outcome_id,grade_level,title,summary,book_json,rights,status,approved_by,approved_at)
-SELECT ${q(book.id)},o.id,o.grade_level,${q(book.title)},${q(book.summary ?? null)},${q(JSON.stringify(book.book))},${q(book.rights)},${approved ? `'APPROVED',(SELECT id FROM users WHERE role='SUPER_ADMIN' AND active=1 AND email IS NOT NULL ORDER BY created_at LIMIT 1),CURRENT_TIMESTAMP` : `'REVIEW',NULL,NULL`}
+  const style = styleOf(book, book.book?.lab ? 'KESIF_LAB' : 'CANLI_KITAP', file);
+  return `INSERT INTO live_books(id,outcome_id,grade_level,title,summary,book_json,rights,style,status,approved_by,approved_at)
+SELECT ${q(book.id)},o.id,o.grade_level,${q(book.title)},${q(book.summary ?? null)},${q(JSON.stringify(book.book))},${q(book.rights)},${q(style)},${approved ? `'APPROVED',(SELECT id FROM users WHERE role='SUPER_ADMIN' AND active=1 AND email IS NOT NULL ORDER BY created_at LIMIT 1),CURRENT_TIMESTAMP` : `'REVIEW',NULL,NULL`}
 FROM outcomes o JOIN curriculum_versions cv ON cv.id=o.curriculum_version_id
 WHERE o.code=${q(book.outcomeCode)} AND o.grade_level=${grade} AND o.active=1 AND cv.verified=1 AND cv.academic_year='${YEAR}'
 ORDER BY o.id LIMIT 1
-ON CONFLICT(id) DO UPDATE SET title=excluded.title,summary=excluded.summary,book_json=excluded.book_json,updated_at=CURRENT_TIMESTAMP;`;
+ON CONFLICT(id) DO UPDATE SET title=excluded.title,summary=excluded.summary,book_json=excluded.book_json,style=excluded.style,updated_at=CURRENT_TIMESTAMP;`;
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {

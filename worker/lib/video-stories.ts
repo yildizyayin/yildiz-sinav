@@ -5,6 +5,7 @@ import { universeXp } from './learning-universe/sessions';
 import { featureEnabledFor } from './platform-feature-policy';
 import { forGradeSql, handleVideoStoryOutcomes, storyOutcomeFor } from './video-story-outcomes';
 import { studentMayOpenStory } from './fen-flow';
+import { handleStyleReport, STYLE_LABELS } from './content-styles';
 
 /**
  * Videolu Hikâye (owner, 1 Dec 2026: "video izlerken sistem bir anda videonun içerisinde öğrenciye şık sunacak, boşluk
@@ -119,6 +120,7 @@ async function storyFor(env: Env, user: AuthUser, id: string): Promise<any> {
 }
 
 const card = (s: any) => { const g = parse(s.graph_json, { scenes: {} }); return { id: s.id, title: s.title, summary: s.summary, status: s.status, gradeLevel: s.grade_level, outcome: { code: s.outcome_code, title: s.outcome_title },
+  style: s.style || 'SINIF_MACERASI', styleLabel: STYLE_LABELS[s.style] || STYLE_LABELS.SINIF_MACERASI,
   poster: g.scenes?.[g.start]?.poster || null, minutes: Math.max(1, Math.round(Object.values(g.scenes || {}).reduce((n: number, x: any) => n + Number(x.duration || 0), 0) / 60)),
   questions: Object.values(g.scenes || {}).reduce((n: number, x: any) => n + (x.cues || []).length, 0) }; };
 
@@ -235,6 +237,9 @@ export async function handleVideoStories(request: Request, env: Env): Promise<Re
     return json({ ok: true, summary: { asked: Object.keys(answers).length, total, firstTry: Object.values(answers).filter((a: any) => a.first).length, xp: evidence?.xp ?? 0,
       path: (parse(r.path_json, []) as any[]).filter((x) => !x.explore).map((x) => ({ decision: x.decision, option: x.option })) } });
   }
+
+  // owner, 14 Dec 2026: which style of story or book students reached the outcome after (platform editor)
+  if (p === '/api/video-stories/tarz-raporu' && m === 'GET') return handleStyleReport(request, env, user);
 
   const x = p.match(/^\/api\/video-stories\/([a-z0-9_-]{3,80})(?:\/(runs|report|approve|outcomes))?$/);
   if (!x) return fail(404, 'NOT_FOUND', 'Yol bulunamadı.');
