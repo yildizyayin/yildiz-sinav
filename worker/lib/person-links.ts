@@ -131,6 +131,38 @@ async function switchTo(request: Request, env: Env, user: AuthUser, target: stri
   return createSession(env, target, request, remember, Boolean(mustChange));
 }
 
+/**
+ * Kurum ekle (owner, 14 Dec 2026). A student has no phone, so no invitation can reach them. A student who studies in a
+ * second institution adds it themselves: signed in to the first account, they type the user name and password on the
+ * second institution's card. Knowing both proves both are theirs; the second account then takes the password the
+ * student already uses. Institutions still see only their own data; progress is kept per institution.
+ */
+async function linkStudent(request: Request, env: Env, user: AuthUser, body: any) {
+  if (user.role !== 'STUDENT') return fail(403, 'FORBIDDEN', 'Kurum eklemeyi öğrenci kendi hesabından yapar.');
+  const identifier = String(body.identifier || '').trim(), password = String(body.password || '');
+  if (!identifier || !password) return fail(400, 'CARD_REQUIRED', 'Diğer kurumun kartındaki kullanıcı adını ve şifreyi yaz.');
+  const auth = await import('./auth');
+  const key = `link:${identifier.toLowerCase()}`;
+  if (await auth.isTemporarilyLocked(env, key)) return fail(429, 'TEMP_LOCKED', 'Çok fazla deneme yapıldı. 15 dakika sonra tekrar dene.');
+  const t = await one<any>(env.DB.prepare(`SELECT id,institution_id,student_id,password_hash,password_salt,password_iterations FROM users WHERE (lower(username)=lower(?) OR lower(email)=lower(?)) AND role='STUDENT' AND active=1 LIMIT 1`).bind(identifier, identifier));
+  const ok = t ? await auth.verifyPassword(password, t.password_salt, t.password_hash, t.password_iterations) : false;
+  if (!t || !ok) { await auth.recordLoginAttempt(env, key, false, request); return fail(400, 'CARD_INVALID', 'Kullanıcı adı ya da şifre hatalı. Kartı kontrol et.'); }
+  await auth.recordLoginAttempt(env, key, true, request);
+  if (t.id === user.id) return fail(400, 'SAME_ACCOUNT', 'Bu zaten şu an açık olan hesabın.');
+  if (t.institution_id === user.institution_id) return fail(400, 'SAME_INSTITUTION', 'Bu hesap aynı kurumda. Aynı kurumdaki iki hesap birleştirilmez; okul yönetimine söyle.');
+  const mine = (await personOf(env, user.id)) || user.id;
+  const theirs = await personOf(env, t.id);
+  if (theirs && theirs !== mine) return fail(409, 'ALREADY_LINKED', 'Bu hesap başka bir hesaba bağlı. Okul yönetimine söyle.');
+  await env.DB.batch([
+    env.DB.prepare(`INSERT INTO person_links (user_id,person_id,last_used_at) VALUES (?,?,strftime('%Y-%m-%d %H:%M:%f','now')) ON CONFLICT(user_id) DO NOTHING`).bind(user.id, mine),
+    env.DB.prepare(`INSERT INTO person_links (user_id,person_id) VALUES (?,?) ON CONFLICT(user_id) DO UPDATE SET person_id=excluded.person_id`).bind(t.id, mine),
+    env.DB.prepare(`UPDATE sessions SET revoked_at=CURRENT_TIMESTAMP WHERE user_id=? AND revoked_at IS NULL`).bind(t.id),
+    env.DB.prepare(`INSERT INTO audit_logs (id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES (?,?,?,'PERSON_LINK_STUDENT','user',?,'{}')`).bind(uuid('aud'), user.id, t.institution_id, t.id),
+  ]);
+  await syncPersonPassword(env, user.id);
+  return json({ ok: true, accounts: await accountsOf(env, user) });
+}
+
 export async function handlePersonLinks(request: Request, env: Env): Promise<Response | null> {
   const url = new URL(request.url);
   if (!url.pathname.startsWith('/api/person/')) return null;
@@ -138,13 +170,16 @@ export async function handlePersonLinks(request: Request, env: Env): Promise<Res
   const user = await getAuthUser(env, request);
   if (!user) return fail(401, 'UNAUTHENTICATED', 'Oturum açmanız gerekiyor.');
   if (url.pathname === '/api/person/accounts' && request.method === 'GET') {
-    if (user.role === 'STUDENT' || user.role === 'SUPER_ADMIN') return json({ ok: true, accounts: [], invites: [] });
+    if (user.role === 'SUPER_ADMIN') return json({ ok: true, accounts: [], invites: [] });
+    // a student sees the switcher only after adding a second institution (Kurum ekle)
+    if (user.role === 'STUDENT') return json({ ok: true, accounts: (await personOf(env, user.id)) ? await accountsOf(env, user) : [], invites: [] });
     return json({ ok: true, accounts: await accountsOf(env, user), invites: await invitesFor(env, user) });
   }
   if (request.method !== 'POST') return fail(405, 'METHOD_NOT_ALLOWED', 'Bu yöntem desteklenmiyor.');
   if (request.headers.get('Origin') !== url.origin) return fail(403, 'FORBIDDEN', 'İsteği ANUNEX üzerinden başlatın.');
   const body = await request.json<any>().catch(() => ({}));
   if (url.pathname === '/api/person/switch') return switchTo(request, env, user, String(body.userId || ''));
+  if (url.pathname === '/api/person/link-student') return linkStudent(request, env, user, body);
   const m = url.pathname.match(/^\/api\/person\/invites\/([A-Za-z0-9_-]{3,80})$/);
   if (m) return decide(env, user, m[1], body.decision === 'ACCEPT');
   return fail(404, 'NOT_FOUND', 'Yol bulunamadı.');
