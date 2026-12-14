@@ -1,0 +1,221 @@
+{
+  "id": "vstory_fb714_yildiz",
+  "outcomeCode": "FB.7.1.4",
+  "gradeLevel": 7,
+  "title": "Bir Yıldızın Hayatı",
+  "summary": "Ela’nın belgeseli: Yıldızlar da doğar, yaşar ve ölür. Bir yıldızın bulutsudan başlayan yolculuğunu yapılandırıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Bir Yıldızın Hayatı",
+        "media": "/video-hikaye/fb714/s1.mp4",
+        "poster": "/video-hikaye/fb714/s1.jpg",
+        "duration": 21,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence yıldızlar nerede doğar?",
+          "options": [
+            {
+              "id": "nebula",
+              "text": "Gaz ve toz bulutlarında (bulutsu)",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "planet",
+              "text": "Gezegenlerin içinde",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb714/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb714/s2a.mp4",
+        "poster": "/video-hikaye/fb714/s2a.jpg",
+        "duration": 17,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb714/s2b.mp4",
+        "poster": "/video-hikaye/fb714/s2b.jpg",
+        "duration": 16.2,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb714/s3.mp4",
+        "poster": "/video-hikaye/fb714/s3.jpg",
+        "duration": 28.8,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.9,
+            "rewindTo": 0,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Yıldızların doğduğu dev gaz ve toz bulutlarına [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "bulutsu",
+                    "nebula"
+                  ]
+                }
+              }
+            },
+            "show": "bulutsu",
+            "explain": "Yıldızlar bulutsularda doğar.",
+            "voice": "/video-hikaye/fb714/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb714/ses/x-c1-70074a230447.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 12.4,
+            "rewindTo": 5.1,
+            "kind": "CHOICE",
+            "prompt": "Bir yıldızın ömrünü en çok ne belirler?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Rengi"
+                },
+                {
+                  "key": "B",
+                  "text": "Kütlesi"
+                },
+                {
+                  "key": "C",
+                  "text": "Adı"
+                },
+                {
+                  "key": "D",
+                  "text": "Bulunduğu ay"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Kütlesi",
+            "explain": "Kütlesi büyük olan yıldızlar daha kısa yaşar.",
+            "voice": "/video-hikaye/fb714/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb714/ses/x-c2-4b00b702dcc0.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 17.3,
+            "rewindTo": 12.2,
+            "kind": "CHOICE",
+            "prompt": "Güneş ömrünün sonunda hangi aşamaya geçecek?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kara delik"
+                },
+                {
+                  "key": "B",
+                  "text": "Kırmızı dev"
+                },
+                {
+                  "key": "C",
+                  "text": "Gezegen"
+                },
+                {
+                  "key": "D",
+                  "text": "Kuyruklu yıldız"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Kırmızı dev",
+            "explain": "Güneş gibi yıldızlar kırmızı deve dönüşür, sonra beyaz cüce olur.",
+            "voice": "/video-hikaye/fb714/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb714/ses/x-c3-152cabd8de06.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 27.8,
+            "rewindTo": 23.5,
+            "kind": "SEQUENCE",
+            "prompt": "Güneş gibi bir yıldızın yaşam evrelerini sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Kırmızı dev"
+                },
+                {
+                  "id": "w1",
+                  "text": "Bulutsu"
+                },
+                {
+                  "id": "w4",
+                  "text": "Beyaz cüce"
+                },
+                {
+                  "id": "w2",
+                  "text": "Ana dizi yıldızı"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Bulutsu → Ana dizi yıldızı → Kırmızı dev → Beyaz cüce",
+            "explain": "Bulutsu, ana dizi yıldızı, kırmızı dev ve beyaz cüce.",
+            "voice": "/video-hikaye/fb714/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb714/ses/x-c4-179af5984bc7.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb714/s4.mp4",
+        "poster": "/video-hikaye/fb714/s4.jpg",
+        "duration": 18.8,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

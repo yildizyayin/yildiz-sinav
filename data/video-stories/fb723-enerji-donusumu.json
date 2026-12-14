@@ -1,0 +1,202 @@
+{
+  "id": "vstory_fb723_donusum",
+  "outcomeCode": "FB.7.2.3",
+  "gradeLevel": 7,
+  "title": "Enerji Kaybolur mu?",
+  "summary": "Nibiru Hoca tahtada bir sarkaç çizdi. Enerji dönüşümlerini izleyip enerjinin korunduğuna akıl yürütüyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Enerji Kaybolur mu?",
+        "media": "/video-hikaye/fb723/s1.mp4",
+        "poster": "/video-hikaye/fb723/s1.jpg",
+        "duration": 19.8,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence sarkaç neden bir süre sonra durur? Enerji yok mu oldu?",
+          "options": [
+            {
+              "id": "heat",
+              "text": "Hayır, sürtünmeyle ısıya dönüştü",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "lost",
+              "text": "Evet, enerji kayboldu",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb723/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb723/s2a.mp4",
+        "poster": "/video-hikaye/fb723/s2a.jpg",
+        "duration": 12.7,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb723/s2b.mp4",
+        "poster": "/video-hikaye/fb723/s2b.jpg",
+        "duration": 14.1,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb723/s3.mp4",
+        "poster": "/video-hikaye/fb723/s3.jpg",
+        "duration": 33.8,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 8.0,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Sarkaç en alt noktadayken en büyük olan enerji hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kinetik enerji"
+                },
+                {
+                  "key": "B",
+                  "text": "Potansiyel enerji"
+                },
+                {
+                  "key": "C",
+                  "text": "Işık enerjisi"
+                },
+                {
+                  "key": "D",
+                  "text": "Ses enerjisi"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Kinetik enerji",
+            "explain": "En alt noktada sürat en büyüktür; kinetik enerji en büyüktür.",
+            "voice": "/video-hikaye/fb723/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb723/ses/x-c1-b4516eed53f2.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 14.5,
+            "rewindTo": 8.2,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Enerji yoktan var edilemez, vardan yok edilemez; yalnızca [b1]."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "dönüşür",
+                    "dönüştürülür"
+                  ]
+                }
+              }
+            },
+            "show": "dönüşür",
+            "explain": "Enerji bir türden başka bir türe dönüşür; toplam enerji korunur.",
+            "voice": "/video-hikaye/fb723/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb723/ses/x-c2-d8d91aae2edd.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 20.1,
+            "rewindTo": 14.3,
+            "kind": "CHOICE",
+            "prompt": "Ellerimizi birbirine sürttüğümüzde hangi dönüşüm olur?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kinetik → ısı"
+                },
+                {
+                  "key": "B",
+                  "text": "Isı → ışık"
+                },
+                {
+                  "key": "C",
+                  "text": "Ses → elektrik"
+                },
+                {
+                  "key": "D",
+                  "text": "Işık → kimyasal"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Kinetik → ısı",
+            "explain": "Hareket enerjisi sürtünmeyle ısı enerjisine dönüşür.",
+            "voice": "/video-hikaye/fb723/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb723/ses/x-c3-df73c6f5034b.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 32.7,
+            "rewindTo": 25.4,
+            "kind": "NUMBER",
+            "prompt": "Bir topun 50 J potansiyel enerjisinin 40 J’ü kinetiğe dönüştü. Kaç joule ısıya dönüşmüş olabilir?",
+            "public": {
+              "unit": "J"
+            },
+            "answer": {
+              "numeric": {
+                "value": 10,
+                "tolerance": 0
+              }
+            },
+            "show": "10",
+            "explain": "50 − 40 = 10 J; enerji korunur.",
+            "voice": "/video-hikaye/fb723/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb723/ses/x-c4-772cdc454ec4.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb723/s4.mp4",
+        "poster": "/video-hikaye/fb723/s4.jpg",
+        "duration": 19.3,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

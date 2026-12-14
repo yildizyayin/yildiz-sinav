@@ -1,0 +1,206 @@
+{
+  "id": "vstory_fb674_proje",
+  "outcomeCode": "FB.6.7.4",
+  "gradeLevel": 6,
+  "title": "Derenin Kahramanları",
+  "summary": "Ela, Kaan ve sınıf arkadaşları okulun yanındaki derede çöpler buldu! Bir çevre problemini adım adım çözmek için proje hazırlıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Derenin Kahramanları",
+        "media": "/video-hikaye/fb674/s1.mp4",
+        "poster": "/video-hikaye/fb674/s1.jpg",
+        "duration": 17.9,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence soruna çözüm bulmak için ilk adım ne olmalı?",
+          "options": [
+            {
+              "id": "define",
+              "text": "Problemi tanımlayıp veri toplamak",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "clean",
+              "text": "Hemen her şeyi temizlemek",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb674/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb674/s2a.mp4",
+        "poster": "/video-hikaye/fb674/s2a.jpg",
+        "duration": 13.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb674/s2b.mp4",
+        "poster": "/video-hikaye/fb674/s2b.jpg",
+        "duration": 16.1,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb674/s3.mp4",
+        "poster": "/video-hikaye/fb674/s3.jpg",
+        "duration": 31.5,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 3.8,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Proje hazırlarken problemi neden önce tanımlamalıyız?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Doğru çözümü bulmak için"
+                },
+                {
+                  "key": "B",
+                  "text": "Zaman geçsin diye"
+                },
+                {
+                  "key": "C",
+                  "text": "Rapor kalın olsun diye"
+                },
+                {
+                  "key": "D",
+                  "text": "Hiç gerekmez"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Doğru çözümü bulmak için",
+            "explain": "Problemi iyi tanımlamak doğru çözümü seçmemizi sağlar.",
+            "voice": "/video-hikaye/fb674/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb674/ses/x-c1-cc513ce390eb.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 10.4,
+            "rewindTo": 4.0,
+            "kind": "NUMBER",
+            "prompt": "Bir haftada derede 40 plastik şişe, 25 poşet ve 15 kutu bulundu. Toplam kaç atık?",
+            "public": {
+              "unit": "atık"
+            },
+            "answer": {
+              "numeric": {
+                "value": 80,
+                "tolerance": 0
+              }
+            },
+            "show": "80",
+            "explain": "40 + 25 + 15 = 80.",
+            "voice": "/video-hikaye/fb674/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb674/ses/x-c2-5301ba31d97a.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 16.3,
+            "rewindTo": 10.2,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Atıkların yeniden kullanılmak üzere işlenmesine geri [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "dönüşüm"
+                  ]
+                }
+              }
+            },
+            "show": "dönüşüm",
+            "explain": "Geri dönüşüm kaynakları korur ve atığı azaltır.",
+            "voice": "/video-hikaye/fb674/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb674/ses/x-c3-b61f4066506b.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 30.4,
+            "rewindTo": 21.5,
+            "kind": "SEQUENCE",
+            "prompt": "Proje adımlarını sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Çözüm planla ve uygula."
+                },
+                {
+                  "id": "w1",
+                  "text": "Problemi tanımla."
+                },
+                {
+                  "id": "w4",
+                  "text": "Sonucu değerlendir."
+                },
+                {
+                  "id": "w2",
+                  "text": "Veri topla."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Problemi tanımla. → Veri topla. → Çözüm planla ve uygula. → Sonucu değerlendir.",
+            "explain": "Problem tanımlanır, veri toplanır, çözüm uygulanır ve sonuç değerlendirilir.",
+            "voice": "/video-hikaye/fb674/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb674/ses/x-c4-67d75103e5e2.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb674/s4.mp4",
+        "poster": "/video-hikaye/fb674/s4.jpg",
+        "duration": 18,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "id": "vstory_fb715_galaksi",
+  "outcomeCode": "FB.7.1.5",
+  "gradeLevel": 7,
+  "title": "Evrendeki Adresimiz",
+  "summary": "Kaan, mektubuna evrendeki adresini yazmaya karar verdi! Yıldız, galaksi ve evren kavramlarını bir ölçek modeliyle yapılandırıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Evrendeki Adresimiz",
+        "media": "/video-hikaye/fb715/s1.mp4",
+        "poster": "/video-hikaye/fb715/s1.jpg",
+        "duration": 19.1,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence Güneş, Samanyolu Galaksisi’nin neresindedir?",
+          "options": [
+            {
+              "id": "arm",
+              "text": "Kollarından birinde",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "center",
+              "text": "Tam merkezinde",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb715/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb715/s2a.mp4",
+        "poster": "/video-hikaye/fb715/s2a.jpg",
+        "duration": 14.2,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb715/s2b.mp4",
+        "poster": "/video-hikaye/fb715/s2b.jpg",
+        "duration": 13.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb715/s3.mp4",
+        "poster": "/video-hikaye/fb715/s3.jpg",
+        "duration": 32.8,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.8,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Milyarlarca yıldızdan oluşan dev sistemlere ne denir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Galaksi"
+                },
+                {
+                  "key": "B",
+                  "text": "Gezegen"
+                },
+                {
+                  "key": "C",
+                  "text": "Uydu"
+                },
+                {
+                  "key": "D",
+                  "text": "Takımyıldız"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Galaksi",
+            "explain": "Milyarlarca yıldız, gaz ve tozdan oluşan sistemlere galaksi denir.",
+            "voice": "/video-hikaye/fb715/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb715/ses/x-c1-23dbeeaa801e.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 12.0,
+            "rewindTo": 6.0,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Güneş sistemimizin içinde bulunduğu galaksinin adı [b1] Galaksisi’dir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "Samanyolu"
+                  ]
+                }
+              }
+            },
+            "show": "Samanyolu",
+            "explain": "Güneş sistemimiz Samanyolu Galaksisi’ndedir.",
+            "voice": "/video-hikaye/fb715/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb715/ses/x-c2-0c97446903c7.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 19.3,
+            "rewindTo": 11.7,
+            "kind": "SEQUENCE",
+            "prompt": "Küçükten büyüğe sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Samanyolu"
+                },
+                {
+                  "id": "w1",
+                  "text": "Dünya"
+                },
+                {
+                  "id": "w4",
+                  "text": "Evren"
+                },
+                {
+                  "id": "w2",
+                  "text": "Güneş sistemi"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Dünya → Güneş sistemi → Samanyolu → Evren",
+            "explain": "Dünya Güneş sisteminde, Güneş sistemi Samanyolu’nda, Samanyolu evrende.",
+            "voice": "/video-hikaye/fb715/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb715/ses/x-c3-2681db2682ec.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 31.9,
+            "rewindTo": 25.9,
+            "kind": "CHOICE",
+            "prompt": "Hangisi bir yıldızdır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Ay"
+                },
+                {
+                  "key": "B",
+                  "text": "Güneş"
+                },
+                {
+                  "key": "C",
+                  "text": "Mars"
+                },
+                {
+                  "key": "D",
+                  "text": "Halley kuyruklu yıldızı"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Güneş",
+            "explain": "Güneş, kendi ışığını üreten bir yıldızdır.",
+            "voice": "/video-hikaye/fb715/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb715/ses/x-c4-a6f5505e6d81.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb715/s4.mp4",
+        "poster": "/video-hikaye/fb715/s4.jpg",
+        "duration": 20.5,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
