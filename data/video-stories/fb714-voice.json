@@ -1,0 +1,318 @@
+{
+ "story": "fb714",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Ela'nın belgeseline hoş geldiniz! Bugün bir yıldızın hayat hikâyesini anlatacağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Yıldızlar da tıpkı canlılar gibi doğar, yaşar ve ölür mü?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Evet, milyonlarca hatta milyarlarca yıl süren bir yolculukla."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence yıldızlar nerede doğar?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Yıldızlar gaz ve toz bulutlarında doğar. Bunlara bulutsu denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Bulutsudaki madde kütle çekimiyle toplanır, ısınır ve bir yıldız parlamaya başlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Uzayın doğumhanesi!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence gezegenlerin içinde doğar!"
+     ],
+     [
+      "N",
+      "Teleskopla bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Yeni doğan yıldızlar dev gaz ve toz bulutlarının içinde görülüyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Yıldızlar bulutsularda doğar; gezegenler ise yıldızların çevresinde oluşur."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Yıldızların doğduğu dev gaz ve toz bulutlarına bulutsu denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir yıldızın ömrünü en çok kütlesi belirler. Kütlesi büyük olan yıldızlar daha kısa yaşar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Güneş'imiz milyarlarca yıl sonra genişleyip kırmızı deve dönüşecek."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Sonra dış katmanlarını kaybedip küçük ve sönük bir beyaz cüceye dönüşecek."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Çok büyük kütleli yıldızlar ise süpernova olarak patlar."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Yıldızlar bulutsularda doğar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Ömrünü kütlesi belirler."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Güneş kırmızı dev olacak."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Sonunda beyaz cüce olacak."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde evrendeki adresimizi bulacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Boşluğu doldur: Yıldızların doğduğu dev gaz ve toz bulutlarına ne denir?"
+  ],
+  "c2": [
+   "N",
+   "Bir yıldızın ömrünü en çok ne belirler?"
+  ],
+  "c3": [
+   "N",
+   "Güneş ömrünün sonunda hangi aşamaya geçecek?"
+  ],
+  "c4": [
+   "N",
+   "Güneş gibi bir yıldızın yaşam evrelerini sırala!"
+  ],
+  "d1": [
+   "N",
+   "Sence yıldızlar gaz ve toz bulutlarında mı doğar, gezegenlerin içinde mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu bulutsu."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu kütlesi."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu kırmızı dev."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: bulutsu, ana dizi yıldızı, kırmızı dev, beyaz cüce."
+  ]
+ }
+}

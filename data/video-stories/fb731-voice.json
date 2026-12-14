@@ -1,0 +1,318 @@
+{
+ "story": "fb731",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Kuantum bu ekmek lokmasına minik bir kamera yerleştirdi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Lokmanın vücudumuzdaki yolculuğunu adım adım izleyeceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Yolculuk başlamak üzere. Ama sindirim tam olarak nerede başlıyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence sindirim ağızda mı başlar, midede mi?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Sindirim ağızda başlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Dişler besini parçalar, tükürük karışır ve sindirim başlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Ekmeği uzun süre çiğneyince tatlanıyor, işte sindirim!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence midede başlar!"
+     ],
+     [
+      "N",
+      "Kameraya bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Daha mideye varmadan dişler lokmayı parçaladı, tükürük ile karıştırdı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Sindirim ağızda başlar; midede devam eder."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Ağızda dişler besinleri parçalar, dil karıştırır, tükürük sindirimi başlatır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Besinleri yutaktan mideye taşıyan boruya yemek borusu denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Midede besinler mide özsuyuyla karışıp parçalanmaya devam ediyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Sindirilen besinler ince bağırsakta kana emilir. Karaciğer ve pankreas da yardım eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Lokmanın yolculuğu: ağız, yemek borusu, mide ve ince bağırsak."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Sindirim ağızda başlar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Yemek borusu besini mideye taşır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Midede parçalanma sürer."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Besinler ince bağırsakta kana geçer."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde Doktor Defne ile sindirim sağlığını konuşacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Ağızda besinleri parçalayan ve tükürükle karıştıran yapılar hangileridir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Besinleri yutaktan mideye taşıyan boruya ne denir?"
+  ],
+  "c3": [
+   "N",
+   "Besinlerin kana emildiği organ hangisidir?"
+  ],
+  "c4": [
+   "N",
+   "Besinin yolculuğunu sırala!"
+  ],
+  "d1": [
+   "N",
+   "Sence sindirim ağızda mı başlar, midede mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu dişler ve dil."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu yemek borusu."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu ince bağırsak."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: ağız, yemek borusu, mide, ince bağırsak."
+  ]
+ }
+}

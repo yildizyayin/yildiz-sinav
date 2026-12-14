@@ -1,0 +1,318 @@
+{
+ "story": "fb723",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Tahtaya bir sarkaç çizdim. Şimdi gerçeğini sallıyorum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Sağa sola gidip geliyor… ama her seferinde biraz daha az yükseliyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir süre sonra durdu! Peki enerjisine ne oldu?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence sarkaç neden bir süre sonra durur? Enerji yok mu oldu?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Enerji yok olmadı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Hava ile ve bağlantı noktasındaki sürtünmeyle ısı enerjisine dönüştü."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Enerji sadece şekil değiştirdi!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence enerji kayboldu!"
+     ],
+     [
+      "N",
+      "Bir termometreyle bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bağlantı noktası çok az ısınmış. Kaybolduğunu sandığımız enerji ısıya dönüşmüş."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Enerji yok olmaz, başka bir enerjiye dönüşür."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Sarkaç en alt noktada en hızlıdır; kinetik enerjisi en büyüktür. En üstte ise potansiyel enerjisi en büyüktür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Enerji yoktan var edilemez, vardan yok edilemez; yalnızca dönüşür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Ellerimizi birbirine sürtünce hareket enerjisi ısıya dönüşüyor. Ellerim ısındı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Toplam enerji her zaman korunur. Buna enerjinin korunumu denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Topun elli joule potansiyel enerjisinin kırk joule'ü kinetiğe dönüştüyse, on joule ısıya dönüşmüş olabilir."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Sarkaçta kinetik ve potansiyel enerji dönüşür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Enerji yok olmaz, dönüşür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Sürtünme ısı açığa çıkarır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Toplam enerji korunur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde bir lokmanın vücudumuzdaki yolculuğunu izleyeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Sarkaç en alt noktadayken en büyük olan enerji hangisidir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Enerji yoktan var edilemez, vardan yok edilemez; yalnızca ne olur?"
+  ],
+  "c3": [
+   "N",
+   "Ellerimizi birbirine sürttüğümüzde hangi dönüşüm olur?"
+  ],
+  "c4": [
+   "N",
+   "Hadi hesaplayalım! Elli joule'ün kırk joule'ü kinetiğe dönüştü. Kaç joule ısıya dönüşmüş olabilir?"
+  ],
+  "d1": [
+   "N",
+   "Sence sarkacın enerjisi ısıya mı dönüştü, yoksa kayboldu mu? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu kinetik enerji."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu dönüşür."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu: kinetik enerjiden ısıya."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu on. Elli eksi kırk."
+  ]
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "story": "fb733",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Vay! Dev bir kalp modelinin içindeyiz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Duvarlar ritimle kasılıp gevşiyor. Güm güm, güm güm!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Kalp, kanı bütün vücuda pompalayan güçlü bir kastır. Odalarını sayalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence kalp kaç odacıktan oluşur?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Kalbimiz dört odacıktan oluşur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Üstte iki kulakçık, altta iki karıncık var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Kulakçıklar kanı alır, karıncıklar pompalar!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence iki odacık!"
+     ],
+     [
+      "N",
+      "Modeli ikiye ayıralım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Sağda ve solda ikişer oda var: üstte kulakçıklar, altta karıncıklar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Kalbimiz dört odacıktan oluşur."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Kalbimiz iki kulakçık ve iki karıncık olmak üzere dört odacıktan oluşur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Kalpten vücuda kan taşıyan damarlara atardamar denir. Kalbe kan getirenlere toplardamar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Atardamarla toplardamar arasındaki ince damarlar kılcal damar. Madde alışverişi orada oluyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Kanın kalpten akciğerlere gidip temizlenerek kalbe döndüğü dolaşım küçük kan dolaşımıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Kalpten vücuda gidip geri dönen dolaşım ise büyük kan dolaşımıdır."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Kalp dört odacıklıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Atardamar kalpten kan taşır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Kılcal damarlarda madde alışverişi olur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Küçük dolaşım kalp ile akciğerler arasındadır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde kan bağışının önemini konuşacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hadi sayalım! Kalbimiz kaç odacıktan oluşur?"
+  ],
+  "c2": [
+   "N",
+   "Kalpten vücuda kan taşıyan damarlara ne denir?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Madde alışverişini sağlayan ince damarlara ne denir?"
+  ],
+  "c4": [
+   "N",
+   "Kanın akciğerlere gidip temizlenerek kalbe döndüğü dolaşım hangisidir?"
+  ],
+  "d1": [
+   "N",
+   "Sence kalp dört odacıktan mı oluşur, iki odacıktan mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu dört."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu atardamar."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu kılcal."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu küçük kan dolaşımı."
+  ]
+ }
+}

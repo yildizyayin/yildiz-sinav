@@ -1,0 +1,318 @@
+{
+ "story": "fb673",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Mahalle toplantısındayız. Konu: kışın nasıl ısınacağız?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir komşumuz sobayı, bir komşumuz doğal gazı anlatıyor. İki görüşü de dinleyelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Hangi yakıtı kullanırsak kullanalım, güvenlik ve çevre çok önemli."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence sobayı yakarken odanın havalandırılması neden önemlidir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Yanma sırasında zehirli gazlar oluşabilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Havalandırma ve temiz baca bu gazların birikmesini önler."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir de karbonmonoksit dedektörü takmak hayat kurtarır!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence oda daha çabuk ısınsın diye!"
+     ],
+     [
+      "N",
+      "Aslında başka bir sebebi var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Kapalı odada yanma sonucu zehirli gazlar birikebilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Havalandırma ve temiz baca bizi bu tehlikeden korur."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Karbonmonoksit renksiz ve kokusuz, çok tehlikeli bir gazdır. Soba ve şofbenlerde yanlış kullanımda oluşur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Kışın kalitesiz kömür yakılınca şehirlerde hava kirliliği artar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Evleri ısı yalıtımıyla kaplarsak daha az yakıtla ısınırız. Hem cebimiz hem doğa kazanır!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "İki görüşün ortak noktası: doğru yakıt, doğru kullanım ve tasarruf."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Güvenli ısınma için bacayı kontrol ettir, kaliteli yakıt seç, sobayı doğru yak ve odayı havalandır."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Karbonmonoksit renksiz ve kokusuzdur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Kalitesiz yakıt havayı kirletir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Isı yalıtımı yakıt tasarrufu sağlar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Havalandırma ve baca kontrolü hayat kurtarır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde okulumuzun yanındaki dereyi kurtarmak için bir proje başlatacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Sobalarda ve şofbenlerde yanlış kullanımda oluşan, renksiz ve kokusuz zehirli gaz hangisidir?"
+  ],
+  "c2": [
+   "N",
+   "Kış aylarında şehirlerde hava kirliliğinin artmasının nedenlerinden biri hangisidir?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Evlerde ısı kaybını azaltmak için yapılan kaplamaya ısı ne denir?"
+  ],
+  "c4": [
+   "N",
+   "Güvenli ısınma adımlarını sırala!"
+  ],
+  "d1": [
+   "N",
+   "Sence odayı havalandırmak zehirli gaz birikmesin diye mi, oda çabuk ısınsın diye mi önemli? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu karbonmonoksit."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu: kalitesiz kömür yakılması."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu yalıtımı."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: baca kontrolü, kaliteli yakıt, doğru yakma, havalandırma."
+  ]
+ }
+}

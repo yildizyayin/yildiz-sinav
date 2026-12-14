@@ -1,0 +1,318 @@
+{
+ "story": "fb722",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Rampayı kurduk! Altına da bir kutu koyduk."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Topu rampadan bırakacağız. Top kutuya çarpıp onu itecek."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Önce alçaktan, sonra yüksekten bırakalım. Önce bir tahmin."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence top daha yüksekten bırakılırsa aşağıdaki kutuyu daha uzağa iter mi?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Yüksekten bırakılan top kutuyu daha uzağa itti."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Yüksekteki topun potansiyel enerjisi daha fazlaydı; aşağıda daha hızlıydı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Daha hızlı top, daha çok kinetik enerji!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence fark etmez!"
+     ],
+     [
+      "N",
+      "Ölçelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Alçaktan bırakılan top kutuyu yirmi santimetre, yüksekten bırakılan altmış santimetre itti."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Yükseklik arttıkça potansiyel enerji, aşağıda da kinetik enerji artar."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Hareket eden cisimlerin sahip olduğu enerjiye kinetik enerji denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Yerden yüksekte duran cisim çekim potansiyel enerjisine sahiptir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Kinetik enerji kütleye ve sürate bağlıdır. Ağır ve hızlı top daha çok iter!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Potansiyel enerji ise kütleye ve yüksekliğe bağlıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Aynı yükseklikte, kütlesi büyük olan topun potansiyel enerjisi daha büyüktür."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Kinetik enerji hareket enerjisidir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Potansiyel enerji yüksekliğe bağlıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Kinetik enerji kütle ve sürate bağlıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Potansiyel enerji kütle ve yüksekliğe bağlıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde enerjinin kaybolup kaybolmadığını tartışacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Boşluğu doldur: Hareket eden cisimlerin sahip olduğu enerjiye ne denir?"
+  ],
+  "c2": [
+   "N",
+   "Yerden yüksekte duran bir cismin sahip olduğu enerji hangisidir?"
+  ],
+  "c3": [
+   "N",
+   "Kinetik enerji hangi iki niceliğe bağlıdır?"
+  ],
+  "c4": [
+   "N",
+   "Aynı yükseklikteki iki toptan hangisinin potansiyel enerjisi büyüktür?"
+  ],
+  "d1": [
+   "N",
+   "Sence yüksekten bırakılan top kutuyu daha uzağa iter mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu kinetik."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu çekim potansiyel enerjisi."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu kütle ve sürat."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu: kütlesi büyük olanın."
+  ]
+ }
+}

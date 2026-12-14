@@ -1,0 +1,318 @@
+{
+ "story": "fb671",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Ela'nın belgeseline hoş geldiniz! Bugün Anadolu'da çiçeklerle dolu bir çayırdayız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Burada arılar, kelebekler, kuşlar, kertenkeleler var. Saymakla bitmez!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Her canlı bu çayırda bir görev üstleniyor. Peki biri eksilirse ne olur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence bir çayırdaki arılar tamamen yok olursa yalnızca arılar mı etkilenir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Arılar yok olursa çiçekler tozlaşamaz, meyve ve tohum azalır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Tohumla beslenen kuşlar da aç kalır. Hepsi birbirine bağlı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir halka kopunca bütün zincir etkileniyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence sadece arılar etkilenir!"
+     ],
+     [
+      "N",
+      "Bir yıl sonrasına bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Çiçekler tozlaşamadı, meyveler azaldı, kuşlar başka yere göç etti."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Canlılar birbirine bağlıdır. Bir türün yok olması bütün yaşamı etkiler."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir bölgedeki canlı türlerinin çeşitliliğine biyoçeşitlilik denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Arılar polen taşıyarak tozlaşmayı sağlar. Böylece meyve ve tohum oluşur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Türkiye'de yalnızca burada yetişen binlerce bitki var. Bunlara endemik tür denir!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Biyoçeşitlilik bize besin, ilaç, temiz hava ve temiz su sağlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Çeşitliliği yüksek ekosistemler değişime ve hastalıklara karşı daha dayanıklıdır."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Biyoçeşitlilik canlı türlerinin çeşitliliğidir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Canlılar birbirine bağlıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Türkiye endemik türlerde zengindir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Çeşitlilik ekosistemi güçlendirir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde kaybolan kelebeklerin izini verilerle süreceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Boşluğu doldur: Bir bölgedeki canlı türlerinin çeşitliliğine ne denir?"
+  ],
+  "c2": [
+   "N",
+   "Arılar çiçekler için hangi önemli işi yapar?"
+  ],
+  "c3": [
+   "N",
+   "Yalnızca belirli bir bölgede yaşayan türlere ne denir?"
+  ],
+  "c4": [
+   "N",
+   "Biyoçeşitliliği yüksek bir ekosistem için hangisi söylenebilir?"
+  ],
+  "d1": [
+   "N",
+   "Sence arılar yok olursa yalnızca arılar mı etkilenir, yoksa bütün yaşam mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu biyoçeşitlilik."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu: tozlaşmayı sağlar."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu endemik tür."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu: değişime karşı daha dayanıklıdır."
+  ]
+ }
+}

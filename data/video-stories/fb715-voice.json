@@ -1,0 +1,318 @@
+{
+ "story": "fb715",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Uzaydaki bir arkadaşa mektup yazsam adresi nasıl yazardım?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Önce sokak, şehir, ülke… Sonra Dünya mı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Güzel fikir! Bir ölçek modeliyle evrendeki adresimizi bulalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence Güneş, Samanyolu Galaksisi'nin neresindedir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Güneş, galaksinin merkezinde değil, kollarından birinde yer alır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Samanyolu dönen sarmal bir galaksidir; biz onun bir kolundayız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Adresimize bir satır daha ekledim!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence tam merkezinde!"
+     ],
+     [
+      "N",
+      "Galaksiye yukarıdan bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Galaksinin merkezi çok uzakta. Güneş ise bir sarmal kolun üzerinde."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Güneş, Samanyolu'nun kollarından birindedir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Milyarlarca yıldız, gaz ve tozdan oluşan dev sistemlere galaksi denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Güneş sistemimizin içinde bulunduğu galaksinin adı Samanyolu Galaksisi'dir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Adresimiz küçükten büyüğe: Dünya, Güneş sistemi, Samanyolu, evren!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Evrende milyarlarca galaksi vardır. Evren, var olan her şeyi kapsar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Güneş de kendi ışığını üreten bir yıldızdır. Ay ve gezegenler ise ışığı yansıtır."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Galaksi milyarlarca yıldızdan oluşur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Galaksimizin adı Samanyolu."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Güneş galaksinin bir kolundadır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Evren her şeyi kapsar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde fiziksel anlamda işin ne olduğunu keşfedeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Milyarlarca yıldızdan oluşan dev sistemlere ne denir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Güneş sistemimizin içinde bulunduğu galaksinin adı nedir?"
+  ],
+  "c3": [
+   "N",
+   "Küçükten büyüğe sırala!"
+  ],
+  "c4": [
+   "N",
+   "Hangisi bir yıldızdır?"
+  ],
+  "d1": [
+   "N",
+   "Sence Güneş galaksinin kollarından birinde mi, tam merkezinde mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu galaksi."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu Samanyolu."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru sıra: Dünya, Güneş sistemi, Samanyolu, evren."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu Güneş."
+  ]
+ }
+}

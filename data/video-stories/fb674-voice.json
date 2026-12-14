@@ -1,0 +1,318 @@
+{
+ "story": "fb674",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Okulumuzun yanındaki derede şişeler, poşetler, kutular var!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Balıklar ve kuşlar bundan zarar görüyor. Bir şey yapmalıyız!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika bir fikir. Bir çevre projesi hazırlayalım. Ama önce nereden başlamalıyız?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence soruna çözüm bulmak için ilk adım ne olmalı?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Önce problemi tanımlayıp veri topluyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Hangi atıklar, ne kadar, nereden geliyor? Bunu bilirsek doğru çözümü seçeriz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir hafta boyunca atıkları sayıp kaydedeceğiz!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence hemen her şeyi temizleyelim!"
+     ],
+     [
+      "N",
+      "Temizlik iyi ama bir hafta sonra ne oldu?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Dere yine kirlendi. Atıkların nereden geldiğini bilmediğimiz için sorun sürdü."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Önce problemi tanımlayıp veri toplamalıyız. Sonra kalıcı çözümü planlarız."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Problemi iyi tanımlamak doğru çözümü bulmamızı sağlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir haftada kırk şişe, yirmi beş poşet ve on beş kutu bulduk. Toplam seksen atık!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Atıkların çoğu geri dönüştürülebilir. Okula geri dönüşüm kutuları koyduk ve afiş hazırladık."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Belediyeye bir mektup yazıp dere kıyısına çöp kutusu konmasını istedik."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir ay sonra yeniden saydık. Atıklar yarı yarıya azaldı! Problem, veri, çözüm, değerlendirme."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Önce problemi tanımla."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Veri topla ve kaydet."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Çözümü planla ve uygula."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Sonucu değerlendir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Fen altıncı sınıf yolculuğumuz burada tamamlandı. Tebrikler kâşif! Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Proje hazırlarken problemi neden önce tanımlamalıyız?"
+  ],
+  "c2": [
+   "N",
+   "Hadi hesaplayalım! Kırk şişe, yirmi beş poşet ve on beş kutu. Toplam kaç atık?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Atıkların yeniden kullanılmak üzere işlenmesine geri ne denir?"
+  ],
+  "c4": [
+   "N",
+   "Proje adımlarını sıraya koy!"
+  ],
+  "d1": [
+   "N",
+   "Sence ilk adım problemi tanımlayıp veri toplamak mı, hemen her şeyi temizlemek mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu: doğru çözümü bulmak için."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu seksen."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu dönüşüm."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: tanımla, veri topla, uygula, değerlendir."
+  ]
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "story": "fb713",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Ela, bak! Dünya'nın etrafında binlerce minik parça dönüyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Bunlar eski uydular, roket parçaları, hatta kaybolmuş bir eldiven!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Uzay araştırmaları bize çok şey kazandırdı ama bir problem de doğurdu."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence uzay çöpü neden tehlikelidir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Uzay çöpleri saatte binlerce kilometre hızla hareket eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Küçük bir vida bile çalışan bir uyduyu delebilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Hava durumu ve iletişim uyduları risk altında!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence küçükler, tehlikeli değiller!"
+     ],
+     [
+      "N",
+      "Bir deneyle görelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu hızda küçücük bir parça bile bir uyduya çarpınca büyük hasar verir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Uzay çöpü çok hızlı olduğu için tehlikelidir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Görevini tamamlayıp yörüngede kalan eski uydu ve roket parçalarına uzay çöpü denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Uzay çöpleri çalışan uydulara ve uzay istasyonuna zarar verebilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Üç hafta boyunca gelen çarpışma uyarılarını saydık: üç, beş ve dört. Toplam on iki!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Bilim insanları ağlarla, mıknatıslarla ve kendini yörüngeden çıkaran uydularla çözüm arıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Bizim projemiz: problemi tanımla, veri topla, çözüm öner ve değerlendir."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Uzay çöpü eski uydu ve roket parçalarıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Çok hızlıdır, uydulara zarar verir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Bilim insanları temizleme yolları arıyor."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Çözüm için adım adım proje yapılır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde bir yıldızın doğumundan ölümüne yolculuğuna çıkacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Boşluğu doldur: Yörüngede kalan eski uydu ve roket parçalarına uzay ne denir?"
+  ],
+  "c2": [
+   "N",
+   "Uzay çöpleri en çok neye zarar verebilir?"
+  ],
+  "c3": [
+   "N",
+   "Hadi hesaplayalım! Üç, beş ve dört çarpışma uyarısı. Toplam kaç uyarı?"
+  ],
+  "c4": [
+   "N",
+   "Proje adımlarını sıraya koy!"
+  ],
+  "d1": [
+   "N",
+   "Sence uzay çöpü hızlı olduğu için mi tehlikeli, yoksa küçük olduğu için tehlikesiz mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu çöpü."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu: çalışan uydulara ve uzay istasyonuna."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu on iki."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru sıra: tanımla, veri topla, çözüm öner, değerlendir."
+  ]
+ }
+}

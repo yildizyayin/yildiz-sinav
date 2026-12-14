@@ -1,0 +1,323 @@
+{
+ "story": "fb732",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "D": {
+   "name": "Doktor Defne",
+   "voice": "Kore",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Merhaba sevgili izleyiciler! Bugün konuğumuz Doktor Defne."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "D",
+      "Merhaba Ela, merhaba çocuklar! Sindirim sistemimizin sağlığını konuşacağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "K",
+      "Ben öğle yemeğinden sonra hemen top oynamaya koşuyorum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence yemekten hemen sonra koşmak sindirime iyi gelir mi?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "D",
+      "Doğru! Yemekten sonra biraz dinlenmek gerekir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "D",
+      "Ağır hareket, sindirim için gereken kanı kaslara yönlendirir; karın ağrısı olabilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Artık biraz bekleyip sonra oynayacağım!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence sindirimi hızlandırır!"
+     ],
+     [
+      "D",
+      "Aslında tam tersi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "D",
+      "Yemekten hemen sonra koşmak karın ağrısına yol açabilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "D",
+      "Yemekten sonra biraz dinlenip sonra hareket etmek daha sağlıklıdır."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "D",
+      "Yemeği iyice çiğnemek sindirimi kolaylaştırır. Acele etmeyin."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Sebze, meyve ve tam tahıldaki lifler bağırsakların düzenli çalışmasına yardım eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "D",
+      "Aşırı şekerli ve asitli içecekler dişlere ve mideye zarar verebilir. En iyi içecek su."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "K",
+      "Öğün atlamamak ve ellerimizi yıkamak da önemli!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Sağlık bilgisi ararken uzman hekimlere ve resmî sağlık kaynaklarına güveniyoruz. Ben Ela, bildirdim!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Yemeği iyice çiğne."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Lifli besinler tüket."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Şekerli içecekleri azalt, su iç."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Güvenilir kaynaklardan bilgi al."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde kalbimizin dört odasına gireceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Sindirim sağlığı için hangisi doğrudur?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Bağırsakların düzenli çalışması için sebze, meyve ve tam tahıldaki ne önemlidir?"
+  ],
+  "c3": [
+   "N",
+   "Hangisi dişlerin ve sindirimin sağlığı için zararlıdır?"
+  ],
+  "c4": [
+   "N",
+   "Bilgi toplarken en güvenilir kaynak hangisidir?"
+  ],
+  "d1": [
+   "N",
+   "Sence yemekten hemen sonra koşmak sindirime iyi gelir mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu: yemeği iyice çiğnemek."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu lif."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu: aşırı şekerli ve asitli içecekler."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu: uzman hekim ve resmî sağlık kaynakları."
+  ]
+ }
+}

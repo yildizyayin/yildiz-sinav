@@ -1,0 +1,318 @@
+{
+ "story": "fb721",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Ben bu kutuyu itiyorum ve kutu ilerliyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Ben de şu duvarı bütün gücümle itiyorum! Ama duvar kıpırdamıyor. Çok yoruldum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "İkiniz de kuvvet uyguladınız. Peki ikiniz de iş yaptınız mı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence duvarı bütün gücüyle iten Kaan fiziksel anlamda iş yapmış olur mu?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Duvar hareket etmediği için fiziksel anlamda iş yapılmadı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "İş için kuvvet uygulanmalı ve cisim kuvvet yönünde yol almalı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Kutu ilerlediği için ben iş yaptım!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence yaptım, çok yoruldum!"
+     ],
+     [
+      "N",
+      "Yorulmak ile iş aynı şey mi, bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Duvar hiç yol almadı. Fiziksel anlamda iş yapılmadı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Yorulmak iş yapıldığını göstermez. Cismin kuvvet yönünde yol alması gerekir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Fiziksel anlamda iş için kuvvet uygulanması ve cismin kuvvet yönünde yol alması gerekir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "On newton kuvvetle kutuyu üç metre ittim. Yaptığım iş otuz joule!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "İş, kuvvet ile yolun çarpımı. Birimi de joule."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Kuvvet ya da yol artarsa yapılan iş de artar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Elimde çantayla hareketsiz durduğumda çanta yol almaz; fiziksel anlamda iş yapmam."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? İş için kuvvet ve yol gerekir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "İş = kuvvet × yol."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "İşin birimi joule."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Hareketsiz tutmak iş değildir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde rampadan kayan toplarla enerjiyi keşfedeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Fiziksel anlamda iş yapılması için ne gerekir?"
+  ],
+  "c2": [
+   "N",
+   "Hadi hesaplayalım! On newton kuvvetle kutu üç metre itildi. Yapılan iş kaç joule?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: İşin birimi nedir?"
+  ],
+  "c4": [
+   "N",
+   "Hangisinde fiziksel anlamda iş yapılmaz?"
+  ],
+  "d1": [
+   "N",
+   "Sence duvarı iten Kaan fiziksel anlamda iş yaptı mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu: kuvvet uygulanması ve cismin kuvvet yönünde yol alması."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu otuz. On çarpı üç."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu joule."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu: elinde çantayla hareketsiz durmak."
+  ]
+ }
+}
