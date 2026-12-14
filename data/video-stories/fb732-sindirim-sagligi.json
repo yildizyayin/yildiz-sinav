@@ -1,0 +1,216 @@
+{
+  "id": "vstory_fb732_saglik",
+  "outcomeCode": "FB.7.3.2",
+  "gradeLevel": 7,
+  "title": "Midemizin Dostları",
+  "summary": "Ela, Doktor Defne ile röportaj yapıyor! Sindirim sisteminin sağlığı için neler yapmamız gerektiği konusunda bilgi topluyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Midemizin Dostları",
+        "media": "/video-hikaye/fb732/s1.mp4",
+        "poster": "/video-hikaye/fb732/s1.jpg",
+        "duration": 18.8,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence yemekten hemen sonra koşmak sindirime iyi gelir mi?",
+          "options": [
+            {
+              "id": "no",
+              "text": "Hayır, biraz dinlenmek gerekir",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "yes",
+              "text": "Evet, sindirimi hızlandırır",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb732/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb732/s2a.mp4",
+        "poster": "/video-hikaye/fb732/s2a.jpg",
+        "duration": 13.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb732/s2b.mp4",
+        "poster": "/video-hikaye/fb732/s2b.jpg",
+        "duration": 12.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb732/s3.mp4",
+        "poster": "/video-hikaye/fb732/s3.jpg",
+        "duration": 30.1,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.7,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Sindirim sağlığı için hangisi doğrudur?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Yemeği hızlı yutmak"
+                },
+                {
+                  "key": "B",
+                  "text": "Yemeği iyice çiğnemek"
+                },
+                {
+                  "key": "C",
+                  "text": "Hiç su içmemek"
+                },
+                {
+                  "key": "D",
+                  "text": "Öğün atlamak"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Yemeği iyice çiğnemek",
+            "explain": "İyice çiğnenen besin daha kolay sindirilir.",
+            "voice": "/video-hikaye/fb732/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb732/ses/x-c1-fa9e7edaddb2.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 11.2,
+            "rewindTo": 4.9,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Bağırsakların düzenli çalışması için sebze, meyve ve tam tahıldaki [b1] önemlidir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "lif",
+                    "lifler"
+                  ]
+                }
+              }
+            },
+            "show": "lif",
+            "explain": "Lifli besinler bağırsakların düzenli çalışmasına yardım eder.",
+            "voice": "/video-hikaye/fb732/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb732/ses/x-c2-36f993575645.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 18.0,
+            "rewindTo": 11.0,
+            "kind": "CHOICE",
+            "prompt": "Hangisi dişlerin ve sindirimin sağlığı için zararlıdır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Su içmek"
+                },
+                {
+                  "key": "B",
+                  "text": "Aşırı şekerli ve asitli içecekler"
+                },
+                {
+                  "key": "C",
+                  "text": "Dişleri fırçalamak"
+                },
+                {
+                  "key": "D",
+                  "text": "Yoğurt yemek"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Aşırı şekerli ve asitli içecekler",
+            "explain": "Aşırı şekerli ve asitli içecekler dişlere ve mideye zarar verebilir.",
+            "voice": "/video-hikaye/fb732/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb732/ses/x-c3-f660d8266b61.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 29.0,
+            "rewindTo": 22.2,
+            "kind": "CHOICE",
+            "prompt": "Bilgi toplarken en güvenilir kaynak hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Rastgele bir sosyal medya yazısı"
+                },
+                {
+                  "key": "B",
+                  "text": "Uzman hekim ve resmî sağlık kaynakları"
+                },
+                {
+                  "key": "C",
+                  "text": "Arkadaşımızın tahmini"
+                },
+                {
+                  "key": "D",
+                  "text": "Reklamlar"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Uzman hekim ve resmî sağlık kaynakları",
+            "explain": "Sağlık bilgisinde uzman hekimler ve resmî kaynaklar güvenilirdir.",
+            "voice": "/video-hikaye/fb732/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb732/ses/x-c4-a9c6b4185b63.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb732/s4.mp4",
+        "poster": "/video-hikaye/fb732/s4.jpg",
+        "duration": 17.8,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

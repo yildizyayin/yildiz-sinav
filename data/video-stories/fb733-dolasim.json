@@ -1,0 +1,201 @@
+{
+  "id": "vstory_fb733_dolasim",
+  "outcomeCode": "FB.7.3.3",
+  "gradeLevel": 7,
+  "title": "Kalbin Dört Odası",
+  "summary": "Ela ile Kaan dev bir kalp modelinin içinde! Dolaşım sistemini oluşturan yapı ve organların görevlerini model üzerinde gözlemliyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Kalbin Dört Odası",
+        "media": "/video-hikaye/fb733/s1.mp4",
+        "poster": "/video-hikaye/fb733/s1.jpg",
+        "duration": 19.4,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence kalp kaç odacıktan oluşur?",
+          "options": [
+            {
+              "id": "four",
+              "text": "Dört",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "two",
+              "text": "İki",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb733/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb733/s2a.mp4",
+        "poster": "/video-hikaye/fb733/s2a.jpg",
+        "duration": 12.4,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb733/s2b.mp4",
+        "poster": "/video-hikaye/fb733/s2b.jpg",
+        "duration": 13.4,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb733/s3.mp4",
+        "poster": "/video-hikaye/fb733/s3.jpg",
+        "duration": 31.7,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.0,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Kalbimiz kaç odacıktan oluşur?",
+            "public": {
+              "unit": "odacık"
+            },
+            "answer": {
+              "numeric": {
+                "value": 4,
+                "tolerance": 0
+              }
+            },
+            "show": "4",
+            "explain": "İki kulakçık ve iki karıncık: dört odacık.",
+            "voice": "/video-hikaye/fb733/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb733/ses/x-c1-c41593703000.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 12.7,
+            "rewindTo": 5.2,
+            "kind": "CHOICE",
+            "prompt": "Kalpten vücuda kan taşıyan damarlara ne denir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Atardamar"
+                },
+                {
+                  "key": "B",
+                  "text": "Toplardamar"
+                },
+                {
+                  "key": "C",
+                  "text": "Kılcal damar"
+                },
+                {
+                  "key": "D",
+                  "text": "Sinir"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Atardamar",
+            "explain": "Kalpten çıkan kanı taşıyan damarlar atardamardır.",
+            "voice": "/video-hikaye/fb733/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb733/ses/x-c2-0943d83230c1.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 19.4,
+            "rewindTo": 12.5,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Atardamar ile toplardamar arasında madde alışverişini sağlayan ince damarlara [b1] damar denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "kılcal"
+                  ]
+                }
+              }
+            },
+            "show": "kılcal",
+            "explain": "Kılcal damarlarda madde alışverişi olur.",
+            "voice": "/video-hikaye/fb733/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb733/ses/x-c3-39dfb06ecd71.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 30.8,
+            "rewindTo": 26.2,
+            "kind": "CHOICE",
+            "prompt": "Kanın akciğerlere gidip temizlenerek kalbe döndüğü dolaşım hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Küçük kan dolaşımı"
+                },
+                {
+                  "key": "B",
+                  "text": "Büyük kan dolaşımı"
+                },
+                {
+                  "key": "C",
+                  "text": "Sindirim"
+                },
+                {
+                  "key": "D",
+                  "text": "Boşaltım"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Küçük kan dolaşımı",
+            "explain": "Kalp ile akciğerler arasındaki dolaşım küçük kan dolaşımıdır.",
+            "voice": "/video-hikaye/fb733/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb733/ses/x-c4-2c816c5ff338.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb733/s4.mp4",
+        "poster": "/video-hikaye/fb733/s4.jpg",
+        "duration": 19.5,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
