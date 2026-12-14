@@ -17,7 +17,7 @@ export function LiveBooks() {
         {b.cover && <img src={b.cover} alt="" style={{ width: '100%', aspectRatio: '460/360', objectFit: 'cover', borderRadius: 12, background: '#fff8ea' }} />}
         <span className="eyebrow">{b.outcome.code} · {b.gradeLevel}. sınıf{b.status !== 'APPROVED' ? ' · incelemede' : ''}</span>
         <strong>{b.title}</strong>
-        <span className="muted">{b.pages} sayfa · {b.tasks} görev</span>
+        <span className="muted">{b.lab ? `3D laboratuvar · ${b.tasks} görev` : `${b.pages} sayfa · ${b.tasks} görev`}</span>
       </Link>)}
     </div>
   </div>;

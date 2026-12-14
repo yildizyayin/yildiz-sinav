@@ -2,6 +2,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { api } from '../api';
 import { useAuth } from '../auth';
+import { LabFrame } from '../components/livebook/LabFrame';
 import { LiveBookReader, type PublicBook, type ReaderHandle, type TapResult } from '../components/livebook/LiveBookReader';
 import { setSound, soundOn, unlockAudio } from '../components/livebook/sounds';
 
@@ -41,10 +42,11 @@ export function LiveBookPlay() {
   const finish = async () => { try { const r = await api<any>(`/api/live-books/runs/${runId}/finish`, { method: 'POST', body: '{}' }); setSummary(r.summary); } catch (e: any) { setError(e?.message || 'Kaydedilemedi.'); } };
   const approve = async () => { try { await api(`/api/live-books/${encodeURIComponent(id)}/approve`, { method: 'POST', body: '{}' }); setBook((b) => b && { ...b, status: 'APPROVED', canApprove: false }); } catch (e: any) { setError(e?.message || 'Onaylanamadı.'); } };
   const back = user?.role === 'STUDENT' ? '/notifications' : '/canli-kitaplar';
-  const atEnd = page[1] > 0 && page[0] >= page[1] - 2;
+  const [labDone, setLabDone] = useState(false);
+  const atEnd = book?.book.lab ? labDone : page[1] > 0 && page[0] >= page[1] - 2;
 
   return <div className="page" style={{ display: 'grid', gap: 14, maxWidth: 1180, margin: '0 auto' }}>
-    <div className="page-head"><div><span className="eyebrow">Canlı Kitap{book ? ` · ${book.outcome.code}` : ''}{book?.due ? ` · teslim ${book.due.split('-').reverse().join('.')}` : ''}</span><h1>{book?.title || 'Kitap'}</h1>
+    <div className="page-head"><div><span className="eyebrow">{book?.book.lab ? 'Keşif Lab' : 'Canlı Kitap'}{book ? ` · ${book.outcome.code}` : ''}{book?.due ? ` · teslim ${book.due.split('-').reverse().join('.')}` : ''}</span><h1>{book?.title || 'Kitap'}</h1>
       {book && <p className="muted" style={{ margin: 0 }}>{book.outcome.title}</p>}</div>
       <Link to={back} className="secondary">{user?.role === 'STUDENT' ? 'Bildirimlere dön' : 'Canlı Kitaplar'}</Link></div>
     {error && <div className="alert error" role="alert">{error}</div>}
@@ -53,7 +55,11 @@ export function LiveBookPlay() {
       <button className="primary" onClick={approve}>Onayla</button></div>}
     {book?.canAssign && <AssignBox bookId={book.id} />}
     {book && user?.role !== 'STUDENT' && book.status === 'APPROVED' && <ReportBox bookId={book.id} />}
-    {book && <div className="lb-wrap">
+    {book?.book.lab && <div style={{ display: 'grid', gap: 10 }}>
+      <LabFrame book={book.book} onTap={onTap} onAllDone={() => setLabDone(true)} />
+      {atEnd && !summary && <div className="lb-nav"><button className="primary" onClick={finish}>Laboratuvarı bitir ✓</button></div>}
+    </div>}
+    {book && !book.book.lab && <div className="lb-wrap">
       <LiveBookReader ref={reader} book={book.book} name={firstName} onTap={onTap} onPage={(i, n) => setPage([i, n])} />
       <div className="lb-hint">Sayfayı köşesinden tutup çek · resimlere dokun</div>
       <div className="lb-nav">
@@ -64,7 +70,7 @@ export function LiveBookPlay() {
         {atEnd && !summary && <button className="primary" onClick={finish}>Kitabı bitir ✓</button>}
       </div>
     </div>}
-    {summary && <div className="alert" role="status">Kitap bitti! {summary.done}/{summary.tasks} görevi tamamladın{user?.role === 'STUDENT' ? `, ${summary.firstTry} tanesini ilk denemede buldun. +${summary.xp} XP` : ' (önizleme: karneye yazılmaz)'}.</div>}
+    {summary && <div className="alert" role="status">{book?.book.lab ? 'Laboratuvar bitti!' : 'Kitap bitti!'} {summary.done}/{summary.tasks} görevi tamamladın{user?.role === 'STUDENT' ? `, ${summary.firstTry} tanesini ilk denemede buldun. +${summary.xp} XP` : ' (önizleme: karneye yazılmaz)'}.</div>}
   </div>;
 }
 
