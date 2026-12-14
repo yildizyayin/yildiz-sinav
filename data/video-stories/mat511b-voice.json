@@ -15,6 +15,16 @@
    "name": "Kaan",
    "voice": "Puck",
    "style": ""
+  },
+  "M": {
+   "name": "Kenan Marini",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "A": {
+   "name": "Aras Bulut Yıldız",
+   "voice": "Achird",
+   "style": ""
   }
  },
  "scenes": {
@@ -39,7 +49,7 @@
     "lines": [
      [
       "E",
-      "Yıldız Kartalları ile Mavi Şimşekler sahaya çıkıyor!"
+      "Yıldız Kartalları, yıldızları Kenan Marini ve Aras Bulut Yıldız'la sahaya çıkıyor!"
      ]
     ]
    },
@@ -423,8 +433,8 @@
     "lines": [
      [
       "E",
-      "Son dakika… Kartallar atakta… ve GOOOL!",
-      "Son dakika… Kartallar atakta… ve gooool!"
+      "Son dakika… Aras Bulut Yıldız ortalıyor, Kenan Marini vuruyor… ve GOOOL!",
+      "Son dakika… Aras Bulut Yıldız ortalıyor, Kenan Marini vuruyor… ve gooool!"
      ]
     ]
    },
@@ -475,7 +485,119 @@
     "lines": [
      [
       "E",
-      "Kupa Kartalların! Bir de maç istatistiklerine bakalım."
+      "Kupa Kartalların! Maçın yıldızları şimdi yanımda."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Kenan, son dakika golünü anlatır mısın?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     19
+    ],
+    "lines": [
+     [
+      "M",
+      "Aras harika ortaladı, ben de vurdum! Sonra tabelaya baktım: 52 340 kişi! Sağdan üçer ayırınca hemen okudum.",
+      "Aras harika ortaladı, ben de vurdum! Sonra tabelaya baktım: elli iki bin üç yüz kırk kişi! Sağdan üçer ayırınca hemen okudum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     19,
+     23
+    ],
+    "lines": [
+     [
+      "E",
+      "Aras, sen neler hissettin?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23,
+     32
+    ],
+    "lines": [
+     [
+      "A",
+      "İnanılmaz! Finali dünyada 3 250 000 000 kişi izlemiş. Milyarlar bölüğünde üç var, ne büyük sayı!",
+      "İnanılmaz! Finali dünyada üç milyar iki yüz elli milyon kişi izlemiş. Milyarlar bölüğünde üç var, ne büyük sayı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     32,
+     36
+    ],
+    "lines": [
+     [
+      "E",
+      "Peki büyük sayılar için tavsiyeniz ne?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     36,
+     42
+    ],
+    "lines": [
+     [
+      "M",
+      "Boş basamağı unutmayın, oraya sıfır koyun!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     42,
+     47
+    ],
+    "lines": [
+     [
+      "A",
+      "Bir de şunu: bir milyar, bin milyondur!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     47,
+     52
+    ],
+    "lines": [
+     [
+      "E",
+      "Teşekkürler çocuklar! Şimdi maçın istatistiklerine bakalım."
+     ]
+    ]
+   }
+  ],
+  "s9": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Maçın istatistikleri, yani bugün öğrendiklerimiz:"
      ]
     ]
    },
