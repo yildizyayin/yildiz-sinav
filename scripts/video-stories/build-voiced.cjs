@@ -59,8 +59,10 @@ function plan(sid) {
     const inputs = [], filters = []; P.lines.forEach((l, k) => { inputs.push('-i', l.file); filters.push(`[${k + 1}:a]highpass=f=70,lowpass=f=8500:poles=2,lowpass=f=9500:poles=2,volume=-2dB,aresample=44100,afade=t=in:st=0:d=0.05,afade=t=out:st=${Math.max(0, l.b - l.a - 0.05).toFixed(3)}:d=0.05,adelay=${Math.round(l.a * 1000)}:all=1[v${k}]`); });
     const bed = `aevalsrc='0.02*sin(2*PI*196*t)*(0.7+0.3*sin(2*PI*0.13*t))+0.014*sin(2*PI*246.94*t)*(0.7+0.3*sin(2*PI*0.09*t+1))+0.011*sin(2*PI*293.66*t)':s=44100:d=${P.D.toFixed(2)}`;
     fx.forEach((x, j) => { inputs.push('-i', x.file); filters.push(`[${P.lines.length + 1 + j}:a]aresample=44100,volume=${(.55 * x.vol).toFixed(2)},adelay=${Math.round(x.a * 1000)}:all=1[x${j}]`); });
-    const mix = `[0:a]lowpass=f=900,afade=t=in:d=1.2,afade=t=out:st=${(P.D - 1.2).toFixed(2)}:d=1.2[bed];${filters.join(';')};[bed]${P.lines.map((_, k) => `[v${k}]`).join('')}${fx.map((_, j) => `[x${j}]`).join('')}amix=inputs=${P.lines.length + 1 + fx.length}:normalize=0:duration=first,alimiter=limit=0.85[aout]`;
-    const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', '-f', 'lavfi', '-i', bed, ...inputs, '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
+    // a story may bring its own music bed (bed/<story>.wav, made by us), looped under the voices; otherwise the soft drone
+    const bedFile = path.join(__dirname, 'bed', `${spec.story}.wav`), ownBed = fs.existsSync(bedFile);
+    const mix = `[0:a]${ownBed ? `atrim=0:${P.D.toFixed(2)},asetpts=N/SR/TB,aresample=44100,volume=0.33,` : 'lowpass=f=900,'}afade=t=in:d=1.2,afade=t=out:st=${(P.D - 1.2).toFixed(2)}:d=1.2[bed];${filters.join(';')};[bed]${P.lines.map((_, k) => `[v${k}]`).join('')}${fx.map((_, j) => `[x${j}]`).join('')}amix=inputs=${P.lines.length + 1 + fx.length}:normalize=0:duration=first,alimiter=limit=0.85[aout]`;
+    const ff = spawn('ffmpeg', ['-y', '-loglevel', 'error', ...(ownBed ? ['-stream_loop', '-1', '-i', bedFile] : ['-f', 'lavfi', '-i', bed]), ...inputs, '-f', 'image2pipe', '-framerate', String(FPS), '-c:v', 'mjpeg', '-i', '-',
       '-filter_complex', mix, '-map', `${P.lines.length + 1 + fx.length}:v`, '-map', '[aout]', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '28', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', '-c:a', 'aac', '-b:a', '96k', '-shortest', path.join(outDir, `${sid}.mp4`)]);
     ff.stderr.on('data', (d) => process.stderr.write(d));
     const done = new Promise((r) => ff.on('close', r));

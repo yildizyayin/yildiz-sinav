@@ -1,0 +1,358 @@
+{
+  "id": "vstory_mat511_final",
+  "outcomeCode": "MAT.5.1.1",
+  "gradeLevel": 5,
+  "tarz": "MAC_ANLATIMI",
+  "title": "Dev Final",
+  "summary": "Okullar arası dev finalde spiker Ela, yorumcu Nibiru! Tabeladaki, istatistik kartlarındaki büyük sayıları bölüklere ayırıp okuyor ve yazıyoruz. Senin seçimlerin maçın anlatımını değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-14",
+    "not": "çok güzel beğendim"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, futbolcular Kenan Marini ve Aras Bulut Yıldız. Yayın, sohbet, takım ve kullanıcı adları uydurmadır. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Stadyum tıklım tıklım",
+        "media": "/video-hikaye/mat511b/s1.mp4",
+        "poster": "/video-hikaye/mat511b/s1.jpg",
+        "duration": 20.8,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Tabeladaki 52 340 nasıl okunur?",
+          "options": [
+            {
+              "id": "elli",
+              "text": "Elli iki bin üç yüz kırk",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "bes",
+              "text": "Beş milyon iki yüz otuz dört bin",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/mat511b/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Tam isabet",
+        "media": "/video-hikaye/mat511b/s2a.mp4",
+        "poster": "/video-hikaye/mat511b/s2a.jpg",
+        "duration": 11.1,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bu stadyuma sığmaz",
+        "media": "/video-hikaye/mat511b/s2b.mp4",
+        "poster": "/video-hikaye/mat511b/s2b.jpg",
+        "duration": 17.2,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Taktik tahtası: basamak ve bölük",
+        "media": "/video-hikaye/mat511b/s3.mp4",
+        "poster": "/video-hikaye/mat511b/s3.jpg",
+        "duration": 32.5,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 30.8,
+            "rewindTo": 20.8,
+            "kind": "CHOICE",
+            "prompt": "45 678 912 sayısında 5 rakamı hangi basamakta?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "milyonlar"
+                },
+                {
+                  "key": "B",
+                  "text": "on milyonlar"
+                },
+                {
+                  "key": "C",
+                  "text": "yüz binler"
+                },
+                {
+                  "key": "D",
+                  "text": "binler"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "milyonlar",
+            "explain": "5, forvet hattının (milyonlar bölüğünün) en sağındaki oyuncu: milyonlar basamağı.",
+            "voice": "/video-hikaye/mat511b/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/mat511b/ses/x-c1-a1248c18d556.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Devre arası istatistiği",
+        "media": "/video-hikaye/mat511b/s4.mp4",
+        "poster": "/video-hikaye/mat511b/s4.jpg",
+        "duration": 29.1,
+        "cues": [
+          {
+            "id": "c2",
+            "at": 25.3,
+            "rewindTo": 9.1,
+            "kind": "SEQUENCE",
+            "prompt": "23 405 120 sayısını okumanın adımlarını sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "r3",
+                  "text": "Binler bölüğünü oku: dört yüz beş bin"
+                },
+                {
+                  "id": "r1",
+                  "text": "Sağdan üçerli bölüklere ayır"
+                },
+                {
+                  "id": "r4",
+                  "text": "Birler bölüğünü oku: yüz yirmi"
+                },
+                {
+                  "id": "r2",
+                  "text": "Milyonlar bölüğünü oku: yirmi üç milyon"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "r1",
+                "r2",
+                "r3",
+                "r4"
+              ]
+            },
+            "show": "Ayır → yirmi üç milyon → dört yüz beş bin → yüz yirmi",
+            "explain": "Önce sayı sağdan üçerli bölüklere ayrılır; sonra soldan başlanıp her bölük kendi adıyla okunur: yirmi üç milyon dört yüz beş bin yüz yirmi.",
+            "voice": "/video-hikaye/mat511b/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/mat511b/ses/x-c2-98b43340f5bb.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 27.5,
+            "rewindTo": 22.8,
+            "kind": "SEQUENCE",
+            "prompt": "Kartlardaki sayıları küçükten büyüğe sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "k3",
+                  "text": "10 500 000"
+                },
+                {
+                  "id": "k1",
+                  "text": "999 999"
+                },
+                {
+                  "id": "k4",
+                  "text": "1 000 000 000"
+                },
+                {
+                  "id": "k2",
+                  "text": "1 000 000"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "k1",
+                "k2",
+                "k3",
+                "k4"
+              ]
+            },
+            "show": "999 999 → 1 000 000 → 10 500 000 → 1 000 000 000",
+            "explain": "Bölük sayısı çok olan sayı daha büyüktür: 999 999 iki bölüklü, 1 000 000 ve 10 500 000 üç bölüklü (milyonlar bölüğünde 1 ve 10), 1 000 000 000 dört bölüklüdür.",
+            "voice": "/video-hikaye/mat511b/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/mat511b/ses/x-c3-524c2d5407f4.mp3"
+          }
+        ],
+        "next": "s5"
+      },
+      "s5": {
+        "title": "Müze duyurusu",
+        "media": "/video-hikaye/mat511b/s5.mp4",
+        "poster": "/video-hikaye/mat511b/s5.jpg",
+        "duration": 11.3,
+        "cues": [],
+        "decision": {
+          "id": "d2",
+          "prompt": "Tabeladaki 4050 doğru mu?",
+          "options": [
+            {
+              "id": "hayir",
+              "text": "Hayır, 400 050 olmalı",
+              "to": "s5a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "evet",
+              "text": "Evet, doğru",
+              "to": "s5b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/mat511b/ses/d2.mp3"
+        }
+      },
+      "s5a": {
+        "title": "Yakaladın!",
+        "media": "/video-hikaye/mat511b/s5a.mp4",
+        "poster": "/video-hikaye/mat511b/s5a.jpg",
+        "duration": 12.6,
+        "cues": [],
+        "next": "s6"
+      },
+      "s5b": {
+        "title": "Dikkat: sıfırlar",
+        "media": "/video-hikaye/mat511b/s5b.mp4",
+        "poster": "/video-hikaye/mat511b/s5b.jpg",
+        "duration": 10.8,
+        "cues": [],
+        "next": "s6"
+      },
+      "s6": {
+        "title": "Boş basamağa sıfır",
+        "media": "/video-hikaye/mat511b/s6.mp4",
+        "poster": "/video-hikaye/mat511b/s6.jpg",
+        "duration": 21.5,
+        "cues": [
+          {
+            "id": "c4",
+            "at": 19.9,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Yedi milyar sayısını rakamla yaz.",
+            "public": {},
+            "answer": {
+              "numeric": {
+                "value": 7000000000,
+                "tolerance": 0
+              }
+            },
+            "show": "7 000 000 000",
+            "explain": "Milyarlar bölüğüne 7 yazılır; milyonlar, binler ve birler bölükleri boş kalmaz, hepsine sıfır konur: 7 000 000 000.",
+            "voice": "/video-hikaye/mat511b/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/mat511b/ses/x-c4-0fbb9af85755.mp3"
+          }
+        ],
+        "next": "s7"
+      },
+      "s7": {
+        "title": "Gol ve milyar",
+        "media": "/video-hikaye/mat511b/s7.mp4",
+        "poster": "/video-hikaye/mat511b/s7.jpg",
+        "duration": 23.9,
+        "cues": [
+          {
+            "id": "c5",
+            "at": 21.1,
+            "rewindTo": 11.8,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "1 milyar = [b1] milyon"
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "1000",
+                    "1 000",
+                    "1.000",
+                    "bin"
+                  ]
+                }
+              }
+            },
+            "show": "1000",
+            "explain": "Bin tane milyon bir araya gelince bir milyar olur: 1 000 000 000 = 1000 × 1 000 000.",
+            "voice": "/video-hikaye/mat511b/ses/c5.mp3",
+            "explainVoice": "/video-hikaye/mat511b/ses/x-c5-8bbe22ebe9e0.mp3"
+          },
+          {
+            "id": "c6",
+            "at": 22.5,
+            "rewindTo": 6.4,
+            "kind": "CHOICE",
+            "prompt": "3 250 000 000 sayısının milyarlar bölüğünde hangi sayı var?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "3"
+                },
+                {
+                  "key": "B",
+                  "text": "32"
+                },
+                {
+                  "key": "C",
+                  "text": "250"
+                },
+                {
+                  "key": "D",
+                  "text": "325"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "3",
+            "explain": "Sağdan üçerli ayırınca 3 / 250 / 000 / 000 olur. En soldaki milyarlar bölüğünde yalnızca 3 vardır; 250 milyonlar bölüğündedir.",
+            "voice": "/video-hikaye/mat511b/ses/c6.mp3",
+            "explainVoice": "/video-hikaye/mat511b/ses/x-c6-18fa68d964d2.mp3"
+          }
+        ],
+        "next": "s8"
+      },
+      "s8": {
+        "title": "Maç sonu röportajı",
+        "media": "/video-hikaye/mat511b/s8.mp4",
+        "poster": "/video-hikaye/mat511b/s8.jpg",
+        "duration": 42.5,
+        "cues": [],
+        "next": "s9"
+      },
+      "s9": {
+        "title": "Maç istatistikleri",
+        "media": "/video-hikaye/mat511b/s9.mp4",
+        "poster": "/video-hikaye/mat511b/s9.jpg",
+        "duration": 17.5,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
