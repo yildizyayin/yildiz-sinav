@@ -42,7 +42,7 @@ export function LiveBookPlay() {
   }, [runId]);
   const finish = async () => { try { const r = await api<any>(`/api/live-books/runs/${runId}/finish`, { method: 'POST', body: '{}' }); setSummary(r.summary); } catch (e: any) { setError(e?.message || 'Kaydedilemedi.'); } };
   const approve = async () => { try { await api(`/api/live-books/${encodeURIComponent(id)}/approve`, { method: 'POST', body: '{}' }); setBook((b) => b && { ...b, status: 'APPROVED', canApprove: false }); } catch (e: any) { setError(e?.message || 'Onaylanamadı.'); } };
-  const back = user?.role === 'STUDENT' ? '/notifications' : '/canli-kitaplar';
+  const back = user?.role === 'STUDENT' ? '/notifications' : book?.book.lab ? '/kesif-lablar' : '/canli-kitaplar';
   const [labDone, setLabDone] = useState(false);
   const atEnd = book?.book.lab ? labDone : page[1] > 0 && page[0] >= page[1] - 2;
   // owner, 15 Dec 2026: the book and the lab open over the whole screen. A student leaves to where they came from;
@@ -76,7 +76,7 @@ export function LiveBookPlay() {
   return <div className="page" style={{ display: 'grid', gap: 14, maxWidth: 1180, margin: '0 auto' }}>
     <div className="page-head"><div><span className="eyebrow">{book?.book.lab ? 'Keşif Lab' : 'Canlı Kitap'}{book ? ` · ${book.outcome.code}` : ''}{book?.due ? ` · teslim ${book.due.split('-').reverse().join('.')}` : ''}</span><h1>{book?.title || 'Kitap'}</h1>
       {book && <p className="muted" style={{ margin: 0 }}>{book.outcome.title}</p>}</div>
-      <Link to={back} className="secondary">{user?.role === 'STUDENT' ? 'Bildirimlere dön' : 'Canlı Kitaplar'}</Link></div>
+      <Link to={back} className="secondary">{user?.role === 'STUDENT' ? 'Bildirimlere dön' : book?.book.lab ? 'Keşif Lab' : 'Canlı Kitaplar'}</Link></div>
     {error && <div className="alert error" role="alert">{error}</div>}
     {book?.canApprove && <div className="alert" role="status" style={{ display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap' }}>
       <span>Bu kitap incelemede. Önizleyip uygunsa onaylayın; onaydan sonra öğretmenler sınıflarına ödev olarak verebilir.</span>

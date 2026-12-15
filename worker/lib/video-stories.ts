@@ -119,7 +119,7 @@ async function storyFor(env: Env, user: AuthUser, id: string): Promise<any> {
   return s;
 }
 
-const card = (s: any) => { const g = parse(s.graph_json, { scenes: {} }); return { id: s.id, title: s.title, summary: s.summary, status: s.status, gradeLevel: s.grade_level, outcome: { code: s.outcome_code, title: s.outcome_title },
+const card = (s: any) => { const g = parse(s.graph_json, { scenes: {} }); return { id: s.id, title: s.title, summary: s.summary, status: s.status, gradeLevel: s.grade_level, outcome: { code: s.outcome_code, title: s.outcome_title }, subject: s.subject_name || null,
   style: s.style || 'SINIF_MACERASI', styleLabel: STYLE_LABELS[s.style] || STYLE_LABELS.SINIF_MACERASI,
   poster: g.scenes?.[g.start]?.poster || null, minutes: Math.max(1, Math.round(Object.values(g.scenes || {}).reduce((n: number, x: any) => n + Number(x.duration || 0), 0) / 60)),
   questions: Object.values(g.scenes || {}).reduce((n: number, x: any) => n + (x.cues || []).length, 0) }; };
@@ -138,7 +138,7 @@ async function listStories(env: Env, user: AuthUser) {
     return out.sort((a, b) => String(a.outcome.code).localeCompare(String(b.outcome.code), 'tr', { numeric: true }));
   }
   const statuses = user.role === 'SUPER_ADMIN' ? `('REVIEW','APPROVED')` : `('APPROVED')`;
-  return (await all<any>(env.DB.prepare(`SELECT v.*,o.code outcome_code,o.title outcome_title FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id WHERE v.status IN ${statuses} ORDER BY v.grade_level,o.code`))).map(card);
+  return (await all<any>(env.DB.prepare(`SELECT v.*,o.code outcome_code,o.title outcome_title,sj.name subject_name FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id LEFT JOIN subjects sj ON sj.id=o.subject_id WHERE v.status IN ${statuses} ORDER BY v.grade_level,o.code`))).map(card);
 }
 
 /** A finished viewing → one Öğrenme Evreni play of the outcome (first tries), XP once. Only students; only once. */

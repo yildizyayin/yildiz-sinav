@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { api } from '../../api';
+import { useLibraryFilter } from '../LibraryFilter';
 
 /**
  * Kazanım paketi onayı (owner, 3 Dec 2026: "kazanım bazında önizle, tek tıkla onayla"). One outcome's waiting game
@@ -27,6 +28,8 @@ export function BundleReview({ onError, onNotice }: { onError: (m: string) => vo
   const [problems, setProblems] = useState<Record<string, string>>({});
   const load = async () => { try { const r = await api<any>(`/api/reporting/universe/bundles${grade ? `?gradeLevel=${grade}` : ''}`); setBundles(r.bundles || []); } catch (e: any) { onError(e.message); setBundles([]); } };
   useEffect(() => { void load(); }, [grade]);
+  // owner, 15 Dec 2026: the approval place filters by subject too (the grade is asked of the server above)
+  const lib = useLibraryFilter(bundles, (b: any) => ({ grade: b.outcome.gradeLevel, subject: b.outcome.subjectName || null, text: `${b.outcome.code} ${b.outcome.title}` }), 'oyun-onay');
   const openBundle = (b: any) => { setOpen(open === b.outcome.id ? '' : b.outcome.id); setKeep(Object.fromEntries(b.items.map((i: any) => [i.id, true]))); setProblems({}); };
   const decide = async (b: any) => {
     setBusy(true); onError(''); setProblems({});
@@ -41,7 +44,8 @@ export function BundleReview({ onError, onNotice }: { onError: (m: string) => vo
       <div><h2 style={{ margin: 0 }}>Kazanım paketleri</h2><p className="muted" style={{ margin: '4px 0 0' }}>Bir kazanımın onay bekleyen bütün oyun etkinlikleri cevaplarıyla birlikte. İşaretli olanlar onaylanır, işareti kaldırılanlar reddedilir.</p></div>
       <label>Sınıf<select value={grade} onChange={(e) => setGrade(e.target.value)}><option value="">Hepsi</option>{[4, 5, 6, 7, 8, 9, 10, 11, 12].map((g) => <option key={g} value={g}>{g}. sınıf</option>)}</select></label>
     </div>
-    {!bundles ? <p className="muted">Yükleniyor…</p> : !bundles.length ? <p className="muted">Onay bekleyen kazanım paketi yok.</p> : bundles.map((b) => <div key={b.outcome.id} style={{ display: 'grid', gap: 8, paddingTop: 10, borderTop: '1px solid var(--border,#e5e7eb)' }}>
+    {bundles && bundles.length > 0 && lib.bar}
+    {!bundles ? <p className="muted">Yükleniyor…</p> : !bundles.length ? <p className="muted">Onay bekleyen kazanım paketi yok.</p> : lib.shown.map((b: any) => <div key={b.outcome.id} style={{ display: 'grid', gap: 8, paddingTop: 10, borderTop: '1px solid var(--border,#e5e7eb)' }}>
       <div style={{ display: 'flex', gap: 8, justifyContent: 'space-between', flexWrap: 'wrap', alignItems: 'center' }}>
         <span><strong>{b.outcome.code}</strong> · {b.outcome.title} <span className="muted">· {b.outcome.gradeLevel}. sınıf {b.outcome.subjectName}</span></span>
         <button type="button" className={open === b.outcome.id ? 'ghost' : 'secondary'} onClick={() => openBundle(b)}>{open === b.outcome.id ? 'Kapat' : `${b.items.length} etkinliği incele`}</button>
