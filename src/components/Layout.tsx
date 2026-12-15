@@ -121,6 +121,7 @@ const groupedNav: Record<GroupedRole, NavGroup[]> = {
       ]},
       {to:'/exam-center',label:'Sınavlar',icon:ClipboardCheck,children:[
         {to:'/exams',label:'Sınav Listesi',icon:ClipboardCheck},
+        {to:'/cevap-anahtarlari',label:'Cevap Anahtarları',icon:KeyRound},
         {to:'/opticals',label:'Optik Form Ağacı',icon:ScanLine},
       ]},
       {to:'/reports',label:'Raporlar',icon:BarChart3,children:[
@@ -189,7 +190,7 @@ const nav: Record<Role, NavItem[]> = {
     { to: '/attendance', label: 'Yoklama', icon: UserCheck }, { to: '/assignments', label: 'Ödev Merkezi', icon: BookOpenCheck, feature:'ASSIGNMENTS' },
   ],
   STUDENT: [
-    { to: '/', label: 'Ana Sayfa', icon: Home }, { to: '/attendance', label: 'Yoklama', icon: UserCheck }, { to: '/calendar', label: 'Takvimim', icon: CalendarDays }, { to: '/nibiru', label: 'Nibiru', icon: NibiruNavIcon }, { to: '/evren', label: 'Öğrenme Evreni', icon: Orbit, feature:'LEARNING_UNIVERSE' }, { to: '/question-practice', label: 'Soru Çöz', icon: ListChecks,feature:'QUESTION_BANK' }, { to: '/academic-target', label: 'Hedeflerim', icon: Target }, { to: '/assignments', label: 'Ödevlerim', icon: BookOpenCheck, feature:'ASSIGNMENTS' }, { to: '/my-books', label: 'Benim Kitaplarım', icon: BookOpenCheck }, { to: '/student-growth', label: 'Gelişim & Recovery', icon: Target,feature:'LEARNING_GRAPH' }, { to: '/rehberligim', label: 'Rehberliğim', icon: CalendarRange }, { to: '/rehberime-yaz', label: 'Rehberime Yaz', icon: MessageCircle }, { to: '/my-results', label: 'Sonuçlarım', icon: ClipboardCheck }, { to: '/karne', label: 'Karnem', icon: ClipboardList }, { to: '/wrong-answers', label: 'Yanlış / Boş Sorularım', icon: ListChecks }, { to: '/worksheets', label: 'Föylerim', icon: BookOpenCheck }, { to: '/notifications', label: 'Bildirimler', icon: Bell }, { to: '/profile', label: 'Profil', icon: UserRound },
+    { to: '/', label: 'Ana Sayfa', icon: Home }, { to: '/attendance', label: 'Yoklama', icon: UserCheck }, { to: '/calendar', label: 'Takvimim', icon: CalendarDays }, { to: '/nibiru', label: 'Nibiru', icon: NibiruNavIcon }, { to: '/evren', label: 'Öğrenme Evreni', icon: Orbit, feature:'LEARNING_UNIVERSE' }, { to: '/question-practice', label: 'Soru Çöz', icon: ListChecks,feature:'QUESTION_BANK' }, { to: '/cevap-anahtarlari', label: 'Cevap Anahtarları', icon: KeyRound }, { to: '/academic-target', label: 'Hedeflerim', icon: Target }, { to: '/assignments', label: 'Ödevlerim', icon: BookOpenCheck, feature:'ASSIGNMENTS' }, { to: '/my-books', label: 'Benim Kitaplarım', icon: BookOpenCheck }, { to: '/student-growth', label: 'Gelişim & Recovery', icon: Target,feature:'LEARNING_GRAPH' }, { to: '/rehberligim', label: 'Rehberliğim', icon: CalendarRange }, { to: '/rehberime-yaz', label: 'Rehberime Yaz', icon: MessageCircle }, { to: '/my-results', label: 'Sonuçlarım', icon: ClipboardCheck }, { to: '/karne', label: 'Karnem', icon: ClipboardList }, { to: '/wrong-answers', label: 'Yanlış / Boş Sorularım', icon: ListChecks }, { to: '/worksheets', label: 'Föylerim', icon: BookOpenCheck }, { to: '/notifications', label: 'Bildirimler', icon: Bell }, { to: '/profile', label: 'Profil', icon: UserRound },
   ],
   PARENT: [
     { to: '/', label: 'Ana Sayfa', icon: Home }, { to: '/attendance', label: 'Yoklama', icon: UserCheck }, { to: '/calendar', label: 'Takvimim', icon: CalendarDays }, { to: '/nibiru', label: 'Nibiru', icon: NibiruNavIcon }, { to: '/children', label: 'Çocuklarım', icon: UserRoundCheck }, { to: '/haftalik-program', label: 'Haftalık Program', icon: CalendarRange }, { to: '/ekran-gunlugum', label: 'Ekran Günlüğü', icon: Activity }, { to: '/rehberime-yaz', label: 'Rehber Öğretmeni', icon: MessageCircle }, { to: '/weekly-summary', label: 'Haftalık Özet', icon: CalendarDays }, { to: '/karne', label: 'Karne', icon: ClipboardList }, { to: '/reports', label: 'Gelişim', icon: BarChart3 }, { to: '/notifications', label: 'Bildirimler', icon: Bell }, { to: '/profile', label: 'Profil', icon: UserRound },
@@ -223,6 +224,7 @@ const staffGroupedNav: Record<StaffGroupedRole, NavGroup[]> = {
         {to:'/oyunlar',label:'Oyunlar',icon:Gamepad2,feature:'LEARNING_UNIVERSE'},
       ]},
       {to:'/exams',label:'Sınavlar',icon:ClipboardCheck,children:[
+        {to:'/cevap-anahtarlari',label:'Cevap Anahtarları',icon:KeyRound},
         {to:'/written-scenarios',label:'Ortak Yazılı',icon:FileText},
         {to:'/written-rubrics',label:'Yazılı Rubrikleri',icon:ListChecks},
         {to:'/written-papers',label:'Yazılı Kâğıtları',icon:FileText},
@@ -286,6 +288,7 @@ const staffGroupedNav: Record<StaffGroupedRole, NavGroup[]> = {
         {to:'/oyunlar',label:'Oyunlar',icon:Gamepad2,feature:'LEARNING_UNIVERSE'},
       ]},
       {to:'/exams',label:'Sınavlar',icon:ClipboardCheck,children:[
+        {to:'/cevap-anahtarlari',label:'Cevap Anahtarları',icon:KeyRound},
         {to:'/written-scenarios',label:'Ortak Yazılı',icon:FileText},
       ]},
       {to:'/kazanim-destek',label:'Kazanım Desteği',icon:LifeBuoy,children:[
