@@ -48,10 +48,10 @@ export function OutcomeVideos() {
 
   return <div className="ov">
     <div className="page-head"><div><span className="eyebrow">İçerik</span><h1>Kazanım Videoları</h1>
-      <p className="muted">Bir kazanıma bağlı kısa YouTube videoları ve kesitleri soru havuzunda ortak kullanılır. Öğrenci hazır olan seçeneklerden birini seçer.</p></div></div>
+      <p className="muted">{user?.role === 'SUPER_ADMIN' ? 'Bir kazanıma bağlı kısa YouTube videoları ve kesitleri soru havuzunda ortak kullanılır. Öğrenci hazır olan seçeneklerden birini seçer.' : 'Derslerinizin kazanımları ve öğrencinin göreceği video. Uygun değilse kaldırın ya da okulunuzun videosunu ekleyin.'}</p></div></div>
     {error && <div className="alert error" role="alert">{error}</div>}{notice && <div className="alert success">{notice}</div>}
 
-    {st && <div className="ov-stats">
+    {st && user?.role === 'SUPER_ADMIN' && <div className="ov-stats">
       <div><b>{st.found}</b><span>otomatik bölüm bulundu</span><small>toplam {st.total} kazanım</small></div>
       <div><b>{st.waiting}</b><span>aramada sırada</span><small>{st.missed} kazanımda henüz bulunamadı</small></div>
       <div><b>{st.today.searches}/{st.today.searchCap}</b><span>bugünkü YouTube araması</span><small>ücretsiz kota</small></div>
@@ -59,7 +59,7 @@ export function OutcomeVideos() {
       {!st.youtube && <div className="warn"><b>YouTube kapalı</b><span>YouTube API anahtarı tanımlı değil</span></div>}
     </div>}
 
-    <details className="ov-coverage" onToggle={(e) => { if ((e.target as HTMLDetailsElement).open && !cov) void loadCoverage(); }}>
+    {user?.role === 'SUPER_ADMIN' && <details className="ov-coverage" onToggle={(e) => { if ((e.target as HTMLDetailsElement).open && !cov) void loadCoverage(); }}>
       <summary>Kapsam: sınıf ve derse göre video durumu</summary>
       {cov && <div className="ov-table"><table><thead><tr><th>Program</th><th>Sınıf</th><th>Ders</th><th>Kazanım</th><th>0 seçenek</th><th>1–3 seçenek</th><th>4–5 seçenek</th>{user?.role === 'SUPER_ADMIN' && <th>Toplu arama</th>}</tr></thead>
         <tbody>{cov.map(r => <tr key={JSON.stringify([r.academicYear,r.programVersion,r.grade,r.subject])}><td>{r.academicYear} · {r.programVersion}</td><td>{r.grade}</td><td>{r.subject}</td><td>{r.total}</td><td>{r.none}</td><td>{r.partial}</td><td>{r.ready}</td>{user?.role === 'SUPER_ADMIN' && <td>{r.subjectId && r.total > r.ready && <button type="button" disabled={busy || !st?.youtube} onClick={() => void act(async () => {
@@ -67,10 +67,10 @@ export function OutcomeVideos() {
           await loadCoverage();
         }, 'Eksik kazanımlar arama sırasına alındı.')}>Eksikleri sıraya al</button>}</td>}</tr>)}</tbody></table></div>}
       {cov && !cov.length && <div className="empty">Kazanım yok.</div>}
-    </details>
+    </details>}
 
     <form className="ov-filters" onSubmit={(e) => { e.preventDefault(); void load(); }}>
-      <label>Sınıf<select value={f.grade} onChange={(e) => setF({ ...f, grade: e.target.value })}><option value="">Tümü</option>{Array.from({ length: 12 }, (_, k) => k + 1).map((g) => <option key={g} value={g}>{g}. sınıf</option>)}</select></label>
+      <label>Sınıf<select value={f.grade} onChange={(e) => setF({ ...f, grade: e.target.value })}><option value="">Tümü</option>{(data?.grades || Array.from({ length: 12 }, (_, k) => k + 1)).map((g: number) => <option key={g} value={g}>{g}. sınıf</option>)}</select></label>
       <label>Ders<select value={f.subjectId} onChange={(e) => setF({ ...f, subjectId: e.target.value })}><option value="">Tümü</option>{(data?.subjects || []).map((s: any) => <option key={s.id} value={s.id}>{s.name}</option>)}</select></label>
       <label>Göster<select value={f.filter} onChange={(e) => setF({ ...f, filter: e.target.value })}><option value="all">Tüm kazanımlar</option><option value="auto">Otomatik videosu olanlar</option><option value="reported">Öğrencinin bildirdikleri</option><option value="none">Videosu olmayanlar</option></select></label>
       <label className="grow">Ara<input value={f.q} placeholder="Kazanım kodu ya da metni" onChange={(e) => setF({ ...f, q: e.target.value })} /></label>
@@ -87,8 +87,8 @@ export function OutcomeVideos() {
           <span className={`ov-chip ${shown.kind.toLowerCase()}`}>{shown.kind === 'SYSTEM' ? 'Sistem videosu' : shown.kind === 'TEACHER' ? 'Okulunuzun videosu' : 'Otomatik YouTube bölümü'}</span>
           <span className="ov-title">{shown.title}</span>
           {shown.kind !== 'SYSTEM' && (shown as any).end != null && <small>{mmss((shown as any).start)}–{mmss((shown as any).end)}</small>}
-          {shown.kind === 'AUTO' && <small>{o.auto.channel ? `${o.auto.channel} · ` : ''}{METHOD[o.auto.method] || ''}{o.auto.reports ? ` · ${o.auto.reports} öğrenci “konuyla ilgili değil” dedi` : ''}</small>}
-        </div> : <div className="ov-video none"><span className="ov-chip none">Video yok</span><small>{o.search ? SEARCH[o.search.status] || o.search.status : 'Henüz aranmadı; sırası gelince aranacak'}</small></div>}
+          {shown.kind === 'AUTO' && <small>{o.auto.channel ? `${o.auto.channel}` : ''}{user?.role === 'SUPER_ADMIN' && METHOD[o.auto.method] ? ` · ${METHOD[o.auto.method]}` : ''}{o.auto.reports ? ` · ${o.auto.reports} öğrenci “konuyla ilgili değil” dedi` : ''}</small>}
+        </div> : <div className="ov-video none"><span className="ov-chip none">Video yok</span><small>{user?.role === 'SUPER_ADMIN' ? (o.search ? SEARCH[o.search.status] || o.search.status : 'Henüz aranmadı; sırası gelince aranacak') : 'Bu kazanım için henüz video yok.'}</small></div>}
         {o.teacher && o.auto && <small className="muted">Okulunuzun videosu otomatik bölümün yerine gösteriliyor.</small>}
         <div className="ov-actions">
           {embed && <button type="button" onClick={() => setWatch(watch === o.id ? null : o.id)}>{watch === o.id ? 'Kapat' : 'İzle'}</button>}
