@@ -1,7 +1,8 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useNavigate, useParams } from 'react-router-dom';
 import { api } from '../api';
 import { useAuth } from '../auth';
+import { Immersive } from '../components/livebook/Immersive';
 import { LabFrame } from '../components/livebook/LabFrame';
 import { LiveBookReader, type PublicBook, type ReaderHandle, type TapResult } from '../components/livebook/LiveBookReader';
 import { setSound, soundOn, unlockAudio } from '../components/livebook/sounds';
@@ -44,6 +45,33 @@ export function LiveBookPlay() {
   const back = user?.role === 'STUDENT' ? '/notifications' : '/canli-kitaplar';
   const [labDone, setLabDone] = useState(false);
   const atEnd = book?.book.lab ? labDone : page[1] > 0 && page[0] >= page[1] - 2;
+  // owner, 15 Dec 2026: the book and the lab open over the whole screen. A student leaves to where they came from;
+  // staff close the cover and find the approve / assign / report boxes on the page under it.
+  const navigate = useNavigate();
+  const [cover, setCover] = useState(true);
+  const leave = () => { if (user?.role === 'STUDENT') navigate(back); else setCover(false); };
+  const kind = book?.book.lab ? 'Keşif Lab' : 'Canlı Kitap';
+  const soundBtn = <button type="button" className="imm-btn" onClick={() => { const v = !sound; setSound(v); setSoundState(v); if (v) unlockAudio(); }} aria-pressed={sound}>{sound ? '🔊' : '🔇'}<span> Ses</span></button>;
+  const done = summary && <div className="imm-note" role="status">{book?.book.lab ? 'Laboratuvar bitti!' : 'Kitap bitti!'} {summary.done}/{summary.tasks} görevi tamamladın{user?.role === 'STUDENT' ? `, ${summary.firstTry} tanesini ilk denemede buldun. +${summary.xp} XP` : ' (önizleme: karneye yazılmaz)'}.
+    <div style={{ marginTop: 8 }}><button type="button" className="imm-btn primary" onClick={leave}>Tamam</button></div></div>;
+  if (book && cover) return <Immersive theme={book.book.lab ? 'lab' : 'book'} eyebrow={`${kind} · ${book.outcome.code}${book.due ? ` · teslim ${book.due.split('-').reverse().join('.')}` : ''}`} title={book.title}
+    onClose={leave} closeLabel={user?.role === 'STUDENT' ? 'Çık' : 'Kapat'} tools={book.book.lab ? undefined : soundBtn}>
+    {error && <div className="imm-note" role="alert">{error}</div>}
+    {book.book.lab ? <>
+      <LabFrame fill book={book.book} onTap={onTap} onAllDone={() => setLabDone(true)} />
+      {atEnd && !summary && <div className="imm-dock"><button type="button" className="imm-btn primary" onClick={finish}>Laboratuvarı bitir ✓</button></div>}
+    </> : <>
+      <LiveBookReader ref={reader} book={book.book} name={firstName} onTap={onTap} onPage={(i, n) => setPage([i, n])} />
+      <div className="lb-hint">Sayfayı köşesinden tutup çek · resimlere dokun</div>
+      <div className="lb-nav">
+        <button onClick={() => reader.current?.prev()} aria-label="Önceki sayfa">←<span className="lb-wide"> Önceki</span></button>
+        <span>{page[1] ? `${page[0] + 1} / ${page[1]}` : ''}</span>
+        <button onClick={() => reader.current?.next()} aria-label="Sonraki sayfa"><span className="lb-wide">Sonraki </span>→</button>
+        {atEnd && !summary && <button className="primary" onClick={finish}>Kitabı bitir ✓</button>}
+      </div>
+    </>}
+    {done}
+  </Immersive>;
 
   return <div className="page" style={{ display: 'grid', gap: 14, maxWidth: 1180, margin: '0 auto' }}>
     <div className="page-head"><div><span className="eyebrow">{book?.book.lab ? 'Keşif Lab' : 'Canlı Kitap'}{book ? ` · ${book.outcome.code}` : ''}{book?.due ? ` · teslim ${book.due.split('-').reverse().join('.')}` : ''}</span><h1>{book?.title || 'Kitap'}</h1>
@@ -53,6 +81,7 @@ export function LiveBookPlay() {
     {book?.canApprove && <div className="alert" role="status" style={{ display: 'flex', gap: 12, alignItems: 'center', flexWrap: 'wrap' }}>
       <span>Bu kitap incelemede. Önizleyip uygunsa onaylayın; onaydan sonra öğretmenler sınıflarına ödev olarak verebilir.</span>
       <button className="primary" onClick={approve}>Onayla</button></div>}
+    {book && <div><button type="button" className="primary" onClick={() => setCover(true)}>{book.book.lab ? 'Laboratuvarı tam ekranda aç' : 'Kitabı tam ekranda aç'}</button></div>}
     {book?.canAssign && <AssignBox bookId={book.id} />}
     {book && user?.role !== 'STUDENT' && book.status === 'APPROVED' && <ReportBox bookId={book.id} />}
     {book?.book.lab && <div style={{ display: 'grid', gap: 10 }}>

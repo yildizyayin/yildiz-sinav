@@ -16,7 +16,8 @@
 *{box-sizing:border-box}
 html,body{height:100%;margin:0}
 body{background:#0b1030;color:var(--ink);font:700 15px/1.45 Nunito,system-ui,sans-serif;overflow:hidden}
-#app{position:fixed;inset:0;display:grid;grid-template-rows:auto 1fr}
+#app{position:fixed;inset:0;display:grid;grid-template-rows:auto 1fr;grid-template-columns:minmax(0,1fr)}
+header>*,.tabs{min-width:0}
 header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:calc(env(safe-area-inset-top,0px) + 10px) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));background:linear-gradient(#0b1030,rgba(11,16,48,.0));z-index:3}
 header h1{font:800 clamp(20px,2.4vw,28px)/1 "Baloo 2",sans-serif;margin:0;letter-spacing:-.01em}
 header .tag{font-size:12px;color:var(--muted)}
@@ -45,7 +46,31 @@ header .tag{font-size:12px;color:var(--muted)}
 #hint{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);transform:translateX(-50%);font-size:12px;color:var(--muted);background:rgba(10,14,40,.6);padding:6px 12px;border-radius:999px;pointer-events:none;white-space:nowrap}
 #load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;color:var(--muted);z-index:4;background:#0b1030}
 #fallback{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:24px;text-align:center;z-index:5;background:#0b1030}
-@media (max-width:760px){#card{left:12px;right:12px;width:auto;top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);max-height:40%}#hint{display:none}header .tag{display:none}}
+/* telefon (owner, 15 Dec 2026: "mobilde webde ki gibi özellikler yokmuş gibi duruyor"): sekmeler tek sırada kayar,
+   bilgi kartı aşağıda açılır-kapanır bir panel; model döndürülürken panel küçülür, tutamaca dokununca açılır */
+#card .grab{display:none}
+@media (max-width:760px){
+ header{gap:8px;padding-bottom:6px}
+ .tabs{flex-wrap:nowrap;overflow-x:auto;margin-left:0;width:100%;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+ .tabs::-webkit-scrollbar{display:none}
+ .tabs button{flex:none;padding:9px 16px}
+ #card{left:10px;right:10px;width:auto;top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);max-height:46%;padding:10px 14px 14px;transition:max-height .25s}
+ #card .grab{display:flex;justify-content:center;align-items:center;gap:8px;width:100%;border:0;background:none;color:var(--muted);font:800 12px Nunito;padding:0 0 6px;cursor:pointer}
+ #card .grab i{display:block;width:44px;height:5px;border-radius:3px;background:rgba(255,255,255,.35)}
+ #card.min{max-height:76px;overflow:hidden}
+ #card.min>:not(.grab):not(.k):not(h2){display:none}
+ #card h2{font-size:20px}
+ header .tag{display:none}
+ #hint{white-space:normal;text-align:center;width:max-content;max-width:90%;bottom:auto;top:8px;transition:opacity .6s}
+}
+@media (max-height:520px) and (orientation:landscape){
+ header{padding-top:6px;padding-bottom:4px}header h1{font-size:18px}
+ #card{left:auto;right:max(10px,env(safe-area-inset-right,0px));top:8px;bottom:8px;width:min(44%,380px);max-height:none}
+ #card.min{max-height:76px;bottom:auto}
+}
+html.embedded header h1,html.embedded header .tag{display:none}
+html.embedded header{padding-top:8px}
+html.embedded .tabs{margin-left:0}
 </style>
 
 <div id="app">
@@ -229,12 +254,18 @@ function picked(p){if(mode==='kesfet'||mode==='kesit'){$('#info').innerHTML=`<h2
 function onPick(k){if(mode==='gorev')return gorevPick(k);const p=PART[k];if(!p)return;highlight(k);if(mode==='kesfet'||mode==='kesit'||mode==='dolasim'){const box=$('#info');if(box)box.innerHTML=`<div class="k">${p.c==='red'?'temiz kan':p.c==='blue'?'kirli kan':''}</div><h2>${p.n}</h2><p>${p.d}</p>`;showLabels([k]);snd.tap()}}
 /* ---------- modlar ---------- */
 let mode='kesfet';const card=$('#card');
+if(window.parent!==window)document.documentElement.classList.add('embedded');
+const phone=()=>matchMedia('(max-width:760px), (max-height:520px) and (orientation:landscape)').matches;
+const grabLabel=()=>card.classList.contains('min')?'Bilgiyi aç ▲':'Küçült ▼';
+function ensureGrab(){if(card.firstElementChild&&card.firstElementChild.classList.contains('grab')){card.firstElementChild.lastChild.textContent=grabLabel();return}const b=document.createElement('button');b.type='button';b.className='grab';b.setAttribute('aria-label','Bilgi kartını aç veya küçült');b.innerHTML='<i></i><span></span>';b.lastChild.textContent=grabLabel();b.onclick=()=>{card.classList.toggle('min');ensureGrab()};card.prepend(b)}
+new MutationObserver(()=>ensureGrab()).observe(card,{childList:true});
+function openCard(){if(card.classList.contains('min')){card.classList.remove('min');ensureGrab()}}
 const ALL=['RA','RV','LA','LV','aort','pulmart','pulmven','svc','ivc','lung','body'];
 function setTransparent(on){const op=on?.38:1;[vent,RA,LA,raAur,laAur].forEach(m=>{m.material.transparent=on;m.material.opacity=op;m.material.depthWrite=!on});vessels.forEach(m=>{m.material.opacity=on?.5:1;m.material.transparent=true;m.material.depthWrite=!on})}
 function setCut(on){[vent,RA,LA,raAur,laAur,...heart.children.filter(c=>c.geometry&&c.geometry.type==='TubeGeometry')].forEach(m=>{m.material.clippingPlanes=on?[clipPlane]:[];m.material.needsUpdate=true});stencils.forEach(m=>m.visible=on);capMesh.visible=on;Object.values(cav).forEach(m=>m.visible=on);valves.forEach(m=>m.visible=on)}
 function frame(target,dist){const tall=camera.aspect<.8;camGoal={t:tall?target.clone().add(V(0,-.9*dist/6,0)):target,d:dist*(tall?1.45:1)}}let camGoal=null;
 const LEGEND='<div class="legend"><span><i style="background:#ff2b3a"></i>temiz kan</span><span><i style="background:#4a74ff"></i>kirli kan</span></div>';
-function setMode(m){mode=m;[...$('#tabs').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));highlight(null);setCut(m==='kesit');setTransparent(m==='dolasim'||m==='yolculuk');cells.visible=m==='dolasim';hero.visible=m==='yolculuk';
+function setMode(m){mode=m;openCard();[...$('#tabs').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));highlight(null);setCut(m==='kesit');setTransparent(m==='dolasim'||m==='yolculuk');cells.visible=m==='dolasim';hero.visible=m==='yolculuk';
  if(m==='kesfet'){frame(V(0,.4,0),6.2);showLabels(['RA','RV','LA','LV','aort']);card.innerHTML=`<div class="k">Keşfet</div><h2>Kalbimiz</h2><div id="info"><p>Kalp, kanı bütün vücuda pompalayan güçlü bir kastır. Dört odacığı vardır: üstte iki kulakçık, altta iki karıncık.</p><p>Modeli döndür, bir parçaya dokun.</p></div>${LEGEND}<div class="row"><button class="btn" id="bt">${beatSound?'Kalp sesi: açık':'Kalp sesi: kapalı'}</button></div>`;$('#bt').onclick=e=>{beatSound=!beatSound;ac();e.target.textContent=beatSound?'Kalp sesi: açık':'Kalp sesi: kapalı'}}
  if(m==='kesit'){frame(V(0,.3,0),5);showLabels(['RA','RV','LA','LV']);card.innerHTML=`<div class="k">Kesit</div><h2>Dört odacık</h2><div id="info"><p>Kalbin ön yarısını kestik. Sağ ve sol taraf arasındaki kalın duvar, temiz ve kirli kanın karışmasını önler.</p><p>Beyaz halkalar kapakçıklar: kanın geri kaçmasını önler. Bir halkaya dokun.</p></div><div class="legend"><span><i style="background:#5a0f1a"></i>sol taraf: temiz kan</span><span><i style="background:#3a2a6a"></i>sağ taraf: kirli kan</span></div>`}
  if(m==='dolasim'){frame(V(0,-.2,0),10.5);showLabels(['lung','body','aort','pulmart']);card.innerHTML=`<div class="k">Dolaşım</div><h2>İki dolaşım, tek kalp</h2><div id="info"><p><b>Küçük kan dolaşımı:</b> kalp → akciğerler → kalp. Kan temizlenir.</p><p><b>Büyük kan dolaşımı:</b> kalp → vücut → kalp. Hücrelere oksijen ve besin taşınır.</p></div>${LEGEND}<div class="row"><button class="btn" id="fast">Hızlı</button><button class="btn" id="slow">Yavaş</button></div>`;$('#fast').onclick=()=>flowSpeed=.06;$('#slow').onclick=()=>flowSpeed=.02}
@@ -260,7 +291,7 @@ addEventListener('message',e=>{if(e.origin!==location.origin||!e.data||e.data.sr
  if(d.type==='result'){waiting=false;const k=d.part;if(d.correct){if(first)score++;first=true;highlight(k);showLabels([k]);snd.ok();gi++;setTimeout(()=>{highlight(null);showLabels([]);renderGorev(esc(d.message||('Doğru! '+(PART[k]?PART[k].n:''))),'ok')},900)}
   else{first=false;snd.no();showLabels([k]);const fb=$('#gfb');if(fb){fb.className='fb no';fb.textContent=d.message||('Bu '+(PART[k]?PART[k].n:'')+'. Bir daha dene!')}}}});
 function esc(t){return String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-function renderGorev(msg='',cls=''){
+function renderGorev(msg='',cls=''){openCard();
  if(!EMBED||!TASKS.length){card.innerHTML=`<div class="k">Görev</div><h2>Görevler ANUNEX'te</h2><p>Görevleri öğretmenin verdiği ödevden açtığında burada çözersin.</p>`;return}
  if(gi>=TASKS.length){card.innerHTML=`<div class="k">Görev</div><h2>Tebrikler! 🎉</h2><p>Bütün görevleri buldun. Bitirmek için aşağıdaki <b>Laboratuvarı bitir</b> düğmesine bas.</p>`;post({type:'all-done'});return}
  const t=TASKS[gi];card.innerHTML=`<div class="k">Görev ${gi+1}/${TASKS.length}</div><h2>${esc(t.prompt)}</h2><p>Modeli döndür ve doğru parçaya dokun.</p><div class="fb ${cls}" id="gfb">${msg}</div>${t.hint?'<div class="row"><button class="btn" id="ip">İpucu</button></div>':''}`;
@@ -283,7 +314,8 @@ function tick(now){requestAnimationFrame(tick);if(!visible)return;const dt=Math.
  if(camGoal){controls.target.lerp(camGoal.t,.08);const dir=camera.position.clone().sub(controls.target).normalize();const d=camera.position.distanceTo(controls.target);const nd=d+(camGoal.d-d)*.08;camera.position.copy(controls.target).add(dir.multiplyScalar(nd));if(Math.abs(nd-camGoal.d)<.02&&controls.target.distanceTo(camGoal.t)<.01)camGoal=null}
  controls.update();renderer.render(scene,camera);placeLabels()}
 canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();$('#fallback').style.display='flex'});
-controls.addEventListener('start',()=>{camGoal=null;$('#hint').style.opacity=0});
+controls.addEventListener('start',()=>{camGoal=null;$('#hint').style.opacity=0;if(phone()&&mode!=='gorev'&&!card.classList.contains('min')){card.classList.add('min');ensureGrab()}});
+if(matchMedia('(pointer:coarse)').matches){$('#hint').textContent='Parmağınla döndür · iki parmakla yakınlaştır · parçaya dokun';setTimeout(()=>{$('#hint').style.opacity=0},6000)}
 setMode('kesfet');$('#load').style.display='none';requestAnimationFrame(tick);
 window.__lab={setMode,go,onPick,STEPS};
 })();
