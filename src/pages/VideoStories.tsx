@@ -4,6 +4,7 @@ import { api } from '../api';
 import { useAuth } from '../auth';
 import { AssignStory, StoryAssignmentList, StoryRequests } from '../components/nibiru/StoryAssignments';
 import { StyleReport } from '../components/videostory/StyleReport';
+import { useLibraryFilter } from '../components/LibraryFilter';
 
 /**
  * Videolu Hikâyeler, for staff (owner, 1 Dec 2026). The stories of each grade, a preview, and how the teacher's own
@@ -25,6 +26,7 @@ export function VideoStories() {
   const [error, setError] = useState('');
   const [styles, setStyles] = useState(false);
   useEffect(() => { api<any>('/api/video-stories').then((r) => setStories(r.stories || [])).catch((e) => setError(e?.message || 'Yüklenemedi.')); }, []);
+  const lib = useLibraryFilter(stories, (x: any) => ({ grade: x.gradeLevel, subject: x.subject, text: `${x.title} ${x.outcome?.code} ${x.outcome?.title} ${x.styleLabel || ''}` }), 'video-hikayeler');
   return <div className="page" style={{ display: 'grid', gap: 16 }}>
     <div className="page-head"><div><span className="eyebrow">Öğrenme Evreni</span><h1>Videolu Hikâyeler</h1>
       <p className="muted" style={{ margin: 0 }}>Kazanım videosu durur, öğrenciye soru sorar; öğrencinin seçimleri hikâyeyi değiştirir. Fen hikâyelerini öğrenci tek başına açamaz: Nibiru zorlandığı ya da kaçırdığı konuda çalışma açar, öğretmen ödev olarak verir ya da öğrenci ister ve öğretmen onaylar.</p></div></div>
@@ -35,12 +37,13 @@ export function VideoStories() {
     {teacher && assign && stories?.some((s) => s.id === assign) && <AssignStory story={stories.find((s) => s.id === assign)!} onDone={() => setRefresh((n) => n + 1)} onClose={() => setAssign('')} />}
     {teacher && <StoryAssignmentList refresh={refresh} openId={params.get('odev')} />}
     {params.get('outcome') && stories && !stories.some((x) => x.status === 'APPROVED' && x.outcome?.code === params.get('outcome')) && <div className="alert" role="status">{params.get('outcome')} kazanımının henüz onaylı hikâyesi yok.</div>}
-    {!stories ? <p className="muted">Yükleniyor…</p> : !stories.length ? <p className="muted">Henüz hikâye yok.</p>
-      : <div style={{ display: 'grid', gap: 14, gridTemplateColumns: 'repeat(auto-fill,minmax(300px,1fr))' }}>{stories.map((s) => <article key={s.id} className="panel" style={{ display: 'grid', gap: 10, padding: 0, overflow: 'hidden' }}>
+    {stories && stories.length > 0 && lib.bar}
+    {!stories ? <p className="muted">Yükleniyor…</p> : !stories.length ? <p className="muted">Henüz hikâye yok.</p> : !lib.shown.length ? <p className="muted">Bu sınıf ve derste hikâye yok.</p>
+      : <div style={{ display: 'grid', gap: 14, gridTemplateColumns: 'repeat(auto-fill,minmax(300px,1fr))' }}>{lib.shown.map((s: any) => <article key={s.id} className="panel" style={{ display: 'grid', gap: 10, padding: 0, overflow: 'hidden' }}>
         {s.poster && <img src={s.poster} alt="" style={{ width: '100%', aspectRatio: '16/9', objectFit: 'cover', display: 'block' }} />}
         <div style={{ display: 'grid', gap: 8, padding: '0 16px 16px' }}>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}><strong style={{ fontSize: 18 }}>{s.title}</strong>{s.status !== 'APPROVED' && <span className="status warn">İnceleme bekliyor</span>}</div>
-          <span className="muted">{s.gradeLevel}. sınıf · {s.outcome.code} · {s.styleLabel} · {s.minutes} dk · {s.questions} soru</span>
+          <span className="muted">{s.gradeLevel}. sınıf{s.subject ? ` · ${s.subject}` : ''} · {s.outcome.code} · {s.styleLabel} · {s.minutes} dk · {s.questions} soru</span>
           <span style={{ fontSize: 14 }}>{s.outcome.title}</span>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}><Link className="primary" to={`/hikaye/${encodeURIComponent(s.id)}`}>{s.status === 'APPROVED' ? 'İzle' : 'İzle ve onayla'}</Link>
             {teacher && s.status === 'APPROVED' && <button type="button" className="primary" onClick={() => setAssign(s.id)}>Ödev ver</button>}

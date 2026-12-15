@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useState } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { api } from '../api';
 
 /**
@@ -28,6 +29,9 @@ export function UniverseTasksStaff() {
     void loadTasks();
     if (classId) api<any>(`/api/reporting/universe/task-outcomes?classId=${encodeURIComponent(classId)}`).then(setCatalog).catch((e) => setError(e.message));
   }, [classId]); // eslint-disable-line react-hooks/exhaustive-deps
+  // owner, 15 Dec 2026: "Sınıfa görev ver" on the games page arrives here with the outcome already chosen
+  const [params] = useSearchParams();
+  useEffect(() => { const want = params.get('kazanim'); if (want && catalog?.outcomes?.some((o: any) => o.id === want)) setOutcomeId(want); }, [catalog, params]);
   const shown = useMemo(() => {
     const f = filter.trim().toLocaleLowerCase('tr-TR');
     return (catalog?.outcomes || []).filter((o: any) => !f || `${o.code} ${o.title} ${o.topic || ''} ${o.subjectName}`.toLocaleLowerCase('tr-TR').includes(f));

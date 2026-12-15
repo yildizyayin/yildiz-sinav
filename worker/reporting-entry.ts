@@ -647,6 +647,17 @@ async function universeContents(request:Request,env:Env,user:AuthUser,url:URL):P
     if(tm&&request.method==='POST'){const r=await updateTemplate(env,user,tm[1],await request.json().catch(()=>({})));return r.ok?json({ok:true}):apiError(r.status,r.code,r.message)}
     return apiError(405,'METHOD_NOT_ALLOWED','Bu yöntem desteklenmiyor.');
   }
+  /* owner 15 Dec 2026: "oyunların göründüğü bir yer yok sadece onay yeri var … filtreleme sınıf ve ders bazlı olmalı en azından
+     rehber veya öğretmen ona uygun iş yapabilmeli": the approved games, outcome by outcome, for staff to find and give */
+  if(path==='/api/reporting/universe/library'&&request.method==='GET'){
+    const rows=await all<any>(env.DB.prepare(`SELECT o.id outcome_id,o.code,o.title,o.grade_level,sj.name subject_name,c.content_kind,count(*) n,max(c.reviewed_at) last_at
+      FROM lu_game_contents c JOIN outcomes o ON o.id=c.outcome_id LEFT JOIN subjects sj ON sj.id=o.subject_id
+      WHERE c.review_status='APPROVED' AND (c.owner_type='PLATFORM' OR (c.owner_type='INSTITUTION' AND c.owner_id=?))
+      GROUP BY o.id,c.content_kind ORDER BY o.grade_level,o.code LIMIT 3000`).bind(user.institution_id||''));
+    const by=new Map<string,any>();
+    for(const r of rows){let o=by.get(r.outcome_id);if(!o){o={outcome:{id:r.outcome_id,code:r.code,title:r.title,gradeLevel:r.grade_level,subject:r.subject_name||null},kinds:{},games:0,updatedAt:r.last_at};by.set(r.outcome_id,o)}o.kinds[r.content_kind]=Number(r.n);o.games+=Number(r.n);if(String(r.last_at||'')>String(o.updatedAt||''))o.updatedAt=r.last_at}
+    return json({ok:true,library:[...by.values()]});
+  }
   /* owner 3 Dec 2026: one outcome's game activities looked at together and decided in one step (Super Admin) */
   if(path==='/api/reporting/universe/bundles'&&request.method==='GET'){
     if(user.role!=='SUPER_ADMIN')return forbidden('Kazanım paketlerini Süper Admin onaylar.');

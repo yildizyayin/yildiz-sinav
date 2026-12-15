@@ -107,7 +107,7 @@ async function bookFor(env: Env, user: AuthUser, id: string): Promise<any> {
 }
 
 const card = (b: any) => { const bk = parse(b.book_json, { pages: [] }) as Book; return { id: b.id, title: b.title, summary: b.summary, status: b.status, gradeLevel: b.grade_level,
-  outcome: { code: b.outcome_code, title: b.outcome_title }, cover: bk.cover?.art || null, lab: Boolean(bk.lab), pages: (bk.pages || []).length, tasks: (bk.pages || []).filter((p) => GRADED(p.task)).length, due: b.due_date || null }; };
+  outcome: { code: b.outcome_code, title: b.outcome_title }, subject: b.subject_name || null, cover: bk.cover?.art || null, lab: Boolean(bk.lab), pages: (bk.pages || []).length, tasks: (bk.pages || []).filter((p) => GRADED(p.task)).length, due: b.due_date || null }; };
 
 async function listBooks(env: Env, user: AuthUser) {
   if (user.role === 'STUDENT') {
@@ -116,7 +116,7 @@ async function listBooks(env: Env, user: AuthUser) {
       WHERE a.class_id=? AND b.status='APPROVED' ORDER BY a.due_date,b.title`).bind(e.class_id))).map(card);
   }
   const statuses = user.role === 'SUPER_ADMIN' ? `('REVIEW','APPROVED')` : `('APPROVED')`;
-  return (await all<any>(env.DB.prepare(`SELECT b.*,o.code outcome_code,o.title outcome_title FROM live_books b JOIN outcomes o ON o.id=b.outcome_id WHERE b.status IN ${statuses} ORDER BY b.grade_level,o.code,b.title`))).map(card);
+  return (await all<any>(env.DB.prepare(`SELECT b.*,o.code outcome_code,o.title outcome_title,sj.name subject_name FROM live_books b JOIN outcomes o ON o.id=b.outcome_id LEFT JOIN subjects sj ON sj.id=o.subject_id WHERE b.status IN ${statuses} ORDER BY b.grade_level,o.code,b.title`))).map(card);
 }
 
 /** Classes this user may give the book to: the institution's classes of the book's grade (a teacher: their own subject classes of that grade). */
