@@ -211,9 +211,9 @@ const staffGroupedNav: Record<StaffGroupedRole, NavGroup[]> = {
         {to:'/worksheet-calendar',label:'Föy Takvimi',icon:CalendarDays},
       ]},
       {to:'/soru-havuzu',label:'Ödev ve Test',icon:Layers3,children:[
+        {to:'/assignments',label:'Ödev Merkezi',icon:BookOpenCheck,feature:'ASSIGNMENTS'},
         {to:'/soru-havuzu/testlerim',label:'Testlerim',icon:ListChecks,feature:'STUDIO'},
         {to:'/quick-tests',label:'Hızlı Test (PDF / fotoğraftan)',icon:Scissors,feature:'STUDIO'},
-        {to:'/assignments',label:'Ödev Merkezi',icon:BookOpenCheck,feature:'ASSIGNMENTS'},
         {to:'/worksheets',label:'Föyler',icon:BookOpenCheck},
         {to:'/dejavu',label:'Dejavu Kitapları',icon:BookCopy},
         {to:'/evren-gorevleri',label:'Evren Görevleri',icon:Orbit,feature:'LEARNING_UNIVERSE'},
