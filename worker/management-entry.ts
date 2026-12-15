@@ -56,7 +56,7 @@ async function listUsers(env: Env, user: AuthUser, url: URL): Promise<Response> 
            i.name institution_name
     FROM users u
     LEFT JOIN institutions i ON i.id=u.institution_id
-    WHERE u.institution_id=? AND u.role!='STUDENT' AND u.role!='PARENT'
+    WHERE u.institution_id=? AND u.role!='STUDENT' AND u.role!='PARENT' AND u.removed_at IS NULL
     ORDER BY CASE u.role WHEN 'INSTITUTION_MANAGER' THEN 1 WHEN 'GUIDANCE_TEACHER' THEN 2 ELSE 3 END,u.display_name
   `).bind(institutionId));
   return Response.json({ ok: true, users: rows, manageableRoles: manageableRoles(user.role) });
@@ -175,7 +175,7 @@ async function retryAccountNotifications(request: Request, env: Env, actor: Auth
 async function setUserStatus(request: Request, env: Env, actor: AuthUser, targetId: string): Promise<Response> {
   if (!canManageUsers(actor.role)) return responseError(403, 'FORBIDDEN', 'Kullanıcı yönetimi yetkiniz bulunmuyor.');
   if (actor.id === targetId) return responseError(400, 'SELF_STATUS_CHANGE', 'Kendi hesabınızı bu ekrandan pasife alamazsınız.');
-  const target = await one<any>(env.DB.prepare('SELECT id,institution_id,role,active,display_name FROM users WHERE id=?').bind(targetId));
+  const target = await one<any>(env.DB.prepare('SELECT id,institution_id,role,active,display_name FROM users WHERE id=? AND removed_at IS NULL').bind(targetId));
   if (!target) return responseError(404, 'NOT_FOUND', 'Kullanıcı bulunamadı.');
   if (!target.institution_id || !(await ensureInstitutionAccess(env, actor, target.institution_id))) return responseError(403, 'FORBIDDEN', 'Bu kullanıcıya erişim yetkiniz bulunmuyor.');
   if (!manageableRoles(actor.role).includes(target.role as Role)) return responseError(403, 'FORBIDDEN', 'Bu kullanıcı rolünü değiştirme yetkiniz bulunmuyor.');

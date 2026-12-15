@@ -124,6 +124,53 @@ async function resetPassword(env: Env, actor: AuthUser, userId: string) {
   return json({ ok: true, card: { institution: target.institution, displayName: target.display_name, role: target.role, phone: target.phone, email: target.email, username: target.username, password } });
 }
 
+async function staffTarget(env: Env, actor: AuthUser, userId: string) {
+  const target = await one<any>(env.DB.prepare('SELECT u.id,u.institution_id,u.role,u.display_name,u.phone,u.email,u.username,u.removed_at FROM users u WHERE u.id=?').bind(userId));
+  if (!target || target.removed_at || !STAFF.includes(target.role) || !(ROLES_BY_ACTOR[actor.role] || []).includes(target.role)) return null;
+  if (actor.role !== 'SUPER_ADMIN' && target.institution_id !== actor.institution_id) return null;
+  return target;
+}
+
+/** Owner (15 Dec 2026): "öğretmeni yanlış kayıt etmiş olabilirler … düzenle" — name, mobile, e-mail and duty. */
+async function editStaff(request: Request, env: Env, actor: AuthUser, userId: string) {
+  const target = await staffTarget(env, actor, userId);
+  if (!target) return fail(404, 'NOT_FOUND', 'Öğretmen bulunamadı.');
+  const body = await request.json<any>().catch(() => ({}));
+  const displayName = String(body.displayName ?? target.display_name).replace(/\s+/g, ' ').trim();
+  const phone = normalizeMobile(body.phone ?? target.phone);
+  const email = String(body.email ?? target.email ?? '').trim().toLowerCase() || null;
+  const role = body.role ? roleFromText(body.role) : target.role;
+  if (!displayName || displayName.length > 120) return fail(400, 'VALIDATION_ERROR', 'Ad soyad yazılmalı.');
+  if (!phone) return fail(400, 'VALIDATION_ERROR', 'Cep telefonu 05 ile başlayan 11 hane olmalı.');
+  if (email && !EMAIL.test(email)) return fail(400, 'VALIDATION_ERROR', 'E-posta adresi hatalı; boş bırakabilirsiniz.');
+  if (!(ROLES_BY_ACTOR[actor.role] || []).includes(role)) return fail(400, 'VALIDATION_ERROR', 'Görev "Öğretmen" ya da "Rehber öğretmen" olmalı.');
+  if (target.id === actor.id && role !== target.role) return fail(400, 'SELF_ROLE', 'Kendi görevinizi değiştiremezsiniz.');
+  const samePhone = await one<any>(env.DB.prepare(`SELECT id FROM users WHERE id<>? AND removed_at IS NULL AND role IN ('INSTITUTION_MANAGER','TEACHER','GUIDANCE_TEACHER') AND ${PHONE_DIGITS_SQL('phone')}=? LIMIT 1`).bind(target.id, phone.slice(1)));
+  if (samePhone) return fail(409, 'PHONE_EXISTS', 'Bu telefon başka bir hesapta kayıtlı.');
+  if (email && await one(env.DB.prepare('SELECT id FROM users WHERE id<>? AND lower(email)=lower(?) LIMIT 1').bind(target.id, email))) return fail(409, 'EMAIL_EXISTS', 'Bu e-posta başka bir hesapta kullanılıyor.');
+  await env.DB.batch([
+    env.DB.prepare('UPDATE users SET display_name=?,phone=?,email=?,role=?,updated_at=CURRENT_TIMESTAMP WHERE id=?').bind(displayName, phone, email, role, target.id),
+    env.DB.prepare(`INSERT INTO audit_logs (id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES (?,?,?,'STAFF_EDITED','user',?,?)`).bind(uuid('aud'), actor.id, target.institution_id, target.id, JSON.stringify({ before: { displayName: target.display_name, phone: target.phone, email: target.email, role: target.role }, after: { displayName, phone, email, role } })),
+  ]);
+  return json({ ok: true, user: { id: target.id, displayName, phone, email, role } });
+}
+
+/** Owner (15 Dec 2026): "sil" — the account leaves the lists and cannot sign in; everything it recorded stays. */
+async function removeStaff(env: Env, actor: AuthUser, userId: string) {
+  const target = await staffTarget(env, actor, userId);
+  if (!target) return fail(404, 'NOT_FOUND', 'Öğretmen bulunamadı.');
+  if (target.id === actor.id) return fail(400, 'SELF_REMOVE', 'Kendi hesabınızı silemezsiniz.');
+  const tag = target.id.slice(-6);
+  await env.DB.batch([
+    // the phone, e-mail and user name are freed so the right person can be added again with them
+    env.DB.prepare(`UPDATE users SET active=0,removed_at=CURRENT_TIMESTAMP,phone=NULL,email=NULL,username=CASE WHEN username IS NULL THEN NULL ELSE username||'.silindi.'||? END,updated_at=CURRENT_TIMESTAMP WHERE id=?`).bind(tag, target.id),
+    env.DB.prepare('UPDATE sessions SET revoked_at=CURRENT_TIMESTAMP WHERE user_id=? AND revoked_at IS NULL').bind(target.id),
+    env.DB.prepare('UPDATE teacher_assignments SET active=0 WHERE user_id=? AND active=1').bind(target.id),
+    env.DB.prepare(`INSERT INTO audit_logs (id,actor_user_id,institution_id,action,entity_type,entity_id,details_json) VALUES (?,?,?,'STAFF_REMOVED','user',?,?)`).bind(uuid('aud'), actor.id, target.institution_id, target.id, JSON.stringify({ displayName: target.display_name, phone: target.phone, email: target.email, username: target.username, role: target.role })),
+  ]);
+  return json({ ok: true, removed: target.id });
+}
+
 export async function handleStaffAccounts(request: Request, env: Env): Promise<Response | null> {
   const url = new URL(request.url);
   if (!url.pathname.startsWith('/api/staff-accounts')) return null;
@@ -131,8 +178,11 @@ export async function handleStaffAccounts(request: Request, env: Env): Promise<R
   const actor = await getAuthUser(env, request);
   if (!actor) return fail(401, 'UNAUTHENTICATED', 'Oturum açmanız gerekiyor.');
   if (!ROLES_BY_ACTOR[actor.role]) return fail(403, 'FORBIDDEN', 'Öğretmen hesaplarını kurum yöneticisi açar.');
-  if (request.method !== 'POST') return fail(405, 'METHOD_NOT_ALLOWED', 'Bu yöntem desteklenmiyor.');
   if (request.headers.get('Origin') !== url.origin) return fail(403, 'FORBIDDEN', 'İsteği ANUNEX üzerinden başlatın.');
+  const one_ = url.pathname.match(/^\/api\/staff-accounts\/([A-Za-z0-9_-]{3,80})$/);
+  if (one_ && request.method === 'PATCH') return editStaff(request, env, actor, one_[1]);
+  if (one_ && request.method === 'DELETE') return removeStaff(env, actor, one_[1]);
+  if (request.method !== 'POST') return fail(405, 'METHOD_NOT_ALLOWED', 'Bu yöntem desteklenmiyor.');
   if (url.pathname === '/api/staff-accounts') return createAccounts(request, env, actor);
   const m = url.pathname.match(/^\/api\/staff-accounts\/([A-Za-z0-9_-]{3,80})\/reset-password$/);
   if (m) return resetPassword(env, actor, m[1]);

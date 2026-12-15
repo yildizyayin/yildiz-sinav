@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { api, post, qs } from '../api';
 import { useAuth, type Role } from '../auth';
-import { StaffAccounts, prettyPhone, staffCards } from '../components/StaffAccounts';
+import { StaffAccounts, phoneDigits, prettyPhone, staffCards } from '../components/StaffAccounts';
 import { printAccessCards } from '../lib/printAccessCard';
 import { PeekLink } from '../components/PeekCard';
 
@@ -64,6 +64,19 @@ export function UsersPage() {
     } catch (e: any) { setError(e.message || 'Şifre sıfırlanamadı.'); }
   };
 
+  // owner (15 Dec 2026): "yanlış kayıt etmiş olabilirler pasif sil aktif düzenle gibi olsun"
+  const [editing, setEditing] = useState<any>(null);
+  const saveEdit = async () => {
+    if (!editing) return; setError(''); setSuccess('');
+    try { await api(`/api/staff-accounts/${editing.id}`, { method: 'PATCH', body: JSON.stringify({ displayName: editing.display_name, phone: editing.phone || '', email: editing.email || '', role: editing.role === 'GUIDANCE_TEACHER' ? 'Rehber öğretmen' : editing.role === 'INSTITUTION_MANAGER' ? 'Kurum yöneticisi' : 'Öğretmen' }) }); setSuccess(`${editing.display_name} güncellendi.`); setEditing(null); await reload(); }
+    catch (e: any) { setError(e.message || 'Kaydedilemedi.'); }
+  };
+  const removeUser = async (r: any) => {
+    if (!window.confirm(`${r.display_name} silinsin mi? Hesap listeden ve girişten kalkar; yoklama, not ve ödev gibi geçmiş kayıtları korunur. Bu telefonla doğru kişiyi yeniden ekleyebilirsiniz.`)) return;
+    setError(''); setSuccess('');
+    try { await api(`/api/staff-accounts/${r.id}`, { method: 'DELETE' }); setSuccess(`${r.display_name} silindi; geçmiş kayıtları korundu.`); await reload(); }
+    catch (e: any) { setError(e.message || 'Silinemedi.'); }
+  };
   const changeStatus = async (id: string, active: boolean) => {
     setError(''); setSuccess('');
     try {
@@ -84,9 +97,19 @@ export function UsersPage() {
       <div className="table-card" key={g.key} aria-label={g.title}>
         <div className="section-head"><div><span className="eyebrow">{g.eyebrow}</span><h2>{g.title}</h2></div></div>
         <table><thead><tr><th>Ad soyad</th><th>Görev</th><th>Giriş (telefon)</th><th>Durum</th><th></th></tr></thead><tbody>
-          {g.list.map((r) => <tr key={r.id}><td><strong>{TEACHER_ROLES.includes(r.role) ? <PeekLink kind="teacher" id={r.id}>{r.display_name}</PeekLink> : r.display_name}</strong></td><td>{roleLabels[r.role] || r.role}</td><td>{r.phone ? prettyPhone(String(r.phone)) : r.email || r.username || '—'}</td><td>{r.active ? 'Aktif' : 'Pasif'}</td><td>{r.id !== user?.id && <><button className="ghost" onClick={() => void resetPassword(r)}>Şifreyi sıfırla</button> <button className="ghost" onClick={() => void changeStatus(r.id, !r.active)}>{r.active ? 'Pasife Al' : 'Aktif Et'}</button></>}</td></tr>)}
+          {g.list.map((r) => <tr key={r.id}><td><strong>{TEACHER_ROLES.includes(r.role) ? <PeekLink kind="teacher" id={r.id}>{r.display_name}</PeekLink> : r.display_name}</strong></td><td>{roleLabels[r.role] || r.role}</td><td>{r.phone ? prettyPhone(String(r.phone)) : r.email || r.username || '—'}</td><td>{r.active ? 'Aktif' : 'Pasif'}</td><td>{r.id !== user?.id && <><button className="ghost" onClick={() => setEditing({ ...r, phone: String(r.phone || '').replace(/\D/g, '') })}>Düzenle</button> <button className="ghost" onClick={() => void resetPassword(r)}>Şifreyi sıfırla</button> <button className="ghost" onClick={() => void changeStatus(r.id, !r.active)}>{r.active ? 'Pasife Al' : 'Aktif Et'}</button> <button className="ghost danger" onClick={() => void removeUser(r)}>Sil</button></>}</td></tr>)}
         </tbody></table>{!g.list.length && <div className="empty">{loading ? 'Yükleniyor…' : g.empty}</div>}
       </div>)}
+    {editing && <div className="exam-review-overlay"><section className="exam-review-dialog" role="dialog" aria-modal="true" aria-label="Hesabı düzenle">
+      <div className="section-head"><h2>Hesabı düzenle</h2><button className="icon-button" onClick={() => setEditing(null)} aria-label="Kapat">✕</button></div>
+      <div className="form-grid">
+        <label>Ad soyad<input value={editing.display_name || ''} onChange={(e) => setEditing({ ...editing, display_name: e.target.value })} /></label>
+        <label>Cep telefonu<input type="tel" inputMode="numeric" maxLength={11} placeholder="05xxxxxxxxx" value={editing.phone || ''} onChange={(e) => setEditing({ ...editing, phone: phoneDigits(e.target.value) })} /></label>
+        <label>E-posta (isteğe bağlı)<input type="email" value={editing.email || ''} onChange={(e) => setEditing({ ...editing, email: e.target.value })} /></label>
+        {TEACHER_ROLES.includes(editing.role) && <label>Görev<select value={editing.role} onChange={(e) => setEditing({ ...editing, role: e.target.value })}><option value="TEACHER">Öğretmen</option><option value="GUIDANCE_TEACHER">Rehber öğretmen</option></select></label>}
+      </div>
+      <div className="form-actions"><button className="ghost" onClick={() => setEditing(null)}>Vazgeç</button><button className="primary" disabled={!String(editing.display_name || '').trim() || String(editing.phone || '').length < 10} onClick={() => void saveEdit()}>Kaydet</button></div>
+    </section></div>}
     <NotificationDeliveryTable deliveries={deliveries} onRetry={retry} />
   </>;
 }
