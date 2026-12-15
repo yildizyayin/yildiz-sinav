@@ -18,7 +18,8 @@ const initialForm = {
   educationLevel: '', officialUrl: '', address: '', contactName: '', contactPhone: '', contactEmail: '', academicYear: '2026-2027',
   // owner (15 Dec 2026): "lisans ve modüller karmaşık … demo ve yıllık lisansımız olacak, premium vs gerekli değil, tek paketimiz olacak".
   // One package: every module on; the only choices are Demo (7 days) or Annual, and how many students.
-  studentLimit: '', licenseType: 'DEMO' as 'DEMO' | 'ANNUAL',
+  // owner (10 Dec 2026): the 7-day trial is the owner's choice per institution — nothing is preselected.
+  studentLimit: '', licenseType: '' as '' | 'DEMO' | 'ANNUAL', startTrial: false,
   managerDisplayName: '', managerEmail: '', managerUsername: '', managerPhone: '', managerPassword: '',
 };
 
@@ -60,7 +61,7 @@ export function Institutions() {
 
   const update = <K extends keyof InstitutionForm>(key: K, value: InstitutionForm[K]) => setForm((current) => ({ ...current, [key]: value }));
   const canSubmit = useMemo(() => Boolean(
-    Number(form.studentLimit) > 0 && form.name.trim() && form.city.trim() && form.district.trim() && form.managerDisplayName.trim() && form.managerPassword.length >= 8 &&
+    form.licenseType && Number(form.studentLimit) > 0 && form.name.trim() && form.city.trim() && form.district.trim() && form.managerDisplayName.trim() && form.managerPassword.length >= 8 &&
     (form.managerEmail.trim() || form.managerUsername.trim()) && (form.sourceType === 'MANUAL' || form.mebCode.trim()),
   ), [form]);
 
@@ -74,7 +75,7 @@ export function Institutions() {
         institutionType: form.institutionType, ownership: form.ownership, educationLevel: form.educationLevel, officialUrl: form.officialUrl,
         address: form.address, contactName: form.contactName, contactPhone: form.contactPhone, contactEmail: form.contactEmail,
         academicYear: form.academicYear, studentLimit: Number(form.studentLimit), userLimit: 0, packageCode: 'STANDARD',
-        features: FEATURE_OPTIONS.map(([key]) => key), licenseType: form.licenseType,
+        features: FEATURE_OPTIONS.map(([key]) => key), licenseType: form.licenseType, startTrial: form.licenseType === 'DEMO',
         manager: { displayName: form.managerDisplayName, email: form.managerEmail, username: form.managerUsername, phone: form.managerPhone, password: form.managerPassword },
       });
       setSuccess(response);
@@ -132,7 +133,7 @@ export function Institutions() {
 
         <div className="split-section"><div><span className="eyebrow">Lisans</span><h3>Tek paket: bütün modüller açık</h3><p>Demo 7 gün sürer; yıllık lisans 365 gün. Öğrenci sayısı lisansın sınırıdır, dolunca yeni öğrenci eklenemez.</p></div></div>
         <div className="form-grid">
-          <fieldset className="level-checks"><legend>Lisans türü</legend>
+          <fieldset className="level-checks"><legend>Lisans türü *</legend>
             <label className="check"><input type="radio" name="licenseType" checked={form.licenseType === 'DEMO'} onChange={() => update('licenseType', 'DEMO')} /> Demo (7 gün)</label>
             <label className="check"><input type="radio" name="licenseType" checked={form.licenseType === 'ANNUAL'} onChange={() => update('licenseType', 'ANNUAL')} /> Yıllık lisans</label>
           </fieldset>
