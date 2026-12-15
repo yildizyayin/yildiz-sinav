@@ -1,0 +1,318 @@
+{
+ "story": "fb751",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Hazır mısın Ela? Bir toz zerresinden bile küçük bir yere gidiyoruz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir atomun içine! Ortada parlayan bir merkez görüyorum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Atom, maddenin temel yapı taşıdır. İçinde daha da küçük tanecikler var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence atomun çekirdeğinde hangi tanecikler bulunur?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Çekirdekte protonlar ve nötronlar bulunur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Protonlar artı yüklüdür, nötronlar ise yüksüzdür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Çekirdek atomun merkezi!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence çekirdekte elektronlar vardır!"
+     ],
+     [
+      "N",
+      "Biraz yakınlaşıp bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bak, elektronlar çekirdeğin çevresindeki katmanlarda dolaşıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Çekirdekte ise protonlar ve nötronlar var."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Atomun merkezindeki bölüme çekirdek denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Protonlar artı yüklü, nötronlar yüksüz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Elektronlar eksi yüklü ve çekirdeğin çevresindeki katmanlarda hareket ediyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Nötr bir atomda proton sayısı elektron sayısına eşittir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Altı protonu olan nötr bir atomun altı da elektronu vardır!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Atomun merkezi çekirdektir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Çekirdekte proton ve nötron var."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Elektronlar katmanlarda dolaşır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Nötr atomda proton elektrona eşittir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde atom fikrinin nasıl değiştiğini göreceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Boşluğu doldur: Atomun merkezindeki bölüme ne denir?"
+  ],
+  "c2": [
+   "N",
+   "Artı yüklü tanecik hangisidir?"
+  ],
+  "c3": [
+   "N",
+   "Çekirdeğin çevresindeki katmanlarda hareket eden tanecik hangisidir?"
+  ],
+  "c4": [
+   "N",
+   "Hadi düşünelim! Altı protonu olan nötr bir atomda kaç elektron vardır?"
+  ],
+  "d1": [
+   "N",
+   "Sence çekirdekte proton ve nötron mu, elektronlar mı bulunur? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru cevap: çekirdek."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru cevap: proton."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru cevap: elektron."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu altı elektron."
+  ]
+ }
+}

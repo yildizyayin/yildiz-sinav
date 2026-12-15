@@ -1,0 +1,318 @@
+{
+ "story": "fb736",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Vay! Küçüldük ve bir burun deliğinin önündeyiz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Hava içeri doğru akıyor. Biz de onunla birlikte gidelim!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu bir solunum modeli. Göğüs boşluğunun altında da diyafram adlı bir kas var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence nefes alırken diyafram kasılır mı, gevşer mi?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Nefes alırken diyafram kasılır ve aşağı iner."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Göğüs boşluğu genişler, hava akciğerlere dolar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Kas kasılınca yer açılıyor, hava içeri giriyor!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence gevşer ve yukarı çıkar!"
+     ],
+     [
+      "N",
+      "Modeli birlikte izleyelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bak, hava girerken diyafram kasılıp aşağı iniyor; göğüs boşluğu büyüyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Gevşeyip yukarı çıkması ise nefes verirken olur."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Hava burundan girer; burun havayı ısıtır, nemlendirir ve temizler."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Sonra soluk borusundan geçip bronşlara ayrılıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Bronşların ucunda üzüm salkımı gibi minik kesecikler var: alveoller! Gaz alışverişi burada oluyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Alveollerden kana oksijen geçer, kandan alveollere de karbondioksit geçer."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Nefes verirken diyafram gevşer ve yukarı doğru kubbeleşir; hava dışarı çıkar."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Hava burundan alveollere gider."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Gaz alışverişi alveollerde olur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Kana oksijen geçer."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Nefes alırken diyafram kasılır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde temiz hava dedektifi olacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Havanın vücuttaki yolunu sırala."
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Gaz alışverişinin olduğu küçük keseciklere ne denir?"
+  ],
+  "c3": [
+   "N",
+   "Alveollerden kana hangi gaz geçer?"
+  ],
+  "c4": [
+   "N",
+   "Nefes verirken diyafram ne yapar?"
+  ],
+  "d1": [
+   "N",
+   "Sence nefes alırken diyafram kasılır mı, gevşer mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu: burun, soluk borusu, bronşlar, alveoller."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru cevap: alveol."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru cevap: oksijen."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu: gevşer ve yukarı doğru kubbeleşir."
+  ]
+ }
+}

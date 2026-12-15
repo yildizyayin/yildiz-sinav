@@ -1,0 +1,318 @@
+{
+ "story": "fb738",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Merhaba! Bugün bir su arıtma tesisindeyiz. Kirli su burada süzülüp temizleniyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Vücudumuzda da böyle bir tesis var mı acaba?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Var Kaan! Kanımızdaki atıkları süzen bir sistemimiz var: boşaltım sistemi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence kanı süzerek idrar oluşturan organ hangisidir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Kanı süzen organ böbrektir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Vücudumuzda fasulye biçiminde iki böbrek bulunur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Böbrekler vücudun arıtma tesisi!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence bu midedir!"
+     ],
+     [
+      "N",
+      "Modelde yerlerine bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Mide sindirim sistemine aittir; besinleri sindirir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Kanı süzüp idrar oluşturan organ ise böbrektir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Böbreklerin görevi kanı süzmek ve atık maddeleri ayırmaktır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Böbrekte oluşan idrar, üreter denen kanallarla idrar kesesine gelir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "İdrar kesesinde biriken idrar, üretrayla vücuttan dışarı atılır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Böbreklerin kanı süzmesiyle oluşan bu atık sıvıya idrar denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Deri de terleme yoluyla su ve bazı tuzları dışarı atar. Akciğerler de karbondioksiti atar."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Böbrekler kanı süzer."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "İdrar: böbrek, üreter, kese, üretra."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Deri ter ile atık atar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Akciğer karbondioksiti atar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde böbreklerimizi nasıl koruyacağımızı öğreneceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "İdrarın vücuttaki yolunu sırala."
+  ],
+  "c2": [
+   "N",
+   "Böbreklerin temel görevi nedir?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Böbreklerin kanı süzmesiyle oluşan atık sıvıya ne denir?"
+  ],
+  "c4": [
+   "N",
+   "Terleme yoluyla atık maddeleri dışarı atan organ hangisidir?"
+  ],
+  "d1": [
+   "N",
+   "Sence kanı süzen organ böbrek mi, mide mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu: böbrek, üreter, idrar kesesi, üretra."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu: kanı süzüp atıkları ayırmak."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru cevap: idrar."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru cevap: deri."
+  ]
+ }
+}

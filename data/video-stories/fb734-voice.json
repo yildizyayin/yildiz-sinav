@@ -1,0 +1,318 @@
+{
+ "story": "fb734",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Merhaba! Bugün bir kan bağışı merkezindeyiz. Herkes sırayla bekliyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Bu yetişkinler başkaları için kan bağışlamaya gelmiş. Çok etkileyici!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Hastanelerde ameliyat ve kaza sonrası tedavide kana her gün ihtiyaç var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence kan bir fabrikada yapay olarak üretilebilir mi?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Kan, yapay olarak üretilemez; yalnızca insanların bağışıyla elde edilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu yüzden her bağış, bir başkasının hayatına dokunur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Kan bağışı gerçekten bir dayanışma örneği!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence kan da fabrikada üretilebilir!"
+     ],
+     [
+      "N",
+      "Bunu birlikte araştıralım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bilim insanları uzun yıllardır çalışıyor ama kan hâlâ yapay olarak üretilemiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Hastaların ihtiyaç duyduğu kan ancak bağışla sağlanabiliyor."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Kan grupları A, B, AB ve sıfırdır; her biri Rh artı ya da Rh eksi olabilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Sıfır Rh eksi kan grubu herkese kan verebilir; buna genel verici denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir bağışta yaklaşık dört yüz elli mililitre kan alınıyor. Vücut bu kanı kısa sürede yeniler."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Kan bağışı toplumsal dayanışmanın en güzel örneklerinden biridir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Bağış için en az on sekiz yaşında olmak gerekir. Biz şimdilik bu bilgiyi ailemizle paylaşabiliriz!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Kan yapay olarak üretilemez."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıfır Rh eksi genel vericidir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Kan bağışı dayanışmadır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Bağış için en az on sekiz yaş gerekir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde kalbimizi korumanın yollarını araştıracağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Herkese kan verebilen genel verici kan grubu hangisidir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Kan bağışı, toplumsal neyin örneğidir?"
+  ],
+  "c3": [
+   "N",
+   "Hadi hesaplayalım! Dört kişi dört yüz ellişer mililitre bağış yaparsa toplam kaç mililitre kan toplanır?"
+  ],
+  "c4": [
+   "N",
+   "Türkiye'de kan bağışı yapabilmek için alt yaş sınırı kaçtır?"
+  ],
+  "d1": [
+   "N",
+   "Sence kan yalnızca bağışla mı elde edilir, yoksa fabrikada mı üretilir? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu sıfır Rh eksi."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru cevap: dayanışma."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu bin sekiz yüz mililitre."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu on sekiz yaş."
+  ]
+ }
+}

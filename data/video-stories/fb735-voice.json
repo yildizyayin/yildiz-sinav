@@ -1,0 +1,323 @@
+{
+ "story": "fb735",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "D": {
+   "name": "Doktor Defne",
+   "voice": "Kore",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "D",
+      "Merhaba çocuklar! Ben Doktor Defne. Bugün kalbimize iyi gelen şeyleri araştıracağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Doktor Defne, kalbimiz hiç dinlenmeden çalışıyor, değil mi?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "D",
+      "Evet Ela. Kalp bir kas ve onu güçlü tutmak bizim elimizde."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence düzenli spor yapmak kalbi güçlendirir mi?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "D",
+      "Doğru! Düzenli spor kalp kasını güçlendirir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "D",
+      "Güçlü bir kalp, her atışta daha çok kan pompalar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "O zaman yarın sabah koşuya çıkıyorum!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence spor kalbi yorar ve zayıflatır!"
+     ],
+     [
+      "D",
+      "Gel birlikte bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "D",
+      "Sporda kalp kısa süre hızlanır, sonra dinlenince güçlenmiş olarak normale döner."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "D",
+      "Düzenli ve yaşa uygun spor kalbi zayıflatmaz, güçlendirir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "D",
+      "Sigara dumanı damarlara ve kalbe zarar verir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Kalp sağlığı için düzenli spor yapmalıyız. Yürüyüş bile çok faydalı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Haftada beş gün otuzar dakika yürürsek, toplam yüz elli dakika eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "D",
+      "Aşırı tuzlu ve yağlı yiyecekler yerine sebze ve meyveyi tercih edelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Kan basıncı tansiyon aletiyle ölçülür. Bilgi için hep uzman hekime ve resmî kaynaklara başvuralım."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Düzenli spor kalbi güçlendirir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Sigara dumanı kalbe zarar verir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Dengeli beslenmek önemlidir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Tansiyon, tansiyon aletiyle ölçülür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde nefesimizin yolculuğuna çıkacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi dolaşım sistemi sağlığı için zararlıdır?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Kalp sağlığı için düzenli ne yapmalıyız?"
+  ],
+  "c3": [
+   "N",
+   "Hadi hesaplayalım! Haftada beş gün, günde otuz dakika yürüyen Ela haftada kaç dakika yürür?"
+  ],
+  "c4": [
+   "N",
+   "Kan basıncını ölçmek için hangi alet kullanılır?"
+  ],
+  "d1": [
+   "N",
+   "Sence düzenli spor kalbi güçlendirir mi, yoksa yorar mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu sigara dumanı."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu spor yapmak."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu yüz elli dakika."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu tansiyon aleti."
+  ]
+ }
+}

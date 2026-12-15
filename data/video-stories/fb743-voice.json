@@ -1,0 +1,318 @@
+{
+ "story": "fb743",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Bugün mercek avındayız! Evde ve okulda mercek kullanılan her şeyi bulacağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "İlk av: Babamın gözlüğü! Babam uzağı net göremiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Uzağı net göremeyen göz kusuruna miyopi denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence uzağı net göremeyen birinin gözlüğünde hangi mercek vardır?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Miyopi kalın kenarlı mercekle düzeltilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Kalın kenarlı mercek ışığı biraz dağıtır, görüntü tam yerinde oluşur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Gözlük de bir mercek uygulaması!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence ince kenarlı mercek vardır!"
+     ],
+     [
+      "N",
+      "Işınların nerede buluştuğuna bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Miyop gözde görüntü, gözün içinde olması gerekenden önce oluşur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Kalın kenarlı mercek ışığı dağıtarak bunu düzeltir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Uzağı net göremeyen miyop göz, kalın kenarlı mercekle düzeltilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Yakını net göremeyen hipermetrop göz ise ince kenarlı mercekle düzeltilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Mikroskop, dürbün, teleskop ve fotoğraf makinesinde de mercek var!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Düz ayna ise mercek değildir; ışığı yansıtır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Hücreleri incelemek için mikroskop kullanırız. Avımız tamam!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Miyopi: kalın kenarlı mercek."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Hipermetropi: ince kenarlı mercek."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Mikroskop ve dürbünde mercek var."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Düz ayna mercek değildir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde bir atomun içine yolculuk edeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Uzağı net göremeyen miyop göz hangi mercekle düzeltilir?"
+  ],
+  "c2": [
+   "N",
+   "Yakını net göremeyen hipermetrop göz hangi mercekle düzeltilir?"
+  ],
+  "c3": [
+   "N",
+   "Hangisinde mercek kullanılmaz?"
+  ],
+  "c4": [
+   "N",
+   "Boşluğu doldur: Hücreleri incelemek için hangi araç kullanılır?"
+  ],
+  "d1": [
+   "N",
+   "Sence miyop gözlüğünde kalın kenarlı mı, ince kenarlı mı mercek vardır? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu kalın kenarlı mercek."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu ince kenarlı mercek."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu düz ayna."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru cevap: mikroskop."
+  ]
+ }
+}

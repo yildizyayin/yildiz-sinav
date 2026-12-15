@@ -1,0 +1,323 @@
+{
+ "story": "fb737",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "D": {
+   "name": "Doktor Defne",
+   "voice": "Kore",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "D",
+      "Merhaba dedektifler! Bugün okulumuzun havasını inceleyeceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Büyüteçlerimiz hazır! Okulun önünde biri sigara içiyor, dumanı bize kadar geliyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "E",
+      "Ama biz sigara içmiyoruz ki. Bize de zararı olur mu?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence sigara dumanı yalnızca sigara içen kişiye mi zarar verir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "D",
+      "Doğru! Sigara dumanı onu soluyan herkese zarar verir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "D",
+      "Dumanı solumaya pasif içicilik denir; özellikle çocuklar için çok zararlıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "O zaman dumandan uzak durmalıyız!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence yalnızca içen kişiye zarar verir!"
+     ],
+     [
+      "D",
+      "Dumanın nereye gittiğine bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "D",
+      "Duman havaya karışır ve yakındaki herkesin akciğerlerine ulaşır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "D",
+      "Buna pasif içicilik denir; dumanı solumak da zarar verir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "D",
+      "Astım, solunum sistemini etkileyen bir hastalıktır. Toz ve duman astımı tetikleyebilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Sigara içilen ortamda bulunup dumanı solumaya pasif içicilik denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Sınıfımızı düzenli havalandırırsak hava temizlenir. Pencereleri açalım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "D",
+      "Günde üç kez onar dakika havalandırırsak toplam otuz dakika eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "Spor yapmak, temiz havada vakit geçirmek ve maske gereken yerde maske takmak da solunum sağlığını korur."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Sigara dumanı herkese zarar verir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Astım bir solunum hastalığıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Sınıfı düzenli havalandıralım."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Temiz havada spor yapalım."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde vücudumuzun arıtma tesisini gezeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi bir solunum sistemi hastalığıdır?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Dumanı soluyarak etkilenmeye ne tür içicilik denir?"
+  ],
+  "c3": [
+   "N",
+   "Kapalı ortamların havasını temiz tutmak için ne yapmalıyız?"
+  ],
+  "c4": [
+   "N",
+   "Hadi hesaplayalım! Günde üç kez onar dakika havalandırılan sınıf toplam kaç dakika havalandırılır?"
+  ],
+  "d1": [
+   "N",
+   "Sence sigara dumanı herkese mi, yalnızca içen kişiye mi zarar verir? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru cevap: astım."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu pasif içicilik."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu: düzenli havalandırmak."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu otuz dakika."
+  ]
+ }
+}

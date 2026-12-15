@@ -1,0 +1,323 @@
+{
+ "story": "fb739",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "D": {
+   "name": "Doktor Defne",
+   "voice": "Kore",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "D",
+      "Merhaba! Bugün böbreklerimizi nasıl koruyacağımızı konuşacağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Ben bütün gün su içmeyi unutuyorum. Bunun bir zararı var mı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "E",
+      "Bence biraz susamak bir şey olmaz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence gün boyunca yeterli su içmek böbreklerimize iyi gelir mi?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "D",
+      "Doğru! Yeterli su içmek böbreklerin çalışmasını kolaylaştırır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "D",
+      "Su, atıkların idrarla rahatça atılmasına yardım eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Bundan sonra su şişem hep yanımda!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence su içmenin önemi yok!"
+     ],
+     [
+      "D",
+      "Böbreğin işine bir bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "D",
+      "Böbrekler atıkları suyla birlikte idrar olarak atar. Su az olursa işleri zorlaşır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "D",
+      "Bu yüzden gün boyunca yeterli su içmek önemlidir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "D",
+      "Aşırı tuzlu yiyecekler böbrekleri yorar. Cipsi ve tuzlu atıştırmalıkları azaltalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Böbrekleri çalışmayan hastaların kanı diyaliz makinesiyle temizlenir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Günde sekiz bardak su içersem, üç günde yirmi dört bardak eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "D",
+      "Böbrek nakli yapılabilmesi için organ bağışı gerekir. Organ bağışı da bir dayanışmadır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "N",
+      "İdrarı uzun süre tutmamak ve temizliğe dikkat etmek de boşaltım sistemini korur."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Yeterli su içelim."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Aşırı tuzdan kaçınalım."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Diyaliz kanı temizler."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Nakil için organ bağışı gerekir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde ışığın kırılmasını keşfedeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi böbrek sağlığı için zararlıdır?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Böbrekleri çalışmayan hastaların kanı hangi makineyle temizlenir?"
+  ],
+  "c3": [
+   "N",
+   "Hadi hesaplayalım! Günde sekiz bardak su içen Ela üç günde kaç bardak içer?"
+  ],
+  "c4": [
+   "N",
+   "Böbrek nakli yapılabilmesi için ne gereklidir?"
+  ],
+  "d1": [
+   "N",
+   "Sence yeterli su içmek böbreklere iyi gelir mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu aşırı tuz tüketmek."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru cevap: diyaliz."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu yirmi dört bardak."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu organ bağışı."
+  ]
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "story": "fb753",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Ela, renkli toplar ve çubuklar geldi! Molekül kuralım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Kırmızı toplar oksijen, beyaz toplar hidrojen, siyah toplar karbon olsun."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Güzel fikir. Atomlar birleşince moleküller oluşur. İlk modelimiz su olsun."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence bir su molekülü kaç atomdan oluşur?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Su molekülü üç atomdan oluşur: bir oksijen, iki hidrojen."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu yüzden suyun formülü H iki O'dur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Kırmızı topa iki beyaz top taktım. İşte su!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence iki atomdan oluşur!"
+     ],
+     [
+      "N",
+      "Formülü birlikte okuyalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "H iki O: iki hidrojen ve bir oksijen."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Toplam üç atom ediyor. Modele iki beyaz top takmalıyız."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "İki ya da daha fazla atomun birleşmesiyle oluşan taneciğe molekül denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Su molekülünde bir oksijen ve iki hidrojen var; toplam üç atom."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "O iki molekülü iki oksijen atomundan oluşur. Aynı tür atomlardan oluşan bir molekül!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Karbondioksit molekülünde bir karbon ve iki oksijen atomu vardır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Modellerle görünmeyen tanecikleri gözümüzde canlandırabiliyoruz!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Atomlar birleşip molekül olur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Su üç atomludur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "O iki aynı tür atomlardan oluşur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "CO iki: bir karbon, iki oksijen."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde element sembollerinin peşine düşeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hadi sayalım! Bir su molekülünde toplam kaç atom vardır?"
+  ],
+  "c2": [
+   "N",
+   "Aynı tür atomlardan oluşan molekül hangisidir?"
+  ],
+  "c3": [
+   "N",
+   "Bir karbondioksit molekülünde kaç oksijen atomu vardır?"
+  ],
+  "c4": [
+   "N",
+   "Boşluğu doldur: Atomların birleşmesiyle oluşan taneciğe ne denir?"
+  ],
+  "d1": [
+   "N",
+   "Sence su molekülü üç atomdan mı, iki atomdan mı oluşur? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu üç atom."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu O iki."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu iki oksijen."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru cevap: molekül."
+  ]
+ }
+}

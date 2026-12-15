@@ -1,0 +1,318 @@
+{
+ "story": "fb756",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Ela, periyodik tablo bana bir şehir haritasını hatırlatıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Nasıl yani? Satırlar ve sütunlar mı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Güzel benzetme Kaan. Yatay satırlar sokak, dikey sütunlar cadde gibi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence periyodik tablodaki yatay satırlara ne denir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Yatay satırlara periyot denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Periyodik tabloda yedi periyot vardır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Dikey sütunlara ise grup diyoruz."
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence yatay satırlara grup denir!"
+     ],
+     [
+      "N",
+      "Tabloya birlikte bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Yukarıdan aşağı inen dikey sütunlar gruptur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Soldan sağa uzanan yatay satırlar ise periyottur."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Periyodik tablodaki dikey sütunlara grup denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Yatay satırlara periyot denir; tabloda yedi periyot vardır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Aynı gruptaki elementlerin kimyasal özellikleri birbirine benzer. Aynı caddenin komşuları gibi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Metaller genellikle tablonun solunda, ametaller sağında bulunur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Helyum, neon ve argon en sağdaki grupta: soy gazlar!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Dikey sütunlar gruptur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Yatay satırlar periyottur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynı grup benzer özellik gösterir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Helyum, neon, argon soy gazdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde bileşiklerin formüllerini keşfedeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Boşluğu doldur: Periyodik tablodaki dikey sütunlara ne denir?"
+  ],
+  "c2": [
+   "N",
+   "Hadi sayalım! Periyodik tabloda kaç periyot vardır?"
+  ],
+  "c3": [
+   "N",
+   "Aynı gruptaki elementlerin hangi özellikleri birbirine benzer?"
+  ],
+  "c4": [
+   "N",
+   "Helyum, neon ve argon hangi grupta yer alır?"
+  ],
+  "d1": [
+   "N",
+   "Sence yatay satırlara periyot mu, grup mu denir? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru cevap: grup."
+  ],
+  "x-c2": [
+   "N",
+   "Doğrusu yedi periyot."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu kimyasal özellikleri."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu soy gazlar."
+  ]
+ }
+}

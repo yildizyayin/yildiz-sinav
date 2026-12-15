@@ -1,0 +1,318 @@
+{
+ "story": "fb742",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Merhaba çocuklar. Masada iki mercek var. Birinin ortası kalın, diğerinin kenarları kalın."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Birincisinden bakınca yazılar büyüyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "K",
+      "İkincisinden bakınca küçülüyor. Neden acaba?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence ortası kalın, kenarları ince mercek ışığı toplar mı, dağıtır mı?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! İnce kenarlı mercek ışığı bir noktada toplar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Işığın toplandığı bu noktaya odak noktası denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Güneş ışığını toplayıp kâğıtta parlak bir nokta yapabiliriz. Ama dikkat, yakabilir!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence ışığı dağıtır!"
+     ],
+     [
+      "N",
+      "Lazer ışınlarını gönderelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bak, ışınlar merceğin ortasından geçince bir noktada buluşuyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "İnce kenarlı mercek ışığı toplar; dağıtan ise kalın kenarlı mercektir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "İnce kenarlı mercek, üzerine gelen ışığı bir noktada toplar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Kalın kenarlı mercekler ise ışığı dağıtır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "İnce kenarlı merceğin ışığı topladığı noktaya odak noktası denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "İnce kenarlı mercekle yakındaki cisimler büyük görünür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Büyüteç de ince kenarlı bir mercektir!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? İnce kenarlı mercek toplar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Kalın kenarlı mercek dağıtır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Toplandığı nokta odaktır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Büyüteç ince kenarlıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde evde ve okulda mercek avına çıkacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Işığı bir noktada toplayan mercek hangisidir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Kalın kenarlı mercekler ışığı ne yapar?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: İnce kenarlı merceğin ışığı topladığı noktaya ne denir?"
+  ],
+  "c4": [
+   "N",
+   "Büyüteç hangi tür mercektir?"
+  ],
+  "d1": [
+   "N",
+   "Sence ince kenarlı mercek ışığı toplar mı, dağıtır mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu ince kenarlı mercek."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru cevap: dağıtır."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu odak noktası."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu ince kenarlı mercek."
+  ]
+ }
+}
