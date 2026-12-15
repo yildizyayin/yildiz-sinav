@@ -1,0 +1,518 @@
+{
+ "story": "fb623t",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan Marini",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "A": {
+   "name": "Aras Bulut Yıldız",
+   "voice": "Achird",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "A",
+      "Top bende! Hızlı dribling!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     8
+    ],
+    "lines": [
+     [
+      "M",
+      "Aras, ortala! Ben hazırım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8,
+     14
+    ],
+    "lines": [
+     [
+      "N",
+      "Durun! Analist kabininden Nibiru. Bugün maçı fizik kazanacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Aras'ın şutu 30 metreyi 1,5 saniyede gitti. Kenan'ınki 30 metreyi 2 saniyede. Sence hangisi daha süratli?",
+      "Aras'ın şutu otuz metreyi bir buçuk saniyede gitti. Kenan'ınki otuz metreyi iki saniyede. Sence hangisi daha süratli?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "A",
+      "Benimki! Aynı yolu daha kısa sürede aldı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     14
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru. Sürat, alınan yolun geçen süreye bölümüdür. 30 bölü 1,5, saniyede 20 metre. Kenan'ınki 30 bölü 2, saniyede 15 metre.",
+      "Doğru. Sürat, alınan yolun geçen süreye bölümüdür. Otuz bölü bir buçuk, saniyede yirmi metre. Kenan'ınki otuz bölü iki, saniyede on beş metre."
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "M",
+      "Benimki daha uzun sürdü, demek ki daha güçlü!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     15
+    ],
+    "lines": [
+     [
+      "N",
+      "Dikkat! Uzun süren yavaştır. Sürat, yolun süreye bölümüdür. Aras: 30 bölü 1,5, saniyede 20 metre. Kenan: 30 bölü 2, saniyede 15 metre.",
+      "Dikkat! Uzun süren yavaştır. Sürat, yolun süreye bölümüdür. Aras: otuz bölü bir buçuk, saniyede yirmi metre. Kenan: otuz bölü iki, saniyede on beş metre."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     7
+    ],
+    "lines": [
+     [
+      "N",
+      "Sürat ölçer açıldı. Sürat eşittir yol bölü zaman."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7,
+     14
+    ],
+    "lines": [
+     [
+      "N",
+      "Birimi metre bölü saniye ya da kilometre bölü saat olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14,
+     22
+    ],
+    "lines": [
+     [
+      "M",
+      "Yani topu ne kadar kısa sürede götürürsem o kadar süratli!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22,
+     30
+    ],
+    "lines": [
+     [
+      "A",
+      "Sıra sende takım arkadaşım. Kenan'ın yeni şutunu hesapla!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "A",
+      "Şimdi falsolu şut! Top kavis çizerek kaleye gidiyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     14
+    ],
+    "lines": [
+     [
+      "N",
+      "Bakın: sürat ölçer hep saniyede 20 metre gösteriyor. Ama okun yönü sürekli dönüyor.",
+      "Bakın: sürat ölçer hep saniyede yirmi metre gösteriyor. Ama okun yönü sürekli dönüyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Hız, süratin yönle birlikte söylenmesidir. Yön değişirse hız da değişir, sürat aynı kalsa bile."
+     ]
+    ]
+   },
+   {
+    "at": [
+     22,
+     30
+    ],
+    "lines": [
+     [
+      "M",
+      "Trivela da öyle! Dış ayakla vurunca top öbür yana kıvrılıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     30,
+     38
+    ],
+    "lines": [
+     [
+      "N",
+      "İki top aynı süratle zıt yönlere gidiyor. Hızları hakkında ne söylersin?"
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "M",
+      "Top havada geliyor, saniyede 15 metre!",
+      "Top havada geliyor, saniyede on beş metre!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "A",
+      "Rövaşata! Topu aynı süratle geri gönderiyorum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Soru: Topun hızı değişti mi?"
+     ]
+    ]
+   }
+  ],
+  "s5a": [
+   {
+    "at": [
+     0,
+     8
+    ],
+    "lines": [
+     [
+      "N",
+      "Evet! Sürat yine saniyede 15 metre, ama yön tam tersine döndü. Yön değişince hız değişir.",
+      "Evet! Sürat yine saniyede on beş metre, ama yön tam tersine döndü. Yön değişince hız değişir."
+     ]
+    ]
+   }
+  ],
+  "s5b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "A",
+      "Sürat aynı, o zaman hız da aynı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Dikkat! Sürat aynı kaldı ama yön tam tersine döndü. Hız yönü de söyler, bu yüzden hız değişti."
+     ]
+    ]
+   }
+  ],
+  "s6": [
+   {
+    "at": [
+     0,
+     7
+    ],
+    "lines": [
+     [
+      "M",
+      "Vole! Top yere değmeden direkt vuruyorum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7,
+     15
+    ],
+    "lines": [
+     [
+      "N",
+      "Peki koşuda ortalama sürat? Aras sahada 60 metreyi 10 saniyede koştu.",
+      "Peki koşuda ortalama sürat? Aras sahada altmış metreyi on saniyede koştu."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Toplam yolu toplam süreye böl. Hesapla bakalım!"
+     ]
+    ]
+   }
+  ],
+  "s7": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "A",
+      "Son dakika! Kenan, sen ve ben. Üçlü atak!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "M",
+      "Sen pas ver, Aras ortalasın, ben vurayım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "A",
+      "Gooool! Hem süratli hem doğru yönde!",
+      "Gooool! Hem süratli, hem doğru yönde!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18,
+     26
+    ],
+    "lines": [
+     [
+      "N",
+      "Hangisinin hız bildirdiğini söyle, sonra maç biter."
+     ]
+    ]
+   }
+  ],
+  "s8": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "N",
+      "Maçın özeti:"
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     4,
+     8
+    ],
+    "lines": [
+     [
+      "N",
+      "Sürat, yolun süreye bölümüdür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     8,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Hız, sürat ve yöndür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     12,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Yön değişirse hız değişir, sürat aynı kalsa bile."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     16,
+     21
+    ],
+    "lines": [
+     [
+      "A",
+      "Gelecek maçta görüşürüz takım arkadaşım!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "d1": [
+   "N",
+   "Hangi şut daha süratli? Seçimini yap!"
+  ],
+  "d2": [
+   "N",
+   "Topun hızı değişti mi? Seçimini yap!"
+  ],
+  "c1": [
+   "N",
+   "Kenan'ın şutu yirmi dört metreyi iki saniyede gitti. Sürati saniyede kaç metre?"
+  ],
+  "c2": [
+   "N",
+   "Aynı süratle zıt yönlere giden iki topun hızları için ne söylenir?"
+  ],
+  "c3": [
+   "N",
+   "Aras altmış metreyi on saniyede koştu. Ortalama sürati saniyede kaç metre?"
+  ],
+  "c4": [
+   "N",
+   "Hangisi hız bildirir?"
+  ],
+  "x-c1": [
+   "N",
+   "Doğrusu on iki. Yirmi dört metre bölü iki saniye, saniyede on iki metre."
+  ],
+  "x-c2": [
+   "N",
+   "Süratleri aynı, hızları farklı. Hız yönü de söyler."
+  ],
+  "x-c3": [
+   "N",
+   "Doğrusu altı. Altmış metre bölü on saniye, saniyede altı metre."
+  ],
+  "x-c4": [
+   "N",
+   "Doğrusu: saniyede yirmi metre, kaleye doğru. Hız hem büyüklüğü hem yönü söyler."
+  ]
+ }
+}
