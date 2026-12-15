@@ -16,7 +16,9 @@ const FEATURE_OPTIONS = [
 const initialForm = {
   sourceType: 'MANUAL', mebCode: '', code: '', name: '', city: '', district: '', institutionType: 'PRIVATE_SCHOOL', ownership: 'PRIVATE',
   educationLevel: '', officialUrl: '', address: '', contactName: '', contactPhone: '', contactEmail: '', academicYear: '2026-2027',
-  studentLimit: '500', userLimit: '0', packageCode: 'STANDARD', features: ['EXAM_CENTER', 'GUIDANCE_TESTS'], startTrial: false, // owner (10 Dec 2026): the 7-day trial is the owner's choice per institution, never on by default
+  // owner (15 Dec 2026): "lisans ve modüller karmaşık … demo ve yıllık lisansımız olacak, premium vs gerekli değil, tek paketimiz olacak".
+  // One package: every module on; the only choices are Demo (7 days) or Annual, and how many students.
+  studentLimit: '', licenseType: 'DEMO' as 'DEMO' | 'ANNUAL',
   managerDisplayName: '', managerEmail: '', managerUsername: '', managerPhone: '', managerPassword: '',
 };
 
@@ -57,9 +59,8 @@ export function Institutions() {
   useEffect(() => { void load(); }, [showDeleted]);
 
   const update = <K extends keyof InstitutionForm>(key: K, value: InstitutionForm[K]) => setForm((current) => ({ ...current, [key]: value }));
-  const toggleFeature = (feature: string) => update('features', form.features.includes(feature) ? form.features.filter((item) => item !== feature) : [...form.features, feature]);
   const canSubmit = useMemo(() => Boolean(
-    form.name.trim() && form.city.trim() && form.district.trim() && form.managerDisplayName.trim() && form.managerPassword.length >= 8 &&
+    Number(form.studentLimit) > 0 && form.name.trim() && form.city.trim() && form.district.trim() && form.managerDisplayName.trim() && form.managerPassword.length >= 8 &&
     (form.managerEmail.trim() || form.managerUsername.trim()) && (form.sourceType === 'MANUAL' || form.mebCode.trim()),
   ), [form]);
 
@@ -72,8 +73,8 @@ export function Institutions() {
         sourceType: form.sourceType, mebCode: form.mebCode, code: form.code, name: form.name, city: form.city, district: form.district,
         institutionType: form.institutionType, ownership: form.ownership, educationLevel: form.educationLevel, officialUrl: form.officialUrl,
         address: form.address, contactName: form.contactName, contactPhone: form.contactPhone, contactEmail: form.contactEmail,
-        academicYear: form.academicYear, studentLimit: Number(form.studentLimit), userLimit: Number(form.userLimit), packageCode: form.packageCode,
-        features: form.features, startTrial: form.startTrial,
+        academicYear: form.academicYear, studentLimit: Number(form.studentLimit), userLimit: 0, packageCode: 'STANDARD',
+        features: FEATURE_OPTIONS.map(([key]) => key), licenseType: form.licenseType,
         manager: { displayName: form.managerDisplayName, email: form.managerEmail, username: form.managerUsername, phone: form.managerPhone, password: form.managerPassword },
       });
       setSuccess(response);
@@ -109,7 +110,7 @@ export function Institutions() {
     </div>
 
     {error && <div className="alert error">{error}</div>}
-    {success && <div className="alert success"><strong>Kurum açıldı.</strong> {success.institution?.name} · <b>{success.institution?.code}</b> · İlk yönetici: {success.manager?.email || success.manager?.username}. {success.license?.daysRemaining ? `Deneme lisansı ${success.license.daysRemaining} gün aktif.` : ''} {logoMsg}</div>}
+    {success && <div className="alert success"><strong>Kurum açıldı.</strong> {success.institution?.name} · <b>{success.institution?.code}</b> · İlk yönetici: {success.manager?.email || success.manager?.username}. {success.license?.daysRemaining ? `${success.license.planCode === 'ANNUAL' ? 'Yıllık lisans' : 'Demo'} ${success.license.daysRemaining} gün aktif.` : ''} {logoMsg}</div>}
 
     {showForm && <div className="panel institution-create-card">
       <div className="section-head"><div><span className="eyebrow">Yeni kurum</span><h2>Kurum açma kaydı</h2><p>Bu işlem kurum, aktif eğitim sezonu, lisans limiti ve ilk kurum yöneticisini birlikte oluşturur.</p></div><button className="icon-button" onClick={() => setShowForm(false)} aria-label="Kapat"><X size={18} /></button></div>
@@ -129,14 +130,14 @@ export function Institutions() {
           <label className="span-2">Adres<input value={form.address} onChange={(e) => update('address', e.target.value)} /></label>
         </div>
 
-        <div className="split-section"><div><span className="eyebrow">Lisans ve modüller</span><h3>Kurumun çalışma kapsamı</h3></div></div>
+        <div className="split-section"><div><span className="eyebrow">Lisans</span><h3>Tek paket: bütün modüller açık</h3><p>Demo 7 gün sürer; yıllık lisans 365 gün. Öğrenci sayısı lisansın sınırıdır, dolunca yeni öğrenci eklenemez.</p></div></div>
         <div className="form-grid">
-          <label>Paket<select value={form.packageCode} onChange={(e) => update('packageCode', e.target.value)}><option value="STANDARD">Standard</option><option value="PREMIUM">Premium</option><option value="CUSTOM">Özel paket</option></select></label>
-          <label>Öğrenci lisans limiti *<input type="number" min="1" value={form.studentLimit} onChange={(e) => update('studentLimit', e.target.value)} required /></label>
-          <label>Kullanıcı limiti<input type="number" min="0" value={form.userLimit} onChange={(e) => update('userLimit', e.target.value)} /><small className="field-help">0: ayrıca sınır uygulanmaz.</small></label>
-          <label className="check"><input type="checkbox" checked={form.startTrial} onChange={(e) => update('startTrial', e.target.checked)} /> 7 günlük denemeyi başlat <small className="muted">(işaretlenmezse kurum süre sınırı olmadan açılır; lisansı Lisanslar ekranından siz yönetirsiniz)</small></label>
+          <fieldset className="level-checks"><legend>Lisans türü</legend>
+            <label className="check"><input type="radio" name="licenseType" checked={form.licenseType === 'DEMO'} onChange={() => update('licenseType', 'DEMO')} /> Demo (7 gün)</label>
+            <label className="check"><input type="radio" name="licenseType" checked={form.licenseType === 'ANNUAL'} onChange={() => update('licenseType', 'ANNUAL')} /> Yıllık lisans</label>
+          </fieldset>
+          <label>Öğrenci sayısı *<input type="number" min="1" step="1" inputMode="numeric" value={form.studentLimit} onChange={(e) => update('studentLimit', e.target.value.replace(/\D/g, ''))} placeholder="ör. 20, 500, 1500" required /><small className="field-help">Kurumun kaydedebileceği en fazla öğrenci.</small></label>
         </div>
-        <div className="feature-checks">{FEATURE_OPTIONS.map(([key, label]) => <label className="check" key={key}><input type="checkbox" checked={form.features.includes(key)} onChange={() => toggleFeature(key)} /> {label}</label>)}</div>
 
         <div className="split-section"><div><span className="eyebrow">İlk erişim hesabı</span><h3>Kurum yöneticisi</h3><p>Şifre yalnız bu işlem sırasında kullanılır; sistemde geri okunmaz.</p></div><KeyRound size={20} /></div>
         <div className="form-grid">
@@ -157,7 +158,7 @@ export function Institutions() {
     {cardId && <InstitutionCardDialog id={cardId} onClose={() => setCardId(null)} onSaved={() => void load()} />}
     {pending && <div className="exam-review-overlay"><section className="exam-review-dialog" role="dialog" aria-modal="true" aria-labelledby="lifecycle-title"><h2 id="lifecycle-title">{pending.row.name} · {LIFECYCLE[pending.status].action}</h2><p>{LIFECYCLE[pending.status].explain}</p><p><strong>{pending.row.account_count || 0}</strong> bağlı hesap etkilenir.</p><label>Gerekçe{pending.status === 'ARCHIVED' ? ' (zorunlu, en az 10 karakter)' : ''}<textarea value={reason} maxLength={500} onChange={(e) => setReason(e.target.value)} /></label>{error && <div role="alert" className="alert error">{error}</div>}<footer><button className="secondary" disabled={busy === pending.row.id} onClick={() => { setPending(null); setReason(''); }}>Vazgeç</button><button className={pending.status === 'ACTIVE' ? 'primary' : 'danger'} disabled={busy === pending.row.id || (pending.status === 'ARCHIVED' && reason.trim().length < 10)} onClick={() => void applyLifecycle()}>{LIFECYCLE[pending.status].action}</button></footer></section></div>}
     <div className="table-card"><div className="section-head"><div><span className="eyebrow">Kurum kayıtları</span><h2>{showDeleted ? 'Silinen kurumlar' : 'Kurumlar ve yaşam durumu'}</h2></div><button className="ghost" onClick={() => setShowDeleted((v) => !v)}>{showDeleted ? 'Kurumlara dön' : 'Silinenler'}</button></div><table><thead><tr><th>Kurum</th><th>Kod / kaynak</th><th>Sezon</th><th>Öğrenci</th><th>Yönetici</th><th>Lisans</th><th>Durum</th><th></th></tr></thead><tbody>
-      {rows.map((row) => <tr key={row.id}><td><strong>{row.name}</strong><small>{row.city || '—'} / {row.district || '—'}</small> <button className="ghost" onClick={() => setCardId(row.id)}>Kart</button></td><td><strong>{row.code}</strong><small>{row.source_type === 'MEB' ? `MEB · ${row.meb_code || row.code}` : 'Manuel kurum'}</small></td><td>{row.academic_year || '—'}</td><td>{row.active_students || 0} <small>aktif · {row.guest_students || 0} misafir</small></td><td>{row.manager_count || 0}</td><td><span className="status ok">{row.license_plan === 'TRIAL_7_DAY' ? '7 gün demo' : row.license_plan || 'Legacy'}</span></td><td><span className={`status ${LIFECYCLE[lifecycleOf(row)]?.tone || 'off'}`}>{LIFECYCLE[lifecycleOf(row)]?.label || row.status}</span>{row.lifecycle_reason && lifecycleOf(row) !== 'ACTIVE' && <small title={row.lifecycle_reason}>{row.lifecycle_reason}</small>}</td><td className="institution-lifecycle-actions">{(['ACTIVE', 'PASSIVE', 'FROZEN', 'ARCHIVED'] as const).filter((st) => st !== lifecycleOf(row)).map((st) => <button key={st} className={st === 'ACTIVE' ? 'primary subtle' : 'danger subtle'} disabled={busy === row.id} onClick={() => { setError(''); setReason(''); setPending({ row, status: st }); }}>{st === 'ACTIVE' ? <PlayCircle size={16} /> : <PauseCircle size={16} />} {st === 'ACTIVE' && lifecycleOf(row) === 'ARCHIVED' ? 'Geri al' : LIFECYCLE[st].action}</button>)}</td></tr>)}
+      {rows.map((row) => <tr key={row.id}><td><strong>{row.name}</strong><small>{row.city || '—'} / {row.district || '—'}</small> <button className="ghost" onClick={() => setCardId(row.id)}>Kart</button></td><td><strong>{row.code}</strong><small>{row.source_type === 'MEB' ? `MEB · ${row.meb_code || row.code}` : 'Manuel kurum'}</small></td><td>{row.academic_year || '—'}</td><td>{row.active_students || 0}{row.student_limit ? ` / ${row.student_limit}` : ''} <small>kayıtlı / lisans · {row.guest_students || 0} misafir</small></td><td>{row.manager_count || 0}</td><td><span className="status ok">{row.license_plan === 'TRIAL_7_DAY' ? 'Demo' : row.license_plan === 'ANNUAL' ? 'Yıllık' : row.license_plan || 'Süresiz'}</span></td><td><span className={`status ${LIFECYCLE[lifecycleOf(row)]?.tone || 'off'}`}>{LIFECYCLE[lifecycleOf(row)]?.label || row.status}</span>{row.lifecycle_reason && lifecycleOf(row) !== 'ACTIVE' && <small title={row.lifecycle_reason}>{row.lifecycle_reason}</small>}</td><td className="institution-lifecycle-actions">{(['ACTIVE', 'PASSIVE', 'FROZEN', 'ARCHIVED'] as const).filter((st) => st !== lifecycleOf(row)).map((st) => <button key={st} className={st === 'ACTIVE' ? 'primary subtle' : 'danger subtle'} disabled={busy === row.id} onClick={() => { setError(''); setReason(''); setPending({ row, status: st }); }}>{st === 'ACTIVE' ? <PlayCircle size={16} /> : <PauseCircle size={16} />} {st === 'ACTIVE' && lifecycleOf(row) === 'ARCHIVED' ? 'Geri al' : LIFECYCLE[st].action}</button>)}</td></tr>)}
     </tbody></table>{!rows.length && <div className="empty">{loading ? 'Kurumlar yükleniyor…' : showDeleted ? 'Silinmiş kurum yok.' : 'Henüz kurum kaydı yok.'}</div>}</div>
   </>;
 }

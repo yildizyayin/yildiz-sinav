@@ -36,6 +36,8 @@ export type InstitutionCreateBody = {
   packageCode?: string;
   features?: string[];
   startTrial?: boolean;
+  /** owner 15 Dec 2026: tek paket — Demo (7 gün) ya da Yıllık lisans. */
+  licenseType?: string;
   manager?: {
     displayName?: string;
     email?: string;
@@ -66,6 +68,7 @@ export type NormalizedInstitutionCreate = {
   packageCode: InstitutionPackageCode;
   features: string[];
   startTrial: boolean;
+  licenseType: 'DEMO' | 'ANNUAL' | null;
   manager: {
     displayName: string;
     email: string | null;
@@ -154,10 +157,18 @@ export function normalizeInstitutionCreateBody(body: InstitutionCreateBody): Nor
     packageCode,
     features,
     startTrial: body.startTrial !== false,
+    licenseType: licenseType(body.licenseType),
     manager,
   };
 }
 
 export function generatedInstitutionCode(id: string): string {
   return `ANX-${id.replace(/[^a-z0-9]/gi, '').slice(-8).toUpperCase()}`;
+}
+
+function licenseType(v: unknown): 'DEMO' | 'ANNUAL' | null {
+  if (v === undefined || v === null || v === '') return null;
+  const t = String(v).toUpperCase();
+  if (t === 'DEMO' || t === 'ANNUAL') return t;
+  throw new Error('Lisans türü Demo ya da Yıllık olmalıdır.');
 }

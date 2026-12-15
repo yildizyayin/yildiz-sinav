@@ -24,6 +24,9 @@ export function StudentBulkImport({ institutionId, onDone }: { institutionId?: s
   const [text, setText] = useState('');
   const [saved, setSaved] = useState(false);
   const [cards, setCards] = useState<{ students: number; parents: number; list: any[]; skipped: string[] } | null>(null);
+  // owner 15 Dec 2026: the licence ceiling is shown with the preview — "500 kayıtlı 485 gibi".
+  const [quota, setQuota] = useState<{ limit: number; used: number; left: number | null } | null>(null);
+  const loadQuota = () => api<any>(`/api/institution/student-quota${institutionId ? `?institutionId=${encodeURIComponent(institutionId)}` : ''}`).then((r) => setQuota(r.quota || null)).catch(() => setQuota(null));
   const pick = async (file?: File) => {
     if (!file) return;
     setBusy(true); setError(''); setJob(null);
@@ -36,7 +39,7 @@ export function StudentBulkImport({ institutionId, onDone }: { institutionId?: s
       if (institutionId) fd.append('institutionId', institutionId);
       const r = await api<any>('/api/imports/preview', { method: 'POST', body: fd });
       if (!r.summary?.total) setError('Dosyada öğrenci satırı bulunamadı. İlk satırda numara;ad_soyad;sınıf başlıkları olmalı.');
-      else setJob({ ...r, fileName: file.name });
+      else { setJob({ ...r, fileName: file.name }); void loadQuota(); }
     } catch (e: any) { setError(e?.message || 'Dosya okunamadı.'); }
     finally { setBusy(false); if (input.current) input.current.value = ''; }
   };
@@ -48,6 +51,7 @@ export function StudentBulkImport({ institutionId, onDone }: { institutionId?: s
       onDone(`${r.created || 0} öğrenci eklendi${r.reused ? `, ${r.reused} öğrenci zaten kayıtlıydı` : ''}${r.skipped ? `, ${r.skipped} satır atlandı` : ''}.`);
       setJob(null);
       setSaved(true);
+      void loadQuota();
     } catch (e: any) { setError(e?.message || 'Kayıt tamamlanamadı.'); }
     finally { setBusy(false); }
   };
@@ -92,6 +96,8 @@ export function StudentBulkImport({ institutionId, onDone }: { institutionId?: s
       <li><span>3</span><strong>Önizle ve kaydet</strong></li>
       <li><span>4</span><strong>Hesapları aç, kartları yazdır</strong></li>
     </ol>
+    {quota && quota.limit > 0 && <p className={`quota-line${quota.left === 0 ? ' full' : ''}`}>Lisans: <strong>{quota.used} / {quota.limit}</strong> öğrenci kayıtlı · {quota.left ? `${quota.left} öğrenci daha eklenebilir` : 'kota dolu, yeni öğrenci için ek paket gerekir'}</p>}
+    {s && quota && quota.limit > 0 && s.new > (quota.left ?? Infinity) && <div className="alert error" role="alert">Bu listede {s.new} yeni öğrenci var ama lisansta {quota.left} yer kaldı. Listeyi kısaltın ya da ek paket alın.</div>}
     {error && <div className="alert error" role="alert">{error}</div>}
     {s && <div className="bulk-import-preview">
       <p><strong>{job.fileName}</strong> · {s.total} satır</p>

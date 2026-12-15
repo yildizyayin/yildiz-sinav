@@ -19,7 +19,8 @@ import { alignRecordsToExam, mergeSessionRecords, primaryBooklet, recordBookletI
 import { duplicateMessage, duplicateStudentConflicts } from './lib/scan-duplicates';
 import { assertScoringRuleVerified, effectiveWrongDivisor, scoreMethodFor } from './lib/scoring';
 import { calibrationWithinTolerance, nextCalibrationStatus, type CalibrationMetrics } from './lib/calibration';
-import { startTrial } from './lib/license';
+import { activateAnnual, startTrial } from './lib/license';
+import { quotaMessage, studentQuota } from './lib/student-quota';
 import { generatedInstitutionCode, normalizeInstitutionCreateBody, type InstitutionCreateBody } from './lib/institution-onboarding';
 import { createAccountNotificationBatch } from './lib/account-notifications';
 import { PHONE_DIGITS_SQL, normalizeMobile } from './lib/staff-accounts';
@@ -64,6 +65,11 @@ export default {
         if (request.method === 'GET') return listInstitutions(env, user, url);
         if (request.method === 'POST') return createInstitution(request, env, user);
         return methodNotAllowed();
+      }
+      if (url.pathname === '/api/institution/student-quota' && request.method === 'GET') {
+        const inst = user.role === 'SUPER_ADMIN' ? url.searchParams.get('institutionId') : user.institution_id;
+        if (!inst || !['SUPER_ADMIN', 'INSTITUTION_MANAGER', 'TEACHER', 'GUIDANCE_TEACHER'].includes(user.role)) return forbidden();
+        return json({ ok: true, quota: await studentQuota(env, inst) });
       }
       const institutionCardMatch = url.pathname.match(/^\/api\/institutions\/([^/]+)$/);
       if (institutionCardMatch) return handleInstitutionCard(request, env, user, institutionCardMatch[1]);
@@ -313,6 +319,7 @@ async function listInstitutions(env: Env, user: AuthUser, url?: URL): Promise<Re
   const rows = await all<any>(env.DB.prepare(`SELECT i.*,COALESCE(iac.lifecycle_status,CASE WHEN i.status='ACTIVE' THEN 'ACTIVE' ELSE 'PASSIVE' END) lifecycle_status,iac.reason lifecycle_reason,iac.updated_at lifecycle_updated_at,
     (SELECT count(*) FROM users u WHERE u.institution_id=i.id AND u.role<>'SUPER_ADMIN') account_count,
     l.plan_code license_plan,l.status license_status,l.trial_expires_at,l.license_expires_at,
+    (SELECT ls.licensed_student_limit FROM institution_license_state ls JOIN institution_seasons se ON se.id=ls.season_id WHERE ls.institution_id=i.id ORDER BY CASE se.status WHEN 'ACTIVE' THEN 0 ELSE 1 END,se.created_at DESC LIMIT 1) student_limit,
     (SELECT s.academic_year FROM institution_seasons s WHERE s.institution_id=i.id ORDER BY CASE s.status WHEN 'ACTIVE' THEN 0 ELSE 1 END,s.created_at DESC LIMIT 1) academic_year,
     (SELECT count(*) FROM users u WHERE u.institution_id=i.id AND u.role='INSTITUTION_MANAGER' AND u.active=1) manager_count,
     (SELECT count(DISTINCT e.student_id) FROM student_enrollments e JOIN student_entities s ON s.id=e.student_id WHERE e.institution_id=i.id AND s.status='ACTIVE') active_students,
@@ -382,7 +389,8 @@ async function createInstitution(request: Request, env: Env, user: AuthUser): Pr
 
   try {
     await env.DB.batch(statements);
-    const license = input.startTrial ? await startTrial(env, institutionId, user, 7, 'Kurum açılışında otomatik başlatıldı.') : null;
+    const license = input.licenseType === 'ANNUAL' ? (await activateAnnual(env, institutionId, user, 'KEEP_DATA', 365, 'Kurum açılışında yıllık lisans.')).license
+      : input.licenseType === 'DEMO' || (input.licenseType === null && input.startTrial) ? await startTrial(env, institutionId, user, 7, 'Kurum açılışında otomatik başlatıldı.') : null;
     const notification = await createAccountNotificationBatch(env, user.id, institutionId, [{
       userId: managerId,
       displayName: input.manager.displayName,
@@ -770,6 +778,7 @@ async function activateGuest(request: Request, env: Env, user: AuthUser, student
   if (row.status !== 'GUEST') return badRequest('Öğrenci zaten aktif veya arşivlenmiş.');
   const license = await one<any>(env.DB.prepare(`SELECT * FROM institution_license_state WHERE institution_id=? AND season_id=?`).bind(row.institution_id, row.season_id));
   if (license && license.licensed_student_limit > 0 && license.licensed_student_count >= license.licensed_student_limit) return badRequest('Kurumun lisanslı öğrenci limiti dolu.', 'LICENSE_LIMIT_REACHED');
+  { const q = await studentQuota(env, row.institution_id, row.season_id); if (q.limit > 0 && q.used >= q.limit) return badRequest(quotaMessage(q, 1), 'LICENSE_LIMIT_REACHED'); }
   await env.DB.prepare(`UPDATE student_entities SET status='ACTIVE', activated_at=CURRENT_TIMESTAMP, updated_at=CURRENT_TIMESTAMP WHERE id=?`).bind(studentId).run();
   await env.DB.prepare(`UPDATE guest_profiles SET converted_by=?, converted_at=CURRENT_TIMESTAMP WHERE student_id=?`).bind(user.id, studentId).run();
   if (license) await env.DB.prepare(`UPDATE institution_license_state SET licensed_student_count=licensed_student_count+1,updated_at=CURRENT_TIMESTAMP WHERE id=?`).bind(license.id).run();
@@ -1149,6 +1158,11 @@ async function importCommit(env: Env, user: AuthUser, id: string): Promise<Respo
   if (job.status === 'COMMITTED') return json({ ok: true, alreadyCommitted: true });
   const rows = await all<any>(env.DB.prepare('SELECT * FROM import_staging_rows WHERE import_job_id=? ORDER BY row_no').bind(id));
   if (rows.some((r) => IMPORT_REVIEW_STATUSES.includes(r.match_status))) return badRequest('Kontrol gereken satırlar çözülmeden aktarım yapılamaz.');
+  { // owner 15 Dec 2026: the licence count is a hard ceiling — 500 licensed, 485 registered: 16 new cannot go in.
+    const adding = rows.filter((r) => r.match_status !== 'RESOLVED_SKIP' && !(r.mapped_json && JSON.parse(r.mapped_json).matchedStudentId)).length;
+    const q = await studentQuota(env, job.institution_id, job.season_id);
+    if (q.limit > 0 && q.used + adding > q.limit) return json({ ok: false, error: { code: 'LICENSE_LIMIT_REACHED', message: quotaMessage(q, adding) }, quota: q, adding }, 409);
+  }
   let created = 0, reused = 0, skipped = 0; const conflicts: number[] = [];
   for (const row of rows) {
     const source = JSON.parse(row.source_json);
@@ -1175,6 +1189,7 @@ async function importCommit(env: Env, user: AuthUser, id: string): Promise<Respo
   }
   await env.DB.prepare(`UPDATE import_jobs SET status='COMMITTED',committed_at=CURRENT_TIMESTAMP WHERE id=?`).bind(id).run();
   await audit(env.DB, user.id, job.institution_id, 'IMPORT_COMMITTED', 'import_job', id, { created, reused, skipped, conflicts });
+  { const q = await studentQuota(env, job.institution_id, job.season_id); await env.DB.prepare('UPDATE institution_license_state SET licensed_student_count=?,updated_at=CURRENT_TIMESTAMP WHERE institution_id=? AND season_id=?').bind(q.used, job.institution_id, job.season_id).run(); }
   return json({ ok: true, created, reused, skipped, conflicts });
 }
 
