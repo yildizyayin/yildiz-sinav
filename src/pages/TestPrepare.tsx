@@ -36,6 +36,12 @@ export function TestPrepare() {
   const start = useMemo(remembered, []);
   const [grade, setGrade] = useState(start.grade);
   const [subjectId, setSubjectId] = useState(start.subjectId);
+  // owner (15 Dec 2026, öğretmen paneli testi): with nothing remembered, start on the teacher's own class and subject, not "5. sınıf".
+  useEffect(() => {
+    if (start.subjectId || user?.role !== 'TEACHER') return;
+    const d = new Date(Date.now() + 3 * 3600000).toISOString().slice(0, 10);
+    api<any>(`/api/school/lesson/my-day?date=${d}`).then((r) => { const c = (r.classes || []).find((x: any) => x.subjectId && x.gradeLevel); if (c) { setGrade(Number(c.gradeLevel)); setSubjectId(String(c.subjectId)); } }).catch(() => undefined);
+  }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const [subjects, setSubjects] = useState<Subject[] | null>(null);
   const [outcomes, setOutcomes] = useState<Outcome[] | null>(null);
   const [scopeOpen, setScopeOpen] = useState(false);
