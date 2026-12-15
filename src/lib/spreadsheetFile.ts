@@ -31,3 +31,35 @@ export function downloadTemplate(fileName: string, lines: string[]) {
   a.href = url; a.download = fileName; document.body.append(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
+
+const colName = (i: number) => { let s = ''; for (let n = i + 1; n > 0; n = Math.floor((n - 1) / 26)) s = String.fromCharCode(65 + ((n - 1) % 26)) + s; return s; };
+
+/**
+ * An .xlsx template whose chosen columns offer a drop-down (owner, 15 Dec 2026: "yakınlık derecesi dendiğinde anne baba
+ * ya da diğeri"). The list only suggests: another word (Abla, Abi, Dede…) can still be typed in the cell.
+ */
+export async function buildXlsxTemplate(lines: string[], listCols: number[], options: string[]): Promise<Uint8Array> {
+  const XLSX = await import('xlsx');
+  const rows = lines.map((l) => l.split(';'));
+  const ws = XLSX.utils.aoa_to_sheet(rows);
+  ws['!cols'] = rows[0].map((h) => ({ wch: Math.max(12, h.length + 2) }));
+  const wb = XLSX.utils.book_new(); XLSX.utils.book_append_sheet(wb, ws, 'Liste');
+  const out = XLSX.write(wb, { type: 'array', bookType: 'xlsx' }) as ArrayBuffer;
+  const zip = XLSX.CFB.read(new Uint8Array(out), { type: 'array' });
+  const entry = XLSX.CFB.find(zip, '/xl/worksheets/sheet1.xml');
+  if (!entry || !listCols.length) return new Uint8Array(out);
+  const xml = new TextDecoder().decode(entry.content as Uint8Array);
+  const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
+  const dv = `<dataValidations count="${listCols.length}">${listCols.map((c) => `<dataValidation type="list" allowBlank="1" showErrorMessage="0" showInputMessage="1" promptTitle="Yakınlık" prompt="${esc(`${options.join(', ')} seçin ya da yazın (Abla, Abi…)`)}" sqref="${colName(c)}2:${colName(c)}2000"><formula1>"${esc(options.join(','))}"</formula1></dataValidation>`).join('')}</dataValidations>`;
+  const at = ['<hyperlinks', '<printOptions', '<pageMargins', '<pageSetup', '<headerFooter', '<drawing', '<legacyDrawing', '<tableParts', '<extLst', '</worksheet>'].map((t) => xml.indexOf(t)).filter((i) => i >= 0).sort((a, b) => a - b)[0];
+  const next = xml.slice(0, at) + dv + xml.slice(at);
+  XLSX.CFB.utils.cfb_add(zip, '/xl/worksheets/sheet1.xml', new TextEncoder().encode(next));
+  return new Uint8Array(XLSX.CFB.write(zip, { fileType: 'zip', type: 'array' }) as ArrayBuffer);
+}
+
+export async function downloadXlsxTemplate(fileName: string, lines: string[], listCols: number[], options: string[]) {
+  const bytes = await buildXlsxTemplate(lines, listCols, options);
+  const url = URL.createObjectURL(new Blob([bytes as BlobPart], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' }));
+  const a = document.createElement('a'); a.href = url; a.download = fileName; document.body.append(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}

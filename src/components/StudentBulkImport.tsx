@@ -2,7 +2,7 @@ import { useRef, useState } from 'react';
 import { CheckCircle2, Download, FileUp, KeyRound } from 'lucide-react';
 import { api } from '../api';
 import { ImportReviewRows } from './ImportReviewRows';
-import { SPREADSHEET_ACCEPT, downloadTemplate, spreadsheetText } from '../lib/spreadsheetFile';
+import { SPREADSHEET_ACCEPT, downloadXlsxTemplate, spreadsheetText } from '../lib/spreadsheetFile';
 import { parentCards, parseParentRows } from './ParentBulkAccounts';
 import { printAccessCards } from '../lib/printAccessCard';
 
@@ -14,6 +14,13 @@ import { printAccessCards } from '../lib/printAccessCard';
 export const STUDENT_TEMPLATE = ['numara;ad_soyad;sınıf', '101;ÖRNEK ÖĞRENCİ;5/A', '102;DENEME ÖĞRENCİ;5/B'];
 /** Owner (10 Dec 2026): one list for students and their parents; the parent columns may be left empty. */
 export const STUDENT_PARENT_TEMPLATE = ['numara;ad_soyad;sınıf;veli_ad_soyad;veli_telefonu;yakınlık', '101;ÖRNEK ÖĞRENCİ;5/A;ÖRNEK VELİ;0532 000 00 01;Anne', '102;DENEME ÖĞRENCİ;5/B;DENEME VELİ;0532 000 00 02;Baba', '103;KARDEŞ ÖĞRENCİ;7/A;ÖRNEK VELİ;0532 000 00 01;Anne'];
+
+/** Owner (15 Dec 2026): "3 tane yan yana veli seçeneği olsun … yakınlık derecesi dendiğinde anne baba ya da diğeri". */
+export const STUDENT_PARENTS3_TEMPLATE = [
+  'numara;ad_soyad;sınıf;veli1_ad_soyad;veli1_telefon;veli1_yakınlık;veli2_ad_soyad;veli2_telefon;veli2_yakınlık;veli3_ad_soyad;veli3_telefon;veli3_yakınlık',
+  '101;ÖRNEK ÖĞRENCİ;5/A;ÖRNEK ANNE;05320000001;Anne;ÖRNEK BABA;05320000002;Baba;ÖRNEK ABLA;05320000003;Abla',
+  '102;DENEME ÖĞRENCİ;5/B;DENEME VELİ;05320000004;Baba;;;;;;',
+];
 
 export function StudentBulkImport({ institutionId, onDone }: { institutionId?: string | null; onDone: (message: string) => void }) {
   const input = useRef<HTMLInputElement | null>(null);
@@ -87,10 +94,10 @@ export function StudentBulkImport({ institutionId, onDone }: { institutionId?: s
   return <section className="bulk-import card" aria-label="Öğrenci toplu kayıt">
     <div className="bulk-import-head">
       <div><span className="eyebrow">Toplu kayıt</span><h2>Öğrenci listesini Excel ya da CSV ile ekleyin</h2>
-        <p className="muted">Öğrenci ve veli tek listede: numara, ad soyad, sınıf; varsa veli adı, veli telefonu ve yakınlık. Şubeler yoksa kendiliğinden açılır. TC, öğrenci telefonu ya da e-posta istenmez.</p></div>
+        <p className="muted">Öğrenci ve veli tek listede: numara, ad soyad, sınıf; yan yana en fazla 3 veli (ad soyad, telefon, yakınlık: Anne, Baba ya da başka bir yakınlık). Şubeler yoksa kendiliğinden açılır. TC, öğrenci telefonu ya da e-posta istenmez.</p></div>
     </div>
     <ol className="bulk-import-steps">
-      <li><span>1</span><button type="button" className="secondary" onClick={() => downloadTemplate('ogrenci-veli-sablonu.csv', STUDENT_PARENT_TEMPLATE)}><Download size={16} /> Şablonu indir</button></li>
+      <li><span>1</span><button type="button" className="secondary" onClick={() => downloadXlsxTemplate('ogrenci-veli-sablonu.xlsx', STUDENT_PARENTS3_TEMPLATE, [5, 8, 11], ['Anne', 'Baba', 'Diğer'])}><Download size={16} /> Şablonu indir</button></li>
       <li><span>2</span><button type="button" className="primary" disabled={busy} onClick={() => input.current?.click()}><FileUp size={16} /> {busy && !job ? 'Okunuyor…' : 'Dosya seç (Excel veya CSV)'}</button>
         <input ref={input} type="file" accept={SPREADSHEET_ACCEPT} hidden onChange={(e) => void pick(e.target.files?.[0])} /></li>
       <li><span>3</span><strong>Önizle ve kaydet</strong></li>
