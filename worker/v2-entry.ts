@@ -2,6 +2,7 @@ import finalApp from './final-entry';
 import type { AuthUser, Env } from './types';
 import { getAuthUser, hashPassword } from './lib/auth';
 import { all, audit, json, normalizeName, one, uuid } from './lib/db';
+import { studentQuota } from './lib/student-quota';
 
 function apiError(status:number,code:string,message:string,details?:unknown){return json({ok:false,error:{code,message,details}},status)}
 
@@ -32,7 +33,9 @@ async function institutionDashboard(env:Env,user:AuthUser,url:URL):Promise<Respo
     one<{c:number}>(env.DB.prepare(`SELECT count(DISTINCT e.id) c FROM exams e LEFT JOIN exam_institutions ei ON ei.exam_id=e.id AND ei.institution_id=? WHERE e.status='ACTIVE' AND (e.institution_id=? OR e.institution_id IS NULL OR ei.enabled=1)`).bind(institutionId,institutionId)),
     one<{c:number}>(env.DB.prepare(`SELECT count(*) c FROM scan_batches WHERE institution_id=? AND status IN ('PREVIEW','NEEDS_REVIEW','READY')`).bind(institutionId)),
     one<{c:number}>(env.DB.prepare(`SELECT count(*) c FROM worksheet_assignments WHERE institution_id=? AND status='ACTIVE'`).bind(institutionId)),
-    all<any>(env.DB.prepare(`SELECT DISTINCT e.id,e.title,e.exam_type,e.grade_level,e.exam_date,e.status FROM exams e LEFT JOIN exam_institutions ei ON ei.exam_id=e.id AND ei.institution_id=? WHERE (e.institution_id=? OR e.institution_id IS NULL OR ei.enabled=1) ORDER BY coalesce(e.exam_date,e.created_at) DESC LIMIT 8`).bind(institutionId,institutionId)),
+    // owner (15 Dec 2026): "sağda sistemdeki son sınavlardan ziyade kurumun uyguladığı sınavların listesi olmalı" —
+    // the institution's own exams and the ones its students actually sat, with how many of them took part.
+    all<any>(env.DB.prepare(`SELECT e.id,e.title,e.exam_type,e.grade_level,e.exam_date,e.status,(SELECT count(*) FROM exam_participants p WHERE p.exam_id=e.id AND p.institution_id=?) participant_count FROM exams e WHERE e.institution_id=? OR EXISTS(SELECT 1 FROM exam_participants p WHERE p.exam_id=e.id AND p.institution_id=?) ORDER BY coalesce(e.exam_date,e.created_at) DESC LIMIT 8`).bind(institutionId,institutionId,institutionId)),
   ]);
   const worksheetPublished=await one<{c:number}>(env.DB.prepare(`SELECT count(*) c FROM worksheets WHERE status='PUBLISHED'`));
   // Owner (9 Nov, "iş odaklı sade"): what the institution should do today, all within this institution's active season.
@@ -60,7 +63,12 @@ async function institutionDashboard(env:Env,user:AuthUser,url:URL):Promise<Respo
       ${activeClass} ORDER BY c.grade_level,c.section LIMIT 200`).bind(institutionId)).catch(()=>[] as any[]);
   const classMap=classRows.map((c:any)=>({id:c.id,name:c.name,gradeLevel:Number(c.grade_level)||null,section:c.section||null,studentCount:Number(c.student_count||0),teacherName:c.teacher_name||null,
     attendanceMissing:missingIds.has(c.id),teacherMissing:teacherlessIds.has(c.id)}));
-  return json({ok:true,institution,classMap,cards:[
+  // owner (15 Dec 2026): teachers on the home screen, by subject ("matematiği tıkladığında matematikte kaç öğretmen var").
+  const teacherRows=await all<any>(env.DB.prepare(`SELECT u.id,u.display_name name,u.role,(SELECT group_concat(DISTINCT coalesce(s.name,CASE ta.assignment_type WHEN 'GUIDANCE' THEN 'Rehberlik' END)) FROM teacher_assignments ta LEFT JOIN subjects s ON s.id=ta.subject_id WHERE ta.user_id=u.id AND ta.active=1) subjects
+      FROM users u WHERE u.institution_id=? AND u.active=1 AND u.role IN ('TEACHER','GUIDANCE_TEACHER') ORDER BY u.display_name`).bind(institutionId)).catch(()=>[] as any[]);
+  const teachers=teacherRows.map((t:any)=>({id:t.id,name:t.name,role:t.role,subjects:String(t.subjects||'').split(',').map((x:string)=>x.trim()).filter(Boolean)}));
+  const quota=await studentQuota(env,institutionId).catch(()=>null);
+  return json({ok:true,institution,classMap,teachers,quota,cards:[
     {label:'Aktif Öğrenci',value:activeStudents?.c??0},
     {label:'Aktif Sınıf',value:classes?.c??0},
     {label:'Aktif Sınav',value:activeExams?.c??0},

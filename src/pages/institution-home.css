@@ -53,3 +53,7 @@
 .inst-brand-text strong{color:#1b2230;opacity:1;text-transform:none;letter-spacing:0;font-size:15px}
 .inst-brand-text small{text-transform:none;letter-spacing:0}
 .role-institution_manager .grouped-sidebar-nav .nav-item-parent:not(.has-active-child):not(:has(> .nav-item.active)) .nav-subitems{display:none}
+/* owner 15 Dec 2026: öğrenci ve öğretmen kartlarına tıklayınca dökümler */
+.inst-stat-btn{text-align:left;cursor:pointer;font:inherit;color:inherit}.inst-stat-btn:hover{outline:2px solid var(--accent,#2563eb);outline-offset:-2px}
+.inst-drill{max-width:520px}.inst-drill-list{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}.inst-drill-list li>span,.inst-drill-list li>button{display:flex;align-items:center;gap:10px;width:100%;padding:10px 12px;border:1px solid var(--line,#e2e8f0);border-radius:10px;background:var(--panel,#fff);font:inherit;color:inherit;text-align:left}.inst-drill-list li>button{cursor:pointer}.inst-drill-list li>button:hover{border-color:var(--accent,#2563eb)}.inst-drill-list span{flex:1}.inst-drill-list small{color:var(--muted,#64748b)}.inst-drill-list strong{font-size:18px}
+.inst-stat-btn{background:#fff;border:1px solid var(--inst-line)}

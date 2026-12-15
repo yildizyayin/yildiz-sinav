@@ -30,6 +30,24 @@ export function todayTasks(today: any, cards: any[] = []): Task[] {
   return tasks;
 }
 
+/** Students by grade, then by section (owner, 15 Dec 2026: "5-50, 6-45 … 5lere tıkladığında 5/a 20, 5/b 30"). */
+export function studentsByGrade(classes: any[]): { grade: number; total: number; sections: { name: string; n: number }[] }[] {
+  const m = new Map<number, { grade: number; total: number; sections: { name: string; n: number }[] }>();
+  for (const c of classes) { const g = Number(c.gradeLevel) || 0; const row = m.get(g) || { grade: g, total: 0, sections: [] }; row.total += Number(c.studentCount || 0); row.sections.push({ name: c.name, n: Number(c.studentCount || 0) }); m.set(g, row); }
+  return [...m.values()].sort((a, b) => a.grade - b.grade);
+}
+/** Teachers by subject (owner, 15 Dec 2026: "matematiği tıkladığında matematikte kaç öğretmen var"). A teacher with no assignment yet is listed apart. */
+export function teachersBySubject(teachers: any[]): { subject: string; names: string[] }[] {
+  const m = new Map<string, string[]>();
+  for (const t of teachers) { const subs = t.subjects?.length ? t.subjects : ['Ders atanmamış']; for (const sb of subs) m.set(sb, [...(m.get(sb) || []), t.name]); }
+  return [...m.entries()].map(([subject, names]) => ({ subject, names })).sort((a, b) => (a.subject === 'Ders atanmamış' ? 1 : 0) - (b.subject === 'Ders atanmamış' ? 1 : 0) || b.names.length - a.names.length || a.subject.localeCompare(b.subject, 'tr'));
+}
+
+function Drill({ title, onClose, children }: { title: string; onClose: () => void; children: React.ReactNode }) {
+  return <div className="exam-review-overlay" onClick={onClose}><section className="exam-review-dialog inst-drill" role="dialog" aria-modal="true" aria-label={title} onClick={(e) => e.stopPropagation()}>
+    <div className="section-head"><h2>{title}</h2><button className="icon-button" onClick={onClose} aria-label="Kapat">✕</button></div>{children}</section></div>;
+}
+
 function greeting(now: Date) { const h = now.getHours(); return h < 11 ? 'Günaydın' : h < 18 ? 'İyi günler' : 'İyi akşamlar'; }
 
 export function InstitutionPanelV2() {
@@ -37,6 +55,8 @@ export function InstitutionPanelV2() {
   const { brand, reload } = useBrand();
   const [data, setData] = useState<any>(null); const [error, setError] = useState('');
   const [level, setLevel] = useState<string>('');
+  const [drill, setDrill] = useState<null | 'students' | 'teachers'>(null);
+  const [pick, setPick] = useState<string | null>(null);
   useEffect(() => { void api<any>('/api/v2/institution-dashboard').then(setData).catch((e) => setError(e.message)); }, []);
   const classes: any[] = data?.classMap || [];
   const levels = LEVELS.filter((l) => classes.some((c) => c.gradeLevel >= l.min && c.gradeLevel <= l.max));
@@ -65,7 +85,8 @@ export function InstitutionPanelV2() {
     {brand && !brand.hasLogo && brand.canUpload && <div className="inst-logo-cta"><div><strong>Kurum logonuzu ekleyin</strong><span>Menüde, yazdırılan testlerde ve raporlarda görünür. PNG ya da JPEG, en fazla 1 MB.</span></div><LogoUpload brand={brand} onDone={() => { void reload(); window.dispatchEvent(new Event('anunex-brand-change')); }} /></div>}
     <section className="inst-stats" aria-label="Özet">
       <div className="inst-stat"><span>Bugünkü yoklama</span><strong>{card('Aktif Sınıf') ? `${Math.max(0, card('Aktif Sınıf') - missing)} / ${card('Aktif Sınıf')} şube` : '—'}</strong><small className={missing ? 'warn' : 'ok'}>{missing ? `${missing} şube bekliyor` : 'Tamamlandı'}</small></div>
-      <div className="inst-stat"><span>Aktif öğrenci</span><strong>{card('Aktif Öğrenci')}</strong><small>{card('Aktif Sınıf')} şube</small></div>
+      <button type="button" className="inst-stat inst-stat-btn" onClick={() => { setDrill('students'); setPick(null); }} aria-label="Öğrencileri sınıf sınıf gör"><span>Öğrenci</span><strong>{data?.quota?.limit ? `${data.quota.used} / ${data.quota.limit}` : card('Aktif Öğrenci')}</strong><small className={data?.quota?.limit && !data.quota.left ? 'warn' : ''}>{data?.quota?.limit ? (data.quota.left ? `lisansta ${data.quota.left} yer var` : 'lisans dolu, ek paket gerekir') : `${card('Aktif Sınıf')} şube`}</small></button>
+      <button type="button" className="inst-stat inst-stat-btn" onClick={() => { setDrill('teachers'); setPick(null); }} aria-label="Öğretmenleri ders ders gör"><span>Öğretmen</span><strong>{(data?.teachers || []).length}</strong><small>{teachersBySubject(data?.teachers || []).filter((x) => x.subject !== 'Ders atanmamış').length} ders</small></button>
       <div className="inst-stat"><span>Aktif sınav</span><strong>{card('Aktif Sınav')}</strong><small>{card('Bekleyen Optik') ? `${card('Bekleyen Optik')} okuma bekliyor` : 'Bekleyen okuma yok'}</small></div>
       <div className="inst-stat"><span>Föy</span><strong>{card('Atanmış Föy')}</strong><small>{card('Yayınlanmış Föy')} yayınlanmış föy</small></div>
     </section>
@@ -81,12 +102,12 @@ export function InstitutionPanelV2() {
         </div>) : <p className="inst-empty">Bugün bekleyen iş yok. Yoklamalar alınmış, her şubenin öğretmeni ve öğrencilerin hesabı var.</p>}
       </section>
       <section className="inst-card inst-exams" aria-labelledby="inst-exams-title">
-        <div className="inst-card-head"><h2 id="inst-exams-title">Son sınavlar</h2><Link to="/exam-center">Tümü</Link></div>
+        <div className="inst-card-head"><h2 id="inst-exams-title">Kurumun sınavları</h2><Link to="/exam-center">Tümü</Link></div>
         {(data?.recentExams || []).slice(0, 5).map((e: any) => <Link className="inst-exam" key={e.id} to={`/exams/${e.id}/evaluate`}>
           <span className="inst-exam-date">{e.exam_date ? String(e.exam_date).slice(5, 10).split('-').reverse().join('.') : '—'}</span>
-          <span><strong>{e.title}</strong><small>{e.grade_level ? `${e.grade_level}. sınıf · ` : ''}{EXAM_STATUS[e.status] || e.status}</small></span>
+          <span><strong>{e.title}</strong><small>{e.grade_level ? `${e.grade_level}. sınıf · ` : ''}{Number(e.participant_count) ? `${e.participant_count} öğrenci · ` : ''}{EXAM_STATUS[e.status] || e.status}</small></span>
         </Link>)}
-        {data && !(data.recentExams || []).length && <p className="inst-empty">Henüz sınav yok. <Link to="/exam-center">Sınav ekleyin</Link>.</p>}
+        {data && !(data.recentExams || []).length && <p className="inst-empty">Kurumunuz henüz sınav uygulamadı. <Link to="/exam-center">Sınav merkezine gidin</Link>.</p>}
       </section>
     </div>
     <section className="inst-card" aria-labelledby="inst-map-title">
@@ -104,5 +125,16 @@ export function InstitutionPanelV2() {
         </button>;
       })}</div>
     </section>
+    {drill === 'students' && <Drill title={pick ? `${pick}. sınıf şubeleri` : 'Öğrenciler sınıf sınıf'} onClose={() => setDrill(null)}>
+      {data?.quota?.limit ? <p className="muted">Lisans: {data.quota.used} / {data.quota.limit} öğrenci kayıtlı.</p> : null}
+      {pick ? <><button type="button" className="ghost" onClick={() => setPick(null)}>← Bütün sınıflar</button><ul className="inst-drill-list">{(studentsByGrade(classes).find((g) => String(g.grade) === pick)?.sections || []).map((x) => <li key={x.name}><span><span>{x.name}</span><strong>{x.n}</strong></span></li>)}</ul></>
+        : <ul className="inst-drill-list">{studentsByGrade(classes).map((g) => <li key={g.grade}><button type="button" onClick={() => setPick(String(g.grade))}><span>{g.grade ? `${g.grade}. sınıf` : 'Sınıfı yok'}</span><small>{g.sections.length} şube</small><strong>{g.total}</strong></button></li>)}</ul>}
+      {!classes.length && <p className="inst-empty">Aktif dönemde şube yok.</p>}
+    </Drill>}
+    {drill === 'teachers' && <Drill title={pick ? `${pick} öğretmenleri` : 'Öğretmenler ders ders'} onClose={() => setDrill(null)}>
+      {pick ? <><button type="button" className="ghost" onClick={() => setPick(null)}>← Bütün dersler</button><ul className="inst-drill-list">{(teachersBySubject(data?.teachers || []).find((x) => x.subject === pick)?.names || []).map((n) => <li key={n}><span><span>{n}</span></span></li>)}</ul></>
+        : <ul className="inst-drill-list">{teachersBySubject(data?.teachers || []).map((x) => <li key={x.subject}><button type="button" onClick={() => setPick(x.subject)}><span>{x.subject}</span><strong>{x.names.length}</strong></button></li>)}</ul>}
+      {!(data?.teachers || []).length && <p className="inst-empty">Henüz öğretmen yok. <Link to="/users">Kadroya öğretmen ekleyin</Link>.</p>}
+    </Drill>}
   </div>;
 }
