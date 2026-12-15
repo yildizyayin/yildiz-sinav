@@ -3,6 +3,7 @@ import { Building2, KeyRound, PauseCircle, PlayCircle, Plus, RefreshCw, X } from
 import { api, post } from '../api';
 import '../exam-workspace.css';
 import { InstitutionCardDialog } from '../components/InstitutionCardDialog';
+import { CityDistrictSelect, EducationLevelChecks, PhoneInput } from '../components/InstitutionFields';
 
 const FEATURE_OPTIONS = [
   ['EXAM_CENTER', 'Sınav Merkezi'],
@@ -42,6 +43,9 @@ export function Institutions() {
   const [pending, setPending] = useState<{ row: any; status: string } | null>(null);
   const [reason, setReason] = useState('');
   const [notice, setNotice] = useState('');
+  // owner (15 Dec 2026): "kurum açarken logo alanı yok" — picked here, uploaded right after the institution exists.
+  const [logo, setLogo] = useState<File | null>(null);
+  const [logoMsg, setLogoMsg] = useState('');
 
   const load = async () => {
     setLoading(true);
@@ -73,6 +77,11 @@ export function Institutions() {
         manager: { displayName: form.managerDisplayName, email: form.managerEmail, username: form.managerUsername, phone: form.managerPhone, password: form.managerPassword },
       });
       setSuccess(response);
+      if (logo && response?.institution?.id) {
+        try { const fd = new FormData(); fd.append('file', logo); await api(`/api/platform/studio/branding/logo?institutionId=${encodeURIComponent(response.institution.id)}`, { method: 'POST', body: fd }); setLogoMsg('Logo kaydedildi.'); }
+        catch (e: any) { setLogoMsg(`Kurum açıldı ama logo yüklenemedi: ${e?.message || 'bilinmeyen hata'}. Kurum kartından yeniden yükleyebilirsiniz.`); }
+      } else setLogoMsg('');
+      setLogo(null);
       setForm(initialForm);
       setShowForm(false);
       await load();
@@ -100,7 +109,7 @@ export function Institutions() {
     </div>
 
     {error && <div className="alert error">{error}</div>}
-    {success && <div className="alert success"><strong>Kurum açıldı.</strong> {success.institution?.name} · <b>{success.institution?.code}</b> · İlk yönetici: {success.manager?.email || success.manager?.username}. {success.license?.daysRemaining ? `Deneme lisansı ${success.license.daysRemaining} gün aktif.` : ''}</div>}
+    {success && <div className="alert success"><strong>Kurum açıldı.</strong> {success.institution?.name} · <b>{success.institution?.code}</b> · İlk yönetici: {success.manager?.email || success.manager?.username}. {success.license?.daysRemaining ? `Deneme lisansı ${success.license.daysRemaining} gün aktif.` : ''} {logoMsg}</div>}
 
     {showForm && <div className="panel institution-create-card">
       <div className="section-head"><div><span className="eyebrow">Yeni kurum</span><h2>Kurum açma kaydı</h2><p>Bu işlem kurum, aktif eğitim sezonu, lisans limiti ve ilk kurum yöneticisini birlikte oluşturur.</p></div><button className="icon-button" onClick={() => setShowForm(false)} aria-label="Kapat"><X size={18} /></button></div>
@@ -112,9 +121,9 @@ export function Institutions() {
           <label>{form.sourceType === 'MEB' ? 'MEB kurum kodu *' : 'MEB kurum kodu'}<input inputMode="numeric" value={form.mebCode} onChange={(e) => update('mebCode', e.target.value.replace(/\D/g, ''))} placeholder="5–12 hane" required={form.sourceType === 'MEB'} /></label>
           {form.sourceType === 'MANUAL' && <label>Manuel kurum kodu <input value={form.code} onChange={(e) => update('code', e.target.value.toUpperCase())} placeholder="Boş bırakılırsa ANX-..." /></label>}
           <label>Mülkiyet<select value={form.ownership} onChange={(e) => update('ownership', e.target.value)}><option value="PUBLIC">Resmî</option><option value="PRIVATE">Özel</option></select></label>
-          <label>İl *<input value={form.city} onChange={(e) => update('city', e.target.value)} required /></label>
-          <label>İlçe *<input value={form.district} onChange={(e) => update('district', e.target.value)} required /></label>
-          <label>Eğitim seviyesi<input value={form.educationLevel} onChange={(e) => update('educationLevel', e.target.value)} placeholder="İlkokul, ortaokul, lise..." /></label>
+          <CityDistrictSelect city={form.city} district={form.district} onChange={(city, district) => setForm((cur) => ({ ...cur, city, district }))} />
+          <EducationLevelChecks value={form.educationLevel} onChange={(v) => update('educationLevel', v)} />
+          <label>Kurum logosu<input type="file" accept="image/png,image/jpeg" onChange={(e) => { const f = e.target.files?.[0] || null; if (f && (!/^image\/(png|jpeg)$/.test(f.type) || f.size > 1024 * 1024)) { setError('Logo PNG ya da JPEG olmalı, en fazla 1 MB.'); e.target.value = ''; setLogo(null); return; } setLogo(f); }} /><small className="field-help">{logo ? `Seçildi: ${logo.name}` : 'İsteğe bağlı. PNG/JPEG, en fazla 1 MB; yazdırılan sınavlarda çıkar.'}</small></label>
           <label>Akademik yıl *<input value={form.academicYear} onChange={(e) => update('academicYear', e.target.value)} placeholder="2026-2027" required /></label>
           <label>Resmî web adresi<input type="url" value={form.officialUrl} onChange={(e) => update('officialUrl', e.target.value)} placeholder="https://..." /></label>
           <label className="span-2">Adres<input value={form.address} onChange={(e) => update('address', e.target.value)} /></label>
@@ -134,10 +143,10 @@ export function Institutions() {
           <label>Ad soyad *<input value={form.managerDisplayName} onChange={(e) => update('managerDisplayName', e.target.value)} required /></label>
           <label>E-posta<input type="email" value={form.managerEmail} onChange={(e) => update('managerEmail', e.target.value)} /></label>
           <label>Kullanıcı adı<input value={form.managerUsername} onChange={(e) => update('managerUsername', e.target.value)} /></label>
-          <label>Telefon<input value={form.managerPhone} onChange={(e) => update('managerPhone', e.target.value)} /></label>
+          <PhoneInput label="Telefon" value={form.managerPhone} onChange={(v) => update('managerPhone', v)} />
           <label>Geçici şifre *<input type="password" minLength={8} value={form.managerPassword} onChange={(e) => update('managerPassword', e.target.value)} required /><small className="field-help">En az 8 karakter. E-posta veya kullanıcı adı zorunludur.</small></label>
           <label>İletişim sorumlusu<input value={form.contactName} onChange={(e) => update('contactName', e.target.value)} placeholder="Boşsa yönetici adı kullanılır" /></label>
-          <label>İletişim telefonu<input value={form.contactPhone} onChange={(e) => update('contactPhone', e.target.value)} /></label>
+          <PhoneInput label="İletişim telefonu" value={form.contactPhone} onChange={(v) => update('contactPhone', v)} />
           <label>İletişim e-postası<input type="email" value={form.contactEmail} onChange={(e) => update('contactEmail', e.target.value)} /></label>
         </div>
         <div className="form-actions"><button type="button" className="ghost" onClick={() => setShowForm(false)}>Vazgeç</button><button className="primary" disabled={!canSubmit || busy === 'create'}><Building2 size={16} /> {busy === 'create' ? 'Kurum açılıyor…' : 'Kurumu aç'}</button></div>
