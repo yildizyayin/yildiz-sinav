@@ -51,7 +51,8 @@ export async function buildXlsxTemplate(lines: string[], listCols: number[], opt
   const xml = new TextDecoder().decode(entry.content as Uint8Array);
   const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;');
   const dv = `<dataValidations count="${listCols.length}">${listCols.map((c) => `<dataValidation type="list" allowBlank="1" showErrorMessage="0" showInputMessage="1" promptTitle="Yakınlık" prompt="${esc(`${options.join(', ')} seçin ya da yazın (Abla, Abi…)`)}" sqref="${colName(c)}2:${colName(c)}2000"><formula1>"${esc(options.join(','))}"</formula1></dataValidation>`).join('')}</dataValidations>`;
-  const at = ['<hyperlinks', '<printOptions', '<pageMargins', '<pageSetup', '<headerFooter', '<drawing', '<legacyDrawing', '<tableParts', '<extLst', '</worksheet>'].map((t) => xml.indexOf(t)).filter((i) => i >= 0).sort((a, b) => a - b)[0];
+  // schema order: dataValidations come before hyperlinks … ignoredErrors (Excel refuses the file otherwise; owner 15 Dec 2026)
+  const at = ['<hyperlinks', '<printOptions', '<pageMargins', '<pageSetup', '<headerFooter', '<rowBreaks', '<colBreaks', '<customProperties', '<cellWatches', '<ignoredErrors', '<smartTags', '<drawing', '<legacyDrawing', '<tableParts', '<extLst', '</worksheet>'].map((t) => xml.indexOf(t)).filter((i) => i >= 0).sort((a, b) => a - b)[0];
   const next = xml.slice(0, at) + dv + xml.slice(at);
   XLSX.CFB.utils.cfb_add(zip, '/xl/worksheets/sheet1.xml', new TextEncoder().encode(next));
   return new Uint8Array(XLSX.CFB.write(zip, { fileType: 'zip', type: 'array' }) as ArrayBuffer);
