@@ -50,3 +50,5 @@ button[data-busy="true"]::after{content:"";display:inline-block;width:.85em;heig
 .level-checks{border:1px solid var(--line);border-radius:10px;padding:6px 12px 10px;margin:0;display:flex;gap:16px;flex-wrap:wrap;align-items:center;min-width:0}.level-checks legend{font-size:12px;font-weight:700;padding:0 4px;color:var(--muted)}.level-checks .check{display:inline-flex;align-items:center;gap:6px;font-weight:700;min-height:0;padding-top:0}
 /* owner 15 Dec 2026: öğrenci lisans kotası */
 .quota-line{margin:8px 0;padding:8px 12px;border-radius:10px;background:rgba(34,197,94,.1);border:1px solid rgba(34,197,94,.35);font-size:13px}.quota-line.full{background:rgba(239,68,68,.1);border-color:rgba(239,68,68,.4)}
+/* owner 15 Dec 2026: Ödev Merkezi sekmeleri — gömülü ekranların başlıkları küçük */
+.assign-embed .page-head h1{font-size:22px}.assign-embed .page-head .eyebrow{display:none}.give-tabs{margin-bottom:12px}
