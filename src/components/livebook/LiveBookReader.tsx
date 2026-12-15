@@ -68,7 +68,7 @@ export const LiveBookReader = forwardRef<ReaderHandle, { book: PublicBook; name:
         bookEl.appendChild(page);
       });
       if (book.back) { const back = el('div', 'lb-page lb-hard'); back.dataset.density = 'hard'; back.innerHTML = `<img class="lb-cover-img" alt="" src="${esc(book.back.art)}">${book.back.text ? `<div class="lb-cover-t lb-back-t"><div>${esc(book.back.text)}</div></div>` : ''}`; bookEl.appendChild(back); }
-      const flip = new PageFlip(bookEl, { width: 460, height: 540, size: 'stretch', minWidth: 280, maxWidth: 560, minHeight: 330, maxHeight: 660, showCover: true, usePortrait: true, mobileScrollSupport: false,
+      const flip = new PageFlip(bookEl, { width: 460, height: 540, size: 'stretch', minWidth: 200, maxWidth: 560, minHeight: 235, maxHeight: 660, showCover: true, usePortrait: true, mobileScrollSupport: false,
         flippingTime: 900, maxShadowOpacity: 0.55, drawShadow: true, clickEventForward: true, disableFlipByClick: true, startZIndex: 2 });
       flip.loadFromHTML(bookEl.querySelectorAll<HTMLElement>('.lb-page'));
       let flipping = false;
