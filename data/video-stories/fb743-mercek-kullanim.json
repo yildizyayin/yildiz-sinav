@@ -1,0 +1,215 @@
+{
+  "id": "vstory_fb743_mercekavi",
+  "outcomeCode": "FB.7.4.3",
+  "gradeLevel": 7,
+  "title": "Mercek Avı",
+  "summary": "Ela ile Kaan evde ve okulda mercek avına çıkıyor! Merceklerin günlük hayattaki kullanım alanlarını örneklerle sınıflandırıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Mercek Avı",
+        "media": "/video-hikaye/fb743/s1.mp4",
+        "poster": "/video-hikaye/fb743/s1.jpg",
+        "duration": 20,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence uzağı net göremeyen birinin gözlüğünde hangi mercek vardır?",
+          "options": [
+            {
+              "id": "thick",
+              "text": "Kalın kenarlı mercek",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "thin",
+              "text": "İnce kenarlı mercek",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb743/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb743/s2a.mp4",
+        "poster": "/video-hikaye/fb743/s2a.jpg",
+        "duration": 13.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb743/s2b.mp4",
+        "poster": "/video-hikaye/fb743/s2b.jpg",
+        "duration": 15.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb743/s3.mp4",
+        "poster": "/video-hikaye/fb743/s3.jpg",
+        "duration": 26.9,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.0,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Uzağı net göremeyen (miyop) göz hangi mercekle düzeltilir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kalın kenarlı mercek"
+                },
+                {
+                  "key": "B",
+                  "text": "İnce kenarlı mercek"
+                },
+                {
+                  "key": "C",
+                  "text": "Düz cam"
+                },
+                {
+                  "key": "D",
+                  "text": "Prizma"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Kalın kenarlı mercek",
+            "explain": "Miyopi kalın kenarlı mercekle düzeltilir.",
+            "voice": "/video-hikaye/fb743/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb743/ses/x-c1-cb4023c3d541.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 11.0,
+            "rewindTo": 5.2,
+            "kind": "CHOICE",
+            "prompt": "Yakını net göremeyen (hipermetrop) göz hangi mercekle düzeltilir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "İnce kenarlı mercek"
+                },
+                {
+                  "key": "B",
+                  "text": "Kalın kenarlı mercek"
+                },
+                {
+                  "key": "C",
+                  "text": "Düz ayna"
+                },
+                {
+                  "key": "D",
+                  "text": "Renkli cam"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "İnce kenarlı mercek",
+            "explain": "Hipermetropi ince kenarlı mercekle düzeltilir.",
+            "voice": "/video-hikaye/fb743/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb743/ses/x-c2-a0fec1f59ec6.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 16.3,
+            "rewindTo": 10.8,
+            "kind": "CHOICE",
+            "prompt": "Hangisinde mercek kullanılmaz?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Mikroskop"
+                },
+                {
+                  "key": "B",
+                  "text": "Fotoğraf makinesi"
+                },
+                {
+                  "key": "C",
+                  "text": "Düz ayna"
+                },
+                {
+                  "key": "D",
+                  "text": "Dürbün"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Düz ayna",
+            "explain": "Düz ayna ışığı yansıtır; mercek değildir.",
+            "voice": "/video-hikaye/fb743/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb743/ses/x-c3-4861284acee2.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 25.9,
+            "rewindTo": 21.1,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Hücreleri incelemek için merceklerden yapılmış [b1] kullanılır."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "mikroskop"
+                  ]
+                }
+              }
+            },
+            "show": "mikroskop",
+            "explain": "Hücreler mikroskopla incelenir.",
+            "voice": "/video-hikaye/fb743/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb743/ses/x-c4-8ab5a90ea497.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb743/s4.mp4",
+        "poster": "/video-hikaye/fb743/s4.jpg",
+        "duration": 19.7,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

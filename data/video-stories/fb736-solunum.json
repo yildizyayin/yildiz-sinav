@@ -1,0 +1,221 @@
+{
+  "id": "vstory_fb736_solunum",
+  "outcomeCode": "FB.7.3.6",
+  "gradeLevel": 7,
+  "title": "Nefesin Yolculuğu",
+  "summary": "Ela ile Kaan küçülüp bir solunum modelinin içine giriyor! Solunum sistemini oluşturan yapı ve organların görevlerini model üzerinde gözlemliyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Nefesin Yolculuğu",
+        "media": "/video-hikaye/fb736/s1.mp4",
+        "poster": "/video-hikaye/fb736/s1.jpg",
+        "duration": 16.7,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence nefes alırken diyafram kasılır mı, gevşer mi?",
+          "options": [
+            {
+              "id": "contract",
+              "text": "Kasılır ve aşağı iner",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "relax",
+              "text": "Gevşer ve yukarı çıkar",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb736/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb736/s2a.mp4",
+        "poster": "/video-hikaye/fb736/s2a.jpg",
+        "duration": 12.6,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb736/s2b.mp4",
+        "poster": "/video-hikaye/fb736/s2b.jpg",
+        "duration": 13,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb736/s3.mp4",
+        "poster": "/video-hikaye/fb736/s3.jpg",
+        "duration": 28.3,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.0,
+            "rewindTo": 0,
+            "kind": "SEQUENCE",
+            "prompt": "Havanın vücuttaki yolunu sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Bronşlar"
+                },
+                {
+                  "id": "w1",
+                  "text": "Burun"
+                },
+                {
+                  "id": "w4",
+                  "text": "Alveoller"
+                },
+                {
+                  "id": "w2",
+                  "text": "Soluk borusu"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Burun → Soluk borusu → Bronşlar → Alveoller",
+            "explain": "Hava burundan girer, soluk borusu ve bronşlardan geçip alveollere ulaşır.",
+            "voice": "/video-hikaye/fb736/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb736/ses/x-c1-e44820a61577.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 9.2,
+            "rewindTo": 5.2,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Akciğerlerde gaz alışverişinin olduğu küçük keseciklere [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "alveol",
+                    "alveoller"
+                  ]
+                }
+              }
+            },
+            "show": "alveol",
+            "explain": "Gaz alışverişi alveollerde olur.",
+            "voice": "/video-hikaye/fb736/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb736/ses/x-c2-e7391df20cf9.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 15.8,
+            "rewindTo": 8.9,
+            "kind": "CHOICE",
+            "prompt": "Alveollerden kana hangi gaz geçer?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Oksijen"
+                },
+                {
+                  "key": "B",
+                  "text": "Karbondioksit"
+                },
+                {
+                  "key": "C",
+                  "text": "Azot"
+                },
+                {
+                  "key": "D",
+                  "text": "Su buharı"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Oksijen",
+            "explain": "Alveollerden kana oksijen geçer; kandan alveollere karbondioksit geçer.",
+            "voice": "/video-hikaye/fb736/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb736/ses/x-c3-1f44b497b1ad.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 27.4,
+            "rewindTo": 21.8,
+            "kind": "CHOICE",
+            "prompt": "Nefes verirken diyafram ne yapar?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kasılır ve aşağı iner"
+                },
+                {
+                  "key": "B",
+                  "text": "Gevşer ve yukarı doğru kubbeleşir"
+                },
+                {
+                  "key": "C",
+                  "text": "Hiç hareket etmez"
+                },
+                {
+                  "key": "D",
+                  "text": "Sağa sola kayar"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Gevşer ve yukarı doğru kubbeleşir",
+            "explain": "Nefes verirken diyafram gevşer ve yukarı doğru kubbeleşir.",
+            "voice": "/video-hikaye/fb736/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb736/ses/x-c4-c29adbf57b95.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb736/s4.mp4",
+        "poster": "/video-hikaye/fb736/s4.jpg",
+        "duration": 17.3,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

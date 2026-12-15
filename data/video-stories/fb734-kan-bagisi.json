@@ -1,0 +1,202 @@
+{
+  "id": "vstory_fb734_kanbagisi",
+  "outcomeCode": "FB.7.3.4",
+  "gradeLevel": 7,
+  "title": "Bir Damla Dayanışma",
+  "summary": "Ela ile Kaan bir kan bağışı merkezinde! Kan bağışının toplumsal dayanışma açısından önemini tartışıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Bir Damla Dayanışma",
+        "media": "/video-hikaye/fb734/s1.mp4",
+        "poster": "/video-hikaye/fb734/s1.jpg",
+        "duration": 20.4,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence kan bir fabrikada yapay olarak üretilebilir mi?",
+          "options": [
+            {
+              "id": "no",
+              "text": "Hayır, yalnızca bağışla elde edilir",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "yes",
+              "text": "Evet, fabrikada üretilir",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb734/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb734/s2a.mp4",
+        "poster": "/video-hikaye/fb734/s2a.jpg",
+        "duration": 13.7,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb734/s2b.mp4",
+        "poster": "/video-hikaye/fb734/s2b.jpg",
+        "duration": 14.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb734/s3.mp4",
+        "poster": "/video-hikaye/fb734/s3.jpg",
+        "duration": 32.1,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 8.1,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Herkese kan verebilen “genel verici” kan grubu hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "AB Rh+"
+                },
+                {
+                  "key": "B",
+                  "text": "0 Rh−"
+                },
+                {
+                  "key": "C",
+                  "text": "A Rh+"
+                },
+                {
+                  "key": "D",
+                  "text": "B Rh−"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "0 Rh−",
+            "explain": "0 Rh− kan grubu genel vericidir.",
+            "voice": "/video-hikaye/fb734/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb734/ses/x-c1-12bb994c72f5.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 13.5,
+            "rewindTo": 8.3,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Kan bağışı, toplumsal [b1] örneğidir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "dayanışma",
+                    "dayanışmanın"
+                  ]
+                }
+              }
+            },
+            "show": "dayanışma",
+            "explain": "Kan bağışı toplumsal dayanışmanın güzel bir örneğidir.",
+            "voice": "/video-hikaye/fb734/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb734/ses/x-c2-0bafe5f19f94.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 19.1,
+            "rewindTo": 13.4,
+            "kind": "NUMBER",
+            "prompt": "Bir bağışta yaklaşık 450 mL kan alınır. 4 kişi bağış yaparsa toplam kaç mL kan toplanır?",
+            "public": {
+              "unit": "mL"
+            },
+            "answer": {
+              "numeric": {
+                "value": 1800,
+                "tolerance": 0
+              }
+            },
+            "show": "1800",
+            "explain": "450 × 4 = 1800 mL.",
+            "voice": "/video-hikaye/fb734/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb734/ses/x-c3-3fbef30cd30d.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 31.1,
+            "rewindTo": 24.4,
+            "kind": "CHOICE",
+            "prompt": "Türkiye’de kan bağışı yapabilmek için alt yaş sınırı kaçtır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "12"
+                },
+                {
+                  "key": "B",
+                  "text": "15"
+                },
+                {
+                  "key": "C",
+                  "text": "18"
+                },
+                {
+                  "key": "D",
+                  "text": "25"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "18",
+            "explain": "Kan bağışı için en az 18 yaşında olmak gerekir.",
+            "voice": "/video-hikaye/fb734/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb734/ses/x-c4-48436493390a.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb734/s4.mp4",
+        "poster": "/video-hikaye/fb734/s4.jpg",
+        "duration": 19.1,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
