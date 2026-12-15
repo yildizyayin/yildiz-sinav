@@ -1,0 +1,201 @@
+{
+  "id": "vstory_fb753_molekul",
+  "outcomeCode": "FB.7.5.3",
+  "gradeLevel": 7,
+  "title": "Toplarla Molekül",
+  "summary": "Kaan ile Ela renkli toplar ve çubuklarla molekül modelleri kuruyor! Farklı moleküllere ait bilimsel modeller oluşturuyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Toplarla Molekül",
+        "media": "/video-hikaye/fb753/s1.mp4",
+        "poster": "/video-hikaye/fb753/s1.jpg",
+        "duration": 19.3,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence bir su molekülü kaç atomdan oluşur?",
+          "options": [
+            {
+              "id": "three",
+              "text": "Üç atomdan",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "two",
+              "text": "İki atomdan",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb753/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb753/s2a.mp4",
+        "poster": "/video-hikaye/fb753/s2a.jpg",
+        "duration": 13.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb753/s2b.mp4",
+        "poster": "/video-hikaye/fb753/s2b.jpg",
+        "duration": 13.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb753/s3.mp4",
+        "poster": "/video-hikaye/fb753/s3.jpg",
+        "duration": 27.5,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.1,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Bir su molekülünde toplam kaç atom vardır?",
+            "public": {
+              "unit": "atom"
+            },
+            "answer": {
+              "numeric": {
+                "value": 3,
+                "tolerance": 0
+              }
+            },
+            "show": "3",
+            "explain": "Bir oksijen ve iki hidrojen: üç atom.",
+            "voice": "/video-hikaye/fb753/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb753/ses/x-c1-545c2d09c2d2.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 10.7,
+            "rewindTo": 5.3,
+            "kind": "CHOICE",
+            "prompt": "Aynı tür atomlardan oluşan molekül hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "O₂"
+                },
+                {
+                  "key": "B",
+                  "text": "H₂O"
+                },
+                {
+                  "key": "C",
+                  "text": "CO₂"
+                },
+                {
+                  "key": "D",
+                  "text": "NH₃"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "O₂",
+            "explain": "O₂ iki oksijen atomundan oluşur.",
+            "voice": "/video-hikaye/fb753/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb753/ses/x-c2-4eb63d070aee.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 16.6,
+            "rewindTo": 10.5,
+            "kind": "CHOICE",
+            "prompt": "Bir karbondioksit molekülünde kaç oksijen atomu vardır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "1"
+                },
+                {
+                  "key": "B",
+                  "text": "2"
+                },
+                {
+                  "key": "C",
+                  "text": "3"
+                },
+                {
+                  "key": "D",
+                  "text": "4"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "2",
+            "explain": "CO₂ molekülünde iki oksijen atomu vardır.",
+            "voice": "/video-hikaye/fb753/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb753/ses/x-c3-e9f80455a247.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 26.6,
+            "rewindTo": 21.9,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "İki ya da daha fazla atomun birleşmesiyle oluşan taneciğe [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "molekül"
+                  ]
+                }
+              }
+            },
+            "show": "molekül",
+            "explain": "Bu taneciğe molekül denir.",
+            "voice": "/video-hikaye/fb753/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb753/ses/x-c4-7c0e5cd9a7be.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb753/s4.mp4",
+        "poster": "/video-hikaye/fb753/s4.jpg",
+        "duration": 18.3,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
