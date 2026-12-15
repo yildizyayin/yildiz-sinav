@@ -14,6 +14,8 @@ type Created = { id: string; displayName: string; role: string; phone: string; e
 const TR: Record<string, string> = { ç: 'c', ğ: 'g', ı: 'i', ö: 'o', ş: 's', ü: 'u' };
 const norm = (s: string) => s.toLocaleLowerCase('tr-TR').replace(/[çğıöşü]/g, (c) => TR[c]).replace(/[^a-z0-9]/g, '');
 const COLS: Record<keyof Row, string[]> = { displayName: ['adsoyad', 'adisoyadi', 'ogretmen', 'isim'], phone: ['telefon', 'ceptelefonu', 'cep', 'gsm', 'tel'], email: ['eposta', 'email', 'mail'], role: ['rol', 'gorev', 'unvan'] };
+/** owner (15 Dec 2026): "telefon kutusu harfte sınırsız rakamda yazılıyor bu olmamalı" — digits only, at most 11. */
+export const phoneDigits = (v: string) => v.replace(/\D/g, '').slice(0, 11);
 export const prettyPhone = (p: string) => p.replace(/^(\d{4})(\d{3})(\d{2})(\d{2})$/, '$1 $2 $3 $4');
 
 export function parseStaffRows(text: string): Row[] {
@@ -64,7 +66,7 @@ export function StaffAccounts({ institutionId, roles, onDone }: { institutionId:
     {error && <div className="alert error">{error}</div>}
     <form style={{ display: 'grid', gap: 10, gridTemplateColumns: 'repeat(auto-fit,minmax(170px,1fr))', alignItems: 'end' }} onSubmit={(e) => { e.preventDefault(); void run([form]); }}>
       <label>Ad soyad<input value={form.displayName} onChange={(e) => setForm({ ...form, displayName: e.target.value })} required /></label>
-      <label>Cep telefonu<input inputMode="tel" placeholder="05xx xxx xx xx" value={form.phone} onChange={(e) => setForm({ ...form, phone: e.target.value })} required /></label>
+      <label>Cep telefonu<input type="tel" inputMode="numeric" maxLength={11} pattern="0?5[0-9]{9}" title="05 ile başlayan 11 haneli cep telefonu" placeholder="05xxxxxxxxx" value={form.phone} onChange={(e) => setForm({ ...form, phone: phoneDigits(e.target.value) })} required /></label>
       <label>E-posta (isteğe bağlı)<input type="email" value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} /></label>
       <label>Rol<select value={form.role} onChange={(e) => setForm({ ...form, role: e.target.value })}>{roleNames.map((r) => <option key={r}>{r}</option>)}</select></label>
       <button className="primary" disabled={busy || !form.displayName.trim() || !form.phone.trim()}><UserPlus size={16} /> Ekle</button>
@@ -83,7 +85,13 @@ export function StaffAccounts({ institutionId, roles, onDone }: { institutionId:
     {done && <div className="alert success" style={{ display: 'grid', gap: 8 }}>
       <span>{done.created.length} öğretmenin hesabı açıldı.{done.problems.length ? ` ${done.problems.length} satır açılmadı: ${done.problems.map((p) => `${p.name || 'satır ' + (p.row + 1)} (${p.message})`).join('; ')}` : ''}</span>
       {done.created.some((c) => c.invite) && <span>{done.created.filter((c) => c.invite).map((c) => c.displayName).join(', ')}: telefonu başka bir kurumda kayıtlı olduğu için davet gönderildi. Kabul edince mevcut şifresiyle girer; kart gerekmez.</span>}
-      {done.created.some((c) => c.password) && <><span>Geçici şifreler yalnızca şimdi görünür. Kartları hemen yazdırın.</span><button type="button" className="primary" onClick={print}><Printer size={16} /> Kartları yazdır</button></>}
+      {done.created.some((c) => c.password) && <>
+        {/* owner (15 Dec 2026): "öğretmene otomatik şifre vermiyor" — the temporary password is shown here, not only on the card. */}
+        <span>Geçici şifreler yalnızca şimdi görünür. Öğretmene iletin ya da kartları yazdırın; ilk girişte öğretmen kendi şifresini belirler.</span>
+        <table className="staff-passwords" style={{ width: '100%', background: '#fff', borderRadius: 8 }}><thead><tr><th>Öğretmen</th><th>Giriş</th><th>Geçici şifre</th></tr></thead><tbody>
+          {done.created.filter((c) => c.password).map((c) => <tr key={c.id}><td>{c.displayName}</td><td>{c.phone ? prettyPhone(c.phone) : c.username}</td><td><code>{c.password}</code></td></tr>)}
+        </tbody></table>
+        <button type="button" className="primary" onClick={print}><Printer size={16} /> Kartları yazdır</button></>}
     </div>}
   </div>;
 }

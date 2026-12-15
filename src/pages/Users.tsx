@@ -11,6 +11,8 @@ const roleLabels: Record<string, string> = {
   GUIDANCE_TEACHER: 'Rehber Öğretmeni',
 };
 
+const TEACHER_ROLES = ['TEACHER', 'GUIDANCE_TEACHER'];
+
 export function UsersPage() {
   const { user } = useAuth();
   const [institutions, setInstitutions] = useState<any[]>([]);
@@ -58,7 +60,7 @@ export function UsersPage() {
       const x = await api<any>(`/api/staff-accounts/${r.id}/reset-password`, { method: 'POST', body: '{}' });
       const c = x.card;
       printAccessCards(staffCards(c.institution, [{ id: r.id, displayName: c.displayName, role: c.role, phone: c.phone || '', email: c.email, username: c.username, password: c.password }]));
-      setSuccess(`${c.displayName} için yeni geçici şifre oluşturuldu; kartı yazdırın.`);
+      setSuccess(`${c.displayName} için yeni geçici şifre: ${c.password} — öğretmene iletin ya da kartı yazdırın. İlk girişte kendi şifresini belirler.`);
     } catch (e: any) { setError(e.message || 'Şifre sıfırlanamadı.'); }
   };
 
@@ -72,18 +74,19 @@ export function UsersPage() {
   };
 
   return <>
-    <div className="page-head"><div><span className="eyebrow">Yetki ve erişim</span><h1>Kullanıcılar</h1><p>Öğretmenleri ad soyad ve cep telefonuyla ekleyin; öğretmen telefonuyla giriş yapar.</p></div></div>
+    <div className="page-head"><div><span className="eyebrow">Yetki ve erişim</span><h1>Kadro</h1><p>Öğretmenleri ad soyad ve cep telefonuyla ekleyin; öğretmen telefonuyla giriş yapar.</p></div></div>
     {user?.role === 'SUPER_ADMIN' && <div className="card"><label>Kurum<select value={institutionId} onChange={(e) => setInstitutionId(e.target.value)}><option value="">Kurum seçin</option>{institutions.map((i) => <option key={i.id} value={i.id}>{i.name}</option>)}</select></label></div>}
     {error && <div className="alert error">{error}</div>}{success && <div className="alert success">{success}</div>}
-    <div className="grid-2">
-      {institutionId && <StaffAccounts institutionId={institutionId} roles={roles} onDone={() => void reload()} />}
-      <div className="table-card">
-        <div className="section-head"><div><span className="eyebrow">Kurum kullanıcıları</span><h2>Mevcut hesaplar</h2></div></div>
-        <table><thead><tr><th>Kullanıcı</th><th>Rol</th><th>Giriş</th><th>Durum</th><th></th></tr></thead><tbody>
-          {rows.map((r) => <tr key={r.id}><td><strong>{['TEACHER','GUIDANCE_TEACHER'].includes(r.role)?<PeekLink kind="teacher" id={r.id}>{r.display_name}</PeekLink>:r.display_name}</strong></td><td>{roleLabels[r.role] || r.role}</td><td>{r.phone ? prettyPhone(String(r.phone)) : r.email || r.username || '—'}</td><td>{r.active ? 'Aktif' : 'Pasif'}</td><td>{r.id !== user?.id && <><button className="ghost" onClick={() => void resetPassword(r)}>Şifreyi sıfırla</button> <button className="ghost" onClick={() => void changeStatus(r.id, !r.active)}>{r.active ? 'Pasife Al' : 'Aktif Et'}</button></>}</td></tr>)}
-        </tbody></table>{!rows.length && <div className="empty">{loading ? 'Yükleniyor…' : 'Bu kurumda yönetilebilir kullanıcı bulunmuyor.'}</div>}
-      </div>
-    </div>
+    {institutionId && <StaffAccounts institutionId={institutionId} roles={roles} onDone={() => void reload()} />}
+    {/* owner (15 Dec 2026): "kadroda öğretmen listesi ayrı bir şekilde olmalı" — teachers in their own list, managers apart. */}
+    {[{ key: 'teachers', eyebrow: 'Kadro', title: `Öğretmenler (${rows.filter((r) => TEACHER_ROLES.includes(r.role)).length})`, list: rows.filter((r) => TEACHER_ROLES.includes(r.role)), empty: 'Henüz öğretmen yok. Yukarıdan ekleyin ya da Excel listesi yükleyin.' },
+      { key: 'others', eyebrow: 'Yönetim', title: 'Kurum yöneticileri', list: rows.filter((r) => !TEACHER_ROLES.includes(r.role)), empty: 'Yönetici hesabı yok.' }].map((g) =>
+      <div className="table-card" key={g.key} aria-label={g.title}>
+        <div className="section-head"><div><span className="eyebrow">{g.eyebrow}</span><h2>{g.title}</h2></div></div>
+        <table><thead><tr><th>Ad soyad</th><th>Görev</th><th>Giriş (telefon)</th><th>Durum</th><th></th></tr></thead><tbody>
+          {g.list.map((r) => <tr key={r.id}><td><strong>{TEACHER_ROLES.includes(r.role) ? <PeekLink kind="teacher" id={r.id}>{r.display_name}</PeekLink> : r.display_name}</strong></td><td>{roleLabels[r.role] || r.role}</td><td>{r.phone ? prettyPhone(String(r.phone)) : r.email || r.username || '—'}</td><td>{r.active ? 'Aktif' : 'Pasif'}</td><td>{r.id !== user?.id && <><button className="ghost" onClick={() => void resetPassword(r)}>Şifreyi sıfırla</button> <button className="ghost" onClick={() => void changeStatus(r.id, !r.active)}>{r.active ? 'Pasife Al' : 'Aktif Et'}</button></>}</td></tr>)}
+        </tbody></table>{!g.list.length && <div className="empty">{loading ? 'Yükleniyor…' : g.empty}</div>}
+      </div>)}
     <NotificationDeliveryTable deliveries={deliveries} onRetry={retry} />
   </>;
 }
