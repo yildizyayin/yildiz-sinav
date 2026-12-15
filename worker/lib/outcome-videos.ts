@@ -516,6 +516,15 @@ async function list(env: Env, user: AuthUser, url: URL) {
   if (grade) { where.push('o.grade_level=?'); args.push(grade); }
   if (subjectId) { where.push('o.subject_id=?'); args.push(subjectId); }
   if (q) { where.push(`(o.code LIKE ? OR o.title LIKE ? OR o.topic LIKE ?)`); args.push(`%${q}%`, `%${q}%`, `%${q}%`); }
+  // owner (15 Dec 2026): "öğretmen panelinde kazanım videolarının hepsi var bu iyi bir şey değil" — a teacher sees the
+  // outcomes of the grades and subjects they teach; without an assignment yet, the grades of the school's classes.
+  let scope: { sql: string; args: unknown[] } | null = null;
+  if (user.role === 'TEACHER' || user.role === 'GUIDANCE_TEACHER') {
+    const own = await one<{ n: number }>(env.DB.prepare(`SELECT count(*) n FROM teacher_assignments ta JOIN classes c ON c.id=ta.class_id AND c.active=1 WHERE ta.user_id=? AND ta.active=1`).bind(user.id));
+    if (Number(own?.n || 0)) scope = { sql: `EXISTS (SELECT 1 FROM teacher_assignments ta JOIN classes c ON c.id=ta.class_id AND c.active=1 WHERE ta.user_id=? AND ta.active=1 AND c.grade_level=o.grade_level AND (ta.subject_id IS NULL OR ta.subject_id=o.subject_id))`, args: [user.id] };
+    else if (inst && Number((await one<{ n: number }>(env.DB.prepare(`SELECT count(*) n FROM classes WHERE institution_id=? AND active=1`).bind(inst)))?.n || 0)) scope = { sql: `EXISTS (SELECT 1 FROM classes c WHERE c.institution_id=? AND c.active=1 AND c.grade_level=o.grade_level)`, args: [inst] };
+  }
+  if (scope) { where.push(scope.sql); args.push(...scope.args); }
   if (filter === 'auto') where.push(`EXISTS (SELECT 1 FROM outcome_auto_videos a WHERE a.outcome_id=o.id AND a.status='ACTIVE')`);
   if (filter === 'reported') where.push(`EXISTS (SELECT 1 FROM outcome_auto_videos a JOIN outcome_video_reports r ON r.auto_video_id=a.id WHERE a.outcome_id=o.id AND a.status='ACTIVE')`);
   if (filter === 'none') where.push(`NOT EXISTS (SELECT 1 FROM outcome_auto_videos a WHERE a.outcome_id=o.id AND a.status='ACTIVE') AND NOT EXISTS (SELECT 1 FROM video_links vl WHERE vl.outcome_id=o.id AND vl.link_type='TOPIC' AND vl.approved=1)`);
@@ -536,7 +545,10 @@ async function list(env: Env, user: AuthUser, url: URL) {
       auto: a ? { ...fromAuto(a), videoId: a.youtube_video_id, channel: a.channel_title, reports: Number(reports?.n || 0) } : null,
       search: r.queue_status ? { status: r.queue_status, reason: r.last_reason } : null });
   }
-  const subjects = await all<any>(env.DB.prepare(`SELECT DISTINCT s.id,s.name FROM subjects s JOIN outcomes o ON o.subject_id=s.id WHERE o.active=1 ORDER BY s.name`));
+  const subjects = await all<any>(env.DB.prepare(`SELECT DISTINCT s.id,s.name FROM subjects s JOIN outcomes o ON o.subject_id=s.id WHERE o.active=1${scope ? ` AND ${scope.sql}` : ''} ORDER BY s.name`).bind(...(scope ? scope.args : [])));
+  const grades = scope ? (await all<any>(env.DB.prepare(`SELECT DISTINCT o.grade_level g FROM outcomes o WHERE o.active=1 AND ${scope.sql} ORDER BY 1`).bind(...scope.args))).map((x) => Number(x.g)).filter(Boolean) : null;
+  // the search machinery (quota, Gemini, queue) is the platform editor's business, not the teacher's
+  if (user.role !== 'SUPER_ADMIN') return json({ ok: true, outcomes: out.map((o) => ({ ...o, search: null })), subjects, grades });
   const u = await usage(env);
   const stats = await one<any>(env.DB.prepare(`SELECT (SELECT count(*) FROM outcome_auto_videos WHERE status='ACTIVE') found,(SELECT count(*) FROM outcome_video_queue WHERE status='WAITING') waiting,(SELECT count(*) FROM outcome_video_queue WHERE status='NOT_FOUND') missed,(SELECT count(*) FROM outcomes WHERE active=1 AND coalesce(node_type,'OUTCOME')='OUTCOME') total`));
   return json({ ok: true, outcomes: out, subjects,
