@@ -21,6 +21,12 @@ export function parseParentRows(text: string) {
   const head = lines[0].split(sep).map((h) => norm(h.replace(/^"|"$/g, '')));
   // names in priority order: in the one-file list (owner, 10 Dec 2026) "veli_ad_soyad" wins over the student's "ad_soyad"
   const idx = Object.fromEntries(Object.entries(COLS).map(([k, names]) => [k, names.map(norm).map((n) => head.indexOf(n)).find((i) => i >= 0) ?? -1]));
+  // owner (15 Dec 2026): up to three parents side by side — veli1_…, veli2_…, veli3_… — each becomes its own row.
+  const slots = [1, 2, 3].map((k) => ({ name: head.indexOf(`veli${k}adsoyad`), phone: head.indexOf(`veli${k}telefon`), rel: head.indexOf(`veli${k}yakinlik`) })).filter((x) => x.name >= 0);
+  if (slots.length && idx.studentNumber >= 0) {
+    return lines.slice(1).flatMap((l) => { const c = l.split(sep).map((x) => x.replace(/^"|"$/g, '').trim()); const no = c[idx.studentNumber] || '';
+      return slots.map((x) => ({ studentNumber: no, parentName: c[x.name] || '', phone: x.phone >= 0 ? c[x.phone] || '' : '', relationship: x.rel >= 0 ? c[x.rel] || '' : '' })).filter((r) => r.parentName); });
+  }
   if (idx.studentNumber < 0 || idx.parentName < 0) return [];
   return lines.slice(1).map((l) => { const c = l.split(sep).map((x) => x.replace(/^"|"$/g, '').trim()); const v = (k: string) => (idx[k] >= 0 ? c[idx[k]] || '' : '');
     return { studentNumber: v('studentNumber'), parentName: v('parentName'), phone: v('phone'), relationship: v('relationship') }; }).filter((r) => r.studentNumber || r.parentName);
