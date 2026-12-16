@@ -1,5 +1,6 @@
 import type { Env } from '../types';
 import { all, json, one, uuid } from './db';
+import { publishedForLearnersSql } from './exam-schedule';
 import type { DejavuPrint, DejavuSection } from './studio-pdf';
 import { evidenceRows, outcomeQuestionTarget, unifiedOutcomeEvidence } from './unified-outcome-evidence';
 
@@ -152,3 +153,17 @@ export async function dejavuPrintInput(env:Env,bookId:string,origin:string,answe
  return {book,input};
 }
 
+
+/**
+ * A058 gaps from the published deneme outcome results: used by Dejavu when the karne has no outcome evidence yet.
+ * Filters on the aggregate correct/evidence ratio, never on the stored success_rate column.
+ */
+export const examOutcomeGaps=(env:Env):ExamGapSource=>async(studentId,limit)=>{
+ const rows=await all<any>(env.DB.prepare(`SELECT o.id outcome_id,o.title,o.topic,o.subtopic,o.subject_id,s.name subject_name,SUM(r.evidence_count) evidence_count,
+   CASE WHEN SUM(r.evidence_count)>0 THEN CAST(SUM(r.correct_count) AS REAL)/SUM(r.evidence_count) ELSE 0 END success_rate
+   FROM outcome_results r JOIN outcomes o ON o.id=r.outcome_id JOIN subjects s ON s.id=o.subject_id
+   WHERE r.student_id=? AND ${publishedForLearnersSql('r.exam_id')} GROUP BY o.id,o.title,o.topic,o.subtopic,o.subject_id,s.name
+   HAVING SUM(r.evidence_count)>=3 AND (CAST(SUM(r.correct_count) AS REAL)/NULLIF(SUM(r.evidence_count),0))<0.70
+   ORDER BY success_rate ASC,evidence_count DESC LIMIT ?`).bind(studentId,limit));
+ return rows.map(r=>({outcomeId:r.outcome_id,title:r.title,subjectId:r.subject_id,subjectName:r.subject_name,topic:r.topic,subtopic:r.subtopic,rate:Number(r.success_rate),evidence:Number(r.evidence_count),source:'EXAM' as const}));
+};

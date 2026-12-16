@@ -19,7 +19,7 @@ import { frozenExamReport } from './lib/frozen-exam-report';
 import { frozenMiniTestReport } from './lib/frozen-mini-test-report';
 
 import { PDFDocument } from 'pdf-lib';
-import { buildDejavuBook, dejavuPrintInput } from './lib/dejavu';
+import { buildDejavuBook, dejavuPrintInput, examOutcomeGaps } from './lib/dejavu';
 import { validateContent } from './lib/learning-universe/grading';
 import { importContentPack } from './lib/learning-universe/content-pack';
 import { cancelUniverseTask, classTaskOutcomes, createUniverseTask, listUniverseTasks, TASK_STAFF, universeTaskDetail } from './lib/learning-universe/tasks';
@@ -510,7 +510,8 @@ async function outcomeSupportQueue(request:Request,env:Env,user:AuthUser,url:URL
  * A subject teacher's book holds only their own subjects' outcomes. The answer key can be left out and printed apart.
  */
 const DEJAVU_CLASS_LIMIT=40;
-const DEJAVU_STAFF=['SUPER_ADMIN','INSTITUTION_MANAGER','TEACHER','GUIDANCE_TEACHER'];
+/** Owner, 16 Dec 2026: "dejavu kitabı sadece kurum yetkisinde ve süper admin yetkisinde olmalı" — the institution prints it or hands it out digitally. */
+const DEJAVU_STAFF=['SUPER_ADMIN','INSTITUTION_MANAGER'];
 function pdfResponse(bytes:ArrayBuffer,name:string){return new Response(bytes,{headers:{'Content-Type':'application/pdf','Content-Disposition':`attachment; filename="${name}"`,'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'}})}
 async function bookAccess(env:Env,user:AuthUser,bookId:string){
   const book=await one<any>(env.DB.prepare('SELECT id,student_id,title FROM student_personal_books WHERE id=?').bind(bookId));if(!book)return null;
@@ -522,7 +523,7 @@ async function staffDejavu(request:Request,env:Env,user:AuthUser,url:URL):Promis
   const bookPdf=path.match(/^\/api\/reporting\/dejavu\/([^/]+)\/(pdf|answer-key)$/);
   const forClass=path.match(/^\/api\/reporting\/classes\/([^/]+)\/dejavu(\/pdf)?$/);
   if(!forStudent&&!bookPdf&&!forClass)return null;
-  if(!DEJAVU_STAFF.includes(user.role))return forbidden('Dejavu kitaplarını okul personeli hazırlar.');
+  if(!DEJAVU_STAFF.includes(user.role))return forbidden('Dejavu kitaplarını kurum yöneticisi hazırlar.');
   if(forStudent){
     const access=await studentAccess(env,user,forStudent[1]);if(!access.allowed)return forbidden('Bu öğrenci için erişiminiz bulunmuyor.');
     if(request.method==='GET'){
@@ -534,7 +535,7 @@ async function staffDejavu(request:Request,env:Env,user:AuthUser,url:URL):Promis
     }
     if(request.method!=='POST')return apiError(405,'METHOD_NOT_ALLOWED','Bu yöntem desteklenmiyor.');
     const body:any=await request.json().catch(()=>({}));
-    const built=await buildDejavuBook(env,{studentId:forStudent[1],generatedBy:user.id,title:body.title,outcomeLimit:body.outcomeLimit,subjectIds:access.subjectFilter});
+    const built=await buildDejavuBook(env,{studentId:forStudent[1],generatedBy:user.id,title:body.title,outcomeLimit:body.outcomeLimit,subjectIds:access.subjectFilter,examGaps:examOutcomeGaps(env)});
     if('error' in built)return apiError(400,built.error,built.error==='ENROLLMENT_REQUIRED'?'Öğrencinin aktif kaydı bulunamadı.':'Bu öğrenci için henüz yeterli gelişim alanı kanıtı yok.');
     await audit(env.DB,user.id,access.student?.institution_id??null,'DEJAVU_BOOK_PREPARED','student',forStudent[1],{bookId:built.id,questions:built.questionCount});
     return json({ok:true,...built},201);
@@ -572,7 +573,7 @@ async function staffDejavu(request:Request,env:Env,user:AuthUser,url:URL):Promis
     if(request.method!=='POST')return apiError(405,'METHOD_NOT_ALLOWED','Bu yöntem desteklenmiyor.');
     const results=[];
     for(const st of allowed){
-      const built=await buildDejavuBook(env,{studentId:st.id,generatedBy:user.id,subjectIds:st.subjectFilter});
+      const built=await buildDejavuBook(env,{studentId:st.id,generatedBy:user.id,subjectIds:st.subjectFilter,examGaps:examOutcomeGaps(env)});
       results.push('error' in built?{studentId:st.id,error:built.error}:{studentId:st.id,bookId:built.id,questionCount:built.questionCount,shortages:built.shortages.length});
     }
     await audit(env.DB,user.id,cls.institution_id,'DEJAVU_CLASS_PREPARED','class',classId,{students:results.length,books:results.filter((r:any)=>r.bookId).length});

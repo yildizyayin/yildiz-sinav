@@ -11,7 +11,7 @@ import { branchOf } from './lesson-flow';
 export const BRANCH_TOOL: Record<string, { title: string; text: string; to: string; label: string }> = {
   mat: { title: 'İşlem ısınması', text: 'Derse 5 soruluk kısa bir testle başlamak, işlem hatalarını kavram hatalarından ayırmayı kolaylaştırır.', to: '/quick-tests', label: 'Hızlı test hazırla' },
   fen: { title: 'Gözlem ve deney', text: 'Föy takviminde bu haftanın deney ve gözlem föylerini sınıflarınıza planlayın.', to: '/worksheet-calendar', label: 'Föy takvimi' },
-  tur: { title: 'Okuma', text: 'Dejavu kitaplarından seçtiğiniz bir metni okuma ödevi olarak verin; kısa sorularla anlamayı izleyin.', to: '/dejavu', label: 'Dejavu kitapları' },
+  tur: { title: 'Okuma', text: 'Canlı Kitaplar’dan seçtiğiniz bir metni okuma ödevi olarak verin; kısa sorularla anlamayı izleyin.', to: '/canli-kitaplar', label: 'Canlı Kitaplar' },
   sos: { title: 'Zaman ve mekân', text: 'Kronoloji ve harita içeren kazanımlarda kısa kazanım videoları dersi destekler.', to: '/kazanim-videolari', label: 'Kazanım videoları' },
   dil: { title: 'Kelime tekrarı', text: 'Yeni kelimeleri birkaç gün arayla tekrar ettirmek kalıcılığı artırır; Öğrenme Evreni görevi bunu kendiliğinden yapar.', to: '/evren-gorevleri', label: 'Evren görevleri' },
 };

@@ -5,7 +5,7 @@ import { createSession } from '../worker/lib/auth';
 import app from '../worker/preview-policy-production-entry';
 
 /** Faz 1 (owner, 30 Nov 2026): the institution manager runs the school, not the platform. Synthetic data only. */
-const PLATFORM_ONLY = ['optical-design', 'optical-prepare', 'calibration', 'camera-test', 'nibiru-admin', 'bulk-operations', 'evren-merkezi', 'enterprise', 'kazanim-videolari', 'dejavu', 'evren-gorevleri'];
+const PLATFORM_ONLY = ['optical-design', 'optical-prepare', 'calibration', 'camera-test', 'nibiru-admin', 'bulk-operations', 'evren-merkezi', 'enterprise', 'kazanim-videolari', 'evren-gorevleri']; // Dejavu: the institution's own since 16 Dec 2026
 
 describe('Kurum yöneticisi yetki sınırı', () => {
   it('platform pages are neither on the manager menu nor open to the manager by address', () => {

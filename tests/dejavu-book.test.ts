@@ -23,7 +23,9 @@ it('builds from the karne, skips met / foreign / restricted / other-grade questi
     }
     t.db.exec(`INSERT INTO question_practice_attempts(id,student_id,question_id,selected_answer,is_correct) VALUES('pa1','s1','dj1','B',0)`);
 
-    const first = await t.request('/api/student-books/personal', 'POST', {}, 'stuuser');
+    // owner (16 Dec 2026): the student no longer prepares the book; the institution (here the super admin) does
+    expect((await t.request('/api/student-books/personal', 'POST', {}, 'stuuser')).response.status).toBe(403);
+    const first = await t.request('/api/reporting/students/s1/dejavu', 'POST', {}, 'admin');
     expect(first.response.status, first.text).toBe(201);
     const items = (id: string) => (t.db.prepare(`SELECT id,bank_question_id q,solution_code c FROM student_personal_book_items WHERE book_id=? AND item_type='PRACTICE_QUESTION' ORDER BY sort_order`).all(id) as any[]);
     const a = items(first.data.id);
@@ -35,7 +37,7 @@ it('builds from the karne, skips met / foreign / restricted / other-grade questi
     expect(header).toMatchObject({ gapSource: 'KARNE', wanted: 6, found: 6, successRate: 0.4 });
 
     // the next book never repeats: 11 eligible − 6 used = 5, so it says the outcome is one short
-    const second = await t.request('/api/student-books/personal', 'POST', {}, 'stuuser');
+    const second = await t.request('/api/reporting/students/s1/dejavu', 'POST', {}, 'admin');
     const b = items(second.data.id);
     expect(b).toHaveLength(5);
     expect(b.some((x) => a.some((y) => y.q === x.q))).toBe(false);
@@ -70,7 +72,7 @@ it('prints a cover, QR solution links and the answer key; the QR page reveals on
     const add = t.db.prepare(`INSERT INTO question_bank(id,owner_type,academic_year,grade_level,subject_id,question_type,stem_text,options_json,correct_answer,option_count,copyright_status,review_status,solution_text) VALUES(?,'PLATFORM','2026-2027',8,?,'MULTIPLE_CHOICE',?,'["-32","32","-16","16"]','A',4,'OWNED','APPROVED','Üsler çarpılırken tabanlar korunur.')`);
     for (let i = 1; i <= 6; i++) { add.run(`dp${i}`, o.subject_id, `Sentetik üslü soru ${i}`); t.db.prepare('INSERT INTO question_learning_links(question_id,node_id) VALUES(?,?)').run(`dp${i}`, `ln_${o.id}`); }
     t.db.prepare(`INSERT INTO video_links(id,outcome_id,link_type,url,approved,title) VALUES('vl1',?,'TOPIC','https://www.youtube.com/watch?v=abcdefghijk',1,'Üslü ifadeler')`).run(o.id);
-    const made = await t.request('/api/student-books/personal', 'POST', {}, 'stuuser');
+    const made = await t.request('/api/reporting/students/s1/dejavu', 'POST', {}, 'admin');
     expect(made.data.questionCount).toBe(6);
 
     const pdf = await t.request(`/api/student-books/personal/${made.data.id}/pdf`, 'GET', undefined, 'stuuser');
