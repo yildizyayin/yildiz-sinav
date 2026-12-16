@@ -19,7 +19,8 @@ import { frozenExamReport } from './lib/frozen-exam-report';
 import { frozenMiniTestReport } from './lib/frozen-mini-test-report';
 
 import { PDFDocument } from 'pdf-lib';
-import { buildDejavuBook, dejavuPrintInput, examOutcomeGaps } from './lib/dejavu';
+import { buildDejavuBook, dejavuPrintInput } from './lib/dejavu';
+import { examOutcomeGaps } from './student-books-entry';
 import { validateContent } from './lib/learning-universe/grading';
 import { importContentPack } from './lib/learning-universe/content-pack';
 import { cancelUniverseTask, classTaskOutcomes, createUniverseTask, listUniverseTasks, TASK_STAFF, universeTaskDetail } from './lib/learning-universe/tasks';

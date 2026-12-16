@@ -3,7 +3,7 @@ import type { AuthUser, Env } from './types';
 import { getAuthUser } from './lib/auth';
 import { all,json,one,uuid } from './lib/db';
 import { publishedForLearnersSql } from './lib/exam-schedule';
-import { dejavuPrintInput, gradeDejavuAnswers } from './lib/dejavu';
+import { dejavuPrintInput, gradeDejavuAnswers, type ExamGapSource } from './lib/dejavu';
 import { renderDejavuBookPdf, StudioPrintError } from './lib/studio-pdf';
 import { SERVABLE_VIDEO_SQL } from './lib/video-links';
 
@@ -11,6 +11,20 @@ function fail(status:number,code:string,message:string){return json({ok:false,er
 async function studentUser(env:Env,request:Request):Promise<AuthUser|Response>{const user=await getAuthUser(env,request);if(!user)return fail(401,'UNAUTHENTICATED','Oturum açmanız gerekiyor.');if(user.role!=='STUDENT'||!user.student_id)return fail(403,'STUDENT_ONLY','Bu özellik öğrenci hesabına açıktır.');return user;}
 async function enrollment(env:Env,studentId:string){return one<any>(env.DB.prepare(`SELECT e.*,c.name class_name FROM student_enrollments e LEFT JOIN classes c ON c.id=e.class_id WHERE e.student_id=? ORDER BY CASE e.status WHEN 'ACTIVE' THEN 0 WHEN 'GRADUATED' THEN 1 ELSE 2 END,e.created_at DESC LIMIT 1`).bind(studentId));}
 function safeCount(v:any,min=0,max=100){return Math.max(min,Math.min(max,Number(v||0)));}
+
+/**
+ * A058 gaps from the published deneme outcome results: used by Dejavu when the karne has no outcome evidence yet.
+ * Filters on the aggregate correct/evidence ratio, never on the stored success_rate column.
+ */
+export const examOutcomeGaps=(env:Env):ExamGapSource=>async(studentId,limit)=>{
+ const rows=await all<any>(env.DB.prepare(`SELECT o.id outcome_id,o.title,o.topic,o.subtopic,o.subject_id,s.name subject_name,SUM(r.evidence_count) evidence_count,
+   CASE WHEN SUM(r.evidence_count)>0 THEN CAST(SUM(r.correct_count) AS REAL)/SUM(r.evidence_count) ELSE 0 END success_rate
+   FROM outcome_results r JOIN outcomes o ON o.id=r.outcome_id JOIN subjects s ON s.id=o.subject_id
+   WHERE r.student_id=? AND ${publishedForLearnersSql('r.exam_id')} GROUP BY o.id,o.title,o.topic,o.subtopic,o.subject_id,s.name
+   HAVING SUM(r.evidence_count)>=3 AND (CAST(SUM(r.correct_count) AS REAL)/NULLIF(SUM(r.evidence_count),0))<0.70
+   ORDER BY success_rate ASC,evidence_count DESC LIMIT ?`).bind(studentId,limit));
+ return rows.map(r=>({outcomeId:r.outcome_id,title:r.title,subjectId:r.subject_id,subjectName:r.subject_name,topic:r.topic,subtopic:r.subtopic,rate:Number(r.success_rate),evidence:Number(r.evidence_count),source:'EXAM' as const}));
+};
 
 async function personalBooks(env:Env,user:AuthUser){const rows=await all<any>(env.DB.prepare(`SELECT b.*,(SELECT count(*) FROM student_personal_book_items i WHERE i.book_id=b.id AND i.item_type='PRACTICE_QUESTION' AND i.student_answer IS NOT NULL) answered_count,(SELECT COALESCE(sum(i.correct),0) FROM student_personal_book_items i WHERE i.book_id=b.id AND i.item_type='PRACTICE_QUESTION') correct_count FROM student_personal_books b WHERE b.student_id=? ORDER BY b.created_at DESC LIMIT 50`).bind(user.student_id));return json({ok:true,books:rows.map(r=>({...r,config:JSON.parse(r.config_json||'{}')}))});}
 
