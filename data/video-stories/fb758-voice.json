@@ -1,0 +1,318 @@
+{
+ "story": "fb758",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Mutfağa hoş geldiniz! Bugün karışımlar hazırlıyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Birinci bardak şekerli su, ikinci bardak zeytinyağlı su, üçüncü kâse meyve salatası!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Karışımlar ikiye ayrılır: her yeri aynı görünenler ve farklı kısımları seçilebilenler."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence şekerli su homojen mi, heterojen mi bir karışımdır?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Şekerli su homojen bir karışımdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Şeker suyun her yerine eşit dağılır; ayrı bir kısım göremeyiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Her yudumu aynı tatlılıkta!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence heterojen bir karışım!"
+     ],
+     [
+      "N",
+      "Bardağa yakından bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Şekerin taneciklerini artık göremiyoruz; suyun her yerine eşit dağıldı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Her yeri aynı olan bu karışım homojendir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Zeytinyağı ve su karışmaz; iki ayrı katman görünür. Bu heterojen bir karışımdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Her yerinde aynı özelliği gösteren karışımlara homojen karışım denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Homojen karışımların bir adı daha var: çözelti! Tuzlu su ve şekerli su birer çözelti."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Meyve salatasında her parçayı ayrı ayrı seçebiliriz; o da heterojendir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Masada beş karışım var ve ikisi homojense, üçü heterojendir."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Şekerli su homojendir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Zeytinyağı ve su heterojendir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Homojen karışıma çözelti denir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Meyve salatası heterojendir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde bir şeker yarışı başlatacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi heterojen bir karışımdır?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Her yerinde aynı özelliği gösteren karışımlara ne denir?"
+  ],
+  "c3": [
+   "N",
+   "Homojen karışımlara verilen diğer ad hangisidir?"
+  ],
+  "c4": [
+   "N",
+   "Hadi hesaplayalım! Beş karışımdan ikisi homojense kaç tanesi heterojendir?"
+  ],
+  "d1": [
+   "N",
+   "Sence şekerli su homojen mi, heterojen mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru cevap: zeytinyağı ve su."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru cevap: homojen."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru cevap: çözelti."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru cevap: üç karışım."
+  ]
+ }
+}

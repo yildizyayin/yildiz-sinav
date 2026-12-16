@@ -1,0 +1,318 @@
+{
+ "story": "fb762",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Deney masası hazır: plastik çubuk, yünlü kumaş ve küçük kâğıt parçaları."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Çubuğu kumaşa sürtüp kâğıtlara yaklaştıracağım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Güzel. Bugün elektriklenmenin üç yolunu bulacağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence yüklü bir çubuk, kâğıt parçalarına dokunmadan onları çekebilir mi?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Yüklü çubuk kâğıtlara dokunmadan onları çeker."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Çubuk yaklaşınca kâğıttaki yükler yer değiştirir; buna etki ile elektriklenme denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Dokunmadan çekmek, sihir gibi!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence dokunması gerekir!"
+     ],
+     [
+      "N",
+      "Çubuğu yavaşça yaklaştıralım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bak, kâğıtlar daha çubuk değmeden zıplayıp ona yapıştı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Yüklü cisim, yaklaşınca da etki eder; buna etki ile elektriklenme denir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Plastik çubuğu yünlü kumaşa sürterek elektrikledik: sürtünme ile elektriklenme."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Yüklü çubuğu yüksüz bir topa dokundurunca yükün bir kısmı topa geçti: dokunma ile elektriklenme."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Yüklü çubuğu yaklaştırınca yüklerin yer değiştirmesine etki ile elektriklenme denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Yani üç yol var: sürtünme, dokunma ve etki."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Üç deneyi ikişer kez tekrarladık; toplam altı deney yaptık. Tekrar, sonuca güvenmemizi sağlar."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Sürtünme ile elektriklenme."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Dokunma ile elektriklenme."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Etki ile elektriklenme."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Deneyi tekrar etmek önemlidir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde artı ve eksi yükleri sınıflandıracağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Plastik çubuğu yünlü kumaşa sürterek elektriklemek hangi yoldur?"
+  ],
+  "c2": [
+   "N",
+   "Yüklü cisim yüksüz cisme dokunup yük aktarırsa bu hangi yoldur?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Yüklü cisim yaklaşınca yüklerin yer değiştirmesine ne ile elektriklenme denir?"
+  ],
+  "c4": [
+   "N",
+   "Hadi hesaplayalım! Üç deneyi ikişer kez tekrarlayan Ela toplam kaç deney yaptı?"
+  ],
+  "d1": [
+   "N",
+   "Sence yüklü çubuk dokunmadan çekebilir mi? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru cevap: sürtünme ile."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru cevap: dokunma ile."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru cevap: etki ile."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru cevap: altı deney."
+  ]
+ }
+}

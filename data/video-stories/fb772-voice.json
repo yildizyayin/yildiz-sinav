@@ -1,0 +1,318 @@
+{
+ "story": "fb772",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Ela, okulun lavabosunda bir musluk damlıyor. Damla damla, hiç durmuyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Ben de dişlerimi fırçalarken musluğu hep açık bırakıyorum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Su, elektrik ve kâğıt sınırsız değil. Bugün dedektif olup israfın izini süreceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence dişlerimizi fırçalarken musluğu açık bırakmak önemli bir israf mıdır?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Birkaç dakikada litrelerce su boşa akar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Musluğu kapatıp yalnızca gerektiğinde açmak büyük fark yaratır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Bundan sonra bardak kullanacağım!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence birkaç damla önemsizdir!"
+     ],
+     [
+      "N",
+      "Damlaları biriktirip ölçelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir günde biriken suya bak; neredeyse iki kova dolmuş!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Küçük damlalar birleşince büyük bir israf olur."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Damlayan bir musluk günde yirmi litre su kaybettirirse, yedi günde yüz kırk litre boşa gider."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Boş odanın ışığını kapatmak elektrik tasarrufudur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Kaynakları gelecek nesillere de yetecek biçimde kullanmaya sürdürülebilirlik denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Kâğıt ağaçtan yapılır; kâğıt tasarrufu ormanları korur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Musluğu tamir ettirdik, ışıkları kapattık. Dedektiflik görevi başarıyla tamamlandı!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Musluğu açık bırakmayalım."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Boş odanın ışığını kapatalım."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Sürdürülebilirlik geleceği korur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Kâğıt tasarrufu ormanı korur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Fen yedinci sınıf yolculuğumuzun sonuna geldik. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hadi hesaplayalım! Günde yirmi litre kaybettiren musluk yedi günde kaç litre su kaybettirir?"
+  ],
+  "c2": [
+   "N",
+   "Hangisi elektrik tasarrufudur?"
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Kaynakları gelecek nesillere de yetecek biçimde kullanmaya ne denir?"
+  ],
+  "c4": [
+   "N",
+   "Kâğıt tasarrufu en çok hangi doğal kaynağı korur?"
+  ],
+  "d1": [
+   "N",
+   "Sence musluğu açık bırakmak israf mıdır? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru cevap: yüz kırk litre."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru cevap: boş odanın ışığını kapatmak."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru cevap: sürdürülebilirlik."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru cevap: ormanlar."
+  ]
+ }
+}

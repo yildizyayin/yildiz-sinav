@@ -1,0 +1,318 @@
+{
+ "story": "fb771",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "E",
+      "Belgesel kamerası hazır! Çayırdayız. Bir çekirge otları yiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "K",
+      "Arkasında bir kurbağa bekliyor, kurbağanın arkasında da bir yılan!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu canlılar bir besin zinciri oluşturuyor. Zinciri oklarla göstereceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence besin zincirindeki oklar neyi gösterir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Oklar besinin ve enerjinin aktarıldığı yönü gösterir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Ok, yenen canlıdan onu yiyen canlıya doğru çizilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Ot, çekirgeye doğru; çekirge, kurbağaya doğru!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence avcının nereye koştuğunu gösterir!"
+     ],
+     [
+      "N",
+      "Enerjinin yolunu izleyelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Enerji otun içinden çekirgeye, oradan kurbağaya geçer."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Ok bu yüzden yenenden yiyene doğru çizilir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Besin zinciri, besinini kendi üreten yeşil bitkilerle başlar. Bunlara üretici denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Ot, çekirge, kurbağa ve yılan. Her halka bir öncekini yiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Ölü canlıları parçalayan bakteri ve mantarlara ayrıştırıcı denir. Doğanın temizlikçileri!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Bitkiyle beslenenlere otçul, başka hayvanlarla beslenenlere etçil, ikisiyle de beslenenlere hepçil denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Kurbağalar yok olursa çekirgeler başta çoğalır; zincirin bir halkası bütün dengeyi değiştirir."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Zincir üreticiyle başlar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Oklar enerji yönünü gösterir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Ayrıştırıcılar ölüleri parçalar."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir halka dengeyi değiştirir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde musluk dedektifi olacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Besin zincirinin ilk halkası hangisidir?"
+  ],
+  "c2": [
+   "N",
+   "Besin zincirini sırala."
+  ],
+  "c3": [
+   "N",
+   "Boşluğu doldur: Ölü canlıları parçalayan bakteri ve mantarlara ne denir?"
+  ],
+  "c4": [
+   "N",
+   "Zincirden kurbağalar yok olursa çekirge sayısı başlangıçta nasıl değişir?"
+  ],
+  "d1": [
+   "N",
+   "Sence oklar enerjinin yönünü mü, avcının yolunu mu gösterir? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru cevap: üretici, yani yeşil bitki."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru cevap: ot, çekirge, kurbağa, yılan."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru cevap: ayrıştırıcı."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru cevap: başlangıçta artar."
+  ]
+ }
+}

@@ -1,0 +1,318 @@
+{
+ "story": "fb757",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Ela, mutfak dolabındaki kutularda gizemli harfler var!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Bak, tuz paketinde N, a, C, l yazıyor. Bu bir şifre mi?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Şifre değil, formül! Formül bir bileşiğin hangi atomlardan oluştuğunu gösterir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence sofra tuzunun formülü hangisidir?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Sofra tuzunun formülü N a C l'dir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sodyum ve bir klor atomundan oluşan bir bileşiktir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Formül, bileşiğin kimlik kartı gibi!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence sadece N a yazılır!"
+     ],
+     [
+      "N",
+      "Formülü dikkatle okuyalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "N a tek başına sodyum elementidir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Sofra tuzu sodyum ile klorun birleşmesinden oluşur: N a C l."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "H iki O suyun formülüdür: iki hidrojen, bir oksijen."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "C O iki ise karbondioksittir. Nefes verirken dışarı attığımız gaz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Bileşikler farklı tür atomlardan oluşur. O iki ise yalnızca oksijenden oluştuğu için element molekülüdür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "N H üç formülü amonyağa aittir; bazı temizlik ürünlerinde bulunur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Formülü okuyan, bileşiği tanır. Dedektifliğimiz tamam!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Sofra tuzu: NaCl."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Su: H₂O, karbondioksit: CO₂."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Bileşik farklı atomlardan oluşur."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Amonyağın formülü NH₃."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde mutfakta karışımlar hazırlayacağız. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Formülü H iki O olan bileşik hangisidir?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: C O iki formülü hangi bileşiği gösterir?"
+  ],
+  "c3": [
+   "N",
+   "Hangisi bir bileşiktir?"
+  ],
+  "c4": [
+   "N",
+   "N H üç formülü hangi bileşiğe aittir?"
+  ],
+  "d1": [
+   "N",
+   "Sence sofra tuzunun formülü N a C l mi, yalnızca N a mı? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru cevap: su."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru cevap: karbondioksit."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru cevap: H iki O."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru cevap: amonyak."
+  ]
+ }
+}

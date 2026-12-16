@@ -1,0 +1,318 @@
+{
+ "story": "fb7510",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Merhaba çocuklar. Masada dört karışık kap var. Her birini farklı bir yöntemle ayıracağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Demir tozu ile kum, kum ile su, zeytinyağı ile su ve tuzlu su!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "K",
+      "Ben süzgeç kâğıdıyla hepsini ayırabilirim bence."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence tuzlu sudaki tuzu süzgeç kâğıdıyla ayırabilir miyiz?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Tuz suda çözündüğü için süzgeçten geçer."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Tuzu geri almak için suyu buharlaştırmamız gerekir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Su uçar, tuz kabın dibinde kalır!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence tuz süzgeçte kalır!"
+     ],
+     [
+      "N",
+      "Hadi süzelim ve görelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bak, süzgeç kâğıdı boş kaldı. Tuz suyla birlikte aşağı geçti."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Çözünmüş maddeler süzülerek ayrılamaz; buharlaştırma gerekir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Demir tozu ile kum karışımını mıknatısla ayırırız. Demir tozu mıknatısa yapışır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Kum ile su karışımı süzme yoluyla ayrılır. Kum süzgeç kâğıdında kalır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Zeytinyağı suyun üstünde kalıyor. Bu karışım yoğunluk farkıyla ayrılır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Tuzlu sudaki tuzu ise buharlaştırarak elde ederiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Her karışım için doğru yöntemi seçmek, maddelerin özelliklerini bilmekten geçer!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Demir tozu: mıknatısla."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Kum-su: süzme ile."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Yağ-su: yoğunluk farkıyla."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Tuzlu su: buharlaştırma ile."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde kıvılcımların peşine düşeceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Demir tozu ve kum karışımı nasıl ayrılır?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Kum ve su karışımı hangi yolla ayrılır?"
+  ],
+  "c3": [
+   "N",
+   "Zeytinyağı ve su karışımı hangi farka göre ayrılır?"
+  ],
+  "c4": [
+   "N",
+   "Tuzlu sudaki tuz nasıl elde edilir?"
+  ],
+  "d1": [
+   "N",
+   "Sence tuz süzgeçte kalır mı, yoksa buharlaştırma mı gerekir? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru cevap: mıknatısla."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru cevap: süzme."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru cevap: yoğunluk farkı."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru cevap: buharlaştırarak."
+  ]
+ }
+}

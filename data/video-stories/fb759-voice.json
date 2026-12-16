@@ -1,0 +1,318 @@
+{
+ "story": "fb759",
+ "voices": {
+  "N": {
+   "name": "Nibiru",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0,
+     5
+    ],
+    "lines": [
+     [
+      "K",
+      "Hazır mısın Ela? Şeker yarışı başlıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "İki bardağa aynı küp şekeri atıyoruz. Biri sıcak su, biri soğuk su."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Önce bir tahmin yapalım. Bilimde buna hipotez diyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Sence şeker sıcak suda mı, soğuk suda mı daha hızlı çözünür?"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru! Şeker sıcak suda daha hızlı çözünür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıcaklık arttıkça su tanecikleri daha hızlı hareket eder ve şekeri daha çabuk dağıtır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Hipotezimiz deneyle doğrulandı!"
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0,
+     4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence soğuk suda daha hızlı çözünür!"
+     ],
+     [
+      "N",
+      "Hemen kronometreyi başlatalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     10
+    ],
+    "lines": [
+     [
+      "N",
+      "Bak, sıcak sudaki şeker çoktan kayboldu; soğuk sudaki hâlâ duruyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     16
+    ],
+    "lines": [
+     [
+      "N",
+      "Deney, sıcaklık arttıkça çözünmenin hızlandığını gösterdi."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Karıştırmak çözünmeyi hızlandırır. Kaşıkla karıştırılan bardak yarışı önde bitirdi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     12
+    ],
+    "lines": [
+     [
+      "E",
+      "Toz şeker küp şekerden daha hızlı çözünür; çünkü tanecikleri daha küçüktür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12,
+     18
+    ],
+    "lines": [
+     [
+      "K",
+      "Hipotez, deneyle test edilebilen bir tahmindir. Doğru da çıkabilir, yanlış da."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     25
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir deneyde yalnızca bir şeyi değiştirir, diğerlerini aynı tutarız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     32
+    ],
+    "lines": [
+     [
+      "E",
+      "Önce hipotez kurulur, sonra deney tasarlanır, veri toplanır ve sonuç çıkarılır."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     1,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Neler öğrendik? Sıcak suda çözünme hızlıdır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     5,
+     9
+    ],
+    "lines": [
+     [
+      "N",
+      "Karıştırmak çözünmeyi hızlandırır."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     9,
+     13
+    ],
+    "lines": [
+     [
+      "N",
+      "Küçük tanecik hızlı çözünür."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     13,
+     17
+    ],
+    "lines": [
+     [
+      "N",
+      "Hipotez test edilebilir tahmindir."
+     ]
+    ],
+    "caption": false
+   },
+   {
+    "at": [
+     17,
+     22
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sonraki bölümde karışımları ayırma atölyesine gideceğiz. Görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "c1": [
+   "N",
+   "Hangisi çözünme hızını artırır?"
+  ],
+  "c2": [
+   "N",
+   "Boşluğu doldur: Toz şeker küp şekerden daha nasıl çözünür?"
+  ],
+  "c3": [
+   "N",
+   "Sence hipotez nedir?"
+  ],
+  "c4": [
+   "N",
+   "Deneyin basamaklarını sırala."
+  ],
+  "d1": [
+   "N",
+   "Sence şeker sıcak suda mı, soğuk suda mı daha hızlı çözünür? Seçimini yap!"
+  ],
+  "x-c1": [
+   "N",
+   "Doğru cevap: karıştırmak."
+  ],
+  "x-c2": [
+   "N",
+   "Doğru cevap: daha hızlı."
+  ],
+  "x-c3": [
+   "N",
+   "Doğru cevap: test edilebilir tahmin."
+  ],
+  "x-c4": [
+   "N",
+   "Doğru cevap: hipotez, tasarım, veri, sonuç."
+  ]
+ }
+}
