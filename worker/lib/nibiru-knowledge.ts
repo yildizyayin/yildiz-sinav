@@ -19,6 +19,7 @@ import { redactDirectIdentifiers } from './privacy-minimization';
 import { runNibiruInference, type chooseNibiruModelDecision } from './nibiru-model-router';
 import { chatHistory, saveTurns, backActions, titleName, noEndearments, type NibiruAction } from './nibiru-gemini';
 import { HONESTY_RULE, claimsAction, honestFallback, honestHistory } from './nibiru-honesty';
+import { systemGuide } from './nibiru-system-guide';
 import type { NibiruSpecialist } from './nibiru-specialists';
 
 const lower = (s: string) => String(s || '').toLocaleLowerCase('tr-TR');
@@ -96,6 +97,7 @@ Kurallar:
 - Duygu paylaşılırsa önce anlayış göster. Tıbbi/psikolojik teşhis koyma. Kendine ya da başkasına zarar söz konusuysa okuldaki rehber öğretmene ve 112'ye yönlendir.
 - Kişisel bilgi (ad, telefon, adres, şifre) isteme. Kapsam dışı konularda (siyaset, tartışmalı dinî konular, flört, şiddet, kopya) nazikçe derse dön.
 ${HONESTY_RULE}
+${systemGuide(role)}
 Cevabın sonuna, yeni bir satırda, kullanıcının sorabileceği en fazla 2 kısa takip sorusunu şöyle yaz: "ÖNERİ: ...".`;
 }
 
