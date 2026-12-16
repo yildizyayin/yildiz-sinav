@@ -35,6 +35,7 @@ it('a story moves to another grade in a new program only after the editor confir
       INSERT INTO curriculum_versions(id,academic_year,grade_level,program_version,verified,program_code,authority) VALUES('cvnew','2030-2031',7,'MAARIF-2030',1,'SCHOOL','MEB');
       INSERT INTO outcomes(id,curriculum_version_id,subject_id,grade_level,code,topic,title,official,active) SELECT 'o_new','cvnew',subject_id,7,'M.7.3.2',topic,title,1,1 FROM outcomes WHERE id='${o.id}';
       INSERT INTO outcomes(id,curriculum_version_id,subject_id,grade_level,code,topic,title,official,active) SELECT 'o_far','cvnew',subject_id,7,'M.7.9.9','x','Olasılık deneylerini yorumlar',1,1 FROM outcomes WHERE id='${o.id}';`);
+    t.db.prepare(`INSERT INTO nibiru_outcome_loops(id,student_id,institution_id,season_id,outcome_id,source_type,flow,story_id,origin) VALUES('nol_hw','s1','school','season',?,'WEAK_OUTCOME','FEN',?,'ASSIGNMENT')`).run(o.id, story.id);   // the teacher's story homework (owner, 16 Dec 2026)
     // not linked yet: it stays where it was made (8th grade)
     expect((await t.request('/api/video-stories', 'GET', undefined, 'stuuser')).data.stories.map((s: any) => s.id)).toEqual([story.id]);
     // the editor sees the new program's suggestions; the same wording comes first

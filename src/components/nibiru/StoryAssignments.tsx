@@ -37,7 +37,7 @@ export function AssignStory({ story, onDone, onClose }: { story: { id: string; t
     <p className="muted" style={{ margin: 0 }}>Öğrenci hikâyeyi izler, mini oyunu oynar ve 5 soruluk testi çözer. Ödev, Nibiru’nun açtığı çalışmaların önüne geçer. Sonuçları aşağıdaki listede izlersiniz; teslim gününden sonra size tek bir özet gelir.</p>
     {error && <div className="alert error" role="alert">{error}</div>}
     {msg && <div className="alert" role="status">{msg}</div>}
-    {!classes ? <p className="muted">Yükleniyor…</p> : !classes.length ? <p className="muted">Bu hikâyeyi verebileceğiniz sınıf yok: sınıfın fen öğretmeni olmalısınız ve hikâye o sınıfın düzeyindeki kazanıma bağlı olmalı.</p> : <>
+    {!classes ? <p className="muted">Yükleniyor…</p> : !classes.length ? <p className="muted">Bu hikâyeyi verebileceğiniz sınıf yok: sınıfın o dersteki öğretmeni olmalısınız ve hikâye o sınıfın düzeyindeki kazanıma bağlı olmalı.</p> : <>
       <div style={{ display: 'flex', gap: 12, flexWrap: 'wrap' }}>
         <label>Sınıf<select value={classId} onChange={(e) => setClassId(e.target.value)}>{classes.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}</select></label>
         <label>Son gün<input type="date" value={due} min={new Date().toISOString().slice(0, 10)} onChange={(e) => setDue(e.target.value)} /></label>

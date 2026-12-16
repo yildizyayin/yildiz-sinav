@@ -56,7 +56,7 @@ async function setup() {
 }
 
 it('students see a story only after the editor approves it; teachers cannot approve', async () => {
-  const { t } = await setup();
+  const { t, o } = await setup();
   try {
     expect((await t.request('/api/video-stories', 'GET', undefined, 'stuuser')).data.stories).toEqual([]);
     expect((await t.request(`/api/video-stories/${story.id}`, 'GET', undefined, 'stuuser')).response.status).toBe(404);
@@ -66,6 +66,9 @@ it('students see a story only after the editor approves it; teachers cannot appr
     expect(preview.data.story).toMatchObject({ status: 'REVIEW', canApprove: true, questions: 6, outcome: { code: 'M.8.1.1' } });
     expect((await t.request(`/api/video-stories/${story.id}/approve`, 'POST', {}, 'teacher')).response.status).toBe(404);
     expect((await t.request(`/api/video-stories/${story.id}/approve`, 'POST', {}, 'admin')).data).toMatchObject({ ok: true, status: 'APPROVED' });
+    // owner (16 Dec 2026): a matematik story too opens only by homework or a Nibiru study
+    expect((await t.request('/api/video-stories', 'GET', undefined, 'stuuser')).data.stories).toEqual([]);
+    t.db.prepare(`INSERT INTO nibiru_outcome_loops(id,student_id,institution_id,season_id,outcome_id,source_type,flow,story_id,origin) VALUES('nol_hw','s1','school','season',?,'WEAK_OUTCOME','FEN',?,'ASSIGNMENT')`).run(o.id, story.id);
     expect((await t.request('/api/video-stories', 'GET', undefined, 'stuuser')).data.stories.map((s: any) => s.id)).toEqual([story.id]);
     expect((await t.request(`/api/video-stories/${story.id}`, 'GET', undefined, 'parent')).response.status).toBe(404);
   } finally { t.db.close(); }
@@ -75,6 +78,7 @@ it('a viewing: wrong then right, a choice, the end — evidence once (first trie
   const { t, o } = await setup();
   try {
     t.db.exec(`UPDATE video_stories SET status='APPROVED'`);
+    t.db.prepare(`INSERT INTO nibiru_outcome_loops(id,student_id,institution_id,season_id,outcome_id,source_type,flow,story_id,origin) VALUES('nol_hw','s1','school','season',?,'WEAK_OUTCOME','FEN',?,'ASSIGNMENT')`).run(o.id, story.id);   // the teacher's story homework (owner, 16 Dec 2026)
     const run = await t.request(`/api/video-stories/${story.id}/runs`, 'POST', {}, 'stuuser');
     expect(run.response.status, run.text).toBe(201);
     const id = run.data.runId, check = (cueId: string, response: any) => t.request(`/api/video-stories/runs/${id}/check`, 'POST', { cueId, response }, 'stuuser');
