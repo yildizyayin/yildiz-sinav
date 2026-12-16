@@ -73,6 +73,8 @@ it('Dejavu books are not in the subject teacher’s menu or route', () => {
   const teacherParts = blocks.filter((b) => b.role === 'TEACHER').map((b) => nav.slice(b.at, (blocks.find((x) => x.at > b.at) || { at: nav.length }).at));
   expect(teacherParts.length).toBeGreaterThanOrEqual(2);
   for (const part of teacherParts) expect(part).not.toContain("to:'/dejavu'");
+  // owner (16 Dec 2026): Dejavu is the institution manager's and the super admin's only — not the guidance teacher's either
+  for (const part of blocks.map((b) => nav.slice(b.at, (blocks.find((x) => x.at > b.at) || { at: nav.length }).at))) expect(part).not.toMatch(/to: ?'\/dejavu'/);
   expect(nav).toContain("to:'/dejavu'");
-  expect(app).toContain("path=\"dejavu\" element={<RoleGate allowed={['SUPER_ADMIN','GUIDANCE_TEACHER']}");
+  expect(app).toContain("path=\"dejavu\" element={<RoleGate allowed={['SUPER_ADMIN','INSTITUTION_MANAGER']}");
 });

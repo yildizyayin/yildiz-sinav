@@ -11,7 +11,7 @@ async function asUser(t: any, userId: string, path: string, method = 'GET', body
   return { response: res, data: type.includes('json') ? await res.json() : null as any };
 }
 
-it('lets permitted staff prepare and print books, a subject teacher only for their subject, a whole class in one PDF', async () => {
+it('lets the institution manager prepare and print books, refuses teachers and students, a whole class in one PDF', async () => {
   const t = await evaluatedExam('direct', { outcomes: true });
   try {
     expect((await t.request(`${t.base}/release`, 'POST', {})).response.status).toBe(200);
@@ -25,24 +25,19 @@ it('lets permitted staff prepare and print books, a subject teacher only for the
       INSERT INTO teacher_assignments(id,user_id,institution_id,season_id,class_id,subject_id,assignment_type) VALUES
         ('ta1','teacher','school','season','c8a','${m.subject_id}','SUBJECT'),('ta2','turkce','school','season','c8a','sub_tur','SUBJECT'),('ta3','other','school','season','c8b','${m.subject_id}','SUBJECT');`);
 
-    // the math teacher's book holds only math outcomes
-    const made = await t.request('/api/reporting/students/s1/dejavu', 'POST', {}, 'teacher');
-    expect(made.response.status, made.text).toBe(201);
-    const subjects = (t.db.prepare(`SELECT DISTINCT subject_id s FROM student_personal_book_items WHERE book_id=?`).all(made.data.id) as any[]).map((r) => r.s);
-    expect(subjects).toEqual([m.subject_id]);
+    // owner (16 Dec 2026): only the institution manager and the super admin prepare Dejavu books
+    const made = await asUser(t, 'mgr', '/api/reporting/students/s1/dejavu', 'POST', {});
+    expect(made.response.status).toBe(201);
     expect(made.data.questionCount).toBeGreaterThan(0);
-    // the Turkish teacher sees only Turkish gaps; a teacher of another class and a student are refused
-    const tur = await asUser(t, 'turkce', '/api/reporting/students/s1/dejavu', 'POST', {});
-    if (tur.response.status === 201) expect((t.db.prepare(`SELECT DISTINCT subject_id s FROM student_personal_book_items WHERE book_id=?`).all(tur.data.id) as any[]).map((r) => r.s)).toEqual(['sub_tur']);
-    else expect(tur.data.error.code).toBe('INSUFFICIENT_EVIDENCE');
-    expect((await asUser(t, 'other', '/api/reporting/students/s1/dejavu', 'POST', {})).response.status).toBe(403);
+    for (const who of ['turkce', 'other']) expect((await asUser(t, who, '/api/reporting/students/s1/dejavu', 'POST', {})).response.status).toBe(403);
+    expect((await t.request('/api/reporting/students/s1/dejavu', 'POST', {}, 'teacher')).response.status).toBe(403);
     expect((await t.request('/api/reporting/students/s1/dejavu', 'POST', {}, 'stuuser')).response.status).toBe(403);
-    expect((await asUser(t, 'other', `/api/reporting/dejavu/${made.data.id}/pdf`)).response.status).toBe(404);
+    expect((await asUser(t, 'other', `/api/reporting/dejavu/${made.data.id}/pdf`)).response.status).toBe(403);
 
     // preview: the book with or without its key, and the key alone
-    const pdf = await t.request(`/api/reporting/dejavu/${made.data.id}/pdf?answerKey=0`, 'GET', undefined, 'teacher');
+    const pdf = await asUser(t, 'mgr', `/api/reporting/dejavu/${made.data.id}/pdf?answerKey=0`);
     expect(pdf.response.headers.get('Content-Type')).toBe('application/pdf');
-    expect((await t.request(`/api/reporting/dejavu/${made.data.id}/answer-key`, 'GET', undefined, 'teacher')).response.headers.get('Content-Type')).toBe('application/pdf');
+    expect((await asUser(t, 'mgr', `/api/reporting/dejavu/${made.data.id}/answer-key`)).response.headers.get('Content-Type')).toBe('application/pdf');
 
     // the class: listing, preparing for everyone, one merged PDF
     const list = await asUser(t, 'mgr', '/api/reporting/classes/c8a/dejavu');

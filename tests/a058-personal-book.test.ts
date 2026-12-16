@@ -21,11 +21,11 @@ async function setup() {
 describe('A058 personal book', () => {
   it('uses only published results to find gaps and only questions linked to the gap outcome', async () => {
     const t = await setup();
-    const before = await t.request('/api/student-books/personal', 'POST', {}, 'stuuser');
+    const before = await t.request('/api/reporting/students/s1/dejavu', 'POST', {}, 'admin');
     expect(before.response.status, before.text).toBe(400); expect(before.data.error.code).toBe('INSUFFICIENT_EVIDENCE'); // results not published yet
     expect((await t.request(`/api/platform/exam-center/${t.examId}/freeze`, 'POST')).response.status).toBe(200);
     expect((await t.request(`/api/platform/exam-center/${t.examId}/publish`, 'POST')).response.status).toBe(200);
-    const made = await t.request('/api/student-books/personal', 'POST', {}, 'stuuser');
+    const made = await t.request('/api/reporting/students/s1/dejavu', 'POST', {}, 'admin');
     expect(made.response.status, made.text).toBe(201);
     expect(made.data).toMatchObject({ outcomeCount: 1, questionCount: 2 });
     const qids = (t.db.prepare(`SELECT bank_question_id q FROM student_personal_book_items WHERE book_id=? AND item_type='PRACTICE_QUESTION' ORDER BY bank_question_id`).all(made.data.id) as any[]).map((r) => r.q);
