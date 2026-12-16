@@ -1,0 +1,201 @@
+{
+  "id": "vstory_fb758_karisim",
+  "outcomeCode": "FB.7.5.8",
+  "gradeLevel": 7,
+  "title": "Karışım Mutfağı",
+  "summary": "Ela mutfakta karışımlar hazırlıyor: şekerli su, zeytinyağlı su, meyve salatası! Karışımları homojen ve heterojen olarak sınıflandırıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Karışım Mutfağı",
+        "media": "/video-hikaye/fb758/s1.mp4",
+        "poster": "/video-hikaye/fb758/s1.jpg",
+        "duration": 19.6,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence şekerli su homojen mi, heterojen mi bir karışımdır?",
+          "options": [
+            {
+              "id": "homo",
+              "text": "Homojen",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "hetero",
+              "text": "Heterojen",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb758/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb758/s2a.mp4",
+        "poster": "/video-hikaye/fb758/s2a.jpg",
+        "duration": 11.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb758/s2b.mp4",
+        "poster": "/video-hikaye/fb758/s2b.jpg",
+        "duration": 12.4,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb758/s3.mp4",
+        "poster": "/video-hikaye/fb758/s3.jpg",
+        "duration": 28.1,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.4,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Hangisi heterojen bir karışımdır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Tuzlu su"
+                },
+                {
+                  "key": "B",
+                  "text": "Zeytinyağı ve su"
+                },
+                {
+                  "key": "C",
+                  "text": "Şekerli su"
+                },
+                {
+                  "key": "D",
+                  "text": "Hava"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Zeytinyağı ve su",
+            "explain": "Zeytinyağı ve su karışmaz; ayrı katmanlar görünür.",
+            "voice": "/video-hikaye/fb758/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb758/ses/x-c1-3b164c95c34e.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 10.7,
+            "rewindTo": 5.6,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Her yerinde aynı özelliği gösteren karışımlara [b1] karışım denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "homojen"
+                  ]
+                }
+              }
+            },
+            "show": "homojen",
+            "explain": "Bunlar homojen karışımlardır.",
+            "voice": "/video-hikaye/fb758/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb758/ses/x-c2-c1c04baa9367.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 16.5,
+            "rewindTo": 10.5,
+            "kind": "CHOICE",
+            "prompt": "Homojen karışımlara verilen diğer ad hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Çözelti"
+                },
+                {
+                  "key": "B",
+                  "text": "Bileşik"
+                },
+                {
+                  "key": "C",
+                  "text": "Element"
+                },
+                {
+                  "key": "D",
+                  "text": "Molekül"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Çözelti",
+            "explain": "Homojen karışımlara çözelti de denir.",
+            "voice": "/video-hikaye/fb758/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb758/ses/x-c3-2a0bf9dad7fe.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 27.2,
+            "rewindTo": 22.5,
+            "kind": "NUMBER",
+            "prompt": "Masada 5 karışım var; 2 tanesi homojen. Kaç tanesi heterojendir?",
+            "public": {
+              "unit": "karışım"
+            },
+            "answer": {
+              "numeric": {
+                "value": 3,
+                "tolerance": 0
+              }
+            },
+            "show": "3",
+            "explain": "5 − 2 = 3.",
+            "voice": "/video-hikaye/fb758/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb758/ses/x-c4-b09f72bffa2d.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb758/s4.mp4",
+        "poster": "/video-hikaye/fb758/s4.jpg",
+        "duration": 16.9,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

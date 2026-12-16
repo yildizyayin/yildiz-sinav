@@ -1,0 +1,215 @@
+{
+  "id": "vstory_fb761_kivilcim",
+  "outcomeCode": "FB.7.6.1",
+  "gradeLevel": 7,
+  "title": "Kıvılcımın Peşinde",
+  "summary": "Kaan kazağını çıkarırken çıtırtı duydu, Ela’nın saçları balona yapıştı! Elektriklenme hakkında bilgi topluyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Kıvılcımın Peşinde",
+        "media": "/video-hikaye/fb761/s1.mp4",
+        "poster": "/video-hikaye/fb761/s1.jpg",
+        "duration": 18.9,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence balonu saça sürtünce saç neden balona doğru kalkar?",
+          "options": [
+            {
+              "id": "charge",
+              "text": "Sürtünmeyle elektrik yükü oluştuğu için",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "glue",
+              "text": "Balon yapışkan olduğu için",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb761/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb761/s2a.mp4",
+        "poster": "/video-hikaye/fb761/s2a.jpg",
+        "duration": 12.4,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb761/s2b.mp4",
+        "poster": "/video-hikaye/fb761/s2b.jpg",
+        "duration": 14.4,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb761/s3.mp4",
+        "poster": "/video-hikaye/fb761/s3.jpg",
+        "duration": 29.3,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.6,
+            "rewindTo": 0,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Cisimlerin elektrik yükü kazanmasına [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "elektriklenme"
+                  ]
+                }
+              }
+            },
+            "show": "elektriklenme",
+            "explain": "Bu olaya elektriklenme denir.",
+            "voice": "/video-hikaye/fb761/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb761/ses/x-c1-4e27e8531f00.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 9.8,
+            "rewindTo": 4.8,
+            "kind": "CHOICE",
+            "prompt": "Hangisi bir elektriklenme örneğidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Yünlü kazağı çıkarırken çıtırtı duymak"
+                },
+                {
+                  "key": "B",
+                  "text": "Buzun erimesi"
+                },
+                {
+                  "key": "C",
+                  "text": "Suyun kaynaması"
+                },
+                {
+                  "key": "D",
+                  "text": "Demirin paslanması"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Yünlü kazağı çıkarırken çıtırtı duymak",
+            "explain": "Kazağı çıkarırken sürtünmeyle yükler oluşur.",
+            "voice": "/video-hikaye/fb761/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb761/ses/x-c2-df82cb5844b0.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 16.1,
+            "rewindTo": 9.5,
+            "kind": "CHOICE",
+            "prompt": "Doğada görülen büyük bir elektriklenme olayı hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Şimşek"
+                },
+                {
+                  "key": "B",
+                  "text": "Gökkuşağı"
+                },
+                {
+                  "key": "C",
+                  "text": "Rüzgâr"
+                },
+                {
+                  "key": "D",
+                  "text": "Sis"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Şimşek",
+            "explain": "Şimşek bulutlardaki elektrik yüklerinden oluşur.",
+            "voice": "/video-hikaye/fb761/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb761/ses/x-c3-43d87eb67964.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 28.3,
+            "rewindTo": 22.5,
+            "kind": "CHOICE",
+            "prompt": "Binaları yıldırımdan korumak için ne takılır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Paratoner"
+                },
+                {
+                  "key": "B",
+                  "text": "Anten"
+                },
+                {
+                  "key": "C",
+                  "text": "Güneş paneli"
+                },
+                {
+                  "key": "D",
+                  "text": "Klima"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Paratoner",
+            "explain": "Paratoner yıldırımı güvenle toprağa iletir.",
+            "voice": "/video-hikaye/fb761/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb761/ses/x-c4-aad09dc8f080.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb761/s4.mp4",
+        "poster": "/video-hikaye/fb761/s4.jpg",
+        "duration": 21.4,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

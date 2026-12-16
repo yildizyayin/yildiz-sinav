@@ -1,0 +1,203 @@
+{
+  "id": "vstory_fb772_musluk",
+  "outcomeCode": "FB.7.7.2",
+  "gradeLevel": 7,
+  "title": "Musluk Dedektifi",
+  "summary": "Kaan okulda damlayan bir musluk buldu! Kaynakların tasarruflu kullanımının önemini sorguluyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Musluk Dedektifi",
+        "media": "/video-hikaye/fb772/s1.mp4",
+        "poster": "/video-hikaye/fb772/s1.jpg",
+        "duration": 21.8,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence dişlerimizi fırçalarken musluğu açık bırakmak önemli bir israf mıdır?",
+          "options": [
+            {
+              "id": "yes",
+              "text": "Evet, çok su boşa akar",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "no",
+              "text": "Hayır, birkaç damla önemsizdir",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb772/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb772/s2a.mp4",
+        "poster": "/video-hikaye/fb772/s2a.jpg",
+        "duration": 12.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb772/s2b.mp4",
+        "poster": "/video-hikaye/fb772/s2b.jpg",
+        "duration": 14,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb772/s3.mp4",
+        "poster": "/video-hikaye/fb772/s3.jpg",
+        "duration": 30.1,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 6.9,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Damlayan bir musluk günde 20 litre su kaybettiriyor. 7 günde kaç litre su boşa gider?",
+            "public": {
+              "unit": "litre"
+            },
+            "answer": {
+              "numeric": {
+                "value": 140,
+                "tolerance": 0
+              }
+            },
+            "show": "140",
+            "explain": "20 × 7 = 140 litre.",
+            "voice": "/video-hikaye/fb772/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb772/ses/x-c1-4277320a8925.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 11.4,
+            "rewindTo": 7.1,
+            "kind": "CHOICE",
+            "prompt": "Hangisi elektrik tasarrufudur?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Boş odanın ışığını kapatmak"
+                },
+                {
+                  "key": "B",
+                  "text": "Buzdolabının kapağını açık bırakmak"
+                },
+                {
+                  "key": "C",
+                  "text": "Gündüz lambaları yakmak"
+                },
+                {
+                  "key": "D",
+                  "text": "Televizyonu boşuna açık bırakmak"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Boş odanın ışığını kapatmak",
+            "explain": "Kullanılmayan ışığı kapatmak tasarruftur.",
+            "voice": "/video-hikaye/fb772/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb772/ses/x-c2-6a8b39634916.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 17.0,
+            "rewindTo": 11.2,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Kaynakları gelecek nesillere de yetecek biçimde kullanmaya [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "sürdürülebilirlik",
+                    "sürdürülebilir yaşam",
+                    "sürdürülebilir kalkınma"
+                  ]
+                }
+              }
+            },
+            "show": "sürdürülebilirlik",
+            "explain": "Buna sürdürülebilirlik denir.",
+            "voice": "/video-hikaye/fb772/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb772/ses/x-c3-2fa03371dae3.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 29.1,
+            "rewindTo": 22.1,
+            "kind": "CHOICE",
+            "prompt": "Kâğıt tasarrufu en çok hangi doğal kaynağı korur?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Ormanları"
+                },
+                {
+                  "key": "B",
+                  "text": "Rüzgârı"
+                },
+                {
+                  "key": "C",
+                  "text": "Güneşi"
+                },
+                {
+                  "key": "D",
+                  "text": "Dalgaları"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Ormanları",
+            "explain": "Kâğıt ağaçtan yapılır; tasarruf ormanları korur.",
+            "voice": "/video-hikaye/fb772/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb772/ses/x-c4-5e8a5ab1e077.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb772/s4.mp4",
+        "poster": "/video-hikaye/fb772/s4.jpg",
+        "duration": 18,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
