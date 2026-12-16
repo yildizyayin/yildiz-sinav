@@ -5,6 +5,7 @@ import { seenQuestionIds } from '../dejavu';
 import { playHistory, reviewOrder } from './spacing';
 import { byLevel, targetLevel } from './personal';
 import { gradeItem } from './grading';
+import { withProgramYear } from '../program-year';
 
 /**
  * Nibiru Öğrenme Evreni sessions (owner, 11 Nov 2026). The selector takes only:
@@ -26,8 +27,8 @@ const parse = (v: unknown, f: any = null) => { try { return v ? JSON.parse(Strin
 
 export async function studentContext(env: Env, user: AuthUser) {
   if (user.role !== 'STUDENT' || !user.student_id || !user.institution_id) return null;
-  return one<any>(env.DB.prepare(`SELECT e.id enrollment_id,e.institution_id,e.season_id,e.grade_level,s.academic_year FROM student_enrollments e
-    JOIN institution_seasons s ON s.id=e.season_id WHERE e.student_id=? AND e.institution_id=? AND e.status='ACTIVE' ORDER BY e.created_at DESC LIMIT 1`).bind(user.student_id, user.institution_id));
+  return withProgramYear(env, await one<any>(env.DB.prepare(`SELECT e.id enrollment_id,e.institution_id,e.season_id,e.grade_level,s.academic_year FROM student_enrollments e
+    JOIN institution_seasons s ON s.id=e.season_id WHERE e.student_id=? AND e.institution_id=? AND e.status='ACTIVE' ORDER BY e.created_at DESC LIMIT 1`).bind(user.student_id, user.institution_id)));
 }
 
 export async function verifiedOutcomeFor(env: Env, outcomeId: string, ctx: any) {

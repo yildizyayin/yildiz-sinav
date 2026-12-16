@@ -5,6 +5,7 @@ import { universeXp } from './learning-universe/sessions';
 import { featureEnabledFor } from './platform-feature-policy';
 import type { RaceQuestion, RaceState } from './class-race-engine';
 import { report } from './class-race-engine';
+import { withProgramYear } from './program-year';
 
 /**
  * Sınıf Uzay Yarışı (owner, 25–26 Nov 2026: "yap"; "En iyi şekilde yap izin veriyorum" for the Durable Object).
@@ -23,6 +24,10 @@ const shownName = (first: string, last: string) => `${String(first || '').trim()
 
 /** Classes this staff member may race with: their own classes (teacher) or every class of the school (manager). */
 export async function raceClasses(env: Env, user: AuthUser) {
+  const rows = await raceClassRows(env, user);
+  return Promise.all(rows.map(async (r: any) => (await withProgramYear(env, r))!));
+}
+async function raceClassRows(env: Env, user: AuthUser): Promise<any[]> {
   if (user.role === 'INSTITUTION_MANAGER' || user.role === 'SUPER_ADMIN') {
     return all<any>(env.DB.prepare(`SELECT c.id,c.name,c.grade_level,c.season_id,s.academic_year FROM classes c JOIN institution_seasons s ON s.id=c.season_id
       WHERE c.institution_id=? AND c.active=1 AND s.status='ACTIVE' ORDER BY c.grade_level,c.name`).bind(user.institution_id || '')).catch(() => []);

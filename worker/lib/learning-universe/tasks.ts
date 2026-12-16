@@ -2,6 +2,7 @@ import type { AuthUser, Env } from '../../types';
 import { all, audit, one, uuid } from '../db';
 import { gameAvailability } from './map';
 import { studentContext } from './sessions';
+import { programYear, withProgramYear } from '../program-year';
 
 /**
  * Öğrenme Evreni — teacher tasks (owner, 11 Nov 2026): a teacher gives an outcome (optionally one game kind) to a class
@@ -41,7 +42,7 @@ export async function createUniverseTask(env: Env, user: AuthUser, body: any, ac
     if (!a.allowed || !a.student) continue;
     if (a.subjectFilter && !a.subjectFilter.includes(outcome.subject_id)) continue;            // a subject teacher gives only own-subject tasks
     const year = await one<any>(env.DB.prepare(`SELECT academic_year FROM institution_seasons WHERE id=?`).bind(a.student.season_id));
-    if (Number(a.student.grade_level) !== Number(outcome.grade_level) || year?.academic_year !== outcome.academic_year) continue;   // own grade and year only
+    if (Number(a.student.grade_level) !== Number(outcome.grade_level) || (await programYear(env, year?.academic_year, a.student.grade_level)) !== outcome.academic_year) continue;   // own grade and year only
     if (institutionId && institutionId !== a.student.institution_id) continue;
     institutionId = a.student.institution_id; seasonId = a.student.season_id;
     recipients.push(id);
@@ -118,7 +119,7 @@ export async function studentUniverseTasks(env: Env, user: AuthUser) {
 
 /** Verified outcomes a staff member may give to a class (own subjects for a subject teacher), with the playable kinds. */
 export async function classTaskOutcomes(env: Env, user: AuthUser, classId: string, access: Access) {
-  const cls = await one<any>(env.DB.prepare(`SELECT c.id,c.name,c.grade_level,c.institution_id,s.academic_year FROM classes c JOIN institution_seasons s ON s.id=c.season_id WHERE c.id=?`).bind(classId));
+  const cls = await withProgramYear(env, await one<any>(env.DB.prepare(`SELECT c.id,c.name,c.grade_level,c.institution_id,s.academic_year FROM classes c JOIN institution_seasons s ON s.id=c.season_id WHERE c.id=?`).bind(classId)));
   if (!cls) return null;
   const first = await one<any>(env.DB.prepare(`SELECT e.student_id id FROM student_enrollments e JOIN student_entities s ON s.id=e.student_id AND s.status='ACTIVE' WHERE e.class_id=? AND e.status='ACTIVE' LIMIT 1`).bind(classId));
   const a = first ? await access(first.id) : null;

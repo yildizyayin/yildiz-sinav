@@ -52,6 +52,7 @@ export const STORY_SKIP_RATE = 0.8;
 
 export { isFenFlow } from './fen-flow';
 import { isFenFlow } from './fen-flow';
+import { withProgramYear } from './program-year';
 
 /** The story decisions the student first answered with a misconception (explorations after the first pick do not count). */
 export function storyMisconceptions(graph: any, path: unknown): Array<{ decision: string; prompt: string; text: string }> {
@@ -88,9 +89,9 @@ const norm = (v: unknown) => String(v ?? '').trim().toLocaleUpperCase('tr-TR');
 
 export async function enrollment(env: Env, user: AuthUser) {
   if (user.role !== 'STUDENT' || !user.student_id || !user.institution_id) return null;
-  return one<any>(env.DB.prepare(`SELECT e.id,e.institution_id,e.season_id,e.grade_level,e.class_id,s.academic_year FROM student_enrollments e
+  return withProgramYear(env, await one<any>(env.DB.prepare(`SELECT e.id,e.institution_id,e.season_id,e.grade_level,e.class_id,s.academic_year FROM student_enrollments e
     JOIN institution_seasons s ON s.id=e.season_id AND s.institution_id=e.institution_id
-    WHERE e.student_id=? AND e.institution_id=? AND e.status='ACTIVE' ORDER BY e.created_at DESC,e.id DESC LIMIT 1`).bind(user.student_id, user.institution_id));
+    WHERE e.student_id=? AND e.institution_id=? AND e.status='ACTIVE' ORDER BY e.created_at DESC,e.id DESC LIMIT 1`).bind(user.student_id, user.institution_id)));
 }
 
 export async function verifiedOutcome(env: Env, outcomeId: string, enr: any) {
