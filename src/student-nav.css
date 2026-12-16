@@ -1,0 +1,19 @@
+/* Öğrenci menüsü: five places on the rail; every page under its place when the rail opens (owner, 16 Dec 2026). */
+.student-nav{display:flex;flex-direction:column;gap:6px;flex:1 1 auto}
+.student-nav .sn-group{display:flex;flex-direction:column;border-radius:20px}
+.student-nav .sn-head{display:flex;align-items:center;gap:12px;min-height:44px;padding:0 13px;border-radius:18px;color:var(--sd-muted,#5f6b7a);font-weight:700;font-size:14px;white-space:nowrap;text-decoration:none}
+.student-nav .sn-head svg,.student-nav .sn-head .nibiru-mark{flex:0 0 auto}
+.student-nav .sn-group.active>.sn-head{background:var(--sd-accent,#2563eb);color:var(--sd-accent-ink,#fff)}
+.student-nav .sn-head:hover{background:var(--sd-hover,#eef3fb);color:var(--sd-ink,#172033)}
+.student-nav .sn-group.active>.sn-head:hover{background:var(--sd-accent,#2563eb);color:var(--sd-accent-ink,#fff)}
+.student-nav .sn-head:focus-visible,.student-nav .sn-item:focus-visible{outline:3px solid var(--sd-accent,#2563eb);outline-offset:2px}
+.student-nav .sn-items{display:flex;flex-direction:column;gap:1px;padding:2px 0 4px 46px}
+.student-nav .sn-item{padding:6px 10px;border-radius:12px;font-size:13.5px;color:var(--sd-ink,#172033);white-space:nowrap;text-decoration:none}
+.student-nav .sn-item:hover{background:var(--sd-hover,#eef3fb)}
+.student-nav .sn-item.active{font-weight:800;color:var(--sd-accent,#2563eb);background:var(--sd-hover,#eef3fb)}
+/* the closed rail (wide screens): five icons, a small word under each, no page list */
+@media (min-width:1001px){
+  .app-shell.role-student[data-panel-theme] .sidebar:not(:hover):not(:focus-within) .student-nav .sn-items{display:none}
+  .app-shell.role-student[data-panel-theme] .sidebar:not(:hover):not(:focus-within) .student-nav .sn-head{flex-direction:column;justify-content:center;gap:3px;min-height:58px;padding:6px 0;font-size:10.5px;letter-spacing:0;white-space:normal;text-align:center;line-height:1.1}
+  .app-shell.role-student[data-panel-theme] .student-nav{gap:8px}
+}

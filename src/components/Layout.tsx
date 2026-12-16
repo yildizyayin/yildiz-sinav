@@ -25,6 +25,8 @@ import '../student-panel-design.css';
 import '../student-colors.css';
 import { colorBaseTheme, readStudentColor } from '../lib/studentColors';
 import { PeekHost } from './PeekCard';
+import { StudentNav } from './StudentNav';
+import '../student-nav.css';
 import { ORBIT_ROLES, OrbitThemePicker, isDarkOrbit, useBranchTheme, useOrbitTheme } from './OrbitTheme';
 
 type NavItem={to:string;label:string;icon:any;feature?:string;children?:NavItem[]};
@@ -193,7 +195,7 @@ const nav: Record<Role, NavItem[]> = {
     { to: '/attendance', label: 'Yoklama', icon: UserCheck }, { to: '/assignments', label: 'Ödev Merkezi', icon: BookOpenCheck, feature:'ASSIGNMENTS' },
   ],
   STUDENT: [
-    { to: '/', label: 'Ana Sayfa', icon: Home }, { to: '/attendance', label: 'Yoklama', icon: UserCheck }, { to: '/calendar', label: 'Takvimim', icon: CalendarDays }, { to: '/nibiru', label: 'Nibiru', icon: NibiruNavIcon }, { to: '/evren', label: 'Öğrenme Evreni', icon: Orbit, feature:'LEARNING_UNIVERSE' }, { to: '/question-practice', label: 'Soru Çöz', icon: ListChecks,feature:'QUESTION_BANK' }, { to: '/cevap-anahtarlari', label: 'Cevap Anahtarları', icon: KeyRound, feature:'ANSWER_KEY_SHARED' }, { to: '/academic-target', label: 'Hedeflerim', icon: Target }, { to: '/assignments', label: 'Ödevlerim', icon: BookOpenCheck, feature:'ASSIGNMENTS' }, { to: '/my-books', label: 'Benim Kitaplarım', icon: BookOpenCheck }, { to: '/student-growth', label: 'Gelişim & Recovery', icon: Target,feature:'LEARNING_GRAPH' }, { to: '/rehberligim', label: 'Rehberliğim', icon: CalendarRange }, { to: '/rehberime-yaz', label: 'Rehberime Yaz', icon: MessageCircle }, { to: '/my-results', label: 'Sonuçlarım', icon: ClipboardCheck }, { to: '/karne', label: 'Karnem', icon: ClipboardList }, { to: '/wrong-answers', label: 'Yanlış / Boş Sorularım', icon: ListChecks }, { to: '/worksheets', label: 'Föylerim', icon: BookOpenCheck }, { to: '/notifications', label: 'Bildirimler', icon: Bell }, { to: '/profile', label: 'Profil', icon: UserRound },
+    { to: '/', label: 'Ana Sayfa', icon: Home }, { to: '/attendance', label: 'Yoklama', icon: UserCheck }, { to: '/calendar', label: 'Takvimim', icon: CalendarDays }, { to: '/nibiru', label: 'Nibiru', icon: NibiruNavIcon }, { to: '/evren', label: 'Öğrenme Evreni', icon: Orbit, feature:'LEARNING_UNIVERSE' }, { to: '/question-practice', label: 'Soru Çöz', icon: ListChecks,feature:'QUESTION_BANK' }, { to: '/cevap-anahtarlari', label: 'Cevap Anahtarları', icon: KeyRound, feature:'ANSWER_KEY_SHARED' }, { to: '/academic-target', label: 'Hedeflerim', icon: Target }, { to: '/assignments', label: 'Ödevlerim', icon: BookOpenCheck, feature:'ASSIGNMENTS' }, { to: '/my-books', label: 'Benim Kitaplarım', icon: BookOpenCheck }, { to: '/student-growth', label: 'Gelişimim', icon: Target,feature:'LEARNING_GRAPH' }, { to: '/rehberligim', label: 'Rehberliğim', icon: CalendarRange }, { to: '/rehberime-yaz', label: 'Rehberime Yaz', icon: MessageCircle }, { to: '/my-results', label: 'Sonuçlarım', icon: ClipboardCheck }, { to: '/karne', label: 'Karnem', icon: ClipboardList }, { to: '/wrong-answers', label: 'Yanlış / Boş Sorularım', icon: ListChecks }, { to: '/worksheets', label: 'Föylerim', icon: BookOpenCheck }, { to: '/notifications', label: 'Bildirimler', icon: Bell }, { to: '/profile', label: 'Profil', icon: UserRound },
   ],
   PARENT: [
     { to: '/', label: 'Ana Sayfa', icon: Home }, { to: '/attendance', label: 'Yoklama', icon: UserCheck }, { to: '/calendar', label: 'Takvimim', icon: CalendarDays }, { to: '/nibiru', label: 'Nibiru', icon: NibiruNavIcon }, { to: '/children', label: 'Çocuklarım', icon: UserRoundCheck }, { to: '/haftalik-program', label: 'Haftalık Program', icon: CalendarRange }, { to: '/ekran-gunlugum', label: 'Ekran Günlüğü', icon: Activity }, { to: '/rehberime-yaz', label: 'Rehber Öğretmeni', icon: MessageCircle }, { to: '/weekly-summary', label: 'Haftalık Özet', icon: CalendarDays }, { to: '/karne', label: 'Karne', icon: ClipboardList }, { to: '/reports', label: 'Gelişim', icon: BarChart3 }, { to: '/notifications', label: 'Bildirimler', icon: Bell }, { to: '/profile', label: 'Profil', icon: UserRound },
@@ -360,7 +362,7 @@ export function Layout() {
       <div className="brand">{user.role==='INSTITUTION_MANAGER'?<InstitutionSidebarBrand fallbackName={institution?.name}/>:<AnunexBrand compact inverse tagline/>}<button className="mobile-nav-close" aria-label="Menüyü kapat" onClick={()=>setMobileNavOpen(false)}><X size={20}/></button></div>
       {user.role==='SUPER_ADMIN' && activeTheme==='ANUNEX_STANDARD' ? <ApprovedAdminNavigation items={[...visibleNav,...(groupedItems?.flatMap(group=>group.items)||[])]} displayName={user.display_name} onNavigate={()=>setMobileNavOpen(false)} onLogout={async()=>{try{await logout();navigate('/login')}catch(e:any){setLogoutError(e.message)}}}/> : <>
       <div className="user-card sidebar-workspace"><div className="avatar">{user.display_name.charAt(0)}</div><div><strong>{user.display_name}</strong><small>{roleName(user.role)}{institution?.name ? ` · ${institution.name}` : ''}</small></div></div>
-      <nav className={groupedItems ? 'grouped-sidebar-nav' : undefined}>
+      {user.role==='STUDENT'?<StudentNav items={visibleNav} onNavigate={()=>setMobileNavOpen(false)}/>:      <nav className={groupedItems ? 'grouped-sidebar-nav' : undefined}>
         {groupedItems ? groupedItems.map((group) => {
           const activeGroup=group.items.some(item=>isRouteActive(item.to)||hasActiveChild(item));
           const open=openGroups[group.label] ?? activeGroup;
@@ -369,7 +371,7 @@ export function Layout() {
             {open && <div className="nav-group-items">{group.items.map((item,index)=>renderGroupedItem(item,index,group.label))}</div>}
           </section>;
         }) : visibleNav.map((item) => { const Icon=item.icon; return <NavLink key={item.to} style={navTone(item.to)} to={item.to} end={item.to==='/' } onClick={()=>setMobileNavOpen(false)} className={({isActive})=>isActive?'nav-item active':'nav-item'}><Icon size={19}/><span>{item.label}</span></NavLink>; })}
-      </nav>
+      </nav>}
       <div className="sidebar-footer">
         <div className="nibiru-sidebar-card"><NibiruMark size={36} state="active"/><div><strong>Nibiru AI</strong><span>Akademik asistan</span></div><ChevronRight size={16}/></div>
         <button className="ghost sidebar-logout" onClick={async()=>{try{await logout();navigate('/login')}catch(e:any){setLogoutError(e.message)}}}><LogOut size={18}/>Çıkış</button>
