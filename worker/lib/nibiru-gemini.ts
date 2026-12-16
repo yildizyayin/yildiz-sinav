@@ -18,6 +18,7 @@ import { outcomeClip } from './outcome-videos';
 import { SERVABLE_VIDEO_SQL } from './video-links';
 import { externalPersonalDataGate } from './privacy-external-gate';
 import { HONESTY_RULE, claimsAction, honestFallback, honestHistory } from './nibiru-honesty';
+import { systemGuide } from './nibiru-system-guide';
 
 export const DAILY_CAP = 900, USER_CAP = 60, HISTORY_TURNS = 8;
 const today = () => new Date(Date.now() + 3 * 3600_000).toISOString().slice(0, 10);
@@ -64,6 +65,7 @@ Kurallar:
 - Kapsam dışı konularda (siyaset, tartışmalı dinî konular, flört, şiddet, sınav kopyası) nazikçe derse dön.
 - Veliye ve öğretmene çocuğu "başarısız" diye etiketleme; gelişim alanı de.
 ${HONESTY_RULE}
+${systemGuide(role)}
 Yanıtı yalnız şu JSON olarak ver:
 {"answer":"...","suggestions":["en fazla 3 kısa takip sorusu, kullanıcının ağzından"],"actions":[{"type":"VIDEO","outcome":"<gelisimAlanlari.kod>"} | {"type":"WRITE_COUNSELOR"} | {"type":"PLAN"} | {"type":"RESULTS"}]}
 actions boş olabilir; VIDEO yalnız bağlamdaki bir kazanım kodu için.`;

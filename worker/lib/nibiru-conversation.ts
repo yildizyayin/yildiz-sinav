@@ -75,7 +75,7 @@ export function conversationAnswer(kind: ConversationKind, c: ConversationContex
       answer = `Ben Nibiru, ANUNEX'in akademik rehberiyim. ${student ? 'Sınav sonuçlarını, kazanımlarını ve çalışma planını anlamana yardım ediyorum; Öğrenme Evreni\'nde de sana eşlik ediyorum.' : parent ? 'Çocuğunuzun doğrulanmış sınav ve kazanım verilerini sade bir dille açıklıyorum.' : 'Sınıf ve kurum verilerini doğrulanmış kayıtlardan özetliyorum.'} Yalnız sistemdeki gerçek verilere dayanırım; bilmediğim bir şeyi uydurmam.`;
       break;
     case 'CAPABILITIES':
-      answer = student ? `Şunlarda yardımcı olabilirim${name}: son sınavını açıklamak, zorlandığın kazanımları bulmak, bugün için kısa bir çalışma planı çıkarmak. Aşağıdakilerden birine dokunabilirsin.`
+      answer = student ? `Şunlarda yardımcı olabilirim${name}: son sınavını açıklamak, zorlandığın kazanımları bulmak, bugün için kısa bir çalışma planı çıkarmak. Zorlandığın bir kazanımda seni Öğrenme Evreni'ne götürürüm: videolu hikâyeyle konuyu canlandırır, mini test ve oyunla pekiştiririz. Aşağıdakilerden birine dokunabilirsin.`
         : parent ? 'Çocuğunuzun son sınavını, gelişimini ve desteğe ihtiyaç duyduğu konuları açıklayabilirim. Aşağıdan bir soru seçebilirsiniz.'
           : 'Sınıf ve kurum özetleri, zorlanılan kazanımlar ve günün durumu hakkında doğrulanmış verilerle yanıt verebilirim. Aşağıdan bir soru seçebilirsiniz.';
       break;
