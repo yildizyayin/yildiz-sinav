@@ -17,7 +17,7 @@ import type { AuthUser, Env } from '../types';
 import { one } from './db';
 import { redactDirectIdentifiers } from './privacy-minimization';
 import { runNibiruInference, type chooseNibiruModelDecision } from './nibiru-model-router';
-import { chatHistory, saveTurns, backActions, titleName, type NibiruAction } from './nibiru-gemini';
+import { chatHistory, saveTurns, backActions, titleName, noEndearments, type NibiruAction } from './nibiru-gemini';
 import { HONESTY_RULE, claimsAction, honestFallback, honestHistory } from './nibiru-honesty';
 import type { NibiruSpecialist } from './nibiru-specialists';
 
@@ -85,7 +85,8 @@ const PERSONA: Record<NibiruSpecialist, string> = {
 };
 
 export function knowledgePrompt(role: string, specialist: NibiruSpecialist, grade: number | null) {
-  const you = role === 'STUDENT' ? 'Öğrenciye "sen" diye, samimi bir abi/abla gibi konuş.' : 'Kullanıcıya "siz" diye, sıcak ama saygılı konuş.';
+  // owner (16 Dec 2026): no pet names ("canım" …); the student's name is added here, never sent to the model
+  const you = role === 'STUDENT' ? 'Öğrenciye "sen" diye, samimi ama saygılı bir abi/abla gibi konuş. "canım, tatlım, şekerim, güzelim, kuzum, yavrum, hayatım, bebeğim" gibi sevgi sözcükleriyle ASLA hitap etme.' : 'Kullanıcıya "siz" diye, sıcak ama saygılı konuş.';
   return `Sen Nibiru'sun: ANUNEX'in akademik asistanı. Türkçe konuş. ${you} ${PERSONA[specialist] || PERSONA.NIBIRU_CORE}
 ${grade ? `Kullanıcının sınıf düzeyi: ${grade}. sınıf. Anlatımını buna göre ayarla.` : ''}
 Kurallar:
@@ -144,7 +145,7 @@ export async function knowledgeAnswer(env: Env, user: AuthUser, message: string,
   if (!raw) return null;
   const lines = raw.split('\n');
   const suggestions = lines.filter((l) => /^\s*ÖNERİ\s*:/i.test(l)).map((l) => l.replace(/^\s*ÖNERİ\s*:\s*/i, '').replace(/^["“]|["”]$/g, '').trim()).filter(Boolean).slice(0, 3);
-  const answer = lines.filter((l) => !/^\s*ÖNERİ\s*:/i.test(l)).join('\n').replace(/^Nibiru\s*[:·-]\s*/i, '').trim();
+  const answer = noEndearments(lines.filter((l) => !/^\s*ÖNERİ\s*:/i.test(l)).join('\n').replace(/^Nibiru\s*[:·-]\s*/i, ''), user.role === 'STUDENT' ? titleName(context?.student?.first_name) : null).trim();
   if (!answer) return null;
   if (claimsAction(answer)) { console.warn(JSON.stringify({ event: 'nibiru_action_claim_blocked', engine: 'WORKERS_AI', role: user.role })); const h = honestFallback(message, user.role); return { answer: h.answer, suggestions: h.suggestions }; }
   await saveTurns(env, user.id, `${channelKey}:bilgi`, message, answer).catch(() => undefined);

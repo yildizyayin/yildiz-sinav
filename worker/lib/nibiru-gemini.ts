@@ -51,8 +51,27 @@ export function modelContext(role: string, context: any, plan: any) {
   return { kim: role };
 }
 
+const ENDEARMENT = /(^|[\s,!.?;:(—-])(canım|tatlım|şekerim|güzelim|kuzum|yavrum|hayatım|bebeğim|cicim|canımın içi)(?=\s*[,!.?;:)]|\s*$)/giu;
+/** A safety net under the prompt rule: a pet name used as an address becomes the student's name (or goes). */
+export function noEndearments(text: string, name: string | null | undefined) {
+  return text.replace(ENDEARMENT, (_m, pre: string) => (name ? `${pre}${name}` : pre.replace(/\s+$/, ''))).replace(/(^|[\s(])[,]\s*/g, '$1').replace(/^\s*[,!]\s*/, '').replace(/ {2,}/g, ' ');
+}
+
+/**
+ * "Geleceğin …" now and then (owner, 16 Dec 2026): the student's first dream profession, on every fourth answer, only
+ * when the student keeps motivation messages on.
+ */
+export async function professionAddress(env: Env, studentId: string | null | undefined, turns: number) {
+  if (!studentId || turns % 8 !== 6) return null;                                   // history holds 2 lines per turn
+  const pref = await one<any>(env.DB.prepare(`SELECT motivation_enabled,motivation_frequency FROM student_experience_preferences WHERE student_id=?`).bind(studentId));
+  if (pref && (Number(pref.motivation_enabled) === 0 || pref.motivation_frequency === 'OFF')) return null;
+  const p = await one<any>(env.DB.prepare(`SELECT pc.motivation_title t FROM student_profession_targets spt JOIN profession_catalog pc ON pc.code=spt.profession_code WHERE spt.student_id=? AND spt.status='ACTIVE' ORDER BY spt.priority LIMIT 1`).bind(studentId));
+  return p?.t ? String(p.t) : null;
+}
+
 export function systemPrompt(role: string) {
-  const you = role === 'STUDENT' ? 'Öğrenciye "sen" diye, samimi bir abi/abla gibi konuş.' : 'Kullanıcıya "siz" diye, sıcak ama saygılı konuş.';
+  // owner (16 Dec 2026): "canım diye hitap olmasın, direkt ismi ile; arada bir de geleceğin (seçtiği meslek)"
+  const you = role === 'STUDENT' ? 'Öğrenciye "sen" diye, samimi ama saygılı bir abi/abla gibi konuş. Öğrenciye adıyla hitap et ({ad}); "canım, tatlım, şekerim, güzelim, kuzum, yavrum, hayatım, bebeğim" gibi sevgi sözcükleriyle ASLA hitap etme. BAĞLAM\'da "meslekHitabi" varsa bu cevapta bir kez, doğal bir yerde ona o sözle hitap et (ör. "Geleceğin doktoru, …"); yoksa meslekle hitap etme.' : 'Kullanıcıya "siz" diye, sıcak ama saygılı konuş.';
   return `Sen Nibiru'sun: ANUNEX ölçme ve analiz platformunun akademik asistanı. Türkiye'de ortaokul/lise öğrencileri, velileri ve öğretmenleriyle Türkçe konuşursun. ${you}
 Kurallar:
 - Kısa ve doğal yaz; 2-5 cümlelik paragraflar, gerekirse madde işareti. Gereksiz selamlama ve kalıp cümle yok; aynı cümleyi tekrarlama, önceki cevaplarına bak.
@@ -143,16 +162,17 @@ export async function geminiNibiru(env: Env, user: AuthUser, message: string, ch
   if (!(await externalPersonalDataGate(env, 'GOOGLE_GEMINI').catch(() => ({ ok: false }))).ok) return null;
   if (!(await usageOk(env, user.id).catch(() => false))) return null;
   const history = honestHistory(await chatHistory(env, user.id, channelKey).catch(() => []));
+  const address = user.role === 'STUDENT' ? await professionAddress(env, context?.student?.id, history.length).catch(() => null) : null;
   const contents = [
     ...history.map((h: any) => ({ role: h.speaker === 'USER' ? 'user' : 'model', parts: [{ text: h.speaker === 'USER' ? h.text : JSON.stringify({ answer: h.text }) }] })),
-    { role: 'user', parts: [{ text: `BAĞLAM: ${JSON.stringify(modelContext(user.role, context, plan))}\n\nMESAJ: ${message.slice(0, 1500)}` }] },
+    { role: 'user', parts: [{ text: `BAĞLAM: ${JSON.stringify({ ...modelContext(user.role, context, plan), ...(address ? { meslekHitabi: address } : {}) })}\n\nMESAJ: ${message.slice(0, 1500)}` }] },
   ];
   await countUse(env, user.id).catch(() => undefined);
   const out = await callGemini(env, { systemInstruction: { parts: [{ text: systemPrompt(user.role) }] }, contents, generationConfig: { responseMimeType: 'application/json', temperature: 0.7, maxOutputTokens: 1200 } });
   const text = typeof out?.answer === 'string' ? out.answer.trim() : '';
   if (!text) return null;
   const first = user.role === 'STUDENT' ? titleName(context?.student?.first_name) : titleName(user.display_name);
-  const answer = text.replace(/\{ad\}/g, first || '').replace(/\s+([,.!?])/g, '$1').slice(0, 4000);
+  const answer = noEndearments(text.replace(/\{ad\}/g, first || ''), first).replace(/\s+([,.!?])/g, '$1').slice(0, 4000);
   // dürüstlük kilidi: an answer claiming it saved/sent something is replaced and not kept in the history
   if (claimsAction(answer)) { console.warn(JSON.stringify({ event: 'nibiru_action_claim_blocked', engine: 'GEMINI', role: user.role })); return honestFallback(message, user.role) as GeminiReply; }
   const suggestions = (Array.isArray(out.suggestions) ? out.suggestions : []).filter((s: any) => typeof s === 'string' && s.trim()).map((s: string) => s.trim().slice(0, 80)).slice(0, 3);
