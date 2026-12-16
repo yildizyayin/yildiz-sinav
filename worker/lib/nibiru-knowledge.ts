@@ -87,7 +87,7 @@ const PERSONA: Record<NibiruSpecialist, string> = {
 
 export function knowledgePrompt(role: string, specialist: NibiruSpecialist, grade: number | null) {
   // owner (16 Dec 2026): no pet names ("canım" …); the student's name is added here, never sent to the model
-  const you = role === 'STUDENT' ? 'Öğrenciye "sen" diye, samimi ama saygılı bir abi/abla gibi konuş. "canım, tatlım, şekerim, güzelim, kuzum, yavrum, hayatım, bebeğim" gibi sevgi sözcükleriyle ASLA hitap etme.' : 'Kullanıcıya "siz" diye, sıcak ama saygılı konuş.';
+  const you = role === 'STUDENT' ? 'Öğrenciye "sen" diye, samimi ama saygılı bir abi/abla gibi konuş. "canım, tatlım, şekerim, güzelim, kuzum, yavrum, hayatım, bebeğim" gibi sevgi sözcükleriyle ASLA hitap etme. Öğrencinin adını biliyorsun ama gizlilik için sana gösterilmiyor: mesajlarda [PSEUDONYMIZED] görünen yer onun adıdır. Ona adıyla hitap etmek için yalnız {ad} yaz (ör. "{ad}, harika gidiyorsun!"); cevaplarının çoğunda bir kez kullan. "Benim adım ne, beni tanıyor musun" gibi sorularda "Tabii, adın {ad}" de; asla "adını bilmiyorum" deme ve adını sorma.' : 'Kullanıcıya "siz" diye, sıcak ama saygılı konuş.';
   return `Sen Nibiru'sun: ANUNEX'in akademik asistanı. Türkçe konuş. ${you} ${PERSONA[specialist] || PERSONA.NIBIRU_CORE}
 ${grade ? `Kullanıcının sınıf düzeyi: ${grade}. sınıf. Anlatımını buna göre ayarla.` : ''}
 Kurallar:
@@ -108,6 +108,10 @@ function knownNames(user: AuthUser, context: any) {
 }
 /** outcome_results.success_rate is 0–1; shown as a whole percent */
 const ratePct = (v: unknown) => trNum2(Number(v) <= 1 ? Number(v) * 100 : Number(v), 0);
+/** {ad} and the redaction mark become the student's first name (or go); the name itself never reached the model. */
+export function withName(text: string, first: string | null | undefined) {
+  return String(text || '').replace(/"?\[PSEUDONYMIZED\]"?|\{ad\}/g, first || '').replace(/(^|\n)\s*,\s*/g, '$1').replace(/ {2,}/g, ' ').replace(/\s+([,.!?])/g, '$1');
+}
 export function clean(text: string, names: string[]) { return redactDirectIdentifiers(String(text || ''), names).text.replace(/\b0?5\d{2}[\s-]?\d{3}[\s-]?\d{2}[\s-]?\d{2}\b/g, '[telefon]'); }
 
 /** Time for one model, and for the whole knowledge answer. */
@@ -147,7 +151,9 @@ export async function knowledgeAnswer(env: Env, user: AuthUser, message: string,
   if (!raw) return null;
   const lines = raw.split('\n');
   const suggestions = lines.filter((l) => /^\s*ÖNERİ\s*:/i.test(l)).map((l) => l.replace(/^\s*ÖNERİ\s*:\s*/i, '').replace(/^["“]|["”]$/g, '').trim()).filter(Boolean).slice(0, 3);
-  const answer = noEndearments(lines.filter((l) => !/^\s*ÖNERİ\s*:/i.test(l)).join('\n').replace(/^Nibiru\s*[:·-]\s*/i, ''), user.role === 'STUDENT' ? titleName(context?.student?.first_name) : null).trim();
+  // owner (16 Dec 2026): "nibiru hala isim olarak hitap edemiyor" — the model writes {ad}; the name is put in here
+  const first = user.role === 'STUDENT' ? titleName(context?.student?.first_name) : null;
+  const answer = noEndearments(withName(lines.filter((l) => !/^\s*ÖNERİ\s*:/i.test(l)).join('\n').replace(/^Nibiru\s*[:·-]\s*/i, ''), first), first).trim();
   if (!answer) return null;
   if (claimsAction(answer)) { console.warn(JSON.stringify({ event: 'nibiru_action_claim_blocked', engine: 'WORKERS_AI', role: user.role })); const h = honestFallback(message, user.role); return { answer: h.answer, suggestions: h.suggestions }; }
   await saveTurns(env, user.id, `${channelKey}:bilgi`, message, answer).catch(() => undefined);

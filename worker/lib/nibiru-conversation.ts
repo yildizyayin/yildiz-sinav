@@ -5,7 +5,7 @@
  * what can you do, goodbye, a low mood — in the user's role and the student's age group, with a few varied phrasings,
  * and offers clickable next questions. Pure functions: no data is read or invented here.
  */
-export type ConversationKind = 'GREETING' | 'HOW_ARE_YOU' | 'THANKS' | 'WHO' | 'CAPABILITIES' | 'BYE' | 'LOW_MOOD' | 'RUDE';
+export type ConversationKind = 'MY_NAME' | 'GREETING' | 'HOW_ARE_YOU' | 'THANKS' | 'WHO' | 'CAPABILITIES' | 'BYE' | 'LOW_MOOD' | 'RUDE';
 export type ConversationContext = { role: string; firstName?: string | null; gradeLevel?: number | null; hour?: number };
 
 const clean = (m: string) => m.toLocaleLowerCase('tr-TR').replace(/[!?.,;:…"'()]+/g, ' ').replace(/\s+/g, ' ').trim();
@@ -15,6 +15,8 @@ const PATTERNS: Array<[ConversationKind, RegExp]> = [
   ['RUDE', /^(sen )?(çok )?(salak|aptal|gerizekalı|geri zekalı|mal|ahmak|beyinsiz|dangalak|embesil|budala|işe yaramaz|saçma|berbat|kötü|yararsız|rezil)(sın|sin|sun|sün|sınız|siniz|sunuz|sünüz)?( nibiru)?( sen)?$|^(sus|kapa çeneni|çeneni kapa|defol|siktir|nefret ediyorum senden|senden nefret ediyorum|seni sevmiyorum)( nibiru)?$/],
   // 13 Nov 2026: a low mood inside a longer sentence ('canım sıkkın hiç ders çalışmak istemiyorum') counts too
   ['LOW_MOOD', /(sıkıldım|yoruldum|bıktım|canım sıkkın|canım sıkılıyor|moralim bozuk|üzgünüm|(ders )?çalışmak istemiyorum|çalışasım yok|motivasyonum yok|motive olamıyorum|stresliyim|çok gerginim)/],
+  // 16 Dec 2026 (owner): "nibiru hala isim olarak hitap edemiyor" — the student's own name is known, so say it
+  ['MY_NAME', /^(benim )?(adım ne|ismim ne|adımı biliyor musun|ismimi biliyor musun|beni tanıyor musun|beni tanıyormusun|ben kimim|beni hatırlıyor musun)( nibiru)?$/],
   ['HOW_ARE_YOU', /^(merhaba |selam |slm |hey )?(nasılsın|nasılsınız|naber|ne haber|nbr|iyi misin|ne var ne yok|keyifler nasıl|naptın|napıyorsun|ne yapıyorsun)( nibiru)?$/],
   ['THANKS', /^(çok )?(teşekkürler|teşekkür ederim|teşekkür ederiz|teşekkürler nibiru|sağ ol|sağol|sağolun|sağ olun|eyvallah|tşk|tşkler|eline sağlık|harikasın|süpersin)( nibiru)?$/],
   ['BYE', /^(görüşürüz|hoşça kal|hoşçakal|bay bay|bye|güle güle|kendine iyi bak|iyi geceler|iyi akşamlar görüşürüz|sonra görüşürüz)( nibiru)?$/],
@@ -56,6 +58,11 @@ export function conversationAnswer(kind: ConversationKind, c: ConversationContex
       : pick(['Bugün neye bakalım?', 'Sınıf ve kazanım verilerinden neyi özetleyeyim?', 'Doğrulanmış verilerden neyi inceleyelim?'], rnd);
   let answer: string;
   switch (kind) {
+    case 'MY_NAME':
+      answer = c.firstName
+        ? pick([`Tabii tanıyorum, adın ${c.firstName}! ${offer}`, `Elbette ${c.firstName}, seni tanıyorum. ${offer}`], rnd)
+        : `Seni hesabından tanıyorum ama adını burada göremiyorum. ${offer}`;
+      break;
     case 'GREETING':
       answer = pick([`${timeHello(hour)}${name}! ${offer}`, `Merhaba${name}, hoş geldin${staff || parent ? 'iz' : ''}. ${offer}`, `Selam${name}! Ben buradayım. ${offer}`], rnd);
       break;

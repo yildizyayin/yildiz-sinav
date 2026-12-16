@@ -394,7 +394,7 @@ export async function runNibiru(env: Env, user: AuthUser, message: string, chann
     : null;
   // Nibiru 2.0 (owner, 13 Nov 2026): free Gemini talks first — everything but the safety answer and the quick social
   // replies; a missing key, the free quota or an error falls back to the rule-based path below.
-  const gem = safety || howTo || (socialReply && ['GREETING','THANKS','BYE'].includes(String(social))) || context?.disambiguation?.length || context?.noStudent ? null
+  const gem = safety || howTo || (socialReply && ['GREETING','THANKS','BYE','MY_NAME'].includes(String(social))) || context?.disambiguation?.length || context?.noStudent ? null
     : await geminiNibiru(env,user,message,channelKey,context,coachPlan).catch(() => null);
   if (gem) {
     try {
