@@ -61,11 +61,13 @@ export async function universeUsage(env: Env) {
 }
 
 /** Verified outcomes to attach content to (grade and optional search), newest school year first. */
-export async function authoringOutcomes(env: Env, gradeLevel: number, q: string | null) {
+export async function authoringOutcomes(env: Env, gradeLevel: number, q: string | null, academicYear: string | null = null, scope: { sql: string; args: unknown[] } | null = null) {
   const like = q ? `%${q.toLocaleLowerCase('tr-TR')}%` : null;
+  // owner (16 Dec 2026): "sınıf uzay yarışında kazanım yok" — the 100 newest-year rows crowded out the class's own year;
+  // the year (and a subject teacher's own subjects) are now filtered in the query itself.
   return all<any>(env.DB.prepare(`SELECT o.id,o.code,o.title,o.topic,cv.academic_year,COALESCE(s.name,'Ders') subject_name FROM outcomes o JOIN curriculum_versions cv ON cv.id=o.curriculum_version_id LEFT JOIN subjects s ON s.id=o.subject_id
-    WHERE o.active=1 AND cv.verified=1 AND o.grade_level=? AND cv.grade_level=? AND (? IS NULL OR lower(o.code||' '||o.title||' '||COALESCE(o.topic,'')) LIKE ?)
-    ORDER BY cv.academic_year DESC,s.name,o.code LIMIT 100`).bind(gradeLevel, gradeLevel, like, like));
+    WHERE o.active=1 AND cv.verified=1 AND o.grade_level=? AND cv.grade_level=? AND (? IS NULL OR cv.academic_year=?) AND (? IS NULL OR lower(o.code||' '||o.title||' '||COALESCE(o.topic,'')) LIKE ?)${scope ? ` AND ${scope.sql}` : ''}
+    ORDER BY cv.academic_year DESC,s.name,o.code LIMIT 300`).bind(gradeLevel, gradeLevel, academicYear, academicYear, like, like, ...(scope ? scope.args : [])));
 }
 
 /** One institution's last 7 days for its manager's home page: counts only, no student is named. */

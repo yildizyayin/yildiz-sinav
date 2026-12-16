@@ -47,6 +47,12 @@ export async function createUniverseTask(env: Env, user: AuthUser, body: any, ac
     recipients.push(id);
   }
   if (!recipients.length) return { ok: false, status: 403, code: 'NO_ELIGIBLE_STUDENTS', message: 'Bu kazanım seçilen öğrencilerin sınıf düzeyine ya da sizin dersinize ait değil.' } as const;
+  // owner (16 Dec 2026): "oyunu o kazanım için vermişse daha önce bu sınıfa bu kazanım için bu oyunu vermiştin diye uyarı
+  // almalı, tekrar vermek ister misin diye sorsun" — the same class, outcome and game again needs an explicit yes.
+  if (classId && !body?.confirmRepeat) {
+    const prev = await one<any>(env.DB.prepare(`SELECT t.created_at,u.display_name FROM lu_tasks t LEFT JOIN users u ON u.id=t.created_by WHERE t.class_id=? AND t.outcome_id=? AND t.status='ACTIVE' AND coalesce(t.template_code,'')=coalesce(?,'') ORDER BY t.created_at DESC LIMIT 1`).bind(classId, outcome.id, templateCode));
+    if (prev) return { ok: false, status: 409, code: 'ALREADY_GIVEN', message: `Bu oyunu bu sınıfa ${outcome.code} kazanımı için ${String(prev.created_at).slice(0, 10).split('-').reverse().join('.')} tarihinde${prev.display_name ? ` (${prev.display_name})` : ''} vermiştiniz. Tekrar vermek ister misiniz?` } as const;
+  }
   const id = uuid('lut');
   const st: D1PreparedStatement[] = [env.DB.prepare(`INSERT INTO lu_tasks(id,institution_id,season_id,class_id,created_by,outcome_id,template_code,note,due_at) VALUES(?,?,?,?,?,?,?,?,?)`)
     .bind(id, institutionId, seasonId, classId, user.id, outcome.id, templateCode, note, dueAt)];

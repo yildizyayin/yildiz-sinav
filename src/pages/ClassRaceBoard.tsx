@@ -29,7 +29,7 @@ export function ClassRaceBoard() {
   useEffect(() => { api<any>('/api/class-race/classes').then((r) => { setClasses(r.classes || []); setLive(r.live !== false); if (r.classes?.length === 1) setClassId(r.classes[0].id); }).catch((e) => setError(e.message)); }, []);
   useEffect(() => {
     if (!cls) { setOutcomes([]); return; }
-    const t = setTimeout(() => api<any>(`/api/reporting/universe/outcomes?gradeLevel=${cls.grade_level}${q.trim() ? `&q=${encodeURIComponent(q.trim())}` : ''}`)
+    const t = setTimeout(() => api<any>(`/api/reporting/universe/outcomes?gradeLevel=${cls.grade_level}${cls.academic_year ? `&academicYear=${encodeURIComponent(cls.academic_year)}` : ''}${q.trim() ? `&q=${encodeURIComponent(q.trim())}` : ''}`)
       .then((r) => setOutcomes((r.outcomes || []).filter((o: any) => !o.academic_year || o.academic_year === cls.academic_year))).catch((e) => setError(e.message)), 250);
     return () => clearTimeout(t);
   }, [classId, q]); // eslint-disable-line react-hooks/exhaustive-deps

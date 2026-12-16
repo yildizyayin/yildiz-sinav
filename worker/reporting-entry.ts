@@ -26,6 +26,7 @@ import { cancelUniverseTask, classTaskOutcomes, createUniverseTask, listUniverse
 import { featureEnabledFor } from './lib/platform-feature-policy';
 import { authoringOutcomes, contentGaps, institutionUniverseUsage, listTemplates, universeUsage, updateTemplate, XP_RULES } from './lib/learning-universe/admin';
 import { renderDejavuAnswerKeyPdf, renderDejavuBookPdf, StudioPrintError } from './lib/studio-pdf';
+import { teacherScope } from './lib/teacher-scope';
 
 function apiError(status:number,code:string,message:string,details?:unknown){return json({ok:false,error:{code,message,details}},status)}
 async function requireUser(env:Env,request:Request){const user=await getAuthUser(env,request);return user||apiError(401,'UNAUTHENTICATED','Oturum açmanız gerekiyor.')}
@@ -636,7 +637,7 @@ async function universeContents(request:Request,env:Env,user:AuthUser,url:URL):P
   // Evren merkezi: outcomes to write for (staff), gaps / templates / usage (Super Admin only)
   if(path==='/api/reporting/universe/outcomes'&&request.method==='GET'){
     const g=Number(url.searchParams.get('gradeLevel'));if(!Number.isInteger(g)||g<4||g>12)return apiError(400,'INVALID_GRADE','Sınıf 4–12 arasında olmalı.');
-    return json({ok:true,outcomes:await authoringOutcomes(env,g,url.searchParams.get('q')?.trim()||null)});
+    const yr=url.searchParams.get('academicYear');return json({ok:true,outcomes:await authoringOutcomes(env,g,url.searchParams.get('q')?.trim()||null,yr&&/^\d{4}-\d{4}$/.test(yr)?yr:null,await teacherScope(env,user,'o.grade_level','o.subject_id'))});
   }
   if(['/api/reporting/universe/gaps','/api/reporting/universe/templates','/api/reporting/universe/usage'].includes(path)||path.startsWith('/api/reporting/universe/templates/')){
     if(user.role!=='SUPER_ADMIN')return forbidden('Evren merkezi Süper Admin içindir.');
@@ -650,10 +651,11 @@ async function universeContents(request:Request,env:Env,user:AuthUser,url:URL):P
   /* owner 15 Dec 2026: "oyunların göründüğü bir yer yok sadece onay yeri var … filtreleme sınıf ve ders bazlı olmalı en azından
      rehber veya öğretmen ona uygun iş yapabilmeli": the approved games, outcome by outcome, for staff to find and give */
   if(path==='/api/reporting/universe/library'&&request.method==='GET'){
+    const sc=await teacherScope(env,user,'o.grade_level','o.subject_id');
     const rows=await all<any>(env.DB.prepare(`SELECT o.id outcome_id,o.code,o.title,o.grade_level,sj.name subject_name,c.content_kind,count(*) n,max(c.reviewed_at) last_at
       FROM lu_game_contents c JOIN outcomes o ON o.id=c.outcome_id LEFT JOIN subjects sj ON sj.id=o.subject_id
-      WHERE c.review_status='APPROVED' AND (c.owner_type='PLATFORM' OR (c.owner_type='INSTITUTION' AND c.owner_id=?))
-      GROUP BY o.id,c.content_kind ORDER BY o.grade_level,o.code LIMIT 3000`).bind(user.institution_id||''));
+      WHERE c.review_status='APPROVED' AND (c.owner_type='PLATFORM' OR (c.owner_type='INSTITUTION' AND c.owner_id=?))${sc?` AND ${sc.sql}`:''}
+      GROUP BY o.id,c.content_kind ORDER BY o.grade_level,o.code LIMIT 3000`).bind(user.institution_id||'',...(sc?sc.args:[])));
     const by=new Map<string,any>();
     for(const r of rows){let o=by.get(r.outcome_id);if(!o){o={outcome:{id:r.outcome_id,code:r.code,title:r.title,gradeLevel:r.grade_level,subject:r.subject_name||null},kinds:{},games:0,updatedAt:r.last_at};by.set(r.outcome_id,o)}o.kinds[r.content_kind]=Number(r.n);o.games+=Number(r.n);if(String(r.last_at||'')>String(o.updatedAt||''))o.updatedAt=r.last_at}
     return json({ok:true,library:[...by.values()]});

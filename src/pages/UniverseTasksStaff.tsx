@@ -38,13 +38,17 @@ export function UniverseTasksStaff() {
   }, [catalog, filter]);
   const chosen = catalog?.outcomes?.find((o: any) => o.id === outcomeId);
 
-  const give = async () => {
+  const give = async (confirmRepeat = false) => {
     setBusy(true); setError(''); setNotice('');
     try {
-      const r = await api<any>('/api/reporting/universe/tasks', { method: 'POST', body: JSON.stringify({ classId, outcomeId, templateCode: templateCode || null, dueAt: dueAt || null, note: note.trim() || null }) });
+      const r = await api<any>('/api/reporting/universe/tasks', { method: 'POST', body: JSON.stringify({ classId, outcomeId, templateCode: templateCode || null, dueAt: dueAt || null, note: note.trim() || null, confirmRepeat }) });
       setNotice(`Görev ${r.recipients} öğrenciye verildi.${r.skipped ? ` ${r.skipped} öğrenci bu kazanımın sınıf düzeyinde ya da sizin dersinizde olmadığı için atlandı.` : ''}`);
       setOutcomeId(''); setTemplateCode(''); setNote(''); setDueAt(''); await loadTasks();
-    } catch (e: any) { setError(e.message); } finally { setBusy(false); }
+    } catch (e: any) {
+      // owner (16 Dec 2026): the same game for the same outcome to the same class asks first
+      if (e?.code === 'ALREADY_GIVEN' && !confirmRepeat) { setBusy(false); if (window.confirm(e.message)) return give(true); return; }
+      setError(e.message);
+    } finally { setBusy(false); }
   };
   const showStudents = async (id: string) => { if (open?.id === id) { setOpen(null); return; } try { setOpen(await api<any>(`/api/reporting/universe/tasks/${encodeURIComponent(id)}`)); } catch (e: any) { setError(e.message); } };
   const cancel = async (id: string) => { try { await api(`/api/reporting/universe/tasks/${encodeURIComponent(id)}/cancel`, { method: 'POST', body: '{}' }); await loadTasks(); } catch (e: any) { setError(e.message); } };
