@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { api } from '../api';
 import { REASONS, useRaceSocket } from '../components/race/useRaceSocket';
 import '../components/race/class-race.css';
+import { GAMES, TeamScene, gameOf } from '../components/race/ClassGames';
 
 /**
  * Sınıf Uzay Yarışı, the teacher's board (owner, 25–26 Nov 2026). Made for the classroom screen: the teacher picks the
@@ -22,6 +23,7 @@ export function ClassRaceBoard() {
   const [outcomeId, setOutcomeId] = useState('');
   const [count, setCount] = useState(5);
   const [seconds, setSeconds] = useState(20);
+  const [mode, setMode] = useState('SPACE');
   const [error, setError] = useState('');
   const [busy, setBusy] = useState(false);
   const [race, setRace] = useState<any>(null);
@@ -35,14 +37,15 @@ export function ClassRaceBoard() {
   }, [classId, q]); // eslint-disable-line react-hooks/exhaustive-deps
   const create = async () => {
     setBusy(true); setError('');
-    try { const r = await api<any>('/api/class-race', { method: 'POST', body: JSON.stringify({ classId, outcomeId, questionCount: count, seconds }) }); setRace(r.race); }
+    try { const r = await api<any>('/api/class-race', { method: 'POST', body: JSON.stringify({ classId, outcomeId, questionCount: count, seconds, mode }) }); setRace(r.race); }
     catch (e: any) { setError(e.message); }
     setBusy(false);
   };
   return <div className="page" style={{ display: 'grid', gap: 16 }}>
-    <div className="page-head"><div><span className="eyebrow">Öğrenme Evreni</span><h1>Sınıf Uzay Yarışı</h1><p className="muted">Sınıfınla canlı yarış: sorular kazanıma bağlı ve onaylı, puan yalnız doğru cevaptan gelir, sonuçlar karneye işlenir.</p></div></div>
+    <div className="page-head"><div><span className="eyebrow">Öğrenme Evreni</span><h1>Sınıf Uzay Yarışı</h1><p className="muted">Sınıfınla canlı oyun: sorular kazanıma bağlı ve onaylı, puan yalnız doğru cevaptan gelir, sonuçlar karneye işlenir. Dört oyundan birini seç.</p></div></div>
     {!race && <section className="cr">
-      <h2>Yeni yarış</h2>
+      <h2>Yeni oyun</h2>
+      <div className="cr-games" role="radiogroup" aria-label="Oyun">{Object.entries(GAMES).map(([k, g]) => <button key={k} type="button" role="radio" aria-checked={mode === k} className={`cr-game${mode === k ? ' on' : ''}`} onClick={() => { setMode(k); setSeconds(k === 'MATCH' ? 15 : 20); }}><span>{g.icon}</span><b>{g.name}</b><small>{g.pitch}</small></button>)}</div>
       {!live && <div className="cr-alert">Canlı yarış bu ortamda henüz açık değil.</div>}
       {error && <div className="cr-alert" role="alert">{error}</div>}
       <div className="cr-form">
@@ -52,9 +55,9 @@ export function ClassRaceBoard() {
         <label>Soru başına süre<select value={seconds} onChange={(e) => setSeconds(Number(e.target.value))}>{[15, 20, 30, 45, 60].map((n) => <option key={n} value={n}>{n} saniye</option>)}</select></label>
       </div>
       <div className="cr-form" style={{ gridTemplateColumns: '1fr' }}><label>Kazanım<select value={outcomeId} onChange={(e) => setOutcomeId(e.target.value)} disabled={!cls}><option value="">{cls ? `${outcomes.length} doğrulanmış kazanım` : 'Önce sınıf seç'}</option>{outcomes.map((o) => <option key={o.id} value={o.id}>{o.subject_name} · {o.code} {o.title}</option>)}</select></label></div>
-      <div className="cr-row"><button type="button" className="cr-next" disabled={!classId || !outcomeId || busy || !live} onClick={() => void create()}>{busy ? 'Hazırlanıyor…' : '🚀 Yarışı oluştur'}</button><span className="cr-muted">Sorular bu kazanımın onaylı soru havuzundan seçilir.</span></div>
+      <div className="cr-row"><button type="button" className="cr-next" disabled={!classId || !outcomeId || busy || !live} onClick={() => void create()}>{busy ? 'Hazırlanıyor…' : `${gameOf(mode).icon} ${gameOf(mode).name} oluştur`}</button><span className="cr-muted">Sorular bu kazanımın onaylı soru havuzundan seçilir.</span></div>
     </section>}
-    {race && <Board race={race} onNew={() => { setRace(null); setOutcomeId(''); }} />}
+    {race && <Board race={{ ...race, mode: race.mode || mode }} onNew={() => { setRace(null); setOutcomeId(''); }} />}
   </div>;
 }
 
@@ -63,10 +66,11 @@ function Board({ race, onNew }: { race: any; onNew: () => void }) {
   const box = useRef<HTMLElement>(null);
   const joined: number = v?.joined || 0;
   const total = v?.total || race.questionCount;
+  const g = gameOf(v?.mode || race.mode);
   const full = () => { const el = box.current as any; try { (document.fullscreenElement ? document.exitFullscreen() : el?.requestFullscreen?.())?.catch?.(() => undefined); } catch { /* not offered here */ } };
   return <section className="cr" ref={box} aria-label="Yarış tahtası">
     <div className="cr-head">
-      <h2>{race.className} · Sınıf Uzay Yarışı</h2>
+      <h2>{race.className} · {g.icon} {g.name}</h2>
       <span className="cr-status">{status === 'open' ? (v ? `${Math.max(0, v.qi + 1)}/${total}. soru` : 'Bağlandı') : status === 'connecting' ? 'Bağlanıyor…' : 'Bağlantı yeniden kuruluyor…'}</span>
       <span className="cr-code" aria-label={`Katılım kodu ${race.code}`}>{race.code}</span>
       <button type="button" className="cr-ghost" onClick={full}>Tam ekran</button>
@@ -77,8 +81,8 @@ function Board({ race, onNew }: { race: any; onNew: () => void }) {
     {(!v || v.phase === 'LOBBY') && <div className="cr-panel">
       <p className="cr-join">Öğrenciler ANUNEX'te <b>Öğrenme Evreni → Sınıf yarışına katıl</b> bölümüne bu kodu girer.</p>
       <h3>{joined ? `${joined} öğrenci katıldı` : 'Öğrenciler bekleniyor…'}</h3>
-      <p className="cr-muted" style={{ margin: 0 }}>Bu yarışta herkes aynı takımda: her doğru cevap sınıfın tek roketine yakıt olur. Tahtada isim ve sıralama görünmez.</p>
-      <div className="cr-row"><button type="button" className="cr-next" disabled={!joined} onClick={() => send({ type: 'next' })}>Yarışı başlat</button><span className="cr-muted">{total} soru · soru başına {race.seconds} sn</span></div>
+      <p className="cr-muted" style={{ margin: 0 }}>Bu oyunda herkes aynı takımda: {g.lobby}. Tahtada isim ve sıralama görünmez.</p>
+      <div className="cr-row"><button type="button" className="cr-next" disabled={!joined} onClick={() => send({ type: 'next' })}>Oyunu başlat</button><span className="cr-muted">{total} soru · soru başına {race.seconds} sn</span></div>
     </div>}
 
     {v && (v.phase === 'QUESTION' || v.phase === 'REVEAL') && v.question && <div className="cr-panel">
@@ -91,17 +95,17 @@ function Board({ race, onNew }: { race: any; onNew: () => void }) {
         <div className="cr-row"><button type="button" className="cr-next" onClick={() => send({ type: 'next' })}>{v.qi + 1 < total ? 'Sonraki soru' : 'Sonuçları göster'}</button></div></>}
     </div>}
 
-    {v && v.phase !== 'LOBBY' && v.team && <Mission team={v.team} />}
+    {v && v.phase !== 'LOBBY' && v.team && <TeamScene mode={v.mode || race.mode} team={v.team} steps={v.steps} total={total} />}
 
     {v?.phase === 'FINISHED' && <div className="cr-panel">
-      <h3>{v.team?.reached ? 'Görev tamam! Sınıfça hedefe ulaştınız 🎉' : 'Yarış bitti! Hedefe az kaldı.'}</h3>
-      <p className="cr-muted" style={{ margin: 0 }}>Sınıfın toplam {v.team?.hits ?? 0} doğrusu roketi %{v.team?.progress ?? 0} ilerletti (hedef %{v.team?.goal ?? 60}).</p>
+      <h3>{v.team?.reached ? g.done[0] : g.done[1]}</h3>
+      <p className="cr-muted" style={{ margin: 0 }}>Sınıfın toplam {v.team?.hits ?? 0} doğrusu takımı %{v.team?.progress ?? 0} ilerletti (hedef %{v.team?.goal ?? 60}).</p>
       {v.report && <div className="cr-report"><strong>Öğretmen raporu</strong>
         <span>{v.report.players} öğrenci · {v.report.asked} soru · sınıfın doğru oranı <b>%{v.report.rate}</b>{v.report.hardest ? <> · en çok zorlanılan: <b>{v.report.hardest.index}. soru</b></> : null}</span>
         <span className="cr-muted">Cevaplar her öğrencinin karnesine bu kazanımın kanıtı olarak işlendi; yanlış yapılan sorular aralıklı tekrarda geri gelir.</span>
         <div style={{ overflowX: 'auto' }}><table><thead><tr><th>Soru</th><th>Cevaplayan</th><th>Doğru</th></tr></thead><tbody>{v.report.questions.map((x: any) => <tr key={x.index}><td>{x.index}. {String(x.stem).slice(0, 70)}{String(x.stem).length > 70 ? '…' : ''}</td><td>{x.answered}</td><td>{x.correct}</td></tr>)}</tbody></table></div>
       </div>}
-      <div className="cr-row"><button type="button" className="cr-next" onClick={onNew}>Yeni yarış</button></div>
+      <div className="cr-row"><button type="button" className="cr-next" onClick={onNew}>Yeni oyun</button></div>
     </div>}
   </section>;
 }
