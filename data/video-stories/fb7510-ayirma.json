@@ -1,0 +1,215 @@
+{
+  "id": "vstory_fb7510_ayirma",
+  "outcomeCode": "FB.7.5.10",
+  "gradeLevel": 7,
+  "title": "Ayırma Atölyesi",
+  "summary": "Nibiru Hoca masaya dört karışık kap koydu. Her birini başka bir yöntemle ayıracağız! Karışımları ayırmak için deneyler yapıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Ayırma Atölyesi",
+        "media": "/video-hikaye/fb7510/s1.mp4",
+        "poster": "/video-hikaye/fb7510/s1.jpg",
+        "duration": 20.8,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence tuzlu sudaki tuzu süzgeç kâğıdıyla ayırabilir miyiz?",
+          "options": [
+            {
+              "id": "no",
+              "text": "Hayır, buharlaştırma gerekir",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "yes",
+              "text": "Evet, süzgeçte kalır",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb7510/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb7510/s2a.mp4",
+        "poster": "/video-hikaye/fb7510/s2a.jpg",
+        "duration": 11.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb7510/s2b.mp4",
+        "poster": "/video-hikaye/fb7510/s2b.jpg",
+        "duration": 14.3,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb7510/s3.mp4",
+        "poster": "/video-hikaye/fb7510/s3.jpg",
+        "duration": 27.2,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.6,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Demir tozu ve kum karışımı nasıl ayrılır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Mıknatısla"
+                },
+                {
+                  "key": "B",
+                  "text": "Süzerek"
+                },
+                {
+                  "key": "C",
+                  "text": "Buharlaştırarak"
+                },
+                {
+                  "key": "D",
+                  "text": "Suda bekleterek"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Mıknatısla",
+            "explain": "Demir tozu mıknatısa çekilir.",
+            "voice": "/video-hikaye/fb7510/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb7510/ses/x-c1-57e869090b5e.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 12.1,
+            "rewindTo": 5.8,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Kum ve su karışımı [b1] yoluyla ayrılır."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "süzme"
+                  ]
+                }
+              }
+            },
+            "show": "süzme",
+            "explain": "Kum süzgeç kâğıdında kalır.",
+            "voice": "/video-hikaye/fb7510/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb7510/ses/x-c2-a3cbbd1db893.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 16.8,
+            "rewindTo": 12.0,
+            "kind": "CHOICE",
+            "prompt": "Zeytinyağı ve su karışımı hangi farka göre ayrılır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Yoğunluk farkı"
+                },
+                {
+                  "key": "B",
+                  "text": "Mıknatıslanma"
+                },
+                {
+                  "key": "C",
+                  "text": "Renk farkı"
+                },
+                {
+                  "key": "D",
+                  "text": "Koku farkı"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Yoğunluk farkı",
+            "explain": "Yağ suyun üstünde kalır; yoğunluk farkıyla ayrılır.",
+            "voice": "/video-hikaye/fb7510/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb7510/ses/x-c3-156185429511.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 26.3,
+            "rewindTo": 21.0,
+            "kind": "CHOICE",
+            "prompt": "Tuzlu sudaki tuz nasıl elde edilir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Buharlaştırarak"
+                },
+                {
+                  "key": "B",
+                  "text": "Mıknatısla"
+                },
+                {
+                  "key": "C",
+                  "text": "Eleyerek"
+                },
+                {
+                  "key": "D",
+                  "text": "Süzerek"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Buharlaştırarak",
+            "explain": "Su buharlaşınca tuz kabın dibinde kalır.",
+            "voice": "/video-hikaye/fb7510/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb7510/ses/x-c4-49e5c3581daf.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb7510/s4.mp4",
+        "poster": "/video-hikaye/fb7510/s4.jpg",
+        "duration": 17.7,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

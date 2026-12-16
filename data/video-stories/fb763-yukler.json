@@ -1,0 +1,201 @@
+{
+  "id": "vstory_fb763_yuk",
+  "outcomeCode": "FB.7.6.3",
+  "gradeLevel": 7,
+  "title": "Artılar ve Eksiler",
+  "summary": "Kaan iki balonu ipe astı ve balonlar birbirinden kaçıyor! Cisimlerin elektrik yüklerini sınıflandırıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Artılar ve Eksiler",
+        "media": "/video-hikaye/fb763/s1.mp4",
+        "poster": "/video-hikaye/fb763/s1.jpg",
+        "duration": 20.4,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence aynı yükle yüklenmiş iki balon birbirini çeker mi, iter mi?",
+          "options": [
+            {
+              "id": "push",
+              "text": "İter",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "pull",
+              "text": "Çeker",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb763/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb763/s2a.mp4",
+        "poster": "/video-hikaye/fb763/s2a.jpg",
+        "duration": 12,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb763/s2b.mp4",
+        "poster": "/video-hikaye/fb763/s2b.jpg",
+        "duration": 12.6,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb763/s3.mp4",
+        "poster": "/video-hikaye/fb763/s3.jpg",
+        "duration": 29.9,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.5,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Proton sayısı elektron sayısından fazla olan cisim nasıl yüklüdür?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Pozitif (+)"
+                },
+                {
+                  "key": "B",
+                  "text": "Negatif (−)"
+                },
+                {
+                  "key": "C",
+                  "text": "Nötr"
+                },
+                {
+                  "key": "D",
+                  "text": "Hiç yükü yok"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Pozitif (+)",
+            "explain": "Protonu fazla olan cisim pozitif yüklüdür.",
+            "voice": "/video-hikaye/fb763/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb763/ses/x-c1-fce69c1df8d8.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 10.2,
+            "rewindTo": 5.7,
+            "kind": "CHOICE",
+            "prompt": "Zıt yüklü iki cisim birbirine ne yapar?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Birbirini çeker"
+                },
+                {
+                  "key": "B",
+                  "text": "Birbirini iter"
+                },
+                {
+                  "key": "C",
+                  "text": "Hiçbir şey olmaz"
+                },
+                {
+                  "key": "D",
+                  "text": "Birbirine dönüşür"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Birbirini çeker",
+            "explain": "Zıt yükler birbirini çeker.",
+            "voice": "/video-hikaye/fb763/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb763/ses/x-c2-cf2fe0cbab07.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 14.8,
+            "rewindTo": 10.1,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Bir cismin yüklü olup olmadığını anlamak için [b1] kullanılır."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "elektroskop"
+                  ]
+                }
+              }
+            },
+            "show": "elektroskop",
+            "explain": "Bunun için elektroskop kullanılır.",
+            "voice": "/video-hikaye/fb763/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb763/ses/x-c3-d030f7ab19a9.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 28.9,
+            "rewindTo": 22.8,
+            "kind": "NUMBER",
+            "prompt": "Bir cisimde 5 proton ve 5 elektron var. Proton ile elektron sayısı arasındaki fark kaçtır?",
+            "public": {
+              "unit": "fark"
+            },
+            "answer": {
+              "numeric": {
+                "value": 0,
+                "tolerance": 0
+              }
+            },
+            "show": "0",
+            "explain": "5 − 5 = 0; cisim nötrdür.",
+            "voice": "/video-hikaye/fb763/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb763/ses/x-c4-dcb50b22d037.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb763/s4.mp4",
+        "poster": "/video-hikaye/fb763/s4.jpg",
+        "duration": 18.2,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

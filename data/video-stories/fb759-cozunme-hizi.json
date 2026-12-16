@@ -1,0 +1,221 @@
+{
+  "id": "vstory_fb759_seker",
+  "outcomeCode": "FB.7.5.9",
+  "gradeLevel": 7,
+  "title": "Şeker Yarışı",
+  "summary": "Ela ile Kaan aynı şekeri farklı bardaklara atıp bir yarış başlatıyor! Çözünme hızına etki eden faktörler hakkında hipotez kuruyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Şeker Yarışı",
+        "media": "/video-hikaye/fb759/s1.mp4",
+        "poster": "/video-hikaye/fb759/s1.jpg",
+        "duration": 15.7,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence şeker sıcak suda mı, soğuk suda mı daha hızlı çözünür?",
+          "options": [
+            {
+              "id": "hot",
+              "text": "Sıcak suda",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "cold",
+              "text": "Soğuk suda",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb759/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb759/s2a.mp4",
+        "poster": "/video-hikaye/fb759/s2a.jpg",
+        "duration": 13.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb759/s2b.mp4",
+        "poster": "/video-hikaye/fb759/s2b.jpg",
+        "duration": 13.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb759/s3.mp4",
+        "poster": "/video-hikaye/fb759/s3.jpg",
+        "duration": 29.3,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.3,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Hangisi çözünme hızını artırır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Karıştırmak"
+                },
+                {
+                  "key": "B",
+                  "text": "Suyu soğutmak"
+                },
+                {
+                  "key": "C",
+                  "text": "Bardağı kapatmak"
+                },
+                {
+                  "key": "D",
+                  "text": "Hiç dokunmamak"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Karıştırmak",
+            "explain": "Karıştırmak çözünmeyi hızlandırır.",
+            "voice": "/video-hikaye/fb759/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb759/ses/x-c1-ca0b79a9e02c.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 10.9,
+            "rewindTo": 5.5,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Toz şeker, küp şekerden daha [b1] çözünür."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "hızlı",
+                    "çabuk"
+                  ]
+                }
+              }
+            },
+            "show": "hızlı",
+            "explain": "Tanecik küçüldükçe çözünme hızlanır.",
+            "voice": "/video-hikaye/fb759/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb759/ses/x-c2-28d7313a0027.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 15.8,
+            "rewindTo": 10.8,
+            "kind": "CHOICE",
+            "prompt": "Hipotez nedir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Test edilebilir bir tahmin"
+                },
+                {
+                  "key": "B",
+                  "text": "Kesin sonuç"
+                },
+                {
+                  "key": "C",
+                  "text": "Deney malzemesi"
+                },
+                {
+                  "key": "D",
+                  "text": "Bir grafik türü"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Test edilebilir bir tahmin",
+            "explain": "Hipotez, deneyle test edilebilen bir tahmindir.",
+            "voice": "/video-hikaye/fb759/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb759/ses/x-c3-8264d423d06f.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 28.3,
+            "rewindTo": 21.7,
+            "kind": "SEQUENCE",
+            "prompt": "Deneyin basamaklarını sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Veri topla."
+                },
+                {
+                  "id": "w1",
+                  "text": "Hipotez kur."
+                },
+                {
+                  "id": "w4",
+                  "text": "Sonuç çıkar."
+                },
+                {
+                  "id": "w2",
+                  "text": "Deneyi tasarla."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Hipotez kur. → Deneyi tasarla. → Veri topla. → Sonuç çıkar.",
+            "explain": "Hipotez kurulur, deney tasarlanır, veri toplanır, sonuç çıkarılır.",
+            "voice": "/video-hikaye/fb759/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb759/ses/x-c4-8fa1c2118d51.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb759/s4.mp4",
+        "poster": "/video-hikaye/fb759/s4.jpg",
+        "duration": 20.6,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}
