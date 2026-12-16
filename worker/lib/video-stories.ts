@@ -6,6 +6,7 @@ import { featureEnabledFor } from './platform-feature-policy';
 import { forGradeSql, handleVideoStoryOutcomes, storyOutcomeFor } from './video-story-outcomes';
 import { studentMayOpenStory } from './fen-flow';
 import { handleStyleReport, STYLE_LABELS } from './content-styles';
+import { teacherScope } from './teacher-scope';
 
 /**
  * Videolu Hikâye (owner, 1 Dec 2026: "video izlerken sistem bir anda videonun içerisinde öğrenciye şık sunacak, boşluk
@@ -138,7 +139,8 @@ async function listStories(env: Env, user: AuthUser) {
     return out.sort((a, b) => String(a.outcome.code).localeCompare(String(b.outcome.code), 'tr', { numeric: true }));
   }
   const statuses = user.role === 'SUPER_ADMIN' ? `('REVIEW','APPROVED')` : `('APPROVED')`;
-  return (await all<any>(env.DB.prepare(`SELECT v.*,o.code outcome_code,o.title outcome_title,sj.name subject_name FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id LEFT JOIN subjects sj ON sj.id=o.subject_id WHERE v.status IN ${statuses} ORDER BY v.grade_level,o.code`))).map(card);
+  const sc = await teacherScope(env, user, 'v.grade_level', 'o.subject_id');
+  return (await all<any>(env.DB.prepare(`SELECT v.*,o.code outcome_code,o.title outcome_title,sj.name subject_name FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id LEFT JOIN subjects sj ON sj.id=o.subject_id WHERE v.status IN ${statuses}${sc ? ` AND ${sc.sql}` : ''} ORDER BY v.grade_level,o.code`).bind(...(sc ? sc.args : [])))).map(card);
 }
 
 /** A finished viewing → one Öğrenme Evreni play of the outcome (first tries), XP once. Only students; only once. */

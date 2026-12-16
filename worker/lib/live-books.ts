@@ -2,6 +2,7 @@ import type { AuthUser, Env } from '../types';
 import { all, json, one } from './db';
 import { universeXp } from './learning-universe/sessions';
 import { featureEnabledFor } from './platform-feature-policy';
+import { teacherScope } from './teacher-scope';
 
 /**
  * Canlı Kitap (owner, 9 Dec 2026: "canlı kitapta dokunma hissiyatı önemli sayfa dönüyormuş gibi olmasın orijinal
@@ -116,7 +117,8 @@ async function listBooks(env: Env, user: AuthUser) {
       WHERE a.class_id=? AND b.status='APPROVED' ORDER BY a.due_date,b.title`).bind(e.class_id))).map(card);
   }
   const statuses = user.role === 'SUPER_ADMIN' ? `('REVIEW','APPROVED')` : `('APPROVED')`;
-  return (await all<any>(env.DB.prepare(`SELECT b.*,o.code outcome_code,o.title outcome_title,sj.name subject_name FROM live_books b JOIN outcomes o ON o.id=b.outcome_id LEFT JOIN subjects sj ON sj.id=o.subject_id WHERE b.status IN ${statuses} ORDER BY b.grade_level,o.code,b.title`))).map(card);
+  const sc = await teacherScope(env, user, 'b.grade_level', 'o.subject_id');
+  return (await all<any>(env.DB.prepare(`SELECT b.*,o.code outcome_code,o.title outcome_title,sj.name subject_name FROM live_books b JOIN outcomes o ON o.id=b.outcome_id LEFT JOIN subjects sj ON sj.id=o.subject_id WHERE b.status IN ${statuses}${sc ? ` AND ${sc.sql}` : ''} ORDER BY b.grade_level,o.code,b.title`).bind(...(sc ? sc.args : [])))).map(card);
 }
 
 /** Classes this user may give the book to: the institution's classes of the book's grade (a teacher: their own subject classes of that grade). */
