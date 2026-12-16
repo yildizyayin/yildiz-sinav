@@ -11,7 +11,7 @@
 export type RaceQuestion = { id: string; stem: string; options: Array<{ key: string; text: string }>; assets: Array<{ url: string; alt: string | null }>; correct: string };
 export type RacePhase = 'LOBBY' | 'QUESTION' | 'REVEAL' | 'FINISHED';
 export type RaceState = {
-  id: string; code: string; className: string; outcome: { id: string; code: string | null; title: string };
+  id: string; code: string; mode?: string; className: string; outcome: { id: string; code: string | null; title: string };
   seconds: number; questions: RaceQuestion[];
   roster: Record<string, string>;                       // studentId → shown name ("Ece K.")
   phase: RacePhase; qi: number; deadline: number | null;
@@ -95,16 +95,23 @@ export function report(s: RaceState) {
 const publicQ = (q: RaceQuestion) => ({ stem: q.stem, options: q.options, assets: q.assets });
 const counts = (s: RaceState, k: number) => { const q = s.questions[k]; const c: Record<string, number> = Object.fromEntries(q.options.map((o) => [o.key, 0])); for (const a of Object.values(s.answers[k] || {})) c[a.key] = (c[a.key] || 0) + 1; return c; };
 
+/** Each closed question's class rate (no names): the map's islands and the tower's floors. */
+export function steps(s: RaceState) {
+  const players = Math.max(1, Object.keys(s.players).length), done = s.phase === 'QUESTION' ? s.qi : s.qi + 1;
+  return s.questions.slice(0, Math.max(0, done)).map((q, k) => Math.round((Object.values(s.answers[k] || {}).filter((a) => a.key === q.correct).length / players) * 100));
+}
+
 export function boardView(s: RaceState, now: number) {
   const q = s.qi >= 0 ? s.questions[s.qi] : null;
   const given = s.answers[s.qi] || {};
   return {
-    role: 'board', phase: s.phase, code: s.code, className: s.className, outcome: s.outcome, total: s.questions.length, qi: s.qi, seconds: s.seconds,
+    role: 'board', mode: s.mode || 'SPACE', phase: s.phase, code: s.code, className: s.className, outcome: s.outcome, total: s.questions.length, qi: s.qi, seconds: s.seconds,
     left: s.deadline ? Math.max(0, Math.ceil((s.deadline - now) / 1000)) : null,
     joined: Object.keys(s.players).length, answered: Object.keys(given).length, team: team(s),
     question: q && s.phase !== 'LOBBY' && s.phase !== 'FINISHED' ? publicQ(q) : null,
     reveal: q && s.phase === 'REVEAL' ? { correct: q.correct, counts: counts(s, s.qi), rate: Object.keys(s.players).length ? Math.round(((counts(s, s.qi)[q.correct] || 0) / Object.keys(s.players).length) * 100) : 0 } : null,
     report: s.phase === 'FINISHED' ? report(s) : null,
+    steps: steps(s),
   };
 }
 
@@ -112,7 +119,7 @@ export function playerView(s: RaceState, studentId: string, now: number) {
   const q = s.qi >= 0 ? s.questions[s.qi] : null;
   const mine = s.answers[s.qi]?.[studentId] || null;
   return {
-    role: 'player', phase: s.phase, className: s.className, outcome: s.outcome, total: s.questions.length, qi: s.qi, seconds: s.seconds,
+    role: 'player', mode: s.mode || 'SPACE', phase: s.phase, className: s.className, outcome: s.outcome, total: s.questions.length, qi: s.qi, seconds: s.seconds,
     left: s.deadline ? Math.max(0, Math.ceil((s.deadline - now) / 1000)) : null,
     name: s.players[studentId]?.name || s.roster[studentId] || null, players: Object.keys(s.players).length,
     question: q && s.phase === 'QUESTION' ? publicQ(q) : null,

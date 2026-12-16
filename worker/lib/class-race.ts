@@ -36,6 +36,9 @@ async function raceClassRows(env: Env, user: AuthUser): Promise<any[]> {
     WHERE t.user_id=? AND t.active=1 AND c.active=1 AND s.status='ACTIVE' ORDER BY c.grade_level,c.name`).bind(user.id)).catch(() => []);
 }
 
+/** The class games share one engine; the mode picks the class picture. */
+export const GAME_MODES = ['SPACE', 'TOWER', 'TREASURE', 'MATCH'];
+
 async function createRace(env: Env, user: AuthUser, body: any) {
   const classes = await raceClasses(env, user);
   const cls = classes.find((c) => c.id === String(body?.classId || ''));
@@ -44,7 +47,8 @@ async function createRace(env: Env, user: AuthUser, body: any) {
     WHERE o.id=? AND o.active=1 AND cv.verified=1 AND cv.academic_year=? AND o.grade_level=?`).bind(String(body?.outcomeId || ''), cls.academic_year, cls.grade_level));
   if (!outcome) return fail(409, 'OUTCOME_NOT_VERIFIED', 'Yarış, sınıfın düzeyindeki doğrulanmış bir MEB kazanımına bağlanmalı.');
   const count = Math.max(3, Math.min(10, Number(body?.questionCount) || 5));
-  const seconds = Math.max(10, Math.min(60, Number(body?.seconds) || 20));
+  const mode = GAME_MODES.includes(String(body?.mode)) ? String(body.mode) : 'SPACE';
+  const seconds = Math.max(10, Math.min(60, Number(body?.seconds) || (mode === 'MATCH' ? 12 : 20)));
   const pool = await all<any>(env.DB.prepare(`SELECT q.id,q.stem_text,q.options_json,q.correct_answer,q.content_mode FROM question_bank q
     WHERE q.review_status='APPROVED' AND q.copyright_status IN ${RIGHTS_SQL} AND q.grade_level=? AND (q.subject_id=? OR ? IS NULL)
       AND COALESCE(q.question_type,'MULTIPLE_CHOICE')='MULTIPLE_CHOICE' AND q.correct_answer IS NOT NULL AND q.options_json IS NOT NULL
@@ -67,12 +71,12 @@ async function createRace(env: Env, user: AuthUser, body: any) {
   for (let k = 0; k < 20 && !code; k++) { const c = String(1000 + Math.floor(Math.random() * 9000)); if (!(await one(env.DB.prepare(`SELECT 1 FROM class_races WHERE code=? AND status IN ('LOBBY','RUNNING')`).bind(c)))) code = c; }
   if (!code) return fail(503, 'NO_CODE', 'Şu an yeni yarış kodu üretilemedi; biraz sonra yeniden dene.');
   const id = crypto.randomUUID();
-  await env.DB.prepare(`INSERT INTO class_races(id,code,institution_id,season_id,class_id,outcome_id,academic_year,grade_level,teacher_user_id,question_ids_json,seconds_per_question) VALUES(?,?,?,?,?,?,?,?,?,?,?)`)
-    .bind(id, code, user.institution_id, cls.season_id, cls.id, outcome.id, cls.academic_year, cls.grade_level, user.id, JSON.stringify(questions.map((q) => q.id)), seconds).run();
-  const init = { id, code, className: cls.name, outcome: { id: outcome.id, code: outcome.code ?? null, title: outcome.title }, seconds, questions, roster: Object.fromEntries(roster.map((r) => [r.id, shownName(r.first_name, r.last_name)])) };
+  await env.DB.prepare(`INSERT INTO class_races(id,code,institution_id,season_id,class_id,outcome_id,academic_year,grade_level,teacher_user_id,question_ids_json,seconds_per_question,game_mode) VALUES(?,?,?,?,?,?,?,?,?,?,?,?)`)
+    .bind(id, code, user.institution_id, cls.season_id, cls.id, outcome.id, cls.academic_year, cls.grade_level, user.id, JSON.stringify(questions.map((q) => q.id)), seconds, mode).run();
+  const init = { id, code, mode, className: cls.name, outcome: { id: outcome.id, code: outcome.code ?? null, title: outcome.title }, seconds, questions, roster: Object.fromEntries(roster.map((r) => [r.id, shownName(r.first_name, r.last_name)])) };
   const r = await env.RACE_ROOMS.get(env.RACE_ROOMS.idFromName(id)).fetch('https://race/init', { method: 'POST', body: JSON.stringify(init) });
   if (!r.ok) { await env.DB.prepare(`UPDATE class_races SET status='CANCELLED' WHERE id=?`).bind(id).run(); return fail(503, 'RACE_UNAVAILABLE', 'Canlı yarış odası açılamadı; biraz sonra yeniden dene.'); }
-  return json({ ok: true, race: { id, code, className: cls.name, outcome: init.outcome, questionCount: questions.length, seconds, students: roster.length } }, 201);
+  return json({ ok: true, race: { id, code, className: cls.name, outcome: init.outcome, questionCount: questions.length, seconds, students: roster.length, mode } }, 201);
 }
 
 async function raceFor(env: Env, id: string) { return one<any>(env.DB.prepare(`SELECT r.*,c.name class_name FROM class_races r JOIN classes c ON c.id=r.class_id WHERE r.id=?`).bind(id)); }
@@ -137,7 +141,7 @@ export async function handleClassRace(request: Request, env: Env): Promise<Respo
     const race = await one<any>(env.DB.prepare(`SELECT r.*,c.name class_name FROM class_races r JOIN classes c ON c.id=r.class_id WHERE r.code=? AND r.status IN ('LOBBY','RUNNING') ORDER BY r.created_at DESC LIMIT 1`).bind(String(url.searchParams.get('code') || '').trim()));
     if (!race) return fail(404, 'RACE_NOT_FOUND', 'Bu kodla açık bir yarış yok. Kodu tahtadan kontrol et.');
     if (!(await inClass(env, user, race))) return fail(403, 'NOT_IN_CLASS', 'Bu yarış başka bir sınıfın.');
-    return json({ ok: true, race: { id: race.id, className: race.class_name } });
+    return json({ ok: true, race: { id: race.id, className: race.class_name, mode: race.game_mode || 'SPACE' } });
   }
   const x = p.match(/^\/api\/class-race\/([0-9a-f-]{36})(\/ws)?$/);
   if (!x) return fail(404, 'NOT_FOUND', 'Yol bulunamadı.');
