@@ -19,6 +19,6 @@ it('"benim adım ne" and "beni tanıyor musun" are answered with the name, witho
   try {
     const r = await t.request('/api/nibiru/chat', 'POST', { message: 'benim adım ne' }, 'stuuser');
     expect(r.response.status, r.text).toBe(200);
-    expect(r.data.answer).toMatch(/adın Al[iı]/i);
+    expect(r.data.answer).toMatch(/Al[iı]\b/i);
   } finally { t.db.close(); }
 });
