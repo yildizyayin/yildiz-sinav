@@ -207,7 +207,7 @@ const staffGroupedNav: Record<StaffGroupedRole, NavGroup[]> = {
         {to:'/attendance',label:'Yoklama',icon:UserCheck},
         {to:'/ders-hedefleri',label:'Haftalık Ders Hedefi',icon:CalendarRange},
         {to:'/calendar',label:'Takvimim',icon:CalendarDays},
-        {to:'/etutlerim',label:'Etütlerim',icon:LifeBuoy},
+        {to:'/etutlerim',label:'Etütlerim',icon:LifeBuoy,feature:'ETUT_GROUP'},
         {to:'/worksheet-calendar',label:'Föy Takvimi',icon:CalendarDays},
       ]},
       {to:'/soru-havuzu',label:'Ödev ve Test',icon:Layers3,children:[
@@ -309,7 +309,9 @@ export function Layout() {
   const [panelExperience,setPanelExperience]=useState<any>(null);
   const [themeRevision,setThemeRevision]=useState(0);
   const [logoutError,setLogoutError]=useState('');
-  useEffect(()=>{if(!user||user.role==='SUPER_ADMIN')return;void api<any>('/api/platform/features').then(r=>setEnabledFeatures(new Set((r.features||[]).filter((f:any)=>Number(f.effective_enabled||0)===1).map((f:any)=>String(f.feature_key))))).catch(()=>setEnabledFeatures(new Set()));},[user?.id,user?.role]);
+  useEffect(()=>{if(!user||user.role==='SUPER_ADMIN')return;void api<any>('/api/platform/features').then(r=>setEnabledFeatures(prev=>new Set([...(r.features||[]).filter((f:any)=>Number(f.effective_enabled||0)===1).map((f:any)=>String(f.feature_key)),...(prev.has('ETUT_GROUP')?['ETUT_GROUP']:[])]))).catch(()=>setEnabledFeatures(new Set()));},[user?.id,user?.role]);
+  // owner (16 Dec 2026): "etütlerim kısmı çalışmıyor" → "grubu olana görünsün": Etütlerim shows only when the teacher has a group
+  useEffect(()=>{if(!user||!['TEACHER','GUIDANCE_TEACHER'].includes(user.role))return;void api<any>('/api/v2/etut/mine').then(r=>{if((r.groups||[]).length)setEnabledFeatures(prev=>new Set([...prev,'ETUT_GROUP']))}).catch(()=>undefined);},[user?.id,user?.role]);
   // owner (10 Nov 2026): glass-touch sounds on the student panel (synthesised, switchable in Görünüm ayarları)
   useEffect(()=>{if(user?.role!=='STUDENT'&&user?.role!=='PARENT')return;return installGlassSounds()},[user?.role]); // owner (11 Nov 2026): parents too
   useEffect(()=>{if(!user)return;void api<any>('/api/panel-experience').then(setPanelExperience).catch(()=>setPanelExperience(null))},[user?.id,user?.role,user?.institution_id]);
