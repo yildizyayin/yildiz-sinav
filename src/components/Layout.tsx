@@ -22,6 +22,8 @@ import { InstitutionSidebarBrand } from './InstitutionSidebarBrand';
 import { ParentDock, StudentDock } from './StudentDock';
 import { NibiruFloat } from './NibiruFloat';
 import '../student-panel-design.css';
+import '../student-colors.css';
+import { colorBaseTheme, readStudentColor } from '../lib/studentColors';
 import { PeekHost } from './PeekCard';
 import { ORBIT_ROLES, OrbitThemePicker, isDarkOrbit, useBranchTheme, useOrbitTheme } from './OrbitTheme';
 
@@ -345,9 +347,11 @@ export function Layout() {
   if (!user) return null;
   const allowedThemeKeys=(panelExperience?.allowedThemes||[]).map((theme:any)=>String(theme.theme_key));
   void themeRevision; // re-read after the appearance page saves
-  const activeTheme=activePanelTheme(readPanelTheme(user.id),allowedThemeKeys,panelExperience?.specialDay?.theme_key,panelExperience?.defaultTheme||'ANUNEX_STANDARD');
+  const baseTheme=activePanelTheme(readPanelTheme(user.id),allowedThemeKeys,panelExperience?.specialDay?.theme_key,panelExperience?.defaultTheme||'ANUNEX_STANDARD');
+  const studentColor=user.role==='STUDENT'&&!panelExperience?.specialDay?.theme_key?readStudentColor(user.id):null;
+  const activeTheme=colorBaseTheme(studentColor,baseTheme,panelExperience?.specialDay?.theme_key);
   const orbitOn=ORBIT_ROLES.includes(user.role);
-  return <div className={`app-shell role-${user.role.toLowerCase()} ${mobileNavOpen?'nav-open':''}${orbitOn?` orbit${isDarkOrbit(orbitTheme)?' orbit-dark':''}`:''}`} data-panel-theme={activeTheme} data-panel-module={moduleView} data-orbit={orbitOn?orbitTheme:undefined} data-branch={orbitOn&&branch&&branchOn?branch:undefined}>
+  return <div className={`app-shell role-${user.role.toLowerCase()} ${mobileNavOpen?'nav-open':''}${orbitOn?` orbit${isDarkOrbit(orbitTheme)?' orbit-dark':''}`:''}`} data-panel-theme={activeTheme} data-student-color={studentColor||undefined} data-panel-module={moduleView} data-orbit={orbitOn?orbitTheme:undefined} data-branch={orbitOn&&branch&&branchOn?branch:undefined}>
     <button className="nav-scrim" aria-label="Menüyü kapat" onClick={()=>setMobileNavOpen(false)}/>
     {typeof window!=='undefined'&&window.location.hostname==='tanitim.anunex.com'&&<div className="tanitim-ribbon" role="note">TANITIM ORTAMI · örnek veriler</div>}
     <aside className="sidebar" aria-label="Ana menü">
