@@ -25,8 +25,9 @@ it('a fen story opens only inside a Nibiru study; once watched it can be watched
   const t = await setup();
   try {
     const list = async () => (await t.request('/api/video-stories', 'GET', undefined, 'stuuser')).data.stories.map((s: any) => s.id);
-    // no study yet: the fen story is not on the shelf and cannot be opened or played; the other subject's story is
-    expect(await list()).toEqual(['vs_mat1']);
+    // no study yet: the fen story is not on the shelf and cannot be opened or played; since 16 Dec 2026 (owner) the
+    // matematik story follows the same rule
+    expect(await list()).toEqual([]);
     const locked = await t.request('/api/video-stories/vs_fen1', 'GET', undefined, 'stuuser');
     expect(locked.response.status).toBe(403);
     expect(locked.data.error.code).toBe('STORY_LOCKED');
@@ -47,7 +48,7 @@ it('a fen story opens only inside a Nibiru study; once watched it can be watched
     // the study ends (here the teacher closes it): the watched story stays open to watch again
     t.db.exec(`UPDATE nibiru_outcome_loops SET status='CLOSED',closed_at=CURRENT_TIMESTAMP WHERE id='${id}'`);
     expect((await t.request('/api/video-stories/vs_fen1', 'GET', undefined, 'stuuser')).response.status).toBe(200);
-    expect((await list()).sort()).toEqual(['vs_fen1', 'vs_mat1']);
+    expect((await list()).sort()).toEqual(['vs_fen1']);
   } finally { t.db.close(); }
 }, 60000);
 

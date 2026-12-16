@@ -1,6 +1,6 @@
 import type { AuthUser, Env } from '../types';
 import { all, audit, json, one, uuid } from './db';
-import { isFenFlow } from './fen-flow';
+import { isFenFlow, isStudyFlow } from './fen-flow';
 import { rebalanceFen } from './nibiru-outcome-loop';
 import { forGradeSql, storyOutcomeFor } from './video-story-outcomes';
 
@@ -29,7 +29,7 @@ async function storyOutcomeForClass(env: Env, storyId: string, cls: { grade_leve
   const oid = await storyOutcomeFor(env, s, cls.academic_year, Number(cls.grade_level));
   if (!oid) return null;
   const o = await one<any>(env.DB.prepare(`SELECT o.id,o.code,o.title,o.grade_level,o.subject_id,sj.code subject_code FROM outcomes o LEFT JOIN subjects sj ON sj.id=o.subject_id WHERE o.id=?`).bind(oid));
-  return o && isFenFlow(o) ? { story: s, outcome: o } : null;
+  return o && isStudyFlow(o) ? { story: s, outcome: o } : null;
 }
 
 /** Classes the user may give this story to: their fen subject classes (managers: the institution's), of the story's grade. */
@@ -221,7 +221,7 @@ export async function handleNibiruAssignments(request: Request, env: Env): Promi
     const due = String(body.dueDate || '');
     if (!/^\d{4}-\d{2}-\d{2}$/.test(due) || due < today()) return fail(400, 'DUE_DATE_INVALID', 'Teslim tarihi bugün ya da sonrası olmalı.');
     const cls = (await classesFor(env, user, String(body.storyId || ''))).find((c) => c.id === body.classId);
-    if (!cls) return fail(404, 'CLASS_NOT_ALLOWED', 'Bu hikâyeyi bu sınıfa veremezsiniz (sınıfın fen öğretmeni olmalısınız ve hikâye sınıfın düzeyine bağlı olmalı).');
+    if (!cls) return fail(404, 'CLASS_NOT_ALLOWED', 'Bu hikâyeyi bu sınıfa veremezsiniz (sınıfın o dersteki öğretmeni olmalısınız ve hikâye sınıfın düzeyine bağlı olmalı).');
     const enrolled = new Set((await all<any>(env.DB.prepare(`SELECT student_id FROM student_enrollments WHERE class_id=? AND status='ACTIVE'`).bind(cls.id))).map((r) => r.student_id));
     const chosen: string[] = Array.isArray(body.studentIds) ? [...new Set<string>(body.studentIds.map(String))].filter((id) => enrolled.has(id)) : [];
     if (!chosen.length) return fail(400, 'STUDENTS_REQUIRED', 'En az bir öğrenci seçin.');
