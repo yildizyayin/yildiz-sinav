@@ -1,0 +1,14 @@
+{
+ "id": "dk931",
+ "model": "gemini-omni-1.1-flash",
+ "maxClipsPerRun": 2,
+ "note": "Defterdeki Kovalamaca görüntü denemesi (MAT.9.3.1). Karakterler uydurmadır; gerçek kişi, marka ya da başka bir yapımın karakteri yok.",
+ "clips": {
+  "a-gercekci": {
+   "prompt": "Photorealistic cinematic live-action look, shot on a 35mm lens, shallow depth of field, natural skin tones. A Turkish high school geometry class on a late afternoon. Warm sunlight streams through tall windows. At the front, a middle-aged teacher with glasses draws a large triangle on a green chalkboard. In the second row, two 15-year-old classmates, a boy and a girl in navy school sweaters, secretly doodle in their spiral notebooks and exchange a playful glance. The camera slowly pushes in over their shoulders into the boy's notebook: on the lined paper a small pencil-drawn ninja stick figure with a headband blinks, comes alive and starts running across the page, leaving tiny graphite dust. No readable text anywhere, no letters or numbers on the board except the triangle. No dialogue and no music, only quiet classroom ambience."
+  },
+  "b-boyali-animasyon": {
+   "prompt": "Stylized feature-film animation: 3D characters rendered with a hand-painted, painterly texture and bold ink outlines, inspired by Japanese woodblock prints, rich cinematic lighting, teal shadows and warm orange highlights. A Turkish high school geometry class on a late afternoon. Warm sunlight streams through tall windows. At the front, a middle-aged teacher with glasses draws a large triangle on a green chalkboard. In the second row, two 15-year-old classmates, a boy and a girl in navy school sweaters, secretly doodle in their spiral notebooks and exchange a playful glance. The camera slowly pushes in over their shoulders into the boy's notebook: on the lined paper a small pencil-drawn ninja stick figure with a headband blinks, comes alive and starts running across the page, leaving tiny graphite dust. No readable text anywhere, no letters or numbers on the board except the triangle. No dialogue and no music, only quiet classroom ambience."
+  }
+ }
+}
