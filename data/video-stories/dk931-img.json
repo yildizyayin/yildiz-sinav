@@ -1,0 +1,62 @@
+{
+ "id": "dk931",
+ "maxImagesPerRun": 12,
+ "style": "Still frame from a stylized, mature animated series for teenagers. 2D/3D hybrid look: characters with hand-painted, painterly textures and bold, expressive ink linework; influence of Japanese woodblock prints in the shapes and composition; rich cinematic lighting with deep teal and indigo shadows and warm amber highlights; subtle paper and film grain; widescreen 16:9 cinematic composition. Wholesome school setting, appropriate for students. Absolutely no readable text, letters, numbers, logos or watermarks anywhere in the image.",
+ "note": "Defterdeki Kovalamaca resimleri (MAT.9.3.1). Karakterler uydurmadır; gerçek kişi ya da başka bir yapımın karakteri yok.",
+ "images": {
+  "00-kadro": {
+   "prompt": "Characters (keep exactly the same in every picture): DENIZ, a 15-year-old Turkish boy, short messy black hair, light-brown skin, mischievous grin, navy school sweater over a white collared shirt. ECE, a 15-year-old Turkish girl, long auburn hair in a high ponytail, freckles, sharp determined eyes, navy school sweater over a white collared shirt. The TEACHER, a Turkish man in his fifties, short grey hair, round wire glasses, warm but stern face, brown corduroy jacket, holding chalk. Character line-up sheet: the three characters standing side by side, full body, neutral pose, plain warm-grey background, even light.",
+   "refs": []
+  },
+  "01-sinif": {
+   "prompt": "Characters (keep exactly the same in every picture): DENIZ, a 15-year-old Turkish boy, short messy black hair, light-brown skin, mischievous grin, navy school sweater over a white collared shirt. ECE, a 15-year-old Turkish girl, long auburn hair in a high ponytail, freckles, sharp determined eyes, navy school sweater over a white collared shirt. The TEACHER, a Turkish man in his fifties, short grey hair, round wire glasses, warm but stern face, brown corduroy jacket, holding chalk. Wide establishing shot of a sunlit Turkish high school classroom in the late afternoon. Golden light beams through tall windows with dust in the air. The TEACHER stands at a green chalkboard drawing a large white chalk triangle (only the triangle, no text). Rows of wooden desks; DENIZ and ECE sit side by side in the second row, seen from behind and slightly to the side.",
+   "refs": [
+    "00-kadro"
+   ]
+  },
+  "02-omuz": {
+   "prompt": "Characters (keep exactly the same in every picture): DENIZ, a 15-year-old Turkish boy, short messy black hair, light-brown skin, mischievous grin, navy school sweater over a white collared shirt. ECE, a 15-year-old Turkish girl, long auburn hair in a high ponytail, freckles, sharp determined eyes, navy school sweater over a white collared shirt. The TEACHER, a Turkish man in his fifties, short grey hair, round wire glasses, warm but stern face, brown corduroy jacket, holding chalk. Over-the-shoulder medium shot from behind DENIZ and ECE at their shared wooden desk. Each has an open spiral notebook with lined paper; they are secretly doodling with pencils while pretending to listen, and exchange a playful competitive side glance. The blurred teacher and chalkboard in the background.",
+   "refs": [
+    "00-kadro"
+   ]
+  },
+  "03-deniz": {
+   "prompt": "Characters (keep exactly the same in every picture): DENIZ, a 15-year-old Turkish boy, short messy black hair, light-brown skin, mischievous grin, navy school sweater over a white collared shirt. ECE, a 15-year-old Turkish girl, long auburn hair in a high ponytail, freckles, sharp determined eyes, navy school sweater over a white collared shirt. The TEACHER, a Turkish man in his fifties, short grey hair, round wire glasses, warm but stern face, brown corduroy jacket, holding chalk. Close-up of DENIZ leaning over his notebook, pencil in hand, with a confident mischievous grin, looking sideways at ECE. Warm window light on his face, teal shadows.",
+   "refs": [
+    "00-kadro"
+   ]
+  },
+  "04-ece": {
+   "prompt": "Characters (keep exactly the same in every picture): DENIZ, a 15-year-old Turkish boy, short messy black hair, light-brown skin, mischievous grin, navy school sweater over a white collared shirt. ECE, a 15-year-old Turkish girl, long auburn hair in a high ponytail, freckles, sharp determined eyes, navy school sweater over a white collared shirt. The TEACHER, a Turkish man in his fifties, short grey hair, round wire glasses, warm but stern face, brown corduroy jacket, holding chalk. Close-up of ECE, pencil raised, eyes narrowed with a determined, competitive smile, looking sideways at DENIZ. Warm rim light on her ponytail.",
+   "refs": [
+    "00-kadro"
+   ]
+  },
+  "05-defter": {
+   "prompt": "Top-down view of an open spiral notebook lying flat on a worn wooden school desk, filling most of the frame: clean, empty cream lined paper with faint blue lines and a red margin line, metal spiral binding on the left. Warm late-afternoon light falls diagonally across the page with soft shadows; a yellow pencil and an eraser lie at the edge of the desk. The page itself is completely empty, no drawings and no writing.",
+   "refs": []
+  },
+  "06-ogretmen": {
+   "prompt": "Characters (keep exactly the same in every picture): DENIZ, a 15-year-old Turkish boy, short messy black hair, light-brown skin, mischievous grin, navy school sweater over a white collared shirt. ECE, a 15-year-old Turkish girl, long auburn hair in a high ponytail, freckles, sharp determined eyes, navy school sweater over a white collared shirt. The TEACHER, a Turkish man in his fifties, short grey hair, round wire glasses, warm but stern face, brown corduroy jacket, holding chalk. Medium close-up of the TEACHER who has turned around from the chalkboard toward the class, one eyebrow raised over his round glasses, chalk in hand, a knowing half-smile as he is about to ask DENIZ and ECE a question. Chalk triangle visible behind him (no text).",
+   "refs": [
+    "00-kadro"
+   ]
+  },
+  "07-irkilme": {
+   "prompt": "Characters (keep exactly the same in every picture): DENIZ, a 15-year-old Turkish boy, short messy black hair, light-brown skin, mischievous grin, navy school sweater over a white collared shirt. ECE, a 15-year-old Turkish girl, long auburn hair in a high ponytail, freckles, sharp determined eyes, navy school sweater over a white collared shirt. The TEACHER, a Turkish man in his fifties, short grey hair, round wire glasses, warm but stern face, brown corduroy jacket, holding chalk. DENIZ and ECE at their desk, startled, both snapping their heads up from their notebooks at the same moment, pencils frozen mid-air, wide eyes, caught doodling. Comedic but cinematic, dramatic side lighting.",
+   "refs": [
+    "00-kadro"
+   ]
+  },
+  "08-cevap": {
+   "prompt": "Characters (keep exactly the same in every picture): DENIZ, a 15-year-old Turkish boy, short messy black hair, light-brown skin, mischievous grin, navy school sweater over a white collared shirt. ECE, a 15-year-old Turkish girl, long auburn hair in a high ponytail, freckles, sharp determined eyes, navy school sweater over a white collared shirt. The TEACHER, a Turkish man in his fifties, short grey hair, round wire glasses, warm but stern face, brown corduroy jacket, holding chalk. ECE standing up confidently at her desk answering the teacher with a raised index finger and a bright smile, DENIZ looking up at her impressed and a little embarrassed. Warm golden light.",
+   "refs": [
+    "00-kadro"
+   ]
+  },
+  "09-tahta": {
+   "prompt": "Close-up of a green chalkboard with a large, neatly drawn white chalk triangle and small arcs at its corners, chalk dust, a piece of chalk on the ledge, warm light from the side. No text, letters or numbers at all.",
+   "refs": []
+  }
+ }
+}
