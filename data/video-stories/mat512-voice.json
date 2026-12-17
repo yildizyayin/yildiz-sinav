@@ -1,0 +1,307 @@
+{
+ "id": "mat512",
+ "note": "Şampiyonluk Yolu 3. bölüm denemesi: Deplasman Bütçesi (MAT.5.1.2). Karakterler: Nibiru Hoca, Ela, Kaan, Bulut, Kenan, Mert (uydurma).",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "R": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
+  },
+  "C": {
+   "name": "Tribün",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     12.5,
+     16
+    ],
+    "lines": [
+     [
+      "K",
+      "Merhaba Kartal ailesi! Bugün büyük gün: deplasmandayız!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.2,
+     20.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Ama önce bir sorun var. Okul aile birliği bize on bin lira verdi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.7,
+     26.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Yirmi iki forma alacağız, tanesi yüz seksen beş lira. Otobüs kirası da üç bin iki yüz elli lira."
+     ]
+    ]
+   },
+   {
+    "at": [
+     26.7,
+     29.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Sizce toplam ne kadar harcıyoruz?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.3,
+     5.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Önce formaları çarparız: yirmi iki çarpı yüz seksen beş, dört bin yetmiş lira."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.7,
+     10.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Otobüsle birlikte yedi bin üç yüz yirmi lira. On binden çıkarınca iki bin altı yüz seksen lira kalır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.7,
+     14.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir top dört yüz elli lira. Kalan parayla en fazla kaç top alırız?"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.3,
+     5.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Beş top alırız: beş çarpı dört yüz elli, iki bin iki yüz elli. İki yüz otuz lira da artar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.0,
+     10.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Ela sahadan bildiriyor! Yanımda Kartalların yıldızları var: Bulut ve Kenan!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.7,
+     12.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Bulut, bugün hedef ne?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.7,
+     16.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Hedef galibiyet! Topları da aldık, sıra golde!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.2,
+     19.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Ben de Bulut’a pas vereceğim, gerisi ona kalmış!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.2,
+     22.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Unutmayın çocuklar: önce takım, sonra gol."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     4.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Bulut topu aldı… bir çalım, iki çalım… ve şut!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.6,
+     7.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Goooool! Kartallar öne geçiyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.5,
+     14.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Yayında kalpler yağıyor! Bulut efsane!"
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     5.5
+    ],
+    "lines": [
+     [
+      "R",
+      "Kartallar mı? Gelecek hafta bizimle oynayacaklar. Bakalım o zaman ne olacak!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.8,
+     8.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Mert yine ne çeviriyor? Gelecek bölümde!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "tezahurat-puck": [
+   "C:Puck",
+   "Bulut! Bulut! Gol gol gol! Oooo gol!"
+  ],
+  "tezahurat-fenrir": [
+   "C:Fenrir",
+   "Bulut! Bulut! Gol gol gol! Oooo gol!"
+  ],
+  "tezahurat-achird": [
+   "C:Achird",
+   "Bulut! Bulut! Gol gol gol! Oooo gol!"
+  ],
+  "tezahurat-orus": [
+   "C:Orus",
+   "Bulut! Bulut! Gol gol gol! Oooo gol!"
+  ],
+  "tezahurat-leda": [
+   "C:Leda",
+   "Bulut! Bulut! Gol gol gol! Oooo gol!"
+  ],
+  "tezahurat-kore": [
+   "C:Kore",
+   "Bulut! Bulut! Gol gol gol! Oooo gol!"
+  ],
+  "tezahurat-aoede": [
+   "C:Aoede",
+   "Bulut! Bulut! Gol gol gol! Oooo gol!"
+  ],
+  "tezahurat-sadachbia": [
+   "C:Sadachbia",
+   "Bulut! Bulut! Gol gol gol! Oooo gol!"
+  ],
+  "jenerik": [
+   "K",
+   "Şampiyonluk Yolu!"
+  ]
+ }
+}
