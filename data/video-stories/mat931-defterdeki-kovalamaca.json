@@ -1,0 +1,83 @@
+{
+ "id": "vstory_mat931_defter",
+ "outcomeCode": "MAT.9.3.1",
+ "gradeLevel": 9,
+ "tarz": "SINIF_MACERASI",
+ "title": "Defterdeki Kovalamaca",
+ "summary": "Geometri dersinde Deniz ile Ece'nin defterdeki karakterleri canlanıyor; kovalamaca bir üçgen köprüde düğümleniyor. Üçgende kenarlar arasındaki ilişkiyi (üçgen eşitsizliği) keşfediyoruz.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-17",
+  "not": "kazanıma ekle bence"
+ },
+ "note": "Sınıf, öğretmen, öğrenci, defter ve tahta resimleri ANUNEX için Google Gemini ile üretildi; defterdeki çizimler, canlandırma, müzik ve efektler ANUNEX'in. Karakterler uydurmadır. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Defterdeki Kovalamaca",
+    "media": "/video-hikaye/dk931/s1.mp4",
+    "poster": "/video-hikaye/dk931/s1.jpg",
+    "duration": 87.0,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 64.45,
+      "rewindTo": 52.0,
+      "kind": "CHOICE",
+      "prompt": "Kenarları 3, 5 ve 9 cm olan bir üçgen çizilebilir mi?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Evet, çizilebilir"
+        },
+        {
+         "key": "B",
+         "text": "Hayır, çizilemez"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Hayır, çizilemez",
+      "explain": "3 + 5 = 8 ve 8, 9'dan küçük: iki kısa kenar ne kadar dönse de birbirine yetişemez."
+     },
+     {
+      "id": "c2",
+      "at": 85.8,
+      "rewindTo": 80.6,
+      "kind": "NUMBER",
+      "prompt": "İki kenarı 4 cm ve 7 cm olan bir üçgenin üçüncü kenarı en fazla kaç tam santimetre olabilir? Sonucu yaz.",
+      "public": {
+       "unit": "cm"
+      },
+      "answer": {
+       "numeric": {
+        "value": 10,
+        "tolerance": 0
+       }
+      },
+      "show": "10 cm",
+      "explain": "Üçüncü kenar 7 − 4 = 3'ten büyük, 7 + 4 = 11'den küçük olmalı; en büyük tam sayı 10'dur."
+     }
+    ],
+    "end": true
+   }
+  },
+  "reactions": {
+   "right": [
+    "/video-hikaye/nibiru/right1.mp3",
+    "/video-hikaye/nibiru/right2.mp3",
+    "/video-hikaye/nibiru/right3.mp3"
+   ],
+   "second": "/video-hikaye/nibiru/second.mp3",
+   "wrong": "/video-hikaye/nibiru/wrong.mp3",
+   "reveal": "/video-hikaye/nibiru/reveal.mp3",
+   "end": "/video-hikaye/nibiru/end.mp3"
+  }
+ }
+}
