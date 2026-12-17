@@ -49,6 +49,11 @@
      [
       "K",
       "Merhaba Kartal ailesi! Bugün büyük gün: deplasmandayız!"
+     ],
+     [
+      "K",
+      "Bugün sizinle çok önemli bir iş yapacağız: takımın deplasman bütçesini birlikte hesaplayacağız. Hazırsanız kamerayı alıp gidiyoruz!",
+      "Heyecanlı bir vlogcu gibi, enerjik söyle: Bugün sizinle çok önemli bir iş yapacağız: takımın deplasman bütçesini birlikte hesaplayacağız. Hazırsanız kamerayı alıp gidiyoruz!"
      ]
     ]
    },
@@ -201,40 +206,95 @@
     ]
    }
   ],
-  "s4": [
+  "mac": [
    {
     "at": [
-     0.5,
-     4.5
+     0.3,
+     3
     ],
     "lines": [
      [
       "E",
-      "Bulut topu aldı… bir çalım, iki çalım… ve şut!"
+      "Top Bulut'ta! Kartallar hücumda!",
+      "Heyecanlı bir maç spikeri gibi söyle: Top Bulut'ta! Kartallar hücumda!"
      ]
     ]
    },
    {
     "at": [
-     4.6,
+     3.2,
      7.5
     ],
     "lines": [
      [
       "E",
-      "Goooool! Kartallar öne geçiyor!"
+      "Gökkuşağı çalımı!",
+      "Hayranlıkla, yavaş ve uzatarak söyle: Gökkuşağııı çalımııı!"
      ]
     ]
    },
    {
     "at": [
-     11.5,
-     14.5
+     7.6,
+     11
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir… iki… üç… dört! Hepsini geçti!",
+      "Çok heyecanlı ve hızlı bir maç spikeri gibi söyle: Bir! İki! Üç! Dört! Hepsini geçti!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.1,
+     13
+    ],
+    "lines": [
+     [
+      "E",
+      "Ve kaleciyle karşı karşıya!",
+      "Nefesini tutarak, gerilimle söyle: Ve kaleciyle karşı karşıya!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.1,
+     15
+    ],
+    "lines": [
+     [
+      "B",
+      "Kartal… vuruşuuu!",
+      "Var gücüyle haykırarak söyle: Kartaaal... vuruşuuuu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.6,
+     22
+    ],
+    "lines": [
+     [
+      "E",
+      "Goooool! Doksana! Ağlar yerinden çıktı!",
+      "Coşkuyla bağırarak söyle: Gooooool! Doksana! Ağlar yerinden çıktı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.2,
+     25
     ],
     "lines": [
      [
       "K",
-      "Yayında kalpler yağıyor! Bulut efsane!"
+      "Yayında kalpler yağıyor! Bulut efsane!",
+      "Çok sevinçli söyle: Yayında kalpler yağıyor! Bulut efsane!"
      ]
     ]
    }
