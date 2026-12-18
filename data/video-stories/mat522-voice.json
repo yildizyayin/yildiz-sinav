@@ -1,0 +1,255 @@
+{
+ "story": "mat522",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "R": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
+  },
+  "C": {
+   "name": "Tribün",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     11.5,
+     19.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Merhaba arkadaşlar! Puan tablosuna bakın: Kartallar on bir puanda. Kalan iki maçı kazanırsak kaç puan oluruz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.3,
+     29.1
+    ],
+    "lines": [
+     [
+      "R",
+      "On bir artı iki, on üç. Çarpı üç, otuz dokuz! Kartallar otuz dokuz puan olacakmış, haha! Ama biz zaten şampiyonuz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     29.5,
+     31.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir dakika! Ben on yedi buldum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     32.3,
+     35.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Kim haklı? On bir artı iki çarpı üç kaç eder?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.3,
+     7.2
+    ],
+    "lines": [
+     [
+      "N",
+      "İşlem önceliği: önce çarpma, sonra toplama. İki çarpı üç, altı. On bir artı altı, on yedi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.6,
+     14.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Mert soldan sağa gitti, bu yüzden yanıldı. Parantez yoksa çarpma ve bölme önce yapılır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.7,
+     22.8
+    ],
+    "lines": [
+     [
+      "E",
+      "Yedi maçta dört galibiyet, iki beraberlik, bir yenilgi. Galibiyet üç, beraberlik bir, yenilgi sıfır puan."
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.2,
+     28.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Dört çarpı üç, artı iki çarpı bir, artı bir çarpı sıfır. Sonuç kaç?"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.3,
+     6.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Dört çarpı üç, on iki. İki çarpı bir, iki. Bir çarpı sıfır, sıfır. Toplam on dört."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.0,
+     10.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Ve maç başlıyor! Kartallar, Turuncu Arılar'a karşı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.3,
+     15.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Bulut'tan topukla pas... Kenan kafayı vuruyor... Goooool!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.1,
+     18.5
+    ],
+    "lines": [
+     [
+      "M",
+      "Bu gol, Bulut'un pasıyla geldi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.9,
+     23.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Maç sona erdi: Kartallar bir, Turuncu Arılar sıfır! Üç puan daha!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.3,
+     3.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Puan tablosu güncellendi arkadaşlar!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.5,
+     10.2
+    ],
+    "lines": [
+     [
+      "R",
+      "Güzel oynadınız. Ama tablonun en üstünde kim var, görüyor musunuz? Görüşürüz Kartallar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.6,
+     14.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Haftaya Yerli Malı Haftası! Sınıfta büyük sergi var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.0,
+     18.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Gelecek bölümde! Şampiyonluk Yolu devam ediyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

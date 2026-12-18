@@ -1,0 +1,291 @@
+{
+ "story": "mat514",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "R": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
+  },
+  "C": {
+   "name": "Tribün",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     11.5,
+     17.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Merhaba arkadaşlar! Teneffüs zili çaldı ve büyük ip atlama yarışması başlıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.9,
+     21.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Yirmi denemenin on beşinde hiç takılmadım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.5,
+     26.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Ben on iki denemenin onunda takılmadım. Yani ben kazandım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     26.4,
+     28.6
+    ],
+    "lines": [
+     [
+      "B",
+      "Hayır, ben daha çok atladım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     29.0,
+     32.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Sizce kim daha başarılı? Bulut mu, Kenan mı?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.3,
+     7.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Kesirleri karşılaştırmak için önce sadeleştirelim. Bulut'un sonucu yirmide on beş, yani dörtte üç."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.2,
+     15.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Kenan'ınki on ikide on, yani altıda beş. Ortak payda on iki olursa: on ikide dokuz ile on ikide on."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.2,
+     19.4
+    ],
+    "lines": [
+     [
+      "N",
+      "On, dokuzdan büyük. Bu turu Kenan kazandı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.8,
+     21.4
+    ],
+    "lines": [
+     [
+      "M",
+      "Gördün mü!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.8,
+     24.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Tamam, ama final turu daha bitmedi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.9,
+     32.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Benim sonucum şeritte: beş parçanın dördü, yani beşte dört. Mert'inki sayı doğrusunda üçte iki."
+     ]
+    ]
+   },
+   {
+    "at": [
+     32.6,
+     36.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Dört sonucu küçükten büyüğe sıralayabilir misiniz?"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.3,
+     8.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Üçte iki, dörtte üç, beşte dört, altıda beş. Hepsinde bütüne bir parça eksik; parça küçüldükçe kesir büyüyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.1,
+     13.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Final turu! Bulut ve Kenan aynı ipte, birlikte atlıyorlar!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.0,
+     17.3
+    ],
+    "lines": [
+     [
+      "E",
+      "Yirmi, yirmi bir, yirmi iki... Okul rekoru!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.7,
+     19.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Kazanan kesir değil, takım!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.3,
+     3.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Rekor kırıldı arkadaşlar! Yorumlar yağıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.0,
+     8.1
+    ],
+    "lines": [
+     [
+      "R",
+      "İp atlamada iyisiniz, ama sahada görüşürüz Kartallar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.5,
+     14.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir de sır var: Öğretmenler Günü için gizli bir sürpriz hazırlanıyor. Şşş!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.6,
+     18.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Gelecek bölümde! Şampiyonluk Yolu devam ediyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

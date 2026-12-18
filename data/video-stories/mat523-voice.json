@@ -1,0 +1,288 @@
+{
+ "story": "mat523",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "R": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
+  },
+  "C": {
+   "name": "Tribün",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     11.5,
+     20.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Merhaba arkadaşlar! Bugün Yerli Malı Haftası. Sınıfımızda Giresun fındığı, Malatya kayısısı, Aydın inciri var!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.4,
+     27.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Kayısıları tabaklara bir kurala göre diziyorum: birinci tabakta bir, ikincide üç, üçüncüde beş."
+     ]
+    ]
+   },
+   {
+    "at": [
+     28.1,
+     30.5
+    ],
+    "lines": [
+     [
+      "M",
+      "Kuantum! O kayısıyı geri getir!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     30.9,
+     36.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Bir tabakta kayısı eksik. Hangi tabak olduğunu kuraldan bulabiliriz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     36.5,
+     39.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Bu örüntünün kuralı ne olabilir?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.3,
+     7.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Her tabakta bir öncekinden iki fazla kayısı var. Kural: adım sayısının iki katının bir eksiği."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.9,
+     16.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Beşinci tabakta beş çarpı iki, on; bir eksiği dokuz. Ama burada sekiz var. Kuantum'un kaçırdığı kayısı bu tabaktan!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.1,
+     19.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Peki sergide on tabak olsaydı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.8,
+     22.3
+    ],
+    "lines": [
+     [
+      "K",
+      "Onuncu tabakta kaç kayısı olurdu?"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.3,
+     3.5
+    ],
+    "lines": [
+     [
+      "N",
+      "On çarpı iki, yirmi; bir eksiği on dokuz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.9,
+     9.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Şimdi de fındıklarla şekil örüntüsü! Her adımda üçgen bir sıra büyüyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.8,
+     12.3
+    ],
+    "lines": [
+     [
+      "B",
+      "Son adımı birlikte koyalım Kenan!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.7,
+     15.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Sergimiz tamamlandı! Herkes alkışlıyor!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.3,
+     5.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Yorumlar yağıyor! Kayısıyı kim yedi diye soranlar var, cevap belli!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.9,
+     10.2
+    ],
+    "lines": [
+     [
+      "R",
+      "Bizim sınıf da sergi yaptı, bizim örüntümüz daha uzundu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.6,
+     16.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Çocuklar, bir duyuru: Teknofest okul yarışmasına başvurular yarın bitiyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.7,
+     20.3
+    ],
+    "lines": [
+     [
+      "K",
+      "Gelecek bölümde! Şampiyonluk Yolu devam ediyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "yerli-puck": [
+   "C:Puck",
+   "Yerli malı, yurdun malı!"
+  ],
+  "yerli-fenrir": [
+   "C:Fenrir",
+   "Yerli malı, yurdun malı!"
+  ],
+  "yerli-achird": [
+   "C:Achird",
+   "Yerli malı, yurdun malı!"
+  ],
+  "yerli-orus": [
+   "C:Orus",
+   "Yerli malı, yurdun malı!"
+  ],
+  "yerli-leda": [
+   "C:Leda",
+   "Yerli malı, yurdun malı!"
+  ],
+  "yerli-kore": [
+   "C:Kore",
+   "Yerli malı, yurdun malı!"
+  ],
+  "yerli-aoede": [
+   "C:Aoede",
+   "Yerli malı, yurdun malı!"
+  ],
+  "yerli-sadachbia": [
+   "C:Sadachbia",
+   "Yerli malı, yurdun malı!"
+  ]
+ }
+}

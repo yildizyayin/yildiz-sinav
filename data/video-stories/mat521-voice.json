@@ -1,0 +1,300 @@
+{
+ "story": "mat521",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "R": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
+  },
+  "C": {
+   "name": "Tribün",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     11.5,
+     20.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Merhaba arkadaşlar, sessiz olun! Bugün yirmi dört Kasım, Öğretmenler Günü. Nibiru Hoca'ya sürpriz hazırlıyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.4,
+     23.8
+    ],
+    "lines": [
+     [
+      "B",
+      "Hediye kutularını bu eski terazide tartalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.2,
+     30.9
+    ],
+    "lines": [
+     [
+      "M",
+      "Sol kefede üç kutu ve beş kiloluk ağırlık var, sağ kefede on yedi kilo. Terazi dengede!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     31.3,
+     34.5
+    ],
+    "lines": [
+     [
+      "M",
+      "Şimdi iki kefeden de beş kiloyu alıyorum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     34.9,
+     39.4
+    ],
+    "lines": [
+     [
+      "B",
+      "Ben de yalnızca sol kefeden alıyorum... Aa, terazi bozuldu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     39.8,
+     43.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Her iki kefeden aynı ağırlığı alırsak denge ne olur?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.3,
+     9.2
+    ],
+    "lines": [
+     [
+      "E",
+      "İki kefeden de aynı ağırlığı alınca terazi dengede kaldı. Eşitliğin iki yanına aynı işlemi yaparsak eşitlik korunur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.6,
+     13.8
+    ],
+    "lines": [
+     [
+      "E",
+      "Şimdi sol kefede üç kutu, sağ kefede on iki kilo kaldı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.2,
+     17.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Peki bir kutu kaç kilo? Hesaplayın bakalım!"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.3,
+     5.1
+    ],
+    "lines": [
+     [
+      "E",
+      "On iki kiloyu üç kutuya eşit paylaştırırsak her kutu dört kilo."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.5,
+     9.7
+    ],
+    "lines": [
+     [
+      "B",
+      "Çikolatalar da hazır: yirmi beş çarpı dört çarpı yedi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.1,
+     17.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Önce yirmi beş ile dördü çarparsam yüz eder. Yüz çarpı yedi, yedi yüz! Akıldan bile yapılır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.6,
+     19.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Şşş, Nibiru Hoca geliyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.9,
+     25.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Çocuklar... Bu terazideki en ağır şey sizin sevginiz. Teşekkür ederim."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.3,
+     3.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Arkadaşlar, Nibiru Hoca'nın gözleri doldu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.9,
+     9.6
+    ],
+    "lines": [
+     [
+      "R",
+      "Biz de öğretmenlerimize pasta yaptık. Ama haftaya sahada başka tatlar var!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.0,
+     15.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Lig fikstürü açıklandı: Kartallar'ın sıradaki rakibi Turuncu Arılar!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.6,
+     19.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Gelecek bölümde! Şampiyonluk Yolu devam ediyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "ogretmen-puck": [
+   "C:Puck",
+   "Öğretmenler Gününüz kutlu olsun!"
+  ],
+  "ogretmen-fenrir": [
+   "C:Fenrir",
+   "Öğretmenler Gününüz kutlu olsun!"
+  ],
+  "ogretmen-achird": [
+   "C:Achird",
+   "Öğretmenler Gününüz kutlu olsun!"
+  ],
+  "ogretmen-orus": [
+   "C:Orus",
+   "Öğretmenler Gününüz kutlu olsun!"
+  ],
+  "ogretmen-leda": [
+   "C:Leda",
+   "Öğretmenler Gününüz kutlu olsun!"
+  ],
+  "ogretmen-kore": [
+   "C:Kore",
+   "Öğretmenler Gününüz kutlu olsun!"
+  ],
+  "ogretmen-aoede": [
+   "C:Aoede",
+   "Öğretmenler Gününüz kutlu olsun!"
+  ],
+  "ogretmen-sadachbia": [
+   "C:Sadachbia",
+   "Öğretmenler Gününüz kutlu olsun!"
+  ]
+ }
+}
