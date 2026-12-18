@@ -1,0 +1,458 @@
+{
+ "story": "mat514b",
+ "voices": {
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "Y": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "X": {
+   "name": "5-A",
+   "voice": "Orus",
+   "style": ""
+  },
+  "C": {
+   "name": "Bahçe",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     22.5,
+     31.3
+    ],
+    "lines": [
+     [
+      "K",
+      "Merhaba arkadaşlar! Ben Kaan. ANUNEX Ortaokulu'nun bahçesinden canlı yayındayız. Bugün büyük gün: ip atlama finali!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     31.8,
+     41.3
+    ],
+    "lines": [
+     [
+      "E",
+      "Finalde 5-A'dan Zeynep, 5-B'den Defne yarışıyor! Her yarışmacı birkaç kez deniyor, takılmadan atladığı denemeleri sayıyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     41.8,
+     46.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Zeynep başlıyor... Yirmi denemenin on beşinde hiç takılmadı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     46.9,
+     51.3
+    ],
+    "lines": [
+     [
+      "E",
+      "Şimdi sıra Defne'de... On iki denemenin onunda takılmadı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     51.8,
+     54.9
+    ],
+    "lines": [
+     [
+      "X",
+      "On beş, ondan büyük! Kazandık! Kazandık!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     55.4,
+     57.7
+    ],
+    "lines": [
+     [
+      "Y",
+      "Ama... deneme sayıları farklı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     58.2,
+     62.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Durun! Can haklı olabilir. Hadi birlikte bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     62.5,
+     66.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Sizce kim daha başarılı? Zeynep mi, Defne mi?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.3,
+     5.6
+    ],
+    "lines": [
+     [
+      "A",
+      "Zeynep'in sonucu yirmide on beş. İkisini de beşe bölersek, dörtte üç."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.1,
+     10.1
+    ],
+    "lines": [
+     [
+      "Y",
+      "Defne'ninki on ikide on. İkiye bölersek, altıda beş."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.6,
+     14.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Paydaları eşitleyelim. On ikide dokuz ve on ikide on."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.2,
+     18.7
+    ],
+    "lines": [
+     [
+      "Y",
+      "On, dokuzdan büyük. Yani Defne daha başarılı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.2,
+     25.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika bir keşif çocuklar. Sadece sayıya değil, bütüne göre bakmak gerekir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.5,
+     30.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Diğer sınıfların sonuçları da geldi: 5-C beşte dört, 5-D üçte iki."
+     ]
+    ]
+   },
+   {
+    "at": [
+     31.1,
+     34.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Dört sonucu küçükten büyüğe sıralayabilir misiniz?"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.3,
+     8.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Üçte iki, dörtte üç, beşte dört, altıda beş. Hepsinde bütüne bir parça eksik; parça küçüldükçe kesir büyüyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.2,
+     12.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Sonuçlar açıklandı! Birinci, 5-B'den Defne!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.0,
+     16.0
+    ],
+    "lines": [
+     [
+      "Z",
+      "Tebrikler Defne. Gerçekten çok iyiydin."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.5,
+     20.8
+    ],
+    "lines": [
+     [
+      "D",
+      "Sen de harikaydın Zeynep. Haftaya birlikte çalışalım mı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.3,
+     23.5
+    ],
+    "lines": [
+     [
+      "A",
+      "Bu keşif Can'ındı arkadaşlar!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.0,
+     27.7
+    ],
+    "lines": [
+     [
+      "Y",
+      "Teşekkürler... Bu sınıfta olduğum için mutluyum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     28.2,
+     32.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Ve şimdi herkes aynı ipte! Bütün sınıflar birlikte atlıyor!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.3,
+     2.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Yorumlar yağıyor arkadaşlar!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.0,
+     7.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Haftaya Öğretmenler Günü var... Ama bu bir sır. Şşş!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.5,
+     11.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Gelecek bölümde! Şampiyonluk Yolu devam ediyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "zeynep-puck": [
+   "C:Puck",
+   "Zey-nep! Zey-nep!"
+  ],
+  "defne-puck": [
+   "C:Puck",
+   "Def-ne! Def-ne!"
+  ],
+  "gulme-puck": [
+   "C:Puck",
+   "Ha ha ha ha!"
+  ],
+  "zeynep-fenrir": [
+   "C:Fenrir",
+   "Zey-nep! Zey-nep!"
+  ],
+  "defne-fenrir": [
+   "C:Fenrir",
+   "Def-ne! Def-ne!"
+  ],
+  "gulme-fenrir": [
+   "C:Fenrir",
+   "Ha ha ha ha!"
+  ],
+  "zeynep-achird": [
+   "C:Achird",
+   "Zey-nep! Zey-nep!"
+  ],
+  "defne-achird": [
+   "C:Achird",
+   "Def-ne! Def-ne!"
+  ],
+  "gulme-achird": [
+   "C:Achird",
+   "Ha ha ha ha!"
+  ],
+  "zeynep-orus": [
+   "C:Orus",
+   "Zey-nep! Zey-nep!"
+  ],
+  "defne-orus": [
+   "C:Orus",
+   "Def-ne! Def-ne!"
+  ],
+  "gulme-orus": [
+   "C:Orus",
+   "Ha ha ha ha!"
+  ],
+  "zeynep-leda": [
+   "C:Leda",
+   "Zey-nep! Zey-nep!"
+  ],
+  "defne-leda": [
+   "C:Leda",
+   "Def-ne! Def-ne!"
+  ],
+  "gulme-leda": [
+   "C:Leda",
+   "Ha ha ha ha!"
+  ],
+  "zeynep-kore": [
+   "C:Kore",
+   "Zey-nep! Zey-nep!"
+  ],
+  "defne-kore": [
+   "C:Kore",
+   "Def-ne! Def-ne!"
+  ],
+  "gulme-kore": [
+   "C:Kore",
+   "Ha ha ha ha!"
+  ],
+  "zeynep-aoede": [
+   "C:Aoede",
+   "Zey-nep! Zey-nep!"
+  ],
+  "defne-aoede": [
+   "C:Aoede",
+   "Def-ne! Def-ne!"
+  ],
+  "gulme-aoede": [
+   "C:Aoede",
+   "Ha ha ha ha!"
+  ],
+  "zeynep-sadachbia": [
+   "C:Sadachbia",
+   "Zey-nep! Zey-nep!"
+  ],
+  "defne-sadachbia": [
+   "C:Sadachbia",
+   "Def-ne! Def-ne!"
+  ],
+  "gulme-sadachbia": [
+   "C:Sadachbia",
+   "Ha ha ha ha!"
+  ]
+ }
+}
