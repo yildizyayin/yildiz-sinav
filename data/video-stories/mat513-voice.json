@@ -1,0 +1,288 @@
+{
+ "story": "mat513",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "R": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
+  },
+  "C": {
+   "name": "Tribün",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     11.5,
+     17
+    ],
+    "lines": [
+     [
+      "K",
+      "Merhaba arkadaşlar! Bugün yirmi dokuz Ekim, Cumhuriyet Bayramı! Akşam fener alayı var ve biz tam yirmi dört fener hazırladık!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.2,
+     20
+    ],
+    "lines": [
+     [
+      "B",
+      "Kırmızılar benden! Dokuz tane kırmızı fener astım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.2,
+     23.5
+    ],
+    "lines": [
+     [
+      "M",
+      "Beyazlar da benden! Kuantum, ipi bırak!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     27,
+     30
+    ],
+    "lines": [
+     [
+      "K",
+      "Sizce kırmızı fenerler, bütün fenerlerin kaçta kaçı?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.3,
+     6
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynı durumu dört farklı şekilde gösterelim. Önce fenerleri üçerli gruplara ayıralım: sekiz grup var, üçü kırmızı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.2,
+     12
+    ],
+    "lines": [
+     [
+      "N",
+      "Yani yirmi dörtte dokuz, sadeleşince sekizde üç. Sekiz dilime bölünmüş bir dairede de üç dilim kırmızı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.2,
+     18
+    ],
+    "lines": [
+     [
+      "N",
+      "Sayı doğrusunda sıfır ile bir arasını sekiz eşit parçaya böleriz. Üçüncü çizgi, sekizde üç."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.5,
+     23
+    ],
+    "lines": [
+     [
+      "E",
+      "Alay bir kilometrelik yolu yürüyecek. Şimdiye kadar yolun dörtte üçünü yürüdük!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.2,
+     27
+    ],
+    "lines": [
+     [
+      "K",
+      "Bu nokta sayı doğrusunda nerede? Bakalım bulabilecek misiniz?"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.3,
+     5
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıfır ile bir arasını dört eşit parçaya böldük. Üçüncü çizgi, dörtte üç."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6,
+     10
+    ],
+    "lines": [
+     [
+      "E",
+      "Ve fener alayı başlıyor! Yüzlerce fener, tek bir kalp!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14,
+     18
+    ],
+    "lines": [
+     [
+      "E",
+      "Bakın gökyüzüne! Fenerler bayrağımızı oluşturuyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24,
+     27
+    ],
+    "lines": [
+     [
+      "B",
+      "Bu geceyi hiç unutmayacağım."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     3.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Yorumlar yağıyor! Teşekkürler arkadaşlar!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4,
+     9.5
+    ],
+    "lines": [
+     [
+      "R",
+      "Güzeldi Kartallar, ama bizim fenerler daha parlaktı! Haftaya ip atlamada görüşürüz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10,
+     13.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Haftaya teneffüste büyük ip atlama yarışması var. Kim daha iyi atlayacak?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.8,
+     16
+    ],
+    "lines": [
+     [
+      "K",
+      "Gelecek bölümde! Şampiyonluk Yolu devam ediyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "cumhuriyet-puck": [
+   "C:Puck",
+   "Yaşasın Cumhuriyet!"
+  ],
+  "cumhuriyet-fenrir": [
+   "C:Fenrir",
+   "Yaşasın Cumhuriyet!"
+  ],
+  "cumhuriyet-achird": [
+   "C:Achird",
+   "Yaşasın Cumhuriyet!"
+  ],
+  "cumhuriyet-orus": [
+   "C:Orus",
+   "Yaşasın Cumhuriyet!"
+  ],
+  "cumhuriyet-leda": [
+   "C:Leda",
+   "Yaşasın Cumhuriyet!"
+  ],
+  "cumhuriyet-kore": [
+   "C:Kore",
+   "Yaşasın Cumhuriyet!"
+  ],
+  "cumhuriyet-aoede": [
+   "C:Aoede",
+   "Yaşasın Cumhuriyet!"
+  ],
+  "cumhuriyet-sadachbia": [
+   "C:Sadachbia",
+   "Yaşasın Cumhuriyet!"
+  ]
+ }
+}
