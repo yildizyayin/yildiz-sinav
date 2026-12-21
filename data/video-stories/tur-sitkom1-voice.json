@@ -1,0 +1,401 @@
+{
+ "story": "tur-sitkom1",
+ "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "Y": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "C": {
+   "name": "Sınıf",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     14.7
+    ],
+    "lines": [
+     [
+      "O",
+      "Günaydın çocuklar! Bugün çok eğlenceli bir konumuz var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.4,
+     21.8
+    ],
+    "lines": [
+     [
+      "Z",
+      "Günaydın öğretmenim! Kusura bakmayın, koşa koşa geldim. Ayaklarıma kara sular indi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.5,
+     28.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Kara sular mı? Dur Zeynep, kıpırdama! Hemen kova ile paspas getiriyorum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     28.7,
+     32.5
+    ],
+    "lines": [
+     [
+      "Z",
+      "Ali, ayağımda su yok! Çok yoruldum demek istedim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     33.2,
+     39.7
+    ],
+    "lines": [
+     [
+      "O",
+      "Ali, teneffüste de kulak misafiri olma, olur mu? Biz öğretmenler toplantı yapacağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     40.4,
+     42.1
+    ],
+    "lines": [
+     [
+      "A",
+      "Tamam öğretmenim, söz!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     7.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Kulak misafiri olmayacağım... Ama misafir gibi kibarca dinlemek ayıp olmaz herhalde."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.7,
+     13.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Hmm, kapının arkasında bir şey duyamıyorum. Kulağımı biraz daha yaklaştırayım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.4,
+     17.0
+    ],
+    "lines": [
+     [
+      "O",
+      "Ali? Kapının önünde ne yapıyorsun?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.7,
+     22.2
+    ],
+    "lines": [
+     [
+      "A",
+      "Kulak misafiriyim öğretmenim! Ama çok kibar bir misafirim!"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     4.6
+    ],
+    "lines": [
+     [
+      "D",
+      "Robotumun parçası hâlâ gelmedi. Gözüm yollarda kaldı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.3,
+     10.5
+    ],
+    "lines": [
+     [
+      "A",
+      "Gözlerin yolda mı kaldı? Dur, hemen bulurum! Hangi yolda kaybettin?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.2,
+     15.4
+    ],
+    "lines": [
+     [
+      "T",
+      "Ali, bak! Can bugün çok mutlu. Ağzı kulaklarına vardı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.1,
+     19.6
+    ],
+    "lines": [
+     [
+      "A",
+      "Gerçekten mi? Cetvelim burada, hemen ölçeyim!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.3,
+     24.3
+    ],
+    "lines": [
+     [
+      "Y",
+      "Ali, sadece gülümsüyorum. Ağzım yerinde, merak etme."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.0,
+     28.8
+    ],
+    "lines": [
+     [
+      "L",
+      "Ali, deyimleri hep kelimesi kelimesine anlıyorsun!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     10.7
+    ],
+    "lines": [
+     [
+      "O",
+      "Çocuklar, deyimler en az iki kelimeden oluşan, kalıplaşmış sözlerdir. Çoğu zaman gerçek anlamında değil, mecaz anlamında kullanılır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.4,
+     21.6
+    ],
+    "lines": [
+     [
+      "O",
+      "Ayaklarıma kara sular indi, çok yoruldum demek. Gözüm yollarda kaldı, çok bekledim demek. Ağzı kulaklarına vardı, çok sevindi demek."
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.3,
+     27.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Yani bugün hep yanlış anladım. Kafamdan kaynar sular döküldü!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     27.7,
+     31.5
+    ],
+    "lines": [
+     [
+      "O",
+      "İşte şimdi doğru kullandın Ali! Çok utandım demek."
+     ]
+    ]
+   },
+   {
+    "at": [
+     32.2,
+     36.3
+    ],
+    "lines": [
+     [
+      "A",
+      "Anlamadığımda soracağım. Bu ders kulağıma küpe olsun!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     37.0,
+     38.6
+    ],
+    "lines": [
+     [
+      "C",
+      "Bravo Ali!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "sitkom-puck": [
+   "C:Puck",
+   "5-A'da Bir Gün!"
+  ],
+  "sitkom-fenrir": [
+   "C:Fenrir",
+   "5-A'da Bir Gün!"
+  ],
+  "sitkom-achird": [
+   "C:Achird",
+   "5-A'da Bir Gün!"
+  ],
+  "sitkom-orus": [
+   "C:Orus",
+   "5-A'da Bir Gün!"
+  ],
+  "sitkom-leda": [
+   "C:Leda",
+   "5-A'da Bir Gün!"
+  ],
+  "sitkom-kore": [
+   "C:Kore",
+   "5-A'da Bir Gün!"
+  ],
+  "sitkom-aoede": [
+   "C:Aoede",
+   "5-A'da Bir Gün!"
+  ],
+  "sitkom-sadachbia": [
+   "C:Sadachbia",
+   "5-A'da Bir Gün!"
+  ],
+  "sitkom-despina": [
+   "C:Despina",
+   "5-A'da Bir Gün!"
+  ],
+  "sitkom-algieba": [
+   "C:Algieba",
+   "5-A'da Bir Gün!"
+  ],
+  "bravo-puck": [
+   "C:Puck",
+   "Bravo Ali!"
+  ],
+  "bravo-fenrir": [
+   "C:Fenrir",
+   "Bravo Ali!"
+  ],
+  "bravo-achird": [
+   "C:Achird",
+   "Bravo Ali!"
+  ],
+  "bravo-orus": [
+   "C:Orus",
+   "Bravo Ali!"
+  ],
+  "bravo-leda": [
+   "C:Leda",
+   "Bravo Ali!"
+  ],
+  "bravo-kore": [
+   "C:Kore",
+   "Bravo Ali!"
+  ],
+  "bravo-aoede": [
+   "C:Aoede",
+   "Bravo Ali!"
+  ],
+  "bravo-sadachbia": [
+   "C:Sadachbia",
+   "Bravo Ali!"
+  ],
+  "bravo-despina": [
+   "C:Despina",
+   "Bravo Ali!"
+  ],
+  "bravo-algieba": [
+   "C:Algieba",
+   "Bravo Ali!"
+  ]
+ }
+}
