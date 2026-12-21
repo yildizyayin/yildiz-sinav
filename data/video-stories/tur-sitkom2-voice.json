@@ -1,0 +1,332 @@
+{
+ "story": "tur-sitkom2",
+ "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "Y": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "C": {
+   "name": "Sınıf",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     14.9
+    ],
+    "lines": [
+     [
+      "T",
+      "Günaydın ANUNEX! Okul radyosundan ben Mete, bildiriyorum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.6,
+     20.5
+    ],
+    "lines": [
+     [
+      "O",
+      "Mete, duyuruyu aynen oku. İpuçlarını değiştirme, bu bir bilmece."
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.2,
+     26.7
+    ],
+    "lines": [
+     [
+      "T",
+      "Dikkat dikkat! Bugün öğle arasında bahçede bir doğum günü kutlaması var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     27.4,
+     35.5
+    ],
+    "lines": [
+     [
+      "T",
+      "Doğum günü sahibi dört ayaklı, bıyıklı ve balığa bayılan bir arkadaşımız. Ona sevdiği bir hediye getirin!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Dört ayaklı mı? Kesin sandalyenin doğum günü! Ona yumuşacık bir minder götüreyim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.4,
+     12.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Bıyıklı... Kenan, babanın bıyığı var! Babanın doğum günü mü yoksa?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.2,
+     15.9
+    ],
+    "lines": [
+     [
+      "M",
+      "Hayır Bulut, babam okulda değil ki!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.6,
+     20.4
+    ],
+    "lines": [
+     [
+      "D",
+      "Ben robot köpeğimi götüreceğim. O da dört ayaklı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.1,
+     27.2
+    ],
+    "lines": [
+     [
+      "L",
+      "Durun! Tek bir ipucuna bakarsak yanılırız. Bütün ipuçlarını birlikte düşünelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     27.9,
+     33.5
+    ],
+    "lines": [
+     [
+      "L",
+      "Dört ayaklı, bıyıklı ve balığa bayılıyor. Hepsi aynı anda kimi anlatıyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     34.2,
+     35.8
+    ],
+    "lines": [
+     [
+      "Y",
+      "Miyav..."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     7.0
+    ],
+    "lines": [
+     [
+      "O",
+      "Aferin Elif, aferin Can! İpuçlarını birleştirip sonuca ulaşmaya çıkarım yapmak denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.7,
+     12.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Minderimi yine de getirdim. Bakın, Kuantum'a yatak oldu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.7,
+     16.5
+    ],
+    "lines": [
+     [
+      "D",
+      "Robot köpeğim de Kuantum'la oynuyor. Herkes mutlu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.2,
+     19.4
+    ],
+    "lines": [
+     [
+      "O",
+      "Haydi çocuklar, hep birlikte!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.1,
+     25.4
+    ],
+    "lines": [
+     [
+      "T",
+      "Okul radyosundan Mete bildirdi. Bir sonraki bilmecede görüşmek üzere!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "kuantum-puck": [
+   "C:Puck",
+   "Kuantum!"
+  ],
+  "kuantum-fenrir": [
+   "C:Fenrir",
+   "Kuantum!"
+  ],
+  "kuantum-achird": [
+   "C:Achird",
+   "Kuantum!"
+  ],
+  "kuantum-orus": [
+   "C:Orus",
+   "Kuantum!"
+  ],
+  "kuantum-leda": [
+   "C:Leda",
+   "Kuantum!"
+  ],
+  "kuantum-kore": [
+   "C:Kore",
+   "Kuantum!"
+  ],
+  "kuantum-aoede": [
+   "C:Aoede",
+   "Kuantum!"
+  ],
+  "kuantum-sadachbia": [
+   "C:Sadachbia",
+   "Kuantum!"
+  ],
+  "kuantum-despina": [
+   "C:Despina",
+   "Kuantum!"
+  ],
+  "kuantum-algieba": [
+   "C:Algieba",
+   "Kuantum!"
+  ],
+  "iyikidogdun-puck": [
+   "C:Puck",
+   "İyi ki doğdun Kuantum!"
+  ],
+  "iyikidogdun-fenrir": [
+   "C:Fenrir",
+   "İyi ki doğdun Kuantum!"
+  ],
+  "iyikidogdun-achird": [
+   "C:Achird",
+   "İyi ki doğdun Kuantum!"
+  ],
+  "iyikidogdun-orus": [
+   "C:Orus",
+   "İyi ki doğdun Kuantum!"
+  ],
+  "iyikidogdun-leda": [
+   "C:Leda",
+   "İyi ki doğdun Kuantum!"
+  ],
+  "iyikidogdun-kore": [
+   "C:Kore",
+   "İyi ki doğdun Kuantum!"
+  ],
+  "iyikidogdun-aoede": [
+   "C:Aoede",
+   "İyi ki doğdun Kuantum!"
+  ],
+  "iyikidogdun-sadachbia": [
+   "C:Sadachbia",
+   "İyi ki doğdun Kuantum!"
+  ],
+  "iyikidogdun-despina": [
+   "C:Despina",
+   "İyi ki doğdun Kuantum!"
+  ],
+  "iyikidogdun-algieba": [
+   "C:Algieba",
+   "İyi ki doğdun Kuantum!"
+  ]
+ }
+}
