@@ -1,0 +1,354 @@
+{
+ "story": "mat513b",
+ "voices": {
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "Y": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "C": {
+   "name": "Bahçe",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     12.5,
+     21.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Merhaba arkadaşlar! Bugün yirmi dokuz Ekim, Cumhuriyet Bayramı! Okul bahçesindeyiz ve birazdan fener alayı başlıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.9,
+     30.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Her sınıf yirmi dört fener hazırladı ve hepsinde dokuz fener kırmızı. Sınıflar bunu kendi afişlerinde gösteriyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     31.1,
+     37.4
+    ],
+    "lines": [
+     [
+      "A",
+      "Bizim afişimize bakın! Pastamızın kırmızı dilimleri kocaman. En çok kırmızı bizde!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     37.9,
+     42.1
+    ],
+    "lines": [
+     [
+      "D",
+      "Hayır, bizim şeridimiz daha uzun. Kırmızı en çok bizde!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     42.6,
+     47.1
+    ],
+    "lines": [
+     [
+      "T",
+      "Bizim sayı doğrumuzdaki nokta daha ileride. Kazanan biziz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     47.6,
+     50.0
+    ],
+    "lines": [
+     [
+      "L",
+      "Bir dakika... Ya hepsi aynıysa?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     50.5,
+     55.5
+    ],
+    "lines": [
+     [
+      "K",
+      "5-D afişine yirmi dörtte dokuz yazmış. Sizce bu hangi kesre eşit?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.3,
+     7.1
+    ],
+    "lines": [
+     [
+      "L",
+      "Fenerleri üçerli gruplara ayıralım. Yirmi dört fener, sekiz grup. Kırmızılar tam üç grup."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.6,
+     13.3
+    ],
+    "lines": [
+     [
+      "Y",
+      "Yani yirmi dörtte dokuz, sekizde üç. Pastada da sekiz dilimin üçü kırmızı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.8,
+     22.1
+    ],
+    "lines": [
+     [
+      "L",
+      "Şeritte de sekiz parçanın üçü. Sayı doğrusunda da sıfır ile bir arası sekize bölünmüş, nokta üçüncü çizgide."
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.6,
+     27.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Farklı gösterimler, aynı kesir. Hepiniz haklıydınız çocuklar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     27.8,
+     33.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Alay bir kilometrelik yolu yürüyecek. Şimdiye kadar yolun dörtte üçünü yürüdük!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     34.4,
+     39.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Sekiz eşit parçaya bölünmüş yolda bu nokta hangisi? Bulabilecek misiniz?"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.3,
+     6.1
+    ],
+    "lines": [
+     [
+      "L",
+      "Sekizde altı ile dörtte üç aynı yer. İki küçük parça, bir büyük parça eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.6,
+     11.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Ve fener alayı başlıyor! Bütün sınıflar artık yan yana yürüyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.9,
+     15.1
+    ],
+    "lines": [
+     [
+      "A",
+      "Defne, kusura bakma. Hepimizinki aynıymış."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.6,
+     18.8
+    ],
+    "lines": [
+     [
+      "D",
+      "Önemli değil Ali. Aynı bayrak, aynı kesir!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.3,
+     23.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Bakın gökyüzüne! Fenerler bayrağımızı oluşturuyor!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.3,
+     6.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Yorumlar yağıyor arkadaşlar! Kuantum fenerin içine girmiş, hayalet gibi geziyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.0,
+     11.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Haftaya Öğretmenler Günü var... Ama bu bir sır. Şşş!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.5,
+     14.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Gelecek bölümde! ANUNEX Sınıfı devam ediyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "anunex-sinifi-puck": [
+   "C:Puck",
+   "ANUNEX Sınıfı!"
+  ],
+  "anunex-sinifi-fenrir": [
+   "C:Fenrir",
+   "ANUNEX Sınıfı!"
+  ],
+  "anunex-sinifi-achird": [
+   "C:Achird",
+   "ANUNEX Sınıfı!"
+  ],
+  "anunex-sinifi-orus": [
+   "C:Orus",
+   "ANUNEX Sınıfı!"
+  ],
+  "anunex-sinifi-leda": [
+   "C:Leda",
+   "ANUNEX Sınıfı!"
+  ],
+  "anunex-sinifi-kore": [
+   "C:Kore",
+   "ANUNEX Sınıfı!"
+  ],
+  "anunex-sinifi-aoede": [
+   "C:Aoede",
+   "ANUNEX Sınıfı!"
+  ],
+  "anunex-sinifi-sadachbia": [
+   "C:Sadachbia",
+   "ANUNEX Sınıfı!"
+  ],
+  "anunex-sinifi-despina": [
+   "C:Despina",
+   "ANUNEX Sınıfı!"
+  ],
+  "anunex-sinifi-algieba": [
+   "C:Algieba",
+   "ANUNEX Sınıfı!"
+  ]
+ }
+}
