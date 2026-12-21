@@ -40,6 +40,16 @@
    "name": "Sınıf",
    "voice": "Puck",
    "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
   }
  },
  "scenes": {
@@ -231,7 +241,43 @@
    {
     "at": [
      25.0,
-     28.8
+     30.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Bulut yarınki maç yüzünden çok heyecanlı. Ayakları yere basmıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     30.7,
+     33.8
+    ],
+    "lines": [
+     [
+      "A",
+      "Uçuyor mu?! Bulut, in aşağı, düşeceksin!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     34.5,
+     38.2
+    ],
+    "lines": [
+     [
+      "B",
+      "Ali, yerdeyim! Kenan, çok mutluyum demek istedi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     38.9,
+     42.7
     ],
     "lines": [
      [
