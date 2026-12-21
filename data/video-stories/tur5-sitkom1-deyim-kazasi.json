@@ -1,0 +1,105 @@
+{
+ "id": "vstory_tur5_sitkom1_deyim",
+ "outcomeCode": "T.D.5.17",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "5-A'da Bir Gün 1: Deyim Kazası",
+ "summary": "Ali her deyimi gerçek anlamıyla anlıyor: kara sulara kova getiriyor, kulak misafiri olmak için kulağını kapıya dayıyor, Bulut'un uçtuğunu sanıyor. Leyla Öğretmen deyimlerin kalıplaşmış ve mecaz anlamlı sözler olduğunu anlatıyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-21",
+  "not": "evet güzel olmuş"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Deyim Kazası",
+    "media": "/video-hikaye/tur-sitkom1/s1.mp4",
+    "poster": "/video-hikaye/tur-sitkom1/s1.jpg",
+    "duration": 145.7,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 106.0,
+      "rewindTo": 61.8,
+      "kind": "CHOICE",
+      "prompt": "Mete \"Can'ın ağzı kulaklarına vardı\" dedi. Bu deyim ne anlama gelir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Çok sevinmek"
+        },
+        {
+         "key": "B",
+         "text": "Ağzı çok büyük olmak"
+        },
+        {
+         "key": "C",
+         "text": "Kulağı ağrımak"
+        },
+        {
+         "key": "D",
+         "text": "Çok konuşmak"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Çok sevinmek",
+      "explain": "Deyimler kelimelerin gerçek anlamıyla değil, mecaz anlamıyla kullanılır. 'Ağzı kulaklarına varmak' çok sevinmek demektir."
+     },
+     {
+      "id": "c2",
+      "at": 145.3,
+      "rewindTo": 106.2,
+      "kind": "CHOICE",
+      "prompt": "Hangi cümlede bir deyim kullanılmıştır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Ali kovayı sınıfa getirdi."
+        },
+        {
+         "key": "B",
+         "text": "Bu ders kulağıma küpe oldu."
+        },
+        {
+         "key": "C",
+         "text": "Defne kantinde simit aldı."
+        },
+        {
+         "key": "D",
+         "text": "Kapı birden açıldı."
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Bu ders kulağıma küpe oldu.",
+      "explain": "'Kulağına küpe olmak' kalıplaşmış, mecaz anlamlı bir sözdür; 'ders almak' demektir."
+     }
+    ],
+    "end": true
+   }
+  },
+  "reactions": {
+   "right": [
+    "/video-hikaye/nibiru/right1.mp3",
+    "/video-hikaye/nibiru/right2.mp3",
+    "/video-hikaye/nibiru/right3.mp3"
+   ],
+   "second": "/video-hikaye/nibiru/second.mp3",
+   "wrong": "/video-hikaye/nibiru/wrong.mp3",
+   "reveal": "/video-hikaye/nibiru/reveal.mp3",
+   "end": "/video-hikaye/nibiru/end.mp3"
+  }
+ }
+}
