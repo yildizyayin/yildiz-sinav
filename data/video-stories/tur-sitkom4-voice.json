@@ -1,0 +1,225 @@
+{
+ "story": "tur-sitkom4",
+ "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "Y": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "G": {
+   "name": "Babaanne",
+   "voice": "Gacrux",
+   "style": ""
+  },
+  "C": {
+   "name": "Sınıf",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     16.2
+    ],
+    "lines": [
+     [
+      "O",
+      "Çocuklar, kantin için afiş yarışması var. En güzel reklam afişi kazanacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.9,
+     22.3
+    ],
+    "lines": [
+     [
+      "A",
+      "Benim afişim hazır! Bu simit sizi uçurur! Bir ısırık, bir şampiyonluk!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.0,
+     26.9
+    ],
+    "lines": [
+     [
+      "B",
+      "Ben o simitten yedim Ali. Uçmadım ama karnım doydu."
+     ]
+    ]
+   },
+   {
+    "at": [
+     27.6,
+     31.8
+    ],
+    "lines": [
+     [
+      "D",
+      "Benimki de şöyle: Ayran içen herkes sınavdan yüz alır!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     32.5,
+     37.4
+    ],
+    "lines": [
+     [
+      "M",
+      "Dün iki ayran içtim, matematikten seksen aldım. Bu reklam bozuk!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.9
+    ],
+    "lines": [
+     [
+      "O",
+      "Reklamlar bizi ikna etmeye çalışır. Gerçek bilgiyi abartıdan ayırmayı öğrenmeliyiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.6,
+     13.4
+    ],
+    "lines": [
+     [
+      "L",
+      "Simit susamlıdır ve on liradır; bunlar gerçek bilgi. Sizi uçurur ise abartı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.1,
+     19.5
+    ],
+    "lines": [
+     [
+      "Y",
+      "Ben afişime sadece gerçekleri yazdım: taze meyve, altı lira, sağlıklı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.2,
+     23.7
+    ],
+    "lines": [
+     [
+      "T",
+      "Ama Can, senin afişin biraz sıkıcı olmadı mı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.4,
+     29.5
+    ],
+    "lines": [
+     [
+      "Z",
+      "Gerçeği de eğlenceli anlatabiliriz! Ali ile Can birlikte çalışsın."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     5.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Yeni afişimiz: Taze simit, on lira. Uçurmaz ama mutlu eder!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.7,
+     9.8
+    ],
+    "lines": [
+     [
+      "Y",
+      "Taze meyve, altı lira. Enerjin teneffüs boyu yerinde!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.5,
+     14.4
+    ],
+    "lines": [
+     [
+      "O",
+      "İkisi de hem doğru hem eğlenceli. Kazanan sizsiniz!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

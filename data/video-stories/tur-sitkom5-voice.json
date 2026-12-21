@@ -1,0 +1,242 @@
+{
+ "story": "tur-sitkom5",
+ "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "Y": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "G": {
+   "name": "Babaanne",
+   "voice": "Gacrux",
+   "style": ""
+  },
+  "C": {
+   "name": "Sınıf",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     16.7
+    ],
+    "lines": [
+     [
+      "Y",
+      "Babaannem Ankara'da yaşıyor. Ona bu haftayı anlatan bir sesli mesaj göndereceğim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.4,
+     28.6
+    ],
+    "lines": [
+     [
+      "Y",
+      "Babaanne, pazartesi sabah uyandım, dişlerimi fırçaladım, kahvaltıda iki zeytin yedim, sonra servise bindim, serviste Ali bir şaka yaptı, sonra..."
+     ]
+    ]
+   },
+   {
+    "at": [
+     29.3,
+     32.3
+    ],
+    "lines": [
+     [
+      "A",
+      "Can, bu mesaj şimdiden beş dakika oldu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     33.0,
+     35.5
+    ],
+    "lines": [
+     [
+      "Z",
+      "Babaannen dinlerken uyuyakalacak!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     7.1
+    ],
+    "lines": [
+     [
+      "O",
+      "Özetlerken önemli olayları seçer, ayrıntıları çıkarırız. Kim, ne yaptı, sonuç ne oldu?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.8,
+     10.8
+    ],
+    "lines": [
+     [
+      "L",
+      "Can, haftanın en önemli üç olayı neydi?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.5,
+     19.3
+    ],
+    "lines": [
+     [
+      "Y",
+      "Sınıfta yeni arkadaşlarım oldu. İp atlamada bir keşif yaptım. Bir de Kuantum'un doğum gününü kutladık."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.0,
+     23.1
+    ],
+    "lines": [
+     [
+      "B",
+      "İşte bu! Zeytinleri anlatmana gerek yok."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     10.3
+    ],
+    "lines": [
+     [
+      "Y",
+      "Babaanne, bu hafta yeni arkadaşlar edindim, ip atlamada bir keşif yaptım ve Kuantum'un doğum gününü kutladık. Seni çok özledim!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.0,
+     18.5
+    ],
+    "lines": [
+     [
+      "G",
+      "Canım torunum, kısa ama ne güzel anlatmışsın. Ben de seni çok özledim. Arkadaşlarına selam söyle!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.2,
+     22.5
+    ],
+    "lines": [
+     [
+      "M",
+      "Bize selam söyledi! Babaanne, aleykümselam!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "aww-puck": [
+   "C:Puck",
+   "Ooo, ne tatlı!"
+  ],
+  "aww-fenrir": [
+   "C:Fenrir",
+   "Ooo, ne tatlı!"
+  ],
+  "aww-achird": [
+   "C:Achird",
+   "Ooo, ne tatlı!"
+  ],
+  "aww-orus": [
+   "C:Orus",
+   "Ooo, ne tatlı!"
+  ],
+  "aww-leda": [
+   "C:Leda",
+   "Ooo, ne tatlı!"
+  ],
+  "aww-kore": [
+   "C:Kore",
+   "Ooo, ne tatlı!"
+  ],
+  "aww-aoede": [
+   "C:Aoede",
+   "Ooo, ne tatlı!"
+  ],
+  "aww-sadachbia": [
+   "C:Sadachbia",
+   "Ooo, ne tatlı!"
+  ],
+  "aww-despina": [
+   "C:Despina",
+   "Ooo, ne tatlı!"
+  ],
+  "aww-algieba": [
+   "C:Algieba",
+   "Ooo, ne tatlı!"
+  ]
+ }
+}

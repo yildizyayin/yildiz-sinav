@@ -1,0 +1,237 @@
+{
+ "story": "tur-sitkom3",
+ "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "Y": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "G": {
+   "name": "Babaanne",
+   "voice": "Gacrux",
+   "style": ""
+  },
+  "C": {
+   "name": "Sınıf",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     17.5
+    ],
+    "lines": [
+     [
+      "O",
+      "Bugün kütüphanedeyiz çocuklar. Her öykünün dört unsuru vardır: kişiler, yer, zaman ve olay."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.2,
+     22.7
+    ],
+    "lines": [
+     [
+      "D",
+      "Öğretmenim, Dede Korkut kitabı kayboldu! Sabah bu raftaydı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.4,
+     30.1
+    ],
+    "lines": [
+     [
+      "L",
+      "Dedektif Elif göreve hazır! Bunu bir öykü gibi çözelim: kim, nerede, ne zaman, ne oldu?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     30.8,
+     33.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Bence çok açık. Kitabı uzaylılar aldı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     34.4,
+     37.8
+    ],
+    "lines": [
+     [
+      "B",
+      "Ali, uzaylılar kütüphane kartı çıkaramaz ki!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     4.8
+    ],
+    "lines": [
+     [
+      "L",
+      "Birinci ipucu, zaman: kitap sabah saat dokuzda raftaydı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.5,
+     9.1
+    ],
+    "lines": [
+     [
+      "T",
+      "İkinci ipucu, yer: rafın önünde gri tüyler var!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.8,
+     16.3
+    ],
+    "lines": [
+     [
+      "Y",
+      "Üçüncü ipucu, olay: koridorda kitabın ayracı bulundu. Üstünde küçük pati izleri var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.0,
+     20.2
+    ],
+    "lines": [
+     [
+      "M",
+      "Gri tüy, pati izi... Ben birini tanıyorum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.9,
+     24.0
+    ],
+    "lines": [
+     [
+      "L",
+      "Kişiyi de bulduk sanırım. Hadi koridora!"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     5.0
+    ],
+    "lines": [
+     [
+      "L",
+      "İşte kahramanımız! Kuantum güneşte kitabın üstünde uyuyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.7,
+     13.5
+    ],
+    "lines": [
+     [
+      "O",
+      "Kişi Kuantum, yer kütüphane ve koridor, zaman sabah, olay da kayıp kitap. Az önce bir öykü yaşadınız!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.2,
+     17.4
+    ],
+    "lines": [
+     [
+      "A",
+      "Uzaylılar değilmiş yani... Biraz üzüldüm."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.1,
+     21.8
+    ],
+    "lines": [
+     [
+      "D",
+      "Ben de bu kitabın tamamını okumaya karar verdim."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}
