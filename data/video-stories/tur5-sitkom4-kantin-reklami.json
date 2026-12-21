@@ -1,0 +1,105 @@
+{
+ "id": "vstory_tur5_sitkom4_kantin",
+ "outcomeCode": "T.D.5.7",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "5-A'da Bir Gün 4: Kantin Reklamı",
+ "summary": "Kantin afişi yarışmasında 'Bu simit sizi uçurur!' ve 'Ayran içen 100 alır!' gibi abartılı sözler çıkıyor. Sınıf gerçek bilgiyi abartıdan ayırmayı öğreniyor; Ali ile Can doğru ve eğlenceli bir afiş yapıyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-21",
+  "not": "EVET BUNLARI KAZANIMLARA EKLEYEBİLİRSİN SEVDİM."
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Kantin Reklamı",
+    "media": "/video-hikaye/tur-sitkom4/s1.mp4",
+    "poster": "/video-hikaye/tur-sitkom4/s1.jpg",
+    "duration": 88.1,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 71.0,
+      "rewindTo": 39.2,
+      "kind": "CHOICE",
+      "prompt": "Hangisi abartılı bir reklam sözüdür?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Simit susamlıdır."
+        },
+        {
+         "key": "B",
+         "text": "Simit 10 TL'dir."
+        },
+        {
+         "key": "C",
+         "text": "Bu simit sizi uçurur!"
+        },
+        {
+         "key": "D",
+         "text": "Meyve 6 TL'dir."
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Bu simit sizi uçurur!",
+      "explain": "Simit kimseyi uçuramaz; bu söz ikna etmek için yapılmış bir abartıdır. Diğerleri gerçek bilgidir."
+     },
+     {
+      "id": "c2",
+      "at": 87.9,
+      "rewindTo": 71.2,
+      "kind": "CHOICE",
+      "prompt": "Reklam okurken gerçek bilgiyi abartıdan neden ayırmalıyız?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Reklamlar her zaman yalan söyler."
+        },
+        {
+         "key": "B",
+         "text": "Doğru karar verebilmek için."
+        },
+        {
+         "key": "C",
+         "text": "Afişler renkli olduğu için."
+        },
+        {
+         "key": "D",
+         "text": "Kantin kapanmasın diye."
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Doğru karar verebilmek için.",
+      "explain": "Reklamlar bizi ikna etmeye çalışır; gerçek bilgiye bakarak doğru karar veririz."
+     }
+    ],
+    "end": true
+   }
+  },
+  "reactions": {
+   "right": [
+    "/video-hikaye/nibiru/right1.mp3",
+    "/video-hikaye/nibiru/right2.mp3",
+    "/video-hikaye/nibiru/right3.mp3"
+   ],
+   "second": "/video-hikaye/nibiru/second.mp3",
+   "wrong": "/video-hikaye/nibiru/wrong.mp3",
+   "reveal": "/video-hikaye/nibiru/reveal.mp3",
+   "end": "/video-hikaye/nibiru/end.mp3"
+  }
+ }
+}

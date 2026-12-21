@@ -1,0 +1,105 @@
+{
+ "id": "vstory_tur5_sitkom6_nasreddin",
+ "outcomeCode": "T.D.5.16",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "5-A'da Bir Gün 6: Nasreddin Hoca Gösterisi",
+ "summary": "5-A, Nasreddin Hoca'nın 'Kazan doğurdu' fıkrasını sahneliyor; anlatıcı da Zeynep'in Kuantum kuklası. Leyla Öğretmen kişileştirme ve benzetmeyi oyundaki örneklerle anlatıyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-21",
+  "not": "EVET BUNLARI KAZANIMLARA EKLEYEBİLİRSİN SEVDİM."
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Nasreddin Hoca Gösterisi",
+    "media": "/video-hikaye/tur-sitkom6/s1.mp4",
+    "poster": "/video-hikaye/tur-sitkom6/s1.jpg",
+    "duration": 95.5,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 71.4,
+      "rewindTo": 30.3,
+      "kind": "CHOICE",
+      "prompt": "'Kazan doğurdu' sözünde hangi söz sanatı vardır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Benzetme"
+        },
+        {
+         "key": "B",
+         "text": "Kişileştirme"
+        },
+        {
+         "key": "C",
+         "text": "Abartma"
+        },
+        {
+         "key": "D",
+         "text": "Konuşturma yok"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Kişileştirme",
+      "explain": "Kazana doğurmak gibi insan ya da canlı özelliği verilmiştir; buna kişileştirme denir."
+     },
+     {
+      "id": "c2",
+      "at": 95.3,
+      "rewindTo": 71.6,
+      "kind": "CHOICE",
+      "prompt": "'Ay, gökyüzünde gümüş bir tepsi gibi parlıyordu.' cümlesinde hangi söz sanatı vardır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Kişileştirme"
+        },
+        {
+         "key": "B",
+         "text": "Benzetme"
+        },
+        {
+         "key": "C",
+         "text": "Deyim"
+        },
+        {
+         "key": "D",
+         "text": "Atasözü"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Benzetme",
+      "explain": "Ay, 'gibi' sözüyle gümüş bir tepsiye benzetilmiştir."
+     }
+    ],
+    "end": true
+   }
+  },
+  "reactions": {
+   "right": [
+    "/video-hikaye/nibiru/right1.mp3",
+    "/video-hikaye/nibiru/right2.mp3",
+    "/video-hikaye/nibiru/right3.mp3"
+   ],
+   "second": "/video-hikaye/nibiru/second.mp3",
+   "wrong": "/video-hikaye/nibiru/wrong.mp3",
+   "reveal": "/video-hikaye/nibiru/reveal.mp3",
+   "end": "/video-hikaye/nibiru/end.mp3"
+  }
+ }
+}
