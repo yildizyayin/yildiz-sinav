@@ -2168,7 +2168,7 @@ function class521(t, who, o = {}) { room5A(t, { board: o.balance ? ' ' : (o.boar
     student(who, x, 705, .56, { ...STAND, la: talking() ? [1.3, .5] : [.3, .4], ra: o.point ? [1.6, .2] : [.3, .4] }, { expr: o.whoExpr || (talking() ? 'shout' : 'happy'), look: [x < 640 ? .6 : -.6, -.2], dir: x < 640 ? 1 : -1 }); } }
 const at = (t, list) => { let w = null; for (const [t0, k] of list) if (t >= t0) w = k; return w; };
 const SP1 = [[12.3, 'elif'], [19.6, 'defne'], [25.1, 'mete'], [30.0, 'ali'], [34.6, 'can'], [39.1, 'zeynep']];
-S.s1 = { d: 44.5, sfx: [[0, 'jen-okul-full', 1.0], [12, 'sy-fon-dusunme', .35], [19.9, 'pop'], [26, 'pop'], [26.4, 'pop'], [32.5, 'pop'], [33.2, 'sy-vurgu', .6], [39.4, 'sy-vurgu', .5]],
+S.s1 = { d: 44.5, sfx: [[0, 'jen-okul-full', 1.6], [12, 'sy-fon-dusunme', .35], [19.9, 'pop'], [26, 'pop'], [26.4, 'pop'], [32.5, 'pop'], [33.2, 'sy-vurgu', .6], [39.4, 'sy-vurgu', .5]],
   draw(t) { if (t < 12) return JEN2(t); const L = t > 32.5 ? 4 : t > 19.9 ? 3 : 0, R = t > 19.9 ? 3 : 0, tilt = t > 32.5 ? eBack(k01(t, 32.5, 33.3)) : 0;
     class521(t, at(t, SP1), { balance: t > 19.8 ? { tilt, L: BOX(L), R: BOX(R), ll: t > 25.3 ? String(L) : '', rl: t > 25.3 ? String(R) : '' } : null, point: t > 34.6 && t < 39 });
     if (t < 19.8) { const k = eBack(k01(t, 13.5, 14.1)); g.save(); g.translate(640, 220); g.scale(k, k); g.fillStyle = '#e11d48'; rr(-120, -80, 240, 160, 14); g.fill(); g.fillStyle = '#ffd166'; g.fillRect(-14, -80, 28, 160); g.fillRect(-120, -14, 240, 28); g.restore(); }
