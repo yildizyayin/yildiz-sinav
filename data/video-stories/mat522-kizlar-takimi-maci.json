@@ -1,0 +1,127 @@
+{
+ "id": "vstory_mat522_kizlar_takimi",
+ "outcomeCode": "MAT.5.2.2",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "Şampiyonluk Yolu: Kızlar Takımı Maçı",
+ "summary": "Okul turnuvasında Kartallar, 5-A Kızlar Takımını küçümsüyor ve 4–1 yeniliyor. Puan hesabında Ali soldan sağa işlem yapınca yanılıyor; sınıf işlem önceliğini keşfediyor. Bulut ile Kenan kızlardan özür diliyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-23",
+  "not": "tamamdır bu güzel olmuş"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Zeynep, Defne, Elif, Bulut, Kenan, Ali, Mete, Can ve sınıf arkadaşları), Ela, Kaan, Mert, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Kızlar Takımı Maçı",
+    "media": "/video-hikaye/mat522/s1.mp4",
+    "poster": "/video-hikaye/mat522/s1.jpg",
+    "duration": 126.7,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 64.4,
+      "rewindTo": 59.5,
+      "kind": "CHOICE",
+      "prompt": "Kızlar Takımının puanı: 3 + 2 × 4. Bu işlemin sonucu kaçtır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "11"
+        },
+        {
+         "key": "B",
+         "text": "20"
+        },
+        {
+         "key": "C",
+         "text": "14"
+        },
+        {
+         "key": "D",
+         "text": "24"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "11",
+      "explain": "Önce çarpma yapılır: 2 × 4 = 8, sonra toplama: 3 + 8 = 11."
+     },
+     {
+      "id": "c2",
+      "at": 92.8,
+      "rewindTo": 86.0,
+      "kind": "NUMBER",
+      "prompt": "(3 + 2) × 4 işleminin sonucu kaçtır?",
+      "public": {
+       "unit": ""
+      },
+      "answer": {
+       "numeric": {
+        "value": 20,
+        "tolerance": 0
+       }
+      },
+      "show": "20",
+      "explain": "Parantez varsa önce parantez: 3 + 2 = 5, sonra 5 × 4 = 20."
+     },
+     {
+      "id": "c3",
+      "at": 100.9,
+      "rewindTo": 93.5,
+      "kind": "NUMBER",
+      "prompt": "12 − 6 ÷ 2 işleminin sonucu kaçtır?",
+      "public": {
+       "unit": ""
+      },
+      "answer": {
+       "numeric": {
+        "value": 9,
+        "tolerance": 0
+       }
+      },
+      "show": "9",
+      "explain": "Önce bölme: 6 ÷ 2 = 3, sonra çıkarma: 12 − 3 = 9."
+     },
+     {
+      "id": "c4",
+      "at": 126.3,
+      "rewindTo": 120.0,
+      "kind": "NUMBER",
+      "prompt": "Kartallar 1 gol attı ama maçı kazanamadı. Puanları 0 + 2 × 1 işlemiyle bulunur. Kaç puan aldılar?",
+      "public": {
+       "unit": "puan"
+      },
+      "answer": {
+       "numeric": {
+        "value": 2,
+        "tolerance": 0
+       }
+      },
+      "show": "2 puan",
+      "explain": "Önce çarpma: 2 × 1 = 2, sonra 0 + 2 = 2."
+     }
+    ]
+   }
+  },
+  "reactions": {
+   "right": [
+    "/video-hikaye/nibiru/right1.mp3",
+    "/video-hikaye/nibiru/right2.mp3",
+    "/video-hikaye/nibiru/right3.mp3"
+   ],
+   "second": "/video-hikaye/nibiru/second.mp3",
+   "wrong": "/video-hikaye/nibiru/wrong.mp3",
+   "reveal": "/video-hikaye/nibiru/reveal.mp3",
+   "end": "/video-hikaye/nibiru/end.mp3"
+  }
+ }
+}
