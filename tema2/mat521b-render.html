@@ -2191,7 +2191,7 @@ const SP3 = [[.3, 'ali'], [4.7, 'leyla'], [19.0, 'elif'], [28.8, 'defne']];
 S.s3 = { d: 35.6, sfx: [[0, 'sy-fon-dusunme', .3], [2.2, 'pop'], [5.2, 'sy-alkis', .4], [12, 'pop'], [13, 'pop'], [14, 'pop'], [15, 'pop'], [19.3, 'ding', .7], [25, 'sy-vurgu', .5], [29.2, 'pop'], [34.6, 'sy-vurgu', .5]],
   draw(t) { const nib = (t > 10.2 && t < 19.0) || (t > 24.4 && t < 28.8), who = at(t, SP3);
     if (nib) { room5A(t, { board: ' ' }); deskRow(t, ROW.map(([k, x]) => [k, x])); const ex = t > 24.4, ln = (t > 12 ? 3 : 0) + (t > 14 ? 5 : 0), rn = (t > 13 ? 5 : 0) + (t > 15 ? 3 : 0);
-      balance(640, 108, .84, 0, PILE(ex ? 8 : ln), PILE(ex ? 8 : rn), { ll: t > 12 ? '3 + 5' : '', rl: t > 13 ? '5 + 3' : '' });
+      balance(640, 108, .84, ex ? 0 : t < 15 ? Math.max(-1, Math.min(1, (ln - rn) / 6)) : .35 * Math.sin(t * 6), PILE(ex ? 8 : ln), PILE(ex ? 8 : rn), { ll: t > 12 ? '3 + 5' : '', rl: t > 13 ? '5 + 3' : '' });
       bust('nibiru', 1080, 790, 1.0, { arms: 'point', look: [-.6, -.2], expr: 'happy' }); if (ex) eqLine(t, 25, '3 + 5 = 5 + 3 = 8', 560, 58); else if (t > 16) bannerQ(t, 16.2, 'Sizce ne olur?', 640, 520); }
     else if (who === 'leyla') { room5A(t, { board: ' ' }); balance(640, 108, .84, 0, BOX(3), BOX(3), { ll: '3', rl: '3' }); deskRow(t, ROW.filter(([k]) => k !== 'ali').map(([k, x]) => [k, x]));
       student('leyla', 900, 705, .6, { ...STAND, ra: [1.2, .4], la: [.3, .4] }, { expr: 'happy', look: [-.6, -.2], dir: -1 }); student('ali', 380, 705, .56, { ...STAND, la: [.3, .3], ra: [.3, .3] }, { expr: 'calm', look: [.6, -.1] }); confetti(t, 6, 640, 200, 60); }
