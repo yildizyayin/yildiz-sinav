@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Keşif Lab · Kalp</title>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday · bilim müzesindeki etkileşimli model masası
+   IDEA bir anatomi modeli: döndür, kes, içinden kanın yolunu izle
+   PICTURE ekranı dolduran 3D kalp, akciğerler ve vücut dokuları; damarlarda akan kan hücreleri
+   COLOUR koyu lacivert sahne, kas kırmızısı, temiz kan kırmızı, kirli kan mavi, altın vurgu
+   TYPE Baloo 2 başlık + Nunito
+   LAYOUT tek ekran: üstte başlık ve mod sekmeleri, sahne tam ekran, sağda (telefonda altta) bilgi kartı */
+:root{--ink:#eef2ff;--muted:#a9b3d6;--card:rgba(16,22,52,.86);--line:rgba(255,255,255,.12);--gold:#ffd166;--red:#ff4d5e;--blue:#5b8cff}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:#0b1030;color:var(--ink);font:700 15px/1.45 Nunito,system-ui,sans-serif;overflow:hidden}
+#app{position:fixed;inset:0;display:grid;grid-template-rows:auto 1fr;grid-template-columns:minmax(0,1fr)}
+header>*,.tabs{min-width:0}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:calc(env(safe-area-inset-top,0px) + 10px) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px));background:linear-gradient(#0b1030,rgba(11,16,48,.0));z-index:3}
+header h1{font:800 clamp(20px,2.4vw,28px)/1 "Baloo 2",sans-serif;margin:0;letter-spacing:-.01em}
+header .tag{font-size:12px;color:var(--muted)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.tabs button,.btn{font:800 14px Nunito,sans-serif;border:1.5px solid var(--line);background:rgba(255,255,255,.06);color:var(--ink);border-radius:999px;padding:8px 14px;cursor:pointer;touch-action:manipulation}
+.tabs button[aria-pressed="true"]{background:var(--gold);color:#1b1640;border-color:var(--gold)}
+.btn.primary{background:var(--gold);color:#1b1640;border-color:var(--gold)}
+#stage{position:relative;min-height:0}
+#c{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#labels{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.lb{position:absolute;transform:translate(-50%,-120%);background:rgba(10,14,40,.82);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font:800 12px Nunito;white-space:nowrap;color:#fff}
+.lb::after{content:"";position:absolute;left:50%;bottom:-6px;width:1px;height:6px;background:rgba(255,255,255,.5)}
+.lb.red{border-color:rgba(255,77,94,.7)}.lb.blue{border-color:rgba(91,140,255,.8)}
+#card{position:absolute;right:max(16px,env(safe-area-inset-right,0px));top:12px;width:340px;max-height:calc(100% - 24px);overflow:auto;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:2}
+#card h2{font:800 22px/1.1 "Baloo 2";margin:0 0 6px}
+#card p{margin:6px 0;color:#d9def5}
+#card .k{font-size:12px;color:var(--muted);text-transform:none}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-top:8px;font-size:13px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.steps{display:flex;gap:4px;margin:8px 0}
+.steps span{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.15)}
+.steps span.on{background:var(--gold)}
+.fb{margin-top:10px;padding:10px 12px;border-radius:12px;background:rgba(255,255,255,.08);min-height:2.6em}
+.fb.ok{background:rgba(46,204,113,.22)}.fb.no{background:rgba(255,77,94,.2)}
+#hint{position:absolute;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 12px);transform:translateX(-50%);font-size:12px;color:var(--muted);background:rgba(10,14,40,.6);padding:6px 12px;border-radius:999px;pointer-events:none;white-space:nowrap}
+#load{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px;color:var(--muted);z-index:4;background:#0b1030}
+#fallback{position:absolute;inset:0;display:none;align-items:center;justify-content:center;padding:24px;text-align:center;z-index:5;background:#0b1030}
+/* telefon (owner, 15 Dec 2026: "mobilde webde ki gibi özellikler yokmuş gibi duruyor"): sekmeler tek sırada kayar,
+   bilgi kartı aşağıda açılır-kapanır bir panel; model döndürülürken panel küçülür, tutamaca dokununca açılır */
+#card .grab{display:none}
+@media (max-width:760px){
+ header{gap:8px;padding-bottom:6px}
+ .tabs{flex-wrap:nowrap;overflow-x:auto;margin-left:0;width:100%;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
+ .tabs::-webkit-scrollbar{display:none}
+ .tabs button{flex:none;padding:9px 16px}
+ #card{left:10px;right:10px;width:auto;top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);max-height:46%;padding:10px 14px 14px;transition:max-height .25s}
+ #card .grab{display:flex;justify-content:center;align-items:center;gap:8px;width:100%;border:0;background:none;color:var(--muted);font:800 12px Nunito;padding:0 0 6px;cursor:pointer}
+ #card .grab i{display:block;width:44px;height:5px;border-radius:3px;background:rgba(255,255,255,.35)}
+ #card.min{max-height:76px;overflow:hidden}
+ #card.min>:not(.grab):not(.k):not(h2){display:none}
+ #card h2{font-size:20px}
+ header .tag{display:none}
+ #hint{white-space:normal;text-align:center;width:max-content;max-width:90%;bottom:auto;top:8px;transition:opacity .6s}
+}
+@media (max-height:520px) and (orientation:landscape){
+ header{padding-top:6px;padding-bottom:4px}header h1{font-size:18px}
+ #card{left:auto;right:max(10px,env(safe-area-inset-right,0px));top:8px;bottom:8px;width:min(44%,380px);max-height:none}
+ #card.min{max-height:76px;bottom:auto}
+}
+html.embedded header h1,html.embedded header .tag{display:none}
+html.embedded header{padding-top:8px}
+html.embedded .tabs{margin-left:0}
+</style>
+
+<div id="app">
+  <header>
+    <div><div class="tag">Keşif Lab · Fen 7 · FB.7.3.3 dolaşım sistemi</div><h1>Kalp ve Kan Dolaşımı</h1></div>
+    <nav class="tabs" id="tabs">
+      <button data-m="kesfet" aria-pressed="true">Keşfet</button>
+      <button data-m="kesit">Kesit</button>
+      <button data-m="dolasim">Dolaşım</button>
+      <button data-m="yolculuk">Yolculuk</button>
+      <button data-m="gorev">Görev</button>
+    </nav>
+  </header>
+  <div id="stage">
+    <canvas id="c" aria-label="3D kalp modeli"></canvas>
+    <div id="labels"></div>
+    <aside id="card"></aside>
+    <div id="hint">Sürükle: döndür · iki parmak / tekerlek: yakınlaş · dokun: parçayı tanı</div>
+    <div id="load">Model hazırlanıyor…</div>
+    <div id="fallback"><div><h2 style="font:800 24px 'Baloo 2'">3D bu cihazda açılamadı</h2><p>Tarayıcınız WebGL desteklemiyor ya da kapalı. Chrome, Edge, Firefox veya Safari'nin güncel sürümüyle tekrar deneyin.</p><button class="btn primary" onclick="location.reload()">Yeniden dene</button></div></div>
+  </div>
+</div>
+
+<script src="/kesif-lab/vendor/three.min.js"></script>
+<script src="/kesif-lab/vendor/OrbitControls.js"></script>
+<script>
+(function(){
+const $=s=>document.querySelector(s);
+function hasGL(){try{const c=document.createElement('canvas');return !!(window.WebGLRenderingContext&&(c.getContext('webgl2')||c.getContext('webgl')))}catch(e){return false}}
+if(!window.THREE||!hasGL()){$('#load').style.display='none';$('#fallback').style.display='flex';return}
+const coarse=matchMedia('(pointer:coarse)').matches, small=Math.min(innerWidth,innerHeight)<700;
+const LOW=coarse||small;
+/* ---------- ses (tarayıcıda üretilir) ---------- */
+let AC=null;function ac(){if(!AC){try{AC=new(window.AudioContext||window.webkitAudioContext)()}catch(e){}}if(AC&&AC.state==='suspended')AC.resume();return AC}
+function tone(f,t0,d,v,type='sine',f2){const a=AC,o=a.createOscillator(),g=a.createGain();o.type=type;o.frequency.setValueAtTime(f,t0);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t0+d);g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(v,t0+.01);g.gain.exponentialRampToValueAtTime(.001,t0+d);o.connect(g).connect(a.destination);o.start(t0);o.stop(t0+d+.02)}
+const snd={ok(){if(!ac())return;const t=AC.currentTime;[784,988,1319].forEach((f,i)=>tone(f,t+i*.08,.3,.12))},no(){if(!ac())return;const t=AC.currentTime;tone(330,t,.16,.1,'triangle',290);tone(247,t+.14,.24,.1,'triangle',220)},tap(){if(!ac())return;tone(1100,AC.currentTime,.05,.04,'square')},beat(){if(!AC||AC.state!=='running')return;const t=AC.currentTime;tone(70,t,.12,.18,'sine',50);tone(85,t+.16,.1,.12,'sine',60)}};
+let beatSound=false;
+/* ---------- sahne ---------- */
+const canvas=$('#c');
+const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false,powerPreference:'default'});
+renderer.setPixelRatio(Math.min(devicePixelRatio||1,LOW?1.75:2));
+renderer.outputEncoding=THREE.sRGBEncoding;renderer.toneMapping=THREE.ACESFilmicToneMapping;renderer.toneMappingExposure=1.15;
+renderer.localClippingEnabled=true;renderer.setClearColor(0x0b1030);
+const scene=new THREE.Scene();scene.fog=new THREE.Fog(0x0b1030,14,26);
+const camera=new THREE.PerspectiveCamera(38,1,.1,100);camera.position.set(0,.6,6.2);
+const controls=new THREE.OrbitControls(camera,canvas);controls.enableDamping=true;controls.dampingFactor=.08;controls.enablePan=false;controls.minDistance=2.6;controls.maxDistance=13;controls.target.set(0,.4,0);controls.rotateSpeed=.8;
+scene.add(new THREE.HemisphereLight(0xdfe7ff,0x3a1622,.75));
+const key=new THREE.DirectionalLight(0xffffff,1.25);key.position.set(3,5,6);scene.add(key);
+const rim=new THREE.DirectionalLight(0x8fb4ff,.8);rim.position.set(-5,2,-6);scene.add(rim);
+const warm=new THREE.PointLight(0xff9a7a,.6,12);warm.position.set(2,-2,4);scene.add(warm);
+/* zemin halkası */
+const floor=new THREE.Mesh(new THREE.RingGeometry(2.2,2.26,96),new THREE.MeshBasicMaterial({color:0x2a3a7a,transparent:true,opacity:.6,side:THREE.DoubleSide}));floor.rotation.x=-Math.PI/2;floor.position.y=-3.9;scene.add(floor);
+/* ---------- kas dokusu: yordamsal tümsek dokusu ---------- */
+function fiberTex(){const s=256,cv=document.createElement('canvas');cv.width=cv.height=s;const x=cv.getContext('2d');x.fillStyle='#808080';x.fillRect(0,0,s,s);for(let i=0;i<900;i++){const y=Math.random()*s,l=20+Math.random()*80,xx=Math.random()*s;x.strokeStyle=`rgba(${Math.random()<.5?255:0},${Math.random()<.5?255:0},${Math.random()<.5?255:0},.08)`;x.strokeStyle=Math.random()<.5?'rgba(255,255,255,.10)':'rgba(0,0,0,.10)';x.lineWidth=1+Math.random()*2;x.beginPath();x.moveTo(xx,y);x.bezierCurveTo(xx+l*.3,y+6,xx+l*.6,y-6,xx+l,y+2);x.stroke()}const t=new THREE.CanvasTexture(cv);t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(3,3);return t}
+const bump=fiberTex();
+const clipPlane=new THREE.Plane(new THREE.Vector3(0,0,-1),0.08);
+function muscle(color,extra={}){return new THREE.MeshPhysicalMaterial(Object.assign({color,roughness:.42,metalness:0,clearcoat:.55,clearcoatRoughness:.35,bumpMap:bump,bumpScale:.012,sheen:0},extra))}
+/* ---------- kalp gövdesi: deforme küre ---------- */
+const heart=new THREE.Group();heart.rotation.z=-.32;heart.rotation.y=.18;scene.add(heart);
+function deform(v){let x=v.x,y=v.y,z=v.z;
+  if(y<0){const k=-y;y=-k*1.5;const f=1-.6*Math.pow(k,1.7);x*=f;z*=f;x+=.32*k;z+=.12*k}
+  else{ y=y>.55?.55+(y-.55)*.35:y; const f=1+.08*y; x*=f; }
+  z*=.86;x*=1.12;return new THREE.Vector3(x,y,z)}
+function deformedSphere(seg){const g=new THREE.SphereGeometry(1,seg,Math.round(seg*.7));const p=g.attributes.position,v=new THREE.Vector3();for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);const d=deform(v);p.setXYZ(i,d.x,d.y,d.z)}g.computeVertexNormals();return g}
+const SEG=LOW?72:112;
+const ventMat=muscle(0xa82a36,{side:THREE.DoubleSide});
+const vent=new THREE.Mesh(deformedSphere(SEG),ventMat);vent.name='karincik';heart.add(vent);
+function lobe(pos,scl,color,name,rot){const m=new THREE.Mesh(new THREE.SphereGeometry(1,LOW?40:64,LOW?28:48),muscle(color,{side:THREE.DoubleSide}));m.position.copy(pos);m.scale.copy(scl);if(rot)m.rotation.set(...rot);m.name=name;heart.add(m);return m}
+const RA=lobe(new THREE.Vector3(-.7,.66,.12),new THREE.Vector3(.5,.46,.5),0x8f2a3a,'RA');
+const LA=lobe(new THREE.Vector3(.46,.82,-.36),new THREE.Vector3(.55,.45,.5),0xa52c38,'LA');
+const raAur=lobe(new THREE.Vector3(-.42,.98,.5),new THREE.Vector3(.3,.15,.2),0xb2404d,'RA',[.2,0,.5]);
+const laAur=lobe(new THREE.Vector3(.72,.92,.3),new THREE.Vector3(.26,.13,.18),0xb2404d,'LA',[0,0,-.6]);
+/* yüzey damarları (koroner): yüzeye oturan eğriler */
+function surfCurve(fn,n=40,lift=1.025){const pts=[];for(let i=0;i<=n;i++){const [th,ph]=fn(i/n);const v=new THREE.Vector3(Math.sin(ph)*Math.cos(th),Math.cos(ph),Math.sin(ph)*Math.sin(th));pts.push(deform(v).multiplyScalar(lift))}return new THREE.CatmullRomCurve3(pts)}
+const fatMat=new THREE.MeshPhysicalMaterial({color:0xf2d38a,roughness:.6,clearcoat:.3});
+const corA=new THREE.MeshPhysicalMaterial({color:0xc81e2a,roughness:.35,clearcoat:.6});
+const corV=new THREE.MeshPhysicalMaterial({color:0x3d5fd0,roughness:.35,clearcoat:.6});
+function surfTube(curve,r,mat){const m=new THREE.Mesh(new THREE.TubeGeometry(curve,64,r,10,false),mat);heart.add(m);return m}
+const lad=surfCurve(u=>[1.5,.62+u*2.35]);surfTube(lad,.024,corA);surfTube(surfCurve(u=>[1.6,.66+u*2.2],40,1.03),.017,corV);
+const cx=surfCurve(u=>[.35+u*2.6,.98],50,1.02);surfTube(cx,.022,corA);
+[[1.1,.9,2.2],[2.0,.9,2.4],[.7,1.1,2.0]].forEach(([th,a,b])=>surfTube(surfCurve(u=>[th+u*.15,a+u*(b-a)],24,1.025),.016,corA));
+/* iç boşluklar (kesitte görünür) */
+function cavity(pos,scl,color,name){const m=new THREE.Mesh(new THREE.SphereGeometry(1,48,36),new THREE.MeshStandardMaterial({color,roughness:.8,side:THREE.BackSide,clippingPlanes:[clipPlane]}));m.position.copy(pos);m.scale.copy(scl);m.name=name;m.visible=false;heart.add(m);return m}
+const cav={RV:cavity(new THREE.Vector3(-.36,-.18,.12),new THREE.Vector3(.42,.66,.42),0x3a2a6a,'RV'),LV:cavity(new THREE.Vector3(.36,-.28,0),new THREE.Vector3(.32,.72,.34),0x5a0f1a,'LV'),RA:cavity(new THREE.Vector3(-.7,.68,.12),new THREE.Vector3(.38,.34,.38),0x3a2a6a,'RA'),LA:cavity(new THREE.Vector3(.46,.82,-.36),new THREE.Vector3(.42,.33,.38),0x5a0f1a,'LA')};
+const valveMat=new THREE.MeshStandardMaterial({color:0xf3e6d8,roughness:.5,side:THREE.DoubleSide,clippingPlanes:[clipPlane]});
+const valves=[];[[-.58,.4,.12,.22,'triküspit kapakçık'],[.42,.46,-.12,.2,'mitral kapakçık'],[-.05,.6,.03,.15,'aort kapakçığı'],[.08,.6,.5,.14,'akciğer kapakçığı']].forEach(([x,y,z,r,n])=>{const m=new THREE.Mesh(new THREE.TorusGeometry(r,.035,10,40),valveMat);m.position.set(x,y,z);m.rotation.x=Math.PI/2;m.visible=false;m.userData.name=n;heart.add(m);valves.push(m)});
+/* ---------- büyük damarlar ve dolaşım yolları ---------- */
+const V=(x,y,z)=>new THREE.Vector3(x,y,z);
+const P={RA:V(-.7,.68,.12),RV:V(-.36,-.22,.3),PTr:V(.08,.6,.52),PT:V(.22,1.3,.42),LA:V(.46,.84,-.38),LV:V(.36,-.36,.06),AOr:V(-.06,.6,.02),AO1:V(-.14,1.45,.02),AO2:V(.2,1.98,-.22),AO3:V(.72,1.58,-.62),AO4:V(.74,.2,-.78),AO5:V(.62,-1.9,-.62),BC1:V(.38,-3.05,-.05),BC2:V(-.38,-3.1,.08),IV1:V(-.62,-1.9,-.25),IV2:V(-.66,.1,-.12)};
+const L=s=>({PA1:V(.22+s*.75,1.5,s<0?-.05:.25),PA2:V(s*1.75,1.36,.05),LC1:V(s*2.38,.95,.05),LC2:V(s*2.25,.32,-.05),PV1:V(s*1.55,.62,-.3),PV2:V(s*.95,.8,-.4)});
+const Lr=L(-1),Ll=L(1);
+/* kalp grubu dönüşünü yol noktalarına da uygula (kalbin içindeki noktalar yerel tanımlı) */
+heart.updateMatrixWorld(true);const toW=v=>v.clone().applyMatrix4(heart.matrixWorld);
+const inside=['RA','RV','PTr','LA','LV','AOr'];const W={};for(const k in P)W[k]=inside.includes(k)?toW(P[k]):P[k].clone();
+function loop(l){return[W.RA,W.RV,W.PTr,W.PT,l.PA1,l.PA2,l.LC1,l.LC2,l.PV1,l.PV2,W.LA,W.LV,W.AOr,W.AO1,W.AO2,W.AO3,W.AO4,W.AO5,W.BC1,W.BC2,W.IV1,W.IV2]}
+const loops=[new THREE.CatmullRomCurve3(loop(Lr),true,'centripetal',.5),new THREE.CatmullRomCurve3(loop(Ll),true,'centripetal',.5)];
+const NPTS=22;/* kırmızı: akciğer kılcalından (LC1-LC2 arası 6.5) vücut kılcalına (BC1-BC2 arası 18.5) */
+const OX0=6.5/NPTS,OX1=18.5/NPTS;
+const vesselMat=(c)=>new THREE.MeshPhysicalMaterial({color:c,roughness:.38,clearcoat:.6,clearcoatRoughness:.3,transparent:true,opacity:1});
+const RED=0xd8323f,BLUE=0x3f66d8;
+const vessels=[];function vessel(pts,r,color,name,info){const c=new THREE.CatmullRomCurve3(pts,false,'centripetal',.5);const m=new THREE.Mesh(new THREE.TubeGeometry(c,LOW?60:110,r,LOW?14:20,false),vesselMat(color));m.name=name;m.userData.info=info;scene.add(m);vessels.push(m);return m}
+const vAorta=vessel([W.AOr,W.AO1,W.AO2,W.AO3,W.AO4,W.AO5,V(.55,-2.6,-.4)],.17,RED,'aort','Aort');
+[[-.12,1.95,-.08],[.12,2.08,-.16],[.38,2.0,-.34]].forEach(([x,y,z])=>vessel([V(x,y-.12,z),V(x,y+.4,z),V(x*.8,y+.75,z)],.06,RED,'aort','Aort'));
+const vPT=vessel([W.PTr,W.PT,V(0,1.5,.38)],.16,BLUE,'pulmart','Akciğer atardamarı');
+const vPAr=vessel([W.PT,Lr.PA1,Lr.PA2,Lr.LC1],.11,BLUE,'pulmart','Akciğer atardamarı');
+const vPAl=vessel([W.PT,Ll.PA1,Ll.PA2,Ll.LC1],.11,BLUE,'pulmart','Akciğer atardamarı');
+const vPVr=vessel([Lr.LC2,Lr.PV1,Lr.PV2,W.LA],.1,RED,'pulmven','Akciğer toplardamarı');
+const vPVl=vessel([Ll.LC2,Ll.PV1,Ll.PV2,W.LA],.1,RED,'pulmven','Akciğer toplardamarı');
+const svcTop=toW(V(-.74,1.1,.12));const vSVC=vessel([V(-.95,2.6,.05),V(-.85,1.9,.1),svcTop],.15,BLUE,'svc','Üst ana toplardamar');
+const vIVC=vessel([V(-.5,-2.6,-.15),W.IV1,W.IV2,toW(V(-.7,.36,.1))],.16,BLUE,'ivc','Alt ana toplardamar');
+/* ---------- akciğerler ---------- */
+function lungGeo(s){const g=new THREE.SphereGeometry(1,LOW?48:72,LOW?36:54);const p=g.attributes.position,v=new THREE.Vector3();for(let i=0;i<p.count;i++){v.fromBufferAttribute(p,i);let x=v.x,y=v.y,z=v.z;if(y<0)y*=.9;const top=Math.max(0,y);x*=1-.35*top*top;z*=1-.3*top*top;if(x*s<0)x*=.55;p.setXYZ(i,x*.85,y*1.4,z*.72)}g.computeVertexNormals();return g}
+const lungMat=new THREE.MeshPhysicalMaterial({color:0xf09aa8,roughness:.55,transparent:true,opacity:.42,depthWrite:false,clearcoat:.2,side:THREE.DoubleSide,bumpMap:bump,bumpScale:.02});
+const lungs=[-1,1].map(s=>{const m=new THREE.Mesh(lungGeo(s),lungMat);m.position.set(s*2.25,.7,-.05);m.name='lung';scene.add(m);return m});
+const trMat=new THREE.MeshPhysicalMaterial({color:0xc9ced8,roughness:.4,clearcoat:.4,transparent:true,opacity:.4,depthWrite:false});
+const trachea=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([V(0,3.3,-.9),V(0,2.3,-.9)]),20,.13,14),trMat);scene.add(trachea);
+[-1,1].forEach(s=>scene.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3([V(0,2.3,-.9),V(s*1.1,1.9,-.7),V(s*1.9,1.45,-.35)]),30,.08,12),trMat)));
+/* ---------- vücut dokuları (kılcal ağ) ---------- */
+const body=new THREE.Group();scene.add(body);
+const tissue=new THREE.Mesh(new THREE.SphereGeometry(1,48,24),new THREE.MeshPhysicalMaterial({color:0xf3c3a8,roughness:.7,transparent:true,opacity:.28,depthWrite:false}));tissue.scale.set(1.35,.42,.9);tissue.position.set(0,-3.08,0);tissue.name='body';body.add(tissue);
+for(let i=0;i<14;i++){const a=i/14*Math.PI*2,r=.55+.35*(i%3)/2;const pts=[V(.55,-2.6,-.4),V(Math.cos(a)*r,-3.0+.08*Math.sin(i),Math.sin(a)*r*.6),V(-.5,-2.6,-.15)];const c=new THREE.CatmullRomCurve3(pts);const g=new THREE.TubeGeometry(c,24,.025,6);const col=new Float32Array(g.attributes.position.count*3);const ca=new THREE.Color(RED).convertSRGBToLinear(),cb=new THREE.Color(BLUE).convertSRGBToLinear();for(let j=0;j<g.attributes.position.count;j++){const u=Math.floor(j/7)/24;const cc=ca.clone().lerp(cb,u);col.set([cc.r,cc.g,cc.b],j*3)}g.setAttribute('color',new THREE.BufferAttribute(col,3));body.add(new THREE.Mesh(g,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.4})))}
+/* akciğer kılcal ağı */
+[-1,1].forEach(s=>{const l=s<0?Lr:Ll;for(let i=0;i<9;i++){const a=i/9*Math.PI*2;const c=new THREE.CatmullRomCurve3([l.LC1,V(s*2.3+Math.cos(a)*.35,.65+Math.sin(a)*.35,Math.sin(a*2)*.25),l.LC2]);const g=new THREE.TubeGeometry(c,20,.02,6);const col=new Float32Array(g.attributes.position.count*3);const ca=new THREE.Color(BLUE).convertSRGBToLinear(),cb=new THREE.Color(RED).convertSRGBToLinear();for(let j=0;j<g.attributes.position.count;j++){const u=Math.floor(j/7)/20;const cc=ca.clone().lerp(cb,u);col.set([cc.r,cc.g,cc.b],j*3)}g.setAttribute('color',new THREE.BufferAttribute(col,3));scene.add(new THREE.Mesh(g,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.4})))}});
+/* ---------- akan kan hücreleri (tek seferde çizilen örnekler) ---------- */
+const NC=LOW?70:150;
+const cellGeo=new THREE.SphereGeometry(.055,12,8);cellGeo.scale(1,.45,1);
+const cellMat=new THREE.MeshStandardMaterial({roughness:.35,emissive:0x220000});
+const cells=new THREE.InstancedMesh(cellGeo,cellMat,NC);cells.instanceMatrix.setUsage(THREE.DynamicDrawUsage);cells.visible=false;scene.add(cells);
+const cellU=[...Array(NC)].map((_,i)=>[(i/NC+Math.random()*.004)%1,i%2,Math.random()]);
+const tmpM=new THREE.Matrix4(),tmpQ=new THREE.Quaternion(),tmpE=new THREE.Euler(),cRed=new THREE.Color(0xff2b3a),cBlue=new THREE.Color(0x4a74ff),tmpC=new THREE.Color();
+function oxy(u){/* 0 kirli → 1 temiz, kılcallarda yumuşak geçiş */const s=x=>Math.max(0,Math.min(1,x));if(u<OX0-.02)return 0;if(u<OX0+.04)return s((u-OX0+.02)/.06);if(u<OX1-.02)return 1;if(u<OX1+.04)return 1-s((u-OX1+.02)/.06);return 0}
+/* yolculuk hücresi */
+const hero=new THREE.Mesh(new THREE.SphereGeometry(.17,24,16),new THREE.MeshStandardMaterial({color:0xffffff,emissive:0x000000,roughness:.3}));hero.scale.y=.55;hero.visible=false;scene.add(hero);
+const glow=new THREE.Mesh(new THREE.SphereGeometry(.34,16,12),new THREE.MeshBasicMaterial({color:0xffd166,transparent:true,opacity:.35,depthWrite:false,depthTest:false}));glow.renderOrder=5;hero.add(glow);
+/* ---------- parçalar: ad, açıklama, etiket noktası ---------- */
+const PART={
+ RA:{n:'Sağ kulakçık',c:'blue',d:'Vücuttan gelen kirli kan (karbondioksitçe zengin) üst ve alt ana toplardamarlarla buraya gelir.',at:()=>toW(V(-.95,.95,.3))},
+ RV:{n:'Sağ karıncık',c:'blue',d:'Kirli kanı akciğer atardamarıyla akciğerlere pompalar.',at:()=>toW(V(-.45,-.3,.62))},
+ LA:{n:'Sol kulakçık',c:'red',d:'Akciğerlerden gelen temiz kan (oksijence zengin) akciğer toplardamarlarıyla buraya gelir.',at:()=>toW(V(.75,1.0,-.2))},
+ LV:{n:'Sol karıncık',c:'red',d:'Kalbin en kalın duvarlı odacığıdır. Temiz kanı aort ile bütün vücuda pompalar.',at:()=>toW(V(.55,-.6,.4))},
+ aort:{n:'Aort (büyük atardamar)',c:'red',d:'Vücudun en büyük atardamarıdır. Sol karıncıktan çıkan temiz kanı vücuda taşır.',at:()=>W.AO2.clone().add(V(0,.25,0))},
+ pulmart:{n:'Akciğer atardamarı',c:'blue',d:'Sağ karıncıktan çıkan kirli kanı akciğerlere taşır. Kirli kan taşıyan atardamardır.',at:()=>Ll.PA1.clone().add(V(0,.2,0))},
+ pulmven:{n:'Akciğer toplardamarı',c:'red',d:'Akciğerlerde temizlenen kanı sol kulakçığa getirir. Temiz kan taşıyan toplardamardır.',at:()=>Ll.PV1.clone().add(V(0,-.2,0))},
+ svc:{n:'Üst ana toplardamar',c:'blue',d:'Baş, boyun ve kollardan gelen kirli kanı sağ kulakçığa getirir.',at:()=>V(-.9,2.3,.1)},
+ ivc:{n:'Alt ana toplardamar',c:'blue',d:'Gövde ve bacaklardan gelen kirli kanı sağ kulakçığa getirir.',at:()=>V(-.6,-1.6,-.2)},
+ lung:{n:'Akciğerler',c:'',d:'Kılcal damarlarda kan oksijen alır, karbondioksit verir. Kirli kan temiz kana dönüşür.',at:()=>V(-2.3,1.9,0)},
+ body:{n:'Vücut dokuları',c:'',d:'Kılcal damarlarda madde alışverişi olur: hücrelere oksijen ve besin verilir, karbondioksit alınır.',at:()=>V(1.2,-2.85,.3)}
+};
+/* ---------- etiketler ---------- */
+const labelsEl=$('#labels');const lbEls={};
+function showLabels(keys){labelsEl.innerHTML='';for(const k in lbEls)delete lbEls[k];keys.forEach(k=>{const d=document.createElement('div');d.className='lb '+(PART[k]?.c||'');d.textContent=PART[k]?PART[k].n:k;labelsEl.appendChild(d);lbEls[k]=d})}
+const pv=new THREE.Vector3();
+function placeLabels(){const r=canvas.getBoundingClientRect();for(const k in lbEls){const p=(PART[k]?PART[k].at():V(0,0,0));pv.copy(p).project(camera);const vis=pv.z<1&&pv.z>-1;const el=lbEls[k];el.style.display=vis?'':'none';el.style.left=((pv.x+1)/2*r.width)+'px';el.style.top=((1-pv.y)/2*r.height)+'px'}}
+/* ---------- vurgulama ---------- */
+const partMeshes={RA:[RA,raAur],LA:[LA,laAur],aort:vessels.filter(m=>m.name==='aort'),pulmart:vessels.filter(m=>m.name==='pulmart'),pulmven:vessels.filter(m=>m.name==='pulmven'),svc:[vSVC],ivc:[vIVC],lung:lungs,body:[tissue]};
+let hiKey=null;
+function highlight(k){[RA,LA,raAur,laAur,vent,...vessels,...lungs,tissue].forEach(m=>{if(m.material.emissive)m.material.emissive.setHex(0)});vent.material.emissive.setHex(0);hiKey=k;if(!k)return;const arr=k==='RV'||k==='LV'?[vent]:partMeshes[k]||[];arr.forEach(m=>{if(m.material.emissive)m.material.emissive.setHex(0x4a3a00)})}
+/* her parça kendi materyali olsun (vurgulama birbirini etkilemesin) */
+[RA,LA,raAur,laAur,...vessels].forEach(m=>m.material=m.material.clone());
+
+/* ---------- renk yönetimi: sRGB renkleri doğrusal uzaya çevir ---------- */
+scene.traverse(o=>{const m=o.material;if(!m)return;(Array.isArray(m)?m:[m]).forEach(mm=>{if(mm.userData.lin)return;mm.userData.lin=1;if(mm.color)mm.color.convertSRGBToLinear();if(mm.emissive)mm.emissive.convertSRGBToLinear()})});
+cRed.convertSRGBToLinear();cBlue.convertSRGBToLinear();
+/* ---------- kesit kapağı: stencil ile kesilen duvar dolu görünür ---------- */
+function stencilPair(mesh,sub){const base={depthWrite:false,depthTest:false,colorWrite:false,stencilWrite:true,stencilFunc:THREE.AlwaysStencilFunc,clippingPlanes:[clipPlane]};
+  const inc=sub?THREE.DecrementWrapStencilOp:THREE.IncrementWrapStencilOp,dec=sub?THREE.IncrementWrapStencilOp:THREE.DecrementWrapStencilOp;
+  const back=new THREE.Mesh(mesh.geometry,new THREE.MeshBasicMaterial(Object.assign({},base,{side:THREE.BackSide,stencilFail:inc,stencilZFail:inc,stencilZPass:inc})));
+  const front=new THREE.Mesh(mesh.geometry,new THREE.MeshBasicMaterial(Object.assign({},base,{side:THREE.FrontSide,stencilFail:dec,stencilZFail:dec,stencilZPass:dec})));
+  back.renderOrder=front.renderOrder=1;back.visible=front.visible=false;back.userData.st=front.userData.st=1;mesh.add(back,front);return[back,front]}
+const stencils=[];[vent,RA,LA].forEach(m=>stencils.push(...stencilPair(m,false)));Object.values(cav).forEach(m=>stencils.push(...stencilPair(m,true)));
+const capMat=new THREE.MeshStandardMaterial({color:new THREE.Color(0x7c1c28).convertSRGBToLinear(),roughness:.7,bumpMap:bump,bumpScale:.02,stencilWrite:true,stencilRef:0,stencilFunc:THREE.NotEqualStencilFunc,stencilFail:THREE.ReplaceStencilOp,stencilZFail:THREE.ReplaceStencilOp,stencilZPass:THREE.ReplaceStencilOp});
+const capMesh=new THREE.Mesh(new THREE.PlaneGeometry(8,8),capMat);capMesh.position.z=clipPlane.constant;capMesh.renderOrder=1.1;capMesh.visible=false;capMesh.onAfterRender=r=>r.clearStencil();scene.add(capMesh);
+[vent,RA,LA,raAur,laAur].forEach(m=>m.renderOrder=2);
+/* ---------- seçme ---------- */
+const ray=new THREE.Raycaster(),mv=new THREE.Vector2();let down=null;
+canvas.addEventListener('pointerdown',e=>{down=[e.clientX,e.clientY];ac()});
+canvas.addEventListener('pointerup',e=>{if(!down)return;const dd=Math.hypot(e.clientX-down[0],e.clientY-down[1]);down=null;if(dd>8)return;const r=canvas.getBoundingClientRect();mv.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(mv,camera);const targets=[vent,RA,LA,raAur,laAur,...vessels,...lungs,tissue,...(mode==='kesit'?valves:[])];const hit=ray.intersectObjects(targets,false)[0];if(!hit){return}let k=null;const o=hit.object;
+  if(o===vent){const loc=heart.worldToLocal(hit.point.clone());k=loc.x>.02?'LV':'RV'}else if(o===RA||o===raAur)k='RA';else if(o===LA||o===laAur)k='LA';else if(o.name==='lung')k='lung';else if(o===tissue)k='body';else if(valves.includes(o)){picked({n:o.userData.name,d:'Kapakçıklar kanın geri kaçmasını önler; kan hep tek yönde akar.'});return}else k=o.name;
+  onPick(k)});
+function picked(p){if(mode==='kesfet'||mode==='kesit'){$('#info').innerHTML=`<h2>${p.n}</h2><p>${p.d}</p>`;snd.tap()}}
+function onPick(k){if(mode==='gorev')return gorevPick(k);const p=PART[k];if(!p)return;highlight(k);if(mode==='kesfet'||mode==='kesit'||mode==='dolasim'){const box=$('#info');if(box)box.innerHTML=`<div class="k">${p.c==='red'?'temiz kan':p.c==='blue'?'kirli kan':''}</div><h2>${p.n}</h2><p>${p.d}</p>`;showLabels([k]);snd.tap()}}
+/* ---------- modlar ---------- */
+let mode='kesfet';const card=$('#card');
+if(window.parent!==window)document.documentElement.classList.add('embedded');
+const phone=()=>matchMedia('(max-width:760px), (max-height:520px) and (orientation:landscape)').matches;
+const grabLabel=()=>card.classList.contains('min')?'Bilgiyi aç ▲':'Küçült ▼';
+function ensureGrab(){if(card.firstElementChild&&card.firstElementChild.classList.contains('grab')){card.firstElementChild.lastChild.textContent=grabLabel();return}const b=document.createElement('button');b.type='button';b.className='grab';b.setAttribute('aria-label','Bilgi kartını aç veya küçült');b.innerHTML='<i></i><span></span>';b.lastChild.textContent=grabLabel();b.onclick=()=>{card.classList.toggle('min');ensureGrab()};card.prepend(b)}
+new MutationObserver(()=>ensureGrab()).observe(card,{childList:true});
+function openCard(){if(card.classList.contains('min')){card.classList.remove('min');ensureGrab()}}
+const ALL=['RA','RV','LA','LV','aort','pulmart','pulmven','svc','ivc','lung','body'];
+function setTransparent(on){const op=on?.38:1;[vent,RA,LA,raAur,laAur].forEach(m=>{m.material.transparent=on;m.material.opacity=op;m.material.depthWrite=!on});vessels.forEach(m=>{m.material.opacity=on?.5:1;m.material.transparent=true;m.material.depthWrite=!on})}
+function setCut(on){[vent,RA,LA,raAur,laAur,...heart.children.filter(c=>c.geometry&&c.geometry.type==='TubeGeometry')].forEach(m=>{m.material.clippingPlanes=on?[clipPlane]:[];m.material.needsUpdate=true});stencils.forEach(m=>m.visible=on);capMesh.visible=on;Object.values(cav).forEach(m=>m.visible=on);valves.forEach(m=>m.visible=on)}
+function frame(target,dist){const tall=camera.aspect<.8;camGoal={t:tall?target.clone().add(V(0,-.9*dist/6,0)):target,d:dist*(tall?1.45:1)}}let camGoal=null;
+const LEGEND='<div class="legend"><span><i style="background:#ff2b3a"></i>temiz kan</span><span><i style="background:#4a74ff"></i>kirli kan</span></div>';
+function setMode(m){mode=m;openCard();[...$('#tabs').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));highlight(null);setCut(m==='kesit');setTransparent(m==='dolasim'||m==='yolculuk');cells.visible=m==='dolasim';hero.visible=m==='yolculuk';
+ if(m==='kesfet'){frame(V(0,.4,0),6.2);showLabels(['RA','RV','LA','LV','aort']);card.innerHTML=`<div class="k">Keşfet</div><h2>Kalbimiz</h2><div id="info"><p>Kalp, kanı bütün vücuda pompalayan güçlü bir kastır. Dört odacığı vardır: üstte iki kulakçık, altta iki karıncık.</p><p>Modeli döndür, bir parçaya dokun.</p></div>${LEGEND}<div class="row"><button class="btn" id="bt">${beatSound?'Kalp sesi: açık':'Kalp sesi: kapalı'}</button></div>`;$('#bt').onclick=e=>{beatSound=!beatSound;ac();e.target.textContent=beatSound?'Kalp sesi: açık':'Kalp sesi: kapalı'}}
+ if(m==='kesit'){frame(V(0,.3,0),5);showLabels(['RA','RV','LA','LV']);card.innerHTML=`<div class="k">Kesit</div><h2>Dört odacık</h2><div id="info"><p>Kalbin ön yarısını kestik. Sağ ve sol taraf arasındaki kalın duvar, temiz ve kirli kanın karışmasını önler.</p><p>Beyaz halkalar kapakçıklar: kanın geri kaçmasını önler. Bir halkaya dokun.</p></div><div class="legend"><span><i style="background:#5a0f1a"></i>sol taraf: temiz kan</span><span><i style="background:#3a2a6a"></i>sağ taraf: kirli kan</span></div>`}
+ if(m==='dolasim'){frame(V(0,-.2,0),10.5);showLabels(['lung','body','aort','pulmart']);card.innerHTML=`<div class="k">Dolaşım</div><h2>İki dolaşım, tek kalp</h2><div id="info"><p><b>Küçük kan dolaşımı:</b> kalp → akciğerler → kalp. Kan temizlenir.</p><p><b>Büyük kan dolaşımı:</b> kalp → vücut → kalp. Hücrelere oksijen ve besin taşınır.</p></div>${LEGEND}<div class="row"><button class="btn" id="fast">Hızlı</button><button class="btn" id="slow">Yavaş</button></div>`;$('#fast').onclick=()=>flowSpeed=.06;$('#slow').onclick=()=>flowSpeed=.02}
+ if(m==='yolculuk'){frame(V(0,-.2,0),10.5);step=0;stepT=1;renderStep();}
+ if(m==='gorev'){frame(V(0,-.2,0),10.5);showLabels([]);gi=0;score=0;renderGorev()}
+}
+$('#tabs').onclick=e=>{const b=e.target.closest('button');if(b){ac();snd.tap();setMode(b.dataset.m)}};
+/* ---------- yolculuk ---------- */
+const STEPS=[[0,'RA','Sağ kulakçık','Kirli kan, ana toplardamarlardan sağ kulakçığa gelir.'],[1,'RV','Sağ karıncık','Kapakçıktan geçip sağ karıncığa iner. Karıncık kasılır ve kanı pompalar.'],[3,'pulmart','Akciğer atardamarı','Kirli kan akciğerlere gider. Dikkat: bu atardamar kirli kan taşır!'],[6.5,'lung','Akciğerler','Kılcal damarlarda oksijen alınır, karbondioksit verilir. Kan temizlendi.'],[8.5,'pulmven','Akciğer toplardamarı','Temiz kan kalbe döner. Bu toplardamar temiz kan taşır.'],[10,'LA','Sol kulakçık','Temiz kan sol kulakçığa gelir. Küçük kan dolaşımı tamamlandı.'],[11,'LV','Sol karıncık','Kalbin en güçlü odacığı. Kanı bütün vücuda pompalar.'],[14,'aort','Aort','Temiz kan büyük atardamardan vücuda yayılır.'],[18.5,'body','Vücut dokuları','Kılcal damarlarda hücrelere oksijen ve besin verilir; kan kirlenir.'],[20.5,'ivc','Ana toplardamarlar','Kirli kan yeniden sağ kulakçığa döner. Büyük kan dolaşımı tamamlandı.']];
+let step=0,stepT=1,fromU=0,toU=0,playing=false,playTimer=null;
+function renderStep(){const s=STEPS[step];highlight(s[1]);showLabels([s[1]]);const dots=STEPS.map((_,i)=>`<span class="${i<=step?'on':''}"></span>`).join('');const loopName=step>=1&&step<=5?'Küçük kan dolaşımı':step>=6||step===0?'Büyük kan dolaşımı':'';
+ card.innerHTML=`<div class="k">Yolculuk · ${step+1}/10 · ${loopName}</div><h2>${s[2]}</h2><div class="steps">${dots}</div><p>${s[3]}</p>${LEGEND}<div class="row"><button class="btn" id="pv">← Geri</button><button class="btn primary" id="nx">${step===9?'Baştan':'İleri →'}</button><button class="btn" id="pl">${playing?'Durdur':'Otomatik'}</button></div>`;
+ $('#pv').onclick=()=>{ac();if(step>0)go(step-1)};$('#nx').onclick=()=>{ac();go(step===9?0:step+1)};$('#pl').onclick=()=>{ac();playing=!playing;clearInterval(playTimer);if(playing)playTimer=setInterval(()=>go(step===9?0:step+1),3200);renderStep()}}
+function go(i){fromU=STEPS[step][0]/NPTS;toU=STEPS[i][0]/NPTS;if(i===0&&step===9)toU=1;stepT=0;step=i;snd.tap();renderStep()}
+/* ---------- görev ---------- */
+/* ---------- görev (owner, 14 Dec 2026: Keşif Lab ANUNEX'te) ----------
+   The answers are not on this page. ANUNEX hands over the task prompts; every tap goes to ANUNEX, the server grades it
+   and the result comes back. Opened on its own (outside ANUNEX) the page keeps the explore modes and hides the tasks. */
+const EMBED=window.parent!==window;let TASKS=[],gi=0,score=0,waiting=false,first=true;
+function post(m){try{window.parent.postMessage(Object.assign({src:'kesif-lab'},m),location.origin)}catch(e){}}
+addEventListener('message',e=>{if(e.origin!==location.origin||!e.data||e.data.src!=='anunex')return;const d=e.data;
+ if(d.type==='tasks'){TASKS=(d.tasks||[]).map(t=>({id:String(t.id),prompt:String(t.prompt),hint:t.hint?String(t.hint):''}));gi=0;const done=new Set(d.done||[]);while(gi<TASKS.length&&done.has(TASKS[gi].id))gi++;if(mode==='gorev')renderGorev()}
+ if(d.type==='result'){waiting=false;const k=d.part;if(d.correct){if(first)score++;first=true;highlight(k);showLabels([k]);snd.ok();gi++;setTimeout(()=>{highlight(null);showLabels([]);renderGorev(esc(d.message||('Doğru! '+(PART[k]?PART[k].n:''))),'ok')},900)}
+  else{first=false;snd.no();showLabels([k]);const fb=$('#gfb');if(fb){fb.className='fb no';fb.textContent=d.message||('Bu '+(PART[k]?PART[k].n:'')+'. Bir daha dene!')}}}});
+function esc(t){return String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderGorev(msg='',cls=''){openCard();
+ if(!EMBED||!TASKS.length){card.innerHTML=`<div class="k">Görev</div><h2>Görevler ANUNEX'te</h2><p>Görevleri öğretmenin verdiği ödevden açtığında burada çözersin.</p>`;return}
+ if(gi>=TASKS.length){card.innerHTML=`<div class="k">Görev</div><h2>Tebrikler! 🎉</h2><p>Bütün görevleri buldun. Bitirmek için aşağıdaki <b>Laboratuvarı bitir</b> düğmesine bas.</p>`;post({type:'all-done'});return}
+ const t=TASKS[gi];card.innerHTML=`<div class="k">Görev ${gi+1}/${TASKS.length}</div><h2>${esc(t.prompt)}</h2><p>Modeli döndür ve doğru parçaya dokun.</p><div class="fb ${cls}" id="gfb">${msg}</div>${t.hint?'<div class="row"><button class="btn" id="ip">İpucu</button></div>':''}`;
+ const ip=$('#ip');if(ip)ip.onclick=()=>{$('#gfb').className='fb';$('#gfb').textContent=t.hint}}
+function gorevPick(k){if(!PART[k]||waiting||gi>=TASKS.length)return;waiting=true;post({type:'pick',taskId:TASKS[gi].id,part:k});setTimeout(()=>{waiting=false},4000)}
+if(EMBED)post({type:'ready'});
+/* ---------- döngü ---------- */
+let flowSpeed=.03,last=performance.now(),acc=0,beatPh=0,visible=true;
+document.addEventListener('visibilitychange',()=>{visible=!document.hidden;last=performance.now()});
+function resize(){const r=canvas.parentElement.getBoundingClientRect();renderer.setSize(r.width,r.height,false);camera.aspect=r.width/Math.max(1,r.height);camera.fov=camera.aspect<.8?50:38;camera.updateProjectionMatrix()}
+new ResizeObserver(resize).observe(canvas.parentElement);resize();
+const sv=new THREE.Vector3(),ss=new THREE.Vector3();
+function tick(now){requestAnimationFrame(tick);if(!visible)return;const dt=Math.min(.05,(now-last)/1000);last=now;
+ /* kalp atışı: kulakçıklar önce, sonra karıncıklar */
+ const period=mode==='yolculuk'?1.4:.86;beatPh=(beatPh+dt/period)%1;const atr=Math.max(0,Math.sin(Math.min(1,beatPh/.18)*Math.PI))*(beatPh<.18?1:0),ven=beatPh>.2&&beatPh<.55?Math.sin((beatPh-.2)/.35*Math.PI):0;
+ vent.scale.set(1-.045*ven,1-.03*ven,1-.045*ven);[RA,LA].forEach(m=>{const b=m===RA?[.5,.46,.5]:[.55,.45,.5];m.scale.set(b[0]*(1-.07*atr),b[1]*(1-.07*atr),b[2]*(1-.07*atr))});
+ if(beatSound&&beatPh<dt/period)snd.beat();
+ if(cells.visible){for(let i=0;i<NC;i++){const c=cellU[i];c[0]=(c[0]+dt*flowSpeed*(.9+.2*c[2]))%1;const lp=loops[c[1]];lp.getPoint(c[0],sv);tmpE.set(c[2]*6,c[0]*20,0);tmpQ.setFromEuler(tmpE);ss.set(1,1,1);tmpM.compose(sv,tmpQ,ss);cells.setMatrixAt(i,tmpM);tmpC.copy(cBlue).lerp(cRed,oxy(c[0]));cells.setColorAt(i,tmpC)}cells.instanceMatrix.needsUpdate=true;if(cells.instanceColor)cells.instanceColor.needsUpdate=true}
+ if(hero.visible){stepT=Math.min(1,stepT+dt/1.4);const e=stepT<.5?2*stepT*stepT:1-Math.pow(-2*stepT+2,2)/2;let u=fromU+(toU-fromU)*e;u=((u%1)+1)%1;loops[0].getPoint(u,sv);hero.position.copy(sv);hero.rotation.y+=dt*2;hero.material.color.copy(cBlue).lerp(cRed,oxy(u));glow.material.opacity=.3+.15*Math.sin(now/200)}
+ if(camGoal){controls.target.lerp(camGoal.t,.08);const dir=camera.position.clone().sub(controls.target).normalize();const d=camera.position.distanceTo(controls.target);const nd=d+(camGoal.d-d)*.08;camera.position.copy(controls.target).add(dir.multiplyScalar(nd));if(Math.abs(nd-camGoal.d)<.02&&controls.target.distanceTo(camGoal.t)<.01)camGoal=null}
+ controls.update();renderer.render(scene,camera);placeLabels()}
+canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();$('#fallback').style.display='flex'});
+controls.addEventListener('start',()=>{camGoal=null;$('#hint').style.opacity=0;if(phone()&&mode!=='gorev'&&!card.classList.contains('min')){card.classList.add('min');ensureGrab()}});
+if(matchMedia('(pointer:coarse)').matches){$('#hint').textContent='Parmağınla döndür · iki parmakla yakınlaştır · parçaya dokun';setTimeout(()=>{$('#hint').style.opacity=0},6000)}
+setMode('kesfet');$('#load').style.display='none';requestAnimationFrame(tick);
+window.__lab={setMode,go,onPick,STEPS};
+})();
+</script>

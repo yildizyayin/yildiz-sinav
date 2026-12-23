@@ -1,0 +1,220 @@
+{
+  "id": "vstory_fb731_sindirim",
+  "outcomeCode": "FB.7.3.1",
+  "gradeLevel": 7,
+  "title": "Bir Lokmanın Yolculuğu",
+  "summary": "Kuantum bir lokma ekmeğin içine minik bir kamera yerleştirdi! Sindirim sistemini oluşturan yapı ve organların görevlerini model üzerinde izliyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Bir Lokmanın Yolculuğu",
+        "media": "/video-hikaye/fb731/s1.mp4",
+        "poster": "/video-hikaye/fb731/s1.jpg",
+        "duration": 18.4,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence sindirim ağızda mı başlar, midede mi?",
+          "options": [
+            {
+              "id": "mouth",
+              "text": "Ağızda başlar",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "stomach",
+              "text": "Midede başlar",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb731/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb731/s2a.mp4",
+        "poster": "/video-hikaye/fb731/s2a.jpg",
+        "duration": 13.4,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb731/s2b.mp4",
+        "poster": "/video-hikaye/fb731/s2b.jpg",
+        "duration": 13,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb731/s3.mp4",
+        "poster": "/video-hikaye/fb731/s3.jpg",
+        "duration": 30.2,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 6.2,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Ağızda besinleri parçalayan ve tükürükle karıştıran yapılar hangileridir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Dişler ve dil"
+                },
+                {
+                  "key": "B",
+                  "text": "Akciğerler"
+                },
+                {
+                  "key": "C",
+                  "text": "Böbrekler"
+                },
+                {
+                  "key": "D",
+                  "text": "Kalp"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Dişler ve dil",
+            "explain": "Dişler parçalar, dil karıştırır, tükürük sindirimi başlatır.",
+            "voice": "/video-hikaye/fb731/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb731/ses/x-c1-56f1764d1e5e.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 11.2,
+            "rewindTo": 6.4,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Besinleri yutaktan mideye taşıyan boruya [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "yemek borusu"
+                  ]
+                }
+              }
+            },
+            "show": "yemek borusu",
+            "explain": "Yemek borusu besinleri mideye taşır.",
+            "voice": "/video-hikaye/fb731/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb731/ses/x-c2-72608b97f90e.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 16.3,
+            "rewindTo": 11.1,
+            "kind": "CHOICE",
+            "prompt": "Besinlerin kana emildiği organ hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Mide"
+                },
+                {
+                  "key": "B",
+                  "text": "İnce bağırsak"
+                },
+                {
+                  "key": "C",
+                  "text": "Yemek borusu"
+                },
+                {
+                  "key": "D",
+                  "text": "Ağız"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "İnce bağırsak",
+            "explain": "Sindirilen besinler ince bağırsakta kana geçer.",
+            "voice": "/video-hikaye/fb731/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb731/ses/x-c3-38218162501a.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 29.2,
+            "rewindTo": 23.3,
+            "kind": "SEQUENCE",
+            "prompt": "Besinin yolculuğunu sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Mide"
+                },
+                {
+                  "id": "w1",
+                  "text": "Ağız"
+                },
+                {
+                  "id": "w4",
+                  "text": "İnce bağırsak"
+                },
+                {
+                  "id": "w2",
+                  "text": "Yemek borusu"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Ağız → Yemek borusu → Mide → İnce bağırsak",
+            "explain": "Ağız, yemek borusu, mide ve ince bağırsak.",
+            "voice": "/video-hikaye/fb731/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb731/ses/x-c4-dd7f42b50d10.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb731/s4.mp4",
+        "poster": "/video-hikaye/fb731/s4.jpg",
+        "duration": 18.6,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

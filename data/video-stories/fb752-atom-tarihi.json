@@ -1,0 +1,221 @@
+{
+  "id": "vstory_fb752_modeller",
+  "outcomeCode": "FB.7.5.2",
+  "gradeLevel": 7,
+  "title": "Atomun Değişen Resmi",
+  "summary": "Nibiru Hoca bir zaman şeridi açtı: bilim insanları atomu hep aynı mı düşündü? Atom hakkındaki bilgilerin nasıl değiştiğini sorguluyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Atomun Değişen Resmi",
+        "media": "/video-hikaye/fb752/s1.mp4",
+        "poster": "/video-hikaye/fb752/s1.jpg",
+        "duration": 22.2,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence bilim insanlarının atom hakkındaki fikirleri zamanla değişti mi?",
+          "options": [
+            {
+              "id": "changed",
+              "text": "Evet, yeni kanıtlarla değişti",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "same",
+              "text": "Hayır, hep aynı kaldı",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb752/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb752/s2a.mp4",
+        "poster": "/video-hikaye/fb752/s2a.jpg",
+        "duration": 12.2,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb752/s2b.mp4",
+        "poster": "/video-hikaye/fb752/s2b.jpg",
+        "duration": 12.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb752/s3.mp4",
+        "poster": "/video-hikaye/fb752/s3.jpg",
+        "duration": 30.9,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.8,
+            "rewindTo": 0,
+            "kind": "SEQUENCE",
+            "prompt": "Atom modellerini eskiden yeniye doğru sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Rutherford"
+                },
+                {
+                  "id": "w1",
+                  "text": "Dalton"
+                },
+                {
+                  "id": "w4",
+                  "text": "Bohr"
+                },
+                {
+                  "id": "w2",
+                  "text": "Thomson"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Dalton → Thomson → Rutherford → Bohr",
+            "explain": "Dalton, Thomson, Rutherford ve Bohr.",
+            "voice": "/video-hikaye/fb752/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb752/ses/x-c1-d8225855e5ef.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 11.5,
+            "rewindTo": 5.0,
+            "kind": "CHOICE",
+            "prompt": "Atomu üzümlü keke benzeten bilim insanı kimdir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Thomson"
+                },
+                {
+                  "key": "B",
+                  "text": "Dalton"
+                },
+                {
+                  "key": "C",
+                  "text": "Bohr"
+                },
+                {
+                  "key": "D",
+                  "text": "Rutherford"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Thomson",
+            "explain": "Thomson atomu üzümlü keke benzetti.",
+            "voice": "/video-hikaye/fb752/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb752/ses/x-c2-68b64db881e6.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 17.2,
+            "rewindTo": 11.3,
+            "kind": "CHOICE",
+            "prompt": "Atomun merkezinde küçük ve yoğun bir çekirdek olduğunu deneyle gösteren bilim insanı kimdir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Rutherford"
+                },
+                {
+                  "key": "B",
+                  "text": "Dalton"
+                },
+                {
+                  "key": "C",
+                  "text": "Thomson"
+                },
+                {
+                  "key": "D",
+                  "text": "Demokritos"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Rutherford",
+            "explain": "Rutherford çekirdeği deneyle buldu.",
+            "voice": "/video-hikaye/fb752/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb752/ses/x-c3-6a6d8d376b2a.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 29.9,
+            "rewindTo": 23.8,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Bilimsel bilgi, yeni [b1] bulundukça değişebilir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "kanıtlar",
+                    "kanıt"
+                  ]
+                }
+              }
+            },
+            "show": "kanıtlar",
+            "explain": "Yeni kanıtlar bilimsel bilgiyi değiştirebilir.",
+            "voice": "/video-hikaye/fb752/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb752/ses/x-c4-2cb5e1e9883e.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb752/s4.mp4",
+        "poster": "/video-hikaye/fb752/s4.jpg",
+        "duration": 18,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

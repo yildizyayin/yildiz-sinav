@@ -1,0 +1,2503 @@
+{
+ "paket": "4. sınıf Matematik · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "MAT.4.1.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Basamaklar",
+   "ciftler": [
+    "Birler basamağı = Sağdan birinci basamak",
+    "Onlar basamağı = Sağdan ikinci basamak",
+    "Binler basamağı = Sağdan dördüncü basamak",
+    "Yüz binler basamağı = Sağdan altıncı basamak"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Okunuş",
+   "ciftler": [
+    "5 008 = Beş bin sekiz",
+    "12 450 = On iki bin dört yüz elli",
+    "300 000 = Üç yüz bin",
+    "70 070 = Yetmiş bin yetmiş"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Büyüklük",
+   "yonerge": "Sayıları küçükten büyüğe sırala.",
+   "sira": [
+    "9 875",
+    "10 050",
+    "98 750",
+    "100 500"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Basamak değeri",
+   "yonerge": "345 678 sayısında rakamların basamak değerlerini büyükten küçüğe sırala.",
+   "sira": [
+    "300 000",
+    "40 000",
+    "5 000",
+    "600"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Basamak",
+   "metin": "482 315 sayısında 8 rakamı [on binler|onbinler] basamağındadır."
+  },
+  {
+   "kazanim": "MAT.4.1.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Değer",
+   "metin": "63 507 sayısında 6 rakamının basamak değeri [60000|60 000|60.000] olur."
+  },
+  {
+   "kazanim": "MAT.4.1.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "En büyük",
+   "metin": "Altı basamaklı en büyük sayının yüz binler basamağındaki rakam [9] olur."
+  },
+  {
+   "kazanim": "MAT.4.1.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çözümleme",
+   "ciftler": [
+    "4 000 + 300 + 20 + 5 = 4 325",
+    "20 000 + 7 = 20 007",
+    "500 000 + 6 000 = 506 000",
+    "1 000 + 900 + 9 = 1 909"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Bölükler",
+   "ciftler": [
+    "Birler bölüğü = Birler, onlar, yüzler",
+    "Binler bölüğü = Binler, on binler, yüz binler",
+    "345 = Birler bölüğündeki üç basamak",
+    "128 bin = Binler bölüğünde 128"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Çözümleme adımları",
+   "yonerge": "72 615 sayısını çözümlemenin adımlarını sırala.",
+   "sira": [
+    "70 000",
+    "2 000",
+    "600",
+    "10",
+    "5"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Bölük okuma",
+   "yonerge": "Büyük bir sayıyı okumanın adımlarını sırala.",
+   "sira": [
+    "Sayıyı sağdan üçerli bölüklere ayır.",
+    "Önce binler bölüğünü oku.",
+    "Sonra \"bin\" de.",
+    "En son birler bölüğünü oku."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Çözümle",
+   "metin": "3 406 sayısı 3 000 + [400] + 6 olarak çözümlenir."
+  },
+  {
+   "kazanim": "MAT.4.1.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Eksik",
+   "metin": "50 000 + 2 000 + [30] + 1 = 52 031 olur."
+  },
+  {
+   "kazanim": "MAT.4.1.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Bölük",
+   "metin": "215 643 sayısının binler bölüğünde [215] yazar."
+  },
+  {
+   "kazanim": "MAT.4.1.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Sembol",
+   "ciftler": [
+    "5 432 ile 5 423 = Soldaki büyük: >",
+    "1 099 ile 1 100 = Soldaki küçük: <",
+    "70 000 ile 70 000 = İkisi eşit",
+    "10 000 ile 9 999 = Beş basamaklı olan büyük"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kural",
+   "ciftler": [
+    "Basamak sayısı fazla olan = Daha büyüktür",
+    "Basamak sayısı eşitse = Soldan ilk farklı rakama bakılır",
+    "Küçükten büyüğe = Artan sıra",
+    "Büyükten küçüğe = Azalan sıra"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Artan",
+   "yonerge": "Sayıları küçükten büyüğe sırala.",
+   "sira": [
+    "4 590",
+    "4 905",
+    "5 049",
+    "5 409"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Azalan",
+   "yonerge": "Sayıları büyükten küçüğe sırala.",
+   "sira": [
+    "87 654",
+    "87 645",
+    "78 654",
+    "78 645"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Karşılaştır",
+   "metin": "63 210 ile 63 201 sayılarından büyük olanı [63 210|63210] olur."
+  },
+  {
+   "kazanim": "MAT.4.1.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Sembol",
+   "metin": "\"Küçüktür\" anlamına gelen sembol [<] işaretidir."
+  },
+  {
+   "kazanim": "MAT.4.1.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İlk fark",
+   "metin": "45 812 ile 45 182 karşılaştırılırken soldan [yüzler] basamağına bakılarak karar verilir."
+  },
+  {
+   "kazanim": "MAT.4.1.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Ritmik sayma",
+   "ciftler": [
+    "5’er ileri = 5, 10, 15, 20",
+    "25’er ileri = 25, 50, 75, 100",
+    "100’er geri = 900, 800, 700, 600",
+    "1 000’er ileri = 3 000, 4 000, 5 000, 6 000"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kural bul",
+   "ciftler": [
+    "12, 24, 36, 48 = 12’şer ileri",
+    "70, 63, 56, 49 = 7’şer geri",
+    "150, 300, 450, 600 = 150’şer ileri",
+    "1 000, 750, 500, 250 = 250’şer geri"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "50’şer",
+   "yonerge": "50’şer ileri saymayı sırala.",
+   "sira": [
+    "350",
+    "400",
+    "450",
+    "500"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "9’ar geri",
+   "yonerge": "9’ar geri saymayı sırala.",
+   "sira": [
+    "90",
+    "81",
+    "72",
+    "63",
+    "54"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İleri",
+   "metin": "6’şar ileri sayarken 42’den sonra [48] gelir."
+  },
+  {
+   "kazanim": "MAT.4.1.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Geri",
+   "metin": "20’şer geri sayarken 160’tan sonra [140] gelir."
+  },
+  {
+   "kazanim": "MAT.4.1.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Eksik",
+   "metin": "125, 150, 175, [200], 225 dizisinde boşluğa gelen sayı budur."
+  },
+  {
+   "kazanim": "MAT.4.1.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Örüntüler",
+   "ciftler": [
+    "3, 7, 11, 15 = 4 artan",
+    "50, 45, 40, 35 = 5 azalan",
+    "2, 4, 8, 16 = Her adımda 2 katı",
+    "1, 4, 9, 16 = Kare sayılar"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Sonraki terim",
+   "ciftler": [
+    "10, 20, 30 = 40",
+    "81, 72, 63 = 54",
+    "3, 6, 12 = 24",
+    "100, 90, 80 = 70"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Şekil örüntüsü",
+   "yonerge": "Her adımda 3 kibrit eklenen örüntünün kibrit sayılarını sırala.",
+   "sira": [
+    "3",
+    "6",
+    "9",
+    "12"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Genelleme",
+   "yonerge": "Bir örüntünün kuralını bulmanın adımlarını sırala.",
+   "sira": [
+    "Ardışık terimleri yaz.",
+    "Terimler arasındaki farkı bul.",
+    "Farkın sabit olup olmadığını kontrol et.",
+    "Kuralı cümleyle ifade et."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Artan",
+   "metin": "8, 15, 22, 29 örüntüsü [7] artarak ilerler."
+  },
+  {
+   "kazanim": "MAT.4.1.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Sonraki",
+   "metin": "64, 56, 48, 40 örüntüsünde sıradaki terim [32] olur."
+  },
+  {
+   "kazanim": "MAT.4.1.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Adım",
+   "metin": "4, 8, 12, 16 örüntüsünün 6. adımı [24] olur."
+  },
+  {
+   "kazanim": "MAT.4.1.5",
+   "sinif": 4,
+   "tur": "STEPS",
+   "baslik": "Örüntü",
+   "problem": "Bir örüntü 5’ten başlayıp her adımda 4 artıyor. 5. adımdaki sayı kaçtır?",
+   "adimlar": [
+    "Birinci adımdan beşinci adıma kaç kez 4 eklenir? = 4",
+    "5 + 4 × 4 = 21"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.6",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kesir türleri",
+   "ciftler": [
+    "3/5 = Basit kesir",
+    "7/4 = Bileşik kesir",
+    "1 2/3 = Tam sayılı kesir",
+    "5/5 = Bir bütüne eşit kesir"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.6",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Pay = Kesir çizgisinin üstündeki sayı",
+    "Payda = Kesir çizgisinin altındaki sayı",
+    "Basit kesir = Payı paydasından küçük",
+    "Bileşik kesir = Payı paydasına eşit ya da büyük"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.6",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Dönüştürme",
+   "yonerge": "9/4 kesrini tam sayılı kesre çevirmenin adımlarını sırala.",
+   "sira": [
+    "Payı paydaya böl.",
+    "Bölüm tam kısım olur: 2",
+    "Kalan pay olur: 1",
+    "Sonucu 2 1/4 olarak yaz."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.6",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sıralama",
+   "yonerge": "Kesirleri küçükten büyüğe sırala.",
+   "sira": [
+    "2/7",
+    "5/7",
+    "7/7",
+    "9/7"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.6",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Payda",
+   "metin": "3/8 kesrinde bütün [8] eş parçaya bölünmüştür."
+  },
+  {
+   "kazanim": "MAT.4.1.6",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Bileşik",
+   "metin": "11/6 kesri tam sayılı kesir olarak 1 [5/6] şeklinde yazılır."
+  },
+  {
+   "kazanim": "MAT.4.1.6",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Basit",
+   "metin": "Payı paydasından küçük olan kesirlere [basit] kesir denir."
+  },
+  {
+   "kazanim": "MAT.4.1.6",
+   "sinif": 4,
+   "tur": "STEPS",
+   "baslik": "Çevirme",
+   "problem": "2 3/5 kesrini bileşik kesre çevir. Payı kaç olur?",
+   "adimlar": [
+    "2 × 5 = 10",
+    "10 + 3 = 13"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.7",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Denk kesirler",
+   "ciftler": [
+    "1/2 = 2/4",
+    "1/3 = 2/6",
+    "3/4 = 6/8",
+    "2/5 = 4/10"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.7",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Genişletme",
+   "ciftler": [
+    "1/2 kesrini 3 ile genişlet = 3/6",
+    "2/3 kesrini 2 ile genişlet = 4/6",
+    "1/4 kesrini 5 ile genişlet = 5/20",
+    "3/5 kesrini 2 ile genişlet = 6/10"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.7",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Genişletme",
+   "yonerge": "2/3 kesrini 4 ile genişletmenin adımlarını sırala.",
+   "sira": [
+    "Payı 4 ile çarp: 8",
+    "Paydayı 4 ile çarp: 12",
+    "Yeni kesri yaz: 8/12",
+    "2/3 ile 8/12 kesrinin denk olduğunu söyle."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.7",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Denk kesirleri modelle göstermenin adımlarını sırala.",
+   "sira": [
+    "Aynı büyüklükte iki şerit çiz.",
+    "Birini 2, diğerini 4 eş parçaya böl.",
+    "1/2 ve 2/4’ü boya.",
+    "Boyalı kısımların eşit olduğunu gör."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.7",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Denk",
+   "metin": "1/2 kesrine denk olan kesirlerden biri 4/[8] olur."
+  },
+  {
+   "kazanim": "MAT.4.1.7",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Genişlet",
+   "metin": "3/4 kesrini 3 ile genişletirsek [9/12] olur."
+  },
+  {
+   "kazanim": "MAT.4.1.7",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tanım",
+   "metin": "Aynı büyüklüğü gösteren kesirlere [denk] kesir denir."
+  },
+  {
+   "kazanim": "MAT.4.1.8",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Birim kesirler",
+   "ciftler": [
+    "1/2 = Bir bütünün iki eş parçasından biri",
+    "1/5 = Bir bütünün beş eş parçasından biri",
+    "1/10 = Bir bütünün on eş parçasından biri",
+    "1/100 = Bir bütünün yüz eş parçasından biri"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.8",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Karşılaştırma",
+   "ciftler": [
+    "1/3 ile 1/6 = 1/3 daha büyük",
+    "1/8 ile 1/4 = 1/4 daha büyük",
+    "1/2 ile 1/9 = 1/2 daha büyük",
+    "1/7 ile 1/5 = 1/5 daha büyük"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.8",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Küçükten büyüğe",
+   "yonerge": "Birim kesirleri küçükten büyüğe sırala.",
+   "sira": [
+    "1/10",
+    "1/6",
+    "1/4",
+    "1/2"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.8",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Büyükten küçüğe",
+   "yonerge": "Birim kesirleri büyükten küçüğe sırala.",
+   "sira": [
+    "1/3",
+    "1/5",
+    "1/7",
+    "1/9"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.8",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kural",
+   "metin": "Birim kesirlerde paydası büyük olan kesir daha [küçüktür|küçük]."
+  },
+  {
+   "kazanim": "MAT.4.1.8",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Pay",
+   "metin": "Birim kesirlerin payı her zaman [1] olur."
+  },
+  {
+   "kazanim": "MAT.4.1.8",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Pizza",
+   "metin": "Bir pizzanın 1/4’ü, 1/8’inden daha [büyüktür|büyük|fazladır]."
+  },
+  {
+   "kazanim": "MAT.4.1.9",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Karşılaştırma",
+   "ciftler": [
+    "3/7 ile 5/7 = 5/7 daha büyük",
+    "9/10 ile 4/10 = 9/10 daha büyük",
+    "2/5 ile 3/5 = 3/5 daha büyük",
+    "6/8 ile 6/8 = Eşit"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.9",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kural",
+   "ciftler": [
+    "Paydalar eşitse = Payı büyük olan kesir büyüktür",
+    "Payı küçük olan = Daha küçük kesirdir",
+    "Payları eşitse = Kesirler eşittir",
+    "Pay paydaya eşitse = Kesir bir bütündür"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.9",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sıralama",
+   "yonerge": "Kesirleri küçükten büyüğe sırala.",
+   "sira": [
+    "1/9",
+    "4/9",
+    "6/9",
+    "8/9"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.9",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sıralama 2",
+   "yonerge": "Kesirleri büyükten küçüğe sırala.",
+   "sira": [
+    "11/12",
+    "7/12",
+    "5/12",
+    "2/12"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.9",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kural",
+   "metin": "Paydaları eşit kesirlerden payı [büyük] olan daha büyüktür."
+  },
+  {
+   "kazanim": "MAT.4.1.9",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Örnek",
+   "metin": "4/11 ile 9/11 kesirlerinden büyük olanı [9/11] olur."
+  },
+  {
+   "kazanim": "MAT.4.1.9",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Bütün",
+   "metin": "6/6 kesri bir [bütüne|bütün] eşittir."
+  },
+  {
+   "kazanim": "MAT.4.1.10",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çokluğun kesri",
+   "ciftler": [
+    "12’nin 1/3’ü = 4",
+    "20’nin 1/4’ü = 5",
+    "30’un 2/5’i = 12",
+    "24’ün 3/4’ü = 18"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.10",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Tamamı",
+   "ciftler": [
+    "1/2’si 6 olan sayı = 12",
+    "1/3’ü 5 olan sayı = 15",
+    "1/4’ü 7 olan sayı = 28",
+    "1/5’i 4 olan sayı = 20"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.10",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Adımlar",
+   "yonerge": "24’ün 3/4’ünü bulmanın adımlarını sırala.",
+   "sira": [
+    "24’ü paydaya, yani 4’e böl.",
+    "Bir parça 6 eder.",
+    "6’yı payla, yani 3 ile çarp.",
+    "Sonuç 18’dir."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.10",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Tamamı",
+   "yonerge": "2/5’i 10 olan sayıyı bulmanın adımlarını sırala.",
+   "sira": [
+    "10’u paya, yani 2’ye böl.",
+    "Bir parça 5 eder.",
+    "5’i paydayla, yani 5 ile çarp.",
+    "Sayının tamamı 25’tir."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.10",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kesri",
+   "metin": "18 cevizin 1/3’ü [6] cevizdir."
+  },
+  {
+   "kazanim": "MAT.4.1.10",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tamamı",
+   "metin": "1/4’ü 9 olan sayı [36] olur."
+  },
+  {
+   "kazanim": "MAT.4.1.10",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Bilye",
+   "metin": "20 bilyenin 3/4’ü [15] bilyedir."
+  },
+  {
+   "kazanim": "MAT.4.1.10",
+   "sinif": 4,
+   "tur": "STEPS",
+   "baslik": "Kitap",
+   "problem": "Ayşe 40 sayfalık kitabın 3/5’ini okudu. Kaç sayfa okudu?",
+   "adimlar": [
+    "40 ÷ 5 = 8",
+    "8 × 3 = 24"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.11",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Toplama",
+   "ciftler": [
+    "2/7 + 3/7 = 5/7",
+    "1/5 + 3/5 = 4/5",
+    "4/9 + 4/9 = 8/9",
+    "3/8 + 5/8 = 8/8"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.11",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çıkarma",
+   "ciftler": [
+    "6/7 − 2/7 = 4/7",
+    "9/10 − 3/10 = 6/10",
+    "5/6 − 5/6 = 0",
+    "7/8 − 1/8 = 6/8"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.11",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Toplama",
+   "yonerge": "3/10 + 4/10 işlemini yapmanın adımlarını sırala.",
+   "sira": [
+    "Paydaların eşit olduğunu kontrol et.",
+    "Payları topla: 3 + 4 = 7",
+    "Paydayı aynen yaz: 10",
+    "Sonucu 7/10 olarak yaz."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.11",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sonuçlar",
+   "yonerge": "İşlem sonuçlarını küçükten büyüğe sırala.",
+   "sira": [
+    "1/9 + 1/9",
+    "2/9 + 2/9",
+    "3/9 + 3/9",
+    "4/9 + 4/9"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.11",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kural",
+   "metin": "Paydaları eşit kesirler toplanırken [paylar|pay] toplanır, payda aynen yazılır."
+  },
+  {
+   "kazanim": "MAT.4.1.11",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İşlem",
+   "metin": "5/12 + 6/12 = [11/12] olur."
+  },
+  {
+   "kazanim": "MAT.4.1.11",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Çıkarma",
+   "metin": "8/9 − 3/9 = [5/9] olur."
+  },
+  {
+   "kazanim": "MAT.4.1.12",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Problemler",
+   "ciftler": [
+    "Pastanın 2/8’ini Ali, 3/8’ini Can yedi = Toplam 5/8 yediler",
+    "Şişedeki suyun 7/10’undan 4/10’u içildi = 3/10 kaldı",
+    "Yolun 1/6’sını sabah, 4/6’sını öğlen yürüdü = 5/6’sını yürüdü",
+    "Bahçenin 5/9’u ekildi = 4/9’u boş kaldı"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.12",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "İfade",
+   "ciftler": [
+    "Toplam = Toplama",
+    "Kalan = Çıkarma",
+    "Daha fazla = Çıkarma ile fark",
+    "Her birinde eşit = Çarpma ya da bölme"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.12",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Çözüm",
+   "yonerge": "Kesir probleminin çözüm adımlarını sırala.",
+   "sira": [
+    "Problemi oku ve anla.",
+    "Verilenleri ve isteneni yaz.",
+    "Uygun işlemi seç ve yap.",
+    "Sonucu kontrol et."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.12",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kalan",
+   "yonerge": "Bütünden kesir çıkarmayı sırala.",
+   "sira": [
+    "Bütünü 8/8 olarak düşün.",
+    "Harcanan kısmı belirle: 3/8",
+    "Paylardan çıkar: 8 − 3 = 5",
+    "Kalan 5/8’dir."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.12",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kalan",
+   "metin": "Bir pizzanın 3/8’i yenirse [5/8] kalır."
+  },
+  {
+   "kazanim": "MAT.4.1.12",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Toplam",
+   "metin": "Bir bahçenin 2/7’sine domates, 3/7’sine biber ekilirse toplam [5/7] ekilmiş olur."
+  },
+  {
+   "kazanim": "MAT.4.1.12",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Fark",
+   "metin": "7/10 ile 3/10 arasındaki fark [4/10|2/5] olur."
+  },
+  {
+   "kazanim": "MAT.4.1.13",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Uzunluk",
+   "ciftler": [
+    "1 m = 100 cm",
+    "1 km = 1 000 m",
+    "1 cm = 10 mm",
+    "2 m = 2 000 mm"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.13",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kütle",
+   "ciftler": [
+    "1 kg = 1 000 g",
+    "1 ton = 1 000 kg",
+    "2 kg = 2 000 g",
+    "500 g = Yarım kilogram"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.13",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Uzunluk",
+   "yonerge": "Uzunlukları kısadan uzuna sırala.",
+   "sira": [
+    "50 mm",
+    "8 cm",
+    "1 m",
+    "2 km"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.13",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kütle",
+   "yonerge": "Kütleleri hafiften ağıra sırala.",
+   "sira": [
+    "300 g",
+    "1 kg",
+    "1 500 g",
+    "2 kg"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.1.13",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Metre",
+   "metin": "3 m [300] cm’dir."
+  },
+  {
+   "kazanim": "MAT.4.1.13",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kilogram",
+   "metin": "4 kg [4000|4 000|4.000] g’dır."
+  },
+  {
+   "kazanim": "MAT.4.1.13",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kilometre",
+   "metin": "5 km [5000|5 000|5.000] m’dir."
+  },
+  {
+   "kazanim": "MAT.4.1.13",
+   "sinif": 4,
+   "tur": "STEPS",
+   "baslik": "Dönüşüm",
+   "problem": "Ali 2 km 300 m yürüdü. Toplam kaç metre yürüdü?",
+   "adimlar": [
+    "2 km kaç metre? = 2000",
+    "2000 + 300 = 2300"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Zihinden",
+   "ciftler": [
+    "48 + 20 = 68",
+    "75 − 30 = 45",
+    "199 + 1 = 200",
+    "500 − 50 = 450"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Stratejiler",
+   "ciftler": [
+    "39 + 25 = 40 + 24",
+    "98 + 47 = 100 + 45",
+    "63 − 19 = 63 − 20 + 1",
+    "250 + 250 = 500"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Strateji",
+   "yonerge": "58 + 37 işlemini zihinden yapmanın adımlarını sırala.",
+   "sira": [
+    "37’yi 2 ve 35 olarak ayır.",
+    "58 + 2 = 60",
+    "60 + 35 = 95",
+    "Sonuç 95’tir."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sonuçlar",
+   "yonerge": "İşlem sonuçlarını küçükten büyüğe sırala.",
+   "sira": [
+    "90 − 45",
+    "30 + 30",
+    "99 − 19",
+    "45 + 45"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Toplama",
+   "metin": "46 + 30 = [76] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Çıkarma",
+   "metin": "120 − 40 = [80] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yuvarlama",
+   "metin": "99 + 56 işlemini 100 + [55] olarak düşünebiliriz."
+  },
+  {
+   "kazanim": "MAT.4.2.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Toplama",
+   "ciftler": [
+    "1 245 + 2 310 = 3 555",
+    "4 600 + 1 400 = 6 000",
+    "3 999 + 1 = 4 000",
+    "2 050 + 2 050 = 4 100"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çıkarma",
+   "ciftler": [
+    "5 000 − 1 = 4 999",
+    "7 340 − 2 120 = 5 220",
+    "6 000 − 2 500 = 3 500",
+    "9 876 − 6 543 = 3 333"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Eldeli toplama",
+   "yonerge": "2 478 + 1 356 işleminin adımlarını sırala.",
+   "sira": [
+    "Birler: 8 + 6 = 14, 4 yaz 1 elde",
+    "Onlar: 7 + 5 + 1 = 13, 3 yaz 1 elde",
+    "Yüzler: 4 + 3 + 1 = 8",
+    "Binler: 2 + 1 = 3, sonuç 3 834"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kontrol",
+   "yonerge": "Çıkarma işleminin sağlamasını yapmanın adımlarını sırala.",
+   "sira": [
+    "Çıkarma işlemini yap.",
+    "Farkı çıkanla topla.",
+    "Toplamı eksilenle karşılaştır.",
+    "Eşitse işlem doğrudur."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Toplama",
+   "metin": "3 205 + 1 400 = [4605|4 605|4.605] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Çıkarma",
+   "metin": "6 750 − 2 300 = [4450|4 450|4.450] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Sağlama",
+   "metin": "Çıkarmanın sağlaması [toplama] işlemiyle yapılır."
+  },
+  {
+   "kazanim": "MAT.4.2.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Tahmin",
+   "ciftler": [
+    "49 × 3 = Yaklaşık 150",
+    "198 × 2 = Yaklaşık 400",
+    "81 ÷ 9 = Tam 9",
+    "402 ÷ 2 = Yaklaşık 200"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Yuvarlama",
+   "ciftler": [
+    "47 = En yakın onluğa 50",
+    "312 = En yakın yüzlüğe 300",
+    "85 = En yakın onluğa 90",
+    "649 = En yakın yüzlüğe 600"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin adımları",
+   "yonerge": "29 × 4 işleminin sonucunu tahmin etmenin adımlarını sırala.",
+   "sira": [
+    "29’u en yakın onluğa yuvarla: 30",
+    "30 × 4 = 120",
+    "Tahminini 120 olarak yaz.",
+    "Gerçek sonuçla karşılaştır: 116"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Tahminler",
+   "yonerge": "Tahmini sonuçları küçükten büyüğe sırala.",
+   "sira": [
+    "19 × 2",
+    "31 × 3",
+    "52 × 4",
+    "98 × 5"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yuvarla",
+   "metin": "68 sayısı en yakın onluğa yuvarlanınca [70] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tahmin",
+   "metin": "41 × 5 işleminin tahmini sonucu [200] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Bölme",
+   "metin": "397 ÷ 4 işleminin tahmini sonucu yaklaşık [100] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kısa yollar",
+   "ciftler": [
+    "34 × 10 = 340",
+    "7 × 100 = 700",
+    "600 ÷ 10 = 60",
+    "4 000 ÷ 100 = 40"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Stratejiler",
+   "ciftler": [
+    "25 × 4 = 100",
+    "15 × 2 = 30",
+    "48 ÷ 2 = 24",
+    "5 × 18 = 90"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "10 ile çarpma",
+   "yonerge": "Bir sayıyı 10 ile çarpmanın kısa yolunu sırala.",
+   "sira": [
+    "Sayıyı yaz.",
+    "Sağına bir sıfır ekle.",
+    "Yeni sayıyı oku.",
+    "Örnek: 23 × 10 = 230"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "100’e bölme",
+   "yonerge": "Sonunda iki sıfır olan bir sayıyı 100’e bölmenin kısa yolunu sırala.",
+   "sira": [
+    "Sayıyı yaz.",
+    "Sağındaki iki sıfırı sil.",
+    "Kalan sayıyı oku.",
+    "Örnek: 3 500 ÷ 100 = 35"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Çarpma",
+   "metin": "56 × 100 = [5600|5 600|5.600] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Bölme",
+   "metin": "900 ÷ 10 = [90] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kısa yol",
+   "metin": "25 × 8 işlemini 25 × 4 × 2 olarak düşünürsek sonuç [200] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çarpma",
+   "ciftler": [
+    "23 × 3 = 69",
+    "15 × 6 = 90",
+    "124 × 2 = 248",
+    "12 × 12 = 144"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Bölme",
+   "ciftler": [
+    "84 ÷ 4 = 21",
+    "96 ÷ 3 = 32",
+    "75 ÷ 5 = 15",
+    "144 ÷ 12 = 12"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Bölme",
+   "yonerge": "78 ÷ 3 işleminin adımlarını sırala.",
+   "sira": [
+    "7’nin içinde 3, 2 kez var; 2 yaz.",
+    "2 × 3 = 6, 7 − 6 = 1 kalır.",
+    "1’in yanına 8’i indir: 18",
+    "18 ÷ 3 = 6, bölüm 26"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Çarpma",
+   "yonerge": "46 × 5 işleminin adımlarını sırala.",
+   "sira": [
+    "6 × 5 = 30, 0 yaz 3 elde",
+    "4 × 5 = 20",
+    "20 + 3 = 23",
+    "Sonuç 230’dur."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Çarpma",
+   "metin": "34 × 4 = [136] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Bölme",
+   "metin": "91 ÷ 7 = [13] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kalan",
+   "metin": "25 ÷ 4 işleminde kalan [1] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.5",
+   "sinif": 4,
+   "tur": "STEPS",
+   "baslik": "Bölme",
+   "problem": "156 kalem 6 kutuya eşit dağıtılıyor. Her kutuya kaç kalem düşer?",
+   "adimlar": [
+    "15 ÷ 6 işleminin bölümü kaç? (onlar) = 2",
+    "156 ÷ 6 = 26"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.6",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Yönerge",
+   "ciftler": [
+    "Sayıyı 2 ile çarp, 5 ekle = 3 için 11",
+    "Sayıdan 4 çıkar, 3 ile çarp = 10 için 18",
+    "Sayıyı 5’e böl, 1 ekle = 20 için 5",
+    "Sayıya 6 ekle, 2’ye böl = 8 için 7"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.6",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Sıra",
+   "ciftler": [
+    "Parantez = Önce yapılır",
+    "Çarpma ve bölme = Toplama ve çıkarmadan önce yapılır",
+    "Toplama ve çıkarma = Soldan sağa yapılır",
+    "Yönerge = Adım adım işlem listesi"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.6",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Yönerge",
+   "yonerge": "\"Bir sayıyı 3 ile çarp, 4 çıkar, 2’ye böl\" yönergesini 6 için uygula.",
+   "sira": [
+    "6 × 3 = 18",
+    "18 − 4 = 14",
+    "14 ÷ 2 = 7",
+    "Sonuç 7’dir."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.6",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Tarif",
+   "yonerge": "Bir yönerge oluşturmanın adımlarını sırala.",
+   "sira": [
+    "Başlangıç sayısını belirle.",
+    "İşlemleri sırayla yaz.",
+    "Yönergeyi bir sayı ile dene.",
+    "Sonucu yorumla."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.6",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yönerge",
+   "metin": "\"Sayıyı 4 ile çarp, 2 ekle\" yönergesi 5 için [22] sonucunu verir."
+  },
+  {
+   "kazanim": "MAT.4.2.6",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Ters",
+   "metin": "Bir yönergenin sonucu 20 ise ve son adım \"5 ekle\" ise önceki adımın sonucu [15] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.6",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Sıra",
+   "metin": "3 + 4 × 2 işleminde önce [çarpma] yapılır."
+  },
+  {
+   "kazanim": "MAT.4.2.7",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Anahtar kelimeler",
+   "ciftler": [
+    "Toplam = Toplama",
+    "Fark = Çıkarma",
+    "Katı = Çarpma",
+    "Eşit paylaştırma = Bölme"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.7",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Problemler",
+   "ciftler": [
+    "8 kutuda 12’şer kalem = 96 kalem",
+    "60 cevizi 5 kişiye eşit paylaştırma = 12’şer ceviz",
+    "125 TL’den 40 TL harcama = 85 TL kalır",
+    "3 sınıfta 28’er öğrenci = 84 öğrenci"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.7",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Çözüm",
+   "yonerge": "Problem çözme adımlarını sırala.",
+   "sira": [
+    "Problemi oku ve anla.",
+    "Plan yap: hangi işlem?",
+    "İşlemi yap.",
+    "Sonucu kontrol et."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.7",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Çok adımlı",
+   "yonerge": "\"Ali 4 paket aldı, her pakette 15 bisküvi var, 12’sini yedi\" problemini çöz.",
+   "sira": [
+    "4 × 15 = 60",
+    "60 − 12 = 48",
+    "Ali’nin 48 bisküvisi kaldı.",
+    "Sağlama: 48 + 12 = 60"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.7",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Çarpma",
+   "metin": "7 rafta 25’er kitap varsa toplam [175] kitap vardır."
+  },
+  {
+   "kazanim": "MAT.4.2.7",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Bölme",
+   "metin": "72 öğrenci 9 gruba eşit ayrılırsa her grupta [8] öğrenci olur."
+  },
+  {
+   "kazanim": "MAT.4.2.7",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Para",
+   "metin": "200 TL’si olan Ayşe 75 TL harcarsa [125] TL’si kalır."
+  },
+  {
+   "kazanim": "MAT.4.2.7",
+   "sinif": 4,
+   "tur": "STEPS",
+   "baslik": "Alışveriş",
+   "problem": "Tanesi 15 TL olan defterlerden 6 tane alıp 100 TL veren Can kaç TL para üstü alır?",
+   "adimlar": [
+    "15 × 6 = 90",
+    "100 − 90 = 10"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.8",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Problem kurma",
+   "ciftler": [
+    "5 × 8 = Her biri 8 kalem olan 5 kutu",
+    "36 ÷ 4 = 36 cevizi 4 kişiye paylaştırma",
+    "50 − 18 = 50 sayfadan 18’ini okuma",
+    "25 + 17 = İki sınıfın öğrenci sayısını toplama"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.8",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Parçalar",
+   "ciftler": [
+    "Verilen = Problemde bilinen bilgiler",
+    "İstenen = Bulunacak bilgi",
+    "Soru cümlesi = Problemin sonundaki soru",
+    "Bağlam = Problemin geçtiği durum"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.8",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kurma",
+   "yonerge": "Bir işleme uygun problem kurmanın adımlarını sırala.",
+   "sira": [
+    "İşlemi belirle: 6 × 7",
+    "Bir günlük yaşam durumu seç.",
+    "Verilenleri yerleştir.",
+    "Soru cümlesini yaz."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.8",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Problem",
+   "yonerge": "Kurulan problemi değerlendirmenin adımlarını sırala.",
+   "sira": [
+    "Problemi bir arkadaşına çözdür.",
+    "Çözümün işlemle uyuştuğunu kontrol et.",
+    "Anlaşılmayan yerleri düzelt.",
+    "Problemi son hâline getir."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.8",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Soru",
+   "metin": "Bir problemin bulunacak bilgiyi soran cümlesine [soru] cümlesi denir."
+  },
+  {
+   "kazanim": "MAT.4.2.8",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İşlem",
+   "metin": "\"9 tabakta 6’şar elma\" durumu [çarpma] işlemiyle çözülür."
+  },
+  {
+   "kazanim": "MAT.4.2.8",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Bölme",
+   "metin": "\"48 kurabiyeyi 6 tabağa eşit koyma\" durumu [bölme] işlemiyle çözülür."
+  },
+  {
+   "kazanim": "MAT.4.2.9",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Eşitlik",
+   "ciftler": [
+    "7 + 5 = 12",
+    "8 + 4 = 6 + 6",
+    "3 × 4 = 2 × 6",
+    "20 − 5 = 10 + 5"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.9",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Anlamlar",
+   "ciftler": [
+    "Eşittir işareti = İki tarafın değeri aynıdır",
+    "Denge = Terazinin iki kefesi eşit",
+    "Eksik sayı = Eşitliği sağlayan sayı",
+    "Eşit değildir işareti = ≠"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.9",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Eksik sayı",
+   "yonerge": "8 + ? = 5 + 9 eşitliğinde eksik sayıyı bulmanın adımlarını sırala.",
+   "sira": [
+    "Sağ tarafı hesapla: 5 + 9 = 14",
+    "8 + ? = 14 olmalı.",
+    "14 − 8 = 6",
+    "Eksik sayı 6’dır."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.9",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Denge",
+   "yonerge": "Bir eşitliği koruyarak değiştirmenin adımlarını sırala.",
+   "sira": [
+    "Eşitliği yaz: 10 = 10",
+    "Sol tarafa 3 ekle.",
+    "Sağ tarafa da 3 ekle.",
+    "13 = 13 eşitliği korunur."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.2.9",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Eşitlik",
+   "metin": "9 + 6 = 10 + [5] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.9",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Çarpma",
+   "metin": "4 × 6 = 3 × [8] olur."
+  },
+  {
+   "kazanim": "MAT.4.2.9",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Anlam",
+   "metin": "\"=\" işareti iki tarafın [eşit] olduğunu gösterir."
+  },
+  {
+   "kazanim": "MAT.4.3.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Açınımlar",
+   "ciftler": [
+    "6 kare = Küp açınımı",
+    "2 üçgen ve 3 dikdörtgen = Üçgen prizma açınımı",
+    "2 daire ve 1 dikdörtgen = Silindir açınımı",
+    "1 kare ve 4 üçgen = Kare piramit açınımı"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Cisimler",
+   "ciftler": [
+    "Zar = Küp",
+    "Kibrit kutusu = Dikdörtgenler prizması",
+    "Konserve kutusu = Silindir",
+    "Çadır = Üçgen prizma"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Açınım",
+   "yonerge": "Bir kutuyu açarak açınım oluşturmanın adımlarını sırala.",
+   "sira": [
+    "Boş bir kutu seç.",
+    "Kenarlarından bazılarını kes.",
+    "Kutuyu düz bir yüzeye aç.",
+    "Oluşan şekilleri say ve adlandır."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Yüz sayısı",
+   "yonerge": "Cisimleri yüz sayısı azdan çoğa sırala.",
+   "sira": [
+    "Kare piramit",
+    "Küp",
+    "Altıgen prizma"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Küp",
+   "metin": "Küpün açınımında [6] kare bulunur."
+  },
+  {
+   "kazanim": "MAT.4.3.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Silindir",
+   "metin": "Silindirin açınımında [2] daire vardır."
+  },
+  {
+   "kazanim": "MAT.4.3.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Prizma",
+   "metin": "Dikdörtgenler prizmasının [6] yüzü vardır."
+  },
+  {
+   "kazanim": "MAT.4.3.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Şekiller",
+   "ciftler": [
+    "Üçgen = 3 kenar, 3 köşe",
+    "Kare = 4 eş kenar, 4 köşe",
+    "Beşgen = 5 kenar, 5 köşe",
+    "Altıgen = 6 kenar, 6 köşe"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Özellikler",
+   "ciftler": [
+    "Kare = Bütün kenarları eşit dörtgen",
+    "Dikdörtgen = Karşılıklı kenarları eşit dörtgen",
+    "Eşkenar üçgen = Bütün kenarları eşit üçgen",
+    "Daire = Kenarı ve köşesi yok"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kenar sayısı",
+   "yonerge": "Şekilleri kenar sayısı azdan çoğa sırala.",
+   "sira": [
+    "Üçgen",
+    "Dörtgen",
+    "Beşgen",
+    "Altıgen"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir şekli sınıflandırmanın adımlarını sırala.",
+   "sira": [
+    "Kenarlarını say.",
+    "Köşelerini say.",
+    "Kenar uzunluklarını karşılaştır.",
+    "Şeklin adını yaz."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Altıgen",
+   "metin": "Altıgenin [6] köşesi vardır."
+  },
+  {
+   "kazanim": "MAT.4.3.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kare",
+   "metin": "Karenin bütün [kenarları|kenar] eşittir."
+  },
+  {
+   "kazanim": "MAT.4.3.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Üçgen",
+   "metin": "Üç kenarlı kapalı şekle [üçgen] denir."
+  },
+  {
+   "kazanim": "MAT.4.3.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çevre",
+   "ciftler": [
+    "Kenarları 3, 4, 5 cm olan üçgen = 12 cm",
+    "Kenarı 5 cm olan kare = 20 cm",
+    "6 cm ve 2 cm kenarlı dikdörtgen = 16 cm",
+    "Kenarı 3 cm olan eşkenar üçgen = 9 cm"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Araçlar",
+   "ciftler": [
+    "Cetvel = Kenar uzunluğunu ölçer",
+    "İp = Eğri çevreyi ölçmeye yardım eder",
+    "Mezura = Uzun kenarları ölçer",
+    "Kareli kâğıt = Çevreyi saymaya yardım eder"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Ölçme",
+   "yonerge": "Bir şeklin çevresini ölçmenin adımlarını sırala.",
+   "sira": [
+    "Her kenarı cetvelle ölç.",
+    "Ölçümleri yaz.",
+    "Bütün kenarları topla.",
+    "Sonucu birimiyle yaz."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Çevre",
+   "yonerge": "Şekilleri çevresi küçükten büyüğe sırala.",
+   "sira": [
+    "Kenarı 2 cm kare",
+    "Kenarı 3 cm kare",
+    "4 cm ve 3 cm kenarlı dikdörtgen",
+    "Kenarı 5 cm kare"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tanım",
+   "metin": "Bir şeklin bütün kenar uzunluklarının toplamına [çevre] denir."
+  },
+  {
+   "kazanim": "MAT.4.3.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kare",
+   "metin": "Kenarı 7 cm olan karenin çevresi [28] cm olur."
+  },
+  {
+   "kazanim": "MAT.4.3.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Dikdörtgen",
+   "metin": "Kenarları 8 cm ve 3 cm olan dikdörtgenin çevresi [22] cm olur."
+  },
+  {
+   "kazanim": "MAT.4.3.3",
+   "sinif": 4,
+   "tur": "STEPS",
+   "baslik": "Çevre",
+   "problem": "Uzun kenarı 9 cm, kısa kenarı 4 cm olan dikdörtgenin çevresi kaç cm’dir?",
+   "adimlar": [
+    "9 + 4 = 13",
+    "13 × 2 = 26"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Alan",
+   "ciftler": [
+    "Birim kare = Alan ölçmek için kullanılan kare",
+    "Alan = Bir yüzeyin kapladığı yer",
+    "12 birim kare = 3 sıra 4’erli kare",
+    "9 birim kare = 3 sıra 3’erli kare"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Tahmin",
+   "ciftler": [
+    "Defter kapağı = Avuç içiyle tahmin",
+    "Masa yüzeyi = Kitapla tahmin",
+    "Sınıf tabanı = Karo sayarak tahmin",
+    "Tahmin = Gerçeğe yakın değer"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Bir yüzeyin alanını tahmin etmenin adımlarını sırala.",
+   "sira": [
+    "Birim olarak bir nesne seç.",
+    "Bir sırada kaç birim olduğunu tahmin et.",
+    "Kaç sıra olduğunu tahmin et.",
+    "Sıra sayısını sıradaki birim sayısıyla çarp."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Alan",
+   "yonerge": "Alanları küçükten büyüğe sırala.",
+   "sira": [
+    "2 sıra 3’erli kare",
+    "3 sıra 3’erli kare",
+    "4 sıra 3’erli kare",
+    "4 sıra 4’erli kare"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Alan",
+   "metin": "5 sıra 2’şerli birim kareden oluşan şeklin alanı [10] birim karedir."
+  },
+  {
+   "kazanim": "MAT.4.3.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "Alanı ölçmek için [birim kare|kare] kullanılır."
+  },
+  {
+   "kazanim": "MAT.4.3.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tahmin",
+   "metin": "Tahmin, gerçeğe [yakın|yaklaşık] bir sonuçtur."
+  },
+  {
+   "kazanim": "MAT.4.3.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Dönme",
+   "ciftler": [
+    "Çeyrek dönüş = 90 derece",
+    "Yarım dönüş = 180 derece",
+    "Tam dönüş = 360 derece",
+    "Saat yönünde dönüş = Saatin ilerleme yönü"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Kapının yarı açılması = Dönerek açı oluşturur",
+    "Saatin akrebi ve yelkovanı = Aralarında açı vardır",
+    "Makasın ağzı = İki kol arasında açı",
+    "Dönme dolap = Tam dönüş yapar"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Dönüş",
+   "yonerge": "Dönüş miktarlarını küçükten büyüğe sırala.",
+   "sira": [
+    "Çeyrek dönüş",
+    "Yarım dönüş",
+    "Üç çeyrek dönüş",
+    "Tam dönüş"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Saat",
+   "yonerge": "Yelkovanın 12’den başlayıp dönüşünü sırala.",
+   "sira": [
+    "12’de başlar.",
+    "3’e gelince çeyrek dönüş yapar.",
+    "6’ya gelince yarım dönüş yapar.",
+    "12’ye dönünce tam dönüş yapar."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Çeyrek",
+   "metin": "Çeyrek dönüş [90] derecedir."
+  },
+  {
+   "kazanim": "MAT.4.3.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yarım",
+   "metin": "Yarım dönüş [180] derecedir."
+  },
+  {
+   "kazanim": "MAT.4.3.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tam",
+   "metin": "Tam dönüş [360] derecedir."
+  },
+  {
+   "kazanim": "MAT.4.3.6",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Araçlar",
+   "ciftler": [
+    "Açıölçer = Açıyı derece cinsinden ölçer",
+    "Derece = Açı ölçü birimi",
+    "Gönye = Dik açı kontrolü yapar",
+    "Cetvel = Uzunluk ölçer"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.6",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Gerekçe",
+   "ciftler": [
+    "Herkesin farklı nesneyle ölçmesi = Farklı sonuçlar verir",
+    "Standart araç = Herkes aynı sonucu bulur",
+    "Açıölçer = Standart açı ölçme aracı",
+    "Derece sembolü = °"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.6",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Açıölçer",
+   "yonerge": "Açıölçerle açı ölçmenin adımlarını sırala.",
+   "sira": [
+    "Açıölçerin merkezini açının köşesine yerleştir.",
+    "Sıfır çizgisini bir kola hizala.",
+    "Diğer kolun gösterdiği sayıyı oku.",
+    "Sonucu derece ile yaz."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.6",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Değerlendirme",
+   "yonerge": "Standart ölçme aracının gerekliliğini değerlendirmeyi sırala.",
+   "sira": [
+    "Açıyı farklı nesnelerle ölç.",
+    "Sonuçları karşılaştır.",
+    "Farklı sonuçların nedenini düşün.",
+    "Standart araç gerektiği sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.6",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Araç",
+   "metin": "Açıları [açıölçer] ile ölçeriz."
+  },
+  {
+   "kazanim": "MAT.4.3.6",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "Açı ölçü birimi [derece|derecedir] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.4.3.6",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Standart",
+   "metin": "Standart araç kullanınca herkes [aynı] sonucu bulur."
+  },
+  {
+   "kazanim": "MAT.4.3.7",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Açı türleri",
+   "ciftler": [
+    "90 derece = Dik açı",
+    "90 dereceden küçük = Dar açı",
+    "90 dereceden büyük, 180’den küçük = Geniş açı",
+    "180 derece = Doğru açı"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.7",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "45 derece = Dar açı",
+    "120 derece = Geniş açı",
+    "Kitabın köşesi = Dik açı",
+    "Açık kitabın düz duran sayfaları = Doğru açı"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.7",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sıralama",
+   "yonerge": "Açıları küçükten büyüğe sırala.",
+   "sira": [
+    "Dar açı",
+    "Dik açı",
+    "Geniş açı",
+    "Doğru açı"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.7",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir açıyı sınıflandırmanın adımlarını sırala.",
+   "sira": [
+    "Açıyı ölç.",
+    "90 derece ile karşılaştır.",
+    "Küçükse dar, büyükse geniş de.",
+    "Tam 90 ise dik açı de."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.7",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Dik",
+   "metin": "Ölçüsü 90 derece olan açıya [dik] açı denir."
+  },
+  {
+   "kazanim": "MAT.4.3.7",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Dar",
+   "metin": "60 derecelik açı [dar] açıdır."
+  },
+  {
+   "kazanim": "MAT.4.3.7",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Geniş",
+   "metin": "150 derecelik açı [geniş] açıdır."
+  },
+  {
+   "kazanim": "MAT.4.3.8",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Simetri",
+   "ciftler": [
+    "Simetri doğrusu = Şekli iki eş parçaya ayıran doğru",
+    "Kare = 4 simetri doğrusu",
+    "Dikdörtgen = 2 simetri doğrusu",
+    "Daire = Sonsuz simetri doğrusu"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.8",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Kelebek = Simetriktir",
+    "A harfi = Dikey simetri doğrusu var",
+    "F harfi = Simetri doğrusu yok",
+    "Eşkenar üçgen = 3 simetri doğrusu"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.8",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kontrol",
+   "yonerge": "Bir şeklin simetrik olup olmadığını kontrol etmenin adımlarını sırala.",
+   "sira": [
+    "Şekli kâğıda çiz ve kes.",
+    "Ortadan katla.",
+    "Parçaların üst üste gelip gelmediğine bak.",
+    "Üst üste geliyorsa simetriktir de."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.8",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Simetri sayısı",
+   "yonerge": "Şekilleri simetri doğrusu sayısı azdan çoğa sırala.",
+   "sira": [
+    "İkizkenar üçgen",
+    "Dikdörtgen",
+    "Eşkenar üçgen",
+    "Kare"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.8",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kare",
+   "metin": "Karenin [4] simetri doğrusu vardır."
+  },
+  {
+   "kazanim": "MAT.4.3.8",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tanım",
+   "metin": "Bir şekli iki eş parçaya ayıran doğruya [simetri] doğrusu denir."
+  },
+  {
+   "kazanim": "MAT.4.3.8",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Dikdörtgen",
+   "metin": "Dikdörtgenin [2] simetri doğrusu vardır."
+  },
+  {
+   "kazanim": "MAT.4.3.9",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Simetrik çizim",
+   "ciftler": [
+    "Simetri doğrusuna 2 kare uzaklık = Simetriği de 2 kare uzakta",
+    "Sola bakan şekil = Simetriği sağa bakar",
+    "Doğru üzerindeki nokta = Simetriği kendisidir",
+    "Eş uzaklık = Simetrinin kuralı"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.9",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kavramlar",
+   "ciftler": [
+    "Ayna = Simetri doğrusu gibi davranır",
+    "Görüntü = Şeklin simetriği",
+    "Kareli kâğıt = Simetri çizimini kolaylaştırır",
+    "Katlama = Simetriği kontrol eder"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.9",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Çizim",
+   "yonerge": "Kareli kâğıtta simetrik şekil çizmenin adımlarını sırala.",
+   "sira": [
+    "Simetri doğrusunu çiz.",
+    "Şeklin köşelerinin doğruya uzaklığını say.",
+    "Diğer tarafta aynı uzaklıkta noktalar işaretle.",
+    "Noktaları birleştir."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.9",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kontrol",
+   "yonerge": "Çizdiğin simetriği kontrol etmenin adımlarını sırala.",
+   "sira": [
+    "Kâğıdı simetri doğrusundan katla.",
+    "Şekillerin üst üste geldiğine bak.",
+    "Uymayan köşeyi düzelt.",
+    "Yeniden kontrol et."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.9",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Uzaklık",
+   "metin": "Bir nokta simetri doğrusuna 3 birim uzaksa simetriği de [3] birim uzaktadır."
+  },
+  {
+   "kazanim": "MAT.4.3.9",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Doğru üstü",
+   "metin": "Simetri doğrusu üzerindeki bir noktanın simetriği [kendisidir|kendisi] olur."
+  },
+  {
+   "kazanim": "MAT.4.3.9",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yön",
+   "metin": "Sağa bakan bir okun dikey simetri doğrusuna göre simetriği [sola] bakar."
+  },
+  {
+   "kazanim": "MAT.4.3.10",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kodlar",
+   "ciftler": [
+    "İleri 2 = 2 kare ilerle",
+    "Sağa dön = 90 derece sağa dön",
+    "Sola dön = 90 derece sola dön",
+    "Tekrarla 4 = Komutları 4 kez yap"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.10",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Şekiller",
+   "ciftler": [
+    "İleri 3, sağa dön (4 kez) = Kare",
+    "İleri 4, sağa dön, ileri 2, sağa dön (2 kez) = Dikdörtgen",
+    "Algoritma = Adım adım yönerge",
+    "Hata ayıklama = Yanlış komutu bulup düzeltmek"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.10",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kare",
+   "yonerge": "Kenarı 2 kare olan bir kareyi çizen kodu sırala.",
+   "sira": [
+    "Kalemi indir.",
+    "İleri 2",
+    "Sağa dön, 3 kez daha tekrarla: ileri 2, sağa dön",
+    "Kalemi kaldır."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.10",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kodlama",
+   "yonerge": "Bir şekil için kod yazmanın adımlarını sırala.",
+   "sira": [
+    "Çizeceğin şekli belirle.",
+    "Kenar uzunluklarını ve dönüşleri planla.",
+    "Komutları sırayla yaz.",
+    "Kodu deneyip hataları düzelt."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.3.10",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Dönüş",
+   "metin": "Kare çizerken her köşede [90] derece döneriz."
+  },
+  {
+   "kazanim": "MAT.4.3.10",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tekrar",
+   "metin": "Kare çizmek için \"ileri, sağa dön\" komutunu [4] kez tekrarlarız."
+  },
+  {
+   "kazanim": "MAT.4.3.10",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Hata",
+   "metin": "Kodda yanlışı bulup düzeltmeye hata [ayıklama] denir."
+  },
+  {
+   "kazanim": "MAT.4.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Olasılık",
+   "ciftler": [
+    "Yarın güneşin doğması = Kesin",
+    "Zar atınca 7 gelmesi = İmkânsız",
+    "Yazı tura atınca yazı gelmesi = Olabilir",
+    "Hepsi kırmızı torbadan mavi çekme = Hiç olmaz, imkânsız"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Örnekler",
+   "ciftler": [
+    "Ocak ayında kar yağması = Olabilir",
+    "Bir haftanın 8 gün olması = İmkânsız",
+    "Zar atınca 1 ile 6 arası gelmesi = Kesin",
+    "Sınıfta birinin doğum gününün bugün olması = Belki olur"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Olasılık",
+   "yonerge": "Olayları imkânsızdan kesine doğru sırala.",
+   "sira": [
+    "Zar atınca 0 gelmesi",
+    "Zar atınca 6 gelmesi",
+    "Zar atınca 6’dan küçük gelmesi",
+    "Zar atınca 7’den küçük gelmesi"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Belirleme",
+   "yonerge": "Bir olayın olasılığını belirlemenin adımlarını sırala.",
+   "sira": [
+    "Olayı tanımla.",
+    "Olabilecek bütün sonuçları düşün.",
+    "Olayın gerçekleşip gerçekleşemeyeceğine bak.",
+    "İmkânsız, olabilir ya da kesin de."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "İmkânsız",
+   "metin": "Hiç gerçekleşmeyecek olaylara [imkânsız] olay denir."
+  },
+  {
+   "kazanim": "MAT.4.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kesin",
+   "metin": "Mutlaka gerçekleşecek olaylara [kesin] olay denir."
+  },
+  {
+   "kazanim": "MAT.4.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Olabilir",
+   "metin": "Yazı tura atınca tura gelmesi [olabilir] bir olaydır."
+  },
+  {
+   "kazanim": "MAT.4.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Veri",
+   "ciftler": [
+    "Çetele = Veriyi çizgilerle saymak",
+    "Sıklık tablosu = Veriyi sayılarla düzenlemek",
+    "Sütun grafiği = Veriyi sütunlarla göstermek",
+    "Kategorik veri = Renk, meyve gibi gruplar"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Okuma",
+   "ciftler": [
+    "En uzun sütun = En çok tercih edilen",
+    "En kısa sütun = En az tercih edilen",
+    "İki sütun eşit = Eşit tercih",
+    "Fark = İki değerin farkı"
+   ]
+  },
+  {
+   "kazanim": "MAT.4.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Araştırma",
+   "yonerge": "Bir veri araştırmasının adımlarını sırala.",
+   "sira": [
+    "Araştırma sorusunu belirle.",
+    "Veri topla.",
+    "Veriyi tablo ya da grafikle düzenle.",
+    "Veriye dayanarak karar ver."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Grafik",
+   "yonerge": "Sütun grafiği çizmenin adımlarını sırala.",
+   "sira": [
+    "Yatay eksene grupları yaz.",
+    "Dikey eksene sayıları yaz.",
+    "Her grup için uygun yükseklikte sütun çiz.",
+    "Grafiğe başlık koy."
+   ]
+  },
+  {
+   "kazanim": "MAT.4.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Çetele",
+   "metin": "4 dikey çizgi ve bir çapraz çizgi [5] sayısını gösterir."
+  },
+  {
+   "kazanim": "MAT.4.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "En çok",
+   "metin": "Sütun grafiğinde en çok tercih edileni en [uzun] sütun gösterir."
+  },
+  {
+   "kazanim": "MAT.4.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Karar",
+   "metin": "Toplanan veriler doğru [karar] vermemize yardım eder."
+  }
+ ]
+}

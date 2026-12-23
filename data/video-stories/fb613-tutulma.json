@@ -1,0 +1,215 @@
+{
+  "id": "vstory_fb613_tutulma",
+  "outcomeCode": "FB.6.1.3",
+  "gradeLevel": 6,
+  "title": "Gündüz Gelen Gece",
+  "summary": "Gündüz ortasında hava kararıyor! Ela ile Kaan fener ve toplarla Güneş ve Ay tutulmalarının nasıl oluştuğuna dair çıkarım yapıyor. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Gündüz Gelen Gece",
+        "media": "/video-hikaye/fb613/s1.mp4",
+        "poster": "/video-hikaye/fb613/s1.jpg",
+        "duration": 18.5,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence Güneş tutulması olurken Ay nerededir?",
+          "options": [
+            {
+              "id": "between",
+              "text": "Güneş ile Dünya’nın arasında",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "behind",
+              "text": "Dünya’nın arkasında",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb613/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb613/s2a.mp4",
+        "poster": "/video-hikaye/fb613/s2a.jpg",
+        "duration": 17.4,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb613/s2b.mp4",
+        "poster": "/video-hikaye/fb613/s2b.jpg",
+        "duration": 18.1,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb613/s3.mp4",
+        "poster": "/video-hikaye/fb613/s3.jpg",
+        "duration": 34.7,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 12.4,
+            "rewindTo": 5.4,
+            "kind": "SEQUENCE",
+            "prompt": "Güneş tutulmasındaki dizilişi Güneş’ten başlayarak sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "w2",
+                  "text": "Ay"
+                },
+                {
+                  "id": "w1",
+                  "text": "Güneş"
+                },
+                {
+                  "id": "w3",
+                  "text": "Dünya"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3"
+              ]
+            },
+            "show": "Güneş → Ay → Dünya",
+            "explain": "Güneş tutulmasında Ay, Güneş ile Dünya’nın arasına girer.",
+            "voice": "/video-hikaye/fb613/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb613/ses/x-c1-b5e1c74ac33d.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 20.3,
+            "rewindTo": 12.2,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Ay tutulması, Ay’ın [b1] evresinde olur."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "dolunay"
+                  ]
+                }
+              }
+            },
+            "show": "dolunay",
+            "explain": "Ay tutulmasında Dünya, Güneş ile Ay’ın arasındadır; bu dolunay evresinde olur.",
+            "voice": "/video-hikaye/fb613/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb613/ses/x-c2-e0f972ba6f0b.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 28.1,
+            "rewindTo": 20.5,
+            "kind": "CHOICE",
+            "prompt": "Her ay tutulma olmamasının nedeni nedir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Ay’ın ışık yaymaması"
+                },
+                {
+                  "key": "B",
+                  "text": "Ay’ın yörüngesinin biraz eğik olması"
+                },
+                {
+                  "key": "C",
+                  "text": "Dünya’nın dönmemesi"
+                },
+                {
+                  "key": "D",
+                  "text": "Güneş’in hareket etmesi"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Ay’ın yörüngesinin biraz eğik olması",
+            "explain": "Ay’ın yörüngesi biraz eğik olduğu için Güneş, Dünya ve Ay her ay tam hizaya gelmez.",
+            "voice": "/video-hikaye/fb613/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb613/ses/x-c3-ab0278197641.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 33.8,
+            "rewindTo": 28.3,
+            "kind": "CHOICE",
+            "prompt": "Güneş tutulması nasıl izlenmelidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Çıplak gözle"
+                },
+                {
+                  "key": "B",
+                  "text": "Güneş gözlüğüyle"
+                },
+                {
+                  "key": "C",
+                  "text": "Özel tutulma gözlüğüyle"
+                },
+                {
+                  "key": "D",
+                  "text": "Dürbünle"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Özel tutulma gözlüğüyle",
+            "explain": "Güneş’e asla çıplak gözle, güneş gözlüğüyle ya da dürbünle bakılmaz; özel tutulma gözlüğü gerekir.",
+            "voice": "/video-hikaye/fb613/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb613/ses/x-c4-d23ae11443ee.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb613/s4.mp4",
+        "poster": "/video-hikaye/fb613/s4.jpg",
+        "duration": 26.6,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

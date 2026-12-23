@@ -1,0 +1,195 @@
+/* Result network admin: the institution and directory tables are shared by app.anunex.com and sonuc.anunex.com.
+   result-portal-premium.css loads only on sonuc, so the structural rules live here too. */
+.institution-table{overflow:auto}
+.institution-table-head,.institution-row{display:grid;grid-template-columns:90px 110px minmax(220px,1fr) 100px 170px;gap:12px;align-items:center;min-width:720px}
+.institution-table-head{padding:10px 12px;color:#64748b;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
+.institution-row{padding:14px 12px;border-top:1px solid #e8eef6}
+.institution-row b,.institution-row small{display:block}
+.institution-row small{color:#64748b;margin-top:4px}
+.type-pill,.status-pill{font-size:11px;font-weight:800;border-radius:7px;padding:5px 8px;background:#edf3ff;color:#1d4ed8;display:inline-block;width:max-content}
+.status-pill{background:#e8f8f2;color:#11704f}
+.row-actions{display:flex;gap:6px;flex-wrap:wrap}
+.info-strip{margin:14px 0;padding:12px 14px;border-radius:12px;background:#eff6ff;color:#1e3a5f;border:1px solid #cfe1fb;font-size:13px;line-height:1.5}
+.bulk-actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.bulk-actions button,.file-picker{display:inline-flex;align-items:center;gap:8px}
+.file-picker{position:relative;overflow:hidden;border:1px solid #cbd8ea;background:#f5f8ff;color:#1d4ed8;border-radius:10px;padding:10px 12px;font-weight:800;cursor:pointer;min-height:40px}
+.file-picker input{position:absolute;inset:0;opacity:0;cursor:pointer;min-height:0}
+.bulk-source{display:grid;gap:7px;margin-top:14px}
+.bulk-ready{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:14px;padding:14px;border-radius:12px;background:#eaf8f2;color:#145c49}
+.bulk-ready span{color:#3f665d;font-size:13px}
+.bulk-directory-count{margin:10px 0;color:#475569;font-size:13px}
+
+.institution-directory-browser .form-grid{display:grid;grid-template-columns:minmax(220px,2fr) minmax(160px,1fr) minmax(160px,1fr) auto;gap:12px;align-items:end}
+.institution-directory-browser .table-wrap{overflow-x:auto;border:1px solid #e3eaf3;border-radius:12px}
+.institution-directory-browser table{width:100%;border-collapse:collapse;min-width:760px}
+.institution-directory-browser th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:#64748b;background:#f8fafc;padding:10px 12px}
+.institution-directory-browser td{padding:10px 12px;border-top:1px solid #edf2f7;vertical-align:middle;font-size:13px}
+.institution-directory-browser tr.selected>td{background:#f2f7ff}
+.institution-directory-browser td .link-button{text-align:left;cursor:pointer}
+.institution-directory-browser td .link-button:hover{text-decoration:underline}
+.institution-directory-browser td .institution-lookup-panel{margin:4px 0;box-shadow:none}
+@media(max-width:700px){
+  .institution-table-head,.institution-row{grid-template-columns:75px 100px minmax(180px,1fr) 90px 150px}
+  .institution-directory-browser .form-grid{grid-template-columns:1fr}
+}
+
+/* Evaluation institution picker: the option list flows under the input (the absolute list of the student form was positioned against another box and stayed out of sight). */
+.result-institution-picker{position:relative;display:grid;gap:6px}
+.result-institution-picker .institution-options{position:static;margin-top:4px;max-height:280px;overflow:auto;background:#fff;border:1px solid #cbd8ea;border-radius:12px;box-shadow:0 10px 28px rgba(12,31,72,.12)}
+.result-institution-picker .institution-options button{display:flex;flex-direction:column;align-items:flex-start;width:100%;padding:10px 12px;border:0;border-bottom:1px solid #edf2f8;background:#fff;text-align:left;cursor:pointer;min-height:44px}
+.result-institution-picker .institution-options button:hover,.result-institution-picker .institution-options button:focus-visible{background:#eef4ff}
+.result-institution-picker .institution-options span{font-size:12px;color:#64748b;margin-top:2px}
+.result-institution-picker .field-help{font-size:12px;color:#475569}
+
+/* S030: evaluation simplicity, optic add, report cards */
+.result-add-optical{display:inline-block;margin-top:6px;font-size:13px;cursor:pointer}
+.result-optical-add{margin:12px 0;padding:16px;border:1px dashed #9db4d6;border-radius:12px;background:#f8fbff}
+.result-optical-add h3{margin:0 0 4px}
+.result-setaside-list{margin:8px 0 0;padding-left:18px;font-size:13px}
+.result-setaside-list li{margin:3px 0}
+.result-karnes{margin-top:16px}
+.result-karne{border:1px solid #dbe4f0;border-radius:12px;padding:16px;margin:12px 0;background:#fff;break-inside:avoid}
+.result-karne header{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border-bottom:1px solid #e8eef6;padding-bottom:8px;margin-bottom:10px}
+.result-karne header strong{display:block;font-size:16px}
+.result-karne header span{display:block;font-size:12px;color:#64748b}
+.result-karne-totals{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:10px}
+.result-karne-totals div{background:#f4f7fc;border-radius:8px;padding:8px;text-align:center}
+.result-karne-totals span{display:block;font-size:11px;color:#64748b}
+.result-karne-totals b{font-size:18px}
+.result-karne table{width:100%;border-collapse:collapse;font-size:13px}
+.result-karne th,.result-karne td{padding:6px 8px;border-bottom:1px solid #eef2f7;text-align:left}
+.result-karne footer{margin-top:8px;font-size:12px;color:#475569}
+@media (max-width:600px){.result-karne-totals{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media print{
+  .result-karne{page-break-after:always;border:0!important;border-radius:0}
+  .result-karne:last-child{page-break-after:auto}
+}
+.result-report-summary{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:10px 0}
+.result-report-summary div{background:#f4f7fc;border-radius:8px;padding:8px 10px}
+.result-report-summary span{display:block;font-size:11px;color:#64748b}
+.result-report-summary b{font-size:18px}
+.result-print-head{margin-bottom:8px}
+.result-print-head strong,.result-print-head span{display:block}
+.result-print-head span{font-size:10pt;color:#333}
+@media (max-width:600px){.result-report-summary{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+.result-legacy-reports{margin-top:18px}
+.result-legacy-reports>summary{cursor:pointer;font-weight:800;padding:12px 14px;border:1px solid #dbe4f0;border-radius:12px;background:#fff}
+
+/* S033 Toplu Liste: three columns (exams · institutions · lists) like the familiar publisher screen */
+.result-toplu .toplu-actions{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0 14px}
+.result-toplu .toplu-actions button{display:inline-flex;align-items:center;gap:8px}
+.toplu-columns{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.toplu-col{border:1px solid #dbe4f0;border-radius:12px;background:#fff;display:flex;flex-direction:column;min-height:320px}
+.toplu-col h3{margin:0;padding:10px 12px;font-size:13px;background:#f4f7fc;border-bottom:1px solid #dbe4f0;border-radius:12px 12px 0 0}
+.toplu-tree{padding:8px 10px;overflow:auto;max-height:460px;font-size:13px}
+.toplu-node{display:flex;align-items:center;gap:6px;padding:4px 0;font-weight:700;background:none;border:0;cursor:pointer;text-align:left;color:#1e293b;min-height:0}
+.toplu-indent{margin-left:16px}
+.toplu-leaf{display:flex;align-items:flex-start;gap:6px;padding:3px 0;font-weight:500;cursor:pointer}
+.toplu-leaf input{margin-top:2px;min-height:0}
+.toplu-leaf small{color:#64748b;margin-left:4px}
+.toplu-pending{color:#94a3b8;cursor:not-allowed}
+.result-toplu .rp-pages{margin-top:16px}
+@media(max-width:900px){.toplu-columns{grid-template-columns:1fr}.toplu-col{min-height:0}}
+.toplu-ayt{margin-top:10px;padding-top:8px;border-top:1px dashed #dbe4f0}
+.toplu-ayt small{display:block;color:#64748b;font-size:11px;margin-top:4px}
+.toplu-select{flex-direction:column;align-items:stretch!important}
+.toplu-select select{min-height:34px;font-size:12px}
+/* S037 design pass: portal settings form and monitor tables inside the Super Admin console */
+.admin-main .grid-2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px}
+.admin-main .grid-2>label{display:flex;flex-direction:column;gap:6px;min-width:0}
+.admin-main .grid-2>label.portal-copy-wide{grid-column:1/-1}
+.admin-main .grid-2 textarea{width:100%;box-sizing:border-box;min-height:88px;resize:vertical;font:inherit;padding:10px 12px;border:1px solid #cbd8ea;border-radius:10px}
+.admin-main .monitor-table{width:100%;border-collapse:collapse}
+.admin-main .monitor-table th{text-align:left;font-size:12px;color:#4A5A80;font-weight:600;padding:10px 12px;border-bottom:1px solid #DCE6F8;white-space:nowrap}
+.admin-main .monitor-table td{padding:10px 12px;border-bottom:1px solid #EEF2FA;font-size:13px}
+@media (max-width:760px){.admin-main .grid-2{grid-template-columns:1fr}}
+/* the console already titles the page; keep the heading for screen readers only */
+.admin-main #result-toplu>.rm-head .rm-kicker{display:none}
+.admin-main #result-toplu>.rm-head .rm-title{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* S037: on phones the console menu folds behind a "Menü" button so the page starts with its content */
+.admin-nav-toggle{display:none}
+@media(max-width:700px){
+  .admin-sidebar .admin-nav-toggle{display:block;margin-top:10px;min-height:42px;padding:0 16px;border:1px solid #2B3D7A;border-radius:10px;background:transparent;color:#fff;font:600 14px Inter,system-ui,sans-serif}
+  .admin-sidebar:not(.nav-open) .admin-nav{display:none}
+}
+/* D-S039 upload actions in the history */
+.result-history-actions{display:flex;flex-direction:column;align-items:flex-start;gap:8px;min-width:220px}
+.ba,.ba-deleted{display:flex;flex-direction:column;gap:8px;width:100%}
+.ba-buttons{display:flex;flex-wrap:wrap;gap:8px}
+.ba-panel{display:flex;flex-direction:column;gap:10px;padding:12px 14px;border:1px solid #DCE6F8;border-radius:12px;background:#F7F9FF;max-width:420px}
+.ba-panel p{margin:0;font-size:13px;line-height:1.5;color:#07143F}
+.ba-panel label{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:600;color:#07143F}
+.ba-panel input{min-height:40px;border:1px solid #CBD8EA;border-radius:10px;padding:0 10px;font:14px Inter,sans-serif}
+.ba-panel .danger,.ba .danger{background:#B42318;border:1px solid #B42318;color:#fff;border-radius:10px;min-height:40px;padding:0 14px;font-weight:700}
+.ba-panel .danger:disabled{opacity:.5}
+.ba-tag{font-size:12px;font-weight:700;color:#8A4B00;background:#FFF4E0;border-radius:999px;padding:4px 10px;align-self:flex-start}
+.ba-error{font-size:12px;color:#B42318}
+/* D-S039 check before evaluating */
+.upload-check{display:flex;flex-direction:column;gap:12px;padding:16px 18px;border:2px solid #2563EB;border-radius:16px;background:#F7F9FF;margin:12px 0}
+.upload-check h4{margin:0;font-size:16px;color:#07143F}
+.upload-check .uc-school{display:flex;flex-direction:column;gap:2px}
+.upload-check .uc-school span{font-size:12px;color:#4A5A80;font-weight:600;text-transform:uppercase;letter-spacing:.08em}
+.upload-check .uc-school b{font-size:20px;color:#07143F}
+.upload-check .uc-school small{font-size:13px;color:#4A5A80}
+.upload-check .uc-classes{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:13px;color:#07143F}
+.upload-check .uc-chip{background:#fff;border:1px solid #DCE6F8;border-radius:999px;padding:3px 10px;font-size:12px}
+.upload-check .uc-confirm{display:flex;gap:10px;align-items:center;font-size:15px;color:#07143F;padding:10px 12px;background:#fff;border:1px solid #DCE6F8;border-radius:12px;cursor:pointer}
+.upload-check .uc-confirm input{width:22px;height:22px;accent-color:#2563EB}
+.booklet-pick{display:flex;flex-direction:column;gap:10px;padding:16px 18px;border:2px solid #E0A200;border-radius:16px;background:#FFF9E8;margin:12px 0}
+.booklet-pick h4{margin:0;font-size:16px;color:#5A3E00}
+.booklet-pick p{margin:0;font-size:13px;color:#5A3E00}
+.booklet-pick ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.booklet-pick li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;align-items:center;background:#fff;border:1px solid #F1DEA6;border-radius:12px;padding:10px 12px}
+.booklet-pick .bp-who{display:flex;flex-direction:column}.booklet-pick .bp-who small{color:#6B5A2A;font-size:12px}
+.booklet-pick .bp-opts{display:flex;flex-wrap:wrap;gap:6px}
+.booklet-pick .bp-opts button{display:flex;flex-direction:column;align-items:center;min-height:48px;line-height:1.2}
+.booklet-pick .bp-opts small{font-size:11px;font-weight:500}
+
+/* S042: Kendi sınavını ekle */
+.own-exam-form{margin:12px 0;padding:18px;border:1px solid #c9d8ee;border-radius:14px;background:#f8fbff}
+.own-exam-form h3{margin:0 0 4px}
+.own-exam-form p{margin:0;color:#475569}
+.own-exam-choice{border:0;padding:0;margin:14px 0 0}
+.own-exam-choice legend{font-weight:700;margin-bottom:8px;color:#0f172a}
+.own-exam-chips{display:flex;flex-wrap:wrap;gap:8px}
+.own-exam-chips .chip{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:1px solid #c9d8ee;border-radius:999px;background:#fff;color:#0f172a;font-weight:600;cursor:pointer}
+.own-exam-chips .chip.active{border-color:#2563eb;background:#2563eb;color:#fff}
+.own-exam-chips .chip input{accent-color:#fff;margin:0}
+.own-exam-keys{margin-top:16px;padding:14px;border:1px solid #dbe5f3;border-radius:12px;background:#fff;display:grid;gap:10px}
+.own-exam-tabs{display:flex;gap:6px;flex-wrap:wrap}
+.own-exam-tabs button{min-height:38px;padding:0 14px;border:1px solid #c9d8ee;border-radius:10px;background:#f1f5fb;color:#0f172a;font-weight:600}
+.own-exam-tabs button.active{background:#0f2a5c;border-color:#0f2a5c;color:#fff}
+.own-exam-paste{font-size:13px;color:#475569}
+.own-exam-paste-row{display:flex;gap:8px;margin-top:6px}
+.own-exam-paste-row input{flex:1;min-width:0}
+.own-exam-key{display:grid;grid-template-columns:minmax(140px,200px) minmax(0,1fr);gap:10px;align-items:center}
+.own-exam-key>span{display:flex;justify-content:space-between;gap:8px;font-weight:600;color:#0f172a}
+.own-exam-key small{font-variant-numeric:tabular-nums;color:#64748b;font-weight:600}
+.own-exam-key input{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.12em;text-transform:uppercase}
+.own-exam-key.ok input{border-color:#16a34a;background:#f0fdf4}
+.own-exam-key.ok small{color:#15803d}
+.own-exam-key.short small{color:#b45309}
+.own-exam-form .ba-buttons{margin-top:14px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+@media (max-width:640px){.own-exam-key{grid-template-columns:1fr}.own-exam-paste-row{flex-direction:column}}
+.own-exam-key input::placeholder{text-transform:none;letter-spacing:normal;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:#94a3b8}
+.own-exam-chips .chip{position:relative}
+.own-exam-chips .chip input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.own-exam-chips .chip:focus-within{outline:2px solid #93c5fd;outline-offset:2px}
+.own-exam-publish{margin:12px 0;padding:14px 16px;border:1px solid #fcd9a6;border-radius:12px;background:#fffaf0;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.own-exam-publish.is-open{border-color:#a7e3bf;background:#f0fdf4}
+.own-exam-publish>div:first-child{display:grid;gap:2px}
+.own-exam-publish span{color:#475569;font-size:14px}
+.own-exam-publish-confirm{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.own-exam-publish{display:grid;gap:10px}
+.own-exam-publish-head{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.own-exam-publish-head>div:first-child{display:grid;gap:2px}
+.own-exam-publish-actions{display:flex;flex-wrap:wrap;gap:8px}
+.own-exam-fix{display:grid;gap:10px;padding-top:10px;border-top:1px dashed #e2c48f}
+.own-exam-publish.is-open .own-exam-fix{border-top-color:#a7e3bf}
+.own-exam-fix p{margin:0;color:#334155}
+/* Owner (3 Nov): one school's uploads in one exam deleted together. */
+.ba-bulk-open{margin:0 0 12px}
+.ba-panel.ba-bulk{max-width:560px;margin:0 0 14px}
+.ba-bulk-sum{padding:8px 10px;border-radius:8px;background:#FFF4F2;color:#7A1F12!important}
+.ba-panel select{min-height:40px;min-width:0}

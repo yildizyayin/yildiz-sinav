@@ -1,0 +1,206 @@
+{
+  "id": "vstory_fb612_model",
+  "outcomeCode": "FB.6.1.2",
+  "gradeLevel": 6,
+  "title": "Masadaki Güneş Sistemi",
+  "summary": "Ela ile Kaan bilim şenliği için bir Güneş sistemi modeli kuruyor: Gezegenler aynı boyda mı olmalı? Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Masadaki Güneş Sistemi",
+        "media": "/video-hikaye/fb612/s1.mp4",
+        "poster": "/video-hikaye/fb612/s1.jpg",
+        "duration": 21.2,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence modelde bütün gezegenleri aynı büyüklükte toplarla mı göstermeliyiz?",
+          "options": [
+            {
+              "id": "diff",
+              "text": "Hayır, büyüklükleri farklı olmalı",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "same",
+              "text": "Evet, hepsi aynı olsun",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb612/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb612/s2a.mp4",
+        "poster": "/video-hikaye/fb612/s2a.jpg",
+        "duration": 19.2,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb612/s2b.mp4",
+        "poster": "/video-hikaye/fb612/s2b.jpg",
+        "duration": 15.6,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb612/s3.mp4",
+        "poster": "/video-hikaye/fb612/s3.jpg",
+        "duration": 35.2,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 7.1,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Dünya’yı 1 cm’lik boncukla gösterdik. Jüpiter, Dünya’dan yaklaşık 11 kat büyüktür. Jüpiter’i kaç cm’lik topla göstermeliyiz?",
+            "public": {
+              "unit": "cm"
+            },
+            "answer": {
+              "numeric": {
+                "value": 11,
+                "tolerance": 0
+              }
+            },
+            "show": "11",
+            "explain": "1 × 11 = 11 cm.",
+            "voice": "/video-hikaye/fb612/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb612/ses/x-c1-d502af39f09e.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 12.6,
+            "rewindTo": 7.3,
+            "kind": "CHOICE",
+            "prompt": "Modelde en büyük top hangi gezegeni temsil eder?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Dünya"
+                },
+                {
+                  "key": "B",
+                  "text": "Mars"
+                },
+                {
+                  "key": "C",
+                  "text": "Jüpiter"
+                },
+                {
+                  "key": "D",
+                  "text": "Merkür"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Jüpiter",
+            "explain": "Jüpiter Güneş sisteminin en büyük gezegenidir.",
+            "voice": "/video-hikaye/fb612/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb612/ses/x-c2-27b5ffa1a436.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 26.8,
+            "rewindTo": 19.2,
+            "kind": "LETTERS",
+            "prompt": "Bir şeyin küçültülmüş ya da basitleştirilmiş temsiline ne denir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "L",
+                "O",
+                "E",
+                "M",
+                "D"
+              ]
+            },
+            "answer": {
+              "word": "MODEL"
+            },
+            "show": "MODEL",
+            "explain": "Gerçeğin küçültülmüş ya da basitleştirilmiş temsiline model denir.",
+            "voice": "/video-hikaye/fb612/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb612/ses/x-c3-c355a1fb99cd.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 34.2,
+            "rewindTo": 27.0,
+            "kind": "SEQUENCE",
+            "prompt": "Model kurma adımlarını sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Malzemeleri hazırla."
+                },
+                {
+                  "id": "w1",
+                  "text": "Gezegenler hakkında bilgi topla."
+                },
+                {
+                  "id": "w4",
+                  "text": "Modeli kur ve eksiklerini yaz."
+                },
+                {
+                  "id": "w2",
+                  "text": "Bir ölçek seç."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Gezegenler hakkında bilgi topla. → Bir ölçek seç. → Malzemeleri hazırla. → Modeli kur ve eksiklerini yaz.",
+            "explain": "Önce bilgi toplanır, ölçek seçilir, malzeme hazırlanır, model kurulur ve sınırlılıkları yazılır.",
+            "voice": "/video-hikaye/fb612/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb612/ses/x-c4-5d1194566538.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb612/s4.mp4",
+        "poster": "/video-hikaye/fb612/s4.jpg",
+        "duration": 27.1,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

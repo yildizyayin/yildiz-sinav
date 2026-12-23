@@ -1,0 +1,206 @@
+{
+  "id": "vstory_fb556_yalitim",
+  "outcomeCode": "FB.5.5.6",
+  "gradeLevel": 5,
+  "title": "Sıcak Kalan Ev",
+  "summary": "Ela ile Kaan strafor kaplı ve kaplamasız iki kutuyla bir ısı yalıtımı modeli kuruyor. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Sıcak Kalan Ev",
+        "media": "/video-hikaye/fb556/s1.mp4",
+        "poster": "/video-hikaye/fb556/s1.jpg",
+        "duration": 20.4,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence hangi kutudaki su daha geç soğur?",
+          "options": [
+            {
+              "id": "ins",
+              "text": "Yalıtımlı kutudaki",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "same",
+              "text": "İkisi aynı anda soğur",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb556/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb556/s2a.mp4",
+        "poster": "/video-hikaye/fb556/s2a.jpg",
+        "duration": 15.3,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb556/s2b.mp4",
+        "poster": "/video-hikaye/fb556/s2b.jpg",
+        "duration": 14.7,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb556/s3.mp4",
+        "poster": "/video-hikaye/fb556/s3.jpg",
+        "duration": 29.8,
+        "cues": [
+          {
+            "id": "c2",
+            "at": 5.7,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Hangisi ısı yalıtımında kullanılan bir malzemedir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Strafor"
+                },
+                {
+                  "key": "B",
+                  "text": "Demir levha"
+                },
+                {
+                  "key": "C",
+                  "text": "Bakır tel"
+                },
+                {
+                  "key": "D",
+                  "text": "Alüminyum folyo tava"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Strafor",
+            "explain": "Strafor ısıyı kötü iletir; yalıtım malzemesi olarak kullanılır.",
+            "voice": "/video-hikaye/fb556/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb556/ses/x-c2-3b7742d4abad.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 15.0,
+            "rewindTo": 5.9,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Pencerelerde ısı kaybını azaltmak için [b1] cam kullanılır."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "çift"
+                  ]
+                }
+              }
+            },
+            "show": "çift",
+            "explain": "Çift camın arasındaki hava ısıyı kötü iletir; ısı kaybı azalır.",
+            "voice": "/video-hikaye/fb556/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb556/ses/x-c3-41bf34f7bb6e.mp3"
+          },
+          {
+            "id": "c1",
+            "at": 21.8,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Yalıtımsız kutuda su 60 °C’den 40 °C’ye, yalıtımlıda 52 °C’ye düştü. Yalıtımlıda kaç °C daha az soğudu?",
+            "public": {
+              "unit": "°C"
+            },
+            "answer": {
+              "numeric": {
+                "value": 12,
+                "tolerance": 0
+              }
+            },
+            "show": "12 °C",
+            "explain": "Yalıtımsızda 20, yalıtımlıda 8 derece düştü: 20 − 8 = 12.",
+            "voice": "/video-hikaye/fb556/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb556/ses/x-c1-43d8eaccecbb.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 28.8,
+            "rewindTo": 0,
+            "kind": "SEQUENCE",
+            "prompt": "Model kurma adımlarını sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "İkisine aynı sıcaklıkta su koy."
+                },
+                {
+                  "id": "w1",
+                  "text": "İki kutu hazırla."
+                },
+                {
+                  "id": "w4",
+                  "text": "Bir süre sonra sıcaklıkları ölç."
+                },
+                {
+                  "id": "w2",
+                  "text": "Birini strafor ile kapla."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "İki kutu hazırla. → Birini strafor ile kapla. → İkisine aynı sıcaklıkta su koy. → Bir süre sonra sıcaklıkları ölç.",
+            "explain": "Kutular hazırlanır, biri yalıtılır, aynı sıcaklıkta su konur ve sıcaklıklar karşılaştırılır.",
+            "voice": "/video-hikaye/fb556/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb556/ses/x-c4-06122279221c.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb556/s4.mp4",
+        "poster": "/video-hikaye/fb556/s4.jpg",
+        "duration": 21.5,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

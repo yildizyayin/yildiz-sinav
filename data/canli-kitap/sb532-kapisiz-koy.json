@@ -1,0 +1,232 @@
+{
+ "id": "kitap-sb532-kapisiz-koy",
+ "outcomeCode": "SB.5.3.2",
+ "gradeLevel": 5,
+ "title": "Kapısız Köy: Çatalhöyük",
+ "summary": "Ela ve Kaan 9000 yıl önceki Çatalhöyük’e gidiyor: kapısız evler, tarım ve hayvancılık, obsidyen aletler. Resimlere dokunarak keşfet.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "REVIEW",
+  "not": "Sahip örneği beğendi (9 Aralık 2026: \"evet bu şekilde çok iyi olur bu şekilde yapalım\"); yayın onayı Süper Admin önizlemesinde verilir."
+ },
+ "book": {
+  "cover": {
+   "title": "Kapısız Köy",
+   "subtitle": "Çatalhöyük’e yolculuk",
+   "art": "/canli-kitap/sb532/kapak.svg"
+  },
+  "back": {
+   "art": "/canli-kitap/sb532/arka.svg",
+   "text": "Tüm çizimler ve sesler ANUNEX’e aittir."
+  },
+  "pages": [
+   {
+    "id": "p1",
+    "art": "/canli-kitap/sb532/p1.svg",
+    "text": "Bu kitabı okuyan: **{AD}**. Ela ve Kaan seninle birlikte 9000 yıl öncesine gidecek. Sayfayı köşesinden tutup çevir!"
+   },
+   {
+    "id": "p2",
+    "art": "/canli-kitap/sb532/p2.svg",
+    "text": "Müzede bir duvar resmi gördüler. Nibiru Hoca: “Bu resmi **9000 yıl önce** Anadolu’da yaşayan insanlar yaptı. Gidip görelim mi?”"
+   },
+   {
+    "id": "p3",
+    "art": "/canli-kitap/sb532/p3.svg",
+    "text": "Nibiru Hoca zaman kapısını açtı. **Kapıya dokun** ve birlikte geçin!",
+    "task": {
+     "id": "g3",
+     "kind": "HOTSPOT",
+     "prompt": "Nibiru Hoca zaman kapısını açtı. Kapıya dokun ve birlikte geçin!",
+     "need": 1,
+     "hotspots": [
+      {
+       "id": "h1",
+       "x": 33,
+       "y": 25,
+       "w": 34,
+       "h": 45
+      }
+     ],
+     "key": {
+      "correct": [
+       "h1"
+      ],
+      "messages": {
+       "h1": "Vuuuş! 9000 yıl öncesine geldiniz. Sayfayı çevir!"
+      }
+     }
+    }
+   },
+   {
+    "id": "p4",
+    "art": "/canli-kitap/sb532/p4.svg",
+    "text": "İşte Çatalhöyük! Kerpiçten evler **duvar duvara** bitişik. Aralarında hiç **sokak yok**. İnsanlar çatıların üstünde yürüyor."
+   },
+   {
+    "id": "p5",
+    "art": "/canli-kitap/sb532/p5.svg",
+    "text": "**Soru:** Bu evlerin kapısı yok! İçeri nereden girilir? Resimde doğru yere **dokun**.",
+    "task": {
+     "id": "g5",
+     "kind": "HOTSPOT",
+     "prompt": "Soru: Bu evlerin kapısı yok! İçeri nereden girilir? Resimde doğru yere dokun.",
+     "need": 1,
+     "hotspots": [
+      {
+       "id": "h1",
+       "x": 43,
+       "y": 4,
+       "w": 14,
+       "h": 36
+      },
+      {
+       "id": "h2",
+       "x": 8,
+       "y": 55,
+       "w": 30,
+       "h": 30
+      },
+      {
+       "id": "h3",
+       "x": 13,
+       "y": 46,
+       "w": 10,
+       "h": 12
+      },
+      {
+       "id": "h4",
+       "x": 62,
+       "y": 55,
+       "w": 30,
+       "h": 30
+      }
+     ],
+     "key": {
+      "correct": [
+       "h1"
+      ],
+      "messages": {
+       "h1": "Doğru! Çatıdaki delikten, merdivenle girilirdi.",
+       "h2": "Duvarda kapı yok. Merdiven nereye çıkıyor?",
+       "h3": "Bu küçük bir hava deliği; insan sığmaz.",
+       "h4": "Burası da düz duvar. Yukarı bak!"
+      }
+     }
+    }
+   },
+   {
+    "id": "p6",
+    "art": "/canli-kitap/sb532/p6.svg",
+    "text": "Evin içi: yemek pişirilen bir **ocak**, oturup uyumak için **sekiler** ve duvarlarda **resimler**. Işık çatıdaki delikten giriyor."
+   },
+   {
+    "id": "p7",
+    "art": "/canli-kitap/sb532/p7.svg",
+    "text": "**Soru:** Çatalhöyüklüler nasıl geçinirdi? **İki doğruyu** bul ve dokun.",
+    "task": {
+     "id": "g7",
+     "kind": "HOTSPOT",
+     "prompt": "Soru: Çatalhöyüklüler nasıl geçinirdi? İki doğruyu bul ve dokun.",
+     "need": 2,
+     "hotspots": [
+      {
+       "id": "h1",
+       "x": 5,
+       "y": 14,
+       "w": 22,
+       "h": 56
+      },
+      {
+       "id": "h2",
+       "x": 28,
+       "y": 52,
+       "w": 30,
+       "h": 30
+      },
+      {
+       "id": "h3",
+       "x": 60,
+       "y": 20,
+       "w": 30,
+       "h": 32
+      },
+      {
+       "id": "h4",
+       "x": 70,
+       "y": 62,
+       "w": 26,
+       "h": 26
+      }
+     ],
+     "key": {
+      "correct": [
+       "h1",
+       "h2"
+      ],
+      "messages": {
+       "h1": "Evet! Buğday ve arpa ekerlerdi.",
+       "h2": "Evet! Koyun ve keçi beslerlerdi.",
+       "h3": "Traktör binlerce yıl sonra icat edildi!",
+       "h4": "Market arabası bugünün eşyası. 9000 yıl önce yoktu."
+      }
+     }
+    }
+   },
+   {
+    "id": "p8",
+    "art": "/canli-kitap/sb532/p8.svg",
+    "text": "Siyah, cam gibi parlak bir taş: **obsidyen**. Ondan bıçak ve ok ucu yaparlardı. **Dokun:** hangisi obsidyen?",
+    "task": {
+     "id": "g8",
+     "kind": "HOTSPOT",
+     "prompt": "Siyah, cam gibi parlak bir taş: obsidyen. Ondan bıçak ve ok ucu yaparlardı. Dokun: hangisi obsidyen?",
+     "need": 1,
+     "hotspots": [
+      {
+       "id": "h1",
+       "x": 8,
+       "y": 36,
+       "w": 26,
+       "h": 30
+      },
+      {
+       "id": "h2",
+       "x": 41,
+       "y": 30,
+       "w": 18,
+       "h": 40
+      },
+      {
+       "id": "h3",
+       "x": 66,
+       "y": 38,
+       "w": 28,
+       "h": 24
+      }
+     ],
+     "key": {
+      "correct": [
+       "h1"
+      ],
+      "messages": {
+       "h1": "Doğru! Volkan camı, yani obsidyen.",
+       "h2": "Bu demir bir çivi. Demir çok sonra kullanıldı.",
+       "h3": "Bu plastik bir tarak; plastik bugünün malzemesi."
+      }
+     }
+    }
+   },
+   {
+    "id": "p9",
+    "art": "/canli-kitap/sb532/p9.svg",
+    "text": "Çatalhöyük bugün Konya’nın Çumra ilçesinde. 2012’den beri **UNESCO Dünya Mirası** listesinde. Sen de ailenle ziyaret edebilirsin!"
+   },
+   {
+    "id": "p10",
+    "art": "/canli-kitap/sb532/p10.svg",
+    "text": "**Bugün öğrendin:** Çatalhöyük’te evlere çatıdan girilirdi; insanlar tarım yapar, hayvan besler, obsidyenden alet yapardı. Bravo {AD}!"
+   }
+  ]
+ }
+}

@@ -1,0 +1,1151 @@
+{
+ "paket": "6. sınıf Sosyal Bilgiler · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "SB.6.1.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Rol değişimi",
+   "ciftler": [
+    "Çocukken öğrenci = Büyüyünce öğretmen olabilir",
+    "Kardeş = İleride anne ya da baba olabilir",
+    "Takım oyuncusu = İleride antrenör olabilir",
+    "Sınıf başkanı = İleride yönetici olabilir"
+   ]
+  },
+  {
+   "kazanim": "SB.6.1.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Etken",
+   "ciftler": [
+    "Yaş = Rolleri değiştirir",
+    "Meslek = Yeni roller kazandırır",
+    "Taşınma = Yeni gruplara katılmayı sağlar",
+    "Evlilik = Yeni aile rolleri getirir"
+   ]
+  },
+  {
+   "kazanim": "SB.6.1.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Zaman",
+   "yonerge": "Bir insanın hayat boyu rollerini sırala.",
+   "sira": [
+    "Bebek ve çocuk",
+    "Öğrenci",
+    "Çalışan",
+    "Dede ya da nine"
+   ]
+  },
+  {
+   "kazanim": "SB.6.1.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Çıkarım",
+   "yonerge": "Rollerin değiştiğine dair çıkarım yapmanın adımlarını sırala.",
+   "sira": [
+    "Bugünkü rollerini yaz.",
+    "Ailendeki büyüklerin rollerini sor.",
+    "Geçmiş ve bugünkü rolleri karşılaştır.",
+    "Değişimin nedenini açıkla."
+   ]
+  },
+  {
+   "kazanim": "SB.6.1.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Değişim",
+   "metin": "İnsanların grup içindeki rolleri zamanla [değişebilir|değişir] ve yeni roller eklenir."
+  },
+  {
+   "kazanim": "SB.6.1.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Statü",
+   "metin": "Bir kişinin grupta bulunduğu konuma [statü] denir."
+  },
+  {
+   "kazanim": "SB.6.1.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Yeni",
+   "metin": "Bir kişi yeni bir gruba katıldığında yeni bir [rol] üstlenir."
+  },
+  {
+   "kazanim": "SB.6.1.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Bağlar",
+   "ciftler": [
+    "Ortak dil = Türkçe",
+    "Ortak tarih = Millî Mücadele",
+    "Ortak semboller = Bayrak ve İstiklal Marşı",
+    "Ortak gelenekler = Bayramlar ve düğünler"
+   ]
+  },
+  {
+   "kazanim": "SB.6.1.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Değer",
+   "ciftler": [
+    "Vatanseverlik = Vatanını sevip korumak",
+    "Dayanışma = Birbirine destek olmak",
+    "Saygı = Farklılıkları kabul etmek",
+    "Adalet = Herkese hakkını vermek"
+   ]
+  },
+  {
+   "kazanim": "SB.6.1.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Birlik",
+   "yonerge": "Millî değerlerin toplumsal birliğe etkisini sırala.",
+   "sira": [
+    "Ortak değerleri paylaşırız.",
+    "Aidiyet duygusu oluşur.",
+    "Birbirimize güveniriz.",
+    "Toplumsal birlik güçlenir."
+   ]
+  },
+  {
+   "kazanim": "SB.6.1.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Sembol",
+   "yonerge": "İstiklal Marşı ile ilgili gelişmeleri sırala.",
+   "sira": [
+    "Mehmet Âkif Ersoy marşı yazdı.",
+    "TBMM 12 Mart 1921’de kabul etti.",
+    "Marş millî sembol oldu.",
+    "Törenlerde saygıyla okunur."
+   ]
+  },
+  {
+   "kazanim": "SB.6.1.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Marş",
+   "metin": "İstiklal Marşı’nın şairi Mehmet Âkif [Ersoy] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.6.1.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Dil",
+   "metin": "Millî birliğimizin en önemli ögelerinden biri ortak [dilimiz|dil] Türkçedir."
+  },
+  {
+   "kazanim": "SB.6.1.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Bayrak",
+   "metin": "Bayrağımız ve İstiklal Marşı millî [sembollerimizdir|sembol] ve saygıyı hak eder."
+  },
+  {
+   "kazanim": "SB.6.1.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Sorun çözüm",
+   "ciftler": [
+    "Trafik kazaları = Kurallara uymak ve bilinçlendirme",
+    "Çevre kirliliği = Geri dönüşüm ve denetim",
+    "Akran zorbalığı = Okulda farkındalık ve destek",
+    "İşsizlik = Mesleki eğitim"
+   ]
+  },
+  {
+   "kazanim": "SB.6.1.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Müzakere",
+   "ciftler": [
+    "Dinlemek = Karşı tarafı anlamak",
+    "Uzlaşma = Ortak noktada buluşmak",
+    "Gerekçe = Önerinin nedenini açıklamak",
+    "Saygılı dil = Tartışmayı kolaylaştırır"
+   ]
+  },
+  {
+   "kazanim": "SB.6.1.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Müzakere",
+   "yonerge": "Bir toplumsal soruna çözüm müzakere etmenin adımlarını sırala.",
+   "sira": [
+    "Sorunu tanımla.",
+    "Herkes önerisini gerekçesiyle sunsun.",
+    "Önerileri karşılaştır.",
+    "Uzlaşılan çözümü seç."
+   ]
+  },
+  {
+   "kazanim": "SB.6.1.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Proje",
+   "yonerge": "Okul çevresinde trafik sorunu için çözüm projesini sırala.",
+   "sira": [
+    "Sorunu gözlemle ve kaydet.",
+    "Öğrencilerin görüşlerini al.",
+    "Çözüm önerilerini hazırla.",
+    "Önerileri okul yönetimine sun."
+   ]
+  },
+  {
+   "kazanim": "SB.6.1.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Uzlaşma",
+   "metin": "Farklı görüşlerin ortak noktada buluşmasına [uzlaşma] denir."
+  },
+  {
+   "kazanim": "SB.6.1.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Empati",
+   "metin": "Kendini başkasının yerine koymaya [empati] denir."
+  },
+  {
+   "kazanim": "SB.6.1.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Gerekçe",
+   "metin": "Bir önerinin neden yapıldığını açıklayan bilgiye [gerekçe] denir."
+  },
+  {
+   "kazanim": "SB.6.2.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Kıta ve okyanus",
+   "ciftler": [
+    "Asya = En büyük kıta",
+    "Avustralya = En küçük kıta",
+    "Büyük Okyanus = En büyük okyanus",
+    "Antarktika = Güney Kutbu’ndaki kıta"
+   ]
+  },
+  {
+   "kazanim": "SB.6.2.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Türkiye",
+   "ciftler": [
+    "Asya ve Avrupa = Türkiye’nin toprakları olan kıtalar",
+    "Karadeniz = Kuzeydeki deniz",
+    "Akdeniz = Güneydeki deniz",
+    "Ege Denizi = Batıdaki deniz"
+   ]
+  },
+  {
+   "kazanim": "SB.6.2.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Büyüklük",
+   "yonerge": "Kıtaları büyükten küçüğe sırala.",
+   "sira": [
+    "Asya",
+    "Afrika",
+    "Kuzey Amerika",
+    "Güney Amerika",
+    "Antarktika",
+    "Avrupa",
+    "Avustralya"
+   ]
+  },
+  {
+   "kazanim": "SB.6.2.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Okyanus",
+   "yonerge": "Okyanusları büyükten küçüğe sırala.",
+   "sira": [
+    "Büyük Okyanus",
+    "Atlas Okyanusu",
+    "Hint Okyanusu",
+    "Güney Okyanusu",
+    "Kuzey Buz Denizi"
+   ]
+  },
+  {
+   "kazanim": "SB.6.2.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Köprü",
+   "metin": "Türkiye, Asya ile Avrupa arasında bir [köprü] konumundadır."
+  },
+  {
+   "kazanim": "SB.6.2.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kıta",
+   "metin": "Dünyanın en büyük kıtası [Asya] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.6.2.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Deniz",
+   "metin": "Türkiye’nin üç tarafı [denizlerle|deniz] çevrilidir."
+  },
+  {
+   "kazanim": "SB.6.2.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "İlişki",
+   "ciftler": [
+    "Verimli ovalar = Yoğun tarım ve nüfus",
+    "Engebeli Doğu Anadolu = Seyrek nüfus",
+    "Kıyılar = Turizm ve ticaret",
+    "Maden yatakları = Sanayi kuruluşu"
+   ]
+  },
+  {
+   "kazanim": "SB.6.2.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Doğal çevre",
+   "ciftler": [
+    "İklim = Tarım ürünlerini belirler",
+    "Yer şekilleri = Ulaşımı etkiler",
+    "Akarsular = Enerji ve sulama sağlar",
+    "Bitki örtüsü = Ormancılığı belirler"
+   ]
+  },
+  {
+   "kazanim": "SB.6.2.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Neden sonuç",
+   "yonerge": "Ilıman iklimin Akdeniz kıyılarına etkisini sırala.",
+   "sira": [
+    "Kışlar ılık geçer.",
+    "Turunçgil tarımı yapılır.",
+    "Turizm gelişir.",
+    "Nüfus yoğunlaşır."
+   ]
+  },
+  {
+   "kazanim": "SB.6.2.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Etki",
+   "yonerge": "Bir akarsuya baraj kurulmasının etkilerini sırala.",
+   "sira": [
+    "Baraj inşa edilir.",
+    "Elektrik üretilir.",
+    "Tarım alanları sulanır.",
+    "Bölgede ekonomik faaliyet artar."
+   ]
+  },
+  {
+   "kazanim": "SB.6.2.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Seyrek",
+   "metin": "Engebeli ve soğuk yerlerde nüfus [seyrektir|seyrek] olur."
+  },
+  {
+   "kazanim": "SB.6.2.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Ova",
+   "metin": "Verimli [ovalarda|ova] tarım ve nüfus yoğundur."
+  },
+  {
+   "kazanim": "SB.6.2.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Ulaşım",
+   "metin": "Dağlık yer şekilleri [ulaşımı] zorlaştırır."
+  },
+  {
+   "kazanim": "SB.6.2.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "İş birliği",
+   "ciftler": [
+    "TİKA = Türk dünyasına kalkınma desteği",
+    "Türk Devletleri Teşkilatı = Türk devletlerinin iş birliği örgütü",
+    "Yunus Emre Enstitüsü = Türk dili ve kültürünü tanıtır",
+    "TÜRKSOY = Türk kültür ve sanatı iş birliği"
+   ]
+  },
+  {
+   "kazanim": "SB.6.2.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Ortak değer",
+   "ciftler": [
+    "Nevruz = Baharın gelişi kutlaması",
+    "Dede Korkut = Ortak destan ve hikâyeler",
+    "Ortak dil kökeni = Türk dilleri",
+    "Ortak spor = Güreş ve atlı sporlar"
+   ]
+  },
+  {
+   "kazanim": "SB.6.2.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Etkinlik",
+   "yonerge": "Türk dünyası ile bir kültür etkinliği düzenlemenin adımlarını sırala.",
+   "sira": [
+    "Ortak bir kültür ögesi seç.",
+    "Katılımcı ülkeleri belirle.",
+    "Program hazırla.",
+    "Etkinliği tanıt ve gerçekleştir."
+   ]
+  },
+  {
+   "kazanim": "SB.6.2.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Bağ",
+   "yonerge": "Kültürel iş birliğinin etkilerini sırala.",
+   "sira": [
+    "Kültürel etkinlikler yapılır.",
+    "Halklar birbirini tanır.",
+    "Dostluk bağları güçlenir.",
+    "Ekonomik iş birliği de artar."
+   ]
+  },
+  {
+   "kazanim": "SB.6.2.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Nevruz",
+   "metin": "Baharın gelişini kutlayan ortak bayramımıza [Nevruz] denir."
+  },
+  {
+   "kazanim": "SB.6.2.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Destan",
+   "metin": "Türk dünyasının ortak eseri olan Dede [Korkut] hikâyeleri ortak mirasımızdır."
+  },
+  {
+   "kazanim": "SB.6.2.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "TİKA",
+   "metin": "Türk dünyasına kalkınma desteği veren kurumumuz [TİKA] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.6.3.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Bilim insanı",
+   "ciftler": [
+    "Harezmî = Cebirin kurucusu",
+    "İbn Sina = Tıp alanında El-Kanun",
+    "Biruni = Dünyanın çevresini hesapladı",
+    "Uluğ Bey = Semerkant Rasathanesi"
+   ]
+  },
+  {
+   "kazanim": "SB.6.3.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Kurum",
+   "ciftler": [
+    "Beytü’l-Hikme = Bağdat’ta çeviri ve bilim merkezi",
+    "Nizamiye Medreseleri = Selçuklu eğitim kurumu",
+    "Kervansaray = Ticaret yolu üzerindeki konaklama yeri",
+    "Darüşşifa = Hastane"
+   ]
+  },
+  {
+   "kazanim": "SB.6.3.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Etki",
+   "yonerge": "İslam medeniyetinin bilime katkısının yayılmasını sırala.",
+   "sira": [
+    "Antik eserler Arapçaya çevrildi.",
+    "Bilim insanları yeni buluşlar yaptı.",
+    "Eserler Latinceye çevrildi.",
+    "Avrupa’da bilimin gelişmesine katkı sağladı."
+   ]
+  },
+  {
+   "kazanim": "SB.6.3.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Medrese",
+   "yonerge": "Bir medresede eğitim sürecini sırala.",
+   "sira": [
+    "Öğrenci medreseye kabul edilir.",
+    "Temel dersleri okur.",
+    "Uzmanlık alanında ilerler.",
+    "İcazet alarak mezun olur."
+   ]
+  },
+  {
+   "kazanim": "SB.6.3.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Cebir",
+   "metin": "Cebirin kurucusu kabul edilen bilim insanı [Harezmî|Harezmi] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.6.3.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Tıp",
+   "metin": "El-Kanun fi’t-Tıb adlı eseri yazan bilim insanı İbn [Sina] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.6.3.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Hastane",
+   "metin": "İslam medeniyetinde hastanelere [darüşşifa] denirdi."
+  },
+  {
+   "kazanim": "SB.6.3.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Olaylar",
+   "ciftler": [
+    "Dandanakan Savaşı = 1040, Büyük Selçuklu kuruldu",
+    "Malazgirt Savaşı = 1071, Anadolu’nun kapıları açıldı",
+    "Miryokefalon Savaşı = 1176, Anadolu’nun Türk yurdu olduğu kesinleşti",
+    "Kösedağ Savaşı = 1243, Moğol hâkimiyeti başladı"
+   ]
+  },
+  {
+   "kazanim": "SB.6.3.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Kişi",
+   "ciftler": [
+    "Alparslan = Malazgirt zaferi",
+    "Tuğrul Bey = Büyük Selçuklu’nun kurucusu",
+    "Kutalmışoğlu Süleyman Şah = Türkiye Selçuklu’nun kurucusu",
+    "II. Kılıç Arslan = Miryokefalon zaferi"
+   ]
+  },
+  {
+   "kazanim": "SB.6.3.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Savaşları tarih sırasına koy.",
+   "sira": [
+    "Dandanakan",
+    "Malazgirt",
+    "Miryokefalon",
+    "Kösedağ"
+   ]
+  },
+  {
+   "kazanim": "SB.6.3.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Türkleşme",
+   "yonerge": "Anadolu’nun Türkleşme sürecini sırala.",
+   "sira": [
+    "Malazgirt Zaferi kazanıldı.",
+    "Türkmenler Anadolu’ya yerleşti.",
+    "Beylikler ve Türkiye Selçuklu Devleti kuruldu.",
+    "Miryokefalon ile Anadolu Türk yurdu oldu."
+   ]
+  },
+  {
+   "kazanim": "SB.6.3.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Malazgirt",
+   "metin": "Malazgirt Savaşı [1071] yılında yapıldı."
+  },
+  {
+   "kazanim": "SB.6.3.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Alparslan",
+   "metin": "Malazgirt Savaşı’nı kazanan Selçuklu sultanı [Alparslan] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.6.3.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kurucu",
+   "metin": "Türkiye Selçuklu Devleti’nin kurucusu Kutalmışoğlu Süleyman [Şah] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.6.4.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Unsur",
+   "ciftler": [
+    "Kamuoyu = Halkın ortak görüşü",
+    "Medya = Haber ve bilgi aktarır",
+    "Sivil toplum kuruluşu = Toplumun taleplerini iletir",
+    "Seçimler = Yönetimi belirler"
+   ]
+  },
+  {
+   "kazanim": "SB.6.4.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Güç",
+   "ciftler": [
+    "Yasama = Kanun yapma",
+    "Yürütme = Kanunları uygulama",
+    "Yargı = Anlaşmazlıkları çözme",
+    "Denetim = Yönetimin hesap vermesi"
+   ]
+  },
+  {
+   "kazanim": "SB.6.4.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Karar",
+   "yonerge": "Bir kanunun yapılma sürecini sırala.",
+   "sira": [
+    "Kanun teklifi hazırlanır.",
+    "Komisyonda görüşülür.",
+    "Genel Kurulda oylanır.",
+    "Cumhurbaşkanı onaylar ve yayımlanır."
+   ]
+  },
+  {
+   "kazanim": "SB.6.4.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Kamuoyu",
+   "yonerge": "Kamuoyunun bir karara etkisini sırala.",
+   "sira": [
+    "Bir sorun ortaya çıkar.",
+    "Medyada tartışılır.",
+    "Kamuoyu oluşur.",
+    "Yönetim karar alırken bunu dikkate alır."
+   ]
+  },
+  {
+   "kazanim": "SB.6.4.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Yasama",
+   "metin": "Kanun yapma yetkisine [yasama] denir."
+  },
+  {
+   "kazanim": "SB.6.4.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Yargı",
+   "metin": "Anlaşmazlıkları bağımsız mahkemeler eliyle çözen güce [yargı] denir."
+  },
+  {
+   "kazanim": "SB.6.4.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kamuoyu",
+   "metin": "Halkın bir konudaki ortak görüşüne [kamuoyu] denir."
+  },
+  {
+   "kazanim": "SB.6.4.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Hak sorumluluk",
+   "ciftler": [
+    "Seyahat özgürlüğü = Trafik kurallarına uymak",
+    "Eğitim hakkı = Okul kurallarına uymak",
+    "Mülkiyet hakkı = Başkasının malına zarar vermemek",
+    "İfade özgürlüğü = Başkalarının haklarına saygı"
+   ]
+  },
+  {
+   "kazanim": "SB.6.4.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Hak = Kişiye tanınan yetki",
+    "Sorumluluk = Yerine getirilmesi gereken görev",
+    "Özgürlük = Başkalarına zarar vermeden davranabilme",
+    "Ödev = Devlete karşı yükümlülük"
+   ]
+  },
+  {
+   "kazanim": "SB.6.4.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Düzen",
+   "yonerge": "Hak ve sorumlulukların toplum düzenine etkisini sırala.",
+   "sira": [
+    "Herkes hakkını bilir.",
+    "Herkes sorumluluğunu yerine getirir.",
+    "Haklar çatışmaz.",
+    "Toplumsal düzen ve huzur sağlanır."
+   ]
+  },
+  {
+   "kazanim": "SB.6.4.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "İhlal",
+   "yonerge": "Hakkı ihlal edilen bir vatandaşın yapabileceklerini sırala.",
+   "sira": [
+    "Durumu belgelerle kaydet.",
+    "İlgili kuruma başvur.",
+    "Sonuç alamazsa yargıya başvur.",
+    "Kararı takip et."
+   ]
+  },
+  {
+   "kazanim": "SB.6.4.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Sınır",
+   "metin": "Özgürlüğümüzün sınırı başkalarının [haklarıdır|hakları] ile belirlenir."
+  },
+  {
+   "kazanim": "SB.6.4.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Ödev",
+   "metin": "Vatandaşın devlete karşı yükümlülüklerine [ödev] denir."
+  },
+  {
+   "kazanim": "SB.6.4.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Mülkiyet",
+   "metin": "Kişinin malına sahip olma hakkına [mülkiyet] hakkı denir."
+  },
+  {
+   "kazanim": "SB.6.4.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Dijital",
+   "ciftler": [
+    "e-Devlet = Kamu hizmetlerine çevrim içi erişim",
+    "e-Okul = Not ve devam takibi",
+    "CİMER = Şikâyet ve önerilerin iletilmesi",
+    "MHRS = Hastane randevusu"
+   ]
+  },
+  {
+   "kazanim": "SB.6.4.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Risk",
+   "ciftler": [
+    "Kişisel veri paylaşımı = Mahremiyet ihlali riski",
+    "Sahte haber = Yanlış bilgilenme",
+    "Siber zorbalık = Hakların ihlali",
+    "Dijital uçurum = Herkesin teknolojiye eşit erişememesi"
+   ]
+  },
+  {
+   "kazanim": "SB.6.4.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Kullanım",
+   "yonerge": "e-Devlet’ten güvenli işlem yapmanın adımlarını sırala.",
+   "sira": [
+    "Resmî adrese gir.",
+    "Kimliğini doğrula.",
+    "İşlemini yap.",
+    "Oturumu kapat."
+   ]
+  },
+  {
+   "kazanim": "SB.6.4.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgula",
+   "yonerge": "Bir haberin doğruluğunu sorgulamanın adımlarını sırala.",
+   "sira": [
+    "Haberin kaynağına bak.",
+    "Tarihini kontrol et.",
+    "Başka güvenilir kaynaklarla karşılaştır.",
+    "Doğrulanmadan paylaşma."
+   ]
+  },
+  {
+   "kazanim": "SB.6.4.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Devlet",
+   "metin": "Kamu hizmetlerine internetten ulaşılan sisteme [e-Devlet] denir."
+  },
+  {
+   "kazanim": "SB.6.4.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Veri",
+   "metin": "Kişisel [verilerimizi|veri] korumak hakkımız ve sorumluluğumuzdur."
+  },
+  {
+   "kazanim": "SB.6.4.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Sahte",
+   "metin": "Doğru olmayan haberlere [sahte|yalan] haber denir."
+  },
+  {
+   "kazanim": "SB.6.5.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Kaynak faaliyet",
+   "ciftler": [
+    "Verimli toprak = Tarım",
+    "Zengin maden yatakları = Madencilik ve sanayi",
+    "Uzun kıyılar = Turizm ve balıkçılık",
+    "Geniş meralar = Hayvancılık"
+   ]
+  },
+  {
+   "kazanim": "SB.6.5.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Bölge",
+   "ciftler": [
+    "Çukurova = Pamuk tarımı",
+    "Zonguldak = Taş kömürü",
+    "Karadeniz kıyıları = Fındık tarımı",
+    "Erzurum-Kars = Büyükbaş hayvancılık"
+   ]
+  },
+  {
+   "kazanim": "SB.6.5.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Analiz",
+   "yonerge": "Bir bölgenin kaynakları ile ekonomik faaliyetlerini ilişkilendirmeyi sırala.",
+   "sira": [
+    "Bölgenin doğal kaynaklarını listele.",
+    "Bu kaynaklara uygun faaliyetleri bul.",
+    "Faaliyetlerin ürünlerini yaz.",
+    "İlişkiyi açıkla."
+   ]
+  },
+  {
+   "kazanim": "SB.6.5.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Kömür",
+   "yonerge": "Taş kömürünün ekonomiye katkısını sırala.",
+   "sira": [
+    "Kömür çıkarılır.",
+    "Termik santral ve demir çelik fabrikalarına taşınır.",
+    "Enerji ve çelik üretilir.",
+    "Sanayi ve istihdam gelişir."
+   ]
+  },
+  {
+   "kazanim": "SB.6.5.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Fındık",
+   "metin": "Türkiye’de fındık en çok [Karadeniz] kıyılarında yetişir."
+  },
+  {
+   "kazanim": "SB.6.5.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kömür",
+   "metin": "Taş kömürü en çok [Zonguldak’ta|Zonguldak] çıkarılır."
+  },
+  {
+   "kazanim": "SB.6.5.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Mera",
+   "metin": "Geniş [meralar|mera] hayvancılığın gelişmesini sağlar."
+  },
+  {
+   "kazanim": "SB.6.5.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Faaliyet meslek",
+   "ciftler": [
+    "Tarım = Çiftçi, ziraat mühendisi",
+    "Sanayi = İşçi, makine mühendisi",
+    "Turizm = Rehber, otel çalışanı",
+    "Sağlık = Doktor, hemşire"
+   ]
+  },
+  {
+   "kazanim": "SB.6.5.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Değişim",
+   "ciftler": [
+    "Teknoloji = Yeni meslekler doğurur",
+    "Otomasyon = Bazı meslekleri azaltır",
+    "Yazılım = Bilişim meslekleri artar",
+    "Yenilenebilir enerji = Güneş paneli teknisyenliği"
+   ]
+  },
+  {
+   "kazanim": "SB.6.5.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Meslek",
+   "yonerge": "Ekmek üretiminde görev alan meslekleri sürece göre sırala.",
+   "sira": [
+    "Çiftçi",
+    "Değirmenci",
+    "Fırıncı",
+    "Satıcı"
+   ]
+  },
+  {
+   "kazanim": "SB.6.5.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Çıkarım",
+   "yonerge": "Bir meslek ile ekonomik faaliyet arasındaki ilişkiyi kurmayı sırala.",
+   "sira": [
+    "Bir meslek seç.",
+    "Mesleğin yaptığı işi araştır.",
+    "Hangi ekonomik faaliyetin parçası olduğunu bul.",
+    "Ekonomiye katkısını açıkla."
+   ]
+  },
+  {
+   "kazanim": "SB.6.5.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Yeni",
+   "metin": "Teknolojinin gelişmesi [yeni] mesleklerin doğmasını sağlar."
+  },
+  {
+   "kazanim": "SB.6.5.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Rehber",
+   "metin": "Turistlere yol gösteren ve bilgi veren mesleğe [rehber|turist rehberi] denir."
+  },
+  {
+   "kazanim": "SB.6.5.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Ziraat",
+   "metin": "Tarım alanında uzman mühendise [ziraat] mühendisi denir."
+  },
+  {
+   "kazanim": "SB.6.5.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Proje",
+   "ciftler": [
+    "Yatırım = Üretime para ayırmak",
+    "Pazarlama = Ürünü tanıtıp satmak",
+    "Maliyet = Ürünün yapımına harcanan para",
+    "Kâr = Gelirden gider çıkınca kalan"
+   ]
+  },
+  {
+   "kazanim": "SB.6.5.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Pazarlama aracı",
+   "ciftler": [
+    "Afiş = Görsel tanıtım",
+    "Sosyal medya = Geniş kitleye ulaşma",
+    "Logo = Markanın simgesi",
+    "Slogan = Akılda kalan kısa söz"
+   ]
+  },
+  {
+   "kazanim": "SB.6.5.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Proje",
+   "yonerge": "Bir ürün için yatırım ve pazarlama projesi hazırlamanın adımlarını sırala.",
+   "sira": [
+    "Ürün fikrini belirle.",
+    "Maliyeti hesapla.",
+    "Hedef kitleyi belirle.",
+    "Tanıtım ve satış planı yap."
+   ]
+  },
+  {
+   "kazanim": "SB.6.5.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Kâr",
+   "yonerge": "Bir ürünün kâr hesabını sırala.",
+   "sira": [
+    "Hammadde giderini hesapla.",
+    "Diğer giderleri ekle.",
+    "Satış gelirini hesapla.",
+    "Gelirden gideri çıkar."
+   ]
+  },
+  {
+   "kazanim": "SB.6.5.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kâr",
+   "metin": "Gelirden giderler çıkınca kalan paraya [kâr|kar] denir."
+  },
+  {
+   "kazanim": "SB.6.5.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Slogan",
+   "metin": "Bir ürünü akılda tutmak için kullanılan kısa söze [slogan] denir."
+  },
+  {
+   "kazanim": "SB.6.5.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Maliyet",
+   "metin": "Bir ürünün yapımına harcanan toplam paraya [maliyet] denir."
+  },
+  {
+   "kazanim": "SB.6.6.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Gelişme",
+   "ciftler": [
+    "İpek Yolu = Kültürlerin ticaretle tanışması",
+    "Matbaa = Bilginin hızla yayılması",
+    "Telgraf = Uzak mesafeye hızlı haber",
+    "İnternet = Küresel anlık iletişim"
+   ]
+  },
+  {
+   "kazanim": "SB.6.6.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Uçak yolculuğu = Ülkeler arası seyahat kolaylaştı",
+    "Televizyon = Kültürel ürünler yayıldı",
+    "Sosyal medya = Kültürel etkileşim hızlandı",
+    "Telefon = Sesli iletişim"
+   ]
+  },
+  {
+   "kazanim": "SB.6.6.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "İletişim araçlarını ortaya çıkış sırasına koy.",
+   "sira": [
+    "Mektup ve posta",
+    "Telgraf",
+    "Telefon",
+    "İnternet"
+   ]
+  },
+  {
+   "kazanim": "SB.6.6.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Ulaşım",
+   "yonerge": "Ulaşım araçlarını ortaya çıkış sırasına koy.",
+   "sira": [
+    "At arabası",
+    "Buharlı tren",
+    "Otomobil",
+    "Uçak"
+   ]
+  },
+  {
+   "kazanim": "SB.6.6.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Matbaa",
+   "metin": "Bilginin hızla çoğaltılmasını sağlayan icat [matbaa|matbaadır] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.6.6.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Etkileşim",
+   "metin": "Kültürlerin birbirini etkilemesine kültürel [etkileşim] denir."
+  },
+  {
+   "kazanim": "SB.6.6.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "İpek",
+   "metin": "Çin’den Avrupa’ya uzanan tarihî ticaret yolu [İpek] Yolu’dur."
+  },
+  {
+   "kazanim": "SB.6.6.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Hak",
+   "ciftler": [
+    "Patent = Buluşların korunması",
+    "Telif hakkı = Eser sahibinin hakkı",
+    "Marka = Ürün adının ve logosunun korunması",
+    "Endüstriyel tasarım = Ürün görünümünün korunması"
+   ]
+  },
+  {
+   "kazanim": "SB.6.6.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Yeni bir makine = Patent",
+    "Bir roman = Telif hakkı",
+    "Bir şarkı = Telif hakkı korunur, izinsiz kullanılmaz",
+    "Bir firma logosu = Marka tescili"
+   ]
+  },
+  {
+   "kazanim": "SB.6.6.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Başvuru",
+   "yonerge": "Bir buluş için patent başvurusunun adımlarını sırala.",
+   "sira": [
+    "Buluşu ayrıntılı tanımla.",
+    "Benzerinin olup olmadığını araştır.",
+    "Türk Patent ve Marka Kurumuna başvur.",
+    "İnceleme sonucunu bekle."
+   ]
+  },
+  {
+   "kazanim": "SB.6.6.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Kullanım",
+   "yonerge": "Başkasının eserini doğru kullanmanın adımlarını sırala.",
+   "sira": [
+    "Eserin sahibini öğren.",
+    "Kullanım izni gerekip gerekmediğine bak.",
+    "Gerekirse izin al.",
+    "Kaynağı belirterek kullan."
+   ]
+  },
+  {
+   "kazanim": "SB.6.6.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Patent",
+   "metin": "Buluşları koruma altına alan belgeye [patent] denir."
+  },
+  {
+   "kazanim": "SB.6.6.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Telif",
+   "metin": "Kitap, müzik gibi eserlerin sahibine tanınan hakka [telif] hakkı denir."
+  },
+  {
+   "kazanim": "SB.6.6.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kaynak",
+   "metin": "Başkasının eserinden yararlanırken [kaynak] gösterilmelidir."
+  }
+ ]
+}

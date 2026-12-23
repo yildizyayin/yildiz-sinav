@@ -1,0 +1,205 @@
+{
+  "id": "vstory_fb742_mercek",
+  "outcomeCode": "FB.7.4.2",
+  "gradeLevel": 7,
+  "title": "İnce mi Kalın mı?",
+  "summary": "Nibiru Hoca masaya iki mercek koydu. Biri ışığı topluyor, diğeri dağıtıyor! Mercek çeşitleri hakkında çıkarım yapıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "İnce mi Kalın mı?",
+        "media": "/video-hikaye/fb742/s1.mp4",
+        "poster": "/video-hikaye/fb742/s1.jpg",
+        "duration": 21,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence ortası kalın, kenarları ince mercek ışığı toplar mı, dağıtır mı?",
+          "options": [
+            {
+              "id": "focus",
+              "text": "Toplar",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "spread",
+              "text": "Dağıtır",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb742/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb742/s2a.mp4",
+        "poster": "/video-hikaye/fb742/s2a.jpg",
+        "duration": 14.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb742/s2b.mp4",
+        "poster": "/video-hikaye/fb742/s2b.jpg",
+        "duration": 14.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb742/s3.mp4",
+        "poster": "/video-hikaye/fb742/s3.jpg",
+        "duration": 22.6,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.4,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Işığı bir noktada toplayan mercek hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "İnce kenarlı mercek"
+                },
+                {
+                  "key": "B",
+                  "text": "Kalın kenarlı mercek"
+                },
+                {
+                  "key": "C",
+                  "text": "Düz cam"
+                },
+                {
+                  "key": "D",
+                  "text": "Düz ayna"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "İnce kenarlı mercek",
+            "explain": "İnce kenarlı mercek ışığı toplar.",
+            "voice": "/video-hikaye/fb742/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb742/ses/x-c1-cabea1d9c17e.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 8.5,
+            "rewindTo": 4.6,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Kalın kenarlı mercekler ışığı [b1]."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "dağıtır",
+                    "saçar"
+                  ]
+                }
+              }
+            },
+            "show": "dağıtır",
+            "explain": "Kalın kenarlı mercekler ışığı dağıtır.",
+            "voice": "/video-hikaye/fb742/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb742/ses/x-c2-bf07c401e903.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 13.4,
+            "rewindTo": 8.3,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "İnce kenarlı merceğin ışığı topladığı noktaya [b1] noktası denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "odak"
+                  ]
+                }
+              }
+            },
+            "show": "odak",
+            "explain": "Bu noktaya odak noktası denir.",
+            "voice": "/video-hikaye/fb742/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb742/ses/x-c3-4d1ded4b09a0.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 21.7,
+            "rewindTo": 18.2,
+            "kind": "CHOICE",
+            "prompt": "Büyüteç hangi tür mercektir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "İnce kenarlı mercek"
+                },
+                {
+                  "key": "B",
+                  "text": "Kalın kenarlı mercek"
+                },
+                {
+                  "key": "C",
+                  "text": "Düz ayna"
+                },
+                {
+                  "key": "D",
+                  "text": "Prizma"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "İnce kenarlı mercek",
+            "explain": "Büyüteç ince kenarlı bir mercektir.",
+            "voice": "/video-hikaye/fb742/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb742/ses/x-c4-522622ea4991.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb742/s4.mp4",
+        "poster": "/video-hikaye/fb742/s4.jpg",
+        "duration": 18.9,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

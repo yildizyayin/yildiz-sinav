@@ -1,0 +1,220 @@
+{
+  "id": "vstory_fb738_bosaltim",
+  "outcomeCode": "FB.7.3.8",
+  "gradeLevel": 7,
+  "title": "Vücudun Arıtma Tesisi",
+  "summary": "Ela ile Kaan bir arıtma tesisini geziyor; sonra vücudumuzdaki arıtma tesisine, boşaltım sistemine bakıyoruz. Yapı ve organları model üzerinde gözlemliyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Vücudun Arıtma Tesisi",
+        "media": "/video-hikaye/fb738/s1.mp4",
+        "poster": "/video-hikaye/fb738/s1.jpg",
+        "duration": 18.6,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence kanı süzerek idrar oluşturan organ hangisidir?",
+          "options": [
+            {
+              "id": "kidney",
+              "text": "Böbrek",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "stomach",
+              "text": "Mide",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb738/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb738/s2a.mp4",
+        "poster": "/video-hikaye/fb738/s2a.jpg",
+        "duration": 10.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb738/s2b.mp4",
+        "poster": "/video-hikaye/fb738/s2b.jpg",
+        "duration": 11.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb738/s3.mp4",
+        "poster": "/video-hikaye/fb738/s3.jpg",
+        "duration": 26.6,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.2,
+            "rewindTo": 0,
+            "kind": "SEQUENCE",
+            "prompt": "İdrarın vücuttaki yolunu sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "İdrar kesesi"
+                },
+                {
+                  "id": "w1",
+                  "text": "Böbrek"
+                },
+                {
+                  "id": "w4",
+                  "text": "Üretra (idrar borusu)"
+                },
+                {
+                  "id": "w2",
+                  "text": "Üreter (idrar kanalı)"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Böbrek → Üreter (idrar kanalı) → İdrar kesesi → Üretra (idrar borusu)",
+            "explain": "İdrar böbrekte oluşur, üreterle idrar kesesine gelir, üretrayla dışarı atılır.",
+            "voice": "/video-hikaye/fb738/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb738/ses/x-c1-34d55f490dd9.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 9.6,
+            "rewindTo": 4.4,
+            "kind": "CHOICE",
+            "prompt": "Böbreklerin temel görevi nedir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kanı süzüp atık maddeleri ayırmak"
+                },
+                {
+                  "key": "B",
+                  "text": "Besinleri sindirmek"
+                },
+                {
+                  "key": "C",
+                  "text": "Oksijen almak"
+                },
+                {
+                  "key": "D",
+                  "text": "Ses çıkarmak"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Kanı süzüp atık maddeleri ayırmak",
+            "explain": "Böbrekler kanı süzer, atıkları ayırır.",
+            "voice": "/video-hikaye/fb738/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb738/ses/x-c2-79693c768d96.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 14.2,
+            "rewindTo": 9.5,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Böbreklerin kanı süzmesiyle oluşan atık sıvıya [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "idrar"
+                  ]
+                }
+              }
+            },
+            "show": "idrar",
+            "explain": "Böbrekler kanı süzerek idrar oluşturur.",
+            "voice": "/video-hikaye/fb738/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb738/ses/x-c3-583aae05a0cf.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 25.6,
+            "rewindTo": 19.2,
+            "kind": "CHOICE",
+            "prompt": "Terleme yoluyla atık maddeleri dışarı atan organ hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Deri"
+                },
+                {
+                  "key": "B",
+                  "text": "Mide"
+                },
+                {
+                  "key": "C",
+                  "text": "Kalp"
+                },
+                {
+                  "key": "D",
+                  "text": "Göz"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Deri",
+            "explain": "Deri, ter yoluyla su ve bazı tuzları dışarı atar.",
+            "voice": "/video-hikaye/fb738/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb738/ses/x-c4-3210aeeab232.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb738/s4.mp4",
+        "poster": "/video-hikaye/fb738/s4.jpg",
+        "duration": 22,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

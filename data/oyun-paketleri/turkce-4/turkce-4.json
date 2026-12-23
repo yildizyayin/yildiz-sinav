@@ -1,0 +1,1499 @@
+{
+ "paket": "4. sınıf Türkçe · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "T.D.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Dinleme kuralı",
+   "ciftler": [
+    "Konuşana bakmak = Dikkatli dinleme",
+    "Sözü kesmemek = Saygılı dinleme",
+    "Not almak = Unutmamak için",
+    "Soru sormak = Anlamadığını öğrenmek"
+   ]
+  },
+  {
+   "kazanim": "T.D.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Hazırlık",
+   "ciftler": [
+    "Sessiz ortam = Dinlemeyi kolaylaştırır",
+    "Rahat oturmak = Dikkati artırır",
+    "Amaç belirlemek = Neyi dinleyeceğini bilmek",
+    "Araçları kapatmak = Dikkat dağıtıcıları azaltır"
+   ]
+  },
+  {
+   "kazanim": "T.D.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Dinleme",
+   "yonerge": "Dinleme sırasını düzenle.",
+   "sira": [
+    "Rahat bir şekilde otur.",
+    "Konuşana bak.",
+    "Dikkatle dinle.",
+    "Anlamadığın yeri sor."
+   ]
+  },
+  {
+   "kazanim": "T.D.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "İzleme",
+   "yonerge": "Bir video izlerken yapılacakları sırala.",
+   "sira": [
+    "Videonun konusunu öğren.",
+    "Dikkatle izle.",
+    "Önemli yerleri not al.",
+    "Ne öğrendiğini anlat."
+   ]
+  },
+  {
+   "kazanim": "T.D.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Bakmak",
+   "metin": "Dinlerken konuşan kişiye [bakarız|bakmalıyız] ve onu dikkatle dinleriz."
+  },
+  {
+   "kazanim": "T.D.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kesmek",
+   "metin": "Konuşanın sözünü [kesmeyiz|kesmemeliyiz] çünkü bu saygısızlıktır."
+  },
+  {
+   "kazanim": "T.D.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Not",
+   "metin": "Unutmamak için önemli bilgileri [not] alırız."
+  },
+  {
+   "kazanim": "T.D.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Soru",
+   "ciftler": [
+    "Kim? = Olaydaki kişiler",
+    "Nerede? = Olayın yeri",
+    "Ne zaman? = Olayın zamanı",
+    "Ne oldu? = Olayın kendisi"
+   ]
+  },
+  {
+   "kazanim": "T.D.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Anlam",
+   "ciftler": [
+    "Konu = Metnin neyi anlattığı",
+    "Ana fikir = Metnin verdiği ders",
+    "Başlık = Metnin adı",
+    "Olay = Metinde yaşananlar"
+   ]
+  },
+  {
+   "kazanim": "T.D.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Olay",
+   "yonerge": "Dinlediğin öyküdeki olayları sırala.",
+   "sira": [
+    "Zeynep parkta oynuyordu.",
+    "Topu ağaca takıldı.",
+    "Babası bir merdiven getirdi.",
+    "Topu birlikte indirdiler."
+   ]
+  },
+  {
+   "kazanim": "T.D.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Dinlediğinden anlam çıkarmanın adımlarını sırala.",
+   "sira": [
+    "Dikkatle dinle.",
+    "Kim, nerede, ne zaman sorularını sor.",
+    "Konuyu bul.",
+    "Ana fikri söyle."
+   ]
+  },
+  {
+   "kazanim": "T.D.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Konu",
+   "metin": "Metnin anlattığı duruma ya da olaya [konu] denir."
+  },
+  {
+   "kazanim": "T.D.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Ana fikir",
+   "metin": "Metnin bize vermek istediği derse [ana fikir] denir."
+  },
+  {
+   "kazanim": "T.D.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kim",
+   "metin": "Olaydaki kişileri bulmak için \"[Kim]?\" sorusunu sorarız."
+  },
+  {
+   "kazanim": "T.D.4.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Unsur",
+   "ciftler": [
+    "Kişi = Olayı yaşayan",
+    "Yer = Olayın geçtiği mekân",
+    "Zaman = Olayın geçtiği vakit",
+    "Olay = Yaşanan durum"
+   ]
+  },
+  {
+   "kazanim": "T.D.4.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Duygu",
+   "ciftler": [
+    "Gülümsemek = Mutluluk",
+    "Ağlamak = Üzüntü",
+    "Kaşlarını çatmak = Kızgınlık",
+    "Titremek = Korku"
+   ]
+  },
+  {
+   "kazanim": "T.D.4.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Bölümler",
+   "yonerge": "Öykünün bölümlerini sırala.",
+   "sira": [
+    "Giriş",
+    "Gelişme",
+    "Sonuç"
+   ]
+  },
+  {
+   "kazanim": "T.D.4.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Neden sonuç",
+   "yonerge": "Neden-sonuç ilişkisini sırala.",
+   "sira": [
+    "Yağmur yağdı.",
+    "Yollar ıslandı.",
+    "Ali kaydı.",
+    "Dizini incitti."
+   ]
+  },
+  {
+   "kazanim": "T.D.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Giriş",
+   "metin": "Öykünün kişileri ve yeri tanıttığı ilk bölümüne [giriş] denir."
+  },
+  {
+   "kazanim": "T.D.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Sonuç",
+   "metin": "Olayın bittiği son bölüme [sonuç] denir."
+  },
+  {
+   "kazanim": "T.D.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yer",
+   "metin": "Olayın geçtiği mekâna [yer|mekân] denir."
+  },
+  {
+   "kazanim": "T.D.4.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Etken",
+   "ciftler": [
+    "Gürültü = Dinlemeyi zorlaştırır",
+    "Yorgunluk = Dikkati azaltır",
+    "İlgi = Dinlemeyi kolaylaştırır",
+    "Açlık = Odaklanmayı bozar"
+   ]
+  },
+  {
+   "kazanim": "T.D.4.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çözüm",
+   "ciftler": [
+    "Gürültü varsa = Sessiz yere geçmek",
+    "Yorgunsan = Kısa mola vermek",
+    "Anlamadıysan = Tekrar istemek",
+    "Dikkatin dağıldıysa = Konuşana bakmak"
+   ]
+  },
+  {
+   "kazanim": "T.D.4.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Çözüm",
+   "yonerge": "Dikkat dağıldığında yapılacakları sırala.",
+   "sira": [
+    "Dikkatinin dağıldığını fark et.",
+    "Nedenini bul.",
+    "Nedeni ortadan kaldır.",
+    "Dinlemeye devam et."
+   ]
+  },
+  {
+   "kazanim": "T.D.4.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Ortam",
+   "yonerge": "Dinleme ortamını hazırlamayı sırala.",
+   "sira": [
+    "Televizyonu kapat.",
+    "Rahat bir yere otur.",
+    "Gerekli araçları hazırla.",
+    "Dinlemeye başla."
+   ]
+  },
+  {
+   "kazanim": "T.D.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Gürültü",
+   "metin": "[Gürültü] dinlemeyi zorlaştırır."
+  },
+  {
+   "kazanim": "T.D.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Mola",
+   "metin": "Yorulduğumuzda kısa bir [mola] veririz."
+  },
+  {
+   "kazanim": "T.D.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tekrar",
+   "metin": "Anlamadığımız bir şeyi [tekrar] etmesini isteyebiliriz."
+  },
+  {
+   "kazanim": "T.D.4.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Değerlendirme",
+   "ciftler": [
+    "\"Dikkatle dinledim.\" = Güçlü yön",
+    "\"Bazı yerleri kaçırdım.\" = Geliştirilecek yön",
+    "\"Not aldım.\" = İyi alışkanlık",
+    "\"Sorumu sordum.\" = Etkin dinleme"
+   ]
+  },
+  {
+   "kazanim": "T.D.4.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Soru",
+   "ciftler": [
+    "Ne öğrendim? = Kazanımı fark etme",
+    "Nerede zorlandım? = Güçlüğü bulma",
+    "Neyi farklı yaparım? = Gelişme",
+    "Ne hissettim? = Duygu farkındalığı"
+   ]
+  },
+  {
+   "kazanim": "T.D.4.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Değerlendirme",
+   "yonerge": "Dinleme sonrası kendini değerlendirmeyi sırala.",
+   "sira": [
+    "Ne öğrendiğini düşün.",
+    "Nerede zorlandığını bul.",
+    "Neyi farklı yapacağını yaz.",
+    "Bir hedef belirle."
+   ]
+  },
+  {
+   "kazanim": "T.D.4.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Gelişim",
+   "yonerge": "Dinlemede gelişme planını sırala.",
+   "sira": [
+    "Hedef koy: sözünü kesmeyeceğim.",
+    "Bir hafta uygula.",
+    "Ailene sor.",
+    "Sonucu değerlendir."
+   ]
+  },
+  {
+   "kazanim": "T.D.4.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Hedef",
+   "metin": "Gelişmek için kendimize bir [hedef] koyarız."
+  },
+  {
+   "kazanim": "T.D.4.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Güçlü",
+   "metin": "İyi yaptığımız şeylere [güçlü] yönümüz denir."
+  },
+  {
+   "kazanim": "T.D.4.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Zorlandım",
+   "metin": "\"Nerede [zorlandım]?\" sorusu gelişmemize yardım eder."
+  },
+  {
+   "kazanim": "T.K.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Konuşma",
+   "ciftler": [
+    "Selam vermek = Konuşmaya başlamak",
+    "Konuyu söylemek = Ne anlatacağını belirtmek",
+    "Anlatmak = Düşüncelerini sıralamak",
+    "Teşekkür etmek = Konuşmayı bitirmek"
+   ]
+  },
+  {
+   "kazanim": "T.K.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Durum",
+   "ciftler": [
+    "Sınıfta söz almak = Parmak kaldırmak",
+    "Arkadaşla sohbet = Sırayla konuşmak",
+    "Telefonda konuşmak = Kendini tanıtmak",
+    "Büyüklerle konuşmak = Saygılı dil kullanmak"
+   ]
+  },
+  {
+   "kazanim": "T.K.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sıra",
+   "yonerge": "Bir konuşmanın sırasını düzenle.",
+   "sira": [
+    "Selam ver.",
+    "Konuyu söyle.",
+    "Düşüncelerini anlat.",
+    "Teşekkür et."
+   ]
+  },
+  {
+   "kazanim": "T.K.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Söz",
+   "yonerge": "Sınıfta söz almayı sırala.",
+   "sira": [
+    "Parmak kaldır.",
+    "Öğretmeninin izin vermesini bekle.",
+    "Açık ve anlaşılır konuş.",
+    "Sözünü bitirince otur."
+   ]
+  },
+  {
+   "kazanim": "T.K.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Parmak",
+   "metin": "Sınıfta konuşmak için [parmak] kaldırırız."
+  },
+  {
+   "kazanim": "T.K.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Selam",
+   "metin": "Konuşmaya [selam] vererek başlarız."
+  },
+  {
+   "kazanim": "T.K.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Teşekkür",
+   "metin": "Konuşmayı [teşekkür] ederek bitiririz."
+  },
+  {
+   "kazanim": "T.K.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "İçerik",
+   "ciftler": [
+    "Tatil anısı = Yaşanmış olay",
+    "Sevdiğim hayvan = Tanıtım",
+    "En sevdiğim oyun = Kurallar ve duygular",
+    "Ailem = Kişileri tanıtma"
+   ]
+  },
+  {
+   "kazanim": "T.K.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Destek",
+   "ciftler": [
+    "Örnek vermek = Anlatımı açar",
+    "Duygu söylemek = Samimiyet katar",
+    "Ayrıntı eklemek = Canlı anlatım",
+    "Sıra kullanmak = \"Önce, sonra, en sonunda\""
+   ]
+  },
+  {
+   "kazanim": "T.K.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Anı",
+   "yonerge": "Bir anıyı anlatma sırasını düzenle.",
+   "sira": [
+    "Ne zaman ve nerede olduğunu söyle.",
+    "Kimlerle olduğunu söyle.",
+    "Neler yaşandığını sırayla anlat.",
+    "Ne hissettiğini söyle."
+   ]
+  },
+  {
+   "kazanim": "T.K.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sıra",
+   "yonerge": "Sıralama kelimelerini sırala.",
+   "sira": [
+    "Önce",
+    "Sonra",
+    "Daha sonra",
+    "En sonunda"
+   ]
+  },
+  {
+   "kazanim": "T.K.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Anı",
+   "metin": "Yaşadığımız bir olayı anlatmaya [anı] anlatma denir."
+  },
+  {
+   "kazanim": "T.K.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Önce",
+   "metin": "Olayları sıralarken \"[önce|ilk önce], sonra, en sonunda\" kelimelerini kullanırız."
+  },
+  {
+   "kazanim": "T.K.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Duygu",
+   "metin": "Anlatırken [duygularımızı|duygularımız|duygu] da söyleriz."
+  },
+  {
+   "kazanim": "T.K.4.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kural",
+   "ciftler": [
+    "Sırayla konuşmak = Herkese söz hakkı",
+    "Uygun ses tonu = Ne bağırmak ne fısıldamak",
+    "Kibar kelimeler = Lütfen, teşekkürler",
+    "Göz teması = Dinleyene bakmak"
+   ]
+  },
+  {
+   "kazanim": "T.K.4.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Kelime",
+   "ciftler": [
+    "Lütfen = Rica ederken",
+    "Teşekkür ederim = Bir iyilik görünce",
+    "Özür dilerim = Hata yapınca",
+    "Afiyet olsun = Yemek yiyene"
+   ]
+  },
+  {
+   "kazanim": "T.K.4.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kibarlık",
+   "yonerge": "Bir şey isterken konuşma sırasını düzenle.",
+   "sira": [
+    "\"Lütfen\" de.",
+    "İsteğini açıkça söyle.",
+    "Cevabı bekle.",
+    "\"Teşekkür ederim\" de."
+   ]
+  },
+  {
+   "kazanim": "T.K.4.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Ses",
+   "yonerge": "Ses tonunu ortama göre en alçaktan en yükseğe sırala.",
+   "sira": [
+    "Kütüphane",
+    "Sınıf",
+    "Okul bahçesi"
+   ]
+  },
+  {
+   "kazanim": "T.K.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Lütfen",
+   "metin": "Bir şey isterken \"[lütfen]\" deriz."
+  },
+  {
+   "kazanim": "T.K.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Özür",
+   "metin": "Bir hata yapınca \"[özür dilerim|özür]\" deriz."
+  },
+  {
+   "kazanim": "T.K.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Sıra",
+   "metin": "Konuşurken [sırayla] konuşur, birbirimizin sözünü kesmeyiz."
+  },
+  {
+   "kazanim": "T.K.4.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Etken",
+   "ciftler": [
+    "Heyecan = Sesin titremesi",
+    "Hazırlıksızlık = Konuyu unutmak",
+    "Kalabalık = Çekingenlik",
+    "Prova = Kendine güven"
+   ]
+  },
+  {
+   "kazanim": "T.K.4.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çözüm",
+   "ciftler": [
+    "Heyecanlıysan = Derin nefes al",
+    "Unutursan = Not kartına bak",
+    "Çekiniyorsan = Bir arkadaşına bakarak başla",
+    "Hata yaparsan = Gülümse ve devam et"
+   ]
+  },
+  {
+   "kazanim": "T.K.4.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Heyecan",
+   "yonerge": "Heyecanı yenmenin adımlarını sırala.",
+   "sira": [
+    "Derin nefes al.",
+    "Konuşmanı önceden çalış.",
+    "Dinleyenlere gülümse.",
+    "Yavaş ve sakin başla."
+   ]
+  },
+  {
+   "kazanim": "T.K.4.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Hazırlık",
+   "yonerge": "Konuşmaya hazırlanmayı sırala.",
+   "sira": [
+    "Konuyu öğren.",
+    "Not kartı hazırla.",
+    "Aynanın karşısında çalış.",
+    "Sınıfta konuş."
+   ]
+  },
+  {
+   "kazanim": "T.K.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Nefes",
+   "metin": "Heyecanlanınca derin [nefes] alırız."
+  },
+  {
+   "kazanim": "T.K.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Prova",
+   "metin": "Konuşmayı önceden denemeye [prova] denir."
+  },
+  {
+   "kazanim": "T.K.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Not",
+   "metin": "Unutmamak için küçük [not] kartları kullanırız."
+  },
+  {
+   "kazanim": "T.K.4.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Değerlendirme",
+   "ciftler": [
+    "Sesim duyuldu mu? = Ses kontrolü",
+    "Konu anlaşıldı mı? = Açıklık kontrolü",
+    "Sırayla anlattım mı? = Düzen kontrolü",
+    "Kibar mıydım? = Kural kontrolü"
+   ]
+  },
+  {
+   "kazanim": "T.K.4.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Geri bildirim",
+   "ciftler": [
+    "Arkadaşımın önerisi = Gelişmeme yardım eder",
+    "Öğretmenimin yorumu = Yol gösterir",
+    "Kendi yorumum = Farkındalık",
+    "Ailemin görüşü = Destek"
+   ]
+  },
+  {
+   "kazanim": "T.K.4.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Değerlendir",
+   "yonerge": "Konuşmanı değerlendirmeyi sırala.",
+   "sira": [
+    "Konuşmanı hatırla.",
+    "Neleri iyi yaptığını söyle.",
+    "Neyi geliştireceğini bul.",
+    "Yeni bir hedef koy."
+   ]
+  },
+  {
+   "kazanim": "T.K.4.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Öneri",
+   "yonerge": "Arkadaşına öneri vermeyi sırala.",
+   "sira": [
+    "Önce güzel bir yönünü söyle.",
+    "Sonra bir öneri ver.",
+    "Kibar bir dil kullan.",
+    "Teşekkür et."
+   ]
+  },
+  {
+   "kazanim": "T.K.4.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Öneri",
+   "metin": "Arkadaşımıza [öneri] verirken kibar oluruz."
+  },
+  {
+   "kazanim": "T.K.4.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Geliştir",
+   "metin": "Değerlendirmede neyi [geliştireceğimizi|geliştirmek] buluruz."
+  },
+  {
+   "kazanim": "T.K.4.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Duyulmak",
+   "metin": "Konuşurken sesimizin [duyulduğundan|duyulması] emin oluruz."
+  },
+  {
+   "kazanim": "T.O.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Okuma",
+   "ciftler": [
+    "Sesli okuma = Sesimizi duyurarak okuma",
+    "Sessiz okuma = İçimizden okuma",
+    "Göz gezdirme = Hızlıca bakma",
+    "Tekrar okuma = Anlamadığını yeniden okuma"
+   ]
+  },
+  {
+   "kazanim": "T.O.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Hazırlık",
+   "ciftler": [
+    "Başlığa bakmak = Konuyu tahmin etmek",
+    "Resimlere bakmak = Olayı tahmin etmek",
+    "Amaç belirlemek = Neden okuduğunu bilmek",
+    "Rahat oturmak = Dikkati artırmak"
+   ]
+  },
+  {
+   "kazanim": "T.O.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Okuma sürecini sırala.",
+   "sira": [
+    "Başlığa ve resimlere bak.",
+    "Konuyu tahmin et.",
+    "Metni oku.",
+    "Ne anladığını anlat."
+   ]
+  },
+  {
+   "kazanim": "T.O.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kitap",
+   "yonerge": "Kütüphaneden kitap seçmeyi sırala.",
+   "sira": [
+    "İlgi alanını düşün.",
+    "Raflara bak.",
+    "Arka kapak yazısını oku.",
+    "Beğendiğin kitabı al."
+   ]
+  },
+  {
+   "kazanim": "T.O.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Sessiz",
+   "metin": "İçimizden yaptığımız okumaya [sessiz] okuma denir."
+  },
+  {
+   "kazanim": "T.O.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Başlık",
+   "metin": "Okumadan önce [başlığa|başlık] bakarak konuyu tahmin ederiz."
+  },
+  {
+   "kazanim": "T.O.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tekrar",
+   "metin": "Anlamadığımız yeri [tekrar] okuruz."
+  },
+  {
+   "kazanim": "T.O.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Eş anlam",
+   "ciftler": [
+    "Okul = Mektep",
+    "Cevap = Yanıt",
+    "Kırmızı = Al",
+    "Siyah = Kara"
+   ]
+  },
+  {
+   "kazanim": "T.O.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Zıt anlam",
+   "ciftler": [
+    "Büyük = Küçük",
+    "Sıcak = Soğuk",
+    "Uzun = Kısa",
+    "Mutlu = Üzgün"
+   ]
+  },
+  {
+   "kazanim": "T.O.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Okuduğundan anlam çıkarmayı sırala.",
+   "sira": [
+    "Metni oku.",
+    "Bilmediğin kelimeleri bul.",
+    "Anlamlarını öğren.",
+    "Metnin ne anlattığını söyle."
+   ]
+  },
+  {
+   "kazanim": "T.O.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Sözlük",
+   "yonerge": "Sözlükte kelime aramayı sırala.",
+   "sira": [
+    "Kelimenin ilk harfini bul.",
+    "İkinci harfe bak.",
+    "Kelimeyi bul.",
+    "Anlamını oku."
+   ]
+  },
+  {
+   "kazanim": "T.O.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Eş",
+   "metin": "Aynı anlamlı kelimelere [eş anlamlı|eşanlamlı] kelimeler denir."
+  },
+  {
+   "kazanim": "T.O.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Zıt",
+   "metin": "\"Sıcak\" kelimesinin zıt anlamlısı [soğuk] olur."
+  },
+  {
+   "kazanim": "T.O.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Sözlük",
+   "metin": "Bilmediğimiz kelimelerin anlamını [sözlükten|sözlük] öğreniriz."
+  },
+  {
+   "kazanim": "T.O.4.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Hikâye",
+   "ciftler": [
+    "Kahraman = Olayı yaşayan kişi",
+    "Mekân = Olayın geçtiği yer",
+    "Zaman = Olayın geçtiği vakit",
+    "Olay = Yaşananlar"
+   ]
+  },
+  {
+   "kazanim": "T.O.4.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Metin türü",
+   "ciftler": [
+    "Masal = Olağanüstü olaylar",
+    "Fabl = Hayvanların konuştuğu hikâye",
+    "Şiir = Dizelerden oluşan metin",
+    "Bilgilendirici metin = Bilgi veren yazı"
+   ]
+  },
+  {
+   "kazanim": "T.O.4.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Masal",
+   "yonerge": "Masal olaylarını sırala.",
+   "sira": [
+    "Bir varmış bir yokmuş, bir köyde bir çoban yaşarmış.",
+    "Bir gün kuzusu kaybolmuş.",
+    "Çoban ormanda kuzusunu aramış.",
+    "Sonunda kuzusunu bulup köye dönmüş."
+   ]
+  },
+  {
+   "kazanim": "T.O.4.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Bölüm",
+   "yonerge": "Bir metnin bölümlerini sırala.",
+   "sira": [
+    "Giriş",
+    "Gelişme",
+    "Sonuç"
+   ]
+  },
+  {
+   "kazanim": "T.O.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Fabl",
+   "metin": "Hayvanların konuştuğu ders veren hikâyelere [fabl] denir."
+  },
+  {
+   "kazanim": "T.O.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Masal",
+   "metin": "\"Bir varmış bir yokmuş\" diye başlayan anlatılara [masal] denir."
+  },
+  {
+   "kazanim": "T.O.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kahraman",
+   "metin": "Hikâyedeki olayları yaşayan kişiye [kahraman] denir."
+  },
+  {
+   "kazanim": "T.O.4.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Etken",
+   "ciftler": [
+    "Bilinmeyen kelime = Anlamayı zorlaştırır",
+    "Uzun cümle = Yavaş okumayı gerektirir",
+    "Resim = Anlamaya yardım eder",
+    "İlgi duyulan konu = Okumayı kolaylaştırır"
+   ]
+  },
+  {
+   "kazanim": "T.O.4.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çözüm",
+   "ciftler": [
+    "Anlamadığın kelime = Sözlüğe bak",
+    "Uzun cümle = Parçalara ayır",
+    "Dikkat dağılırsa = Kısa mola ver",
+    "Yorulursan = Okumayı bölerek sürdür"
+   ]
+  },
+  {
+   "kazanim": "T.O.4.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Zorluk",
+   "yonerge": "Okurken zorlanınca yapılacakları sırala.",
+   "sira": [
+    "Nerede zorlandığını bul.",
+    "O bölümü yeniden oku.",
+    "Gerekirse sözlüğe bak.",
+    "Okumaya devam et."
+   ]
+  },
+  {
+   "kazanim": "T.O.4.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Alışkanlık",
+   "yonerge": "Okuma alışkanlığı kazanmayı sırala.",
+   "sira": [
+    "Her gün okuma saati belirle.",
+    "Sevdiğin bir kitap seç.",
+    "Okuduklarını ailene anlat.",
+    "Okuma süreni artır."
+   ]
+  },
+  {
+   "kazanim": "T.O.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Sözlük",
+   "metin": "Anlamadığımız kelime için [sözlüğe|sözlük] bakarız."
+  },
+  {
+   "kazanim": "T.O.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Resim",
+   "metin": "Metindeki [resimler|resim] anlamaya yardım eder."
+  },
+  {
+   "kazanim": "T.O.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Alışkanlık",
+   "metin": "Her gün düzenli okumak okuma [alışkanlığı|alışkanlık] kazandırır."
+  },
+  {
+   "kazanim": "T.O.4.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Değerlendirme",
+   "ciftler": [
+    "Metni anladım mı? = Anlama kontrolü",
+    "Akıcı okudum mu? = Akıcılık kontrolü",
+    "Noktalamalara uydum mu? = Okuma kuralı",
+    "Okumaktan zevk aldım mı? = İlgi kontrolü"
+   ]
+  },
+  {
+   "kazanim": "T.O.4.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Okuma günlüğü",
+   "ciftler": [
+    "Kitabın adı = Başlık bilgisi",
+    "Yazarı = Kitabı yazan kişi",
+    "Beğendiğim yer = Kişisel yorum",
+    "Yeni kelimeler = Söz varlığı"
+   ]
+  },
+  {
+   "kazanim": "T.O.4.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Günlük",
+   "yonerge": "Okuma günlüğü doldurmayı sırala.",
+   "sira": [
+    "Kitabın adını ve yazarını yaz.",
+    "Konusunu kısaca yaz.",
+    "Beğendiğin bölümü yaz.",
+    "Yeni öğrendiğin kelimeleri ekle."
+   ]
+  },
+  {
+   "kazanim": "T.O.4.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Değerlendir",
+   "yonerge": "Okumanı değerlendirmeyi sırala.",
+   "sira": [
+    "Ne anladığını anlat.",
+    "Zorlandığın yeri söyle.",
+    "Bir dahaki sefere ne yapacağını düşün.",
+    "Yeni bir kitap seç."
+   ]
+  },
+  {
+   "kazanim": "T.O.4.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Yazar",
+   "metin": "Kitabı yazan kişiye [yazar] denir."
+  },
+  {
+   "kazanim": "T.O.4.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Günlük",
+   "metin": "Okuduğumuz kitapları kaydettiğimiz deftere okuma [günlüğü|günlük] denir."
+  },
+  {
+   "kazanim": "T.O.4.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Akıcı",
+   "metin": "Takılmadan ve anlamlı okumaya [akıcı] okuma denir."
+  },
+  {
+   "kazanim": "T.Y.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Yazma",
+   "ciftler": [
+    "Başlık = Yazının adı",
+    "Paragraf = Bir düşünceyi anlatan bölüm",
+    "Kenar boşluğu = Sayfa kenarında bırakılan boşluk",
+    "Okunaklı yazı = Herkesin okuyabileceği yazı"
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.1",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Araç",
+   "ciftler": [
+    "Kalem = Yazmak için",
+    "Silgi = Hataları düzeltmek için",
+    "Cetvel = Düz çizgi için",
+    "Defter = Yazıları toplamak için"
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Yazma",
+   "yonerge": "Yazma sırasını düzenle.",
+   "sira": [
+    "Konuyu belirle.",
+    "Ne yazacağını planla.",
+    "Yaz.",
+    "Okuyup hatalarını düzelt."
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.1",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Düzen",
+   "yonerge": "Sayfa düzenini sırala.",
+   "sira": [
+    "Başlığı ortaya yaz.",
+    "Bir satır boşluk bırak.",
+    "Paragrafa içeriden başla.",
+    "Kenar boşluklarına dikkat et."
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Başlık",
+   "metin": "Yazının adına [başlık] denir."
+  },
+  {
+   "kazanim": "T.Y.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Okunaklı",
+   "metin": "Yazımızı herkesin okuyabileceği gibi [okunaklı] yazarız."
+  },
+  {
+   "kazanim": "T.Y.4.1",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Paragraf",
+   "metin": "Paragrafa satırın biraz [içinden|içeriden] başlarız."
+  },
+  {
+   "kazanim": "T.Y.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "İçerik",
+   "ciftler": [
+    "Anı = Yaşanmış olay",
+    "Mektup = Birine yazılan yazı",
+    "Davetiye = Bir etkinliğe çağrı",
+    "Tarif = Yemeğin yapılışı"
+   ]
+  },
+  {
+   "kazanim": "T.Y4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "İçerik",
+   "ciftler": [
+    "Anı = Yaşanmış olay",
+    "Mektup = Birine yazılan yazı",
+    "Davetiye = Bir etkinliğe çağrı",
+    "Tarif = Yemeğin yapılışı"
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Destek",
+   "ciftler": [
+    "Ayrıntı = Anlatımı zenginleştirir",
+    "Duygu = Okura samimiyet verir",
+    "Örnek = Düşünceyi açar",
+    "Betimleme = Gözde canlandırır"
+   ]
+  },
+  {
+   "kazanim": "T.Y4.2",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Destek",
+   "ciftler": [
+    "Ayrıntı = Anlatımı zenginleştirir",
+    "Duygu = Okura samimiyet verir",
+    "Örnek = Düşünceyi açar",
+    "Betimleme = Gözde canlandırır"
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Davetiye",
+   "yonerge": "Davetiye yazmayı sırala.",
+   "sira": [
+    "Kimi davet ettiğini yaz.",
+    "Etkinliğin adını yaz.",
+    "Yer, gün ve saati belirt.",
+    "Adını yazarak bitir."
+   ]
+  },
+  {
+   "kazanim": "T.Y4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Davetiye",
+   "yonerge": "Davetiye yazmayı sırala.",
+   "sira": [
+    "Kimi davet ettiğini yaz.",
+    "Etkinliğin adını yaz.",
+    "Yer, gün ve saati belirt.",
+    "Adını yazarak bitir."
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Tarif",
+   "yonerge": "Ayran tarifini sırala.",
+   "sira": [
+    "Yoğurdu kaba koy.",
+    "Üzerine su ekle.",
+    "Biraz tuz ekle.",
+    "Çırpıp bardağa doldur."
+   ]
+  },
+  {
+   "kazanim": "T.Y4.2",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Tarif",
+   "yonerge": "Ayran tarifini sırala.",
+   "sira": [
+    "Yoğurdu kaba koy.",
+    "Üzerine su ekle.",
+    "Biraz tuz ekle.",
+    "Çırpıp bardağa doldur."
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Davetiye",
+   "metin": "Birini bir etkinliğe çağırmak için yazılan karta [davetiye] denir."
+  },
+  {
+   "kazanim": "T.Y4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Davetiye",
+   "metin": "Birini bir etkinliğe çağırmak için yazılan karta [davetiye] denir."
+  },
+  {
+   "kazanim": "T.Y.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tarif",
+   "metin": "Bir yemeğin yapılışını anlatan yazıya [tarif] denir."
+  },
+  {
+   "kazanim": "T.Y4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Tarif",
+   "metin": "Bir yemeğin yapılışını anlatan yazıya [tarif] denir."
+  },
+  {
+   "kazanim": "T.Y.4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Betimleme",
+   "metin": "Bir yeri gözde canlanacak biçimde anlatmaya [betimleme] denir."
+  },
+  {
+   "kazanim": "T.Y4.2",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Betimleme",
+   "metin": "Bir yeri gözde canlanacak biçimde anlatmaya [betimleme] denir."
+  },
+  {
+   "kazanim": "T.Y.4.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Noktalama",
+   "ciftler": [
+    "Nokta = Cümle sonuna",
+    "Soru işareti = Soru cümlesinin sonuna",
+    "Ünlem işareti = Seslenme ve coşkuya",
+    "Virgül = Sıralanan kelimelerin arasına"
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.3",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Büyük harf",
+   "ciftler": [
+    "Cümle başı = Bugün hava güzel.",
+    "Kişi adı = Ayşe",
+    "Şehir adı = İzmir",
+    "Ülke adı = Türkiye gibi büyük harfle başlar"
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Kurallar",
+   "yonerge": "Bir cümleyi doğru yazmanın adımlarını sırala.",
+   "sira": [
+    "Cümleye büyük harfle başla.",
+    "Kelimeleri doğru yaz.",
+    "Kelimeler arasında boşluk bırak.",
+    "Uygun noktalama işaretini koy."
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.3",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Düzelt",
+   "yonerge": "\"ali ankaraya gitti\" cümlesini düzeltmeyi sırala.",
+   "sira": [
+    "Cümle başını büyük yaz: Ali",
+    "Şehir adını büyük yaz: Ankara",
+    "Özel ada gelen eki kesme ile ayır: Ankara’ya",
+    "Sonuna nokta koy."
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Soru",
+   "metin": "Soru cümlesinin sonuna [soru işareti|soru] konur."
+  },
+  {
+   "kazanim": "T.Y.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Büyük",
+   "metin": "Kişi adları [büyük] harfle başlar."
+  },
+  {
+   "kazanim": "T.Y.4.3",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Nokta",
+   "metin": "Cümle sonuna [nokta] konur."
+  },
+  {
+   "kazanim": "T.Y.4.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Etken",
+   "ciftler": [
+    "Plan yapmamak = Yazının dağınık olması",
+    "Acele etmek = Yazım hataları",
+    "Sessiz ortam = Odaklanmayı artırır",
+    "Örnek okumak = Fikir verir"
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.4",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Çözüm",
+   "ciftler": [
+    "Fikir bulamıyorsan = Resimlere bak ya da soru sor",
+    "Hata yaptıysan = Silip düzelt",
+    "Yorulduysan = Kısa mola ver",
+    "Kelime bulamıyorsan = Sözlüğe bak"
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Plan",
+   "yonerge": "Yazmadan önce plan yapmayı sırala.",
+   "sira": [
+    "Konuyu düşün.",
+    "Aklına gelenleri kısa kısa yaz.",
+    "Bunları sıraya koy.",
+    "Yazmaya başla."
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.4",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Düzeltme",
+   "yonerge": "Yazıyı gözden geçirmeyi sırala.",
+   "sira": [
+    "Yazını sesli oku.",
+    "Eksik kelime var mı bak.",
+    "Yazım hatalarını düzelt.",
+    "Temize çek."
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Plan",
+   "metin": "Yazmadan önce [plan] yaparız."
+  },
+  {
+   "kazanim": "T.Y.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Temize",
+   "metin": "Düzelttiğimiz yazıyı [temize] çekeriz."
+  },
+  {
+   "kazanim": "T.Y.4.4",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Acele",
+   "metin": "[Acele] edersek hata yapabiliriz."
+  },
+  {
+   "kazanim": "T.Y.4.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Değerlendirme",
+   "ciftler": [
+    "Başlık uygun mu? = Başlık kontrolü",
+    "Noktalama doğru mu? = Kural kontrolü",
+    "Olaylar sıralı mı? = Düzen kontrolü",
+    "Okunaklı mı? = Yazı kontrolü"
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.5",
+   "sinif": 4,
+   "tur": "PAIRS",
+   "baslik": "Paylaşma",
+   "ciftler": [
+    "Sınıf panosu = Yazıları sergilemek",
+    "Okul dergisi = Yazı yayımlamak",
+    "Aile = Yazıyı evde okumak",
+    "Arkadaş = Görüş almak"
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Değerlendir",
+   "yonerge": "Yazını değerlendirmeyi sırala.",
+   "sira": [
+    "Yazını baştan sona oku.",
+    "Kontrol listesini doldur.",
+    "Hataları düzelt.",
+    "Yazını paylaş."
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.5",
+   "sinif": 4,
+   "tur": "SEQUENCE",
+   "baslik": "Pano",
+   "yonerge": "Sınıf panosuna yazı asmayı sırala.",
+   "sira": [
+    "Yazını temize çek.",
+    "Uygun bir resim çiz.",
+    "Adını yaz.",
+    "Panoya as."
+   ]
+  },
+  {
+   "kazanim": "T.Y.4.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Kontrol",
+   "metin": "Yazımızı [kontrol] listesiyle değerlendiririz."
+  },
+  {
+   "kazanim": "T.Y.4.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Pano",
+   "metin": "Yazılarımızı sınıf [panosunda|panosu|pano] sergileyebiliriz."
+  },
+  {
+   "kazanim": "T.Y.4.5",
+   "sinif": 4,
+   "tur": "CLOZE",
+   "baslik": "Paylaş",
+   "metin": "Yazımızı ailemizle ve arkadaşlarımızla [paylaşabiliriz|paylaşırız]."
+  }
+ ]
+}

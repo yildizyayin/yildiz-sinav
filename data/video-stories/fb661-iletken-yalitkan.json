@@ -1,0 +1,216 @@
+{
+  "id": "vstory_fb661_iletken",
+  "outcomeCode": "FB.6.6.1",
+  "gradeLevel": 6,
+  "title": "Ampul Yanacak mı?",
+  "summary": "Ela ile Kaan devrenin açık uçlarına sırayla anahtar, silgi, kurşun kalem ucu ve tahta çubuk bağlıyor. Maddelerin elektriği iletme durumunu deneyle gösteriyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Ampul Yanacak mı?",
+        "media": "/video-hikaye/fb661/s1.mp4",
+        "poster": "/video-hikaye/fb661/s1.jpg",
+        "duration": 15.4,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence devreye metal anahtar bağlanınca ampul yanar mı?",
+          "options": [
+            {
+              "id": "yes",
+              "text": "Yanar, metal iletkendir",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "no",
+              "text": "Yanmaz",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb661/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb661/s2a.mp4",
+        "poster": "/video-hikaye/fb661/s2a.jpg",
+        "duration": 12.4,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb661/s2b.mp4",
+        "poster": "/video-hikaye/fb661/s2b.jpg",
+        "duration": 11.2,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb661/s3.mp4",
+        "poster": "/video-hikaye/fb661/s3.jpg",
+        "duration": 31.2,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.3,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Hangisi elektriği iyi iletir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Silgi"
+                },
+                {
+                  "key": "B",
+                  "text": "Plastik cetvel"
+                },
+                {
+                  "key": "C",
+                  "text": "Bakır tel"
+                },
+                {
+                  "key": "D",
+                  "text": "Tahta çubuk"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Bakır tel",
+            "explain": "Bakır gibi metaller elektriği iyi iletir.",
+            "voice": "/video-hikaye/fb661/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb661/ses/x-c1-15709a09d54e.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 11.8,
+            "rewindTo": 4.5,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Elektriği iletmeyen maddelere elektrik [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "yalıtkanı",
+                    "yalıtkan"
+                  ]
+                }
+              }
+            },
+            "show": "yalıtkanı",
+            "explain": "Plastik, tahta, cam elektrik yalıtkanıdır.",
+            "voice": "/video-hikaye/fb661/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb661/ses/x-c2-c1e8bcf9aef0.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 17.9,
+            "rewindTo": 11.6,
+            "kind": "CHOICE",
+            "prompt": "Kurşun kalemin ucu (grafit) bağlanınca ampul yandı. Bu ne gösterir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Grafit yalıtkandır"
+                },
+                {
+                  "key": "B",
+                  "text": "Grafit iletkendir"
+                },
+                {
+                  "key": "C",
+                  "text": "Ampul bozuktur"
+                },
+                {
+                  "key": "D",
+                  "text": "Pil bitmiştir"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Grafit iletkendir",
+            "explain": "Grafit metal olmadığı hâlde elektriği iletir.",
+            "voice": "/video-hikaye/fb661/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb661/ses/x-c3-dc018de2d9db.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 30.2,
+            "rewindTo": 23.3,
+            "kind": "CHOICE",
+            "prompt": "Elektrik kablolarının dışı neden plastikle kaplıdır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Güzel görünsün diye"
+                },
+                {
+                  "key": "B",
+                  "text": "Plastik yalıtkan olduğu için, çarpılmayı önler"
+                },
+                {
+                  "key": "C",
+                  "text": "Kablo ısınsın diye"
+                },
+                {
+                  "key": "D",
+                  "text": "Ağır olsun diye"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Plastik yalıtkan olduğu için, çarpılmayı önler",
+            "explain": "Plastik yalıtkandır; bizi elektrik çarpmasından korur.",
+            "voice": "/video-hikaye/fb661/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb661/ses/x-c4-842a8fbe4c84.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb661/s4.mp4",
+        "poster": "/video-hikaye/fb661/s4.jpg",
+        "duration": 21.6,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

@@ -1,0 +1,1228 @@
+{
+ "paket": "7. sınıf Din Kültürü ve Ahlak Bilgisi · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "DKAB.7.1.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Büyük melekler",
+   "ciftler": [
+    "Cebrail = Vahiy getiren melek",
+    "Mikail = Tabiat olaylarıyla görevli melek",
+    "İsrafil = Sur’a üfleyecek melek",
+    "Azrail = Ölüm meleği"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Diğer",
+   "ciftler": [
+    "Kirâmen Kâtibîn = İnsanların yaptıklarını yazan melekler",
+    "Münker ve Nekir = Kabirde soru soran melekler",
+    "Hafaza melekleri = İnsanları koruyan melekler",
+    "Hamele-i Arş = Arşı taşıyan melekler"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Melekleri sınıflandırmanın adımlarını sırala.",
+   "sira": [
+    "Melekleri listele.",
+    "Görevlerini yaz.",
+    "Görevlerine göre grupla.",
+    "Bir tablo hazırla."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Görev",
+   "yonerge": "İnsan hayatıyla ilgili meleklerin görevlerini hayat sırasına göre düzenle.",
+   "sira": [
+    "Hafaza melekleri hayat boyu korur.",
+    "Kirâmen Kâtibîn yapılanları yazar.",
+    "Azrail ruhu alır.",
+    "Münker ve Nekir kabirde sorar."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Vahiy",
+   "metin": "Vahiy meleği [Cebrail] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.7.1.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Sur",
+   "metin": "Kıyamette Sur’a üfleyecek melek [İsrafil] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.7.1.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Yazıcı",
+   "metin": "İnsanların yaptıklarını yazan meleklere Kirâmen [Kâtibîn|Katibin] denir."
+  },
+  {
+   "kazanim": "DKAB.7.1.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Aşama",
+   "ciftler": [
+    "Berzah = Kabir hayatı",
+    "Kıyamet = Dünyanın sonu",
+    "Ba’s = Yeniden diriliş",
+    "Haşir = Toplanma"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Aşama 2",
+   "ciftler": [
+    "Mizan = Amellerin tartılması",
+    "Hesap = Yapılanların sorulması",
+    "Sırat = Cehennem üzerindeki köprü",
+    "Cennet = Mükâfat yurdu"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Aşamalar",
+   "yonerge": "Ahiret hayatının aşamalarını sırala.",
+   "sira": [
+    "Ölüm",
+    "Kabir hayatı",
+    "Kıyamet",
+    "Yeniden diriliş",
+    "Haşir",
+    "Hesap ve mizan"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Çözümleme",
+   "yonerge": "Ahiret aşamalarını çözümlemenin adımlarını sırala.",
+   "sira": [
+    "Aşamaları listele.",
+    "Her aşamanın anlamını yaz.",
+    "Sırasını belirle.",
+    "Bir zaman çizelgesi oluştur."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Berzah",
+   "metin": "Ölümden kıyamete kadar geçen kabir hayatına [berzah] denir."
+  },
+  {
+   "kazanim": "DKAB.7.1.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Mizan",
+   "metin": "Amellerin tartılmasına [mizan] denir."
+  },
+  {
+   "kazanim": "DKAB.7.1.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Haşir",
+   "metin": "İnsanların diriltildikten sonra bir yerde toplanmasına [haşir] denir."
+  },
+  {
+   "kazanim": "DKAB.7.1.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Kirâmen Kâtibîn inancı = Davranışlarına dikkat etmek",
+    "Hesap inancı = Sorumluluk bilinci",
+    "Ahiret inancı = Umut ve teselli",
+    "Mizan inancı = İyilik yapmaya istek"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Davranış",
+   "ciftler": [
+    "Kimse görmese de doğru olmak = Ahiret inancının etkisi",
+    "Kul hakkı yememek = Hesap bilinci",
+    "Haksızlığa uğrayınca umutsuzluğa düşmemek = Adaletin ahirette tamamlanacağı inancı",
+    "Zamanı iyi kullanmak = Hayatın sınırlı olduğunu bilmek"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Düşünme",
+   "yonerge": "İnancın davranışa etkisini düşünmeyi sırala.",
+   "sira": [
+    "Bir inanç esası seç.",
+    "Bu inancın ne anlattığını yaz.",
+    "İnsan davranışına etkisini düşün.",
+    "Kendi hayatından örnek ver."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Sorumluluk",
+   "yonerge": "Sorumluluk bilincinin gelişimini sırala.",
+   "sira": [
+    "Yaptıklarımın kaydedildiğini bilirim.",
+    "Hesap vereceğimi düşünürüm.",
+    "Davranışlarıma dikkat ederim.",
+    "İyilik yapmaya çalışırım."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Kul",
+   "metin": "Başkasının hakkına [kul] hakkı denir ve ahirette hesabı sorulur."
+  },
+  {
+   "kazanim": "DKAB.7.1.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Umut",
+   "metin": "Ahiret inancı insana [umut] verir."
+  },
+  {
+   "kazanim": "DKAB.7.1.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Sorumluluk",
+   "metin": "Hesap inancı insanda [sorumluluk] bilinci geliştirir."
+  },
+  {
+   "kazanim": "DKAB.7.1.4",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Nâs",
+   "ciftler": [
+    "Kul eûzü bi-rabbi’n-nâs = De ki: İnsanların Rabbine sığınırım",
+    "Meliki’n-nâs = İnsanların Melik’ine",
+    "İlâhi’n-nâs = İnsanların İlahına",
+    "Mine’l-cinneti ve’n-nâs = Cinlerden ve insanlardan"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.4",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Nâs = İnsanlar",
+    "Ayet sayısı = 6",
+    "Vesvese = Kötü düşünceye sevk",
+    "Hannâs = Sinsi"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.4",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Nâs suresinin anlamını sırala.",
+   "sira": [
+    "De ki: İnsanların Rabbine sığınırım.",
+    "İnsanların Melik’ine.",
+    "İnsanların İlahına.",
+    "O sinsi vesvesecinin şerrinden.",
+    "O ki insanların göğüslerine vesvese verir.",
+    "Cinlerden ve insanlardan."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.4",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Nâs suresini okuma sırasına göre düzenle.",
+   "sira": [
+    "Kul eûzü bi-rabbi’n-nâs",
+    "Meliki’n-nâs",
+    "İlâhi’n-nâs",
+    "Min şerri’l-vesvâsi’l-hannâs",
+    "Ellezî yuvesvisu fî sudûri’n-nâs",
+    "Mine’l-cinneti ve’n-nâs"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.1.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Ayet",
+   "metin": "Nâs suresi [6|altı] ayettir."
+  },
+  {
+   "kazanim": "DKAB.7.1.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Son",
+   "metin": "Kur’an-ı Kerim’in son suresi [Nâs|Nas] suresidir."
+  },
+  {
+   "kazanim": "DKAB.7.1.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Anlam",
+   "metin": "\"Nâs\" kelimesi [insanlar] anlamına gelir."
+  },
+  {
+   "kazanim": "DKAB.7.2.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Hac",
+   "ciftler": [
+    "İhram = Hac ve umreye özel giysi ve hâl",
+    "Vakfe = Arafat’ta belli süre bulunmak",
+    "Tavaf = Kâbe’nin etrafında dönmek",
+    "Sa’y = Safa ile Merve arasında gidip gelmek"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Fark",
+   "ciftler": [
+    "Hac = Belli günlerde yapılır",
+    "Umre = Yılın her zamanı yapılabilir",
+    "Hac farzı = Ömürde bir kez",
+    "Arafat vakfesi = Haccın olmazsa olmazı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Hac",
+   "yonerge": "Haccın ana aşamalarını sırala.",
+   "sira": [
+    "İhrama girilir.",
+    "Arafat’ta vakfe yapılır.",
+    "Müzdelife’de vakfe yapılır.",
+    "Mina’da şeytan taşlanır.",
+    "Ziyaret tavafı yapılır."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Umre",
+   "yonerge": "Umrenin aşamalarını sırala.",
+   "sira": [
+    "İhrama girilir.",
+    "Kâbe tavaf edilir.",
+    "Safa ile Merve arasında sa’y yapılır.",
+    "Saçlar tıraş edilir ya da kısaltılır."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Tavaf",
+   "metin": "Kâbe’nin etrafında yedi kez dönmeye [tavaf] denir."
+  },
+  {
+   "kazanim": "DKAB.7.2.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Arafat",
+   "metin": "Haccın en önemli rüknü [Arafat’ta|Arafat] vakfedir."
+  },
+  {
+   "kazanim": "DKAB.7.2.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Sa’y",
+   "metin": "Safa ile Merve arasında gidip gelmeye [sa’y|say] denir."
+  },
+  {
+   "kazanim": "DKAB.7.2.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kurban",
+   "ciftler": [
+    "Kurban = Allah’a yakınlaşmak için kesilen hayvan",
+    "Kurban Bayramı = Zilhicce ayının 10’u ile başlar",
+    "Hz. İbrahim ve Hz. İsmail = Kurbanın tarihî kökeni",
+    "Teşrik tekbirleri = Bayram boyunca farz namazlardan sonra"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Hayvan",
+   "ciftler": [
+    "Koyun ve keçi = Bir kişi adına",
+    "Sığır = İki yaşını doldurmuş olmalı",
+    "Deve = Beş yaşını doldurmuş olmalı",
+    "Yaş şartı = Koyun keçide bir yaş"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Paylaşım",
+   "yonerge": "Kurban etinin paylaşımını sırala.",
+   "sira": [
+    "Kurban kesilir.",
+    "Et üç bölüme ayrılır.",
+    "Bir bölüm ihtiyaç sahiplerine verilir.",
+    "Bir bölüm akrabalara, bir bölüm aileye ayrılır."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Bayram",
+   "yonerge": "Kurban Bayramı’nın ilk gününü sırala.",
+   "sira": [
+    "Bayram namazı kılınır.",
+    "Kurban kesilir.",
+    "Etler paylaştırılır.",
+    "Akraba ve büyükler ziyaret edilir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Kurban",
+   "metin": "Allah’a yakınlaşmak amacıyla kesilen hayvana [kurban] denir."
+  },
+  {
+   "kazanim": "DKAB.7.2.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Ortak",
+   "metin": "Büyükbaş bir kurbana en fazla [yedi|7] kişi ortak olabilir."
+  },
+  {
+   "kazanim": "DKAB.7.2.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "İbrahim",
+   "metin": "Kurbanın tarihi Hz. [İbrahim] ve oğlu Hz. İsmail’e dayanır."
+  },
+  {
+   "kazanim": "DKAB.7.2.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kültür",
+   "ciftler": [
+    "Hacı = Haccını yapmış kişiye verilen unvan",
+    "Zemzem ve hurma = Hacdan getirilen hediyeler",
+    "Hacı uğurlama = Akraba ve komşuların katıldığı gelenek",
+    "Bayramlaşma = Kurban Bayramı’nda ziyaretler"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Yansıma",
+   "ciftler": [
+    "Kurban derileri = Hayır kurumlarına bağışlanır",
+    "Komşuya et ikramı = Paylaşma geleneği",
+    "Kına gecesi benzeri hacı karşılama = Kutlama",
+    "Bayram harçlığı = Çocukları sevindirme"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Kültüre yansımaları gözlemleyerek tahmin yürütmeyi sırala.",
+   "sira": [
+    "Çevrende hac ve kurbanla ilgili gelenekleri gözlemle.",
+    "Büyüklerine sor.",
+    "Geleneklerin anlamını düşün.",
+    "İbadetin kültüre etkisini tahmin et."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Hacı",
+   "yonerge": "Hacı uğurlama ve karşılama geleneğini sırala.",
+   "sira": [
+    "Hacı adayı helalleşir.",
+    "Akraba ve komşular uğurlar.",
+    "Hacdan dönüşte karşılanır.",
+    "Zemzem ve hurma ikram edilir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Zemzem",
+   "metin": "Hacdan getirilen kutsal suya [zemzem] denir."
+  },
+  {
+   "kazanim": "DKAB.7.2.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Hacı",
+   "metin": "Haccını yapan kişiye [hacı] denir."
+  },
+  {
+   "kazanim": "DKAB.7.2.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Paylaşma",
+   "metin": "Kurban Bayramı’nda etin [paylaşılması|paylaşma] dayanışmayı güçlendirir."
+  },
+  {
+   "kazanim": "DKAB.7.2.4",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kâfirun",
+   "ciftler": [
+    "Kul yâ eyyühe’l-kâfirûn = De ki: Ey kâfirler!",
+    "Lâ a‘büdü mâ ta‘büdûn = Ben sizin taptıklarınıza tapmam",
+    "Ve lâ ene âbidün mâ abedtüm = Ben de sizin taptıklarınıza tapacak değilim",
+    "Leküm dînüküm ve liye dîn = Sizin dininiz size, benim dinim banadır"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.4",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Ayet sayısı = 6",
+    "Konusu = İnançta kararlılık",
+    "Mesaj = Din konusunda zorlama olmaması",
+    "İndiği yer = Mekke"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.4",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Kâfirun suresinin anlamını sırala.",
+   "sira": [
+    "De ki: Ey kâfirler!",
+    "Ben sizin taptıklarınıza tapmam.",
+    "Siz de benim taptığıma tapmazsınız.",
+    "Ben de sizin taptıklarınıza tapacak değilim.",
+    "Sizin dininiz size, benim dinim banadır."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.4",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Yorum",
+   "yonerge": "Surenin mesajını yorumlamanın adımlarını sırala.",
+   "sira": [
+    "Surenin indiği ortamı öğren.",
+    "Ayetlerin anlamını oku.",
+    "Ana mesajı belirle.",
+    "Günümüz için çıkarım yap."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.2.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Son ayet",
+   "metin": "\"Sizin dininiz size, benim dinim [banadır|bana].\""
+  },
+  {
+   "kazanim": "DKAB.7.2.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Ayet",
+   "metin": "Kâfirun suresi [6|altı] ayettir."
+  },
+  {
+   "kazanim": "DKAB.7.2.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Yer",
+   "metin": "Kâfirun suresi [Mekke’de|Mekke] inmiştir."
+  },
+  {
+   "kazanim": "DKAB.7.3.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Sebep",
+   "ciftler": [
+    "Dil ve anlama farkları = Ayetlerin farklı anlaşılması",
+    "Hadislerin ulaşması = Farklı rivayetler",
+    "Coğrafya ve kültür = Farklı uygulamalar",
+    "İnsanın düşünme farklılığı = Farklı yorumlar"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Yorum = Dinin anlaşılma biçimi",
+    "İçtihat = Bilginlerin hüküm çıkarma çabası",
+    "Mezhep = Düşünce ya da uygulama okulu",
+    "Hoşgörü = Farklılıklara saygı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgulama",
+   "yonerge": "Yorum farklılıklarının sebeplerini sorgulamayı sırala.",
+   "sira": [
+    "Bir yorum farklılığı örneği seç.",
+    "Farklılığın kaynağını araştır.",
+    "Dil, kültür ya da rivayet etkisini belirle.",
+    "Farklılığa nasıl yaklaşılacağını tartış."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Tutum",
+   "yonerge": "Yorum farklılıklarına yaklaşımı sırala.",
+   "sira": [
+    "Farklılığı fark ederim.",
+    "Sebebini anlamaya çalışırım.",
+    "Saygı gösteririm.",
+    "Ortak noktaları öne çıkarırım."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "İçtihat",
+   "metin": "Bilginlerin dinî konularda hüküm çıkarma çabasına [içtihat] denir."
+  },
+  {
+   "kazanim": "DKAB.7.3.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Mezhep",
+   "metin": "Dinî yorumlardan oluşan düşünce ve uygulama okuluna [mezhep] denir."
+  },
+  {
+   "kazanim": "DKAB.7.3.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Zenginlik",
+   "metin": "Yorum farklılıkları bir [zenginliktir|zenginlik] olarak da görülebilir."
+  },
+  {
+   "kazanim": "DKAB.7.3.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "İtikadi",
+   "ciftler": [
+    "Maturidilik = Ebu Mansur el-Maturidi",
+    "Eş’arilik = Ebu’l-Hasan el-Eş’ari",
+    "İtikadi mezhep = İnanç konularındaki yorum",
+    "Selefiyye = İlk nesillerin anlayışını esas alan yorum"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Fıkhi",
+   "ciftler": [
+    "Hanefilik = Ebu Hanife",
+    "Şafiilik = İmam Şafii",
+    "Malikilik = İmam Malik",
+    "Hanbelilik = Ahmed bin Hanbel"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Yorum biçimlerini sınıflandırmanın adımlarını sırala.",
+   "sira": [
+    "Yorumları listele.",
+    "İnançla ilgili olanları ayır.",
+    "İbadet ve uygulamayla ilgili olanları ayır.",
+    "Tasavvufi yorumları ayrı grupla."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Türler",
+   "yonerge": "Yorum biçimlerini alanlarına göre sırala.",
+   "sira": [
+    "İtikadi: inanç",
+    "Fıkhi: ibadet ve muamelat",
+    "Tasavvufi: manevi ve ahlaki yön"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Hanefi",
+   "metin": "Türkiye’de yaygın fıkhi mezhep [Hanefilik|Hanefi] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.7.3.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Maturidi",
+   "metin": "Türkiye’de yaygın itikadi mezhep [Maturidilik|Maturidi] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.7.3.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Fıkıh",
+   "metin": "İbadet ve günlük hayatla ilgili yorumlara [fıkhi|fıkhî] yorum denir."
+  },
+  {
+   "kazanim": "DKAB.7.3.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Mutasavvıf",
+   "ciftler": [
+    "Ahmet Yesevi = Divan-ı Hikmet",
+    "Mevlana = Mesnevi",
+    "Yunus Emre = Halk dilinde tasavvufi şiir",
+    "Hacı Bayram Veli = Ankara’da yaşayan mutasavvıf"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Tasavvuf = Dinin manevi ve ahlaki yönü",
+    "Tarikat = Tasavvuf yolu",
+    "Mürşit = Yol gösteren rehber",
+    "Tekke = Tasavvufi eğitim yeri"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Çözümleme",
+   "yonerge": "Bir tasavvufi yorumu çözümlemenin adımlarını sırala.",
+   "sira": [
+    "Bir mutasavvıf seç.",
+    "Eserini ve fikirlerini araştır.",
+    "Öne çıkan değerleri bul.",
+    "Kültürümüze etkisini açıkla."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Mutasavvıfları yaşadıkları döneme göre sırala.",
+   "sira": [
+    "Ahmet Yesevi",
+    "Mevlana",
+    "Yunus Emre",
+    "Hacı Bayram Veli"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Mesnevi",
+   "metin": "Mesnevi’nin yazarı [Mevlana] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.7.3.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Hikmet",
+   "metin": "Divan-ı Hikmet’in yazarı Ahmet [Yesevi] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.7.3.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Tasavvuf",
+   "metin": "Dinin manevi ve ahlaki yönünü esas alan yoruma [tasavvuf] denir."
+  },
+  {
+   "kazanim": "DKAB.7.3.4",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Cem = Alevi-Bektaşi ibadet ve toplantısı",
+    "Cemevi = Cemin yapıldığı yer",
+    "Dede = Cemi yöneten kişi",
+    "Semah = Cemde ritmik dönüş"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.4",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kavram 2",
+   "ciftler": [
+    "Musahiplik = Manevi kardeşlik",
+    "Hacı Bektaş Veli = Makalat’ın yazarı",
+    "Dört kapı kırk makam = Manevi olgunluk yolu",
+    "Gülbank = Cemde okunan dua"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.4",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Alevilik-Bektaşilik hakkında bilgi toplamanın adımlarını sırala.",
+   "sira": [
+    "Temel kavramları listele.",
+    "Güvenilir kaynaklardan anlamlarını araştır.",
+    "Cem erkânı hakkında bilgi topla.",
+    "Öğrendiklerini saygılı bir dille paylaş."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.4",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Dört kapı",
+   "yonerge": "Dört kapıyı sırala.",
+   "sira": [
+    "Şeriat",
+    "Tarikat",
+    "Marifet",
+    "Hakikat"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.3.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Cemevi",
+   "metin": "Cem törenlerinin yapıldığı yere [cemevi] denir."
+  },
+  {
+   "kazanim": "DKAB.7.3.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Makalat",
+   "metin": "Makalat’ın yazarı Hacı Bektaş [Veli] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.7.3.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Musahip",
+   "metin": "Manevi kardeşlik bağına [musahiplik] denir."
+  },
+  {
+   "kazanim": "DKAB.7.4.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Olay",
+   "ciftler": [
+    "610 = İlk vahiy",
+    "Gizli davet = İlk üç yıl",
+    "Habeşistan’a hicret = 615",
+    "Hüzün yılı = 619, Hz. Hatice ve Ebu Talip’in vefatı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kişi",
+   "ciftler": [
+    "Hz. Hatice = İlk Müslüman kadın",
+    "Hz. Ebubekir = İlk Müslüman erkeklerden",
+    "Hz. Ali = İlk Müslüman çocuk",
+    "Hz. Zeyd = İlk Müslüman azatlı köle"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Mekke dönemindeki olayları sırala.",
+   "sira": [
+    "İlk vahiy",
+    "Gizli davet",
+    "Açık davet",
+    "Habeşistan’a hicret",
+    "Hüzün yılı",
+    "Hicret"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Boykot",
+   "yonerge": "Boykot olayını sırala.",
+   "sira": [
+    "Müşrikler Müslümanlarla ilişkiyi kesti.",
+    "Müslümanlar bir vadiye sıkıştı.",
+    "Üç yıl açlık ve sıkıntı çekildi.",
+    "Boykot kaldırıldı."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "İlk",
+   "metin": "İlk Müslüman kadın Hz. [Hatice] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.7.4.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Hüzün",
+   "metin": "Hz. Hatice ve Ebu Talip’in vefat ettiği yıla [Hüzün] yılı denir."
+  },
+  {
+   "kazanim": "DKAB.7.4.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Habeş",
+   "metin": "Müslümanların ilk hicreti [Habeşistan’a|Habeşistan] yapılmıştır."
+  },
+  {
+   "kazanim": "DKAB.7.4.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Hicret",
+   "ciftler": [
+    "Hicret = Mekke’den Medine’ye göç",
+    "622 = Hicret yılı",
+    "Sevr Mağarası = Peygamberimizin saklandığı mağara",
+    "Kuba Mescidi = İlk mescit"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Muhacir = Mekke’den göç eden Müslümanlar",
+    "Ensar = Medineli yardımcı Müslümanlar",
+    "Akabe biatları = Medinelilerle yapılan sözleşmeler",
+    "Yesrib = Medine’nin eski adı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Hicret",
+   "yonerge": "Hicret yolculuğunu sırala.",
+   "sira": [
+    "Peygamberimiz Hz. Ebubekir ile yola çıktı.",
+    "Sevr Mağarası’nda saklandılar.",
+    "Kuba’ya ulaştılar.",
+    "Medine’ye girdiler."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Neden",
+   "yonerge": "Hicretin nedenlerini ve sonucunu sırala.",
+   "sira": [
+    "Mekke’de baskılar arttı.",
+    "Medinelilerle Akabe biatları yapıldı.",
+    "Müslümanlar Medine’ye göç etti.",
+    "İslam devletinin temelleri atıldı."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Ensar",
+   "metin": "Medineli yardımcı Müslümanlara [ensar] denir."
+  },
+  {
+   "kazanim": "DKAB.7.4.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Muhacir",
+   "metin": "Mekke’den Medine’ye göç eden Müslümanlara [muhacir] denir."
+  },
+  {
+   "kazanim": "DKAB.7.4.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Takvim",
+   "metin": "Hicri takvim [hicretle|hicret] başlar."
+  },
+  {
+   "kazanim": "DKAB.7.4.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Olay",
+   "ciftler": [
+    "Mescid-i Nebevi = Medine’de yapılan mescit",
+    "Muâhât = Muhacir ve Ensar’ı kardeş yapmak",
+    "Medine Sözleşmesi = Farklı toplulukların bir arada yaşama antlaşması",
+    "Suffe = Mescitteki eğitim yeri"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Savaş",
+   "ciftler": [
+    "Bedir = 624",
+    "Uhud = 625",
+    "Hendek = 627",
+    "Mekke’nin fethi = 630"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Medine dönemindeki olayları sırala.",
+   "sira": [
+    "Mescid-i Nebevi’nin inşası",
+    "Bedir Savaşı",
+    "Uhud Savaşı",
+    "Hendek Savaşı",
+    "Hudeybiye Antlaşması",
+    "Mekke’nin fethi"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Son",
+   "yonerge": "Peygamberimizin son yıllarını sırala.",
+   "sira": [
+    "Mekke fethedildi.",
+    "Veda Haccı yapıldı.",
+    "Veda Hutbesi okundu.",
+    "632’de vefat etti."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Kardeşlik",
+   "metin": "Muhacir ve Ensar’ın kardeş ilan edilmesine [muâhât|muahat] denir."
+  },
+  {
+   "kazanim": "DKAB.7.4.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Suffe",
+   "metin": "Mescid-i Nebevi’deki eğitim yerine [Suffe] denir."
+  },
+  {
+   "kazanim": "DKAB.7.4.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Veda",
+   "metin": "Peygamberimizin son haccında okuduğu hutbeye [Veda] Hutbesi denir."
+  },
+  {
+   "kazanim": "DKAB.7.4.4",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Nasr",
+   "ciftler": [
+    "İzâ câe nasrullâhi ve’l-feth = Allah’ın yardımı ve fetih geldiğinde",
+    "Ve raeyte’n-nâse yedhulûne fî dînillâhi efvâcâ = İnsanların akın akın Allah’ın dinine girdiğini gördüğünde",
+    "Fe-sebbih bi-hamdi rabbike = Rabbini hamd ile tesbih et",
+    "Vestağfirh = O’ndan bağışlanma dile"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.4",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Nasr = Yardım",
+    "Feth = Fetih, Mekke’nin fethi",
+    "Ayet sayısı = 3",
+    "Tevvâb = Tövbeleri çok kabul eden"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.4",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Nasr suresinin anlamını sırala.",
+   "sira": [
+    "Allah’ın yardımı ve fetih geldiğinde",
+    "İnsanların akın akın Allah’ın dinine girdiğini gördüğünde",
+    "Rabbini hamd ile tesbih et ve O’ndan bağışlanma dile.",
+    "Çünkü O, tövbeleri çok kabul edendir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.4",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Nasr suresini okuma sırasına göre düzenle.",
+   "sira": [
+    "İzâ câe nasrullâhi ve’l-feth",
+    "Ve raeyte’n-nâse yedhulûne fî dînillâhi efvâcâ",
+    "Fe-sebbih bi-hamdi rabbike vestağfirh, innehû kâne tevvâbâ"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.4.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Ayet",
+   "metin": "Nasr suresi [3|üç] ayettir."
+  },
+  {
+   "kazanim": "DKAB.7.4.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Yardım",
+   "metin": "\"Nasr\" kelimesi [yardım] anlamına gelir."
+  },
+  {
+   "kazanim": "DKAB.7.4.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Fetih",
+   "metin": "Nasr suresinde geçen fetih [Mekke’nin|Mekke] fethidir."
+  },
+  {
+   "kazanim": "DKAB.7.5.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Din",
+   "ciftler": [
+    "Yahudilik = Hz. Musa ve Tevrat",
+    "Hristiyanlık = Hz. İsa ve İncil",
+    "Hinduizm = Vedalar",
+    "Budizm = Buda ve Tripitaka"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.5.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "İbadet yeri",
+   "ciftler": [
+    "Yahudilik = Sinagog",
+    "Hristiyanlık = Kilise",
+    "Hinduizm = Mandir (tapınak)",
+    "Budizm = Pagoda ve manastır"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.5.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Bir din hakkında bilgi toplamanın adımlarını sırala.",
+   "sira": [
+    "Dinin doğduğu yeri öğren.",
+    "Kutsal kitabını ve önderini araştır.",
+    "İbadet ve bayramlarını öğren.",
+    "Bilgileri tarafsız bir dille özetle."
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.5.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Dinleri ortaya çıkış sırasına göre sırala.",
+   "sira": [
+    "Hinduizm",
+    "Yahudilik",
+    "Budizm",
+    "Hristiyanlık"
+   ]
+  },
+  {
+   "kazanim": "DKAB.7.5.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Sinagog",
+   "metin": "Yahudilerin ibadet yerine [sinagog] denir."
+  },
+  {
+   "kazanim": "DKAB.7.5.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Kilise",
+   "metin": "Hristiyanların ibadet yerine [kilise] denir."
+  },
+  {
+   "kazanim": "DKAB.7.5.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Buda",
+   "metin": "Budizm’in kurucusu Siddhartha Gautama’ya [Buda] denir."
+  }
+ ]
+}

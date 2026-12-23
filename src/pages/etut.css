@@ -1,0 +1,15 @@
+/* Etütlerim (1 Dec 2026) */
+.etut{max-width:860px}
+.etut-card{border:1px solid var(--o-line,#e3e6ee);background:var(--o-surface,#fff);border-radius:16px;padding:16px;margin-bottom:14px;display:flex;flex-direction:column;gap:10px}
+.etut-card header{display:flex;align-items:flex-start;gap:10px;flex-wrap:wrap}.etut-card header>div{flex:1;min-width:200px}
+.etut-card h2{margin:0;font-size:17px}.etut-card header small{color:var(--muted,#5d6675)}
+.etut-kind{font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;background:var(--o-on,#eef1ff);color:var(--o-accent,var(--primary,#3346d3))}
+.etut-next{display:inline-flex;align-items:center;gap:5px;font-size:13px;font-weight:700;color:var(--o-accent,var(--primary,#3346d3))}
+.etut-days{display:flex;gap:6px;flex-wrap:wrap}
+.etut-days button{height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--o-line,#d9dee8);background:transparent;color:inherit;font-weight:700;font-size:13px;cursor:pointer}
+.etut-days button.on{background:var(--o-accent,var(--primary,#3346d3));border-color:transparent;color:#fff}
+.etut-hint{margin:0;font-size:13px;color:var(--muted,#5d6675)}
+.etut-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:6px}
+.etut-list label{display:flex!important;flex-direction:row!important;align-items:center;gap:8px;padding:8px 10px;border:1px solid var(--o-line,#e3e6ee);border-radius:10px;margin:0;cursor:pointer}
+.etut-list input{width:18px!important;height:18px!important;margin:0}.etut-list span{flex:1;font-weight:600}.etut-list small{color:var(--muted,#5d6675)}
+.etut-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding-top:10px;border-top:1px solid var(--o-line,#e3e6ee);font-size:14px}

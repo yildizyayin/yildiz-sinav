@@ -1,0 +1,206 @@
+{
+  "id": "vstory_fb572_geridonusum",
+  "outcomeCode": "FB.5.7.2",
+  "gradeLevel": 5,
+  "title": "Geri Dönüşüm Haberleri",
+  "summary": "Ela, Nibiru Akademi haberleri için bir geri dönüşüm tesisinden bildiriyor: kaynakların etkili kullanımı için geri dönüşümün önemi. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Geri Dönüşüm Haberleri",
+        "media": "/video-hikaye/fb572/s1.mp4",
+        "poster": "/video-hikaye/fb572/s1.jpg",
+        "duration": 22.5,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence atık kâğıtları geri dönüştürürsek doğaya ne olur?",
+          "options": [
+            {
+              "id": "trees",
+              "text": "Ağaçlar korunur",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "none",
+              "text": "Hiçbir şey değişmez",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb572/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb572/s2a.mp4",
+        "poster": "/video-hikaye/fb572/s2a.jpg",
+        "duration": 14.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb572/s2b.mp4",
+        "poster": "/video-hikaye/fb572/s2b.jpg",
+        "duration": 14.6,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb572/s3.mp4",
+        "poster": "/video-hikaye/fb572/s3.jpg",
+        "duration": 32.6,
+        "cues": [
+          {
+            "id": "c2",
+            "at": 7.1,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Hangisi geri dönüştürülebilir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Cam şişe"
+                },
+                {
+                  "key": "B",
+                  "text": "Kullanılmış peçete"
+                },
+                {
+                  "key": "C",
+                  "text": "Yemek artığı"
+                },
+                {
+                  "key": "D",
+                  "text": "Kirli bebek bezi"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Cam şişe",
+            "explain": "Cam şişe geri dönüştürülebilir.",
+            "voice": "/video-hikaye/fb572/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb572/ses/x-c2-c4699fb373ba.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 19.2,
+            "rewindTo": 7.3,
+            "kind": "SEQUENCE",
+            "prompt": "Geri dönüşüm sürecini sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Ayrıştır ve işle."
+                },
+                {
+                  "id": "w1",
+                  "text": "Atıkları ayrı topla."
+                },
+                {
+                  "id": "w4",
+                  "text": "Yeni ürün yap."
+                },
+                {
+                  "id": "w2",
+                  "text": "Tesise taşı."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Atıkları ayrı topla. → Tesise taşı. → Ayrıştır ve işle. → Yeni ürün yap.",
+            "explain": "Atıklar ayrı toplanır, tesise taşınır, ayrıştırılıp işlenir ve yeni ürüne dönüşür.",
+            "voice": "/video-hikaye/fb572/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb572/ses/x-c4-e4d8f596fc18.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 26.1,
+            "rewindTo": 19.4,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Kullanılmış kâğıt, cam, metal ve plastiğin yeniden işlenmesine geri [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "dönüşüm"
+                  ]
+                }
+              }
+            },
+            "show": "geri dönüşüm",
+            "explain": "Atıkların yeniden işlenip kullanılmasına geri dönüşüm denir.",
+            "voice": "/video-hikaye/fb572/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb572/ses/x-c3-092640b58a5c.mp3"
+          },
+          {
+            "id": "c1",
+            "at": 31.6,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "1 ton atık kâğıt yaklaşık 17 ağacı korur. 2 ton atık kâğıt yaklaşık kaç ağacı korur?",
+            "public": {
+              "unit": "ağaç"
+            },
+            "answer": {
+              "numeric": {
+                "value": 34,
+                "tolerance": 0
+              }
+            },
+            "show": "yaklaşık 34",
+            "explain": "17 × 2 = 34.",
+            "voice": "/video-hikaye/fb572/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb572/ses/x-c1-0702ce5d89fa.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb572/s4.mp4",
+        "poster": "/video-hikaye/fb572/s4.jpg",
+        "duration": 21.7,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "id": "vstory_fb555_iletim",
+  "outcomeCode": "FB.5.5.5",
+  "gradeLevel": 5,
+  "title": "Kaşık Neden Isındı?",
+  "summary": "Nibiru Akademi bölümü: metal kaşık ısınıyor, tahta kaşık ısınmıyor! Maddeleri ısı iletimine göre sınıflandırıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Kaşık Neden Isındı?",
+        "media": "/video-hikaye/fb555/s1.mp4",
+        "poster": "/video-hikaye/fb555/s1.jpg",
+        "duration": 17.8,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence ısıyı hangisi daha iyi iletir?",
+          "options": [
+            {
+              "id": "metal",
+              "text": "Metal",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "wood",
+              "text": "Tahta",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb555/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb555/s2a.mp4",
+        "poster": "/video-hikaye/fb555/s2a.jpg",
+        "duration": 17.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb555/s2b.mp4",
+        "poster": "/video-hikaye/fb555/s2b.jpg",
+        "duration": 15.7,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb555/s3.mp4",
+        "poster": "/video-hikaye/fb555/s3.jpg",
+        "duration": 31.7,
+        "cues": [
+          {
+            "id": "c4",
+            "at": 6.9,
+            "rewindTo": 0,
+            "kind": "LETTERS",
+            "prompt": "Isıyı iyi ileten madde grubunun adı nedir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "T",
+                "M",
+                "A",
+                "L",
+                "E"
+              ]
+            },
+            "answer": {
+              "word": "METAL"
+            },
+            "show": "METAL",
+            "explain": "Metaller ısıyı iyi iletir.",
+            "voice": "/video-hikaye/fb555/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb555/ses/x-c4-fea7c392395f.mp3"
+          },
+          {
+            "id": "c1",
+            "at": 11.9,
+            "rewindTo": 7.1,
+            "kind": "CHOICE",
+            "prompt": "Hangisi ısıyı kötü iletir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Demir"
+                },
+                {
+                  "key": "B",
+                  "text": "Bakır"
+                },
+                {
+                  "key": "C",
+                  "text": "Alüminyum"
+                },
+                {
+                  "key": "D",
+                  "text": "Plastik"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "D"
+            },
+            "show": "Plastik",
+            "explain": "Plastik ısıyı kötü iletir; demir, bakır ve alüminyum iyi iletir.",
+            "voice": "/video-hikaye/fb555/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb555/ses/x-c1-e3027d8dbeb9.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 18.2,
+            "rewindTo": 11.6,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Isıyı kötü ileten maddelere ısı [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "yalıtkanı",
+                    "yalıtkan"
+                  ]
+                }
+              }
+            },
+            "show": "yalıtkanı",
+            "explain": "Isıyı kötü ileten maddelere ısı yalıtkanı denir.",
+            "voice": "/video-hikaye/fb555/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb555/ses/x-c2-88af985765a6.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 30.7,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Metal kaşığın sapı 2 dakikada, tahta kaşığınki 10 dakikada ısındı. Tahta kaç kat daha geç ısındı?",
+            "public": {
+              "unit": "kat"
+            },
+            "answer": {
+              "numeric": {
+                "value": 5,
+                "tolerance": 0
+              }
+            },
+            "show": "5 kat",
+            "explain": "10 ÷ 2 = 5.",
+            "voice": "/video-hikaye/fb555/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb555/ses/x-c3-ba5228c3ec0f.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb555/s4.mp4",
+        "poster": "/video-hikaye/fb555/s4.jpg",
+        "duration": 20.8,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

@@ -1,0 +1,472 @@
+{
+ "id": "lab-fb733-kalp",
+ "outcomeCode": "FB.7.3.3",
+ "gradeLevel": 7,
+ "title": "Keşif Lab: Kalp ve Dolaşım",
+ "summary": "Üç boyutlu kalp modelini döndür, kes, kanın yolunu izle; altı görevde dolaşım sisteminin parçalarını bul.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "REVIEW",
+  "not": "Sahip ANUNEX içinde önizleyip onaylar (14 Ara 2026)."
+ },
+ "book": {
+  "cover": {
+   "title": "Kalp ve Dolaşım",
+   "subtitle": "Keşif Lab · 7. sınıf",
+   "art": "/kesif-lab/kalp-kapak.svg"
+  },
+  "lab": {
+   "scene": "/kesif-lab/kalp.html"
+  },
+  "pages": [
+   {
+    "id": "giris",
+    "text": "Kalbi döndür, ön yarısını kes, kanın yolunu izle. Hazır olunca **Görev** sekmesinde parçaları bul."
+   },
+   {
+    "id": "s1",
+    "text": "Sol karıncığı bul.",
+    "task": {
+     "id": "g1",
+     "kind": "CHOICE",
+     "prompt": "Sol karıncığı bul.",
+     "hint": "Kalbin en kalın duvarlı odacığı; kanı bütün vücuda pompalar.",
+     "options": [
+      {
+       "id": "RA",
+       "text": "Sağ kulakçık"
+      },
+      {
+       "id": "RV",
+       "text": "Sağ karıncık"
+      },
+      {
+       "id": "LA",
+       "text": "Sol kulakçık"
+      },
+      {
+       "id": "LV",
+       "text": "Sol karıncık"
+      },
+      {
+       "id": "aort",
+       "text": "Aort (büyük atardamar)"
+      },
+      {
+       "id": "pulmart",
+       "text": "Akciğer atardamarı"
+      },
+      {
+       "id": "pulmven",
+       "text": "Akciğer toplardamarı"
+      },
+      {
+       "id": "svc",
+       "text": "Üst ana toplardamar"
+      },
+      {
+       "id": "ivc",
+       "text": "Alt ana toplardamar"
+      },
+      {
+       "id": "lung",
+       "text": "Akciğerler"
+      },
+      {
+       "id": "body",
+       "text": "Vücut dokuları"
+      }
+     ],
+     "key": {
+      "correct": [
+       "LV"
+      ],
+      "messages": {
+       "RA": "Bu Sağ kulakçık. Bir daha dene!",
+       "RV": "Bu Sağ karıncık. Bir daha dene!",
+       "LA": "Bu Sol kulakçık. Bir daha dene!",
+       "LV": "Doğru! Sol karıncığın duvarı en kalındır, çünkü kanı bütün vücuda pompalar.",
+       "aort": "Bu Aort (büyük atardamar). Bir daha dene!",
+       "pulmart": "Bu Akciğer atardamarı. Bir daha dene!",
+       "pulmven": "Bu Akciğer toplardamarı. Bir daha dene!",
+       "svc": "Bu Üst ana toplardamar. Bir daha dene!",
+       "ivc": "Bu Alt ana toplardamar. Bir daha dene!",
+       "lung": "Bu akciğerler. Bir daha dene!",
+       "body": "Bu vücut dokuları. Bir daha dene!"
+      }
+     }
+    }
+   },
+   {
+    "id": "s2",
+    "text": "Aortu bul.",
+    "task": {
+     "id": "g2",
+     "kind": "CHOICE",
+     "prompt": "Aortu bul.",
+     "hint": "Vücudun en büyük atardamarı; sol karıncıktan çıkıp bir kemer çizer.",
+     "options": [
+      {
+       "id": "RA",
+       "text": "Sağ kulakçık"
+      },
+      {
+       "id": "RV",
+       "text": "Sağ karıncık"
+      },
+      {
+       "id": "LA",
+       "text": "Sol kulakçık"
+      },
+      {
+       "id": "LV",
+       "text": "Sol karıncık"
+      },
+      {
+       "id": "aort",
+       "text": "Aort (büyük atardamar)"
+      },
+      {
+       "id": "pulmart",
+       "text": "Akciğer atardamarı"
+      },
+      {
+       "id": "pulmven",
+       "text": "Akciğer toplardamarı"
+      },
+      {
+       "id": "svc",
+       "text": "Üst ana toplardamar"
+      },
+      {
+       "id": "ivc",
+       "text": "Alt ana toplardamar"
+      },
+      {
+       "id": "lung",
+       "text": "Akciğerler"
+      },
+      {
+       "id": "body",
+       "text": "Vücut dokuları"
+      }
+     ],
+     "key": {
+      "correct": [
+       "aort"
+      ],
+      "messages": {
+       "RA": "Bu Sağ kulakçık. Bir daha dene!",
+       "RV": "Bu Sağ karıncık. Bir daha dene!",
+       "LA": "Bu Sol kulakçık. Bir daha dene!",
+       "LV": "Bu Sol karıncık. Bir daha dene!",
+       "aort": "Doğru! Aort, temiz kanı sol karıncıktan bütün vücuda taşır.",
+       "pulmart": "Bu Akciğer atardamarı. Bir daha dene!",
+       "pulmven": "Bu Akciğer toplardamarı. Bir daha dene!",
+       "svc": "Bu Üst ana toplardamar. Bir daha dene!",
+       "ivc": "Bu Alt ana toplardamar. Bir daha dene!",
+       "lung": "Bu akciğerler. Bir daha dene!",
+       "body": "Bu vücut dokuları. Bir daha dene!"
+      }
+     }
+    }
+   },
+   {
+    "id": "s3",
+    "text": "Kirli kan taşıyan atardamarı bul.",
+    "task": {
+     "id": "g3",
+     "kind": "CHOICE",
+     "prompt": "Kirli kan taşıyan atardamarı bul.",
+     "hint": "Sağ karıncıktan çıkar ve akciğerlere gider.",
+     "options": [
+      {
+       "id": "RA",
+       "text": "Sağ kulakçık"
+      },
+      {
+       "id": "RV",
+       "text": "Sağ karıncık"
+      },
+      {
+       "id": "LA",
+       "text": "Sol kulakçık"
+      },
+      {
+       "id": "LV",
+       "text": "Sol karıncık"
+      },
+      {
+       "id": "aort",
+       "text": "Aort (büyük atardamar)"
+      },
+      {
+       "id": "pulmart",
+       "text": "Akciğer atardamarı"
+      },
+      {
+       "id": "pulmven",
+       "text": "Akciğer toplardamarı"
+      },
+      {
+       "id": "svc",
+       "text": "Üst ana toplardamar"
+      },
+      {
+       "id": "ivc",
+       "text": "Alt ana toplardamar"
+      },
+      {
+       "id": "lung",
+       "text": "Akciğerler"
+      },
+      {
+       "id": "body",
+       "text": "Vücut dokuları"
+      }
+     ],
+     "key": {
+      "correct": [
+       "pulmart"
+      ],
+      "messages": {
+       "RA": "Bu Sağ kulakçık. Bir daha dene!",
+       "RV": "Bu Sağ karıncık. Bir daha dene!",
+       "LA": "Bu Sol kulakçık. Bir daha dene!",
+       "LV": "Bu Sol karıncık. Bir daha dene!",
+       "aort": "Bu Aort (büyük atardamar). Bir daha dene!",
+       "pulmart": "Doğru! Akciğer atardamarı kirli kan taşıyan tek atardamardır.",
+       "pulmven": "Bu Akciğer toplardamarı. Bir daha dene!",
+       "svc": "Bu Üst ana toplardamar. Bir daha dene!",
+       "ivc": "Bu Alt ana toplardamar. Bir daha dene!",
+       "lung": "Bu akciğerler. Bir daha dene!",
+       "body": "Bu vücut dokuları. Bir daha dene!"
+      }
+     }
+    }
+   },
+   {
+    "id": "s4",
+    "text": "Vücuttan gelen kanın girdiği odacığı bul.",
+    "task": {
+     "id": "g4",
+     "kind": "CHOICE",
+     "prompt": "Vücuttan gelen kanın girdiği odacığı bul.",
+     "hint": "Ana toplardamarlar buraya açılır; kalbin sağ üst odacığıdır.",
+     "options": [
+      {
+       "id": "RA",
+       "text": "Sağ kulakçık"
+      },
+      {
+       "id": "RV",
+       "text": "Sağ karıncık"
+      },
+      {
+       "id": "LA",
+       "text": "Sol kulakçık"
+      },
+      {
+       "id": "LV",
+       "text": "Sol karıncık"
+      },
+      {
+       "id": "aort",
+       "text": "Aort (büyük atardamar)"
+      },
+      {
+       "id": "pulmart",
+       "text": "Akciğer atardamarı"
+      },
+      {
+       "id": "pulmven",
+       "text": "Akciğer toplardamarı"
+      },
+      {
+       "id": "svc",
+       "text": "Üst ana toplardamar"
+      },
+      {
+       "id": "ivc",
+       "text": "Alt ana toplardamar"
+      },
+      {
+       "id": "lung",
+       "text": "Akciğerler"
+      },
+      {
+       "id": "body",
+       "text": "Vücut dokuları"
+      }
+     ],
+     "key": {
+      "correct": [
+       "RA"
+      ],
+      "messages": {
+       "RA": "Doğru! Vücuttan dönen kirli kan sağ kulakçığa gelir.",
+       "RV": "Bu Sağ karıncık. Bir daha dene!",
+       "LA": "Bu Sol kulakçık. Bir daha dene!",
+       "LV": "Bu Sol karıncık. Bir daha dene!",
+       "aort": "Bu Aort (büyük atardamar). Bir daha dene!",
+       "pulmart": "Bu Akciğer atardamarı. Bir daha dene!",
+       "pulmven": "Bu Akciğer toplardamarı. Bir daha dene!",
+       "svc": "Bu Üst ana toplardamar. Bir daha dene!",
+       "ivc": "Bu Alt ana toplardamar. Bir daha dene!",
+       "lung": "Bu akciğerler. Bir daha dene!",
+       "body": "Bu vücut dokuları. Bir daha dene!"
+      }
+     }
+    }
+   },
+   {
+    "id": "s5",
+    "text": "Temiz kan taşıyan toplardamarı bul.",
+    "task": {
+     "id": "g5",
+     "kind": "CHOICE",
+     "prompt": "Temiz kan taşıyan toplardamarı bul.",
+     "hint": "Akciğerlerden gelir ve sol kulakçığa açılır.",
+     "options": [
+      {
+       "id": "RA",
+       "text": "Sağ kulakçık"
+      },
+      {
+       "id": "RV",
+       "text": "Sağ karıncık"
+      },
+      {
+       "id": "LA",
+       "text": "Sol kulakçık"
+      },
+      {
+       "id": "LV",
+       "text": "Sol karıncık"
+      },
+      {
+       "id": "aort",
+       "text": "Aort (büyük atardamar)"
+      },
+      {
+       "id": "pulmart",
+       "text": "Akciğer atardamarı"
+      },
+      {
+       "id": "pulmven",
+       "text": "Akciğer toplardamarı"
+      },
+      {
+       "id": "svc",
+       "text": "Üst ana toplardamar"
+      },
+      {
+       "id": "ivc",
+       "text": "Alt ana toplardamar"
+      },
+      {
+       "id": "lung",
+       "text": "Akciğerler"
+      },
+      {
+       "id": "body",
+       "text": "Vücut dokuları"
+      }
+     ],
+     "key": {
+      "correct": [
+       "pulmven"
+      ],
+      "messages": {
+       "RA": "Bu Sağ kulakçık. Bir daha dene!",
+       "RV": "Bu Sağ karıncık. Bir daha dene!",
+       "LA": "Bu Sol kulakçık. Bir daha dene!",
+       "LV": "Bu Sol karıncık. Bir daha dene!",
+       "aort": "Bu Aort (büyük atardamar). Bir daha dene!",
+       "pulmart": "Bu Akciğer atardamarı. Bir daha dene!",
+       "pulmven": "Doğru! Akciğer toplardamarı temiz kan taşıyan toplardamardır.",
+       "svc": "Bu Üst ana toplardamar. Bir daha dene!",
+       "ivc": "Bu Alt ana toplardamar. Bir daha dene!",
+       "lung": "Bu akciğerler. Bir daha dene!",
+       "body": "Bu vücut dokuları. Bir daha dene!"
+      }
+     }
+    }
+   },
+   {
+    "id": "s6",
+    "text": "Kanın temizlendiği organı bul.",
+    "task": {
+     "id": "g6",
+     "kind": "CHOICE",
+     "prompt": "Kanın temizlendiği organı bul.",
+     "hint": "Kan burada oksijen alır, karbondioksit bırakır.",
+     "options": [
+      {
+       "id": "RA",
+       "text": "Sağ kulakçık"
+      },
+      {
+       "id": "RV",
+       "text": "Sağ karıncık"
+      },
+      {
+       "id": "LA",
+       "text": "Sol kulakçık"
+      },
+      {
+       "id": "LV",
+       "text": "Sol karıncık"
+      },
+      {
+       "id": "aort",
+       "text": "Aort (büyük atardamar)"
+      },
+      {
+       "id": "pulmart",
+       "text": "Akciğer atardamarı"
+      },
+      {
+       "id": "pulmven",
+       "text": "Akciğer toplardamarı"
+      },
+      {
+       "id": "svc",
+       "text": "Üst ana toplardamar"
+      },
+      {
+       "id": "ivc",
+       "text": "Alt ana toplardamar"
+      },
+      {
+       "id": "lung",
+       "text": "Akciğerler"
+      },
+      {
+       "id": "body",
+       "text": "Vücut dokuları"
+      }
+     ],
+     "key": {
+      "correct": [
+       "lung"
+      ],
+      "messages": {
+       "RA": "Bu Sağ kulakçık. Bir daha dene!",
+       "RV": "Bu Sağ karıncık. Bir daha dene!",
+       "LA": "Bu Sol kulakçık. Bir daha dene!",
+       "LV": "Bu Sol karıncık. Bir daha dene!",
+       "aort": "Bu Aort (büyük atardamar). Bir daha dene!",
+       "pulmart": "Bu Akciğer atardamarı. Bir daha dene!",
+       "pulmven": "Bu Akciğer toplardamarı. Bir daha dene!",
+       "svc": "Bu Üst ana toplardamar. Bir daha dene!",
+       "ivc": "Bu Alt ana toplardamar. Bir daha dene!",
+       "lung": "Doğru! Kan akciğerlerde oksijen alır, karbondioksit bırakır.",
+       "body": "Bu vücut dokuları. Bir daha dene!"
+      }
+     }
+    }
+   }
+  ]
+ }
+}

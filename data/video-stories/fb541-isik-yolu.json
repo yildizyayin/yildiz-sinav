@@ -1,0 +1,190 @@
+{
+  "id": "vstory_fb541_isik",
+  "outcomeCode": "FB.5.4.1",
+  "gradeLevel": 5,
+  "title": "Işık Köşe Döner mi?",
+  "summary": "Ela ile Kaan karanlık odada mum ve delikli kartonlarla deney yapıyor: önce tahmin, sonra gözlem, sonra açıklama. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Işığın yolu",
+        "media": "/video-hikaye/fb541/s1.mp4",
+        "poster": "/video-hikaye/fb541/s1.jpg",
+        "duration": 20.3,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence ortadaki karton kayarsa ışık yine görünür mü?",
+          "options": [
+            {
+              "id": "no",
+              "text": "Görünmez",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "yes",
+              "text": "Görünür",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb541/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Gözlem",
+        "media": "/video-hikaye/fb541/s2a.mp4",
+        "poster": "/video-hikaye/fb541/s2a.jpg",
+        "duration": 13.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Gözlem",
+        "media": "/video-hikaye/fb541/s2b.mp4",
+        "poster": "/video-hikaye/fb541/s2b.jpg",
+        "duration": 13.4,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Açıklama",
+        "media": "/video-hikaye/fb541/s3.mp4",
+        "poster": "/video-hikaye/fb541/s3.jpg",
+        "duration": 31.5,
+        "cues": [
+          {
+            "id": "c2",
+            "at": 5.5,
+            "rewindTo": 0,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Işık, kaynaktan çıkınca her yönde [b1] bir yol izler."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "doğrusal",
+                    "düz"
+                  ]
+                }
+              }
+            },
+            "show": "doğrusal",
+            "explain": "Işık her yönde doğrusal yollar izleyerek yayılır.",
+            "voice": "/video-hikaye/fb541/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb541/ses/x-c2-ab2f978f3226.mp3"
+          },
+          {
+            "id": "c1",
+            "at": 17.9,
+            "rewindTo": 9.3,
+            "kind": "CHOICE",
+            "prompt": "Hangisi doğal bir ışık kaynağıdır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Ampul"
+                },
+                {
+                  "key": "B",
+                  "text": "El feneri"
+                },
+                {
+                  "key": "C",
+                  "text": "Ateş böceği"
+                },
+                {
+                  "key": "D",
+                  "text": "Ay"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Ateş böceği",
+            "explain": "Güneş ve ateş böceği doğal ışık kaynağıdır; Ay ise ışık kaynağı değildir, Güneş’in ışığını yansıtır.",
+            "voice": "/video-hikaye/fb541/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb541/ses/x-c1-88edce4ba6fa.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 25.2,
+            "rewindTo": 18.1,
+            "kind": "LETTERS",
+            "prompt": "Görmemizi sağlayan, Güneş’ten ve ampulden yayılan şeyin adı nedir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "Ş",
+                "I",
+                "K",
+                "I"
+              ]
+            },
+            "answer": {
+              "word": "IŞIK"
+            },
+            "show": "IŞIK",
+            "explain": "Güneş’ten ve ampulden yayılan, görmemizi sağlayan şey ışıktır.",
+            "voice": "/video-hikaye/fb541/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb541/ses/x-c3-4a68fa6f0eab.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 30.5,
+            "rewindTo": 25.4,
+            "kind": "NUMBER",
+            "prompt": "Işık 1 saniyede yaklaşık 300 000 km yol alır. 2 saniyede yaklaşık kaç km yol alır?",
+            "public": {
+              "unit": "km"
+            },
+            "answer": {
+              "numeric": {
+                "value": 600000,
+                "tolerance": 0
+              }
+            },
+            "show": "yaklaşık 600 000 km",
+            "explain": "300 000 × 2 = 600 000.",
+            "voice": "/video-hikaye/fb541/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb541/ses/x-c4-4eb68b33cd37.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb541/s4.mp4",
+        "poster": "/video-hikaye/fb541/s4.jpg",
+        "duration": 22.2,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

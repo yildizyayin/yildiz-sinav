@@ -1,0 +1,2351 @@
+{
+ "paket": "11. sınıf Fizik · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "FİZ.11.1.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Serbest düşme",
+   "ciftler": [
+    "İvme = Yer çekimi ivmesi g",
+    "g değeri = Yaklaşık 9,8 m/s²",
+    "Hava direnci yoksa = Tüm cisimler aynı ivmeyle düşer",
+    "Başlangıç hızı = Sıfır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hesap (g 10)",
+   "ciftler": [
+    "1 s sonra hız = 10 m/s",
+    "2 s sonra hız = 20 m/s",
+    "1 s’de düşülen yol = 5 m",
+    "3 s’de düşülen yol = 45 m"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Serbest düşme ivmesine ulaşmayı sırala.",
+   "sira": [
+    "Farklı kütleli cisimleri vakumda bırak.",
+    "Düşme sürelerini ölç.",
+    "Aynı sürede yere düştüklerini gör.",
+    "İvmenin kütleden bağımsız olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hız",
+   "yonerge": "Serbest düşen cismin hızlarını zamana göre sırala (g 10).",
+   "sira": [
+    "0. saniye: 0 m/s",
+    "1. saniye: 10 m/s",
+    "2. saniye: 20 m/s",
+    "3. saniye: 30 m/s"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kütle",
+   "metin": "Hava direnci yoksa düşme ivmesi cismin [kütlesine|kütlesinden] bağlı değildir."
+  },
+  {
+   "kazanim": "FİZ.11.1.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "İvme",
+   "metin": "Serbest düşme ivmesi yaklaşık [9,8|10] m/s² olur."
+  },
+  {
+   "kazanim": "FİZ.11.1.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Galileo",
+   "metin": "Serbest düşmeyi deneylerle inceleyen bilim insanı [Galileo] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.1.1",
+   "sinif": 11,
+   "tur": "STEPS",
+   "baslik": "Düşme",
+   "problem": "Serbest bırakılan taş 4 s’de yere düşüyor. Kaç m yükseklikten bırakılmıştır? (g 10)",
+   "adimlar": [
+    "4 × 4 kaçtır? = 16",
+    "½ × 10 × 16 = 80"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kanıt",
+   "ciftler": [
+    "Vakum tüpünde tüy ve bilye = Aynı anda düşer",
+    "Ay’da çekiç ve tüy deneyi = Aynı anda düştü",
+    "Fotoğraf çakarlı çekim = Eşit zaman aralıklarında artan mesafe",
+    "Hava ortamında kâğıt = Hava direnciyle yavaş düşer"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Veri",
+   "ciftler": [
+    "Mesafeler 5, 15, 25 m (ardışık saniyeler) = Düzgün hızlanma kanıtı",
+    "Hız-zaman grafiği doğru = Sabit ivme kanıtı",
+    "Eğim 10 = g değeri",
+    "Kütle değişince süre aynı = Kütleden bağımsızlık"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Kanıt",
+   "yonerge": "Bir iddiayı kanıtla desteklemeyi sırala.",
+   "sira": [
+    "İddiayı yaz: düşme ivmesi sabittir.",
+    "Deney verisini topla.",
+    "Veriyi grafiğe dök.",
+    "Grafiğin iddiayı desteklediğini göster."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Ardışık",
+   "yonerge": "Serbest düşmede ardışık saniyelerde alınan yolları sırala (g 10).",
+   "sira": [
+    "5 m",
+    "15 m",
+    "25 m",
+    "35 m"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ay",
+   "metin": "Ay’da hava olmadığı için çekiç ve tüy [aynı anda|aynı] yere düşer."
+  },
+  {
+   "kazanim": "FİZ.11.1.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Oran",
+   "metin": "Ardışık eşit sürelerde alınan yollar 1, 3, 5, 7 gibi [tek] sayılarla orantılıdır."
+  },
+  {
+   "kazanim": "FİZ.11.1.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Hava",
+   "metin": "Dünya’da kâğıdın yavaş düşmesinin nedeni hava [direncidir|direnci] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.1.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Atış",
+   "ciftler": [
+    "Yatay atış = Yatayda sabit hız, düşeyde serbest düşme",
+    "Eğik atış = Hem yatay hem düşey ilk hız",
+    "En büyük menzil = 45° atış açısı",
+    "Tepe noktası = Düşey hız sıfır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Bileşen",
+   "ciftler": [
+    "Yatay hız = Değişmez",
+    "Düşey hız = Her saniye 10 m/s değişir",
+    "Yörünge = Parabol",
+    "Uçuş süresi = Düşey harekete bağlı"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Yatay",
+   "yonerge": "Yatay atılan cismin hareketini çözümlemeyi sırala.",
+   "sira": [
+    "Hareketi yatay ve düşey olarak ayır.",
+    "Düşeyden düşme süresini bul.",
+    "Yataydan menzili hesapla.",
+    "Sonucu birleştir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Eğik",
+   "yonerge": "Eğik atışta hız değişimini sırala.",
+   "sira": [
+    "Atış anında düşey hız en büyük.",
+    "Yükselirken düşey hız azalır.",
+    "Tepe noktasında düşey hız sıfır.",
+    "İnerken düşey hız artar."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Menzil",
+   "metin": "Eğik atışta en büyük menzil [45] derecelik açıyla elde edilir."
+  },
+  {
+   "kazanim": "FİZ.11.1.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Yatay",
+   "metin": "Hava direnci yoksa atışlarda yatay hız [değişmez|sabit kalır] ve korunur."
+  },
+  {
+   "kazanim": "FİZ.11.1.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Yörünge",
+   "metin": "Atış hareketinde yörünge [parabol|paraboldür] biçimindedir."
+  },
+  {
+   "kazanim": "FİZ.11.1.3",
+   "sinif": 11,
+   "tur": "STEPS",
+   "baslik": "Yatay atış",
+   "problem": "20 m yükseklikten 15 m/s ile yatay atılan cisim yatayda kaç m gider? (g 10)",
+   "adimlar": [
+    "Düşme süresi (s) kaçtır? = 2",
+    "15 × 2 = 30"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Yasa",
+   "ciftler": [
+    "Birinci yasa = Eylemsizlik",
+    "İkinci yasa = Kuvvet, kütle ve ivme ilişkisi",
+    "Üçüncü yasa = Etki-tepki",
+    "Net kuvvet sıfır = Duran durur, hareketli sabit hızla gider"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Otobüs fren yapınca öne savrulmak = Eylemsizlik",
+    "Boş araba kolay hızlanır = İkinci yasa",
+    "Roket gazı geri iter = Etki-tepki",
+    "Masadaki kitap = Dengelenmiş kuvvetler"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "İkinci yasaya ulaşmayı sırala.",
+   "sira": [
+    "Aynı kütleye farklı kuvvetler uygula.",
+    "İvmenin kuvvetle arttığını gör.",
+    "Aynı kuvveti farklı kütlelere uygula.",
+    "İvmenin kütleyle azaldığını gör, F: m × a"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "4 kg kütleye 20 N net kuvvet uygulanınca ivmeyi bulmayı sırala.",
+   "sira": [
+    "Bağıntı: ivme, kuvvetin kütleye bölümü",
+    "20 ÷ 4",
+    "5",
+    "5 m/s²"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Eylemsizlik",
+   "metin": "Cisimlerin hareket durumunu koruma eğilimine [eylemsizlik] denir."
+  },
+  {
+   "kazanim": "FİZ.11.1.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Tepki",
+   "metin": "Her etkiye eşit büyüklükte ve zıt yönde bir [tepki] vardır."
+  },
+  {
+   "kazanim": "FİZ.11.1.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "İvme",
+   "metin": "10 kg kütleye 30 N net kuvvet uygulanırsa ivme [3] m/s² olur."
+  },
+  {
+   "kazanim": "FİZ.11.1.4",
+   "sinif": 11,
+   "tur": "STEPS",
+   "baslik": "Kuvvet",
+   "problem": "1 200 kg’lık araba 3 m/s² ile hızlanıyorsa üzerindeki net kuvvet kaç N’dur?",
+   "adimlar": [
+    "1200 × 3 = 3600",
+    "Kuvvet (N) = 3600"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Diyagram",
+   "ciftler": [
+    "Ağırlık = Aşağı yönlü",
+    "Normal kuvvet = Yüzeye dik",
+    "Sürtünme = Harekete zıt",
+    "Gerilme = İp boyunca"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Durum",
+   "ciftler": [
+    "Masada duran kutu = Ağırlık ve normal kuvvet dengede",
+    "Sabit hızla çekilen kutu = Çekme kuvveti sürtünmeye eşit",
+    "Asansör yukarı hızlanırken = Normal kuvvet ağırlıktan büyük",
+    "İple asılı lamba = Gerilme ağırlığa eşit"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Çizim",
+   "yonerge": "Serbest cisim diyagramı çizmeyi sırala.",
+   "sira": [
+    "Cismi nokta ile göster.",
+    "Ağırlığı aşağı çiz.",
+    "Temas kuvvetlerini ekle.",
+    "Net kuvveti belirle."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Eğik düzlem",
+   "yonerge": "Eğik düzlemdeki kutu için kuvvetleri sırala.",
+   "sira": [
+    "Ağırlık düşey aşağı",
+    "Normal kuvvet yüzeye dik",
+    "Sürtünme yüzey boyunca harekete zıt",
+    "Ağırlığın bileşenlerine ayrılması"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Normal",
+   "metin": "Yüzeyin cisme dik uyguladığı kuvvete [normal] kuvvet denir."
+  },
+  {
+   "kazanim": "FİZ.11.1.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Gerilme",
+   "metin": "İpin cisme uyguladığı kuvvete [gerilme] kuvveti denir."
+  },
+  {
+   "kazanim": "FİZ.11.1.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Denge",
+   "metin": "Net kuvvet sıfırsa cisim [dengededir|dengede] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.1.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Sürtünme",
+   "ciftler": [
+    "Statik sürtünme = Duran cismin harekete geçmesine karşı koyar",
+    "Kinetik sürtünme = Hareket eden cisme etki eder",
+    "En büyük statik sürtünme = Harekete geçirmek için aşılması gereken",
+    "Kinetik ile statik karşılaştırması = Kinetik genelde daha küçük"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Ağır dolabı itmeye başlamak zor = En büyük statik sürtünme aşılmalı",
+    "İtmeye devam etmek daha kolay = Kinetik sürtünme daha küçük",
+    "Kayan kızak = Kinetik sürtünme etkisinde",
+    "Yürürken ayağın kaymaması = Statik sürtünme sayesinde"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Grafik",
+   "yonerge": "Artan kuvvetle itilen kutuda sürtünmeyi sırala.",
+   "sira": [
+    "Kuvvet artar, kutu kımıldamaz, statik sürtünme artar.",
+    "En büyük statik sürtünmeye ulaşılır.",
+    "Kutu harekete geçer.",
+    "Sürtünme kinetik değerine düşer."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştır",
+   "yonerge": "Kuvvetleri küçükten büyüğe sırala.",
+   "sira": [
+    "Kinetik sürtünme",
+    "En büyük statik sürtünme",
+    "Kutuyu hızlandıran kuvvet"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Statik",
+   "metin": "Duran bir cismi harekete geçirmeye karşı koyan sürtünmeye [statik] sürtünme denir."
+  },
+  {
+   "kazanim": "FİZ.11.1.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kinetik",
+   "metin": "Hareket eden cisme etki eden sürtünmeye [kinetik] sürtünme denir."
+  },
+  {
+   "kazanim": "FİZ.11.1.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Yürüme",
+   "metin": "Yürüyebilmemizi sağlayan [statik] sürtünmedir."
+  },
+  {
+   "kazanim": "FİZ.11.1.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Model",
+   "ciftler": [
+    "Sürtünme kuvveti = Sürtünme katsayısı × normal kuvvet",
+    "Katsayı = Yüzeylerin cinsine bağlı",
+    "Yüzey alanı = Sürtünmeyi etkilemez",
+    "Normal kuvvet artarsa = Sürtünme artar"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Katsayı 0,2, normal 50 N = 10 N",
+    "Katsayı 0,5, normal 40 N = 20 N",
+    "Katsayı 0,1, normal 70 N = 7 N",
+    "Katsayı 0,3, normal 60 N = 18 N"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Sürtünme modeline ulaşmayı sırala.",
+   "sira": [
+    "Aynı yüzeyde ağırlığı artır.",
+    "Sürtünmenin orantılı arttığını gör.",
+    "Yüzey cinsini değiştir.",
+    "Oranın yüzeye bağlı katsayı olduğunu bul."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "10 kg kutu, katsayı 0,4 yatay zeminde sürtünmeyi bulmayı sırala (g 10).",
+   "sira": [
+    "Ağırlık: 100 N",
+    "Normal kuvvet: 100 N",
+    "Sürtünme: 0,4 × 100",
+    "40 N"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Alan",
+   "metin": "Sürtünme kuvveti temas yüzeyinin [alanına|alanı] bağlı değildir."
+  },
+  {
+   "kazanim": "FİZ.11.1.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Katsayı",
+   "metin": "Sürtünme katsayısı yüzeylerin [cinsine|cinsi] bağlıdır."
+  },
+  {
+   "kazanim": "FİZ.11.1.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Hesap",
+   "metin": "Katsayı 0,25, normal kuvvet 80 N ise sürtünme [20] N olur."
+  },
+  {
+   "kazanim": "FİZ.11.1.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Limit hız",
+   "ciftler": [
+    "Limit hız = Hava direnci ağırlığa eşitlenince ulaşılan sabit hız",
+    "Paraşüt açılınca = Limit hız azalır",
+    "Yüzey alanı büyükse = Limit hız küçük",
+    "Kütle büyükse = Limit hız büyük"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Yağmur damlası = Limit hızla düşer",
+    "Paraşütçü = Paraşütle güvenli iniş",
+    "Tüy = Çok küçük limit hız",
+    "Aerodinamik araç = Hava direncini azaltır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Düşüş",
+   "yonerge": "Paraşütçünün düşüşünü sırala.",
+   "sira": [
+    "Uçaktan atlar, hızı artar.",
+    "Hava direnci artar.",
+    "Limit hıza ulaşır.",
+    "Paraşüt açılır, yeni ve küçük limit hıza iner."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Değişken",
+   "yonerge": "Limit hızı etkileyen değişkenleri incelemeyi sırala.",
+   "sira": [
+    "Aynı kütlede farklı yüzey alanlı cisimleri bırak.",
+    "Limit hızları ölç.",
+    "Aynı alanda farklı kütleleri bırak.",
+    "İlişkileri yorumla."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Limit",
+   "metin": "Hava direnci ağırlığa eşit olunca cisim sabit [limit] hızla düşer."
+  },
+  {
+   "kazanim": "FİZ.11.1.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Alan",
+   "metin": "Yüzey alanı arttıkça limit hız [azalır] ve iniş yavaşlar."
+  },
+  {
+   "kazanim": "FİZ.11.1.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "İvme",
+   "metin": "Limit hıza ulaşan cismin ivmesi [0|sıfır] olur."
+  },
+  {
+   "kazanim": "FİZ.11.1.9",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Çembersel",
+   "ciftler": [
+    "Hız vektörü = Çembere teğet",
+    "Merkezcil ivme = Merkeze doğru",
+    "Sürat = Sabit",
+    "Hız = Yönü sürekli değişir"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.9",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Ay’ın Dünya etrafında dolanması = Çembersel hareket",
+    "Viraj alan araba = Çembersel yörünge",
+    "Çamaşır makinesi kazanı = Dönme",
+    "Uydu = Yörünge hareketi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.9",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Analiz",
+   "yonerge": "Çembersel hareketi analiz etmeyi sırala.",
+   "sira": [
+    "Yörüngeyi çiz.",
+    "Farklı noktalarda hız vektörlerini teğet çiz.",
+    "Hız yönünün değiştiğini gör.",
+    "İvmenin merkeze yöneldiğini çıkar."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.9",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "İp",
+   "yonerge": "İple döndürülen taşın ip koparsa hareketini sırala.",
+   "sira": [
+    "Taş çembersel dönüyor.",
+    "İp kopar.",
+    "Merkezcil kuvvet kalkar.",
+    "Taş o andaki hız yönünde teğet olarak gider."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Teğet",
+   "metin": "Düzgün çembersel harekette hız vektörü çembere [teğettir|teğet] olarak bulunur."
+  },
+  {
+   "kazanim": "FİZ.11.1.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Merkezcil",
+   "metin": "Çembersel harekette ivme [merkeze] doğrudur."
+  },
+  {
+   "kazanim": "FİZ.11.1.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sürat",
+   "metin": "Düzgün çembersel harekette [sürat] sabittir ama hız değişir."
+  },
+  {
+   "kazanim": "FİZ.11.1.10",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Model",
+   "ciftler": [
+    "Periyot = Bir tam tur süresi",
+    "Frekans = Saniyedeki tur sayısı",
+    "Çizgisel hız = 2πr ÷ T",
+    "Açısal hız = 2π ÷ T"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.10",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Bağıntı",
+   "ciftler": [
+    "Merkezcil ivme = v² ÷ r",
+    "Merkezcil kuvvet = m v² ÷ r",
+    "Hız 2 katı = Merkezcil kuvvet 4 katı",
+    "Yarıçap 2 katı (hız sabit) = Merkezcil kuvvet yarıya iner"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.10",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "2 m yarıçaplı çemberde 4 m/s ile dönen 3 kg cisme etki eden merkezcil kuvveti bulmayı sırala.",
+   "sira": [
+    "v²: 16",
+    "16 ÷ 2: 8 m/s²",
+    "3 × 8",
+    "24 N"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.10",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Frekans",
+   "yonerge": "Bir tekerleğin frekansından periyoda geçmeyi sırala.",
+   "sira": [
+    "Frekansı ölç: 5 Hz",
+    "Periyot frekansın tersidir.",
+    "1 ÷ 5",
+    "0,2 s"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.1.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ters",
+   "metin": "Frekans ile periyot birbirinin [tersidir|tersi] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.1.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kuvvet",
+   "metin": "Hız iki katına çıkarsa merkezcil kuvvet [4|dört] katına çıkar."
+  },
+  {
+   "kazanim": "FİZ.11.1.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "İvme",
+   "metin": "5 m yarıçaplı çemberde 10 m/s hızla dönen cismin merkezcil ivmesi [20] m/s² olur."
+  },
+  {
+   "kazanim": "FİZ.11.1.10",
+   "sinif": 11,
+   "tur": "STEPS",
+   "baslik": "Merkezcil",
+   "problem": "2 kg kütle 1 m yarıçaplı çemberde 3 m/s ile dönüyor. Merkezcil kuvvet kaç N’dur?",
+   "adimlar": [
+    "3² ÷ 1 = 9",
+    "2 × 9 = 18"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Alan",
+   "ciftler": [
+    "Elektriksel alan = Birim yüke etki eden kuvvet",
+    "Birim = N/C",
+    "Alan çizgileri = Pozitiften çıkar, negatife girer",
+    "Alan şiddeti = Uzaklığın karesiyle azalır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "İlişki",
+   "ciftler": [
+    "Yük 2 katı = Alan 2 katı",
+    "Uzaklık 2 katı = Alan dörtte bir",
+    "Pozitif yük = Alan dışarı doğru",
+    "Negatif yük = Alan içeri doğru"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Elektriksel alan modeline ulaşmayı sırala.",
+   "sira": [
+    "Bir yükün yanına deneme yükü koy.",
+    "Kuvveti ölç.",
+    "Kuvveti deneme yüküne böl.",
+    "Uzaklık değişince alanın kareyle azaldığını gör."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Uzaklık",
+   "yonerge": "Bir yükten uzaklaştıkça alan şiddetini büyükten küçüğe sırala.",
+   "sira": [
+    "1 cm",
+    "2 cm",
+    "3 cm",
+    "10 cm"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "Elektriksel alan birimi [N/C] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.2.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Çizgi",
+   "metin": "Alan çizgileri pozitif yükten [çıkar] ve negatif yüke girer."
+  },
+  {
+   "kazanim": "FİZ.11.2.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Uzaklık",
+   "metin": "Uzaklık 3 katına çıkarsa alan şiddeti [1/9|dokuzda bir] katına iner."
+  },
+  {
+   "kazanim": "FİZ.11.2.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Faraday",
+   "ciftler": [
+    "Faraday kafesi = İletken kafes içinde alan sıfır",
+    "Araba içinde yıldırım = Kaporta yükü dışarıda tutar",
+    "Mikrodalga fırın kapağı = Dalgaları içeride tutar",
+    "Asansörde telefon çekmemesi = Kafes etkisi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kullanım",
+   "ciftler": [
+    "Yüksek gerilim hattı işçisi = İletken giysi",
+    "Elektronik laboratuvar = Elektromanyetik yalıtım",
+    "MR odası = Dış sinyalleri engeller",
+    "Uçak gövdesi = Yıldırımdan korur"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Çalışma",
+   "yonerge": "Faraday kafesinin çalışma ilkesini sırala.",
+   "sira": [
+    "Dışarıdan elektrik alanı uygulanır.",
+    "Kafesteki yükler yeniden dağılır.",
+    "Yükler dış yüzeyde toplanır.",
+    "İçeride net alan sıfır olur."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Faraday kafesi hakkında bilgi toplamayı sırala.",
+   "sira": [
+    "Tanımını öğren.",
+    "Çalışma ilkesini araştır.",
+    "Kullanım alanlarını listele.",
+    "Bir sunum hazırla."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "İç",
+   "metin": "Faraday kafesinin içinde elektriksel alan [sıfırdır|sıfır] olarak bulunur."
+  },
+  {
+   "kazanim": "FİZ.11.2.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Araba",
+   "metin": "Yıldırım çarptığında arabanın içi güvenlidir çünkü kaporta [Faraday] kafesi gibi davranır."
+  },
+  {
+   "kazanim": "FİZ.11.2.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Yüzey",
+   "metin": "İletkende yükler [dış] yüzeyde toplanır."
+  },
+  {
+   "kazanim": "FİZ.11.2.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Etkileşim",
+   "ciftler": [
+    "Aynı kutuplar = İter",
+    "Zıt kutuplar = Çeker",
+    "Mıknatısı ikiye bölmek = İki yeni mıknatıs",
+    "Pusula iğnesi = Küçük bir mıknatıs"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Alan",
+   "ciftler": [
+    "Alan çizgileri = N’den çıkar S’ye girer",
+    "Kutuplarda = Alan en güçlü",
+    "Demir tozu = Alan çizgilerini gösterir",
+    "Dünya = Büyük bir mıknatıs"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem",
+   "yonerge": "Mıknatıs alan çizgilerini gözlemlemeyi sırala.",
+   "sira": [
+    "Mıknatısın üstüne kâğıt koy.",
+    "Kâğıda demir tozu serp.",
+    "Kâğıda hafifçe vur.",
+    "Oluşan çizgileri çiz."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Bölme",
+   "yonerge": "Bir çubuk mıknatısı bölmenin sonucunu sırala.",
+   "sira": [
+    "Çubuk mıknatısın bir N bir S kutbu var.",
+    "Ortadan ikiye bölünür.",
+    "Her parçada yeni N ve S oluşur.",
+    "Tek kutuplu mıknatıs elde edilemez."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kutup",
+   "metin": "Mıknatısın zıt kutupları birbirini [çeker] ve yaklaşır."
+  },
+  {
+   "kazanim": "FİZ.11.2.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Tek",
+   "metin": "Tek kutuplu mıknatıs [yoktur|elde edilemez] çünkü kutuplar hep çift olur."
+  },
+  {
+   "kazanim": "FİZ.11.2.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Pusula",
+   "metin": "Pusula iğnesinin N kutbu coğrafi [kuzeyi|kuzey] gösterir."
+  },
+  {
+   "kazanim": "FİZ.11.2.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Düz tel",
+   "ciftler": [
+    "Akım geçen tel = Çevresinde manyetik alan oluşur",
+    "Alan çizgileri = Tel etrafında çemberler",
+    "Sağ el kuralı = Başparmak akım, parmaklar alan yönü",
+    "Uzaklık arttıkça = Alan zayıflar"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "İlişki",
+   "ciftler": [
+    "Akım 2 katı = Alan 2 katı",
+    "Uzaklık 2 katı = Alan yarıya iner",
+    "Oersted = Akımın pusulayı saptırdığını gözledi",
+    "Akım yönü ters = Alan yönü ters"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Oersted",
+   "yonerge": "Oersted deneyini sırala.",
+   "sira": [
+    "Telin altına pusula koy.",
+    "Telden akım geçir.",
+    "Pusula iğnesinin saptığını gör.",
+    "Akımın manyetik alan oluşturduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Uzaklık",
+   "yonerge": "Telden uzaklığa göre alan şiddetini büyükten küçüğe sırala.",
+   "sira": [
+    "1 cm",
+    "2 cm",
+    "4 cm",
+    "8 cm"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Oersted",
+   "metin": "Akımın manyetik alan oluşturduğunu ilk gözleyen bilim insanı [Oersted] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.2.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Çember",
+   "metin": "Düz telin manyetik alan çizgileri tel etrafında [çemberlerdir|çember] olarak bulunur."
+  },
+  {
+   "kazanim": "FİZ.11.2.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Akım",
+   "metin": "Akım iki katına çıkarsa manyetik alan [2|iki] katına çıkar."
+  },
+  {
+   "kazanim": "FİZ.11.2.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Makara",
+   "ciftler": [
+    "Sarım sayısı artarsa = Alan artar",
+    "Akım artarsa = Alan da orantılı büyür",
+    "Makara uzunluğu artarsa (sarım sabit) = Alan azalır",
+    "Demir çekirdek = Alanı çok artırır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kutup",
+   "ciftler": [
+    "Sağ el ile makara = Parmaklar akım, başparmak N kutbu",
+    "Akım yönü değişirse = Kutuplar yer değiştirir",
+    "Makaranın içi = Düzgün alan",
+    "Makara = Çubuk mıknatıs gibi davranır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Makara manyetik alan modeline ulaşmayı sırala.",
+   "sira": [
+    "Sarım sayısını değiştirip alanı ölç.",
+    "Akımı değiştirip alanı ölç.",
+    "Uzunluğu değiştirip alanı ölç.",
+    "Alanın N × I ÷ L ile orantılı olduğunu bul."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Güç",
+   "yonerge": "Makaraları alanı zayıftan güçlüye sırala (akım ve boy aynı).",
+   "sira": [
+    "50 sarım",
+    "100 sarım",
+    "200 sarım",
+    "200 sarım ve demir çekirdek"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sarım",
+   "metin": "Sarım sayısı arttıkça makaranın manyetik alanı [artar] ve güçlenir."
+  },
+  {
+   "kazanim": "FİZ.11.2.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Çekirdek",
+   "metin": "Makaranın içine [demir] çekirdek konulursa alan çok güçlenir."
+  },
+  {
+   "kazanim": "FİZ.11.2.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Benzer",
+   "metin": "Akım geçen makara bir çubuk [mıknatıs] gibi davranır."
+  },
+  {
+   "kazanim": "FİZ.11.2.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kullanım",
+   "ciftler": [
+    "Hurda vinci = Ağır demirleri kaldırır",
+    "Elektrik zili = Çekiç vurdurur",
+    "Hoparlör = Sesi üretir",
+    "Maglev treni = Manyetik kaldırma"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Avantaj",
+   "ciftler": [
+    "Açılıp kapatılabilir = Akım kesilince mıknatıslık biter",
+    "Gücü ayarlanabilir = Akımla değişir",
+    "Kutupları değiştirilebilir = Akım yönüyle",
+    "Büyük kuvvet = Demir çekirdek sayesinde"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Zil",
+   "yonerge": "Elektrik zilinin çalışmasını sırala.",
+   "sira": [
+    "Düğmeye basılır, akım geçer.",
+    "Elektromıknatıs demir parçayı çeker.",
+    "Çekiç zile vurur, devre açılır.",
+    "Mıknatıslık biter, çekiç geri döner ve döngü sürer."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Elektromıknatısların kullanım alanlarını araştırmayı sırala.",
+   "sira": [
+    "Elektromıknatısın tanımını öğren.",
+    "Günlük hayattan örnekler bul.",
+    "Her örnekteki işlevini yaz.",
+    "Bir tablo hazırla."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Avantaj",
+   "metin": "Elektromıknatısın en büyük avantajı akım kesilince [mıknatıslığının|mıknatıslık] bitmesidir."
+  },
+  {
+   "kazanim": "FİZ.11.2.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Tren",
+   "metin": "Manyetik kaldırmayla raysız ilerleyen trene [Maglev|maglev] treni denir."
+  },
+  {
+   "kazanim": "FİZ.11.2.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Hoparlör",
+   "metin": "Elektrik sinyalini sese dönüştüren cihaz [hoparlör] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.2.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kuvvet",
+   "ciftler": [
+    "Manyetik kuvvet = B × I × L",
+    "Tel alana dik = Kuvvet en büyük",
+    "Tel alana paralel = Kuvvet sıfır",
+    "Yön = Sağ el kuralı"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "B 0,5 T, I 2 A, L 1 m = 1 N",
+    "B 0,2 T, I 5 A, L 2 m = 2 N",
+    "B 1 T, I 3 A, L 0,5 m = 1,5 N",
+    "B 0,4 T, I 10 A, L 1 m = 4 N"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "0,3 T alanda 4 A akım taşıyan 2 m’lik tele etkiyen kuvveti bulmayı sırala.",
+   "sira": [
+    "Bağıntı: B × I × L",
+    "0,3 × 4",
+    "1,2 × 2",
+    "2,4 N"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Yön",
+   "yonerge": "Manyetik kuvvetin yönünü bulmayı sırala.",
+   "sira": [
+    "Sağ elini aç.",
+    "Başparmağı akım yönüne tut.",
+    "Dört parmağı alan yönüne tut.",
+    "Avuç içinin gösterdiği yön kuvvettir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Paralel",
+   "metin": "Tel manyetik alana paralelse kuvvet [0|sıfır] olur."
+  },
+  {
+   "kazanim": "FİZ.11.2.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Tesla",
+   "metin": "Manyetik alan birimi [tesla|T] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.2.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Hesap",
+   "metin": "0,5 T alanda 6 A taşıyan 1 m’lik tele etkiyen kuvvet [3] N olur."
+  },
+  {
+   "kazanim": "FİZ.11.2.9",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Motor",
+   "ciftler": [
+    "Elektrik motoru = Elektrik enerjisini hareket enerjisine çevirir",
+    "Bobin = Alanda dönen sarım",
+    "Komütatör = Akım yönünü çevirir",
+    "Fırça = Akımı bobine iletir"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.9",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kullanım",
+   "ciftler": [
+    "Vantilatör = Pervaneyi döndüren motor",
+    "Mikser = Çırpıcıları döndüren motor",
+    "Elektrikli araç = Tekerleri süren güçlü motor",
+    "Oyuncak araba = Küçük DC motor"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.9",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Motor",
+   "yonerge": "Elektrik motorunun çalışmasını sırala.",
+   "sira": [
+    "Bobinden akım geçer.",
+    "Manyetik alan bobine kuvvet uygular.",
+    "Bobin döner.",
+    "Komütatör akım yönünü çevirerek dönüşü sürdürür."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.9",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Deneyim",
+   "yonerge": "Teldeki kuvvet deneyimini motora aktarmayı sırala.",
+   "sira": [
+    "Alanda akım geçen tele kuvvet etkidiğini hatırla.",
+    "Teli çerçeve hâline getir.",
+    "Karşı kenarlara zıt kuvvetler etkidiğini gör.",
+    "Çerçevenin döndüğünü ve motor olduğunu çıkar."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Motor",
+   "metin": "Elektrik enerjisini hareket enerjisine çeviren aygıta elektrik [motoru|motor] denir."
+  },
+  {
+   "kazanim": "FİZ.11.2.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Komütatör",
+   "metin": "Motorda akım yönünü çeviren parçaya [komütatör] denir."
+  },
+  {
+   "kazanim": "FİZ.11.2.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Dönüşüm",
+   "metin": "Elektrik motoru elektrik enerjisini [hareket|kinetik|mekanik] enerjisine dönüştürür."
+  },
+  {
+   "kazanim": "FİZ.11.2.10",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Akı",
+   "ciftler": [
+    "Manyetik akı = Alan × yüzey alanı × açı etkisi",
+    "Alan artarsa = Akı artar",
+    "Yüzey alanı artarsa = Akı orantılı büyür",
+    "Yüzey alana paralelse = Akı sıfır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.10",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Birim",
+   "ciftler": [
+    "Manyetik akı = Weber",
+    "Manyetik alan = Tesla",
+    "Yüzey dik = Akı en büyük",
+    "Halkayı döndürmek = Akıyı değiştirir"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.10",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Çözümleme",
+   "yonerge": "Manyetik akıya etki eden etmenleri çözümlemeyi sırala.",
+   "sira": [
+    "Alan şiddetini değiştir.",
+    "Halkanın alanını değiştir.",
+    "Halkanın açısını değiştir.",
+    "Her değişikliğin akıya etkisini yaz."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.10",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Açı",
+   "yonerge": "Halka ile alan çizgileri arasındaki açıya göre akıyı büyükten küçüğe sırala (yüzey dik açısı).",
+   "sira": [
+    "Yüzey alana dik",
+    "Yüzey 60° eğik",
+    "Yüzey 30° eğik",
+    "Yüzey alana paralel"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Weber",
+   "metin": "Manyetik akı birimi [weber|Wb] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.2.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Paralel",
+   "metin": "Yüzey alan çizgilerine paralelse akı [0|sıfır] olur."
+  },
+  {
+   "kazanim": "FİZ.11.2.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Alan",
+   "metin": "Halkanın yüzey alanı artarsa akı [artar] ve büyür."
+  },
+  {
+   "kazanim": "FİZ.11.2.11",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "İndüksiyon",
+   "ciftler": [
+    "Akı değişimi = İndüksiyon gerilimi oluşturur",
+    "Değişim hızlıysa = Gerilim büyük",
+    "Sarım sayısı artarsa = Gerilim artar",
+    "Akı sabitse = Gerilim oluşmaz"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.11",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Faraday",
+   "ciftler": [
+    "Faraday yasası = Gerilim, akı değişim hızıyla orantılı",
+    "Lenz yasası = Oluşan akım değişime karşı koyar",
+    "Mıknatısı bobine yaklaştırmak = Akım oluşur",
+    "Mıknatıs bobinde duruyorsa = Akım oluşmaz"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.11",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "İndüksiyon deneyini sırala.",
+   "sira": [
+    "Bobini ampermetreye bağla.",
+    "Mıknatısı bobine hızla sok.",
+    "Ampermetrenin saptığını gör.",
+    "Mıknatısı dururken sapma olmadığını gör."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.11",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hız",
+   "yonerge": "Mıknatısın hareketine göre oluşan akımı küçükten büyüğe sırala.",
+   "sira": [
+    "Mıknatıs bobinde duruyor",
+    "Mıknatıs yavaş sokuluyor",
+    "Mıknatıs hızlı sokuluyor",
+    "Hızlı sokuluyor, sarım iki katı"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.11",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Faraday",
+   "metin": "Akı değişiminin gerilim oluşturduğunu bulan bilim insanı [Faraday] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.2.11",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Lenz",
+   "metin": "İndüksiyon akımının, kendisini oluşturan değişime karşı koymasına [Lenz] yasası denir."
+  },
+  {
+   "kazanim": "FİZ.11.2.11",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sabit",
+   "metin": "Manyetik akı sabitse indüksiyon akımı [oluşmaz] ve ampermetre sapmaz."
+  },
+  {
+   "kazanim": "FİZ.11.2.12",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Alternatif",
+   "ciftler": [
+    "Alternatif akım = Yönü ve büyüklüğü periyodik değişen akım",
+    "Doğru akım = Yönü değişmeyen akım",
+    "Türkiye’de şebeke frekansı = 50 Hz",
+    "Jeneratör = Alternatif akım üretir"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.12",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Pil = Doğru akım",
+    "Ev prizi = Alternatif akım",
+    "Telefon şarj adaptörü = Alternatifi doğruya çevirir",
+    "Bisiklet dinamosu = Alternatif akım üretir"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.12",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Jeneratör",
+   "yonerge": "Jeneratörde alternatif akım üretimini sırala.",
+   "sira": [
+    "Bobin manyetik alanda döndürülür.",
+    "Akı sürekli değişir.",
+    "İndüksiyon gerilimi oluşur.",
+    "Dönüş yönü değiştikçe akım yönü değişir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.12",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Grafik",
+   "yonerge": "Alternatif akımın bir periyotluk değişimini sırala.",
+   "sira": [
+    "Sıfırdan başlar.",
+    "Pozitif en büyük değere ulaşır.",
+    "Tekrar sıfıra döner.",
+    "Negatif en büyük değere ulaşır.",
+    "Yine sıfıra döner."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.12",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Frekans",
+   "metin": "Türkiye’de şebeke elektriğinin frekansı [50] Hz olur."
+  },
+  {
+   "kazanim": "FİZ.11.2.12",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Pil",
+   "metin": "Pil [doğru] akım üretir."
+  },
+  {
+   "kazanim": "FİZ.11.2.12",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Adaptör",
+   "metin": "Şarj adaptörü alternatif akımı [doğru] akıma çevirir."
+  },
+  {
+   "kazanim": "FİZ.11.2.13",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Transformatör",
+   "ciftler": [
+    "Birincil bobin = Gerilimin uygulandığı bobin",
+    "İkincil bobin = Gerilimin alındığı bobin",
+    "Demir çekirdek = Akıyı iletir",
+    "Sarım oranı = Gerilim oranını belirler"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.13",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Tür",
+   "ciftler": [
+    "Yükseltici = İkincil sarım fazla",
+    "Düşürücü = İkincil sarım az",
+    "Santral çıkışı = Gerilim yükseltilir",
+    "Ev girişi = Gerilim düşürülür"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.13",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "İletim",
+   "yonerge": "Elektriğin santralden eve iletimini sırala.",
+   "sira": [
+    "Santralde elektrik üretilir.",
+    "Yükseltici transformatörle gerilim artırılır.",
+    "Yüksek gerilim hatlarıyla taşınır.",
+    "Düşürücü transformatörle 220 V’a indirilir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.13",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "Birincil 200, ikincil 50 sarımlı transformatörde 220 V girişin çıkışını bulmayı sırala.",
+   "sira": [
+    "Sarım oranı: 50 ÷ 200",
+    "1/4",
+    "220 × 1/4",
+    "55 V"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.2.13",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Doğru",
+   "metin": "Transformatörler yalnızca [alternatif] akımla çalışır."
+  },
+  {
+   "kazanim": "FİZ.11.2.13",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kayıp",
+   "metin": "Elektrik uzak mesafeye yüksek gerilimle taşınır çünkü enerji [kaybı|kayıp] azalır."
+  },
+  {
+   "kazanim": "FİZ.11.2.13",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Düşürücü",
+   "metin": "İkincil sarım sayısı birincilden az olan transformatör gerilimi [düşürür|azaltır]."
+  },
+  {
+   "kazanim": "FİZ.11.2.13",
+   "sinif": 11,
+   "tur": "STEPS",
+   "baslik": "Gerilim",
+   "problem": "Birincil sarımı 100, ikincil sarımı 500 olan transformatöre 12 V uygulanırsa çıkış kaç V olur?",
+   "adimlar": [
+    "Sarım oranı (ikincil ÷ birincil) kaçtır? = 5",
+    "12 × 5 = 60"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Işık şiddeti = Kandela",
+    "Işık akısı = Lümen",
+    "Aydınlanma = Lüks",
+    "Aydınlanma uzaklıkla = Karesiyle ters orantılı azalır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "İlişki",
+   "ciftler": [
+    "Kaynak şiddeti 2 katı = Aydınlanma 2 katı",
+    "Uzaklık 2 katı = Aydınlanma dörtte bir",
+    "Yüzey eğik = Aydınlanma azalır",
+    "Yüzey dik = Aydınlanma en büyük"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Uzaklık",
+   "yonerge": "Bir lambadan uzaklaştıkça aydınlanmayı büyükten küçüğe sırala.",
+   "sira": [
+    "1 m",
+    "2 m",
+    "3 m",
+    "4 m"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Çıkarım",
+   "yonerge": "Aydınlanmanın uzaklığa bağlılığını incelemeyi sırala.",
+   "sira": [
+    "Lambayı sabit tut.",
+    "Lüksmetreyle farklı uzaklıklarda ölç.",
+    "Değerleri tabloya yaz.",
+    "Ters kare ilişkisini fark et."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Lüks",
+   "metin": "Aydınlanma birimi [lüks|lux] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.3.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Lümen",
+   "metin": "Işık akısı birimi [lümen] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.3.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Uzaklık",
+   "metin": "Uzaklık 3 katına çıkarsa aydınlanma [1/9|dokuzda bir] katına iner."
+  },
+  {
+   "kazanim": "FİZ.11.3.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Düzlem ayna",
+   "ciftler": [
+    "Görüntü = Sanal ve düz",
+    "Boy = Cisimle aynı",
+    "Uzaklık = Aynaya cisimle eşit uzaklıkta",
+    "Sağ-sol = Ters görünür"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Model",
+   "ciftler": [
+    "İki ayna arası 90° = 3 görüntü",
+    "İki ayna arası 60° = 5 görüntü",
+    "Paralel iki ayna = Sonsuz görüntü",
+    "Periskop = İki düzlem aynayla gözetleme"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Görüntü",
+   "yonerge": "Düzlem aynada görüntü çizmeyi sırala.",
+   "sira": [
+    "Cismin bir noktasından aynaya ışın gönder.",
+    "Yansıma yasasına göre yansıt.",
+    "Yansıyan ışınların uzantılarını aynanın arkasına çiz.",
+    "Uzantıların kesiştiği yer görüntüdür."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Periskop",
+   "yonerge": "Periskobu modellemeyi sırala.",
+   "sira": [
+    "Bir boru al.",
+    "Üst ve alt uçlara 45° eğik ayna yerleştir.",
+    "Üst aynaya gelen ışık alt aynaya yansır.",
+    "Gözle alt aynadan bak."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sanal",
+   "metin": "Düzlem aynada oluşan görüntü [sanaldır|sanal] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.3.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Uzaklık",
+   "metin": "Aynadan 2 m uzaktaki kişinin görüntüsü aynanın [2] m arkasında oluşur."
+  },
+  {
+   "kazanim": "FİZ.11.3.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sayı",
+   "metin": "Aralarındaki açı 90° olan iki aynada [3] görüntü oluşur."
+  },
+  {
+   "kazanim": "FİZ.11.3.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Ayna",
+   "ciftler": [
+    "Çukur ayna = Işığı toplar",
+    "Tümsek ayna = Işığı dağıtır",
+    "Odak noktası = Paralel ışınların toplandığı nokta",
+    "Merkez = Odak uzaklığının iki katı"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kullanım",
+   "ciftler": [
+    "Araba dikiz aynası = Tümsek ayna, geniş görüş",
+    "El feneri = Çukur ayna, paralel ışık",
+    "Makyaj aynası = Çukur ayna, büyük görüntü",
+    "Market güvenlik aynası = Tümsek ayna"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Özel ışın",
+   "yonerge": "Çukur aynada özel ışınları sırala.",
+   "sira": [
+    "Asal eksene paralel gelen ışın odaktan geçer.",
+    "Odaktan gelen ışın paralel yansır.",
+    "Merkezden gelen ışın kendi üzerine yansır.",
+    "Tepeye gelen ışın eşit açıyla yansır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştır",
+   "yonerge": "Çukur ve tümsek aynayı karşılaştırmayı sırala.",
+   "sira": [
+    "Yansıtıcı yüzeyin iç ya da dış olduğuna bak.",
+    "Işığı toplayıp dağıttığını belirle.",
+    "Görüntü özelliklerini incele.",
+    "Kullanım alanlarını eşleştir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Tümsek",
+   "metin": "Tümsek aynada görüntü her zaman [düz|sanal] ve küçüktür."
+  },
+  {
+   "kazanim": "FİZ.11.3.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Odak",
+   "metin": "Çukur aynada paralel ışınların toplandığı noktaya [odak] denir."
+  },
+  {
+   "kazanim": "FİZ.11.3.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Merkez",
+   "metin": "Merkez noktasının aynaya uzaklığı odak uzaklığının [2|iki] katıdır."
+  },
+  {
+   "kazanim": "FİZ.11.3.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Konum",
+   "ciftler": [
+    "Cisim merkezin dışında = Gerçek, ters, küçük",
+    "Cisim merkezde = Gerçek, ters, eşit",
+    "Cisim merkezle odak arasında = Gerçek, ters, büyük",
+    "Cisim odakla ayna arasında = Sanal, düz, büyük"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Odak",
+   "ciftler": [
+    "Cisim odakta = Görüntü sonsuzda",
+    "Tümsek aynada her konum = Sanal, düz, küçük",
+    "Perdeye düşen görüntü = Gerçek görüntü",
+    "Aynanın arkasında = Sanal görüntü"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Çukur aynada görüntü deneyini sırala.",
+   "sira": [
+    "Mumu aynadan uzakta yerleştir.",
+    "Perdeyi hareket ettirip net görüntüyü bul.",
+    "Mumu aynaya yaklaştırarak tekrar et.",
+    "Görüntü özelliklerini tabloya yaz."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Büyüklük",
+   "yonerge": "Çukur aynada cisim uzaklaştıkça görüntü boyunu büyükten küçüğe sırala.",
+   "sira": [
+    "Cisim merkezle odak arasında",
+    "Cisim merkezde",
+    "Cisim merkezin biraz dışında",
+    "Cisim çok uzakta"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Gerçek",
+   "metin": "Perdeye düşürülebilen görüntüye [gerçek] görüntü denir."
+  },
+  {
+   "kazanim": "FİZ.11.3.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sonsuz",
+   "metin": "Cisim çukur aynanın odağına konursa görüntü [sonsuzda] oluşur."
+  },
+  {
+   "kazanim": "FİZ.11.3.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Eşit",
+   "metin": "Cisim çukur aynanın merkezindeyse görüntü boyu cisme [eşittir|eşit] olarak bulunur."
+  },
+  {
+   "kazanim": "FİZ.11.3.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kırılma",
+   "ciftler": [
+    "Az yoğundan çok yoğuna = Normale yaklaşır",
+    "Çok yoğundan az yoğuna = Normalden uzaklaşır",
+    "Dik geliş = Kırılmaz",
+    "Kritik açı aşılırsa = Tam yansıma"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Sudaki kalem kırık görünür = Kırılma",
+    "Serap = Kırılma ve tam yansıma",
+    "Elmasın parlaması = Tam yansıma",
+    "Gökkuşağı = Kırılma ve renklere ayrılma"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Işığın havadan suya geçişini incelemeyi sırala.",
+   "sira": [
+    "Lazer ışığını su yüzeyine eğik gönder.",
+    "Gelme açısını ölç.",
+    "Kırılma açısını ölç.",
+    "Açıları karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Tam yansıma",
+   "yonerge": "Tam yansımaya giden süreci sırala.",
+   "sira": [
+    "Işık sudan havaya gider.",
+    "Gelme açısı artırılır.",
+    "Kırılma açısı 90°’ye ulaşır: kritik açı.",
+    "Daha büyük açıda ışık tamamen yansır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Yaklaşır",
+   "metin": "Işık az yoğun ortamdan çok yoğun ortama geçerken normale [yaklaşır] ve yavaşlar."
+  },
+  {
+   "kazanim": "FİZ.11.3.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kritik",
+   "metin": "Kırılma açısını 90° yapan gelme açısına [kritik|sınır] açı denir."
+  },
+  {
+   "kazanim": "FİZ.11.3.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Dik",
+   "metin": "Ortamlar arası sınıra dik gelen ışın [kırılmadan|kırılmaz] geçer."
+  },
+  {
+   "kazanim": "FİZ.11.3.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Derinlik",
+   "ciftler": [
+    "Havadan suya bakış = Cisim daha yakın görünür",
+    "Görünür derinlik = Gerçek derinlik × gözlemci ortam indisi ÷ cisim ortam indisi",
+    "Su indisi = 4/3",
+    "Havuz = Olduğundan sığ görünür"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "4 m derin havuz, dikey bakış = 3 m görünür",
+    "2 m derin havuz = 1,5 m görünür",
+    "8 m derin göl = 6 m görünür",
+    "Sudaki balık yukarı bakınca kuş = Daha uzak görünür"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "1,2 m derinlikteki taşın görünür derinliğini bulmayı sırala (n su 4/3, dikey bakış).",
+   "sira": [
+    "Görünür derinlik: gerçek × 1 ÷ (4/3)",
+    "1,2 × 3/4",
+    "0,9",
+    "0,9 m"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Çıkarım",
+   "yonerge": "Görünür derinlik çıkarımını sırala.",
+   "sira": [
+    "Cisimden gelen ışın sudan havaya geçer.",
+    "Normalden uzaklaşarak kırılır.",
+    "Göz ışını düz çizgi gibi algılar.",
+    "Cisim daha yüzeyde görünür."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sığ",
+   "metin": "Havuzlar olduğundan daha [sığ] görünür."
+  },
+  {
+   "kazanim": "FİZ.11.3.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "İndis",
+   "metin": "Suyun kırıcılık indisi yaklaşık [4/3|1,33] olur."
+  },
+  {
+   "kazanim": "FİZ.11.3.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Hesap",
+   "metin": "6 m derinlikteki cisim dikey bakışta [4,5] m derinde görünür."
+  },
+  {
+   "kazanim": "FİZ.11.3.6",
+   "sinif": 11,
+   "tur": "STEPS",
+   "baslik": "Derinlik",
+   "problem": "3,2 m derinlikteki bir taş dikey bakışta kaç m derinde görünür? (n su 4/3)",
+   "adimlar": [
+    "3,2 × 3 = 9,6",
+    "9,6 ÷ 4 = 2,4"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Fiber",
+   "ciftler": [
+    "Fiber optik = Işığı tam yansımayla taşıyan ince lif",
+    "Çekirdek = Kırıcılık indisi büyük iç kısım",
+    "Kılıf = Kırıcılık indisi küçük dış kısım",
+    "Çalışma ilkesi = Tam yansıma"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kullanım",
+   "ciftler": [
+    "İnternet altyapısı = Yüksek hızlı veri",
+    "Endoskopi = Vücut içini görüntüleme",
+    "Dekoratif aydınlatma = Işık lifleri",
+    "Sensörler = Ölçüm sistemleri"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "İlke",
+   "yonerge": "Fiber optikte ışığın ilerleyişini sırala.",
+   "sira": [
+    "Işık lifin ucundan girer.",
+    "Çekirdek-kılıf sınırına kritik açıdan büyük açıyla gelir.",
+    "Tam yansıyarak ilerler.",
+    "Lifin öteki ucundan çıkar."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Fiber optik hakkında bilgi toplamayı sırala.",
+   "sira": [
+    "Yapısını araştır.",
+    "Çalışma ilkesini öğren.",
+    "Kullanım alanlarını listele.",
+    "Bakır kabloyla karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Tam",
+   "metin": "Fiber optik kablolar ışığı tam [yansımayla|yansıma] taşır."
+  },
+  {
+   "kazanim": "FİZ.11.3.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Çekirdek",
+   "metin": "Fiberin çekirdeğinin kırıcılık indisi kılıftan [büyüktür|büyük] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.3.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Tıp",
+   "metin": "Vücut içini görüntülemede fiber optik kullanan yönteme [endoskopi] denir."
+  },
+  {
+   "kazanim": "FİZ.11.3.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Prizma",
+   "ciftler": [
+    "Beyaz ışık = Renklere ayrılır",
+    "En çok kırılan = Mor",
+    "En az kırılan = Kırmızı",
+    "Tam yansımalı prizma = 45° ile ışığı 90° döndürür"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Sistem",
+   "ciftler": [
+    "İki prizma ters = Renkler yeniden birleşir",
+    "Periskopta prizma = Ayna yerine kullanılır",
+    "Dürbün = Prizmalarla görüntü çevirme",
+    "Gökkuşağı = Su damlası prizma gibi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Renk",
+   "yonerge": "Beyaz ışığın prizmada ayrılan renklerini en az kırılandan en çok kırılana sırala.",
+   "sira": [
+    "Kırmızı",
+    "Turuncu",
+    "Sarı",
+    "Yeşil",
+    "Mavi",
+    "Mor"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Yol",
+   "yonerge": "Prizmada ışığın yolunu sırala.",
+   "sira": [
+    "Işık birinci yüzeye eğik gelir.",
+    "Normale yaklaşarak kırılır.",
+    "İkinci yüzeyden çıkarken normalden uzaklaşır.",
+    "Taban yönüne doğru sapmış olarak çıkar."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Mor",
+   "metin": "Prizmada en çok kırılan renk [mor] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.3.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ayrılma",
+   "metin": "Beyaz ışığın renklerine ayrılmasına [dispersiyon|renklere ayrılma] denir."
+  },
+  {
+   "kazanim": "FİZ.11.3.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Newton",
+   "metin": "Beyaz ışığın prizmayla renklere ayrıldığını gösteren bilim insanı [Newton] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.3.9",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Mercek",
+   "ciftler": [
+    "İnce kenarlı = Işığı toplar",
+    "Kalın kenarlı = Işığı dağıtır",
+    "Odak uzaklığı = Merkezden odağa uzaklık",
+    "Yakınsama gücü = Odak uzaklığının tersi, diyoptri"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.9",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kullanım",
+   "ciftler": [
+    "Büyüteç = İnce kenarlı",
+    "Miyop gözlüğü = Kalın kenarlı",
+    "Hipermetrop gözlüğü = İnce kenarlı, yakın için",
+    "Fotoğraf makinesi = İnce kenarlı mercek sistemi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.9",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştır",
+   "yonerge": "Mercek türlerini karşılaştırmayı sırala.",
+   "sira": [
+    "Kenar ve orta kalınlığını karşılaştır.",
+    "Işığı toplayıp dağıttığına bak.",
+    "Görüntü özelliklerini incele.",
+    "Kullanım alanlarını eşleştir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.9",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Güç",
+   "yonerge": "Mercekleri yakınsama gücü küçükten büyüğe sırala (ince kenarlı).",
+   "sira": [
+    "Odak 1 m",
+    "Odak 50 cm",
+    "Odak 25 cm",
+    "Odak 10 cm"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Diyoptri",
+   "metin": "Mercek gücünün birimi [diyoptri] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.11.3.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Miyop",
+   "metin": "Miyop göz kusuru [kalın] kenarlı mercekle düzeltilir."
+  },
+  {
+   "kazanim": "FİZ.11.3.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Güç",
+   "metin": "Odak uzaklığı 0,5 m olan merceğin gücü [2] diyoptridir."
+  },
+  {
+   "kazanim": "FİZ.11.3.10",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Görüntü",
+   "ciftler": [
+    "Cisim 2F’nin dışında = Gerçek, ters, küçük",
+    "Cisim 2F’de = Gerçek, ters, eşit",
+    "Cisim F ile 2F arasında = Gerçek, ters, büyük",
+    "Cisim F ile mercek arasında = Sanal, düz, büyük"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.10",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Cihaz",
+   "ciftler": [
+    "Fotoğraf makinesi = Cisim 2F dışında",
+    "Projeksiyon = Cisim F ile 2F arasında",
+    "Büyüteç = Cisim F içinde",
+    "Kalın kenarlı mercek = Her zaman sanal, düz, küçük"
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.10",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "İnce kenarlı mercekle görüntü deneyini sırala.",
+   "sira": [
+    "Mum, mercek ve perdeyi aynı hizaya koy.",
+    "Mumu 2F’nin dışına yerleştir.",
+    "Perdeyi oynatarak net görüntüyü bul.",
+    "Mumu yaklaştırarak gözlemleri tekrarla."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.10",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Büyüteç",
+   "yonerge": "Büyüteçle okumayı sırala.",
+   "sira": [
+    "Büyüteci yazının üstüne tut.",
+    "Yazıyı odak uzaklığının içinde bırak.",
+    "Gözünü büyütece yaklaştır.",
+    "Düz ve büyük sanal görüntüyü gör."
+   ]
+  },
+  {
+   "kazanim": "FİZ.11.3.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Büyüteç",
+   "metin": "Büyüteçte cisim odak uzaklığının [içine|içinde] konur."
+  },
+  {
+   "kazanim": "FİZ.11.3.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ters",
+   "metin": "Fotoğraf makinesinde görüntü [ters] ve küçüktür."
+  },
+  {
+   "kazanim": "FİZ.11.3.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Eşit",
+   "metin": "Cisim 2F’deyse görüntü boyu cisme [eşittir|eşit] olarak bulunur."
+  }
+ ]
+}

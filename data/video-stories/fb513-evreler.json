@@ -1,0 +1,212 @@
+{
+  "id": "vstory_fb513_evreler",
+  "outcomeCode": "FB.5.1.3",
+  "gradeLevel": 5,
+  "title": "Ay’ın Evreleri",
+  "summary": "Ela ile Kaan, Ay’ın neden her gece farklı göründüğünü bir lamba ve bir topla model kurarak çözüyor. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim animasyonudur; ölçekler gösterim amaçlıdır.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Ay şekil mi değiştiriyor?",
+        "media": "/video-hikaye/fb513/s1.mp4",
+        "poster": "/video-hikaye/fb513/s1.jpg",
+        "duration": 18.4,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence Ay neden farklı görünüyor?",
+          "options": [
+            {
+              "id": "shadow",
+              "text": "Dünya’nın gölgesi Ay’a düşüyor",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            },
+            {
+              "id": "half",
+              "text": "Ay’ın aydınlık yarısını farklı açılardan görüyoruz",
+              "to": "s2a",
+              "fit": "RIGHT"
+            }
+          ],
+          "voice": "/video-hikaye/fb513/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Aydınlık yarı",
+        "media": "/video-hikaye/fb513/s2a.mp4",
+        "poster": "/video-hikaye/fb513/s2a.jpg",
+        "duration": 16,
+        "cues": [
+          {
+            "id": "c2",
+            "at": 10.6,
+            "rewindTo": 0,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Güneş, Ay’ın her zaman [b1] aydınlatır."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "yarısını",
+                    "yarısı",
+                    "yarı"
+                  ]
+                }
+              }
+            },
+            "show": "yarısını",
+            "explain": "Güneş, Ay’ın her zaman yarısını aydınlatır; biz bu aydınlık yarının farklı kısımlarını görürüz.",
+            "voice": "/video-hikaye/fb513/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb513/ses/x-c2-7bb621f54b60.mp3"
+          }
+        ],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Gölge mi?",
+        "media": "/video-hikaye/fb513/s2b.mp4",
+        "poster": "/video-hikaye/fb513/s2b.jpg",
+        "duration": 18.4,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Evre modeli",
+        "media": "/video-hikaye/fb513/s3.mp4",
+        "poster": "/video-hikaye/fb513/s3.jpg",
+        "duration": 34.6,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 20.6,
+            "rewindTo": 11.4,
+            "kind": "SEQUENCE",
+            "prompt": "Ana evreleri Yeni Ay’dan başlayarak sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Dolunay"
+                },
+                {
+                  "id": "w1",
+                  "text": "Yeni Ay"
+                },
+                {
+                  "id": "w4",
+                  "text": "Son Dördün"
+                },
+                {
+                  "id": "w2",
+                  "text": "İlk Dördün"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Yeni Ay → İlk Dördün → Dolunay → Son Dördün",
+            "explain": "Ana evreler sırasıyla Yeni Ay, İlk Dördün, Dolunay ve Son Dördün’dür.",
+            "voice": "/video-hikaye/fb513/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb513/ses/x-c1-b58f3e7714f5.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 28.0,
+            "rewindTo": 20.8,
+            "kind": "CHOICE",
+            "prompt": "Dolunaydan yaklaşık bir hafta sonra Ay hangi evrede görülür?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Yeni Ay"
+                },
+                {
+                  "key": "B",
+                  "text": "İlk Dördün"
+                },
+                {
+                  "key": "C",
+                  "text": "Son Dördün"
+                },
+                {
+                  "key": "D",
+                  "text": "Yine Dolunay"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Son Dördün",
+            "explain": "Ana evreler arasında yaklaşık bir hafta vardır; Dolunaydan sonra Son Dördün gelir.",
+            "voice": "/video-hikaye/fb513/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb513/ses/x-c3-495bc87e80da.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 33.6,
+            "rewindTo": 11.4,
+            "kind": "LETTERS",
+            "prompt": "Yeni Ay’dan sonra görülen ince, yay biçimli evrenin adı nedir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "L",
+                "İ",
+                "A",
+                "H",
+                "L"
+              ]
+            },
+            "answer": {
+              "word": "HİLAL"
+            },
+            "show": "HİLAL",
+            "explain": "Yeni Ay’dan sonra ince, yay biçimli hilal görülür.",
+            "voice": "/video-hikaye/fb513/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb513/ses/x-c4-d6675d215652.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb513/s4.mp4",
+        "poster": "/video-hikaye/fb513/s4.jpg",
+        "duration": 28,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

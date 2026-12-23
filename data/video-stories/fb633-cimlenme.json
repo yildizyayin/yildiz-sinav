@@ -1,0 +1,220 @@
+{
+  "id": "vstory_fb633_cimlenme",
+  "outcomeCode": "FB.6.3.3",
+  "gradeLevel": 6,
+  "title": "Fasulye Deneyi",
+  "summary": "Ela ile Kaan fasulye tohumlarını farklı koşullarda bekletiyor. Çimlenmeye etki eden faktörlerle ilgili hipotez kurup test ediyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Fasulye Deneyi",
+        "media": "/video-hikaye/fb633/s1.mp4",
+        "poster": "/video-hikaye/fb633/s1.jpg",
+        "duration": 18.3,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence kuru pamuktaki fasulye tohumu çimlenir mi?",
+          "options": [
+            {
+              "id": "no",
+              "text": "Hayır, suya ihtiyacı var",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "yes",
+              "text": "Evet, toprak olmasa da çimlenir",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb633/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb633/s2a.mp4",
+        "poster": "/video-hikaye/fb633/s2a.jpg",
+        "duration": 13.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb633/s2b.mp4",
+        "poster": "/video-hikaye/fb633/s2b.jpg",
+        "duration": 14.3,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb633/s3.mp4",
+        "poster": "/video-hikaye/fb633/s3.jpg",
+        "duration": 30.6,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 10.8,
+            "rewindTo": 4.7,
+            "kind": "CHOICE",
+            "prompt": "Hangisi çimlenme için gerekli değildir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Su"
+                },
+                {
+                  "key": "B",
+                  "text": "Uygun sıcaklık"
+                },
+                {
+                  "key": "C",
+                  "text": "Hava (oksijen)"
+                },
+                {
+                  "key": "D",
+                  "text": "Işık"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "D"
+            },
+            "show": "Işık",
+            "explain": "Tohumun çimlenmesi için ışık şart değildir; su, uygun sıcaklık ve hava gerekir.",
+            "voice": "/video-hikaye/fb633/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb633/ses/x-c1-4b0b04fe2450.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 15.5,
+            "rewindTo": 10.7,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Buzdolabındaki tohum çimlenmedi; çünkü [b1] uygun değildi."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "sıcaklık"
+                  ]
+                }
+              }
+            },
+            "show": "sıcaklık",
+            "explain": "Çok düşük sıcaklıkta tohum çimlenmez.",
+            "voice": "/video-hikaye/fb633/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb633/ses/x-c2-8b8b91714d7b.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 22.7,
+            "rewindTo": 15.7,
+            "kind": "CHOICE",
+            "prompt": "Suyun çimlenmeye etkisini araştırırken hangisini değiştirmeliyiz?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Tohum türünü"
+                },
+                {
+                  "key": "B",
+                  "text": "Su miktarını"
+                },
+                {
+                  "key": "C",
+                  "text": "Sıcaklığı"
+                },
+                {
+                  "key": "D",
+                  "text": "Kabın boyunu"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Su miktarını",
+            "explain": "Yalnız araştırdığımız değişkeni, yani suyu değiştiririz; diğerleri aynı kalır.",
+            "voice": "/video-hikaye/fb633/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb633/ses/x-c3-5b3e34fafcac.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 29.6,
+            "rewindTo": 22.9,
+            "kind": "SEQUENCE",
+            "prompt": "Bilimsel çalışmanın adımlarını sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Gözlem yap ve kaydet"
+                },
+                {
+                  "id": "w1",
+                  "text": "Hipotez kur"
+                },
+                {
+                  "id": "w4",
+                  "text": "Sonucu hipotezle karşılaştır"
+                },
+                {
+                  "id": "w2",
+                  "text": "Deneyi düzenle"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Hipotez kur → Deneyi düzenle → Gözlem yap ve kaydet → Sonucu hipotezle karşılaştır",
+            "explain": "Hipotez kurulur, deney düzenlenir, gözlemler kaydedilir ve sonuç hipotezle karşılaştırılır.",
+            "voice": "/video-hikaye/fb633/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb633/ses/x-c4-234b2ae65b65.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb633/s4.mp4",
+        "poster": "/video-hikaye/fb633/s4.jpg",
+        "duration": 23.9,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

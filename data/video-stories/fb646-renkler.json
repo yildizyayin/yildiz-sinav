@@ -1,0 +1,204 @@
+{
+  "id": "vstory_fb646_renk",
+  "outcomeCode": "FB.6.4.6",
+  "gradeLevel": 6,
+  "title": "Kırmızı Elmanın Sırrı",
+  "summary": "Nibiru Akademi bölümü: Kaan karanlık odada elmaya farklı renkte ışık tutuyor ve elma bir anda siyah görünüyor! Cisimlerin rengini gözlem verileriyle açıklıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Kırmızı Elmanın Sırrı",
+        "media": "/video-hikaye/fb646/s1.mp4",
+        "poster": "/video-hikaye/fb646/s1.jpg",
+        "duration": 18.6,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence kırmızı elma neden kırmızı görünür?",
+          "options": [
+            {
+              "id": "reflect",
+              "text": "Kırmızı ışığı yansıttığı için",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "paint",
+              "text": "Kırmızı ışık ürettiği için",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb646/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb646/s2a.mp4",
+        "poster": "/video-hikaye/fb646/s2a.jpg",
+        "duration": 12.7,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb646/s2b.mp4",
+        "poster": "/video-hikaye/fb646/s2b.jpg",
+        "duration": 14.3,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb646/s3.mp4",
+        "poster": "/video-hikaye/fb646/s3.jpg",
+        "duration": 27.3,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.7,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Beyaz bir kâğıt neden beyaz görünür?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Bütün renkleri soğurur"
+                },
+                {
+                  "key": "B",
+                  "text": "Bütün renkleri yansıtır"
+                },
+                {
+                  "key": "C",
+                  "text": "Yalnız maviyi yansıtır"
+                },
+                {
+                  "key": "D",
+                  "text": "Işık üretir"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Bütün renkleri yansıtır",
+            "explain": "Beyaz cisim bütün renkleri yansıtır.",
+            "voice": "/video-hikaye/fb646/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb646/ses/x-c1-cabc322426e6.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 10.9,
+            "rewindTo": 4.9,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Siyah cisim bütün renkleri [b1]."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "soğurur"
+                  ]
+                }
+              }
+            },
+            "show": "soğurur",
+            "explain": "Siyah cisim ışığın tamamını soğurur; bu yüzden siyah görünür.",
+            "voice": "/video-hikaye/fb646/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb646/ses/x-c2-9b6a0904fc8d.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 18.0,
+            "rewindTo": 10.7,
+            "kind": "CHOICE",
+            "prompt": "Kırmızı elmaya yalnız yeşil ışık tutulursa nasıl görünür?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kırmızı"
+                },
+                {
+                  "key": "B",
+                  "text": "Yeşil"
+                },
+                {
+                  "key": "C",
+                  "text": "Siyah"
+                },
+                {
+                  "key": "D",
+                  "text": "Beyaz"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Siyah",
+            "explain": "Elma yalnız kırmızıyı yansıtır; yeşil ışığı soğurur ve siyah görünür.",
+            "voice": "/video-hikaye/fb646/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb646/ses/x-c3-9564461d75ab.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 26.4,
+            "rewindTo": 22.9,
+            "kind": "LETTERS",
+            "prompt": "Yaprak hangi rengi yansıttığı için yeşil görünür? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "Ş",
+                "Y",
+                "E",
+                "İ",
+                "L"
+              ]
+            },
+            "answer": {
+              "word": "YEŞİL"
+            },
+            "show": "YEŞİL",
+            "explain": "Yaprak yeşil ışığı yansıtır, diğer renkleri soğurur.",
+            "voice": "/video-hikaye/fb646/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb646/ses/x-c4-05d22452adbc.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb646/s4.mp4",
+        "poster": "/video-hikaye/fb646/s4.jpg",
+        "duration": 19.8,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

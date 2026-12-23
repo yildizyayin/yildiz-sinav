@@ -1,0 +1,1293 @@
+{
+ "paket": "10. sınıf Biyoloji · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "BİY.10.1.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Enerji",
+   "ciftler": [
+    "ATP = Hücrenin enerji molekülü",
+    "Güneş = Ekosistemin temel enerji kaynağı",
+    "Üretici = Kendi besinini üretir",
+    "Tüketici = Besinini dışarıdan alır"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Süreç",
+   "ciftler": [
+    "Fotosentez = Işık enerjisini kimyasal enerjiye çevirir",
+    "Solunum = Besindeki enerjiyi ATP’ye aktarır",
+    "Kemosentez = Kimyasal enerjiyle besin üretimi",
+    "ATP kullanımı = Hareket, taşıma, sentez"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Akış",
+   "yonerge": "Enerjinin Güneş’ten hücreye ulaşmasını sırala.",
+   "sira": [
+    "Güneş ışığı yayılır.",
+    "Bitki fotosentezle besin üretir.",
+    "Hayvan bitkiyi yer.",
+    "Hücresel solunumla ATP üretilir."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Kullanım",
+   "yonerge": "ATP kullanılan olaylara örnekleri sırala.",
+   "sira": [
+    "Kas kasılması",
+    "Aktif taşıma",
+    "Protein sentezi",
+    "Sinir iletimi"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "ATP",
+   "metin": "Hücrenin doğrudan kullandığı enerji molekülü [ATP] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.10.1.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Güneş",
+   "metin": "Ekosistemlerin temel enerji kaynağı [Güneş] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.10.1.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Üretici",
+   "metin": "Kendi besinini üreten canlılara [üretici] denir."
+  },
+  {
+   "kazanim": "BİY.10.1.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Evre",
+   "ciftler": [
+    "Işığa bağımlı tepkimeler = Tilakoit zarda",
+    "Işıktan bağımsız tepkimeler = Stromada",
+    "Su = Parçalanır, oksijen açığa çıkar",
+    "CO₂ = Glikoza dönüştürülür"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Madde",
+   "ciftler": [
+    "Klorofil = Işığı soğurur",
+    "ATP ve NADPH = Işık evresinin ürünleri",
+    "Calvin döngüsü = Karbon tutma",
+    "Oksijen = Sudan gelir"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Fotosentez modelini sırala.",
+   "sira": [
+    "Klorofil ışığı soğurur.",
+    "Su parçalanır, oksijen çıkar.",
+    "ATP ve NADPH üretilir.",
+    "Calvin döngüsünde CO₂ glikoza çevrilir."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Denklem",
+   "yonerge": "Fotosentez denkleminin bileşenlerini sırala.",
+   "sira": [
+    "Karbondioksit ve su",
+    "Işık enerjisi ve klorofil",
+    "Glikoz",
+    "Oksijen"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Klorofil",
+   "metin": "Fotosentezde ışığı soğuran pigment [klorofil] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.10.1.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Oksijen",
+   "metin": "Fotosentezde açığa çıkan oksijen [sudan|su] kaynaklanır."
+  },
+  {
+   "kazanim": "BİY.10.1.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Calvin",
+   "metin": "Işıktan bağımsız tepkimelere [Calvin] döngüsü denir."
+  },
+  {
+   "kazanim": "BİY.10.1.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Deney",
+   "ciftler": [
+    "Elodea bitkisi = Oksijen kabarcığı gözlemi",
+    "İyot testi = Yaprakta nişasta kontrolü",
+    "Alüminyum folyo = Işığı engeller",
+    "Kireç suyu = CO₂ varlığını gösterir"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Değişken",
+   "ciftler": [
+    "Işık şiddeti artarsa = Kabarcık sayısı artar",
+    "Karanlık = Fotosentez durur",
+    "CO₂ verilirse = Fotosentez hızlanır",
+    "Sıcaklık çok yükselirse = Hız düşer"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Nişasta",
+   "yonerge": "Yaprakta nişasta oluştuğunu gösteren deneyi sırala.",
+   "sira": [
+    "Bitkiyi iki gün karanlıkta beklet.",
+    "Bir yaprağın yarısını folyoyla kapat ve ışığa koy.",
+    "Yaprağı alkolde kaynatarak klorofili çıkar.",
+    "İyot damlat, açık kalan bölge mavi-mor olur."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Kabarcık",
+   "yonerge": "Elodea ile ışık şiddeti deneyini sırala.",
+   "sira": [
+    "Elodeayı suya koy.",
+    "Lambayı farklı uzaklıklara yerleştir.",
+    "Dakikadaki kabarcık sayısını say.",
+    "Işık arttıkça kabarcığın arttığını gör."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Folyo",
+   "metin": "Yaprağın ışık almasını engellemek için alüminyum [folyo] kullanılır."
+  },
+  {
+   "kazanim": "BİY.10.1.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Kabarcık",
+   "metin": "Su bitkisinden çıkan kabarcıklar [oksijendir|oksijen] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.10.1.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "İyot",
+   "metin": "Yaprakta nişasta varlığını [iyot] çözeltisi gösterir."
+  },
+  {
+   "kazanim": "BİY.10.1.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kemosentez",
+   "ciftler": [
+    "Kemosentez = Kimyasal enerjiyle besin üretimi",
+    "Kemosentetik bakteri = Işık kullanmaz",
+    "Enerji kaynağı = İnorganik maddelerin yükseltgenmesi",
+    "Okyanus tabanı bacaları = Kemosentezin yaygın olduğu yer"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Nitrifikasyon bakterileri = Amonyağı nitrata çevirir",
+    "Kükürt bakterileri = Hidrojen sülfürü kullanır",
+    "Demir bakterileri = Demir bileşiklerini kullanır",
+    "Fotosentez farkı = Işık yerine kimyasal enerji"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Süreç",
+   "yonerge": "Kemosentezi sırala.",
+   "sira": [
+    "İnorganik madde yükseltgenir.",
+    "Açığa çıkan enerji tutulur.",
+    "ATP üretilir.",
+    "CO₂ kullanılarak besin sentezlenir."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Kemosentez hakkında bilgi toplamayı sırala.",
+   "sira": [
+    "Tanımını öğren.",
+    "Kemosentez yapan canlıları araştır.",
+    "Fotosentezle karşılaştır.",
+    "Ekosistemdeki önemini yaz."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Işık",
+   "metin": "Kemosentezde [ışık] enerjisi kullanılmaz."
+  },
+  {
+   "kazanim": "BİY.10.1.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Azot",
+   "metin": "Nitrifikasyon bakterileri [azot] döngüsünde rol alır."
+  },
+  {
+   "kazanim": "BİY.10.1.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Baca",
+   "metin": "Okyanus tabanındaki sıcak su bacalarında yaşam [kemosentezle|kemosentez] desteklenir."
+  },
+  {
+   "kazanim": "BİY.10.1.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Sindirim",
+   "ciftler": [
+    "Mekanik sindirim = Besinin fiziksel olarak parçalanması",
+    "Kimyasal sindirim = Enzimlerle küçük moleküllere ayrılma",
+    "Hücre içi sindirim = Tek hücrelilerde",
+    "Hücre dışı sindirim = Sindirim kanalında"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Organ",
+   "ciftler": [
+    "Ağız = Nişasta sindirimi başlar",
+    "Mide = Protein sindirimi başlar",
+    "İnce bağırsak = Sindirimin tamamlandığı yer",
+    "Kalın bağırsak = Su emilimi"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Kanal",
+   "yonerge": "Sindirim kanalındaki organları besinin geçiş sırasına göre sırala.",
+   "sira": [
+    "Ağız",
+    "Yutak",
+    "Yemek borusu",
+    "Mide",
+    "İnce bağırsak",
+    "Kalın bağırsak"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Sindirim türünü belirlemeyi sırala.",
+   "sira": [
+    "Besinin nasıl parçalandığına bak.",
+    "Enzim kullanılıp kullanılmadığını belirle.",
+    "Hücre içinde mi dışında mı olduğuna bak.",
+    "Türü adlandır."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Mekanik",
+   "metin": "Dişlerle çiğneme [mekanik] sindirimdir."
+  },
+  {
+   "kazanim": "BİY.10.1.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "İnce",
+   "metin": "Sindirim [ince bağırsakta|ince bağırsak] tamamlanır."
+  },
+  {
+   "kazanim": "BİY.10.1.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Mide",
+   "metin": "Protein sindirimi [midede|mide] başlar."
+  },
+  {
+   "kazanim": "BİY.10.1.6",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Süreç",
+   "ciftler": [
+    "Sindirim = Büyük molekülleri küçültme",
+    "Emilim = Küçük moleküllerin kana geçişi",
+    "Taşıma = Kanla hücrelere iletim",
+    "Villus = Emilim yüzeyini artırır"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.6",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Yapı",
+   "ciftler": [
+    "Villus = İnce bağırsak tümsekleri",
+    "Mikrovillus = Villus hücrelerindeki çıkıntılar",
+    "Kılcal damar = Glikoz ve amino asit emer",
+    "Lenf kılcalı = Yağ asitlerini emer"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.6",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Yol",
+   "yonerge": "Bir glikoz molekülünün hücreye ulaşmasını sırala.",
+   "sira": [
+    "Nişasta sindirilir.",
+    "Glikoz ince bağırsakta emilir.",
+    "Kan yoluyla taşınır.",
+    "Hücreye girip solunumda kullanılır."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.6",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Yüzey",
+   "yonerge": "İnce bağırsakta emilim yüzeyini artıran yapıları büyükten küçüğe sırala.",
+   "sira": [
+    "Halka biçimli kıvrımlar",
+    "Villuslar",
+    "Mikrovilluslar"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Villus",
+   "metin": "İnce bağırsaktaki emilim tümseklerine [villus] denir."
+  },
+  {
+   "kazanim": "BİY.10.1.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Emilim",
+   "metin": "Sindirilen besinlerin kana geçmesine [emilim] denir."
+  },
+  {
+   "kazanim": "BİY.10.1.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Lenf",
+   "metin": "Yağ asitleri [lenf] kılcallarına emilir."
+  },
+  {
+   "kazanim": "BİY.10.1.7",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Evre",
+   "ciftler": [
+    "Glikoliz = Sitoplazmada",
+    "Krebs döngüsü = Mitokondri matriksinde",
+    "Elektron taşıma sistemi = Mitokondri iç zarında",
+    "Son elektron alıcısı = Oksijen"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.7",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Ürün",
+   "ciftler": [
+    "Glikoliz = 2 pirüvat ve az ATP",
+    "Krebs = CO₂ ve NADH",
+    "Elektron taşıma = Çok ATP ve su",
+    "Oksijensiz ortamda = Fermantasyon"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.7",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Oksijenli solunum evrelerini sırala.",
+   "sira": [
+    "Glikoliz",
+    "Pirüvatın mitokondriye girişi",
+    "Krebs döngüsü",
+    "Elektron taşıma sistemi"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.7",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Denklem",
+   "yonerge": "Hücresel solunum denklemini sırala.",
+   "sira": [
+    "Glikoz ve oksijen",
+    "Enzimler",
+    "Karbondioksit ve su",
+    "ATP enerjisi"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Glikoliz",
+   "metin": "Solunumun ilk evresi olan [glikoliz] sitoplazmada gerçekleşir."
+  },
+  {
+   "kazanim": "BİY.10.1.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Oksijen",
+   "metin": "Elektron taşıma sisteminde son elektron alıcısı [oksijen] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.10.1.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Krebs",
+   "metin": "Mitokondri matriksinde gerçekleşen döngüye [Krebs] döngüsü denir."
+  },
+  {
+   "kazanim": "BİY.10.1.8",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Besin",
+   "ciftler": [
+    "Karbonhidrat = Glikoliz yoluyla",
+    "Yağ = Yağ asidi ve gliserol olarak solunuma girer",
+    "Protein = Amino asitlerin azotu ayrılarak",
+    "Glikojen = Karaciğer ve kasta depo"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.8",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Karşılaştır",
+   "ciftler": [
+    "Gramı başına en çok enerji = Yağ",
+    "İlk tercih edilen = Karbonhidrat",
+    "En son tercih edilen = Protein",
+    "Protein yıkımının atığı = Üre"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.8",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Kullanım",
+   "yonerge": "Uzun süreli açlıkta enerji kaynaklarının kullanım sırasını düzenle.",
+   "sira": [
+    "Kandaki glikoz",
+    "Glikojen depoları",
+    "Yağ depoları",
+    "Proteinler"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.8",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Enerji",
+   "yonerge": "Besinleri gram başına enerji düşükten yükseğe sırala.",
+   "sira": [
+    "Karbonhidrat",
+    "Protein",
+    "Yağ"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.8",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Yağ",
+   "metin": "Gram başına en çok enerji veren besin [yağdır|yağ] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.10.1.8",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Üre",
+   "metin": "Protein yıkımı sonucu karaciğerde [üre] oluşur."
+  },
+  {
+   "kazanim": "BİY.10.1.8",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Glikojen",
+   "metin": "Hayvanlarda depo karbonhidrat [glikojen] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.10.1.9",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Fermantasyon",
+   "ciftler": [
+    "Etil alkol fermantasyonu = Maya, ekmek ve hamur",
+    "Laktik asit fermantasyonu = Yoğurt ve kas yorgunluğu",
+    "Oksijen = Kullanılmaz",
+    "ATP = Az üretilir"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.9",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Ürün",
+   "ciftler": [
+    "Maya fermantasyonu = Etil alkol ve CO₂",
+    "Yoğurt bakterisi = Sütü laktik asitle pıhtılaştırır",
+    "Kasta yoğun egzersiz = Laktik asit birikimi, yorgunluk",
+    "Hamurun kabarması = CO₂"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.9",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Maya fermantasyonu deneyini sırala.",
+   "sira": [
+    "Şişeye ılık su, şeker ve maya koy.",
+    "Şişenin ağzına balon geçir.",
+    "Ilık yerde beklet.",
+    "Balonun CO₂ ile şiştiğini gözle."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.9",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Yoğurt",
+   "yonerge": "Yoğurt yapımını sırala.",
+   "sira": [
+    "Süt kaynatılıp ılıtılır.",
+    "Maya olarak biraz yoğurt eklenir.",
+    "Ilık ortamda bekletilir.",
+    "Laktik asitle süt yoğurda dönüşür."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.1.9",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Oksijen",
+   "metin": "Fermantasyon [oksijensiz] ortamda gerçekleşir."
+  },
+  {
+   "kazanim": "BİY.10.1.9",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Balon",
+   "metin": "Maya deneyinde balonu şişiren gaz [karbondioksit|CO₂] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.10.1.9",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Laktik",
+   "metin": "Yoğurt yapımında [laktik] asit fermantasyonu gerçekleşir."
+  },
+  {
+   "kazanim": "BİY.10.2.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Bileşen",
+   "ciftler": [
+    "Cansız bileşen = Su, ışık, sıcaklık, toprak",
+    "Üretici = Bitkiler ve algler",
+    "Tüketici = Hayvanlar",
+    "Ayrıştırıcı = Bakteri ve mantarlar"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "İlişki",
+   "ciftler": [
+    "Işık = Fotosentezi etkiler",
+    "Sıcaklık = Canlıların dağılımını etkiler",
+    "Toprak pH’ı = Bitki türlerini belirler",
+    "Su = Yaşam için zorunlu"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Düzey",
+   "yonerge": "Ekolojik organizasyon düzeylerini küçükten büyüğe sırala.",
+   "sira": [
+    "Birey",
+    "Popülasyon",
+    "Komünite",
+    "Ekosistem",
+    "Biyosfer"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Çözümleme",
+   "yonerge": "Bir ekosistemi çözümlemeyi sırala.",
+   "sira": [
+    "Cansız bileşenleri listele.",
+    "Üreticileri belirle.",
+    "Tüketicileri ve ayrıştırıcıları belirle.",
+    "Aralarındaki ilişkileri ok ile göster."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Ayrıştırıcı",
+   "metin": "Ölü canlıları parçalayan bakteri ve mantarlara [ayrıştırıcı] denir."
+  },
+  {
+   "kazanim": "BİY.10.2.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Popülasyon",
+   "metin": "Aynı alanda yaşayan aynı tür bireylerin oluşturduğu topluluğa [popülasyon] denir."
+  },
+  {
+   "kazanim": "BİY.10.2.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Komünite",
+   "metin": "Aynı alandaki farklı popülasyonların oluşturduğu topluluğa [komünite] denir."
+  },
+  {
+   "kazanim": "BİY.10.2.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Etkileşim",
+   "ciftler": [
+    "Mutualizm = İki taraf da yarar görür",
+    "Kommensalizm = Biri yararlanır, diğeri etkilenmez",
+    "Parazitlik = Biri yararlanır, diğeri zarar görür",
+    "Rekabet = İki taraf da zarar görür"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Arı ve çiçek = Mutualizm",
+    "Köpekbalığı ve vantuz balığı = Kommensalizm",
+    "Bit ve insan = Parazitlik",
+    "Aslan ve sırtlan aynı av için = Rekabet"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Popülasyon",
+   "yonerge": "Yeni bir ortama gelen popülasyonun büyümesini sırala.",
+   "sira": [
+    "Uyum evresi, yavaş artış",
+    "Hızlı üstel artış",
+    "Kaynaklar sınırlanır, artış yavaşlar",
+    "Taşıma kapasitesinde dengelenir"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Süksesyon",
+   "yonerge": "Çıplak kayada süksesyonu sırala.",
+   "sira": [
+    "Likenler yerleşir.",
+    "Toprak oluşmaya başlar.",
+    "Otsu bitkiler gelir.",
+    "Çalılar ve ağaçlar gelir."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Mutualizm",
+   "metin": "İki tarafın da yarar gördüğü ilişkiye [mutualizm] denir."
+  },
+  {
+   "kazanim": "BİY.10.2.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Taşıma",
+   "metin": "Bir ortamın destekleyebileceği en fazla birey sayısına taşıma [kapasitesi] denir."
+  },
+  {
+   "kazanim": "BİY.10.2.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Parazit",
+   "metin": "Konağına zarar vererek yaşayan canlıya [parazit] denir."
+  },
+  {
+   "kazanim": "BİY.10.2.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Enerji akışı",
+   "ciftler": [
+    "Üretici = Birinci basamak",
+    "Birincil tüketici = Otçul",
+    "İkincil tüketici = Etçil",
+    "Basamaklar arası aktarım = Yaklaşık yüzde 10"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Piramit",
+   "ciftler": [
+    "Enerji piramidi = Her zaman tabanı geniş",
+    "Basamak yükseldikçe = Enerji azalır",
+    "Kayıp enerji = Isı olarak",
+    "Biyolojik birikim = Üst basamakta zehir artar"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Zincir",
+   "yonerge": "Bir besin zincirini sırala.",
+   "sira": [
+    "Ot",
+    "Çekirge",
+    "Kurbağa",
+    "Yılan",
+    "Kartal"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Enerji",
+   "yonerge": "10 000 kJ üretici enerjisinin basamaklara aktarımını sırala.",
+   "sira": [
+    "Üretici: 10 000 kJ",
+    "Birincil tüketici: 1 000 kJ",
+    "İkincil tüketici: 100 kJ",
+    "Üçüncül tüketici: 10 kJ"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Yüzde",
+   "metin": "Bir basamaktan diğerine enerjinin yaklaşık yüzde [10|on] kadarı aktarılır."
+  },
+  {
+   "kazanim": "BİY.10.2.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Isı",
+   "metin": "Basamaklar arasında enerjinin çoğu [ısı] olarak kaybolur."
+  },
+  {
+   "kazanim": "BİY.10.2.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Otçul",
+   "metin": "Birincil tüketiciler genellikle [otçuldur|otçul] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.10.2.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Döngü",
+   "ciftler": [
+    "Su döngüsü = Buharlaşma, yoğuşma, yağış",
+    "Karbon döngüsü = Fotosentez ve solunum",
+    "Azot döngüsü = Azot bağlayan bakteriler",
+    "Fosfor döngüsü = Kayalardan canlılara"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Süreç",
+   "ciftler": [
+    "Fotosentez = Atmosferden CO₂ alır",
+    "Solunum = Atmosfere CO₂ verir",
+    "Azot bağlama = Havadaki azotu bitkilerin kullanacağı forma çevirir",
+    "Denitrifikasyon = Azotu atmosfere geri verir"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Azot",
+   "yonerge": "Azot döngüsünü sırala.",
+   "sira": [
+    "Havadaki azot bakterilerce bağlanır.",
+    "Amonyak nitrata dönüşür.",
+    "Bitkiler nitratı alır.",
+    "Ölü canlılar ayrışır, azot geri döner."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Karbon",
+   "yonerge": "Karbon döngüsünü sırala.",
+   "sira": [
+    "Bitkiler fotosentezle CO₂ alır.",
+    "Karbon besin zincirine geçer.",
+    "Canlılar solunumla CO₂ verir.",
+    "Fosil yakıtların yakılmasıyla da CO₂ salınır."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Baklagil",
+   "metin": "Baklagillerin köklerinde [azot] bağlayan bakteriler yaşar."
+  },
+  {
+   "kazanim": "BİY.10.2.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Fosil",
+   "metin": "Fosil yakıtların yakılması atmosferdeki [karbondioksiti|CO₂|karbondioksit] artırır."
+  },
+  {
+   "kazanim": "BİY.10.2.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Bitkilerden su buharı çıkışına [terleme|transpirasyon] denir."
+  },
+  {
+   "kazanim": "BİY.10.2.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Sürdürülebilirlik",
+   "ciftler": [
+    "Ekolojik sürdürülebilirlik = Kaynakları gelecek nesillere aktarabilme",
+    "Yenilenebilir kaynak = Doğada yenilenen",
+    "Aşırı tüketim = Kaynakların tükenmesi",
+    "Dengeli kullanım = Ekosistemin korunması"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Sürdürülebilir balıkçılık = Av yasağı dönemine uymak",
+    "Damla sulama = Su tasarrufu",
+    "Ağaçlandırma = Karbon tutma",
+    "Organik tarım = Toprak sağlığını korur"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Yorum",
+   "yonerge": "Ekolojik sürdürülebilirliğin önemini yorumlamayı sırala.",
+   "sira": [
+    "Bir doğal kaynağı seç.",
+    "Bugünkü kullanımını incele.",
+    "Gelecekteki durumunu öngör.",
+    "Sürdürülebilir kullanım önerisi yaz."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Balıkçılık",
+   "yonerge": "Sürdürülebilir balıkçılık uygulamalarını sırala.",
+   "sira": [
+    "Av yasağı dönemine uy.",
+    "Küçük balıkları avlama.",
+    "Uygun ağ göz büyüklüğü kullan.",
+    "Kotalara uy."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Gelecek",
+   "metin": "Sürdürülebilirlik kaynakları [gelecek] nesillere aktarabilmektir."
+  },
+  {
+   "kazanim": "BİY.10.2.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Yasak",
+   "metin": "Balıkların üreme döneminde av [yasağı|yasak] uygulanır."
+  },
+  {
+   "kazanim": "BİY.10.2.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Damla",
+   "metin": "Tarımda su tasarrufu için [damla] sulama kullanılır."
+  },
+  {
+   "kazanim": "BİY.10.2.6",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kısıt",
+   "ciftler": [
+    "Plastik kirliliği = Toprak ve su kirlenir",
+    "Aşırı otlatma = Erozyon",
+    "Sulak alanların kurutulması = Kuş türleri azalır",
+    "Kentsel yayılma = Yeşil alan kaybı"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.6",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Gözlem",
+   "ciftler": [
+    "Derede köpük = Deterjan kirliliği olabilir",
+    "Çıplak yamaç = Erozyon riski",
+    "Sisli hava ve koku = Hava kirliliği",
+    "Çöp birikintisi = Atık yönetimi sorunu"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.6",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Çevrede sürdürülebilirliği kısıtlayan bir durumu tahmin etmeyi sırala.",
+   "sira": [
+    "Çevreni gözlemle.",
+    "Sorunlu bir durumu belirle.",
+    "Olası sonuçlarını tahmin et.",
+    "Tahminini verilerle destekle."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.6",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Erozyon",
+   "yonerge": "Aşırı otlatmanın sonuçlarını sırala.",
+   "sira": [
+    "Bitki örtüsü azalır.",
+    "Toprak çıplak kalır.",
+    "Yağmurla toprak taşınır.",
+    "Verimli toprak kaybolur."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Erozyon",
+   "metin": "Toprağın su ve rüzgârla taşınmasına [erozyon] denir."
+  },
+  {
+   "kazanim": "BİY.10.2.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sulak",
+   "metin": "Kuşlar için önemli olan bataklık ve göllere [sulak] alan denir."
+  },
+  {
+   "kazanim": "BİY.10.2.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Köpük",
+   "metin": "Derede görülen köpük [deterjan|kimyasal] kirliliğinin işareti olabilir."
+  },
+  {
+   "kazanim": "BİY.10.2.7",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Ayak izi",
+   "ciftler": [
+    "Ekolojik ayak izi = Tüketimimiz için gereken toprak ve su alanı",
+    "Karbon ayak izi = Salınan sera gazı miktarı",
+    "Su ayak izi = Ürünler için harcanan su",
+    "Küçültme = Daha az tüketim"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.7",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Yol",
+   "ciftler": [
+    "Toplu taşıma = Karbon salımını azaltır",
+    "Yerel ürün = Taşıma kaynaklı salımı azaltır",
+    "Geri dönüşüm = Hammadde ihtiyacını azaltır",
+    "Enerji tasarrufu = Elektrik tüketimini azaltır"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.7",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Küçültme",
+   "yonerge": "Ekolojik ayak izini küçültme planını sırala.",
+   "sira": [
+    "Mevcut ayak izini hesapla.",
+    "En büyük katkıyı yapan alışkanlığı bul.",
+    "Değiştirmek için hedef koy.",
+    "Bir ay sonra yeniden hesapla."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.7",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Ulaşım",
+   "yonerge": "Ulaşım türlerini kişi başı karbon salımı yüksekten düşüğe sırala.",
+   "sira": [
+    "Tek kişilik otomobil",
+    "Otobüs",
+    "Tren",
+    "Bisiklet"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Ayak izi",
+   "metin": "Tüketimimiz için gereken doğal alana ekolojik [ayak izi|ayakizi] denir."
+  },
+  {
+   "kazanim": "BİY.10.2.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Yerel",
+   "metin": "[Yerel] ürün tercih etmek taşıma kaynaklı salımı azaltır."
+  },
+  {
+   "kazanim": "BİY.10.2.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Bisiklet",
+   "metin": "Kısa mesafelerde [bisiklet] kullanmak karbon salımını azaltır."
+  },
+  {
+   "kazanim": "BİY.10.2.8",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Önlem",
+   "ciftler": [
+    "Milli park = Doğal alanların korunması",
+    "Tohum bankası = Genetik çeşitliliğin saklanması",
+    "Av yasağı = Türlerin korunması",
+    "Sulak alan koruma = Göçmen kuşların korunması"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.8",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kuruluş",
+   "ciftler": [
+    "CITES = Nesli tehlikedeki türlerin ticaretini düzenler",
+    "IUCN Kırmızı Liste = Tehlike altındaki türler",
+    "Ramsar = Sulak alanları korur",
+    "Tabiat Varlıklarını Koruma = Ulusal koruma"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.8",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Tehlike",
+   "yonerge": "IUCN tehlike kategorilerini az tehlikeden çoğa sırala.",
+   "sira": [
+    "Düşük riskli",
+    "Tehdide yakın",
+    "Hassas",
+    "Tehlikede",
+    "Kritik tehlikede"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.8",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgula",
+   "yonerge": "Bir koruma önleminin etkililiğini sorgulamayı sırala.",
+   "sira": [
+    "Önlemi seç.",
+    "Amacını belirle.",
+    "Uygulama sonuçlarına dair verileri incele.",
+    "Etkili olup olmadığını gerekçelendir."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.8",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Milli",
+   "metin": "Doğal ve kültürel değerleri korunan geniş alanlara milli [park] denir."
+  },
+  {
+   "kazanim": "BİY.10.2.8",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Tohum",
+   "metin": "Bitki genetik çeşitliliğini saklayan yerlere tohum [bankası|bankaları] denir."
+  },
+  {
+   "kazanim": "BİY.10.2.8",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Ramsar",
+   "metin": "Sulak alanların korunmasına yönelik uluslararası sözleşme [Ramsar] Sözleşmesi’dir."
+  },
+  {
+   "kazanim": "BİY.10.2.9",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Atık",
+   "ciftler": [
+    "Organik atık = Kompost yapılabilir",
+    "Ambalaj atığı = Geri dönüştürülür",
+    "Tehlikeli atık = Ayrı toplanır",
+    "Elektronik atık = Özel toplama noktalarına"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.9",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hiyerarşi",
+   "ciftler": [
+    "Önleme = En öncelikli",
+    "Azaltma = İkinci",
+    "Yeniden kullanma = Üçüncü",
+    "Bertaraf = En son seçenek"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.9",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hiyerarşi",
+   "yonerge": "Atık yönetimi hiyerarşisini öncelik sırasına koy.",
+   "sira": [
+    "Önleme",
+    "Azaltma",
+    "Yeniden kullanma",
+    "Geri dönüşüm",
+    "Bertaraf"
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.9",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Kompost",
+   "yonerge": "Kompost yapımını sırala.",
+   "sira": [
+    "Sebze ve meyve atıklarını topla.",
+    "Kuru yaprak ve toprakla katmanla.",
+    "Nemli tut ve ara sıra karıştır.",
+    "Birkaç ay sonra gübre olarak kullan."
+   ]
+  },
+  {
+   "kazanim": "BİY.10.2.9",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Kompost",
+   "metin": "Organik atıklardan elde edilen doğal gübreye [kompost] denir."
+  },
+  {
+   "kazanim": "BİY.10.2.9",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sıfır",
+   "metin": "Atık oluşumunu en aza indirmeyi hedefleyen yaklaşıma [sıfır] atık denir."
+  },
+  {
+   "kazanim": "BİY.10.2.9",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Pil",
+   "metin": "Atık piller [ayrı] toplanmalıdır."
+  }
+ ]
+}

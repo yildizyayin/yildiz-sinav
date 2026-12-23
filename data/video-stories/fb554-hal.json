@@ -1,0 +1,190 @@
+{
+  "id": "vstory_fb554_hal",
+  "outcomeCode": "FB.5.5.4",
+  "gradeLevel": 5,
+  "title": "Damlalar Nereden Geldi?",
+  "summary": "Buzlu limonatanın bardağı terliyor! Ela ile Kaan gözleme dayalı tahminle maddenin ısı etkisiyle hâl değiştirmesini keşfediyor. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Damlalar Nereden Geldi?",
+        "media": "/video-hikaye/fb554/s1.mp4",
+        "poster": "/video-hikaye/fb554/s1.jpg",
+        "duration": 17.7,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence bardağın dışındaki damlalar nereden geldi?",
+          "options": [
+            {
+              "id": "vapor",
+              "text": "Havadaki su buharı yoğuştu",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "leak",
+              "text": "Bardak sızdırıyor",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb554/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb554/s2a.mp4",
+        "poster": "/video-hikaye/fb554/s2a.jpg",
+        "duration": 15.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb554/s2b.mp4",
+        "poster": "/video-hikaye/fb554/s2b.jpg",
+        "duration": 16,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb554/s3.mp4",
+        "poster": "/video-hikaye/fb554/s3.jpg",
+        "duration": 31,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.6,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Hangisi ısı alarak gerçekleşir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Donma"
+                },
+                {
+                  "key": "B",
+                  "text": "Yoğuşma"
+                },
+                {
+                  "key": "C",
+                  "text": "Erime"
+                },
+                {
+                  "key": "D",
+                  "text": "Hiçbiri"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Erime",
+            "explain": "Erime ısı alarak, donma ve yoğuşma ısı vererek gerçekleşir.",
+            "voice": "/video-hikaye/fb554/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb554/ses/x-c1-d5892a6aeba5.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 8.8,
+            "rewindTo": 4.8,
+            "kind": "LETTERS",
+            "prompt": "Katının ısı alarak sıvıya dönüşmesine ne denir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "M",
+                "E",
+                "R",
+                "İ",
+                "E"
+              ]
+            },
+            "answer": {
+              "word": "ERİME"
+            },
+            "show": "ERİME",
+            "explain": "Katının ısı alarak sıvıya dönüşmesine erime denir.",
+            "voice": "/video-hikaye/fb554/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb554/ses/x-c4-a9d1edc12101.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 21.0,
+            "rewindTo": 14.4,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Gaz hâlindeki suyun ısı vererek sıvıya dönüşmesine [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "yoğuşma"
+                  ]
+                }
+              }
+            },
+            "show": "yoğuşma",
+            "explain": "Su buharı ısı verince sıvıya dönüşür; buna yoğuşma denir.",
+            "voice": "/video-hikaye/fb554/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb554/ses/x-c2-6b48ab902896.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 30.0,
+            "rewindTo": 21.2,
+            "kind": "NUMBER",
+            "prompt": "Buz 0 °C’de erir, su 100 °C’de kaynar. Aradaki fark kaç °C’dir?",
+            "public": {
+              "unit": "°C"
+            },
+            "answer": {
+              "numeric": {
+                "value": 100,
+                "tolerance": 0
+              }
+            },
+            "show": "100 °C",
+            "explain": "100 − 0 = 100.",
+            "voice": "/video-hikaye/fb554/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb554/ses/x-c3-3c01183e523a.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb554/s4.mp4",
+        "poster": "/video-hikaye/fb554/s4.jpg",
+        "duration": 23.2,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

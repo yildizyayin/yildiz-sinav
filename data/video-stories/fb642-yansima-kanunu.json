@@ -1,0 +1,187 @@
+{
+  "id": "vstory_fb642_kanun",
+  "outcomeCode": "FB.6.4.2",
+  "gradeLevel": 6,
+  "title": "Açıların Sırrı",
+  "summary": "Ela ile Kaan lazerle aynaya ışın gönderip açıları ölçüyor. Gelen ışın, yansıyan ışın ve normal arasındaki ilişkiyi kanıtlarla buluyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Açıların Sırrı",
+        "media": "/video-hikaye/fb642/s1.mp4",
+        "poster": "/video-hikaye/fb642/s1.jpg",
+        "duration": 22.4,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Işık aynaya normalle 30°’lik açı yaparak gelirse sence normalle kaç derecelik açı yaparak yansır?",
+          "options": [
+            {
+              "id": "30",
+              "text": "30°",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "60",
+              "text": "60°",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb642/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb642/s2a.mp4",
+        "poster": "/video-hikaye/fb642/s2a.jpg",
+        "duration": 14.2,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb642/s2b.mp4",
+        "poster": "/video-hikaye/fb642/s2b.jpg",
+        "duration": 12.6,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb642/s3.mp4",
+        "poster": "/video-hikaye/fb642/s3.jpg",
+        "duration": 36,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 13.2,
+            "rewindTo": 5.5,
+            "kind": "NUMBER",
+            "prompt": "Gelme açısı 40° ise yansıma açısı kaç derecedir?",
+            "public": {
+              "unit": "°"
+            },
+            "answer": {
+              "numeric": {
+                "value": 40,
+                "tolerance": 0
+              }
+            },
+            "show": "40",
+            "explain": "Gelme açısı yansıma açısına eşittir.",
+            "voice": "/video-hikaye/fb642/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb642/ses/x-c1-c3602ac24f33.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 20.2,
+            "rewindTo": 13.0,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Yansıyan yüzeye dik olarak çizilen hayalî çizgiye [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "normal"
+                  ]
+                }
+              }
+            },
+            "show": "normal",
+            "explain": "Yüzeye dik çizilen çizgi normaldir; açılar ona göre ölçülür.",
+            "voice": "/video-hikaye/fb642/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb642/ses/x-c2-6aa3099920de.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 27.1,
+            "rewindTo": 20.4,
+            "kind": "NUMBER",
+            "prompt": "Gelen ışın ile yansıyan ışın arasındaki açı 80° ise gelme açısı kaç derecedir?",
+            "public": {
+              "unit": "°"
+            },
+            "answer": {
+              "numeric": {
+                "value": 40,
+                "tolerance": 0
+              }
+            },
+            "show": "40",
+            "explain": "Gelme ve yansıma açıları eşit olduğundan 80 ÷ 2 = 40°.",
+            "voice": "/video-hikaye/fb642/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb642/ses/x-c3-9d074fcaeede.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 35.0,
+            "rewindTo": 27.3,
+            "kind": "CHOICE",
+            "prompt": "Hangisi yansıma kanunlarından biridir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Gelme açısı yansıma açısından büyüktür"
+                },
+                {
+                  "key": "B",
+                  "text": "Gelen ışın, normal ve yansıyan ışın aynı düzlemdedir"
+                },
+                {
+                  "key": "C",
+                  "text": "Işık aynada kırılır"
+                },
+                {
+                  "key": "D",
+                  "text": "Yansıyan ışın normalle çakışır"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Gelen ışın, normal ve yansıyan ışın aynı düzlemdedir",
+            "explain": "Gelen ışın, normal ve yansıyan ışın aynı düzlemdedir; gelme açısı yansıma açısına eşittir.",
+            "voice": "/video-hikaye/fb642/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb642/ses/x-c4-c315c927e268.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb642/s4.mp4",
+        "poster": "/video-hikaye/fb642/s4.jpg",
+        "duration": 22.3,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

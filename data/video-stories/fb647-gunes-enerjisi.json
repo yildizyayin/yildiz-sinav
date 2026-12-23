@@ -1,0 +1,215 @@
+{
+  "id": "vstory_fb647_gunes",
+  "outcomeCode": "FB.6.4.7",
+  "gradeLevel": 6,
+  "title": "Güneşle Çalışan Şehir",
+  "summary": "Ela haber muhabiri! Güneş panelli bir okulu ziyaret ediyor; güneş enerjisinin yenilikçi uygulamalarını avantaj ve sınırlarıyla tartışıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Güneşle Çalışan Şehir",
+        "media": "/video-hikaye/fb647/s1.mp4",
+        "poster": "/video-hikaye/fb647/s1.jpg",
+        "duration": 20.5,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence güneş enerjisi geceleri de doğrudan elektrik üretebilir mi?",
+          "options": [
+            {
+              "id": "no",
+              "text": "Hayır, gündüz üretip depolamak gerekir",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "yes",
+              "text": "Evet, gece de aynı üretir",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb647/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb647/s2a.mp4",
+        "poster": "/video-hikaye/fb647/s2a.jpg",
+        "duration": 12.4,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb647/s2b.mp4",
+        "poster": "/video-hikaye/fb647/s2b.jpg",
+        "duration": 11.6,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb647/s3.mp4",
+        "poster": "/video-hikaye/fb647/s3.jpg",
+        "duration": 29.4,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.5,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Güneş ışığını doğrudan elektriğe dönüştüren araç hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Güneş paneli"
+                },
+                {
+                  "key": "B",
+                  "text": "Rüzgâr türbini"
+                },
+                {
+                  "key": "C",
+                  "text": "Termometre"
+                },
+                {
+                  "key": "D",
+                  "text": "Pil yatağı"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Güneş paneli",
+            "explain": "Güneş panelleri (fotovoltaik) ışığı elektriğe dönüştürür.",
+            "voice": "/video-hikaye/fb647/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb647/ses/x-c1-62666b2ba464.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 8.9,
+            "rewindTo": 4.7,
+            "kind": "CHOICE",
+            "prompt": "Evlerin çatısındaki güneş kolektörleri ne işe yarar?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Elektrik depolar"
+                },
+                {
+                  "key": "B",
+                  "text": "Suyu ısıtır"
+                },
+                {
+                  "key": "C",
+                  "text": "Rüzgâr üretir"
+                },
+                {
+                  "key": "D",
+                  "text": "Işığı soğutur"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Suyu ısıtır",
+            "explain": "Güneş kolektörleri güneş enerjisiyle suyu ısıtır.",
+            "voice": "/video-hikaye/fb647/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb647/ses/x-c2-19b90a16b1f0.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 14.3,
+            "rewindTo": 8.7,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Güneş enerjisi tükenmeyen, yani [b1] bir enerji kaynağıdır."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "yenilenebilir"
+                  ]
+                }
+              }
+            },
+            "show": "yenilenebilir",
+            "explain": "Güneş enerjisi yenilenebilir ve temiz bir kaynaktır.",
+            "voice": "/video-hikaye/fb647/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb647/ses/x-c3-ece50e135136.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 28.3,
+            "rewindTo": 20.0,
+            "kind": "CHOICE",
+            "prompt": "Hangisi güneş enerjisinin bir sınırlılığıdır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Çevreyi kirletmesi"
+                },
+                {
+                  "key": "B",
+                  "text": "Bulutlu havada ve gece az üretmesi"
+                },
+                {
+                  "key": "C",
+                  "text": "Hiç bitmemesi"
+                },
+                {
+                  "key": "D",
+                  "text": "Ücretsiz olması"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Bulutlu havada ve gece az üretmesi",
+            "explain": "Bulutlu havada ve gece üretim düşer; bu yüzden depolama gerekir.",
+            "voice": "/video-hikaye/fb647/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb647/ses/x-c4-2553e99ee7dd.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb647/s4.mp4",
+        "poster": "/video-hikaye/fb647/s4.jpg",
+        "duration": 21.8,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

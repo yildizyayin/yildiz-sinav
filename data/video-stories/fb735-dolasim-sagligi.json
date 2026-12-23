@@ -1,0 +1,203 @@
+{
+  "id": "vstory_fb735_kalpsagligi",
+  "outcomeCode": "FB.7.3.5",
+  "gradeLevel": 7,
+  "title": "Kalbe İyi Gelenler",
+  "summary": "Doktor Defne, Ela ve Kaan ile birlikte kalp ve damar sağlığı için neler yapabileceğimizi araştırıyor. Bilgi topluyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Kalbe İyi Gelenler",
+        "media": "/video-hikaye/fb735/s1.mp4",
+        "poster": "/video-hikaye/fb735/s1.jpg",
+        "duration": 18.8,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence düzenli spor yapmak kalbi güçlendirir mi?",
+          "options": [
+            {
+              "id": "yes",
+              "text": "Evet, kalp kası güçlenir",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "no",
+              "text": "Hayır, kalbi yorar ve zayıflatır",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb735/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb735/s2a.mp4",
+        "poster": "/video-hikaye/fb735/s2a.jpg",
+        "duration": 12.1,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb735/s2b.mp4",
+        "poster": "/video-hikaye/fb735/s2b.jpg",
+        "duration": 16.7,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb735/s3.mp4",
+        "poster": "/video-hikaye/fb735/s3.jpg",
+        "duration": 27.2,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.1,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Hangisi dolaşım sistemi sağlığı için zararlıdır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Düzenli yürüyüş"
+                },
+                {
+                  "key": "B",
+                  "text": "Sigara dumanı"
+                },
+                {
+                  "key": "C",
+                  "text": "Sebze ve meyve yemek"
+                },
+                {
+                  "key": "D",
+                  "text": "Yeterli uyku"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Sigara dumanı",
+            "explain": "Sigara dumanı damarlara ve kalbe zarar verir.",
+            "voice": "/video-hikaye/fb735/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb735/ses/x-c1-43becd3f54d5.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 9.3,
+            "rewindTo": 4.3,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Kalp sağlığı için düzenli [b1] yapmalıyız."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "spor",
+                    "egzersiz",
+                    "hareket"
+                  ]
+                }
+              }
+            },
+            "show": "spor",
+            "explain": "Düzenli spor kalp kasını güçlendirir.",
+            "voice": "/video-hikaye/fb735/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb735/ses/x-c2-5a879a6d9df7.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 14.1,
+            "rewindTo": 9.1,
+            "kind": "NUMBER",
+            "prompt": "Ela haftada 5 gün, günde 30 dakika yürüyor. Haftada toplam kaç dakika yürür?",
+            "public": {
+              "unit": "dakika"
+            },
+            "answer": {
+              "numeric": {
+                "value": 150,
+                "tolerance": 0
+              }
+            },
+            "show": "150",
+            "explain": "5 × 30 = 150 dakika.",
+            "voice": "/video-hikaye/fb735/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb735/ses/x-c3-67631dce6c4f.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 26.1,
+            "rewindTo": 19.7,
+            "kind": "CHOICE",
+            "prompt": "Kan basıncını (tansiyonu) ölçmek için hangi alet kullanılır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Termometre"
+                },
+                {
+                  "key": "B",
+                  "text": "Tansiyon aleti"
+                },
+                {
+                  "key": "C",
+                  "text": "Barometre"
+                },
+                {
+                  "key": "D",
+                  "text": "Dinamometre"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Tansiyon aleti",
+            "explain": "Kan basıncı tansiyon aletiyle ölçülür.",
+            "voice": "/video-hikaye/fb735/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb735/ses/x-c4-579f2744452a.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb735/s4.mp4",
+        "poster": "/video-hikaye/fb735/s4.jpg",
+        "duration": 17.8,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

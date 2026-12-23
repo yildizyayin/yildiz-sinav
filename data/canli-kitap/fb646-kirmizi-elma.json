@@ -1,0 +1,111 @@
+{
+ "id": "kitap-fb646-kirmizi-elma",
+ "outcomeCode": "FB.6.4.6",
+ "gradeLevel": 6,
+ "title": "Kırmızı Elmanın Sırrı",
+ "summary": "Ela, Kaan ve Nibiru Hoca ile beyaz ışığın içindeki renkleri ve cisimlerin neden renkli göründüğünü keşfet.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "REVIEW",
+  "not": "Süper Admin önizlemesinde onaylanır."
+ },
+ "book": {
+  "cover": {
+   "title": "Kırmızı Elmanın Sırrı",
+   "subtitle": "Bir ışık hikâyesi",
+   "art": "/canli-kitap/fb646/kapak.svg"
+  },
+  "pages": [
+   {
+    "id": "p1",
+    "art": "/canli-kitap/fb646/p1.svg",
+    "text": "Ela meyve tabağından bir elma aldı. “Kaan, elma neden **kırmızı**? Boya mı sürülmüş?” Kaan omuz silkti: “Bilmem. Hadi Nibiru Hoca’ya soralım!”"
+   },
+   {
+    "id": "p2",
+    "art": "/canli-kitap/fb646/p2.svg",
+    "text": "Nibiru Hoca feneri bir **prizmaya** tuttu. Beyaz ışık prizmadan geçince renklere ayrıldı! “Gördünüz mü? Beyaz ışık aslında bütün renklerin **karışımı**.”"
+   },
+   {
+    "id": "p3",
+    "art": "/canli-kitap/fb646/p3.svg",
+    "text": "Kaan feneri elmaya tuttu. Elma **kırmızı** ışığı geri yolladı; o ışık Kaan’ın gözüne ulaştı. Yeşili ve maviyi ise **yuttu**. Gözümüze hangi renk gelirse cismi o renkte görürüz!"
+   },
+   {
+    "id": "p4",
+    "art": "/canli-kitap/fb646/p4.svg",
+    "text": "Fenerin rengini sen seç. Elma hangi ışıkta kırmızı, hangisinde siyah görünecek?",
+    "task": {
+     "id": "g4",
+     "kind": "EXPLORE",
+     "prompt": "Fenerin rengini seç.",
+     "options": [
+      {
+       "id": "beyaz",
+       "text": "Beyaz",
+       "art": "/canli-kitap/fb646/p4-beyaz.svg",
+       "say": "Beyaz ışıkta elma kırmızı: kırmızıyı geri yollar, yeşili ve maviyi yutar."
+      },
+      {
+       "id": "kirmizi",
+       "text": "Kırmızı",
+       "art": "/canli-kitap/fb646/p4-kirmizi.svg",
+       "say": "Kırmızı ışıkta da kırmızı: gelen kırmızıyı geri yolladı."
+      },
+      {
+       "id": "yesil",
+       "text": "Yeşil",
+       "art": "/canli-kitap/fb646/p4-yesil.svg",
+       "say": "Yeşil ışıkta elma siyah görünür: yeşili yuttu, geri yollayacak ışık yok."
+      },
+      {
+       "id": "mavi",
+       "text": "Mavi",
+       "art": "/canli-kitap/fb646/p4-mavi.svg",
+       "say": "Mavi ışıkta da siyah: maviyi yuttu."
+      }
+     ]
+    }
+   },
+   {
+    "id": "p5",
+    "art": "/canli-kitap/fb646/p5.svg",
+    "text": "Ela yeşil bir yaprağı **kırmızı** ışığın altına koydu. Yaprak nasıl görünür?",
+    "task": {
+     "id": "g5",
+     "kind": "CHOICE",
+     "prompt": "Yeşil yaprak kırmızı ışıkta nasıl görünür?",
+     "options": [
+      {
+       "id": "yesil",
+       "text": "Yeşil"
+      },
+      {
+       "id": "siyah",
+       "text": "Siyah"
+      },
+      {
+       "id": "kirmizi",
+       "text": "Kırmızı"
+      }
+     ],
+     "key": {
+      "correct": [
+       "siyah"
+      ],
+      "messages": {
+       "siyah": "Doğru! Yaprak yalnız yeşili yansıtır. Kırmızı ışıkta yansıtacak yeşil yok; kırmızıyı da yutar. Siyah görünür.",
+       "yesil": "Yakın ama değil: yaprağın yansıtacağı yeşil ışık burada yok. Tekrar düşün!",
+       "kirmizi": "Hmm, yaprak kırmızıyı yansıtmaz, yutar. Bir daha dene!"
+      }
+     }
+    }
+   },
+   {
+    "id": "p6",
+    "art": "/canli-kitap/fb646/p6.svg",
+    "text": "Bir cisim hangi rengi **yansıtırsa** o renkte görünür; diğer renkleri **soğurur**. Elma kırmızıyı yansıttığı için kırmızıdır. Harikasın, {AD}!"
+   }
+  ]
+ }
+}

@@ -1,0 +1,197 @@
+{
+  "id": "vstory_fb523_kutle",
+  "outcomeCode": "FB.5.2.3",
+  "gradeLevel": 5,
+  "title": "Kütle mi, Ağırlık mı?",
+  "summary": "Ela ile Kaan pazardan aldıkları elmaların Ay’da ne olacağını merak ediyor; kütle ile ağırlığı karşılaştırıyorlar. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim animasyonudur; ölçekler gösterim amaçlıdır.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Pazarda",
+        "media": "/video-hikaye/fb523/s1.mp4",
+        "poster": "/video-hikaye/fb523/s1.jpg",
+        "duration": 18.7,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence elmalar Ay’a götürülürse ne değişir?",
+          "options": [
+            {
+              "id": "mass",
+              "text": "Kütlesi değişir",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            },
+            {
+              "id": "weight",
+              "text": "Ağırlığı değişir, kütlesi aynı kalır",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "none",
+              "text": "Hiçbiri değişmez",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb523/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Kütle değişmez",
+        "media": "/video-hikaye/fb523/s2a.mp4",
+        "poster": "/video-hikaye/fb523/s2a.jpg",
+        "duration": 19.6,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Kütle azalır mı?",
+        "media": "/video-hikaye/fb523/s2b.mp4",
+        "poster": "/video-hikaye/fb523/s2b.jpg",
+        "duration": 16.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Nasıl ölçeriz?",
+        "media": "/video-hikaye/fb523/s3.mp4",
+        "poster": "/video-hikaye/fb523/s3.jpg",
+        "duration": 31.2,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.6,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Kütle hangi araçla ölçülür?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Dinamometre"
+                },
+                {
+                  "key": "B",
+                  "text": "Eşit kollu terazi"
+                },
+                {
+                  "key": "C",
+                  "text": "Termometre"
+                },
+                {
+                  "key": "D",
+                  "text": "Cetvel"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Eşit kollu terazi",
+            "explain": "Kütle eşit kollu terazi ile ölçülür; ağırlık ise dinamometreyle.",
+            "voice": "/video-hikaye/fb523/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb523/ses/x-c1-7c70d26d0773.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 12.6,
+            "rewindTo": 5.8,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Ağırlık bir kuvvettir ve [b1] ile ölçülür."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "dinamometre",
+                    "dinamometreyle"
+                  ]
+                }
+              }
+            },
+            "show": "dinamometre",
+            "explain": "Ağırlık bir kuvvettir; dinamometreyle ölçülür, birimi Newton’dur.",
+            "voice": "/video-hikaye/fb523/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb523/ses/x-c3-24c49d5458bd.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 19.4,
+            "rewindTo": 12.8,
+            "kind": "NUMBER",
+            "prompt": "Dünya’da 600 N gelen Kaan, Ay’da yaklaşık kaç N gelir? (Ay’ın çekimi Dünya’nınkinin yaklaşık 1/6’sıdır.)",
+            "public": {
+              "unit": "N"
+            },
+            "answer": {
+              "numeric": {
+                "value": 100,
+                "tolerance": 0
+              }
+            },
+            "show": "yaklaşık 100 N",
+            "explain": "600 ÷ 6 = 100. Kaan’ın kütlesi ise değişmez.",
+            "voice": "/video-hikaye/fb523/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb523/ses/x-c2-d10b897ec7e6.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 30.2,
+            "rewindTo": 0,
+            "kind": "LETTERS",
+            "prompt": "Bir cisimdeki madde miktarına ne denir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "L",
+                "K",
+                "E",
+                "T",
+                "Ü"
+              ]
+            },
+            "answer": {
+              "word": "KÜTLE"
+            },
+            "show": "KÜTLE",
+            "explain": "Bir cisimdeki madde miktarına kütle denir; her yerde aynıdır.",
+            "voice": "/video-hikaye/fb523/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb523/ses/x-c4-d1acb05acc9b.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb523/s4.mp4",
+        "poster": "/video-hikaye/fb523/s4.jpg",
+        "duration": 28.7,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

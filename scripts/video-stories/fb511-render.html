@@ -1,0 +1,178 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:IB;src:url(../../public/fonts/rx-inter-bold.ttf)}@font-face{font-family:IR;src:url(../../public/fonts/rx-inter-regular.ttf)}
+html,body{margin:0;background:#000}canvas{display:block}
+</style></head><body><canvas id="c" width="1280" height="720"></canvas><script>
+const W = 1280, H = 720, c = document.getElementById('c'), g = c.getContext('2d');
+const clamp = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v));
+const ease = (v) => { v = clamp(v); return v < .5 ? 2 * v * v : 1 - Math.pow(-2 * v + 2, 2) / 2; };
+const win = (t, a, b, f = .5) => clamp(Math.min((t - a) / f, (b - t) / f)); // fade in/out window
+const rnd = (s) => { const x = Math.sin(s * 127.1) * 43758.5453; return x - Math.floor(x); };
+const STARS = Array.from({ length: 160 }, (_, i) => ({ x: rnd(i) * W, y: rnd(i + 500) * H, r: .6 + rnd(i + 900) * 1.6, p: rnd(i + 1300) * 6 }));
+
+function bgSpace(t) {
+  const gr = g.createRadialGradient(W * .7, H * .2, 50, W * .5, H * .5, W * .9);
+  gr.addColorStop(0, '#24206e'); gr.addColorStop(.5, '#0d1243'); gr.addColorStop(1, '#050822');
+  g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  for (const s of STARS) { g.globalAlpha = .45 + .35 * Math.sin(t * 1.3 + s.p); g.fillStyle = '#fff'; g.beginPath(); g.arc(s.x, s.y, s.r, 0, 7); g.fill(); }
+  g.globalAlpha = 1;
+}
+function bgSky(t, k = 1) { // k: 0 night → 1 day
+  const gr = g.createLinearGradient(0, 0, 0, H);
+  const top = mix('#0b1640', '#5aa8ff', k), mid = mix('#2a2470', '#9fd3ff', k), low = mix('#6b3a6e', '#ffd9a8', k);
+  gr.addColorStop(0, top); gr.addColorStop(.6, mid); gr.addColorStop(1, low);
+  g.fillStyle = gr; g.fillRect(0, 0, W, H);
+}
+function hill(col = '#1f3a2c') { g.fillStyle = col; g.beginPath(); g.moveTo(0, 560); g.quadraticCurveTo(320, 500, 640, 545); g.quadraticCurveTo(980, 590, 1280, 530); g.lineTo(1280, 720); g.lineTo(0, 720); g.fill(); }
+function mix(a, b, k) { const p = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16)); const x = p(a), y = p(b); return `rgb(${x.map((v, i) => Math.round(v + (y[i] - v) * k)).join(',')})`; }
+
+function sun(x, y, r, t, o = {}) {
+  const glow = g.createRadialGradient(x, y, r * .8, x, y, r * (o.glow || 1.9));
+  glow.addColorStop(0, 'rgba(255,190,80,.55)'); glow.addColorStop(1, 'rgba(255,140,40,0)');
+  g.fillStyle = glow; g.beginPath(); g.arc(x, y, r * (o.glow || 1.9), 0, 7); g.fill();
+  const body = g.createRadialGradient(x - r * .3, y - r * .3, r * .1, x, y, r);
+  body.addColorStop(0, '#fff6c8'); body.addColorStop(.45, '#ffc845'); body.addColorStop(.85, '#ff8a1e'); body.addColorStop(1, '#e85d0c');
+  g.fillStyle = body; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill();
+  if (r > 60) { // slow granulation shimmer
+    g.save(); g.beginPath(); g.arc(x, y, r, 0, 7); g.clip();
+    for (let i = 0; i < 70; i++) { const a = rnd(i) * 7 + t * .03, d = Math.sqrt(rnd(i + 40)) * r; g.globalAlpha = .08 + .06 * Math.sin(t * .8 + i); g.fillStyle = i % 2 ? '#fff3b0' : '#c9500a'; g.beginPath(); g.arc(x + Math.cos(a) * d, y + Math.sin(a) * d, r * (.05 + rnd(i + 80) * .06), 0, 7); g.fill(); }
+    g.restore(); g.globalAlpha = 1;
+  }
+  for (const s of o.spots || []) { // s: {u:-1..1 across, v:-1..1, k:size}
+    if (Math.abs(s.u) >= .98) continue;
+    const sx = x + s.u * r, sy = y + s.v * r, squash = Math.sqrt(1 - s.u * s.u);
+    g.fillStyle = 'rgba(70,25,5,.85)'; g.beginPath(); g.ellipse(sx, sy, r * s.k * squash, r * s.k, 0, 0, 7); g.fill();
+    g.fillStyle = 'rgba(150,60,10,.5)'; g.beginPath(); g.ellipse(sx, sy, r * s.k * 1.7 * squash, r * s.k * 1.6, 0, 0, 7); g.fill();
+  }
+}
+function earth(x, y, r) {
+  const b = g.createRadialGradient(x - r * .3, y - r * .3, r * .1, x, y, r); b.addColorStop(0, '#8fd0ff'); b.addColorStop(1, '#1f5fb8');
+  g.fillStyle = b; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill();
+  if (r > 6) { g.fillStyle = '#3fae5c'; g.beginPath(); g.ellipse(x - r * .25, y - r * .1, r * .35, r * .5, .4, 0, 7); g.fill(); g.beginPath(); g.ellipse(x + r * .35, y + r * .3, r * .3, r * .22, 0, 0, 7); g.fill(); }
+}
+function moon(x, y, r) { const b = g.createRadialGradient(x - r * .3, y - r * .3, r * .1, x, y, r); b.addColorStop(0, '#f2f2f2'); b.addColorStop(1, '#8a8f99'); g.fillStyle = b; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); g.fillStyle = 'rgba(90,95,105,.5)'; [[-.3, -.2, .18], [.25, .1, .14], [-.05, .35, .1]].forEach(([u, v, k]) => { g.beginPath(); g.arc(x + u * r, y + v * r, k * r, 0, 7); g.fill(); }); }
+function arrow(x1, y1, x2, y2, col, w = 6, a = 1) {
+  g.globalAlpha = a; g.strokeStyle = col; g.fillStyle = col; g.lineWidth = w; g.lineCap = 'round';
+  const ang = Math.atan2(y2 - y1, x2 - x1); g.beginPath(); g.moveTo(x1, y1); g.lineTo(x2 - Math.cos(ang) * w * 2, y2 - Math.sin(ang) * w * 2); g.stroke();
+  g.beginPath(); g.moveTo(x2, y2); g.lineTo(x2 - Math.cos(ang - .45) * w * 4, y2 - Math.sin(ang - .45) * w * 4); g.lineTo(x2 - Math.cos(ang + .45) * w * 4, y2 - Math.sin(ang + .45) * w * 4); g.fill(); g.globalAlpha = 1;
+}
+function label(text, x, y, size = 30, col = '#fff', a = 1, align = 'center', font = 'IB') { g.globalAlpha = a; g.font = `${size}px ${font}`; g.textAlign = align; g.textBaseline = 'middle'; g.fillStyle = col; g.fillText(text, x, y); g.globalAlpha = 1; }
+function pill(text, x, y, a = 1, bg = 'rgba(8,14,48,.78)', col = '#fff', size = 26) { g.globalAlpha = a; g.font = `${size}px IB`; const w = g.measureText(text).width + 36; g.fillStyle = bg; rr(x - w / 2, y - size * .9, w, size * 1.8, size * .9); g.fill(); g.globalAlpha = 1; label(text, x, y + 1, size, col, a); }
+function rr(x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
+function wrap(text, max, size, font = 'IB') { g.font = `${size}px ${font}`; const out = []; let line = ''; for (const w of text.split(' ')) { const tr = line ? line + ' ' + w : w; if (g.measureText(tr).width > max && line) { out.push(line); line = w; } else line = tr; } if (line) out.push(line); return out; }
+function caption(caps, t) {
+  for (const [a, b, text] of caps) {
+    const k = win(t, a, b, .35); if (k <= 0) continue;
+    const lines = wrap(text, 1040, 34); const h = lines.length * 46 + 34, y = H - h - 28;
+    g.globalAlpha = k * .9; g.fillStyle = 'rgba(6,10,36,.82)'; rr(W / 2 - 560, y, 1120, h, 22); g.fill(); g.globalAlpha = 1;
+    lines.forEach((l, i) => label(l, W / 2, y + 17 + 23 + i * 46, 34, '#fff', k));
+  }
+}
+function chip(text) { g.font = '22px IB'; const w = g.measureText(text).width + 40; g.fillStyle = 'rgba(255,209,102,.95)'; rr(28, 26, w, 44, 22); g.fill(); label(text, 28 + w / 2, 49, 22, '#3a2200'); }
+function kid(x, y, col, name, s = 1, look = 0) {
+  g.fillStyle = col; g.beginPath(); g.arc(x, y - 92 * s, 26 * s, 0, 7); g.fill();
+  rr(x - 30 * s, y - 62 * s, 60 * s, 70 * s, 22 * s); g.fill();
+  g.fillStyle = '#fff'; g.beginPath(); g.arc(x - 8 * s + look * 6, y - 96 * s, 5 * s, 0, 7); g.arc(x + 9 * s + look * 6, y - 96 * s, 5 * s, 0, 7); g.fill();
+  g.fillStyle = '#14215a'; g.beginPath(); g.arc(x - 8 * s + look * 7, y - 96 * s, 2.5 * s, 0, 7); g.arc(x + 9 * s + look * 7, y - 96 * s, 2.5 * s, 0, 7); g.fill();
+  if (name) pill(name, x, y + 30 * s, 1, 'rgba(255,255,255,.9)', '#14215a', 20);
+}
+function telescope(x, y, ang) { g.save(); g.translate(x, y); g.strokeStyle = '#d9e2f2'; g.lineWidth = 6; g.beginPath(); g.moveTo(0, 0); g.lineTo(-30, 70); g.moveTo(0, 0); g.lineTo(30, 70); g.moveTo(0, 0); g.lineTo(0, 70); g.stroke(); g.rotate(ang); g.fillStyle = '#e8eefb'; rr(-20, -16, 130, 32, 10); g.fill(); g.fillStyle = '#5a6b8f'; rr(100, -20, 22, 40, 6); g.fill(); g.restore(); }
+function tick(x, y, k) { g.strokeStyle = '#3ee08f'; g.lineWidth = 8; g.lineCap = 'round'; g.beginPath(); g.moveTo(x, y); g.lineTo(x + 14 * clamp(k * 2), y + 14 * clamp(k * 2)); if (k > .5) g.lineTo(x + 14 + 26 * clamp((k - .5) * 2), y + 14 - 30 * clamp((k - .5) * 2)); g.stroke(); }
+
+/* ---------- scenes ---------- */
+const S = {};
+S.s1 = { d: 24, chip: 'Gözlem kulübü', caps: [[0, 4.5, 'Ela ile Kaan, okulun gözlem kulübünde.'], [4.5, 9, 'Öğretmenleri bugün Güneş’i inceleyeceklerini söyledi.'], [9, 15, 'Önemli kural: Güneş’e asla çıplak gözle, dürbünle ya da teleskopla doğrudan bakılmaz!'], [15, 21, 'Özel filtreli bir teleskopla Güneş’in görüntüsünü beyaz bir kartona düşürecekler.'], [21, 24, 'Kaan sordu: “Peki Güneş tam olarak nedir?”']],
+  draw(t) {
+    if (t < 9 || t >= 15) {
+      const k = t < 9 ? ease(t / 8) : 1; bgSky(t, k); const sy = t < 9 ? 600 - 360 * ease(t / 8) : 240; sun(t < 15 ? 860 : 900, sy, 70, t); hill();
+      if (t < 15) { kid(300, 470, '#ff6b7d', 'Ela', 1, 1); kid(420, 480, '#5aa8ff', 'Kaan', 1, 1); }
+      else { // projection
+        telescope(330, 470, -.42); const k2 = ease((t - 15) / 2);
+        g.globalAlpha = .35 * k2; g.fillStyle = '#fff3b0'; g.beginPath(); g.moveTo(300, 470); g.lineTo(560, 380); g.lineTo(560, 560); g.fill(); g.globalAlpha = 1;
+        g.fillStyle = '#fff'; rr(560, 360, 220, 220, 14); g.fill(); g.strokeStyle = '#c9d3ea'; g.lineWidth = 3; g.stroke();
+        if (k2 > 0) { g.globalAlpha = k2; sun(670, 470, 70, t, { glow: 1.05 }); g.globalAlpha = 1; }
+        label('kart', 670, 600, 22, '#14215a'); kid(190, 470, '#ff6b7d', 'Ela', .9, 1); kid(1010, 470, '#5aa8ff', 'Kaan', .9, -1);
+      }
+    } else { // safety
+      bgSpace(t); const k = ease((t - 9) / .8); sun(430, 300, 120, t);
+      g.save(); g.translate(820, 300); g.scale(k, k);
+      g.fillStyle = '#fff'; g.beginPath(); g.ellipse(0, 0, 120, 70, 0, 0, 7); g.fill(); g.fillStyle = '#2b6fd6'; g.beginPath(); g.arc(0, 0, 40, 0, 7); g.fill(); g.fillStyle = '#0b1440'; g.beginPath(); g.arc(0, 0, 18, 0, 7); g.fill();
+      g.strokeStyle = '#ff3b4e'; g.lineWidth = 18; g.beginPath(); g.arc(0, 0, 150, 0, 7); g.stroke(); g.beginPath(); g.moveTo(-106, -106); g.lineTo(106, 106); g.stroke(); g.restore();
+      pill('Güneş’e doğrudan bakma!', 640, 110, k, '#ff3b4e', '#fff', 34);
+    }
+    chip(this.chip); caption(this.caps, t);
+  } };
+S.s2a = { d: 14, chip: 'Güneş bir yıldızdır', caps: [[0, 4.5, 'Doğru tahmin! Güneş bir yıldızdır.'], [4.5, 9, 'Yıldızlar ışığını ve ısısını kendisi üretir.'], [9, 14, 'Geceleri gördüğümüz yıldızlar da birer güneştir; yalnızca bize çok uzaktırlar.']],
+  draw(t) {
+    bgSpace(t); const z = t < 9 ? 1 : 1 - .85 * ease((t - 9) / 3); const r = 150 * z;
+    sun(640, 300, r, t);
+    if (t > 4.5 && t < 9.5) { const k = win(t, 4.5, 9.5); for (let i = 0; i < 8; i++) { const a = i / 8 * 6.283 + .2; arrow(640 + Math.cos(a) * 190, 300 + Math.sin(a) * 190, 640 + Math.cos(a) * 280, 300 + Math.sin(a) * 280, i % 2 ? '#ffd166' : '#ff8a3d', 7, k); } pill('ışık', 960, 190, k, '#ffd166', '#3a2200'); pill('ısı', 330, 190, k, '#ff8a3d', '#3a1200'); }
+    if (t > 9) { const k = ease((t - 9.5) / 2); for (let i = 0; i < 9; i++) { g.globalAlpha = k; sun(140 + rnd(i + 7) * 1000, 70 + rnd(i + 70) * 380, 5 + rnd(i + 3) * 6, t, { glow: 3 }); } g.globalAlpha = 1; pill('Güneş', 640, 300 + r + 40, k); }
+    chip(this.chip); caption(this.caps, t);
+  } };
+S.s2b = { d: 16, chip: 'Gezegen olabilir mi?', caps: [[0, 4, 'Bakalım: Güneş bir gezegen olabilir mi?'], [4, 10, 'Gezegenler ve Ay kendi ışığını üretmez; Güneş’ten gelen ışığı yansıtır.'], [10, 16, 'Güneş ise ışığı kendisi üretir. Bu yüzden Güneş gezegen değil, bir yıldızdır.']],
+  draw(t) {
+    bgSpace(t); sun(220, 300, 130, t); earth(820, 230, 60); moon(1040, 370, 34);
+    const k = ease((t - 1.5) / 2); arrow(380, 270, 740, 235, '#ffd166', 8, k); arrow(380, 330, 990, 370, '#ffd166', 8, k);
+    if (t > 4) { const k2 = ease((t - 4) / 2); arrow(870, 270, 960, 470, 'rgba(220,230,255,.9)', 6, k2); arrow(1040, 412, 1000, 480, 'rgba(220,230,255,.9)', 6, k2); pill('yansıyan ışık', 990, 520, k2, 'rgba(220,230,255,.92)', '#14215a', 22); pill('kendi ışığı', 230, 470, k2, '#ffd166', '#3a2200', 22); }
+    if (t > 10) { const k3 = ease((t - 10) / 1); pill('Güneş = yıldız', 640, 110, k3, '#3ee08f', '#06301a', 34); }
+    chip(this.chip); caption(this.caps, t);
+  } };
+S.s2c = { d: 16, chip: 'Ateş olabilir mi?', caps: [[0, 5, 'Bakalım: Güneş yanan bir ateş topu olabilir mi?'], [5, 10, 'Ateşin yanması için havadaki oksijen gerekir. Uzayda yanmayı sürdürecek hava yoktur.'], [10, 16, 'Güneş yanan bir ateş değildir; ışığını ve ısısını kendisi üreten, sıcak gazlardan oluşan bir yıldızdır.']],
+  draw(t) {
+    if (t < 10) {
+      bgSky(t, .15); hill('#17261d'); const fx = t < 5 ? 640 : 640 - 200 * ease((t - 5) / 2);
+      g.fillStyle = '#6b4226'; rr(fx - 70, 540, 140, 18, 8); g.fill();
+      for (let i = 0; i < 5; i++) { const h = 110 + 30 * Math.sin(t * 6 + i); g.fillStyle = ['#ff3b1e', '#ff8a1e', '#ffd166', '#ff6b1e', '#ffb03a'][i]; g.beginPath(); g.moveTo(fx - 50 + i * 25, 545); g.quadraticCurveTo(fx - 60 + i * 25, 545 - h * .6, fx - 38 + i * 25, 545 - h); g.quadraticCurveTo(fx - 15 + i * 25, 545 - h * .5, fx - 25 + i * 25 + 20, 545); g.fill(); }
+      if (t > 5) { const k = ease((t - 5) / 1.5); for (let i = 0; i < 6; i++) { const ph = (t * .5 + i / 6) % 1; pill('O₂', fx + 260 - ph * 200, 300 + i * 40 - ph * 20, k * (1 - ph), 'rgba(90,168,255,.9)', '#fff', 22); } pill('oksijen gerekir', fx, 250, k, '#5aa8ff'); pill('uzayda hava yok', 960, 250, k, '#ff6b7d'); }
+    } else { bgSpace(t); const k = ease((t - 10) / 1.5); sun(640, 300, 150, t); pill('sıcak gazlar', 640, 90, k, '#ffd166', '#3a2200', 30); pill('ışık ve ısı içeriden', 1000, 300, k, 'rgba(8,14,48,.85)', '#fff', 24); }
+    chip(this.chip); caption(this.caps, t);
+  } };
+S.s3 = { d: 30, chip: 'Güneş’in yapısı', caps: [[0, 6.5, 'Güneş katı değildir; çok sıcak gazlardan oluşan dev bir küredir.'], [7, 14, 'Güneş’in katmanları vardır. En içteki bölümde ışık ve ısı üretilir.'], [14.3, 19, 'Güneş çok büyüktür.'], [19, 24, 'Güneş’in çapı, Dünya’nın çapının yaklaşık 109 katıdır.'], [24.3, 30, 'Kaan’ın aklına bir soru geldi: “Güneş de Dünya gibi kendi etrafında döner mi?”']],
+  draw(t) {
+    bgSpace(t);
+    if (t < 7) { sun(640, 290, 190, t); const k = ease((t - .5) / 1.5); for (let i = 0; i < 5; i++) { const a = t * .4 + i * 1.25; pill(['H', 'He', 'gaz', 'gaz', 'gaz'][i], 640 + Math.cos(a) * 250, 290 + Math.sin(a) * 120, k * .9, 'rgba(255,209,102,.9)', '#3a2200', 22); } }
+    else if (t < 14.3) {
+      const cx = 600, cy = 300, R = 200, k = ease((t - 7) / 1.5);
+      sun(cx, cy, R, t); g.save(); g.beginPath(); g.moveTo(cx, cy); g.arc(cx, cy, R + 2, -1.2 * k, 0); g.closePath(); g.clip();
+      [['#ffb03a', 1], ['#ffd166', .7], ['#fff1a8', .45], ['#ffffff', .2]].forEach(([col, f]) => { g.fillStyle = col; g.beginPath(); g.arc(cx, cy, R * f, 0, 7); g.fill(); }); g.restore();
+      if (k > .9) { const a = ease((t - 8.5) / 1); arrow(cx + 300, cy - 120, cx + 50, cy - 18, '#fff', 5, a); pill('çekirdek: ışık ve ısı burada üretilir', cx + 340, cy - 150, a, '#fff', '#14215a', 22); pill('katmanlar', cx + 330, cy - 40, a, 'rgba(255,209,102,.95)', '#3a2200', 22); arrow(cx + 270, cy - 40, cx + 120, cy - 60, '#ffd166', 4, a); }
+    } else if (t < 24.3) {
+      sun(-650, 300, 900, t, { glow: 1.08 }); const n = Math.min(109, Math.floor(109 * ease((t - 15) / 7)));
+      const step = 1000 / 109; for (let i = 0; i < n; i++) earth(260 + i * step, 120 + (i % 2) * 0, 4.2);
+      earth(1150, 420, 4.2); arrow(1150, 470, 1150, 434, '#fff', 3, ease((t - 14.5) / 1)); pill('Dünya', 1150, 500, ease((t - 14.5) / 1), '#5aa8ff', '#fff', 20);
+      if (t > 15) pill(`${n} Dünya`, 760, 190, 1, 'rgba(8,14,48,.85)', '#fff', 30);
+    } else { sun(470, 300, 170, t); earth(940, 300, 46); const k = ease((t - 24.5) / 1); label('?', 470, 300, 150 * k, '#14215a', .65 * k); g.strokeStyle = '#fff'; g.lineWidth = 4; g.globalAlpha = k; g.beginPath(); g.ellipse(940, 300, 80, 20, 0, Math.PI, 2 * Math.PI); g.stroke(); arrow(1010, 292, 1020, 300, '#fff', 4, k); g.globalAlpha = 1; pill('Dünya döner', 940, 400, k, '#5aa8ff', '#fff', 22); }
+    chip(this.chip); caption(this.caps, t);
+  } };
+S.s4b = { d: 16, chip: 'Gökyüzündeki yolu', caps: [[0, 5, 'Güneş sabah doğuda, akşam batıda görünür.'], [5, 11, 'Ama bu görünen hareket, Dünya’nın kendi ekseni etrafında dönmesinden kaynaklanır!'], [11, 16, 'Bu gözlem bize Güneş’in kendi dönüşünü göstermez. Başka bir yol deneyelim.']],
+  draw(t) {
+    if (t < 5.5) { const k = clamp(t / 5); bgSky(t, .4 + .6 * Math.sin(k * Math.PI)); const a = Math.PI * (1 - k); sun(640 + Math.cos(a) * 480, 560 - Math.sin(a) * 380, 50, t); hill(); label('doğu', 150, 600, 28, '#fff'); label('batı', 1130, 600, 28, '#fff'); g.setLineDash([10, 12]); g.strokeStyle = 'rgba(255,255,255,.6)'; g.lineWidth = 3; g.beginPath(); g.ellipse(640, 560, 480, 380, 0, Math.PI, 2 * Math.PI); g.stroke(); g.setLineDash([]); }
+    else { bgSpace(t); sun(160, 300, 90, t); const r = 150; g.save(); g.translate(720, 290); earth(0, 0, r); g.restore(); const k = ease((t - 5.5) / 1); g.strokeStyle = '#ffd166'; g.lineWidth = 6; g.globalAlpha = k; g.beginPath(); g.ellipse(720, 290, 210, 50, 0, 0, Math.PI); g.stroke(); arrow(530, 300, 515, 290, '#ffd166', 6, k); g.globalAlpha = 1; pill('Dünya kendi etrafında döner', 720, 520, k, '#ffd166', '#3a2200', 26); if (t > 11) pill('Başka yol: Güneş lekeleri', 720, 110, ease((t - 11) / 1), '#3ee08f', '#06301a', 28); }
+    chip(this.chip); caption(this.caps, t);
+  } };
+const SPOTS = [{ u0: -.9, v: -.25, k: .06 }, { u0: -.75, v: -.18, k: .04 }, { u0: -.55, v: .2, k: .05 }];
+S.s4a = { d: 30, chip: 'Güneş lekeleri', caps: [[0, 5, 'Güneş’in yüzeyinde, çevresinden daha soğuk olduğu için koyu görünen bölgeler vardır: Güneş lekeleri.'], [5, 11, 'Ela ile Kaan her gün aynı saatte, filtreli teleskopla lekelerin yerini çizdi.'], [11, 18, 'Lekeler her gün biraz kaydı. Demek ki Güneş kendi ekseni etrafında dönüyor!'], [18.3, 26, 'Bilim insanı Galileo da yaklaşık 400 yıl önce lekeleri izleyerek aynı sonuca vardı.'], [26.3, 30, 'Güneş’in orta bölgesi bir turunu yaklaşık 25 günde tamamlar.']],
+  draw(t) {
+    bgSpace(t); const day = t < 5 ? 1 : t < 18 ? 1 + Math.min(6, (t - 5) / 13 * 6) : 7;
+    const R = 210, cx = 520, cy = 290;
+    const spots = SPOTS.map((s) => ({ u: Math.sin(Math.asin(s.u0) + (day - 1) * .25), v: s.v, k: s.k }));
+    sun(cx, cy, R, t, { spots, glow: 1.4 });
+    if (t >= 5 && t < 18) { for (let d = 1; d < Math.floor(day); d++) SPOTS.forEach((s) => { const u = Math.sin(Math.asin(s.u0) + (d - 1) * .25); if (Math.abs(u) < .98) { g.globalAlpha = .55; g.strokeStyle = '#fff'; g.lineWidth = 2; g.beginPath(); g.arc(cx + u * R, cy + s.v * R, 8, 0, 7); g.stroke(); g.globalAlpha = 1; } }); }
+    if (t < 5) { const k = ease((t - 1) / 1); arrow(880, 150, cx - .55 * R + 14, cy + .2 * R - 12, '#fff', 4, k); pill('Güneş lekesi', 960, 130, k, '#fff', '#14215a', 22); }
+    if (t >= 5) pill(`Gün ${Math.floor(day)}`, 900, 200, 1, '#ffd166', '#3a2200', 34);
+    if (t >= 18.3 && t < 26.3) { const k = ease((t - 18.3) / 1); g.globalAlpha = k; telescope(960, 420, -.6); g.globalAlpha = 1; pill('Galileo · 1612', 1000, 300, k, 'rgba(255,255,255,.92)', '#14215a', 24); }
+    if (t >= 26.3) { const k = ease((t - 26.3) / 1); g.strokeStyle = '#ffd166'; g.lineWidth = 6; g.globalAlpha = k; g.beginPath(); g.ellipse(cx, cy, R + 40, 40, 0, 0, Math.PI); g.stroke(); arrow(cx - R - 30, cy + 10, cx - R - 42, cy - 2, '#ffd166', 6, k); g.globalAlpha = 1; pill('≈ 25 gün', 960, 290, k, '#ffd166', '#3a2200', 34); }
+    chip(this.chip); caption(this.caps, t);
+  } };
+S.s5 = { d: 18, chip: 'Neler öğrendik?', caps: [[14, 18, 'Unutma: Güneş’e asla doğrudan bakma!']],
+  draw(t) {
+    bgSpace(t); sun(1080, 170, 90, t);
+    const items = ['Güneş bir yıldızdır; ışığını ve ısısını kendisi üretir.', 'Sıcak gazlardan oluşan, katmanlı dev bir küredir.', 'Çapı Dünya’nın çapının yaklaşık 109 katıdır.', 'Kendi ekseni etrafında döner; bunu Güneş lekelerinden anlarız.'];
+    items.forEach((s, i) => { const a = 1 + i * 2.8, k = ease((t - a) / .8); if (k <= 0) return; g.globalAlpha = k; g.fillStyle = 'rgba(20,34,92,.8)'; rr(110, 150 + i * 105, 820, 82, 20); g.fill(); g.globalAlpha = 1; tick(140, 186 + i * 105, ease((t - a - .3) / .8)); label(s, 200, 191 + i * 105, 26, '#fff', k, 'left'); });
+    chip(this.chip); caption(this.caps, t);
+  } };
+window.S = S;
+window.draw = (id, t) => { g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.textAlign = 'left'; S[id].draw(t); return true; };
+window.frame = (id, t) => { draw(id, t); return c.toDataURL('image/jpeg', .9); };
+window.ready = document.fonts.load('30px IB').then(() => document.fonts.load('30px IR')).then(() => true);
+</script></body></html>

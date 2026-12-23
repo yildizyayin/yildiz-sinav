@@ -1,0 +1,169 @@
+{
+ "id": "vstory_mat514_ip_atlama",
+ "outcomeCode": "MAT.5.1.4",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "Şampiyonluk Yolu 5: İp Atlama Yarışı",
+ "summary": "Bahçede 5-A ile 5-B ip atlama finalinde. Zeynep 20 denemede 15, Defne 12 denemede 10 kez takılmadan atlıyor. 'On beş, ondan büyük!' diye sevinen sınıfa yeni öğrenci Can ile Ali kesirlerle doğrusunu gösteriyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-21",
+  "not": "tamamdır bu şekilde yap"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Zeynep, Defne, Ali, Can ve sınıf arkadaşları), Kaan, Ela, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "İp Atlama Yarışı",
+    "media": "/video-hikaye/mat514/s1.mp4",
+    "poster": "/video-hikaye/mat514/s1.jpg",
+    "duration": 164.1,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 70.9,
+      "rewindTo": 66.9,
+      "kind": "CHOICE",
+      "prompt": "Zeynep 20 denemenin 15'inde, Defne 12 denemenin 10'unda takılmadan atladı. Kim daha başarılı?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Zeynep, çünkü 15 > 10"
+        },
+        {
+         "key": "B",
+         "text": "Defne, çünkü 5/6 > 3/4"
+        },
+        {
+         "key": "C",
+         "text": "İkisi eşit"
+        },
+        {
+         "key": "D",
+         "text": "Zeynep, çünkü daha çok denedi"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Defne (5/6 > 3/4)",
+      "explain": "15/20 = 3/4 = 9/12 ve 10/12 = 5/6. Ortak paydada 10/12 > 9/12, yani Defne daha başarılı."
+     },
+     {
+      "id": "c2",
+      "at": 111.4,
+      "rewindTo": 100.1,
+      "kind": "CHOICE",
+      "prompt": "Sınıfların başarı kesirlerini küçükten büyüğe sırala: 3/4, 5/6, 4/5, 2/3",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "2/3 < 3/4 < 4/5 < 5/6"
+        },
+        {
+         "key": "B",
+         "text": "5/6 < 4/5 < 3/4 < 2/3"
+        },
+        {
+         "key": "C",
+         "text": "3/4 < 2/3 < 5/6 < 4/5"
+        },
+        {
+         "key": "D",
+         "text": "2/3 < 4/5 < 3/4 < 5/6"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "2/3 < 3/4 < 4/5 < 5/6",
+      "explain": "Hepsinde bütüne bir parça eksik; parçalar küçüldükçe eksik kısım azalır, kesir büyür."
+     },
+     {
+      "id": "c3",
+      "at": 99.6,
+      "rewindTo": 93.7,
+      "kind": "CHOICE",
+      "prompt": "Hangi kesir 3/4'ten büyüktür?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "2/3"
+        },
+        {
+         "key": "B",
+         "text": "5/8"
+        },
+        {
+         "key": "C",
+         "text": "7/8"
+        },
+        {
+         "key": "D",
+         "text": "1/2"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "7/8",
+      "explain": "Paydaları 8'de eşitleriz: 3/4 = 6/8. 7/8, 6/8'den büyüktür."
+     },
+     {
+      "id": "c4",
+      "at": 163.4,
+      "rewindTo": 150.6,
+      "kind": "CHOICE",
+      "prompt": "Eşit uzunlukta iki ipten biri 4, diğeri 6 eşit parçaya bölünmüş. Hangi parça daha uzundur?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "1/4, çünkü bütün daha az parçaya bölündü"
+        },
+        {
+         "key": "B",
+         "text": "1/6, çünkü 6 daha büyük bir sayı"
+        },
+        {
+         "key": "C",
+         "text": "İkisi eşit uzunlukta"
+        },
+        {
+         "key": "D",
+         "text": "Karşılaştırılamaz"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "1/4",
+      "explain": "Pay aynıysa paydası küçük olan kesir daha büyüktür: bütün daha az parçaya bölününce her parça uzar."
+     }
+    ],
+    "end": true
+   }
+  },
+  "reactions": {
+   "right": [
+    "/video-hikaye/nibiru/right1.mp3",
+    "/video-hikaye/nibiru/right2.mp3",
+    "/video-hikaye/nibiru/right3.mp3"
+   ],
+   "second": "/video-hikaye/nibiru/second.mp3",
+   "wrong": "/video-hikaye/nibiru/wrong.mp3",
+   "reveal": "/video-hikaye/nibiru/reveal.mp3",
+   "end": "/video-hikaye/nibiru/end.mp3"
+  }
+ }
+}

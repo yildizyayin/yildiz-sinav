@@ -1,0 +1,207 @@
+{
+  "id": "vstory_fb713_uzaycopu",
+  "outcomeCode": "FB.7.1.3",
+  "gradeLevel": 7,
+  "title": "Yörüngedeki Çöp",
+  "summary": "Ela ile Kaan bir proje başlatıyor: Dünya’nın etrafında dönen uzay çöpleri! Uzay araştırmalarının yol açabileceği bir problemi çözmeye çalışıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Yörüngedeki Çöp",
+        "media": "/video-hikaye/fb713/s1.mp4",
+        "poster": "/video-hikaye/fb713/s1.jpg",
+        "duration": 18.9,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence uzay çöpü neden tehlikelidir?",
+          "options": [
+            {
+              "id": "fast",
+              "text": "Çok hızlı hareket edip uydulara çarpabildiği için",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "small",
+              "text": "Hiç tehlikeli değildir, çok küçüktür",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb713/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb713/s2a.mp4",
+        "poster": "/video-hikaye/fb713/s2a.jpg",
+        "duration": 13.3,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb713/s2b.mp4",
+        "poster": "/video-hikaye/fb713/s2b.jpg",
+        "duration": 13.7,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb713/s3.mp4",
+        "poster": "/video-hikaye/fb713/s3.jpg",
+        "duration": 35.4,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.9,
+            "rewindTo": 0,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Görevini tamamlayıp yörüngede kalan eski uydu ve roket parçalarına uzay [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "çöpü",
+                    "çöpleri"
+                  ]
+                }
+              }
+            },
+            "show": "çöpü",
+            "explain": "Bunlara uzay çöpü denir.",
+            "voice": "/video-hikaye/fb713/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb713/ses/x-c1-29e0994ec984.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 11.8,
+            "rewindTo": 6.1,
+            "kind": "CHOICE",
+            "prompt": "Uzay çöpleri en çok neye zarar verebilir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Çalışan uydulara ve uzay istasyonuna"
+                },
+                {
+                  "key": "B",
+                  "text": "Okyanuslara"
+                },
+                {
+                  "key": "C",
+                  "text": "Ormanlara"
+                },
+                {
+                  "key": "D",
+                  "text": "Bulutlara"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Çalışan uydulara ve uzay istasyonuna",
+            "explain": "Yüksek hızlı çöpler çalışan uydulara ve istasyonlara çarpabilir.",
+            "voice": "/video-hikaye/fb713/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb713/ses/x-c2-c0a06346736b.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 19.3,
+            "rewindTo": 11.6,
+            "kind": "NUMBER",
+            "prompt": "Bir hafta 3, ertesi hafta 5, sonraki hafta 4 çarpışma uyarısı geldi. Toplam kaç uyarı?",
+            "public": {
+              "unit": "uyarı"
+            },
+            "answer": {
+              "numeric": {
+                "value": 12,
+                "tolerance": 0
+              }
+            },
+            "show": "12",
+            "explain": "3 + 5 + 4 = 12.",
+            "voice": "/video-hikaye/fb713/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb713/ses/x-c3-98452383ac68.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 34.4,
+            "rewindTo": 27.2,
+            "kind": "SEQUENCE",
+            "prompt": "Proje adımlarını sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Çözüm öner."
+                },
+                {
+                  "id": "w1",
+                  "text": "Problemi tanımla."
+                },
+                {
+                  "id": "w4",
+                  "text": "Çözümü değerlendir."
+                },
+                {
+                  "id": "w2",
+                  "text": "Veri topla."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Problemi tanımla. → Veri topla. → Çözüm öner. → Çözümü değerlendir.",
+            "explain": "Problem tanımlanır, veri toplanır, çözüm önerilir ve değerlendirilir.",
+            "voice": "/video-hikaye/fb713/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb713/ses/x-c4-84eb21567978.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb713/s4.mp4",
+        "poster": "/video-hikaye/fb713/s4.jpg",
+        "duration": 23.7,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

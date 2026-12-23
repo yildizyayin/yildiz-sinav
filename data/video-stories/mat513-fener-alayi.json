@@ -1,0 +1,155 @@
+{
+ "id": "vstory_mat513_fener",
+ "outcomeCode": "MAT.5.1.3",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "ANUNEX Sınıfı: Fener Alayı",
+ "summary": "29 Ekim'de her sınıf 24 fenerinden 9'unun kırmızı olduğunu farklı bir afişle gösteriyor: pasta, şerit, sayı doğrusu ve kesir. 'En çok kırmızı bizde!' tartışmasını Elif ile Can çözüyor: hepsi 3/8. Alay 15 Temmuz Şehitler Köprüsü'nde yürüyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-21",
+  "not": "tamamdır bu kararlara uygun yapalım"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Elif, Can, Ali, Defne, Mete ve sınıf arkadaşları), Kaan, Ela, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. 15 Temmuz Şehitler Köprüsü temsilî olarak çizilmiştir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Fener Alayı",
+    "media": "/video-hikaye/mat513/s1.mp4",
+    "poster": "/video-hikaye/mat513/s1.jpg",
+    "duration": 135.6,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 55.3,
+      "rewindTo": 49.1,
+      "kind": "CHOICE",
+      "prompt": "24 fenerin 9'u kırmızı. 9/24 hangi kesre eşittir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "3/8"
+        },
+        {
+         "key": "B",
+         "text": "9/15"
+        },
+        {
+         "key": "C",
+         "text": "1/3"
+        },
+        {
+         "key": "D",
+         "text": "3/5"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "3/8",
+      "explain": "Pay ve paydayı 3'e böleriz: 9 ÷ 3 = 3, 24 ÷ 3 = 8. Pasta, şerit ve sayı doğrusu da aynı kesri, 3/8'i gösterir."
+     },
+     {
+      "id": "c2",
+      "at": 95.6,
+      "rewindTo": 84.0,
+      "kind": "CHOICE",
+      "prompt": "0 ile 1 km arası 8 eşit parçaya bölünmüş. Yolun 3/4'ü hangi noktadır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "A noktası (3/8)"
+        },
+        {
+         "key": "B",
+         "text": "B noktası (4/8)"
+        },
+        {
+         "key": "C",
+         "text": "C noktası (6/8)"
+        },
+        {
+         "key": "D",
+         "text": "D noktası (7/8)"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "C noktası (6/8 = 3/4)",
+      "explain": "Dörtte birlik her parça, sekizde birlik iki parçaya eşittir. 3/4 = 6/8."
+     },
+     {
+      "id": "c3",
+      "at": 83.5,
+      "rewindTo": 79.1,
+      "kind": "NUMBER",
+      "prompt": "Pastada 8 dilimin 3'ü kırmızı. Aynı kesri 16 eşit parçalı bir şeritte göstermek için kaç parça boyanmalı?",
+      "public": {
+       "unit": "parça"
+      },
+      "answer": {
+       "numeric": {
+        "value": 6,
+        "tolerance": 0
+       }
+      },
+      "show": "6 parça",
+      "explain": "3/8 = 6/16: pay ve paydayı 2 ile genişletiriz."
+     },
+     {
+      "id": "c4",
+      "at": 134.9,
+      "rewindTo": 124.0,
+      "kind": "CHOICE",
+      "prompt": "Bir sınıfın 24 fenerinin 15'i beyaz. Beyaz fenerler hangi kesre eşittir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "5/8"
+        },
+        {
+         "key": "B",
+         "text": "3/8"
+        },
+        {
+         "key": "C",
+         "text": "15/8"
+        },
+        {
+         "key": "D",
+         "text": "3/5"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "5/8",
+      "explain": "15/24'te pay ve paydayı 3'e böleriz: 5/8."
+     }
+    ],
+    "end": true
+   }
+  },
+  "reactions": {
+   "right": [
+    "/video-hikaye/nibiru/right1.mp3",
+    "/video-hikaye/nibiru/right2.mp3",
+    "/video-hikaye/nibiru/right3.mp3"
+   ],
+   "second": "/video-hikaye/nibiru/second.mp3",
+   "wrong": "/video-hikaye/nibiru/wrong.mp3",
+   "reveal": "/video-hikaye/nibiru/reveal.mp3",
+   "end": "/video-hikaye/nibiru/end.mp3"
+  }
+ }
+}

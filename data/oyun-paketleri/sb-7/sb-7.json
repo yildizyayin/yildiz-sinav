@@ -1,0 +1,1147 @@
+{
+ "paket": "7. sınıf Sosyal Bilgiler · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "SB.7.1.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "İletişim",
+   "ciftler": [
+    "Etkin dinleme = Göz teması kurup sözü kesmemek",
+    "Ben dili = Duygularını suçlamadan anlatmak",
+    "Sen dili = Karşıdakini suçlayan anlatım",
+    "Beden dili = Jest ve mimiklerle iletişim"
+   ]
+  },
+  {
+   "kazanim": "SB.7.1.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Engel",
+   "ciftler": [
+    "Sözü kesmek = İletişimi bozar",
+    "Önyargı = Anlamayı zorlaştırır",
+    "Alaycı ton = Kırgınlık yaratır",
+    "Empati = İletişimi güçlendirir"
+   ]
+  },
+  {
+   "kazanim": "SB.7.1.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Ben dili",
+   "yonerge": "Bir sorunu ben diliyle anlatmanın adımlarını sırala.",
+   "sira": [
+    "Durumu tarif et.",
+    "Hissettiğini söyle.",
+    "Nedenini açıkla.",
+    "İsteğini belirt."
+   ]
+  },
+  {
+   "kazanim": "SB.7.1.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Dinleme",
+   "yonerge": "Etkili dinlemenin adımlarını sırala.",
+   "sira": [
+    "Konuşana dön ve göz teması kur.",
+    "Sözünü kesmeden dinle.",
+    "Anlamadığın yeri sor.",
+    "Anladığını özetle."
+   ]
+  },
+  {
+   "kazanim": "SB.7.1.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Ben dili",
+   "metin": "\"Sözüm kesilince üzülüyorum\" cümlesi [ben] diliyle kurulmuştur."
+  },
+  {
+   "kazanim": "SB.7.1.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Beden",
+   "metin": "Jest, mimik ve duruşla kurulan iletişime [beden] dili denir."
+  },
+  {
+   "kazanim": "SB.7.1.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Empati",
+   "metin": "Kendini karşındakinin yerine koymaya [empati] denir."
+  },
+  {
+   "kazanim": "SB.7.1.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Fırsat eşitliği",
+   "ciftler": [
+    "Rampa = Tekerlekli sandalye erişimi",
+    "Kabartma yazı = Görme engelliler için okuma",
+    "İşaret dili = İşitme engellilerle iletişim",
+    "Sesli uyarı = Görme engelliler için trafik ışığı"
+   ]
+  },
+  {
+   "kazanim": "SB.7.1.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Erişilebilirlik = Herkesin mekân ve hizmetlere ulaşabilmesi",
+    "Kapsayıcı eğitim = Herkesin birlikte öğrenmesi",
+    "Fırsat eşitliği = Herkese eşit imkân",
+    "Ayrımcılık = Farklılık nedeniyle haksız davranış"
+   ]
+  },
+  {
+   "kazanim": "SB.7.1.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Fikir",
+   "yonerge": "Okulda erişilebilirliği artırma projesini sırala.",
+   "sira": [
+    "Okulu engelli bireyler açısından incele.",
+    "Eksikleri listele.",
+    "Çözüm önerileri geliştir.",
+    "Önerileri okul yönetimine sun."
+   ]
+  },
+  {
+   "kazanim": "SB.7.1.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Hayat",
+   "yonerge": "Erişilebilir bir şehrin özelliklerini yoldan binaya doğru sırala.",
+   "sira": [
+    "Hissedilebilir yer yüzeyleri",
+    "Rampalı kaldırımlar",
+    "Sesli trafik ışıkları",
+    "Asansörlü binalar"
+   ]
+  },
+  {
+   "kazanim": "SB.7.1.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Braille",
+   "metin": "Görme engellilerin kullandığı kabartma yazıya [Braille] alfabesi denir."
+  },
+  {
+   "kazanim": "SB.7.1.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Erişim",
+   "metin": "Herkesin hizmet ve mekânlara ulaşabilmesine [erişilebilirlik] denir."
+  },
+  {
+   "kazanim": "SB.7.1.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Eşitlik",
+   "metin": "Herkesin eşit imkânlardan yararlanmasına fırsat [eşitliği|eşitlik] denir."
+  },
+  {
+   "kazanim": "SB.7.1.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Millî mesele",
+   "ciftler": [
+    "Millî Mücadele = Halkın topyekûn direnişi",
+    "Kıbrıs = Türk toplumunun haklarının savunulması",
+    "Çanakkale = Vatan savunmasında birlik",
+    "Afetler = Yardım kampanyalarıyla dayanışma"
+   ]
+  },
+  {
+   "kazanim": "SB.7.1.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Tutum",
+   "ciftler": [
+    "Kurtuluş Savaşı’nda kadınlar = Cepheye cephane taşıdı",
+    "Tekâlif-i Milliye = Halkın orduya malzeme vermesi",
+    "15 Temmuz 2016 = Halkın darbe girişimine karşı durması",
+    "Afet kampanyaları = Yardımlaşma"
+   ]
+  },
+  {
+   "kazanim": "SB.7.1.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Tekâlif",
+   "yonerge": "Tekâlif-i Milliye sürecini sırala.",
+   "sira": [
+    "Ordunun ihtiyaçları belirlendi.",
+    "Halktan malzeme istendi.",
+    "Halk elindekileri paylaştı.",
+    "Malzemeler cepheye ulaştırıldı."
+   ]
+  },
+  {
+   "kazanim": "SB.7.1.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Çıkarım",
+   "yonerge": "Millî meselelerdeki tutumdan çıkarım yapmayı sırala.",
+   "sira": [
+    "Olayı belirle.",
+    "Halkın davranışlarını incele.",
+    "Ortak değerleri bul.",
+    "Toplumsal birliğe etkisini yorumla."
+   ]
+  },
+  {
+   "kazanim": "SB.7.1.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Tekâlif",
+   "metin": "Millî Mücadele’de halkın orduya malzeme vermesini sağlayan emirlere Tekâlif-i [Milliye] denir."
+  },
+  {
+   "kazanim": "SB.7.1.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Çanakkale",
+   "metin": "\"Çanakkale [geçilmez]\" sözü millî direnişin sembolüdür."
+  },
+  {
+   "kazanim": "SB.7.1.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Birlik",
+   "metin": "Zor zamanlarda Türk toplumu [birlik] ve dayanışma içinde hareket etmiştir."
+  },
+  {
+   "kazanim": "SB.7.2.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Küreselleşme",
+   "ciftler": [
+    "İnternet = Bilginin anında yayılması",
+    "Uluslararası ticaret = Ürünlerin dünyaya yayılması",
+    "Ortak popüler kültür = Benzer müzik ve filmler",
+    "Göç = Kültürlerin karışması"
+   ]
+  },
+  {
+   "kazanim": "SB.7.2.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Olumlu = Bilgiye kolay erişim",
+    "Olumsuz = Yerel kültürlerin zayıflaması",
+    "Ekonomik = Çok uluslu şirketler",
+    "Çevresel = Küresel iklim değişikliği"
+   ]
+  },
+  {
+   "kazanim": "SB.7.2.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Değişim",
+   "yonerge": "Küreselleşmenin günlük hayata etkisini sırala.",
+   "sira": [
+    "Ulaşım ve iletişim gelişti.",
+    "Ürünler dünyaya yayıldı.",
+    "Tüketim alışkanlıkları benzeşti.",
+    "Kültürel etkileşim arttı."
+   ]
+  },
+  {
+   "kazanim": "SB.7.2.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Yorum",
+   "yonerge": "Küreselleşmeyi değerlendirmenin adımlarını sırala.",
+   "sira": [
+    "Örnekleri listele.",
+    "Olumlu ve olumsuz yönleri ayır.",
+    "Yerel kültüre etkisini tartış.",
+    "Kendi görüşünü gerekçelendir."
+   ]
+  },
+  {
+   "kazanim": "SB.7.2.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Küresel",
+   "metin": "Dünyanın ekonomik ve kültürel olarak birbirine bağlanmasına [küreselleşme] denir."
+  },
+  {
+   "kazanim": "SB.7.2.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Köy",
+   "metin": "Dünyanın iletişimle küçülmesi \"küresel [köy]\" kavramıyla anlatılır."
+  },
+  {
+   "kazanim": "SB.7.2.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Kültür",
+   "metin": "Küreselleşme yerel [kültürleri|kültür] etkileyebilir."
+  },
+  {
+   "kazanim": "SB.7.2.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kuruluş",
+   "ciftler": [
+    "BM = Birleşmiş Milletler",
+    "NATO = Kuzey Atlantik Antlaşması Örgütü",
+    "İİT = İslam İşbirliği Teşkilatı",
+    "Türk Devletleri Teşkilatı = Türk dünyası iş birliği"
+   ]
+  },
+  {
+   "kazanim": "SB.7.2.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Rol",
+   "ciftler": [
+    "İnsani yardım = Afet bölgelerine yardım ulaştırma",
+    "Barış gücü = Barışı koruma görevleri",
+    "Göç = Sığınmacılara kapı açma",
+    "İklim = Uluslararası anlaşmalara taraf olma"
+   ]
+  },
+  {
+   "kazanim": "SB.7.2.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Yardım",
+   "yonerge": "Uluslararası bir afete Türkiye’nin yardım sürecini sırala.",
+   "sira": [
+    "Afet haberi alınır.",
+    "AFAD ve Kızılay ekipleri hazırlanır.",
+    "Arama kurtarma ve malzeme gönderilir.",
+    "Yaralılar tedavi edilir, yeniden yapılanmaya destek olunur."
+   ]
+  },
+  {
+   "kazanim": "SB.7.2.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Sorun",
+   "yonerge": "Küresel sorunları yerelden küresele doğru sırala.",
+   "sira": [
+    "Mahalle çevre kirliliği",
+    "Şehirde hava kirliliği",
+    "Ülkede su kıtlığı",
+    "Dünyada iklim değişikliği"
+   ]
+  },
+  {
+   "kazanim": "SB.7.2.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "BM",
+   "metin": "Dünya barışını korumak için kurulan en büyük örgüt Birleşmiş [Milletler] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.7.2.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "İnsani",
+   "metin": "Afet ve savaş bölgelerine yapılan yardımlara [insani] yardım denir."
+  },
+  {
+   "kazanim": "SB.7.2.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Küresel",
+   "metin": "İklim değişikliği [küresel] bir sorundur."
+  },
+  {
+   "kazanim": "SB.7.3.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Yenilik",
+   "ciftler": [
+    "Lale Devri = Matbaanın getirilmesi",
+    "III. Selim = Nizam-ı Cedid ordusu",
+    "II. Mahmut = Yeniçeri Ocağı’nın kaldırılması",
+    "Tanzimat Fermanı = Hukuk önünde eşitlik"
+   ]
+  },
+  {
+   "kazanim": "SB.7.3.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Neden",
+   "ciftler": [
+    "Askerî yenilgiler = Orduda yenilik",
+    "Avrupa’nın gelişmesi = Batı tarzı okullar",
+    "Ekonomik sorunlar = Mali düzenlemeler",
+    "Azınlık isyanları = Eşitlik fermanları"
+   ]
+  },
+  {
+   "kazanim": "SB.7.3.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Osmanlı yeniliklerini tarih sırasına koy.",
+   "sira": [
+    "Matbaanın getirilmesi (Lale Devri)",
+    "Nizam-ı Cedid (III. Selim)",
+    "Yeniçeri Ocağı’nın kaldırılması (1826)",
+    "Tanzimat Fermanı (1839)"
+   ]
+  },
+  {
+   "kazanim": "SB.7.3.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Neden sonuç",
+   "yonerge": "Askerî yeniliklerin nedenini ve sonucunu sırala.",
+   "sira": [
+    "Savaşlarda yenilgiler alındı.",
+    "Avrupa ordularının üstün olduğu görüldü.",
+    "Batı tarzı ordu kuruldu.",
+    "Askerî okullar açıldı."
+   ]
+  },
+  {
+   "kazanim": "SB.7.3.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Matbaa",
+   "metin": "Osmanlı’da ilk Türk matbaasını İbrahim [Müteferrika] kurdu."
+  },
+  {
+   "kazanim": "SB.7.3.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Yeniçeri",
+   "metin": "Yeniçeri Ocağı [1826] yılında kaldırıldı."
+  },
+  {
+   "kazanim": "SB.7.3.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Tanzimat",
+   "metin": "Hukuk önünde eşitliği getiren ferman [Tanzimat] Fermanı’dır."
+  },
+  {
+   "kazanim": "SB.7.3.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Unsur",
+   "ciftler": [
+    "Mimar Sinan = Selimiye Camii",
+    "Evliya Çelebi = Seyahatname",
+    "Hattat = Güzel yazı sanatçısı",
+    "Minyatür = Kitap resim sanatı"
+   ]
+  },
+  {
+   "kazanim": "SB.7.3.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Kurum",
+   "ciftler": [
+    "Külliye = Cami, medrese, imaret topluluğu",
+    "Vakıf = Hayır kurumu",
+    "Kapalıçarşı = Tarihî ticaret merkezi",
+    "Enderun = Saray okulu"
+   ]
+  },
+  {
+   "kazanim": "SB.7.3.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Ürün",
+   "yonerge": "Osmanlı kültürüne dair bir tanıtım sunumu hazırlamayı sırala.",
+   "sira": [
+    "Bir unsur seç.",
+    "Tarihçesini araştır.",
+    "Görseller topla.",
+    "Sunuyu hazırla ve sınıfa paylaş."
+   ]
+  },
+  {
+   "kazanim": "SB.7.3.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Külliye",
+   "yonerge": "Bir külliyede gün boyu hizmet alan bir yolcunun gününü sırala.",
+   "sira": [
+    "Kervansarayda konaklar.",
+    "İmarette yemek yer.",
+    "Camide namaz kılar.",
+    "Hamamda yıkanır."
+   ]
+  },
+  {
+   "kazanim": "SB.7.3.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Sinan",
+   "metin": "Selimiye Camii’ni Mimar [Sinan] yaptı."
+  },
+  {
+   "kazanim": "SB.7.3.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Seyahat",
+   "metin": "Seyahatname’yi Evliya [Çelebi] yazdı."
+  },
+  {
+   "kazanim": "SB.7.3.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Vakıf",
+   "metin": "Hayır amacıyla kurulan kuruluşlara [vakıf] denir."
+  },
+  {
+   "kazanim": "SB.7.4.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Nitelik",
+   "ciftler": [
+    "Demokratik devlet = Halk yönetime katılır",
+    "Laik devlet = Din ve devlet işleri ayrıdır",
+    "Sosyal devlet = Vatandaşının refahını gözetir",
+    "Hukuk devleti = Herkes hukuka bağlıdır"
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Sembol",
+   "ciftler": [
+    "Başkent = Ankara",
+    "Dil = Türkçe",
+    "Millî marş = İstiklal Marşı",
+    "Bayrak = Al zemin üzerinde beyaz ay yıldız"
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Anayasa",
+   "yonerge": "Anayasanın değiştirilemeyen maddelerini sırala.",
+   "sira": [
+    "1. madde: Devletin şekli cumhuriyettir.",
+    "2. madde: Cumhuriyetin nitelikleri",
+    "3. madde: Bütünlük, dil, bayrak, marş, başkent"
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Hukuk",
+   "yonerge": "Hukuk devletinin işleyişini sırala.",
+   "sira": [
+    "Kanunlar anayasaya uygun yapılır.",
+    "Herkes kanunlara uyar.",
+    "Uyuşmazlıklar bağımsız yargıda çözülür.",
+    "Kararlar herkes için uygulanır."
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Başkent",
+   "metin": "Türkiye Cumhuriyeti’nin başkenti [Ankara] olur."
+  },
+  {
+   "kazanim": "SB.7.4.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Laik",
+   "metin": "Din ve devlet işlerinin ayrı tutulmasına [laiklik] denir."
+  },
+  {
+   "kazanim": "SB.7.4.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Sosyal",
+   "metin": "Vatandaşlarının refahını gözeten devlete [sosyal] devlet denir."
+  },
+  {
+   "kazanim": "SB.7.4.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Güçler",
+   "ciftler": [
+    "Yasama = TBMM",
+    "Yürütme = Cumhurbaşkanı",
+    "Yargı = Bağımsız mahkemeler",
+    "Yerel yönetim = Belediyeler ve il özel idareleri"
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Görev",
+   "ciftler": [
+    "TBMM = Kanun yapar",
+    "Cumhurbaşkanı = Devletin başıdır",
+    "Anayasa Mahkemesi = Kanunların anayasaya uygunluğunu denetler",
+    "Vali = İlde devleti temsil eder"
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Hiyerarşi",
+   "yonerge": "Merkezî yönetim teşkilatını yukarıdan aşağıya sırala.",
+   "sira": [
+    "Cumhurbaşkanı",
+    "Bakanlıklar",
+    "Valilik",
+    "Kaymakamlık"
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Seçim",
+   "yonerge": "Milletvekili seçiminin adımlarını sırala.",
+   "sira": [
+    "Partiler aday listelerini açıklar.",
+    "Seçmenler oy kullanır.",
+    "Oylar sayılır.",
+    "Milletvekilleri TBMM’de göreve başlar."
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Meclis",
+   "metin": "Kanun yapma yetkisi Türkiye Büyük Millet [Meclisi’ne|Meclisi] aittir."
+  },
+  {
+   "kazanim": "SB.7.4.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Vali",
+   "metin": "İlde devleti temsil eden yöneticiye [vali] denir."
+  },
+  {
+   "kazanim": "SB.7.4.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Yargı",
+   "metin": "Yargı yetkisi bağımsız [mahkemeler|mahkemelerce] tarafından kullanılır."
+  },
+  {
+   "kazanim": "SB.7.4.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Gelişim",
+   "ciftler": [
+    "1876 = Kanun-i Esasi, ilk anayasa",
+    "1924 = Cumhuriyet’in ilk anayasası",
+    "1934 = Kadınlara milletvekili seçme ve seçilme hakkı",
+    "1946 = Çok partili hayata geçiş"
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "İlke",
+   "ciftler": [
+    "Serbest seçim = Seçmen baskı altında kalmaz",
+    "Gizli oy = Oyun kimseye gösterilmemesi",
+    "Genel oy = Belirli yaşa gelen herkes oy kullanır",
+    "Açık sayım = Oyların herkesin önünde sayılması"
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Demokrasi gelişmelerini tarih sırasına koy.",
+   "sira": [
+    "Kanun-i Esasi",
+    "Cumhuriyetin ilanı",
+    "Kadınlara milletvekili seçme ve seçilme hakkı",
+    "Çok partili hayata geçiş"
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "İlke",
+   "yonerge": "Seçimin demokratik ilkelerini oy verme sürecine göre sırala.",
+   "sira": [
+    "Her vatandaşın oy hakkı olur (genel oy).",
+    "Seçmen baskı olmadan karar verir (serbest seçim).",
+    "Oyunu kabinde kullanır (gizli oy).",
+    "Oylar açıkça sayılır (açık sayım)."
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "İlk",
+   "metin": "Osmanlı’nın ilk anayasası Kanun-i [Esasi] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.7.4.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Çok parti",
+   "metin": "Türkiye’de çok partili hayata [1946] yılında geçildi."
+  },
+  {
+   "kazanim": "SB.7.4.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Kadın",
+   "metin": "Türk kadınları milletvekili seçme ve seçilme hakkını [1934] yılında kazandı."
+  },
+  {
+   "kazanim": "SB.7.4.4",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Sorun",
+   "ciftler": [
+    "Seçimlere katılmamak = Temsilde eksiklik",
+    "Sahte haber = Yanlış karar verme",
+    "Kutuplaşma = Uzlaşmanın zorlaşması",
+    "Hak ihlalleri = Güvenin azalması"
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.4",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Çözüm",
+   "ciftler": [
+    "Bilinçli seçmen = Seçimlere katılım",
+    "Medya okuryazarlığı = Doğru bilgiye ulaşma",
+    "Diyalog = Uzlaşma kültürü",
+    "Bağımsız yargı = Hakların korunması"
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.4",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Çözüm",
+   "yonerge": "Demokrasi sorununa çözüm geliştirmenin adımlarını sırala.",
+   "sira": [
+    "Sorunu tanımla.",
+    "Nedenlerini araştır.",
+    "Çözüm önerileri üret.",
+    "Önerilerin sonuçlarını tartış."
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.4",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Seçmen",
+   "yonerge": "Bilinçli seçmen olmanın adımlarını sırala.",
+   "sira": [
+    "Adayların programlarını incele.",
+    "Bilgiyi farklı kaynaklardan doğrula.",
+    "Kendi kararını ver.",
+    "Oyunu kullan."
+   ]
+  },
+  {
+   "kazanim": "SB.7.4.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Katılım",
+   "metin": "Seçimlere [katılım] demokrasinin işleyişini güçlendirir."
+  },
+  {
+   "kazanim": "SB.7.4.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Okuryazar",
+   "metin": "Haberleri sorgulayarak okumaya medya [okuryazarlığı|okuryazarlık] denir."
+  },
+  {
+   "kazanim": "SB.7.4.4",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Diyalog",
+   "metin": "Farklı görüşlerin konuşarak uzlaşmasına [diyalog] denir."
+  },
+  {
+   "kazanim": "SB.7.5.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Hamle",
+   "ciftler": [
+    "İzmir İktisat Kongresi = 1923, millî ekonomi kararları",
+    "Teşvik-i Sanayi Kanunu = Sanayiye destek",
+    "Sümerbank = Dokuma sanayisi",
+    "Türkiye İş Bankası = İlk millî bankalardan"
+   ]
+  },
+  {
+   "kazanim": "SB.7.5.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Neden",
+   "ciftler": [
+    "Savaştan çıkan ülke = Kalkınma ihtiyacı",
+    "Sermaye eksikliği = Devletçilik ilkesi",
+    "Yetişmiş insan eksikliği = Eğitim yatırımları",
+    "Ulaşım eksikliği = Demiryolu yapımı"
+   ]
+  },
+  {
+   "kazanim": "SB.7.5.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Kalkınma hamlelerini tarih sırasına koy.",
+   "sira": [
+    "İzmir İktisat Kongresi (1923)",
+    "Türkiye İş Bankası’nın kuruluşu (1924)",
+    "Teşvik-i Sanayi Kanunu (1927)",
+    "Birinci Beş Yıllık Sanayi Planı (1934)"
+   ]
+  },
+  {
+   "kazanim": "SB.7.5.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Sonuç",
+   "yonerge": "Demiryolu yapımının sonuçlarını sırala.",
+   "sira": [
+    "Demiryolları yapıldı.",
+    "Bölgeler birbirine bağlandı.",
+    "Ürünler kolay taşındı.",
+    "Ticaret ve sanayi gelişti."
+   ]
+  },
+  {
+   "kazanim": "SB.7.5.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Kongre",
+   "metin": "Cumhuriyetin ilk ekonomi kongresi [İzmir] İktisat Kongresi’dir."
+  },
+  {
+   "kazanim": "SB.7.5.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Devletçilik",
+   "metin": "Özel sermaye yetersiz olunca devletin yatırım yapmasına [devletçilik] denir."
+  },
+  {
+   "kazanim": "SB.7.5.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Plan",
+   "metin": "Birinci Beş Yıllık Sanayi Planı [1934] yılında uygulamaya kondu."
+  },
+  {
+   "kazanim": "SB.7.5.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Döngü",
+   "ciftler": [
+    "Üretim = Mal ve hizmetin ortaya çıkması",
+    "Dağıtım = Malların tüketiciye ulaşması",
+    "Tüketim = Mal ve hizmetin kullanılması",
+    "Tasarruf = Gelecek için birikim"
+   ]
+  },
+  {
+   "kazanim": "SB.7.5.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Gelişmişlik",
+   "ciftler": [
+    "Teknolojik üretim = Yüksek katma değer",
+    "Hammadde ihracatı = Düşük katma değer",
+    "Güçlü ulaşım ağı = Hızlı dağıtım",
+    "Bilinçli tüketim = Kaynakların korunması"
+   ]
+  },
+  {
+   "kazanim": "SB.7.5.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Döngü",
+   "yonerge": "Ekonomik döngüyü sırala.",
+   "sira": [
+    "Üretici hammaddeyi işler.",
+    "Ürün dağıtılır.",
+    "Tüketici satın alır.",
+    "Gelir yeniden üretime yatırılır."
+   ]
+  },
+  {
+   "kazanim": "SB.7.5.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Katma değer",
+   "yonerge": "Pamuktan gömleğe katma değerin artışını sırala.",
+   "sira": [
+    "Pamuk üretilir.",
+    "İplik yapılır.",
+    "Kumaş dokunur.",
+    "Gömlek dikilip markalanır."
+   ]
+  },
+  {
+   "kazanim": "SB.7.5.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Katma",
+   "metin": "Bir ürünün işlenerek kazandığı ek değere [katma] değer denir."
+  },
+  {
+   "kazanim": "SB.7.5.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "İhracat",
+   "metin": "Başka ülkelere ürün satmaya [ihracat] denir."
+  },
+  {
+   "kazanim": "SB.7.5.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "İthalat",
+   "metin": "Başka ülkelerden ürün almaya [ithalat] denir."
+  },
+  {
+   "kazanim": "SB.7.6.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Gelişme",
+   "ciftler": [
+    "Yapay zekâ = Akıllı yardımcılar",
+    "Elektrikli araçlar = Daha az egzoz gazı",
+    "Uzaktan sağlık = Evden doktora erişim",
+    "Yenilenebilir enerji = Temiz enerji kaynakları"
+   ]
+  },
+  {
+   "kazanim": "SB.7.6.1",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Otomasyon = Bazı mesleklerin değişmesi",
+    "Dijital eğitim = Her yerden öğrenme",
+    "Akıllı şehirler = Trafik ve enerji yönetimi",
+    "Veri güvenliği = Kişisel bilgilerin korunması önemi"
+   ]
+  },
+  {
+   "kazanim": "SB.7.6.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Öngörü",
+   "yonerge": "Bir teknolojinin gelecekteki etkisine dair öngörü yapmanın adımlarını sırala.",
+   "sira": [
+    "Teknolojiyi seç.",
+    "Bugünkü kullanımını incele.",
+    "Olası olumlu ve olumsuz etkileri listele.",
+    "Gerekçeli bir öngörü yaz."
+   ]
+  },
+  {
+   "kazanim": "SB.7.6.1",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Zaman",
+   "yonerge": "İletişim teknolojisindeki dönüşümü sırala.",
+   "sira": [
+    "Sabit telefon",
+    "Cep telefonu",
+    "Akıllı telefon",
+    "Giyilebilir akıllı cihazlar"
+   ]
+  },
+  {
+   "kazanim": "SB.7.6.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Yapay",
+   "metin": "İnsan zekâsını taklit eden bilgisayar sistemlerine yapay [zekâ|zeka] denir."
+  },
+  {
+   "kazanim": "SB.7.6.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Enerji",
+   "metin": "Güneş ve rüzgâr gibi tükenmeyen kaynaklara [yenilenebilir] enerji kaynakları denir."
+  },
+  {
+   "kazanim": "SB.7.6.1",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Öngörü",
+   "metin": "Gelecekte olabilecekleri bilgilere dayanarak tahmin etmeye [öngörü] denir."
+  },
+  {
+   "kazanim": "SB.7.6.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Bilim",
+   "ciftler": [
+    "Tarih = Geçmişteki olaylar",
+    "Coğrafya = İnsan ve mekân ilişkisi",
+    "Sosyoloji = Toplum yapısı",
+    "Psikoloji = İnsan davranışı"
+   ]
+  },
+  {
+   "kazanim": "SB.7.6.2",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Alan",
+   "ciftler": [
+    "Arkeoloji = Kazılarla geçmişi inceleme",
+    "Ekonomi = Kaynakların kullanımı",
+    "Antropoloji = İnsan ve kültürleri",
+    "Hukuk = Kurallar ve haklar"
+   ]
+  },
+  {
+   "kazanim": "SB.7.6.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Genelleme",
+   "yonerge": "Metinlerden sosyal bilimlerin çalışma alanına genelleme yapmayı sırala.",
+   "sira": [
+    "Örnek metni oku.",
+    "Metnin konusunu belirle.",
+    "Konuyu inceleyen bilimi bul.",
+    "Bu bilimin çalışma alanını genelle."
+   ]
+  },
+  {
+   "kazanim": "SB.7.6.2",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Arkeolog",
+   "yonerge": "Bir arkeoloğun çalışma sürecini sırala.",
+   "sira": [
+    "Kazı alanını belirler.",
+    "Kazı yapar.",
+    "Bulguları belgeler.",
+    "Bulguları yorumlar ve yayımlar."
+   ]
+  },
+  {
+   "kazanim": "SB.7.6.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Toplum",
+   "metin": "Toplum yapısını inceleyen bilime [sosyoloji] denir."
+  },
+  {
+   "kazanim": "SB.7.6.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Kazı",
+   "metin": "Kazılarla geçmiş kültürleri inceleyen bilime [arkeoloji] denir."
+  },
+  {
+   "kazanim": "SB.7.6.2",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Davranış",
+   "metin": "İnsan davranışlarını inceleyen bilime [psikoloji] denir."
+  },
+  {
+   "kazanim": "SB.7.6.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Sorgulama",
+   "ciftler": [
+    "Problem = Araştırılacak soru",
+    "Hipotez = Geçici çözüm önerisi",
+    "Veri = Toplanan bilgi",
+    "Sonuç = Verilere dayalı yargı"
+   ]
+  },
+  {
+   "kazanim": "SB.7.6.3",
+   "sinif": 7,
+   "tur": "PAIRS",
+   "baslik": "Yöntem",
+   "ciftler": [
+    "Anket = Çok kişiye soru sorma",
+    "Görüşme = Birebir konuşma",
+    "Gözlem = Durumu izleme",
+    "Belge inceleme = Kayıtları araştırma"
+   ]
+  },
+  {
+   "kazanim": "SB.7.6.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Bilimsel",
+   "yonerge": "Toplumsal bir problemi bilimsel sorgulamanın adımlarını sırala.",
+   "sira": [
+    "Problemi belirle.",
+    "Hipotez kur.",
+    "Veri topla.",
+    "Verileri analiz et.",
+    "Sonuca ulaş ve paylaş."
+   ]
+  },
+  {
+   "kazanim": "SB.7.6.3",
+   "sinif": 7,
+   "tur": "SEQUENCE",
+   "baslik": "Anket",
+   "yonerge": "Anket hazırlamanın adımlarını sırala.",
+   "sira": [
+    "Amacı belirle.",
+    "Tarafsız sorular yaz.",
+    "Katılımcılara uygula.",
+    "Sonuçları tabloya dök."
+   ]
+  },
+  {
+   "kazanim": "SB.7.6.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Hipotez",
+   "metin": "Probleme ilişkin geçici çözüm önerisine [hipotez] denir."
+  },
+  {
+   "kazanim": "SB.7.6.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Veri",
+   "metin": "Araştırmada toplanan bilgilere [veri] denir."
+  },
+  {
+   "kazanim": "SB.7.6.3",
+   "sinif": 7,
+   "tur": "CLOZE",
+   "baslik": "Tarafsız",
+   "metin": "Anket soruları [tarafsız] olmalı, cevabı yönlendirmemelidir."
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+/* S036 operator shell (bayi / kurum): lacivert side menu + content, as in the approved "Sol menü" design. */
+.osh{--ink:#07143F;--blue:#2563EB;--line:#DCE6F8;--muted:#4A5A80;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;padding:24px 0 48px;font-family:Inter,system-ui,sans-serif}
+.osh .osh-side{flex:0 0 248px;background:var(--ink);color:#C9D5F5;border-radius:18px;padding:22px 16px;display:flex;flex-direction:column;gap:6px;position:sticky;top:16px;min-height:560px}
+.osh .osh-brand{margin:0 6px 14px}
+.osh .osh-toggle{display:none}
+.osh .osh-nav{display:flex;flex-direction:column;gap:2px}
+.osh .osh-group{display:flex;flex-direction:column;gap:2px}
+.osh .osh-title{font-size:10.5px;letter-spacing:.12em;color:#7F93C4;font-weight:700;margin:14px 10px 4px}
+.osh .osh-nav button{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;border:0;background:transparent;color:#C9D5F5;text-align:left;padding:0 12px;min-height:42px;border-radius:10px;font:500 14px Inter,sans-serif;cursor:pointer;box-shadow:none}
+.osh .osh-nav button small{font-size:11px;color:#8FA3C7;font-weight:500}
+.osh .osh-nav button:hover{background:#13235A;color:#fff}
+.osh .osh-nav button.on{background:#1A2A66;color:#fff;font-weight:600}
+.osh .osh-nav button:focus-visible{outline:3px solid #6CA8FF;outline-offset:1px}
+.osh .osh-foot{margin-top:auto;border-top:1px solid #1A2A66;padding:14px 8px 0;display:flex;flex-direction:column;gap:6px;font-size:13px;color:#fff}
+.osh .osh-foot small{color:#8FA3C7;font-size:12px;line-height:1.45}
+.osh .osh-foot button{align-self:flex-start;border:1px solid #2B3D7A;background:transparent;color:#fff;border-radius:9px;padding:0 14px;min-height:38px;font:600 13px Inter,sans-serif;cursor:pointer;margin-top:6px}
+.osh .osh-main{flex:999 1 640px;min-width:0}
+.osh .osh-kpis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.osh .osh-k{font-size:12px;color:var(--muted);font-weight:600}
+.osh .osh-v{font-size:28px;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
+.osh .osh-quick{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.osh .osh-quick button{display:flex;flex-direction:column;gap:6px;text-align:left;border:1px solid var(--line);background:#fff;border-radius:16px;padding:18px;cursor:pointer;color:var(--ink);font:inherit;min-height:96px;box-shadow:none}
+.osh .osh-quick button:hover{border-color:var(--blue)}
+.osh .osh-quick b{font-size:16px}.osh .osh-quick span{font-size:13.5px;color:var(--muted)}
+.osh .osh-last{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.osh .osh-last li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.osh .osh-st{font-size:12px;font-weight:600;color:#0E7A4F}
+.osh .osh-form{max-width:460px}
+.osh .osh-form label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:var(--ink)}
+.osh .osh-form input{min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;font:15px Inter,sans-serif}
+.osh .osh-ok{color:#0E7A4F;font-weight:600}
+@media (max-width:860px){
+  .osh{padding-top:12px}
+  .osh .osh-side{flex:1 1 100%;position:static;min-height:0;padding:14px 16px}
+  .osh .osh-toggle{display:block;align-self:flex-start;border:1px solid #2B3D7A;background:transparent;color:#fff;border-radius:9px;padding:0 14px;min-height:40px;font:600 14px Inter,sans-serif}
+  .osh .osh-side:not(.open) .osh-nav,.osh .osh-side:not(.open) .osh-foot{display:none}
+  .osh .osh-kpis,.osh .osh-quick{grid-template-columns:1fr}
+}
+/* S037 erişim kartları: three steps and the printable cards */
+.osh .acc-steps{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px}
+.osh .acc-steps li{display:flex;align-items:flex-start;gap:8px;min-width:150px}
+.osh .acc-steps li b{display:block;font-size:13px;color:var(--ink)}
+.osh .acc-steps li small{display:block;font-size:12px;color:var(--muted)}
+.osh .acc-dot{flex:0 0 20px;height:20px;border-radius:50%;border:2px solid #C9D5F5;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;margin-top:1px}
+.osh .acc-steps li.done .acc-dot{background:#0E7A4F;border-color:#0E7A4F}
+.osh .acc-actions{display:flex;gap:8px;flex-wrap:wrap}
+.acc-sheet{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px;max-height:520px;overflow:auto;padding:4px}
+.acc-card{border:1.5px dashed #9FB3DA;border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;background:#fff;color:#07143F;font-family:Inter,system-ui,sans-serif;break-inside:avoid}
+.acc-card header{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.06em;color:#2563EB;text-transform:uppercase}
+.acc-card p{margin:0}
+.acc-card .acc-school{font-weight:700;font-size:14px}
+.acc-card .acc-exam{font-size:12px;color:#4A5A80}
+.acc-card dl{display:grid;grid-template-columns:2fr 1fr 1fr;gap:8px;margin:2px 0}
+.acc-card dt{font-size:10px;color:#4A5A80;text-transform:uppercase;letter-spacing:.05em}
+.acc-card dd{margin:0;font-size:13px;font-weight:600}
+.acc-card .acc-code{display:flex;align-items:baseline;justify-content:space-between;background:#F7F9FF;border:1px solid #DCE6F8;border-radius:8px;padding:6px 10px}
+.acc-card .acc-code small{font-size:11px;color:#4A5A80}
+.acc-card .acc-code b{font:800 22px ui-monospace,Menlo,Consolas,monospace;letter-spacing:.08em}
+.acc-card .acc-how{font-size:11px;line-height:1.45;color:#07143F}
+.acc-card .acc-valid{font-size:10px;color:#4A5A80}
+@media print{
+  @page{size:A4 portrait;margin:10mm}
+  #print-root .acc-sheet{display:grid!important;grid-template-columns:1fr 1fr;gap:4mm;max-height:none;overflow:visible;padding:0}
+  #print-root .acc-card{height:52mm;box-sizing:border-box;padding:2.5mm 4mm;gap:.9mm;border-radius:3mm;overflow:hidden}
+  #print-root .acc-card header{font-size:7pt}
+  #print-root .acc-card .acc-school{font-size:9.5pt}
+  #print-root .acc-card .acc-exam,#print-root .acc-card dd{font-size:8pt}
+  #print-root .acc-card dt,#print-root .acc-card .acc-valid{font-size:6.5pt}
+  #print-root .acc-card dl{margin:0;gap:2mm}
+  #print-root .acc-card .acc-code{padding:1mm 3mm}
+  #print-root .acc-card .acc-code b{font-size:15pt}
+  #print-root .acc-card .acc-how{font-size:7pt;line-height:1.35}
+}
+/* S037 design pass: forms and primary actions inside the shell follow the brand (D-S036), not the old portal brown */
+.osh .osh-form{display:flex;flex-direction:column;gap:16px;padding:22px}
+.osh .osh-form .rm-primary{flex:none;align-self:flex-start;min-height:44px;height:auto;padding:0 22px;width:auto}
+.result-portal.approved-result-portal[data-result-role] .osh .osh-main :is(.primary,.result-primary):not(.rm *){background:#2563EB!important;border:1px solid #2563EB;color:#fff;border-radius:10px}
+.result-portal.approved-result-portal[data-result-role] .osh .osh-main :is(.primary,.result-primary):not(.rm *):hover:not(:disabled){background:#1D4ED8!important;border-color:#1D4ED8}
+.result-portal.approved-result-portal[data-result-role] .osh .osh-main :is(.primary,.result-primary):not(.rm *):disabled{background:#A9C1F5!important;border-color:#A9C1F5;opacity:1}
+.result-portal.approved-result-portal[data-result-role] .osh .osh-main :is(.secondary,.ghost):not(.rm *){border-radius:10px;border-color:#DCE6F8;color:#07143F}
+.result-portal.approved-result-portal[data-result-role] .osh .osh-main .eyebrow{color:#2563EB;letter-spacing:.12em}

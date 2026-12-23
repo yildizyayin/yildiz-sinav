@@ -1,0 +1,1568 @@
+{
+ "paket": "12. sınıf Matematik · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "MAT.12.1.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Dizi",
+   "ciftler": [
+    "2, 5, 8, 11 = Aritmetik, ortak fark 3",
+    "3, 6, 12, 24 = Geometrik, ortak oran 2",
+    "1, 4, 9, 16 = Ne aritmetik ne geometrik",
+    "50, 45, 40 = Aritmetik, ortak fark −5"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Formül",
+   "ciftler": [
+    "Aritmetik genel terim = a₁ + (n − 1)d",
+    "Geometrik genel terim = a₁ × rⁿ⁻¹",
+    "Aritmetik toplam = n(a₁ + aₙ)/2",
+    "Geometrik toplam (r ≠ 1) = a₁(rⁿ − 1)/(r − 1)"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Aritmetik",
+   "yonerge": "4, 7, 10 dizisinin 20. terimini bulmayı sırala.",
+   "sira": [
+    "a₁: 4",
+    "d: 3",
+    "a₂₀ için 4 + 19 × 3",
+    "61"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Geometrik",
+   "yonerge": "2, 6, 18 dizisinin terimlerini devam ettir.",
+   "sira": [
+    "54",
+    "162",
+    "486",
+    "1 458"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Fark",
+   "metin": "Aritmetik dizide ardışık terimler arası sabit sayıya ortak [fark] denir."
+  },
+  {
+   "kazanim": "MAT.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Oran",
+   "metin": "Geometrik dizide ardışık terimlerin sabit bölümüne ortak [oran|çarpan] denir."
+  },
+  {
+   "kazanim": "MAT.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Toplam",
+   "metin": "1’den 100’e kadar sayıların toplamı [5050] olur."
+  },
+  {
+   "kazanim": "MAT.12.1.1",
+   "sinif": 12,
+   "tur": "STEPS",
+   "baslik": "Toplam",
+   "problem": "3, 7, 11, … aritmetik dizisinin ilk 10 teriminin toplamı kaçtır?",
+   "adimlar": [
+    "10. terim 3 + 9 × 4 kaçtır? = 39",
+    "10 × (3 + 39) ÷ 2 = 210"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Karşılaştırma",
+   "ciftler": [
+    "Dizi = Tanım kümesi pozitif tam sayılar",
+    "Fonksiyon = Tanım kümesi gerçek sayılar olabilir",
+    "Aritmetik dizi = Doğrusal fonksiyonun noktaları",
+    "Geometrik dizi = Üstel fonksiyonun noktaları"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Grafik",
+   "ciftler": [
+    "Dizi grafiği = Ayrık noktalar",
+    "Fonksiyon grafiği = Sürekli eğri olabilir",
+    "aₙ: 2n + 1 = y: 2x + 1 doğrusunun tam sayı noktaları",
+    "aₙ: 2ⁿ = y: 2ˣ eğrisinin tam sayı noktaları"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştır",
+   "yonerge": "Bir dizi ile karşılık gelen fonksiyonu karşılaştırmayı sırala.",
+   "sira": [
+    "Dizinin genel terimini yaz.",
+    "Aynı kuralla bir fonksiyon tanımla.",
+    "Grafikleri birlikte çiz.",
+    "Ayrık ve sürekli olma farkını yorumla."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Değer",
+   "yonerge": "aₙ: n² dizisinin ilk terimlerini sırala.",
+   "sira": [
+    "1",
+    "4",
+    "9",
+    "16",
+    "25"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Ayrık",
+   "metin": "Dizi grafikleri [ayrık] noktalardan oluşur."
+  },
+  {
+   "kazanim": "MAT.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Tanım",
+   "metin": "Bir dizinin tanım kümesi pozitif [tam sayılardır|tam sayılar|doğal sayılar] olarak alınır."
+  },
+  {
+   "kazanim": "MAT.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Doğrusal",
+   "metin": "Aritmetik diziler [doğrusal] fonksiyonlarla ilişkilidir."
+  },
+  {
+   "kazanim": "MAT.12.1.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Derece",
+   "ciftler": [
+    "3x + 2 = 1. derece",
+    "x² − 4 = 2. derece",
+    "x³ + x = 3. derece",
+    "7 = Sabit polinom"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Terim",
+   "ciftler": [
+    "Başkatsayı = En yüksek dereceli terimin katsayısı",
+    "Sabit terim = x içermeyen terim",
+    "Derece = En yüksek üs",
+    "Sıfır polinomu = Tüm katsayıları sıfır"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Derece",
+   "yonerge": "Polinomları derecesine göre küçükten büyüğe sırala.",
+   "sira": [
+    "5",
+    "2x − 1",
+    "x² + x",
+    "x³ − 2",
+    "x⁴"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Bağ",
+   "yonerge": "Doğrusal ve karesel fonksiyonların polinom olduğunu göstermeyi sırala.",
+   "sira": [
+    "Polinom tanımını hatırla.",
+    "ax + b’nin katsayılarını incele.",
+    "ax² + bx + c’nin katsayılarını incele.",
+    "Doğal sayı üsler olduğunu doğrula."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Başkatsayı",
+   "metin": "4x³ − 2x + 7 polinomunun başkatsayısı [4] olur."
+  },
+  {
+   "kazanim": "MAT.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Derece",
+   "metin": "x⁵ − 3x² polinomunun derecesi [5] olur."
+  },
+  {
+   "kazanim": "MAT.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Sabit",
+   "metin": "2x² + 5x − 9 polinomunun sabit terimi [−9|-9] olur."
+  },
+  {
+   "kazanim": "MAT.12.1.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Nitel",
+   "ciftler": [
+    "Derece tek, başkatsayı pozitif = Sol aşağı, sağ yukarı",
+    "Derece çift, başkatsayı pozitif = İki kol yukarı",
+    "Kök sayısı = En fazla derece kadar",
+    "Çift katlı kök = Grafik x eksenine teğet"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kök",
+   "ciftler": [
+    "(x − 1)(x + 2) = Kökler 1 ve −2",
+    "x² − 9 = Kökler 3 ve −3",
+    "(x − 4)² = Çift katlı kök 4",
+    "x³ − x = Kökler −1, 0, 1"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kalan",
+   "yonerge": "P(x): x³ − 2x + 5 polinomunun x − 2 ile bölümünden kalanı bulmayı sırala.",
+   "sira": [
+    "Kalan teoremini hatırla: kalan P(2)",
+    "2³: 8",
+    "8 − 4 + 5",
+    "9"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Çarpan",
+   "yonerge": "x² − 5x + 6 polinomunu çarpanlarına ayırmayı sırala.",
+   "sira": [
+    "Çarpımı 6, toplamı −5 olan sayıları bul.",
+    "−2 ve −3",
+    "(x − 2)(x − 3)",
+    "Kökler 2 ve 3"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kalan",
+   "metin": "P(x) polinomunun x − a ile bölümünden kalan [P(a)] olur."
+  },
+  {
+   "kazanim": "MAT.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kök",
+   "metin": "Derecesi 3 olan polinomun en fazla [3|üç] gerçek kökü olur."
+  },
+  {
+   "kazanim": "MAT.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Teğet",
+   "metin": "Çift katlı kökte grafik x eksenine [teğettir|teğet] ve ekseni kesmez."
+  },
+  {
+   "kazanim": "MAT.12.1.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Eşitsizlik",
+   "ciftler": [
+    "(x − 1)(x − 4) < 0 = 1 < x < 4",
+    "x² − 9 ≥ 0 = x ≤ −3 veya x ≥ 3",
+    "(x + 2)/(x − 1) > 0 = x < −2 veya x > 1",
+    "x² + 1 > 0 = Tüm gerçek sayılar"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Rasyonel",
+   "ciftler": [
+    "Payın kökü = İşaret değişimi, tanımlı nokta",
+    "Paydanın kökü = Tanımsız nokta",
+    "İşaret tablosu = Aralıklarda işaret belirleme",
+    "Çift katlı kök = İşaret değişmez"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tablo",
+   "yonerge": "(x − 2)(x + 3) ≤ 0 eşitsizliğini çözmeyi sırala.",
+   "sira": [
+    "Kökleri bul: −3 ve 2",
+    "İşaret tablosunu kur.",
+    "Negatif ya da sıfır olan aralığı seç.",
+    "Çözüm [−3, 2]"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Problem",
+   "yonerge": "Polinom modeliyle problem çözmeyi sırala.",
+   "sira": [
+    "Değişkeni tanımla.",
+    "Durumu polinomla yaz.",
+    "Denklem ya da eşitsizliği çöz.",
+    "Bağlama uygun çözümleri seç."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Tanımsız",
+   "metin": "Rasyonel ifadede paydayı sıfır yapan değerler çözüme [dahil edilmez|alınmaz] çünkü tanımsızdır."
+  },
+  {
+   "kazanim": "MAT.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kök",
+   "metin": "x² − 16 polinomunun pozitif kökü [4] olur."
+  },
+  {
+   "kazanim": "MAT.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "İşaret",
+   "metin": "İşaret tablosunda tek katlı kökte işaret [değişir] ve aralıklar arasında farklılaşır."
+  },
+  {
+   "kazanim": "MAT.12.1.5",
+   "sinif": 12,
+   "tur": "STEPS",
+   "baslik": "Kutu",
+   "problem": "Kenarı x olan kare tabanlı, yüksekliği 2 olan kutunun hacmi 50 ise x kaçtır?",
+   "adimlar": [
+    "x² kaçtır? = 25",
+    "x = 5"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.2.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Eleman",
+   "ciftler": [
+    "Kiriş = Çemberin iki noktasını birleştiren doğru parçası",
+    "Çap = Merkezden geçen en uzun kiriş",
+    "Teğet = Çembere tek noktada değen doğru",
+    "Kesen = Çemberi iki noktada kesen doğru"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.2.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Yay",
+   "ciftler": [
+    "Yay = Çemberin iki noktası arasındaki parçası",
+    "Küçük yay = 180°’den küçük yay",
+    "Büyük yay = 180°’den büyük yay",
+    "Yarım çember = 180°’lik yay"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.2.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Durum",
+   "yonerge": "Doğrunun çembere göre durumlarını merkeze uzaklığa göre sırala.",
+   "sira": [
+    "Uzaklık yarıçaptan küçük: kesen",
+    "Uzaklık yarıçapa eşit: teğet",
+    "Uzaklık yarıçaptan büyük: dışında"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.2.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kiriş",
+   "yonerge": "Bir kirişin orta noktasını merkezle birleştirmeyi sırala.",
+   "sira": [
+    "Kirişi çiz.",
+    "Orta noktasını bul.",
+    "Merkezle birleştir.",
+    "Bu doğrunun kirişe dik olduğunu gör."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Çap",
+   "metin": "Çap, çemberin en uzun [kirişidir|kirişi] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Teğet",
+   "metin": "Teğet, değme noktasındaki yarıçapa [diktir|dik] ve 90° açı yapar."
+  },
+  {
+   "kazanim": "MAT.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kesen",
+   "metin": "Çemberi iki noktada kesen doğruya [kesen] denir."
+  },
+  {
+   "kazanim": "MAT.12.2.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Açı",
+   "ciftler": [
+    "Merkez açı = Gördüğü yaya eşit",
+    "Çevre açı = Gördüğü yayın yarısı",
+    "Teğet-kiriş açı = Çevre açı gibi ölçülür",
+    "Çapı gören çevre açı = 90°"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.2.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Yay 80°, merkez açı = 80°",
+    "Yay 80°, çevre açı = 40°",
+    "Aynı yayı gören çevre açılar = Birbirine eş",
+    "Kirişler dörtgeninde karşı açılar = Toplamı 180°"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.2.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Çevre açı",
+   "yonerge": "100°’lik yayı gören çevre açıyı bulmayı sırala.",
+   "sira": [
+    "Yayın ölçüsü 100°",
+    "Çevre açı yayın yarısıdır.",
+    "100 ÷ 2",
+    "50°"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.2.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Teğet",
+   "yonerge": "Dış noktadan çizilen teğetlerin özelliğini sırala.",
+   "sira": [
+    "Dış noktadan iki teğet çiz.",
+    "Değme noktalarını merkezle birleştir.",
+    "Oluşan üçgenlerin eş olduğunu göster.",
+    "Teğet parçalarının eş olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Çap",
+   "metin": "Çapı gören çevre açı [90] derecedir."
+  },
+  {
+   "kazanim": "MAT.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Çevre",
+   "metin": "140°’lik yayı gören çevre açı [70] derecedir."
+  },
+  {
+   "kazanim": "MAT.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kirişler",
+   "metin": "Kirişler dörtgeninde karşılıklı açıların toplamı [180] derecedir."
+  },
+  {
+   "kazanim": "MAT.12.2.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Alan (π yerine 3)",
+   "ciftler": [
+    "r 5 daire alanı = 75",
+    "r 4 çeyrek daire = 12",
+    "r 6, 60° dilim = 18",
+    "r 2 yarım daire = 6"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.2.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Uzunluk (π yerine 3)",
+   "ciftler": [
+    "r 5 çevre = 30",
+    "r 6, 90° yay = 9",
+    "r 10, 36° yay = 6",
+    "Çap 8 çevre = 24"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.2.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Dilim",
+   "yonerge": "Yarıçap 12, merkez açı 120° olan dilimin alanını bulmayı sırala (π yerine 3).",
+   "sira": [
+    "Daire alanı: 3 × 144 = 432",
+    "Oran: 120/360 = 1/3",
+    "432 × 1/3",
+    "144"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.2.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Halka",
+   "yonerge": "İç yarıçap 3, dış yarıçap 5 olan halkanın alanını bulmayı sırala (π yerine 3).",
+   "sira": [
+    "Dış daire alanı: 75",
+    "İç daire alanı: 27",
+    "Farkı al.",
+    "48"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Daire",
+   "metin": "Yarıçapı 7 olan dairenin alanı (π yerine 3) [147] olur."
+  },
+  {
+   "kazanim": "MAT.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Yay",
+   "metin": "Yarıçapı 9 olan çemberde 120°’lik yayın uzunluğu (π yerine 3) [18] olur."
+  },
+  {
+   "kazanim": "MAT.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Teğet",
+   "metin": "Teğet uzunluğu, dış noktanın merkeze uzaklığı 13 ve yarıçap 5 ise [12] olur."
+  },
+  {
+   "kazanim": "MAT.12.2.3",
+   "sinif": 12,
+   "tur": "STEPS",
+   "baslik": "Halka",
+   "problem": "İç yarıçapı 4, dış yarıçapı 6 olan halkanın alanı kaçtır? (π yerine 3)",
+   "adimlar": [
+    "3 × 36 − 3 × 16 = 60",
+    "Alan = 60"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.3.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Eleman",
+   "ciftler": [
+    "Taban = Prizmanın eş ve paralel iki yüzü",
+    "Yanal yüz = Tabanları birleştiren dikdörtgenler",
+    "Yanal ayrıt = Yanal yüzlerin ortak kenarı",
+    "Yükseklik = Tabanlar arası dik uzaklık"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.3.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Silindir",
+   "ciftler": [
+    "Taban = Daire",
+    "Yanal yüzey açınımı = Dikdörtgen",
+    "Yanal alan = 2πrh",
+    "Hacim = πr²h"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.3.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Açınım",
+   "yonerge": "Silindirin yüzey alanını açınımla bulmayı sırala.",
+   "sira": [
+    "İki taban dairesini çiz.",
+    "Yanal yüzeyi dikdörtgen olarak aç.",
+    "Dikdörtgenin kenarları 2πr ve h olur.",
+    "Alanları topla: 2πr² + 2πrh"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.3.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Prizma",
+   "yonerge": "Prizmaları yüz sayısına göre azdan çoğa sırala.",
+   "sira": [
+    "Üçgen prizma",
+    "Dikdörtgenler prizması",
+    "Beşgen prizma",
+    "Altıgen prizma"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.3.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Yanal",
+   "metin": "Prizmanın yanal yüzleri [dikdörtgendir|dikdörtgen] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.12.3.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Silindir",
+   "metin": "Silindirin yanal yüzeyi açılınca [dikdörtgen] olur."
+  },
+  {
+   "kazanim": "MAT.12.3.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Yüz",
+   "metin": "Altıgen prizmanın [8] yüzü vardır."
+  },
+  {
+   "kazanim": "MAT.12.3.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Hacim",
+   "ciftler": [
+    "Piramit = Prizmanın üçte biri",
+    "Koni = Silindirin üçte biri",
+    "Küre hacmi = 4πr³/3",
+    "Küre yüzey alanı = 4πr²"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.3.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "İlişki",
+   "ciftler": [
+    "Aynı taban ve yükseklikli koni ile silindir = Hacim oranı 1/3",
+    "Yarım küre ile silindir (h: r) = Hacim oranı 2/3",
+    "Piramit yan yüzü = Üçgen",
+    "Koni yanal açınımı = Daire dilimi"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.3.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Koninin hacim bağıntısını deneyle bulmayı sırala.",
+   "sira": [
+    "Aynı taban ve yükseklikte koni ve silindir al.",
+    "Koniyi suyla doldur.",
+    "Suyu silindire boşalt.",
+    "Üç kez doldurunca silindirin dolduğunu gör."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.3.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Hacim",
+   "yonerge": "Aynı r ve h için hacimleri küçükten büyüğe sırala (h: 2r).",
+   "sira": [
+    "Koni",
+    "Küre",
+    "Silindir"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.3.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Koni",
+   "metin": "Koninin hacmi aynı taban ve yükseklikteki silindirin [üçte biridir|üçte biri|1/3] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.12.3.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Küre",
+   "metin": "Küre yüzey alanı [4πr²|4 π r²] olarak bulunur."
+  },
+  {
+   "kazanim": "MAT.12.3.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Açınım",
+   "metin": "Koninin yanal yüzeyi açılınca daire [dilimi] olur."
+  },
+  {
+   "kazanim": "MAT.12.3.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Hesap (π yerine 3)",
+   "ciftler": [
+    "Küp kenar 3 hacim = 27",
+    "Silindir r 2, h 5 hacim = 60",
+    "Koni r 3, h 4 hacim = 36",
+    "Küre r 2 hacim = 32"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.3.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Yüzey",
+   "ciftler": [
+    "Küp kenar 2 = 24",
+    "Dikdörtgenler prizması 2×3×4 = 52",
+    "Küre r 1 (π yerine 3) = 12",
+    "Silindir r 1, h 2 (π yerine 3) = 18"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.3.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Problem",
+   "yonerge": "Silindir biçimli depoyu su ile doldurma problemini sırala.",
+   "sira": [
+    "Taban alanını hesapla.",
+    "Yükseklikle çarp.",
+    "Birimi litreye çevir.",
+    "Süreyi debiye bölerek bul."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.3.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Erime",
+   "yonerge": "Bir küreyi eritip koni yapma problemini sırala.",
+   "sira": [
+    "Kürenin hacmini hesapla.",
+    "Hacmin korunduğunu kullan.",
+    "Koninin hacim bağıntısını yaz.",
+    "Bilinmeyen yüksekliği bul."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.3.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Korunum",
+   "metin": "Bir cisim eritilip başka bir cisme dönüştürülünce [hacim] korunur."
+  },
+  {
+   "kazanim": "MAT.12.3.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Küp",
+   "metin": "Hacmi 64 olan küpün bir kenarı [4] olur."
+  },
+  {
+   "kazanim": "MAT.12.3.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Litre",
+   "metin": "1 dm³ [1] litredir."
+  },
+  {
+   "kazanim": "MAT.12.3.3",
+   "sinif": 12,
+   "tur": "STEPS",
+   "baslik": "Silindir",
+   "problem": "Taban yarıçapı 10 cm, yüksekliği 20 cm olan silindir kaç litre su alır? (π yerine 3)",
+   "adimlar": [
+    "3 × 10 × 10 × 20 = 6000 (cm³)",
+    "6000 ÷ 1000 = 6"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Limit",
+   "ciftler": [
+    "x → 2 iken x + 3 = 5",
+    "x → 1 iken x² = 1",
+    "x → ∞ iken 1/x = 0",
+    "x → 3 iken 2x = 6"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Soldan limit = x değerine küçük taraftan yaklaşmak",
+    "Sağdan limit = x değerine büyük taraftan yaklaşmak",
+    "Limit var = Soldan ve sağdan limit eşit",
+    "Sonsuzdaki limit = x çok büyürken davranış"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tablo",
+   "yonerge": "x → 2 iken x² için tabloyla limit tahmin etmeyi sırala.",
+   "sira": [
+    "x: 1,9 için 3,61",
+    "x: 1,99 için 3,9601",
+    "x: 2,01 için 4,0401",
+    "Limit 4"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Varlık",
+   "yonerge": "Bir noktada limitin varlığını kontrol etmeyi sırala.",
+   "sira": [
+    "Soldan limiti bul.",
+    "Sağdan limiti bul.",
+    "İkisini karşılaştır.",
+    "Eşitse limit vardır."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Eşit",
+   "metin": "Limit olması için soldan ve sağdan limitler [eşit] olmalıdır."
+  },
+  {
+   "kazanim": "MAT.12.4.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Sonsuz",
+   "metin": "x sonsuza giderken 1/x [0|sıfır] değerine yaklaşır."
+  },
+  {
+   "kazanim": "MAT.12.4.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Değer",
+   "metin": "x → 4 iken 3x − 2 ifadesinin limiti [10] olur."
+  },
+  {
+   "kazanim": "MAT.12.4.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "lim x→1 (x² + 1) = 2",
+    "lim x→∞ (3x + 1)/x = 3",
+    "lim x→∞ 5/x² = 0",
+    "lim x→−2 (x³) = −8"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Sonsuz",
+   "ciftler": [
+    "Pay derecesi küçük = Limit 0",
+    "Dereceler eşit = Başkatsayılar oranı",
+    "Pay derecesi büyük = Limit sonsuz",
+    "Polinomun limiti = Yerine koyarak bulunur"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Rasyonel",
+   "yonerge": "lim x→∞ (2x² + 3)/(5x² − x) bulmayı sırala.",
+   "sira": [
+    "Pay ve paydanın derecesine bak: ikisi de 2",
+    "Başkatsayıları al: 2 ve 5",
+    "Oranı yaz.",
+    "Limit 2/5"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Polinom",
+   "yonerge": "Polinom limitini yerine koyarak bulmayı sırala (x → 2, x² − 3x + 5).",
+   "sira": [
+    "2²",
+    "4 − 6",
+    "−2 + 5",
+    "3"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Derece",
+   "metin": "Payın derecesi paydanınkinden küçükse sonsuzdaki limit [0|sıfır] olur."
+  },
+  {
+   "kazanim": "MAT.12.4.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Eşit",
+   "metin": "Dereceler eşitse sonsuzdaki limit başkatsayıların [oranıdır|oranı] olarak bulunur."
+  },
+  {
+   "kazanim": "MAT.12.4.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Yerine",
+   "metin": "Polinomların limiti [yerine] koyarak bulunur."
+  },
+  {
+   "kazanim": "MAT.12.4.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Belirsizlik",
+   "ciftler": [
+    "0/0 = Sıfır bölü sıfır belirsizliği",
+    "∞/∞ = Sonsuz bölü sonsuz belirsizliği",
+    "∞ − ∞ = Sonsuz eksi sonsuz belirsizliği",
+    "5/0 (x → 0⁺) = Belirsiz değil, sonsuza gider"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Çözüm",
+   "ciftler": [
+    "0/0 ve çarpanlara ayırma = Ortak çarpanı sadeleştirme",
+    "Köklü ifade = Eşleniğiyle çarpma",
+    "∞/∞ = En büyük dereceli terime bölme",
+    "∞ − ∞ = Payda eşitleme"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sadeleştirme",
+   "yonerge": "lim x→3 (x² − 9)/(x − 3) bulmayı sırala.",
+   "sira": [
+    "Yerine koy: 0/0 belirsizlik",
+    "Payı çarpanlara ayır: (x − 3)(x + 3)",
+    "(x − 3)’ü sadeleştir.",
+    "x + 3’te 3’ü koy: 6"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Eşlenik",
+   "yonerge": "lim x→0 (√(x + 4) − 2)/x bulmayı sırala.",
+   "sira": [
+    "0/0 belirsizliği var.",
+    "Eşlenik √(x + 4) + 2 ile çarp.",
+    "Pay x olur, sadeleştir.",
+    "1/(√4 + 2): 1/4"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Belirsiz",
+   "metin": "Yerine koyunca 0/0 çıkması [belirsizlik] durumudur."
+  },
+  {
+   "kazanim": "MAT.12.4.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Eşlenik",
+   "metin": "Köklü ifadelerde belirsizliği gidermek için [eşleniği|eşlenik] ile çarpılır."
+  },
+  {
+   "kazanim": "MAT.12.4.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Değer",
+   "metin": "lim x→2 (x² − 4)/(x − 2) [4] olur."
+  },
+  {
+   "kazanim": "MAT.12.4.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Süreklilik",
+   "ciftler": [
+    "f(a) tanımlı = Birinci koşul",
+    "lim x→a f(x) var = İkinci koşul",
+    "Limit ile f(a) eşit = Üçüncü koşul",
+    "Polinomlar = Her yerde sürekli"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Süreksizlik",
+   "ciftler": [
+    "Atlama = Soldan ve sağdan limit farklı",
+    "Kaldırılabilir = Limit var, f(a) farklı ya da tanımsız",
+    "Sonsuz = Dikey asimptot",
+    "Parçalı fonksiyon = Geçiş noktalarında kontrol gerekir"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kontrol",
+   "yonerge": "Bir noktada sürekliliği kontrol etmeyi sırala.",
+   "sira": [
+    "f(a) tanımlı mı bak.",
+    "Limit var mı kontrol et.",
+    "Limit ile f(a)’yı karşılaştır.",
+    "Eşitse süreklidir."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Parçalı",
+   "yonerge": "Parçalı fonksiyonda süreklilik için bilinmeyeni bulmayı sırala.",
+   "sira": [
+    "Geçiş noktasını belirle.",
+    "Soldan limiti hesapla.",
+    "Sağdan limiti hesapla.",
+    "İkisini eşitleyip bilinmeyeni çöz."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Sürekli",
+   "metin": "Polinom fonksiyonlar her noktada [süreklidir|sürekli] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.12.4.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Atlama",
+   "metin": "Soldan ve sağdan limitler farklıysa [atlama] süreksizliği vardır."
+  },
+  {
+   "kazanim": "MAT.12.4.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Koşul",
+   "metin": "Süreklilik için limit değeri fonksiyonun o noktadaki [değerine|değeri] eşit olmalıdır."
+  },
+  {
+   "kazanim": "MAT.12.4.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Değişim",
+   "ciftler": [
+    "Ortalama değişim hızı = [f(b) − f(a)] ÷ (b − a)",
+    "Anlık değişim hızı = Türev",
+    "Kesen doğrunun eğimi = Ortalama değişim",
+    "Teğet doğrunun eğimi = Anlık değişim"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "f(x): x², [1, 4] ortalama değişim = 5",
+    "f(x): 3x, her aralıkta = 3",
+    "f(x): x² türevi x 2’de = 4",
+    "f(x): 5 sabit = 0"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Ortalama",
+   "yonerge": "f(x): x² + 1 için [0, 2] aralığında ortalama değişim hızını bulmayı sırala.",
+   "sira": [
+    "f(0): 1",
+    "f(2): 5",
+    "Fark: 4",
+    "4 ÷ 2: 2"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Anlık",
+   "yonerge": "Anlık değişim hızına giden süreci sırala.",
+   "sira": [
+    "Ortalama değişim hızını hesapla.",
+    "Aralığı küçült.",
+    "Aralık sıfıra yaklaşırken değeri gözle.",
+    "Bu limit anlık değişim hızıdır."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Teğet",
+   "metin": "Anlık değişim hızı [teğet] doğrunun eğimidir."
+  },
+  {
+   "kazanim": "MAT.12.4.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kesen",
+   "metin": "Ortalama değişim hızı [kesen] doğrunun eğimidir."
+  },
+  {
+   "kazanim": "MAT.12.4.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Türev",
+   "metin": "Anlık değişim hızına [türev] denir."
+  },
+  {
+   "kazanim": "MAT.12.4.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Türevsiz",
+   "ciftler": [
+    "|x|, x 0’da = Sivri nokta",
+    "Süreksiz nokta = Kopukluk",
+    "Dikey teğet = Eğim sonsuz",
+    "Basamak fonksiyonu geçişi = Atlama"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Türevli ise = Süreklidir",
+    "Sürekli ise = Türevli olmayabilir",
+    "Sağdan ve soldan türev farklı = Türev yok",
+    "Düzgün eğri = Türev var"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kontrol",
+   "yonerge": "|x| fonksiyonunun x: 0’da türevini incelemeyi sırala.",
+   "sira": [
+    "Soldan türev: −1",
+    "Sağdan türev: 1",
+    "İkisi farklı.",
+    "x: 0’da türev yoktur."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Neden",
+   "yonerge": "Türevin olmadığı nokta türlerini grafikte arama sırasını düzenle.",
+   "sira": [
+    "Kopukluk var mı bak (süreksizlik).",
+    "Sivri köşe var mı bak.",
+    "Dikey teğet var mı bak.",
+    "Bulunan noktaları listele."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Sivri",
+   "metin": "|x| fonksiyonunun x: 0’daki noktası [sivri|köşe] noktadır ve türev yoktur."
+  },
+  {
+   "kazanim": "MAT.12.4.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Süreklilik",
+   "metin": "Türevli olan fonksiyon o noktada mutlaka [süreklidir|sürekli] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.12.4.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Tersi",
+   "metin": "Sürekli her fonksiyon türevli [değildir|olmayabilir] çünkü sivri noktalar olabilir."
+  },
+  {
+   "kazanim": "MAT.12.4.7",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kural",
+   "ciftler": [
+    "(f + g)′ = f′ + g′",
+    "(f · g)′ = f′g + fg′",
+    "(f/g)′ = (f′g − fg′)/g²",
+    "(f(g(x)))′ = f′(g(x)) · g′(x)"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.7",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Türev",
+   "ciftler": [
+    "x³ türevi = 3x²",
+    "5x türevi = 5",
+    "7 türevi = 0",
+    "x⁴ türevi = 4x³"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.7",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Çarpım",
+   "yonerge": "(x²)(x + 1) çarpımının türevini almayı sırala.",
+   "sira": [
+    "f: x², f′: 2x",
+    "g: x + 1, g′: 1",
+    "f′g + fg′: 2x(x + 1) + x²",
+    "Sadeleştir: 3x² + 2x"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.7",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Zincir",
+   "yonerge": "(2x + 1)³ ifadesinin türevini almayı sırala.",
+   "sira": [
+    "Dış fonksiyon u³, türevi 3u²",
+    "İç fonksiyon 2x + 1, türevi 2",
+    "Çarp: 3(2x + 1)² × 2",
+    "Sonuç 6(2x + 1)²"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Sabit",
+   "metin": "Sabit sayının türevi [0|sıfır] olur."
+  },
+  {
+   "kazanim": "MAT.12.4.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kuvvet",
+   "metin": "xⁿ ifadesinin türevi [nxⁿ⁻¹|n x^(n−1)] olarak bulunur."
+  },
+  {
+   "kazanim": "MAT.12.4.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Zincir",
+   "metin": "Bileşke fonksiyonun türevi [zincir] kuralıyla alınır."
+  },
+  {
+   "kazanim": "MAT.12.4.7",
+   "sinif": 12,
+   "tur": "STEPS",
+   "baslik": "Türev",
+   "problem": "f(x): x³ − 2x² için f′(2) kaçtır?",
+   "adimlar": [
+    "f′(x): 3x² − 4x; 3 × 2² kaçtır? = 12",
+    "12 − 8 = 4"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.8",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "İlişki",
+   "ciftler": [
+    "f′ > 0 = f artan",
+    "f′ < 0 = f azalan",
+    "f′: 0 ve işaret değişimi = Yerel ekstremum",
+    "f′′ > 0 = Yukarı bükey"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.8",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Grafik",
+   "ciftler": [
+    "f parabol = f′ doğru",
+    "f doğru = f′ sabit",
+    "f′ x eksenini kesiyor = f’nin tepe noktası",
+    "f′ pozitif bölge = f’nin yükseldiği aralık"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.8",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Ekstremum",
+   "yonerge": "f(x): x² − 4x + 1 fonksiyonunun en küçük değerini bulmayı sırala.",
+   "sira": [
+    "Türev al: 2x − 4",
+    "Sıfıra eşitle: x: 2",
+    "f(2): 4 − 8 + 1",
+    "En küçük değer −3"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.8",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "İşaret",
+   "yonerge": "f′ işaret tablosundan f’nin davranışını okumayı sırala.",
+   "sira": [
+    "f′’nin köklerini bul.",
+    "Aralıklarda işaretini belirle.",
+    "Pozitif yerde artan, negatif yerde azalan yaz.",
+    "İşaret değişimlerinde ekstremumu belirt."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Artan",
+   "metin": "f′(x) > 0 olan aralıkta f [artandır|artan] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.12.4.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Ekstremum",
+   "metin": "Türevin işaret değiştirdiği kritik noktada yerel [ekstremum] vardır."
+  },
+  {
+   "kazanim": "MAT.12.4.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Parabol",
+   "metin": "Parabolün türevi bir [doğrudur|doğru] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.12.4.9",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Uygulama",
+   "ciftler": [
+    "Hız = Konumun türevi",
+    "İvme = Hızın türevi",
+    "Marjinal maliyet = Maliyetin türevi",
+    "En büyük alan = Türev ile optimizasyon"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.9",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Konum t², hız t: 3’te = 6",
+    "Konum 5t, hız = 5",
+    "Hız 4t, ivme = 4",
+    "Konum t³, hız t: 1’de = 3"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.9",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Optimizasyon",
+   "yonerge": "Çevresi 40 m olan dikdörtgenin en büyük alanını bulmayı sırala.",
+   "sira": [
+    "Kenarları x ve 20 − x al.",
+    "Alan: x(20 − x)",
+    "Türev: 20 − 2x, sıfır yap: x 10",
+    "En büyük alan 100 m²"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.9",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Hız",
+   "yonerge": "Konum fonksiyonundan ivmeye gitmeyi sırala.",
+   "sira": [
+    "Konum s(t)",
+    "Türev al: hız v(t)",
+    "Tekrar türev al: ivme a(t)",
+    "Değerleri t’ye göre yorumla."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.4.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Hız",
+   "metin": "Konum fonksiyonunun türevi [hızdır|hız] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.12.4.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "İvme",
+   "metin": "Hız fonksiyonunun türevi [ivmedir|ivme] olarak bilinir."
+  },
+  {
+   "kazanim": "MAT.12.4.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Alan",
+   "metin": "Çevresi sabit dikdörtgenler içinde alanı en büyük olan [karedir|kare] olarak bulunur."
+  },
+  {
+   "kazanim": "MAT.12.4.9",
+   "sinif": 12,
+   "tur": "STEPS",
+   "baslik": "Optimizasyon",
+   "problem": "Çevresi 24 m olan dikdörtgen bahçenin alabileceği en büyük alan kaç m²’dir?",
+   "adimlar": [
+    "En büyük alanı veren kenar (24 ÷ 4) kaçtır? = 6",
+    "6 × 6 = 36"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.5.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kaynak",
+   "ciftler": [
+    "TÜİK = Türkiye İstatistik Kurumu",
+    "Hazır veri = Başkalarınca toplanmış veri",
+    "Meta veri = Verinin nasıl toplandığına dair bilgi",
+    "Açık veri = Herkesin kullanabileceği veri"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.5.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Değerlendirme",
+   "ciftler": [
+    "Örneklem büyüklüğü = Güvenilirliği etkiler",
+    "Toplama yöntemi = Taraflılığı etkiler",
+    "Güncellik = Kararın geçerliliğini etkiler",
+    "Birimler = Doğru yorum için gerekli"
+   ]
+  },
+  {
+   "kazanim": "MAT.12.5.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Süreç",
+   "yonerge": "Hazır veriyle karar verme sürecini sırala.",
+   "sira": [
+    "Soruyu belirle.",
+    "Güvenilir kaynaktan veriyi bul.",
+    "Verinin nasıl toplandığını incele.",
+    "Analiz et ve karar ver."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.5.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kontrol",
+   "yonerge": "Hazır veriyi kullanmadan önce kontrolleri sırala.",
+   "sira": [
+    "Kaynağı doğrula.",
+    "Tarihine bak.",
+    "Tanım ve birimleri kontrol et.",
+    "Eksik ya da hatalı değerleri ayıkla."
+   ]
+  },
+  {
+   "kazanim": "MAT.12.5.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kurum",
+   "metin": "Türkiye’de resmî istatistikleri [TÜİK] yayımlar."
+  },
+  {
+   "kazanim": "MAT.12.5.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Meta",
+   "metin": "Verinin nasıl toplandığını anlatan bilgiye [meta] veri denir."
+  },
+  {
+   "kazanim": "MAT.12.5.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Güncel",
+   "metin": "Karar verirken [güncel] veriler tercih edilir."
+  }
+ ]
+}

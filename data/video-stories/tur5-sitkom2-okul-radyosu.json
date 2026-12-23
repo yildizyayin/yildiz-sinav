@@ -1,0 +1,105 @@
+{
+ "id": "vstory_tur5_sitkom2_radyo",
+ "outcomeCode": "T.D.5.6",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "5-A'da Bir Gün 1: Okul Radyosu",
+ "summary": "Mete okul radyosundan bir bilmece okuyor: doğum günü sahibi dört ayaklı, bıyıklı ve balığa bayılıyor. Ali sandalye, Bulut Kenan'ın babası, Defne robot köpek sanıyor. Elif ipuçlarını birleştirince cevap ortaya çıkıyor: Kuantum!",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-21",
+  "not": "evet bu şekilde devam et"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Okul Radyosu",
+    "media": "/video-hikaye/tur-sitkom2/s1.mp4",
+    "poster": "/video-hikaye/tur-sitkom2/s1.jpg",
+    "duration": 102.7,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 70.9,
+      "rewindTo": 58.1,
+      "kind": "CHOICE",
+      "prompt": "Duyurudaki doğum günü sahibi kim? (dört ayaklı, bıyıklı, balığa bayılıyor)",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Sınıftaki sandalye"
+        },
+        {
+         "key": "B",
+         "text": "Kenan'ın babası"
+        },
+        {
+         "key": "C",
+         "text": "Kedi Kuantum"
+        },
+        {
+         "key": "D",
+         "text": "Defne'nin robot köpeği"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Kedi Kuantum",
+      "explain": "Üç ipucunun hepsine birden uyan tek cevap Kuantum: dört ayaklı, bıyıklı ve balığa bayılıyor."
+     },
+     {
+      "id": "c2",
+      "at": 102.4,
+      "rewindTo": 74.0,
+      "kind": "CHOICE",
+      "prompt": "Ali neden sandalyenin doğum günü olduğunu sandı?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Sandalyeleri çok sevdiği için"
+        },
+        {
+         "key": "B",
+         "text": "Yalnızca bir ipucuna (dört ayaklı) baktığı için"
+        },
+        {
+         "key": "C",
+         "text": "Duyuruyu hiç dinlemediği için"
+        },
+        {
+         "key": "D",
+         "text": "Mete yanlış okuduğu için"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Yalnızca bir ipucuna baktığı için",
+      "explain": "Doğru çıkarım için bütün ipuçlarını birlikte düşünmek gerekir."
+     }
+    ],
+    "end": true
+   }
+  },
+  "reactions": {
+   "right": [
+    "/video-hikaye/nibiru/right1.mp3",
+    "/video-hikaye/nibiru/right2.mp3",
+    "/video-hikaye/nibiru/right3.mp3"
+   ],
+   "second": "/video-hikaye/nibiru/second.mp3",
+   "wrong": "/video-hikaye/nibiru/wrong.mp3",
+   "reveal": "/video-hikaye/nibiru/reveal.mp3",
+   "end": "/video-hikaye/nibiru/end.mp3"
+  }
+ }
+}

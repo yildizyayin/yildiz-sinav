@@ -1,0 +1,181 @@
+/* S034 ANUNEX report family. Brand tokens (docs/ANUNEX_BRAND_STANDARD.md): lacivert ink, electric blue accent,
+   Nibiru violet only for Nibiru's notes; good/bad only as green/red text, never whole coloured rows. */
+.rx-pages{--ink:#07143F;--blue:#2563EB;--sky:#6CA8FF;--pale:#A9C4F5;--mor:#8268FF;--line:#DCE6F8;--zemin:#F7F9FF;--band:#EEF3FF;--muted:#5B6B8C;--good:#0E7A4F;--bad:#B4321C;
+  background:#E7ECF5;padding:12px;border-radius:12px;overflow:auto;max-height:80vh;counter-reset:rxp}
+.rx-page{margin:0 auto 14px;background:#fff;color:var(--ink);box-sizing:border-box;font-family:Inter,"DejaVu Sans",Arial,sans-serif;font-size:7.2pt;line-height:1.3;
+  display:flex;flex-direction:column;counter-increment:rxp;box-shadow:0 2px 10px rgba(7,20,63,.08);overflow:hidden}
+.rx-land{width:297mm;height:210mm;padding:8mm 9mm 6mm;page:rxland}
+.rx-port{width:210mm;height:297mm;padding:9mm 9mm 7mm;page:rxport}
+.rx-body{flex:1;min-height:0;display:flex;flex-direction:column;gap:3mm}
+
+/* header / footer */
+.rx-head{display:flex;justify-content:space-between;align-items:flex-end;gap:6mm;padding-bottom:2.5mm;border-bottom:2px solid var(--ink);margin-bottom:3mm}
+.rx-head-l{display:flex;gap:3.5mm;align-items:center;min-width:0}
+.rx-mark{width:8.5mm;height:8.5mm;flex:none}
+.rx-kicker{font-size:6.3pt;letter-spacing:.14em;color:var(--blue);font-weight:800;text-transform:uppercase}
+.rx-title{font-size:13pt;font-weight:800;letter-spacing:-.01em;margin:.3mm 0}
+.rx-sub{font-size:7.4pt;color:var(--muted)}
+.rx-sub b{color:var(--ink);font-weight:700}
+.rx-chips{display:flex;gap:1.6mm;flex-wrap:wrap;justify-content:flex-end}
+.rx-chip{border:1px solid var(--line);border-radius:2mm;padding:1mm 2.2mm;text-align:center;min-width:12mm}
+.rx-chip span{display:block;font-size:5.6pt;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.rx-chip b{font-size:9pt;font-variant-numeric:tabular-nums}
+.rx-foot{display:flex;justify-content:space-between;font-size:5.8pt;color:var(--muted);border-top:1px solid var(--line);padding-top:1.5mm;margin-top:2mm}
+.rx-foot .rx-pn::after{content:"Sayfa " counter(rxp)}
+.rx-note{font-size:6pt;color:var(--muted)}
+.rx-warn{color:#8A4B00}
+
+/* tables */
+.rx-t{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.rx-t th,.rx-t td{padding:.55mm .8mm;text-align:center;white-space:nowrap}
+.rx-t thead th{font-weight:700;color:var(--ink);font-size:6.2pt;border-bottom:1px solid var(--ink)}
+.rx-t thead tr.rx-g th{font-size:6.6pt;border-bottom:1px solid var(--line);padding-top:0}
+.rx-t thead tr.rx-g th.rx-gcell{border-left:1.5px solid #fff;background:var(--band)}
+.rx-t tbody td{border-bottom:.6px solid var(--line)}
+.rx-t .rx-l{text-align:left}.rx-t .rx-r{text-align:right}
+.rx-t td.rx-name{max-width:34mm;overflow:hidden;text-overflow:ellipsis;font-weight:600}
+.rx-t td.rx-n,.rx-t th.rx-n{font-weight:700}
+.rx-t .rx-band{background:var(--zemin)}
+.rx-t tr.rx-ref td{background:var(--band);color:var(--ink);font-weight:600;border-bottom:1px solid #fff}
+.rx-t tr.rx-ref td.rx-l{font-weight:800}
+.rx-t tr.rx-me td{background:#E3ECFF;font-weight:800}
+.rx-t .rx-sep{border-left:1.5px solid var(--line)}
+.rx-t .rx-score{font-weight:800;color:var(--blue)}
+.rx-t .rx-rank{color:var(--muted)}
+.rx-good{color:var(--good)!important}.rx-bad{color:var(--bad)!important}
+.rx-arrow{font-size:5.6pt;margin-left:.6mm}
+.rx-small{font-size:5.8pt;color:var(--muted);font-weight:500}
+
+/* dense lists (many sub-test columns) */
+.rx-t.rx-dense th,.rx-t.rx-dense td{padding:.45mm .4mm;font-size:5.9pt}
+.rx-t.rx-dense thead th{font-size:5.6pt}
+.rx-t.rx-dense td.rx-name{max-width:27mm}
+
+/* KPI tiles */
+.rx-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(21mm,1fr));gap:2mm}
+.rx-kpi{border:1px solid var(--line);border-radius:2.5mm;padding:1.8mm 2.4mm;background:#fff}
+.rx-kpi span{display:block;font-size:5.8pt;color:var(--muted);text-transform:uppercase;letter-spacing:.07em}
+.rx-kpi b{display:block;font-size:13pt;font-weight:800;font-variant-numeric:tabular-nums;margin-top:.4mm}
+.rx-kpi small{display:block;font-size:6pt;color:var(--muted)}
+.rx-kpi.rx-hi{background:var(--ink);border-color:var(--ink);color:#fff}.rx-kpi.rx-hi span,.rx-kpi.rx-hi small{color:#B9C8EE}
+
+/* cards, grid */
+.rx-grid2{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+.rx-grid3{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:3mm}
+.rx-card{border:1px solid var(--line);border-radius:2.5mm;padding:2.2mm 2.6mm;min-width:0}
+.rx-card h4{margin:0 0 1.4mm;font-size:7.4pt;font-weight:800}
+.rx-card ul{margin:0;padding-left:3.5mm}.rx-card li{margin:.5mm 0}
+.rx-h{font-size:8pt;font-weight:800;margin:0 0 1mm;display:flex;justify-content:space-between;align-items:baseline}
+.rx-h small{font-weight:500;color:var(--muted);font-size:6.2pt}
+
+/* S036 student card hero and test bars */
+.rx-hero{display:grid;grid-template-columns:1.05fr 2fr;gap:3mm}
+.rx-hero-score{background:var(--ink);color:#fff;border-radius:3mm;padding:3mm 4mm;display:flex;flex-direction:column;justify-content:space-between;gap:1mm}
+.rx-hero-score span{font-size:6.6pt;letter-spacing:.14em;color:#B9C8EE;font-weight:700}
+.rx-hero-score b{font-size:24pt;line-height:1;font-weight:800;font-variant-numeric:tabular-nums}
+.rx-hero-score small{font-size:7pt;color:#B9C8EE}
+.rx-hero-multi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3mm}
+.rx-hero-multi .rx-hero-score b{font-size:18pt}
+.rx-ranks{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:2mm}
+.rx-ranks div{border:1px solid var(--line);border-radius:2.5mm;padding:2.4mm 1mm;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.rx-ranks span{font-size:6.4pt;color:var(--muted);font-weight:700;letter-spacing:.06em}
+.rx-ranks b{font-size:13pt;font-weight:800;font-variant-numeric:tabular-nums;margin-top:.6mm}
+.rx-ranks small{font-size:6.4pt;color:var(--muted)}
+.rx-t.rx-tests td,.rx-t.rx-tests th{padding:.9mm .8mm;font-size:7.6pt}
+.rx-t.rx-tests tr.rx-group td{font-weight:800;padding-top:1.6mm;border-bottom:0}
+.rx-t.rx-tests td.rx-sub{padding-left:3.5mm;color:var(--muted)}
+.rx-t.rx-tests tr.rx-total td{border-top:1.5px solid var(--ink);font-weight:800;border-bottom:0}
+.rx-sbar{position:relative;height:2.8mm;background:#EEF1F6;border-radius:1.4mm;margin-right:9mm}
+.rx-sbar i{position:absolute;left:0;top:0;bottom:0;border-radius:1.4mm}
+.rx-sbar em{position:absolute;top:-.8mm;bottom:-.8mm;width:.55mm;background:var(--ink)}
+.rx-sbar u{position:absolute;top:-.8mm;bottom:-.8mm;width:.55mm;background:#8FA3C7;text-decoration:none}
+.rx-sbar b{position:absolute;right:-9mm;top:-.6mm;font-size:6.8pt;font-weight:700;width:8mm;text-align:right}
+.rx-focus{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:1.4mm;font-size:7.2pt}
+.rx-focus li{display:grid;grid-template-columns:1fr 10mm;gap:2mm}
+.rx-focus b{text-align:right}
+
+/* Nibiru */
+.rx-nibiru{border:1px solid #D9D2FF;background:linear-gradient(135deg,#F6F4FF,#EEF3FF);border-radius:2.5mm;padding:2.2mm 2.8mm;display:grid;grid-template-columns:8mm 1fr;gap:2.4mm;align-items:start}
+.rx-orb{width:8mm;height:8mm;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff 0 12%,#B7A9FF 30%,#8268FF 58%,#3154C5 100%);box-shadow:0 0 0 1.2px #fff,0 0 0 2px #CFC6FF}
+.rx-nibiru h4{margin:0 0 .8mm;font-size:7.4pt;color:#3B2D99}
+.rx-nibiru h4 small{font-weight:500;color:var(--muted);margin-left:1.5mm}
+.rx-nibiru ul{margin:0;padding-left:3.5mm}.rx-nibiru li{margin:.4mm 0}
+
+/* charts */
+.rx-chart{width:100%;display:block}
+.rx-legend{display:flex;flex-wrap:wrap;gap:2.5mm;font-size:6pt;color:var(--muted);margin-top:.8mm}
+.rx-legend i{display:inline-block;width:2.4mm;height:2.4mm;border-radius:.5mm;margin-right:.8mm;vertical-align:-.3mm}
+
+/* answer grid */
+.rx-ans{border-collapse:collapse;font-size:5.8pt;font-family:"DejaVu Sans Mono",ui-monospace,monospace;margin-bottom:1.2mm}
+.rx-ans td{width:3.1mm;height:3.4mm;text-align:center;border:.5px solid var(--line);padding:0}
+.rx-ans td.rx-al{width:auto;padding:0 1.2mm;text-align:left;font-family:Inter,"DejaVu Sans",Arial,sans-serif;font-weight:700;white-space:nowrap}
+.rx-ans tr.rx-key td{color:var(--muted)}
+.rx-ans td.rx-w{background:#FDE2DC;color:var(--bad);font-weight:700}
+.rx-ans td.rx-b{background:#FFF6D6}
+.rx-ans td.rx-c{background:#E1F4EA;color:var(--good)}
+.rx-ans td.rx-x{background:#EEF0F4;color:#9AA4B8}
+
+/* topics */
+.rx-topics{columns:3;column-gap:4mm;column-fill:balance;min-height:0}
+.rx-port .rx-topics{columns:2}
+.rx-tg{break-inside:avoid-column}
+.rx-tg-h{font-weight:800;font-size:6.8pt;padding:.8mm 1.2mm;background:var(--band);border-radius:1mm;margin-top:1.2mm;display:flex;justify-content:space-between}
+.rx-tg-s{font-weight:700;font-size:6.3pt;color:var(--blue);margin:1mm 0 .3mm 1mm}
+.rx-tr{display:grid;grid-template-columns:1fr 5mm 6mm 6mm 11mm 7mm;gap:1mm;align-items:center;font-size:6pt;padding:.35mm 0 .35mm 1mm;border-bottom:.5px solid var(--line);break-inside:avoid}
+.rx-tr .rx-tt{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rx-tr span{text-align:right;font-variant-numeric:tabular-nums}
+.rx-bar{position:relative;height:2.6mm;background:#EEF1F6;border-radius:.6mm;overflow:hidden}
+.rx-bar i{position:absolute;left:0;top:0;bottom:0;border-radius:.6mm}
+.rx-tr b.rx-pc{font-size:5.8pt;font-weight:800;text-align:right;font-variant-numeric:tabular-nums}
+.rx-bar em{position:absolute;top:-.4mm;bottom:-.4mm;width:.5mm;background:var(--ink);opacity:.55}
+
+/* heat cells */
+.rx-heat{font-weight:700}
+.rx-legend-heat{display:flex;gap:1mm;align-items:center;font-size:5.8pt;color:var(--muted)}
+.rx-legend-heat i{width:5mm;height:2.4mm;display:inline-block;border-radius:.4mm}
+
+
+/* Karne biçimleri (2 Nov): tek sayfa, Maarif kartları, öz değerlendirme */
+.rx-t.rx-compact th,.rx-t.rx-compact td{padding:.4mm .7mm;font-size:6.2pt}
+.rx-t.rx-compact thead th{font-size:5.8pt}
+.rx-t .rx-clip{max-width:30mm;overflow:hidden;text-overflow:ellipsis}
+.rx-t.rx-ttab td.rx-avg{color:var(--muted)}
+.rx-t.rx-ttab tr.rx-total td{border-top:1.2px solid var(--ink);font-weight:800;border-bottom:0}
+.rx-hero .rx-ranktab{align-self:center}
+.rx-one-kpis{grid-template-columns:repeat(auto-fit,minmax(18mm,1fr))}
+.rx-one-kpis .rx-kpi{padding:1.4mm 2.2mm}.rx-one-kpis .rx-kpi b{font-size:12pt}
+.rx-one-mid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:3.5mm;align-items:start}
+.rx-one-side{display:flex;flex-direction:column;gap:2.2mm}
+.rx-hist .rx-h{margin-bottom:.6mm}
+.rx-maarif.rx-grid3{grid-template-columns:1fr 1fr 1.2fr}
+.rx-strong{border-color:#BFE3CF}.rx-grow{border-color:#F3D9A8}
+.rx-tip{margin:1mm 0 0}
+.rx-one .rx-focus li{grid-template-columns:minmax(0,1fr) 10mm}.rx-one .rx-focus span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rx-one .rx-focus{gap:.8mm;font-size:6.6pt}
+.rx-card h4 small{font-weight:500;color:var(--muted);margin-left:1.5mm;font-size:6pt}
+.rx-self-row{display:grid;grid-template-columns:44mm 1fr;align-items:end;gap:2mm;margin-top:2.2mm;font-size:6.8pt}
+.rx-self-row i{display:block;border-bottom:.8px dashed #9AA8C4;height:4.5mm}
+.rx-ql{flex:1;min-height:0;display:flex;flex-direction:column}
+.rx-ql-cols{display:grid;gap:3mm;flex:1;min-height:0;overflow:hidden;align-items:start}
+.rx-ql-col{min-width:0}
+.rx-ql-r{display:grid;grid-template-columns:5mm 3mm 3mm 2.6mm minmax(0,1fr);gap:.8mm;align-items:center}
+.rx-ql-h{font-weight:800;font-size:6pt;background:var(--band);border-radius:.8mm;padding:.5mm .8mm;margin:.6mm 0 .3mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.rx-ql-r{font-size:5.3pt;line-height:1.25;padding:.12mm .8mm;border-bottom:.4px solid var(--line)}
+.rx-ql-r b{text-align:right;font-variant-numeric:tabular-nums}
+.rx-ql-r span{text-align:center}
+.rx-ql-r .rx-ql-t{text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#2B3A5C}
+.rx-ql-r .rx-ql-t em{font-style:normal;color:var(--muted)}
+.rx-ql-c .rx-ql-m{color:var(--good);font-weight:800}
+.rx-ql-w{background:#FDF0EC}.rx-ql-w .rx-ql-m,.rx-ql-w span:nth-child(3){color:var(--bad);font-weight:800}
+.rx-ql-x{color:#9AA4B8}
+
+@media screen{.rx-page{border-radius:2mm}}
+@media print{
+  @page rxland{size:A4 landscape;margin:0}
+  @page rxport{size:A4 portrait;margin:0}
+  #print-root .rx-pages{background:none;padding:0;max-height:none;overflow:visible;border-radius:0}
+  #print-root .rx-page{margin:0;box-shadow:none;break-after:page;page-break-after:always}
+  #print-root .rx-page:last-child{break-after:auto;page-break-after:auto}
+  #print-root .rx-pages *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}

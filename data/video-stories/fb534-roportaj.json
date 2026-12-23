@@ -1,0 +1,206 @@
+{
+  "id": "vstory_fb534_roportaj",
+  "outcomeCode": "FB.5.3.4",
+  "gradeLevel": 5,
+  "title": "Sağlam Kemikler Röportajı",
+  "summary": "Ela ile Kaan okul gazetesi için ortopedi uzmanı Doktor Defne ile röportaj yapıyor; destek ve hareket sisteminin sağlığı için güvenilir bilgi topluyorlar. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Röportaj başlıyor",
+        "media": "/video-hikaye/fb534/s1.mp4",
+        "poster": "/video-hikaye/fb534/s1.jpg",
+        "duration": 22.9,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence okul çantası ne kadar ağır olmalı?",
+          "options": [
+            {
+              "id": "tenth",
+              "text": "Vücut ağırlığının yaklaşık onda biri kadar",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "heavy",
+              "text": "Ne kadar ağırsa o kadar iyi",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb534/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Çantanın ağırlığı",
+        "media": "/video-hikaye/fb534/s2a.mp4",
+        "poster": "/video-hikaye/fb534/s2a.jpg",
+        "duration": 14.4,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Ağır çanta?",
+        "media": "/video-hikaye/fb534/s2b.mp4",
+        "poster": "/video-hikaye/fb534/s2b.jpg",
+        "duration": 14.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Uzman anlatıyor",
+        "media": "/video-hikaye/fb534/s3.mp4",
+        "poster": "/video-hikaye/fb534/s3.jpg",
+        "duration": 38.2,
+        "cues": [
+          {
+            "id": "c2",
+            "at": 10.9,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Sağlık bilgisi için hangisi en güvenilir kaynaktır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Adı bilinmeyen bir sosyal medya hesabı"
+                },
+                {
+                  "key": "B",
+                  "text": "Doktorlar ve resmî sağlık kuruluşları"
+                },
+                {
+                  "key": "C",
+                  "text": "Bir reklam afişi"
+                },
+                {
+                  "key": "D",
+                  "text": "Duyduğumuz bir söylenti"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Doktorlar ve resmî sağlık kuruluşları",
+            "explain": "Sağlık bilgisini doktorlardan ve resmî sağlık kuruluşlarından almak en güvenilir yoldur.",
+            "voice": "/video-hikaye/fb534/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb534/ses/x-c2-04c5f866feda.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 22.8,
+            "rewindTo": 14.2,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Süt ve süt ürünleri kemiklerimiz için önemli olan [b1] içerir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "kalsiyum"
+                  ]
+                }
+              }
+            },
+            "show": "kalsiyum",
+            "explain": "Süt, yoğurt ve peynir kalsiyum içerir; kalsiyum kemikleri güçlendirir.",
+            "voice": "/video-hikaye/fb534/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb534/ses/x-c3-a550aacbc843.mp3"
+          },
+          {
+            "id": "c1",
+            "at": 30.4,
+            "rewindTo": 23.0,
+            "kind": "NUMBER",
+            "prompt": "40 kg’lık bir öğrencinin çantası en fazla kaç kg olmalıdır? (Vücut ağırlığının 1/10’u)",
+            "public": {
+              "unit": "kg"
+            },
+            "answer": {
+              "numeric": {
+                "value": 4,
+                "tolerance": 0
+              }
+            },
+            "show": "4 kg",
+            "explain": "40’ın onda biri 4’tür.",
+            "voice": "/video-hikaye/fb534/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb534/ses/x-c1-06a4e2200b4a.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 37.2,
+            "rewindTo": 0,
+            "kind": "SEQUENCE",
+            "prompt": "Bilgi toplama adımlarını sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Bilgileri not al."
+                },
+                {
+                  "id": "w1",
+                  "text": "Soruyu belirle."
+                },
+                {
+                  "id": "w4",
+                  "text": "Sonuçları paylaş."
+                },
+                {
+                  "id": "w2",
+                  "text": "Güvenilir kaynak bul."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Soruyu belirle → Kaynak bul → Not al → Paylaş",
+            "explain": "Önce soru belirlenir, güvenilir kaynak bulunur, bilgiler not alınır ve sonuçlar paylaşılır.",
+            "voice": "/video-hikaye/fb534/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb534/ses/x-c4-313510f90a93.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb534/s4.mp4",
+        "poster": "/video-hikaye/fb534/s4.jpg",
+        "duration": 23.5,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

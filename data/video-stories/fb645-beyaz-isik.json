@@ -1,0 +1,206 @@
+{
+  "id": "vstory_fb645_prizma",
+  "outcomeCode": "FB.6.4.5",
+  "gradeLevel": 6,
+  "title": "Işıktan Gökkuşağı",
+  "summary": "Ela prizmaya beyaz ışık gönderiyor ve duvarda renkler beliriyor! Beyaz ışığın renklerden oluştuğuna dair çıkarım yapıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Işıktan Gökkuşağı",
+        "media": "/video-hikaye/fb645/s1.mp4",
+        "poster": "/video-hikaye/fb645/s1.jpg",
+        "duration": 17.8,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence duvardaki renkler prizmanın içinden mi geldi, yoksa beyaz ışığın içinde mi vardı?",
+          "options": [
+            {
+              "id": "inlight",
+              "text": "Beyaz ışığın içinde vardı",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "prism",
+              "text": "Prizma renkleri üretti",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb645/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb645/s2a.mp4",
+        "poster": "/video-hikaye/fb645/s2a.jpg",
+        "duration": 11.7,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb645/s2b.mp4",
+        "poster": "/video-hikaye/fb645/s2b.jpg",
+        "duration": 13.7,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb645/s3.mp4",
+        "poster": "/video-hikaye/fb645/s3.jpg",
+        "duration": 32.8,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 9.2,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Beyaz ışık prizmadan geçince kaç renge ayrılır?",
+            "public": {
+              "unit": "renk"
+            },
+            "answer": {
+              "numeric": {
+                "value": 7,
+                "tolerance": 0
+              }
+            },
+            "show": "7",
+            "explain": "Kırmızı, turuncu, sarı, yeşil, mavi, lacivert, mor: 7 renk.",
+            "voice": "/video-hikaye/fb645/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb645/ses/x-c1-5596c1bd1665.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 15.5,
+            "rewindTo": 9.4,
+            "kind": "CHOICE",
+            "prompt": "Gökkuşağı oluşurken ışığı renklerine ayıran nedir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Bulutun gölgesi"
+                },
+                {
+                  "key": "B",
+                  "text": "Havadaki su damlacıkları"
+                },
+                {
+                  "key": "C",
+                  "text": "Rüzgâr"
+                },
+                {
+                  "key": "D",
+                  "text": "Toprak"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Havadaki su damlacıkları",
+            "explain": "Su damlacıkları prizma gibi davranır.",
+            "voice": "/video-hikaye/fb645/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb645/ses/x-c2-4134e01deb3e.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 20.0,
+            "rewindTo": 15.3,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Renkli ışıklar birleşince yeniden [b1] ışık oluşur."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "beyaz"
+                  ]
+                }
+              }
+            },
+            "show": "beyaz",
+            "explain": "Renkler birleşince beyaz ışık elde edilir; renk çarkı döndürülünce beyaz görünür.",
+            "voice": "/video-hikaye/fb645/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb645/ses/x-c3-cde1c77f8792.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 31.8,
+            "rewindTo": 24.4,
+            "kind": "SEQUENCE",
+            "prompt": "Gökkuşağındaki renkleri üstten alta sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Yeşil"
+                },
+                {
+                  "id": "w1",
+                  "text": "Kırmızı"
+                },
+                {
+                  "id": "w4",
+                  "text": "Mavi"
+                },
+                {
+                  "id": "w2",
+                  "text": "Sarı"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Kırmızı → Sarı → Yeşil → Mavi",
+            "explain": "Gökkuşağında sıra kırmızıyla başlar; sarı, yeşil, mavi diye devam eder.",
+            "voice": "/video-hikaye/fb645/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb645/ses/x-c4-b4b53e3f82d5.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb645/s4.mp4",
+        "poster": "/video-hikaye/fb645/s4.jpg",
+        "duration": 18.7,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

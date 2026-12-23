@@ -1,0 +1,206 @@
+{
+  "id": "vstory_fb562_devrekur",
+  "outcomeCode": "FB.5.6.2",
+  "gradeLevel": 5,
+  "title": "Devreyi Kuralım",
+  "summary": "Ela ile Kaan çizdikleri devre şemasına uygun devreyi kuruyor; açık ve kapalı devreyi deneyle gözlemliyor. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Devreyi Kuralım",
+        "media": "/video-hikaye/fb562/s1.mp4",
+        "poster": "/video-hikaye/fb562/s1.jpg",
+        "duration": 22,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence şemadaki anahtar açıksa ampul yanar mı?",
+          "options": [
+            {
+              "id": "no",
+              "text": "Yanmaz",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "yes",
+              "text": "Yanar",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb562/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb562/s2a.mp4",
+        "poster": "/video-hikaye/fb562/s2a.jpg",
+        "duration": 17.7,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb562/s2b.mp4",
+        "poster": "/video-hikaye/fb562/s2b.jpg",
+        "duration": 16,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb562/s3.mp4",
+        "poster": "/video-hikaye/fb562/s3.jpg",
+        "duration": 28.6,
+        "cues": [
+          {
+            "id": "c4",
+            "at": 5.5,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Şemada 1 pil, 1 ampul, 1 anahtar ve 3 bağlantı kablosu var. Toplam kaç sembol çizilir?",
+            "public": {
+              "unit": "sembol"
+            },
+            "answer": {
+              "numeric": {
+                "value": 6,
+                "tolerance": 0
+              }
+            },
+            "show": "6",
+            "explain": "1 + 1 + 1 + 3 = 6.",
+            "voice": "/video-hikaye/fb562/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb562/ses/x-c4-38a0144c5372.mp3"
+          },
+          {
+            "id": "c1",
+            "at": 16.7,
+            "rewindTo": 0,
+            "kind": "SEQUENCE",
+            "prompt": "Devre kurma adımlarını sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Şemaya göre bağla."
+                },
+                {
+                  "id": "w1",
+                  "text": "Şemayı çiz."
+                },
+                {
+                  "id": "w4",
+                  "text": "Anahtarı kapatıp gözle."
+                },
+                {
+                  "id": "w2",
+                  "text": "Malzemeleri hazırla."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Şemayı çiz. → Malzemeleri hazırla. → Şemaya göre bağla. → Anahtarı kapatıp gözle.",
+            "explain": "Önce şema çizilir, malzemeler hazırlanır, şemaya göre bağlanır ve anahtar kapatılıp gözlem yapılır.",
+            "voice": "/video-hikaye/fb562/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb562/ses/x-c1-e8cafd8646a7.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 21.7,
+            "rewindTo": 16.9,
+            "kind": "CHOICE",
+            "prompt": "Hangisinde ampul yanmaz?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Anahtarı kapalı, bağlantıları tam devre"
+                },
+                {
+                  "key": "B",
+                  "text": "Anahtarı açık devre"
+                },
+                {
+                  "key": "C",
+                  "text": "Pili ve ampulü sağlam kapalı devre"
+                },
+                {
+                  "key": "D",
+                  "text": "Kabloları şemaya uygun kapalı devre"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Anahtarı açık devre",
+            "explain": "Anahtar açıkken devre tamamlanmaz; bu açık devredir ve ampul yanmaz.",
+            "voice": "/video-hikaye/fb562/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb562/ses/x-c3-d79c336a016c.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 27.6,
+            "rewindTo": 21.9,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Akımın geçtiği, ampulün yandığı devreye [b1] devre denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "kapalı"
+                  ]
+                }
+              }
+            },
+            "show": "kapalı",
+            "explain": "Anahtar kapalıyken devre tamamlanır; buna kapalı devre denir.",
+            "voice": "/video-hikaye/fb562/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb562/ses/x-c2-726936496eb5.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb562/s4.mp4",
+        "poster": "/video-hikaye/fb562/s4.jpg",
+        "duration": 23.1,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

@@ -1,0 +1,1441 @@
+{
+ "paket": "12. sınıf Biyoloji · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "BİY.12.1.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Önem",
+   "ciftler": [
+    "Mitoz = Büyüme ve onarım",
+    "Mayoz = Üreme hücresi oluşumu",
+    "Üreme = Neslin devamı",
+    "Eşeyli üreme = Genetik çeşitlilik"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Yaranın iyileşmesi = Mitozla onarım",
+    "Çocuğun büyümesi = Mitozla hücre sayısı artışı",
+    "Sperm ve yumurta oluşumu = Mayoz",
+    "Amip çoğalması = Bölünerek üreme"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Yorum",
+   "yonerge": "Hücre bölünmesinin önemini yorumlamayı sırala.",
+   "sira": [
+    "Bölünme türlerini belirle.",
+    "Her birinin amacını yaz.",
+    "Canlı yaşamındaki yerini açıkla.",
+    "Bölünme olmasaydı ne olurdu, tartış."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Yaşam",
+   "yonerge": "Bir insanın yaşamındaki bölünme olaylarını sırala.",
+   "sira": [
+    "Zigot oluşur.",
+    "Mitozla embriyo gelişir.",
+    "Büyüme mitozla sürer.",
+    "Ergenlikte üreme hücreleri mayozla oluşur."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Mitoz",
+   "metin": "Büyüme ve onarımı sağlayan bölünme [mitoz] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Mayoz",
+   "metin": "Üreme hücrelerini oluşturan bölünme [mayoz] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.12.1.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Çeşitlilik",
+   "metin": "Eşeyli üreme genetik [çeşitlilik] sağlar."
+  },
+  {
+   "kazanim": "BİY.12.1.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Organizasyon",
+   "ciftler": [
+    "DNA = Kalıtım molekülü",
+    "Gen = Bir özelliği belirleyen DNA parçası",
+    "Kromozom = DNA ve proteinlerden oluşan yapı",
+    "Kromatin = Bölünme dışında gevşek DNA"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "İnsan",
+   "ciftler": [
+    "Vücut hücresi = 46 kromozom",
+    "Üreme hücresi = 23 kromozom",
+    "Eşey kromozomu = X ve Y",
+    "Otozom = 44 vücut kromozomu"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Paketleme",
+   "yonerge": "Genetik materyalin organizasyonunu küçükten büyüğe sırala.",
+   "sira": [
+    "Nükleotit",
+    "Gen",
+    "DNA molekülü",
+    "Kromozom",
+    "Genom"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kromozom",
+   "yonerge": "Bölünme sırasında kromozom oluşumunu sırala.",
+   "sira": [
+    "Kromatin iplikleri gevşektir.",
+    "DNA eşlenir.",
+    "Kromatin kısalıp kalınlaşır.",
+    "Kardeş kromatitli kromozom görünür."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Gen",
+   "metin": "Bir özelliği belirleyen DNA parçasına [gen] denir."
+  },
+  {
+   "kazanim": "BİY.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Sayı",
+   "metin": "İnsan vücut hücresinde [46] kromozom bulunur."
+  },
+  {
+   "kazanim": "BİY.12.1.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Genom",
+   "metin": "Bir canlının tüm genetik bilgisine [genom] denir."
+  },
+  {
+   "kazanim": "BİY.12.1.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Evre",
+   "ciftler": [
+    "İnterfaz = DNA eşlenmesi",
+    "Profaz = Kromozomlar belirginleşir",
+    "Metafaz = Kromozomlar ortada dizilir",
+    "Anafaz = Kromatitler kutuplara çekilir"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kontrol",
+   "ciftler": [
+    "Kontrol noktaları = Hataları denetler",
+    "Kanser = Kontrolsüz hücre bölünmesi",
+    "Sitokinez = Sitoplazma bölünmesi",
+    "Telofaz = Yeni çekirdekler oluşur"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Mitoz",
+   "yonerge": "Mitoz evrelerini sırala.",
+   "sira": [
+    "Profaz",
+    "Metafaz",
+    "Anafaz",
+    "Telofaz"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Döngü",
+   "yonerge": "Hücre döngüsünü sırala.",
+   "sira": [
+    "G1 (büyüme)",
+    "S (DNA eşlenmesi)",
+    "G2 (hazırlık)",
+    "M (bölünme)"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Metafaz",
+   "metin": "Kromozomların hücre ortasında dizildiği evre [metafaz] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kanser",
+   "metin": "Kontrolsüz hücre bölünmesi [kansere|kanser] yol açabilir."
+  },
+  {
+   "kazanim": "BİY.12.1.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Eşlenme",
+   "metin": "DNA eşlenmesi [interfazda|interfaz] gerçekleşir."
+  },
+  {
+   "kazanim": "BİY.12.1.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Ayrılmama",
+   "ciftler": [
+    "Ayrılmama = Kromozomların kutuplara düzgün dağılmaması",
+    "Down sendromu = 21. kromozomdan üç tane",
+    "Turner sendromu = Tek X kromozomu",
+    "Klinefelter sendromu = XXY"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Sonuç",
+   "ciftler": [
+    "Fazla kromozom = Trizomi",
+    "Eksik kromozom = Monozomi",
+    "Ayrılmama mayozda = Gametlerde anormal sayı",
+    "Kromozom sayısı = Karyotip analiziyle belirlenir"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Oluşum",
+   "yonerge": "Ayrılmamanın sonucunu sırala.",
+   "sira": [
+    "Mayozda kromozom çifti ayrılmaz.",
+    "Bir gamet fazladan kromozom alır.",
+    "Diğer gamet kromozom eksik kalır.",
+    "Döllenmede anormal sayılı zigot oluşur."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Karyotip",
+   "yonerge": "Karyotip analizini sırala.",
+   "sira": [
+    "Hücreler alınıp çoğaltılır.",
+    "Bölünme metafazda durdurulur.",
+    "Kromozomlar boyanıp fotoğraflanır.",
+    "Çiftler sıralanıp sayılır."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Down",
+   "metin": "21. kromozomdan üç tane bulunması [Down] sendromuna yol açar."
+  },
+  {
+   "kazanim": "BİY.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Trizomi",
+   "metin": "Bir kromozomdan üç tane bulunmasına [trizomi] denir."
+  },
+  {
+   "kazanim": "BİY.12.1.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Karyotip",
+   "metin": "Kromozomların sayı ve yapısını gösteren düzenlemeye [karyotip] denir."
+  },
+  {
+   "kazanim": "BİY.12.1.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Gamet",
+   "ciftler": [
+    "Sperm = Hareketli erkek üreme hücresi",
+    "Yumurta = Hareketsiz, besince zengin dişi üreme hücresi",
+    "Spermatogenez = Sperm oluşumu",
+    "Oogenez = Yumurta oluşumu"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Fark",
+   "ciftler": [
+    "Spermatogenezde bir ana hücreden = 4 sperm",
+    "Oogenezde bir ana hücreden = 1 yumurta ve kutup hücreleri",
+    "Gametlerde kromozom = 23",
+    "Yumurta boyutu = Spermden çok büyük"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Mayoz",
+   "yonerge": "Mayoz bölünmenin genel akışını sırala.",
+   "sira": [
+    "DNA eşlenir.",
+    "Mayoz I’de homolog kromozomlar ayrılır.",
+    "Mayoz II’de kromatitler ayrılır.",
+    "Dört haploit hücre oluşur."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Boyut",
+   "yonerge": "Hücreleri boyut küçükten büyüğe sırala.",
+   "sira": [
+    "Sperm",
+    "Alyuvar",
+    "Yumurta"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Haploit",
+   "metin": "Gametler [haploit|n] kromozomludur."
+  },
+  {
+   "kazanim": "BİY.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Sperm",
+   "metin": "Spermatogenezde bir ana hücreden [4|dört] sperm oluşur."
+  },
+  {
+   "kazanim": "BİY.12.1.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kutup",
+   "metin": "Oogenezde yumurtayla birlikte oluşan küçük hücrelere [kutup] hücreleri denir."
+  },
+  {
+   "kazanim": "BİY.12.1.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Üreme",
+   "ciftler": [
+    "Bölünerek üreme = Bakteri",
+    "Tomurcuklanma = Maya ve hidra",
+    "Vejetatif üreme = Patates yumrusu",
+    "Rejenerasyon = Deniz yıldızı"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Karşılaştır",
+   "ciftler": [
+    "Eşeysiz üreme = Tek ata, kalıtsal aynı yavru",
+    "Eşeyli üreme = İki ata, çeşitli yavru",
+    "Eşeysiz üremenin avantajı = Hızlı çoğalma",
+    "Eşeyli üremenin avantajı = Değişen ortama uyum"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Çelik",
+   "yonerge": "Bitkiyi çelikle çoğaltmayı sırala.",
+   "sira": [
+    "Sağlıklı bir dal kes.",
+    "Alt yapraklarını temizle.",
+    "Suya ya da nemli toprağa koy.",
+    "Kök verince saksıya dik."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir üreme tipini sınıflandırmayı sırala.",
+   "sira": [
+    "Kaç atanın katıldığına bak.",
+    "Gamet oluşup oluşmadığını belirle.",
+    "Yavruların ataya benzerliğini incele.",
+    "Eşeyli ya da eşeysiz olarak adlandır."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Tomurcuk",
+   "metin": "Mayalarda görülen eşeysiz üremeye [tomurcuklanma] denir."
+  },
+  {
+   "kazanim": "BİY.12.1.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Uyum",
+   "metin": "Eşeyli üreme değişen ortama [uyum] şansını artırır."
+  },
+  {
+   "kazanim": "BİY.12.1.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Aynı",
+   "metin": "Eşeysiz üremede yavrular ataya kalıtsal olarak [aynıdır|aynı|benzerdir] olarak bulunur."
+  },
+  {
+   "kazanim": "BİY.12.1.7",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Erkek",
+   "ciftler": [
+    "Testis = Sperm ve testosteron üretimi",
+    "Sperm kanalı = Sperm taşınması",
+    "Prostat = Salgı bezi",
+    "Testosteron = Erkek eşey hormonu"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.7",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Dişi",
+   "ciftler": [
+    "Yumurtalık = Yumurta ve östrojen üretimi",
+    "Fallop tüpü = Döllenmenin olduğu yer",
+    "Rahim = Embriyonun geliştiği yer",
+    "Östrojen = Dişi eşey hormonu"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.7",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Döngü",
+   "yonerge": "Üreme döngüsünün evrelerini sırala.",
+   "sira": [
+    "Folikül olgunlaşır.",
+    "Yumurtlama gerçekleşir.",
+    "Rahim duvarı kalınlaşır.",
+    "Döllenme yoksa rahim duvarı yenilenir."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.7",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Üreme sistemi hakkında güvenilir bilgi toplamayı sırala.",
+   "sira": [
+    "Ders kitabı ve güvenilir sağlık kaynaklarını seç.",
+    "Yapıları ve görevlerini not et.",
+    "Hormonların rolünü araştır.",
+    "Sağlıklı yaşam önerilerini özetle."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Döllenme",
+   "metin": "Döllenme genellikle [Fallop|fallop] tüpünde gerçekleşir."
+  },
+  {
+   "kazanim": "BİY.12.1.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Testosteron",
+   "metin": "Erkek eşey hormonu [testosteron] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.12.1.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Östrojen",
+   "metin": "Dişi eşey hormonu [östrojen] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.12.1.8",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Gelişim",
+   "ciftler": [
+    "Zigot = Döllenmiş yumurta",
+    "Blastula = İçi boş hücre topu",
+    "Gastrula = Üç tabakalı embriyo",
+    "Organogenez = Organların oluşumu"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.8",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Tabaka",
+   "ciftler": [
+    "Ektoderm = Deri ve sinir sistemi",
+    "Mezoderm = Kas, kemik ve dolaşım",
+    "Endoderm = Sindirim kanalı ve akciğer epiteli",
+    "Plasenta = Anne ile embriyo arası madde alışverişi"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.8",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Evre",
+   "yonerge": "Embriyonik gelişim evrelerini sırala.",
+   "sira": [
+    "Zigot",
+    "Morula",
+    "Blastula",
+    "Gastrula",
+    "Organogenez"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.8",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tabaka",
+   "yonerge": "Embriyonik tabakaları dıştan içe sırala.",
+   "sira": [
+    "Ektoderm",
+    "Mezoderm",
+    "Endoderm"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Zigot",
+   "metin": "Döllenmiş yumurta hücresine [zigot] denir."
+  },
+  {
+   "kazanim": "BİY.12.1.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Ektoderm",
+   "metin": "Sinir sistemi [ektoderm] tabakasından gelişir."
+  },
+  {
+   "kazanim": "BİY.12.1.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Plasenta",
+   "metin": "Anne ile embriyo arasındaki madde alışverişini [plasenta] sağlar."
+  },
+  {
+   "kazanim": "BİY.12.1.9",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Çiçek",
+   "ciftler": [
+    "Taç yaprak = Böcekleri çeker",
+    "Çanak yaprak = Tomurcuğu korur",
+    "Başçık = Polen üretir",
+    "Tepecik = Polenin konduğu yer"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.9",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Organ",
+   "ciftler": [
+    "Erkek organ = Ercik (başçık ve sapçık)",
+    "Dişi organ = Pistil (tepecik, dişicik borusu, yumurtalık)",
+    "Yumurtalık = Meyveye dönüşür",
+    "Tohum taslağı = Tohuma dönüşür"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.9",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tozlaşma",
+   "yonerge": "Tozlaşmadan meyveye giden süreci sırala.",
+   "sira": [
+    "Polen başçıkta oluşur.",
+    "Arı poleni tepeciğe taşır.",
+    "Polen tüpü yumurtalığa uzanır.",
+    "Döllenme olur, yumurtalık meyveye dönüşür."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.9",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem",
+   "yonerge": "Bir çiçeği inceleme sırasını düzenle.",
+   "sira": [
+    "Çanak yaprakları say.",
+    "Taç yaprakları ayır.",
+    "Erkek organları bul.",
+    "Dişi organı bul ve kes, tohum taslaklarını gözle."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Polen",
+   "metin": "Polen çiçeğin [başçığında|başçık] oluşur."
+  },
+  {
+   "kazanim": "BİY.12.1.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Tozlaşma",
+   "metin": "Polenin tepeciğe taşınmasına [tozlaşma] denir."
+  },
+  {
+   "kazanim": "BİY.12.1.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Meyve",
+   "metin": "Döllenmeden sonra yumurtalık [meyveye|meyve] dönüşür."
+  },
+  {
+   "kazanim": "BİY.12.1.10",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Çimlenme",
+   "ciftler": [
+    "Su = Tohumu şişirir, enzimleri etkinleştirir",
+    "Uygun sıcaklık = Enzim etkinliği",
+    "Oksijen = Solunum için gerekli",
+    "Işık = Çoğu tohum için zorunlu değil"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.10",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Değişken",
+   "ciftler": [
+    "Kuru tohum = Çimlenmez",
+    "Buzdolabındaki tohum = Çimlenme gecikir",
+    "Su altındaki tohum = Oksijen yetersizliği",
+    "Ilık ve nemli tohum = Çimlenir"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.10",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Çimlenmeye suyun etkisini inceleyen deneyi sırala.",
+   "sira": [
+    "Eşit sayıda fasulye tohumu al.",
+    "Bir grubu nemli pamuğa, diğerini kuru pamuğa koy.",
+    "Aynı sıcaklıkta beklet.",
+    "Birkaç gün sonra çimlenen tohumları say."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.10",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Süreç",
+   "yonerge": "Çimlenme sürecini sırala.",
+   "sira": [
+    "Tohum su alır ve şişer.",
+    "Enzimler etkinleşir.",
+    "Kökçük çıkar.",
+    "Sürgün toprak üstüne çıkar."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.1.10",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Çimlenmenin ilk koşulu tohumun [su] almasıdır."
+  },
+  {
+   "kazanim": "BİY.12.1.10",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Oksijen",
+   "metin": "Su altında kalan tohum [oksijen] yetersizliğinden çimlenemez."
+  },
+  {
+   "kazanim": "BİY.12.1.10",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kökçük",
+   "metin": "Çimlenmede ilk çıkan yapı [kökçük|kök] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.12.2.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Nükleik asit",
+   "ciftler": [
+    "DNA = Çift zincirli, deoksiriboz",
+    "RNA = Tek zincirli, riboz",
+    "DNA bazları = A, T, G, C",
+    "RNA bazları = A, U, G, C"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.1",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Eşleşme",
+   "ciftler": [
+    "A = T ile eşleşir",
+    "G = C ile eşleşir",
+    "RNA’da A = U ile eşleşir",
+    "Bağ = Hidrojen bağı"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Yapı",
+   "yonerge": "Nükleotidin bileşenlerini sırala.",
+   "sira": [
+    "Şeker",
+    "Fosfat",
+    "Azotlu baz"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.1",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tamamla",
+   "yonerge": "5’-ATGC-3’ zincirinin tamamlayıcısını yazmayı sırala.",
+   "sira": [
+    "A karşısına T",
+    "T karşısına A",
+    "G karşısına C",
+    "C karşısına G"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Urasil",
+   "metin": "RNA’da timin yerine [urasil] bulunur."
+  },
+  {
+   "kazanim": "BİY.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Çift",
+   "metin": "DNA [çift] zincirli bir moleküldür."
+  },
+  {
+   "kazanim": "BİY.12.2.1",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Eşleşme",
+   "metin": "DNA’da adenin her zaman [timin|T] ile eşleşir."
+  },
+  {
+   "kazanim": "BİY.12.2.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Replikasyon",
+   "ciftler": [
+    "Helikaz = DNA zincirlerini açar",
+    "DNA polimeraz = Yeni nükleotitleri ekler",
+    "Ligaz = Parçaları birleştirir",
+    "Yarı korunumlu = Her yeni DNA’da bir eski zincir"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.2",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Kalıp zincir = Eski zincir",
+    "Öncü zincir = Kesintisiz sentez",
+    "Geri kalan zincir = Parçalı sentez",
+    "Okazaki parçaları = Kısa DNA parçaları"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Replikasyon",
+   "yonerge": "DNA eşlenmesini sırala.",
+   "sira": [
+    "Helikaz zincirleri açar.",
+    "Primer yerleşir.",
+    "DNA polimeraz yeni zinciri sentezler.",
+    "Ligaz parçaları birleştirir."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.2",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Meselson-Stahl deneyinin sonucunu sırala.",
+   "sira": [
+    "Bakteriler ağır azotta üretildi.",
+    "Hafif azota aktarıldı.",
+    "Birinci nesil DNA orta yoğunlukta çıktı.",
+    "Yarı korunumlu model doğrulandı."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Helikaz",
+   "metin": "DNA zincirlerini açan enzim [helikaz] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Yarı",
+   "metin": "DNA eşlenmesi [yarı korunumlu|yarı korunumludur] olarak gerçekleşir."
+  },
+  {
+   "kazanim": "BİY.12.2.2",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Ligaz",
+   "metin": "DNA parçalarını birleştiren enzim [ligaz] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.12.2.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Süreç",
+   "ciftler": [
+    "Transkripsiyon = DNA’dan mRNA sentezi",
+    "Translasyon = mRNA’dan protein sentezi",
+    "Kodon = Üç nükleotitlik şifre",
+    "tRNA = Amino asit taşır"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.3",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Yer",
+   "ciftler": [
+    "Transkripsiyon (ökaryot) = Çekirdek",
+    "Translasyon = Ribozom",
+    "Başlangıç kodonu = AUG",
+    "Bitiş kodonu = UAA, UAG, UGA"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Merkezi",
+   "yonerge": "Genetik bilginin ürüne dönüşümünü sırala.",
+   "sira": [
+    "DNA",
+    "mRNA",
+    "Ribozomda okuma",
+    "Protein"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.3",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Translasyon",
+   "yonerge": "Translasyonu sırala.",
+   "sira": [
+    "mRNA ribozoma bağlanır.",
+    "Başlangıç kodonu okunur.",
+    "tRNA’lar amino asitleri getirir.",
+    "Bitiş kodonunda protein serbest kalır."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kodon",
+   "metin": "mRNA’daki üç nükleotitlik şifreye [kodon] denir."
+  },
+  {
+   "kazanim": "BİY.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Başlangıç",
+   "metin": "Başlangıç kodonu [AUG] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.12.2.3",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Transkripsiyon",
+   "metin": "DNA’dan mRNA sentezine [transkripsiyon|yazılma] denir."
+  },
+  {
+   "kazanim": "BİY.12.2.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Değişiklik",
+   "ciftler": [
+    "Gen mutasyonu = Nükleotit dizisindeki değişiklik",
+    "Kromozom mutasyonu = Kromozom yapı ya da sayı değişikliği",
+    "Modifikasyon = Kalıtsal olmayan çevresel değişiklik",
+    "Mutajen = Mutasyona yol açan etken"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.4",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Orak hücre anemisi = Tek nükleotit değişimi",
+    "Albinizm = Pigment geni mutasyonu",
+    "Güneşte bronzlaşma = Modifikasyon",
+    "UV ışınları = Mutajen"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Etki",
+   "yonerge": "Bir nokta mutasyonunun etkisini sırala.",
+   "sira": [
+    "DNA’da bir nükleotit değişir.",
+    "mRNA’daki kodon değişir.",
+    "Farklı amino asit eklenir.",
+    "Protein işlevi değişebilir."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.4",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Eleştirel",
+   "yonerge": "Mutasyonların canlıya etkisini değerlendirmeyi sırala.",
+   "sira": [
+    "Mutasyonun türünü belirle.",
+    "Üreme hücresinde mi vücut hücresinde mi olduğuna bak.",
+    "Etkisinin zararlı, nötr ya da yararlı olabileceğini düşün.",
+    "Evrimsel önemini tartış."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Mutasyon",
+   "metin": "Kalıtsal yapıdaki kalıcı değişikliğe [mutasyon] denir."
+  },
+  {
+   "kazanim": "BİY.12.2.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Modifikasyon",
+   "metin": "Kalıtsal olmayan çevresel değişikliğe [modifikasyon] denir."
+  },
+  {
+   "kazanim": "BİY.12.2.4",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kalıtım",
+   "metin": "Yalnızca üreme hücrelerindeki mutasyonlar yavrulara [aktarılır|geçer]."
+  },
+  {
+   "kazanim": "BİY.12.2.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Mendel",
+   "ciftler": [
+    "Baskın alel = Büyük harfle gösterilir",
+    "Çekinik alel = Küçük harfle gösterilir",
+    "Homozigot = Aynı iki alel",
+    "Heterozigot = Farklı iki alel"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.5",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Çaprazlama",
+   "ciftler": [
+    "Aa × Aa = 3 baskın, 1 çekinik fenotip",
+    "AA × aa = Tümü Aa",
+    "Aa × aa = Yarısı baskın, yarısı çekinik",
+    "AA × Aa = Tümü baskın fenotip"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Punnett",
+   "yonerge": "Aa × Aa çaprazlamasını Punnett karesiyle çözmeyi sırala.",
+   "sira": [
+    "Gametleri belirle: A ve a",
+    "Kareyi çiz.",
+    "Hücreleri doldur: AA, Aa, Aa, aa",
+    "Oranları yaz: 1:2:1 genotip, 3:1 fenotip"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.5",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Test",
+   "yonerge": "Baskın fenotipli bireyin genotipini test çaprazlamasıyla bulmayı sırala.",
+   "sira": [
+    "Bireyi çekinik homozigotla çaprazla.",
+    "Yavruların fenotiplerini say.",
+    "Hepsi baskınsa birey homozigottur.",
+    "Yarısı çekinikse heterozigottur."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Heterozigot",
+   "metin": "Farklı iki alel taşıyan bireye [heterozigot] denir."
+  },
+  {
+   "kazanim": "BİY.12.2.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Oran",
+   "metin": "Aa × Aa çaprazlamasında fenotip oranı [3:1] olur."
+  },
+  {
+   "kazanim": "BİY.12.2.5",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Test",
+   "metin": "Genotipi bilinmeyen bireyi çekinik homozigotla çaprazlamaya [test] çaprazlaması denir."
+  },
+  {
+   "kazanim": "BİY.12.2.5",
+   "sinif": 12,
+   "tur": "STEPS",
+   "baslik": "Olasılık",
+   "problem": "Aa × Aa çaprazlamasında çekinik fenotipli yavru olasılığı yüzde kaçtır?",
+   "adimlar": [
+    "aa olasılığı kaçta birdir? (1/x biçiminde x) = 4",
+    "100 ÷ 4 = 25"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kalıtım",
+   "ciftler": [
+    "Eş baskınlık = İki alel de fenotipte görülür",
+    "Çok alellilik = Bir gen için ikiden fazla alel",
+    "Kan grupları = Çok alellilik örneği",
+    "AB kan grubu = Eş baskınlık örneği"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.6",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Kan grubu",
+   "ciftler": [
+    "AA ya da A0 = A grubu",
+    "BB ya da B0 = B grubu",
+    "AB = AB grubu",
+    "00 = 0 grubu"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Kan",
+   "yonerge": "A0 × B0 çaprazlamasının olası kan gruplarını sırala.",
+   "sira": [
+    "AB",
+    "A0 (A grubu)",
+    "B0 (B grubu)",
+    "00 (0 grubu)"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.6",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Kan grubu belirleme etkinliğini sırala.",
+   "sira": [
+    "Simüle kan örneklerini hazırla.",
+    "Anti-A ve anti-B serumlarını damlat.",
+    "Çökelme olup olmadığını gözle.",
+    "Kan grubunu belirle."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Eş baskın",
+   "metin": "İki alelin de fenotipte birlikte görülmesine [eş baskınlık|eşbaskınlık] denir."
+  },
+  {
+   "kazanim": "BİY.12.2.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Alel",
+   "metin": "ABO kan grubu sisteminde [3|üç] alel bulunur."
+  },
+  {
+   "kazanim": "BİY.12.2.6",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "0",
+   "metin": "0 kan grubunun genotipi [00] olur."
+  },
+  {
+   "kazanim": "BİY.12.2.7",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Eşeye bağlı",
+   "ciftler": [
+    "X’e bağlı çekinik = Erkeklerde daha sık",
+    "Renk körlüğü = Kırmızı-yeşil ayırt edememe",
+    "Hemofili = Kanın pıhtılaşmaması",
+    "Taşıyıcı kadın = XᴬXᵃ"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.7",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Olasılık",
+   "ciftler": [
+    "Taşıyıcı anne, sağlıklı baba = Oğulların yarısı hasta olabilir",
+    "Taşıyıcı anne, sağlıklı baba (kızlar) = Kızların yarısı taşıyıcı",
+    "Hasta baba, sağlıklı anne (oğullar) = Oğullar sağlıklı",
+    "Hasta baba (kızlar) = Kızların hepsi taşıyıcı"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.7",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Eşeye bağlı kalıtıma ulaşmayı sırala.",
+   "sira": [
+    "Soy ağacında hastalığın erkeklerde sık görüldüğünü fark et.",
+    "Babadan oğula geçmediğini gör.",
+    "Genin X kromozomunda olduğunu öner.",
+    "Çaprazlamalarla doğrula."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.7",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Soy",
+   "yonerge": "Renk körlüğünün aileden geçişini sırala.",
+   "sira": [
+    "Anne taşıyıcıdır.",
+    "X kromozomunu oğluna verir.",
+    "Oğulda tek X olduğu için hastalık görülür.",
+    "Kızlarda iki X olduğu için çoğunlukla taşıyıcı kalır."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Erkek",
+   "metin": "X’e bağlı çekinik hastalıklar [erkeklerde|erkek] daha sık görülür."
+  },
+  {
+   "kazanim": "BİY.12.2.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Hemofili",
+   "metin": "Kanın pıhtılaşmadığı kalıtsal hastalık [hemofili] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.12.2.7",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Taşıyıcı",
+   "metin": "Geni taşıyan ama hastalığı göstermeyen bireye [taşıyıcı] denir."
+  },
+  {
+   "kazanim": "BİY.12.2.8",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Genetik test",
+   "ciftler": [
+    "Taşıyıcılık testi = Çekinik hastalık genini taşıma",
+    "Yenidoğan taraması = Erken teşhis",
+    "Akraba evliliği = Çekinik hastalık riskini artırır",
+    "Genetik danışman = Riskleri açıklayan uzman"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.8",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Önem",
+   "ciftler": [
+    "Erken teşhis = Tedavi şansını artırır",
+    "Bilinçli karar = Ailelerin planlaması",
+    "Gizlilik = Genetik verilerin korunması",
+    "Etik = Ayrımcılığın önlenmesi"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.8",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Danışmanlık",
+   "yonerge": "Genetik danışmanlık sürecini sırala.",
+   "sira": [
+    "Aile öyküsü alınır.",
+    "Gerekli testler önerilir.",
+    "Sonuçlar açıklanır.",
+    "Aile bilinçli kararını verir."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.8",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Tarama",
+   "yonerge": "Yenidoğan topuk kanı taramasını sırala.",
+   "sira": [
+    "Bebeğin topuğundan birkaç damla kan alınır.",
+    "Kart laboratuvara gönderilir.",
+    "Kalıtsal metabolik hastalıklar taranır.",
+    "Risk varsa erken tedavi başlar."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Akraba",
+   "metin": "Akraba evlilikleri çekinik kalıtsal hastalık [riskini|risk] artırır."
+  },
+  {
+   "kazanim": "BİY.12.2.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Topuk",
+   "metin": "Yenidoğanlarda topuk [kanı] ile tarama yapılır."
+  },
+  {
+   "kazanim": "BİY.12.2.8",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Gizlilik",
+   "metin": "Genetik veriler kişisel veridir ve [gizliliği|gizlilik] korunmalıdır."
+  },
+  {
+   "kazanim": "BİY.12.2.9",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Biyoteknoloji",
+   "ciftler": [
+    "Gen aktarımı = Bir canlıya başka canlının genini eklemek",
+    "İnsülin üretimi = Bakteriye insan geni aktarılarak",
+    "PCR = DNA çoğaltma",
+    "Kök hücre = Farklı hücrelere dönüşebilen hücre"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.9",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Alan",
+   "ciftler": [
+    "Tıp = Aşı ve ilaç üretimi",
+    "Tarım = Zararlıya dayanıklı bitkiler",
+    "Adli bilim = DNA parmak izi",
+    "Çevre = Petrol yiyen bakteriler"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.9",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "İnsülin",
+   "yonerge": "Bakteriyle insülin üretimini sırala.",
+   "sira": [
+    "İnsülin geni insan DNA’sından kesilir.",
+    "Plazmite eklenir.",
+    "Plazmit bakteriye aktarılır.",
+    "Bakteri çoğalıp insülin üretir."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.9",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Biyoteknoloji uygulamaları hakkında bilgi toplamayı sırala.",
+   "sira": [
+    "Bir uygulama alanı seç.",
+    "Kullanılan yöntemi araştır.",
+    "Faydalarını listele.",
+    "Riskleri ve tartışmaları not et."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "PCR",
+   "metin": "DNA’yı laboratuvarda çoğaltma yöntemine [PCR] denir."
+  },
+  {
+   "kazanim": "BİY.12.2.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Plazmit",
+   "metin": "Bakterilerde gen aktarımında kullanılan halkasal DNA’ya [plazmit] denir."
+  },
+  {
+   "kazanim": "BİY.12.2.9",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Kök",
+   "metin": "Farklı hücre türlerine dönüşebilen hücrelere [kök] hücre denir."
+  },
+  {
+   "kazanim": "BİY.12.2.10",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Etik",
+   "ciftler": [
+    "GDO = Genetiği değiştirilmiş organizma",
+    "Klonlama = Genetik kopya üretimi",
+    "Gen düzenleme = DNA’nın hedefli değiştirilmesi",
+    "Biyogüvenlik = Riskleri önleyen kurallar"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.10",
+   "sinif": 12,
+   "tur": "PAIRS",
+   "baslik": "Tartışma",
+   "ciftler": [
+    "Fayda = Hastalık tedavisi ve verim artışı",
+    "Risk = Ekosisteme beklenmeyen etki",
+    "Adalet = Teknolojiye eşit erişim",
+    "Gizlilik = Genetik verilerin korunması"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.10",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Eleştirel",
+   "yonerge": "Bir biyoteknoloji uygulamasının etik boyutunu değerlendirmeyi sırala.",
+   "sira": [
+    "Uygulamayı tanımla.",
+    "Faydalarını listele.",
+    "Risklerini ve etik sorunlarını listele.",
+    "Farklı görüşleri dengeleyerek gerekçeli görüş yaz."
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.10",
+   "sinif": 12,
+   "tur": "SEQUENCE",
+   "baslik": "Karar",
+   "yonerge": "Etik kararda dikkate alınacakları sırala.",
+   "sira": [
+    "Bilimsel kanıt",
+    "Canlılara ve çevreye etkisi",
+    "Toplumun farklı kesimlerine etkisi",
+    "Yasal düzenlemeler"
+   ]
+  },
+  {
+   "kazanim": "BİY.12.2.10",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "GDO",
+   "metin": "Genetiği değiştirilmiş organizmaların kısaltması [GDO] olarak bilinir."
+  },
+  {
+   "kazanim": "BİY.12.2.10",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Klon",
+   "metin": "Genetik olarak aynı kopya üretimine [klonlama] denir."
+  },
+  {
+   "kazanim": "BİY.12.2.10",
+   "sinif": 12,
+   "tur": "CLOZE",
+   "baslik": "Biyogüvenlik",
+   "metin": "Biyoteknoloji risklerini önleyen kurallara [biyogüvenlik] denir."
+  }
+ ]
+}

@@ -1,0 +1,1296 @@
+{
+ "paket": "6. sınıf Din Kültürü ve Ahlak Bilgisi · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "DKAB.6.1.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Peygamber",
+   "ciftler": [
+    "Hz. Âdem = İlk insan ve ilk peygamber",
+    "Hz. Nuh = Tufan ve gemi",
+    "Hz. İbrahim = Kâbe’yi oğluyla inşa etti",
+    "Hz. Muhammed = Son peygamber"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Rehberlik",
+   "ciftler": [
+    "Doğru yolu göstermek = Peygamberin görevi",
+    "İyiliği emretmek = İnsanları iyiliğe çağırmak",
+    "Örnek olmak = Vahyi yaşayarak göstermek",
+    "Müjdelemek ve uyarmak = Peygamberin iki yönü"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Peygamberlerin gönderiliş amacına ilişkin bilgi toplamayı sırala.",
+   "sira": [
+    "Konu ile ilgili ayetleri bul.",
+    "Peygamberlerin görevlerini listele.",
+    "Örnek kıssalar seç.",
+    "Bilgileri bir sunumda topla."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Ulul azm",
+   "yonerge": "Ulul azm peygamberleri tarih sırasına koy.",
+   "sira": [
+    "Hz. Nuh",
+    "Hz. İbrahim",
+    "Hz. Musa",
+    "Hz. İsa",
+    "Hz. Muhammed"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Rehber",
+   "metin": "Peygamberler insanlara doğru yolu gösteren [rehberlerdir|rehber] olarak gönderilmiştir."
+  },
+  {
+   "kazanim": "DKAB.6.1.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Son",
+   "metin": "Peygamberlik Hz. Muhammed ile [sona ermiştir|sona erdi|son buldu]."
+  },
+  {
+   "kazanim": "DKAB.6.1.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kâbe",
+   "metin": "Kâbe’yi oğlu Hz. İsmail ile inşa eden peygamber Hz. [İbrahim] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.6.1.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Mesaj",
+   "ciftler": [
+    "Tevhit = Allah’ın birliğine inanmak",
+    "Ahiret = Öldükten sonra diriliş",
+    "Ahlak = Güzel davranışlar",
+    "Adalet = Haksızlıktan kaçınmak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Vahiy yolu",
+   "ciftler": [
+    "Cebrail aracılığıyla = Vahyin en yaygın yolu",
+    "Sadık rüya = Doğru çıkan rüya",
+    "Perde arkasından = Hz. Musa ile konuşma",
+    "Kalbe ilham = Kalbe doğan bilgi"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Yapılandırma",
+   "yonerge": "Vahyin mesajlarını yapılandırmanın adımlarını sırala.",
+   "sira": [
+    "Örnek ayetler seç.",
+    "Her ayetin mesajını yaz.",
+    "Mesajları inanç, ibadet ve ahlak olarak grupla.",
+    "Bir kavram haritası oluştur."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Vahiy",
+   "yonerge": "Vahyin insanlara ulaşmasını sırala.",
+   "sira": [
+    "Allah vahyi bildirir.",
+    "Cebrail peygambere iletir.",
+    "Peygamber insanlara tebliğ eder.",
+    "İnsanlar vahiyle yollarını bulur."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Cebrail",
+   "metin": "Vahiy meleği [Cebrail] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.6.1.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Ortak",
+   "metin": "Bütün peygamberlerin ortak mesajı [tevhit|tevhid] olmuştur."
+  },
+  {
+   "kazanim": "DKAB.6.1.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Vahiy",
+   "metin": "Allah’ın peygamberlerine bildirdiği bilgiye [vahiy] denir."
+  },
+  {
+   "kazanim": "DKAB.6.1.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Kitap",
+   "ciftler": [
+    "Tevrat = Hz. Musa’ya",
+    "Zebur = Hz. Davud’a",
+    "İncil = Hz. İsa’ya",
+    "Kur’an-ı Kerim = Hz. Muhammed’e"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Sahife",
+   "ciftler": [
+    "Sahife = Küçük kitapçık",
+    "Hz. Âdem = 10 sahife",
+    "Hz. İdris = 30 sahife",
+    "Hz. Şit = 50 sahife"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "İlahi kitapları indiriliş sırasına koy.",
+   "sira": [
+    "Tevrat",
+    "Zebur",
+    "İncil",
+    "Kur’an-ı Kerim"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Çözümleme",
+   "yonerge": "İlahi kitaplarla ilgili bilgileri çözümlemeyi sırala.",
+   "sira": [
+    "Kitapları ve peygamberlerini listele.",
+    "Ortak mesajlarını bul.",
+    "Kur’an’ın son kitap olduğunu belirt.",
+    "Kur’an’ın korunmuşluğunu açıkla."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Zebur",
+   "metin": "Zebur Hz. [Davud’a|Davud] indirilmiştir."
+  },
+  {
+   "kazanim": "DKAB.6.1.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Dört",
+   "metin": "Dört büyük ilahi kitabın sonuncusu [Kur’an-ı Kerim|Kuran-ı Kerim|Kur’an] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.6.1.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Sahife",
+   "metin": "Peygamberlere indirilen küçük kitapçıklara [sahife] denir."
+  },
+  {
+   "kazanim": "DKAB.6.1.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Felak",
+   "ciftler": [
+    "Kul eûzü bi-rabbi’l-felak = De ki: Sabahın Rabbine sığınırım",
+    "Min şerri mâ halak = Yarattığı şeylerin şerrinden",
+    "Ve min şerri ğâsikın izâ vekab = Karanlığı çöktüğünde gecenin şerrinden",
+    "Ve min şerri hâsidin izâ hased = Haset ettiğinde hasetçinin şerrinden"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Felak = Sabah, aydınlık",
+    "Ayet sayısı = 5",
+    "Muavvizeteyn = Felak ve Nâs sureleri",
+    "Haset = Kıskançlık"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Felak suresinin anlamını sırala.",
+   "sira": [
+    "De ki: Sabahın Rabbine sığınırım.",
+    "Yarattığı şeylerin şerrinden.",
+    "Karanlığı çöktüğünde gecenin şerrinden.",
+    "Düğümlere üfleyenlerin şerrinden.",
+    "Haset ettiğinde hasetçinin şerrinden."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Felak suresini okuma sırasına göre düzenle.",
+   "sira": [
+    "Kul eûzü bi-rabbi’l-felak",
+    "Min şerri mâ halak",
+    "Ve min şerri ğâsikın izâ vekab",
+    "Ve min şerri’n-neffâsâti fi’l-ukad",
+    "Ve min şerri hâsidin izâ hased"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.1.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Ayet",
+   "metin": "Felak suresi [5|beş] ayettir."
+  },
+  {
+   "kazanim": "DKAB.6.1.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Anlam",
+   "metin": "\"Felak\" kelimesi [sabah|aydınlık] anlamına gelir."
+  },
+  {
+   "kazanim": "DKAB.6.1.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Sığınma",
+   "metin": "Felak suresi Allah’a [sığınmayı|sığınma] öğütler."
+  },
+  {
+   "kazanim": "DKAB.6.2.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Ramazan",
+   "ciftler": [
+    "Oruç = Ramazan ayında tutulur",
+    "Kadir Gecesi = Kur’an’ın indirilmeye başlandığı gece",
+    "Teravih = Ramazan’a özgü namaz",
+    "Mukabele = Kur’an’ı karşılıklı okuma"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Gelenek",
+   "ciftler": [
+    "Sahur = Güneş doğmadan önceki yemek",
+    "İftar = Akşam orucun açılması",
+    "Ramazan davulu = Sahura kaldırma",
+    "Hatim = Kur’an’ı baştan sona okuma"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Gün",
+   "yonerge": "Ramazanda bir günü sırala.",
+   "sira": [
+    "Sahura kalkılır.",
+    "İmsak vaktinde oruca başlanır.",
+    "Gün boyu oruç tutulur.",
+    "Akşam ezanıyla iftar edilir.",
+    "Teravih namazı kılınır."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Ay",
+   "yonerge": "Ramazan’la ilgili önemli günleri sırala.",
+   "sira": [
+    "Ramazan’ın ilk günü",
+    "Kadir Gecesi",
+    "Arefe",
+    "Ramazan Bayramı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kur’an",
+   "metin": "Ramazan, Kur’an’ın [indirilmeye|indirildiği] başlandığı aydır."
+  },
+  {
+   "kazanim": "DKAB.6.2.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Teravih",
+   "metin": "Ramazan gecelerinde kılınan namaza [teravih] denir."
+  },
+  {
+   "kazanim": "DKAB.6.2.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Mukabele",
+   "metin": "Ramazan’da Kur’an’ın karşılıklı okunmasına [mukabele] denir."
+  },
+  {
+   "kazanim": "DKAB.6.2.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Oruç",
+   "ciftler": [
+    "İmsak = Orucun başladığı vakit",
+    "İftar = Orucun açılması",
+    "Niyet = Oruca kalben karar vermek",
+    "Kaza orucu = Tutulamayan orucun sonradan tutulması"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Tür",
+   "ciftler": [
+    "Farz oruç = Ramazan orucu",
+    "Nafile oruç = Gönüllü tutulan oruç",
+    "Kefaret = Bilerek bozulan orucun cezası",
+    "Fidye = Oruç tutamayan yaşlı ya da hastanın vermesi"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Muafiyet",
+   "yonerge": "Oruç tutması gerekmeyenleri ve sonrasını sırala.",
+   "sira": [
+    "Hasta ya da yolcu olur.",
+    "O gün oruç tutmaz.",
+    "İyileşince ya da dönünce kaza eder.",
+    "Kalıcı hastalıkta fidye verir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Oruç hakkında bilgi toplamanın adımlarını sırala.",
+   "sira": [
+    "Orucun tanımını öğren.",
+    "Kimlere farz olduğunu araştır.",
+    "Orucu bozan durumları listele.",
+    "Bilgileri bir broşürde topla."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "İmsak",
+   "metin": "Orucun başladığı vakte [imsak] denir."
+  },
+  {
+   "kazanim": "DKAB.6.2.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kaza",
+   "metin": "Tutulamayan orucun sonradan tutulmasına [kaza] orucu denir."
+  },
+  {
+   "kazanim": "DKAB.6.2.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Fidye",
+   "metin": "Oruç tutamayan kalıcı hastanın verdiği bedele [fidye] denir."
+  },
+  {
+   "kazanim": "DKAB.6.2.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Kazanım",
+   "ciftler": [
+    "Sabır = Açlık ve susuzluğa dayanmak",
+    "Empati = Açların hâlini anlamak",
+    "İrade = Nefsini kontrol etmek",
+    "Paylaşma = İftar sofralarında birlik"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Bireysel = İradeyi güçlendirir",
+    "Toplumsal = Yardımlaşmayı artırır",
+    "Sağlık = Ölçülü beslenme alışkanlığı",
+    "Manevi = Allah’a yakınlık"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Yapılandırma",
+   "yonerge": "Orucun kazandırdıklarını yapılandırmayı sırala.",
+   "sira": [
+    "Orucun insana etkilerini listele.",
+    "Bireysel ve toplumsal olarak grupla.",
+    "Her birine örnek ver.",
+    "Bir kavram haritası çiz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Empati",
+   "yonerge": "Orucun empati duygusunu nasıl geliştirdiğini sırala.",
+   "sira": [
+    "Gün boyu aç kalırız.",
+    "Açlığı hissederiz.",
+    "İhtiyaç sahiplerini düşünürüz.",
+    "Onlara yardım etmek isteriz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "İrade",
+   "metin": "Oruç, nefsine hâkim olarak [iradeyi|irade] güçlendirir."
+  },
+  {
+   "kazanim": "DKAB.6.2.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Empati",
+   "metin": "Oruç tutan kişi açların hâlini anlayarak [empati] kurar."
+  },
+  {
+   "kazanim": "DKAB.6.2.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Sabır",
+   "metin": "Oruç insana [sabrı|sabır] öğretir."
+  },
+  {
+   "kazanim": "DKAB.6.2.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "İftar duası",
+   "ciftler": [
+    "Allâhümme leke sumtü = Allah’ım! Senin rızan için oruç tuttum",
+    "Ve bike âmentü = Sana inandım",
+    "Ve aleyke tevekkeltü = Sana güvendim",
+    "Ve alâ rızkıke eftartü = Senin rızkınla orucumu açtım"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "İftar = Orucu açmak",
+    "Hurma = Peygamberimizin iftarda tercih ettiği yiyecek",
+    "Su = Hurma yoksa ilk tercih",
+    "Dua = İftarda kabul edilen dualardan"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "İftar duasının anlamını sırala.",
+   "sira": [
+    "Allah’ım! Senin rızan için oruç tuttum.",
+    "Sana inandım.",
+    "Sana güvendim.",
+    "Senin rızkınla orucumu açtım."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "İftar",
+   "yonerge": "İftar anını sırala.",
+   "sira": [
+    "Akşam ezanı okunur.",
+    "İftar duası okunur.",
+    "Hurma ya da su ile oruç açılır.",
+    "Akşam namazı kılınır."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.2.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Rızık",
+   "metin": "İftar duasında \"Senin [rızkınla|rızkın] orucumu açtım.\" denir."
+  },
+  {
+   "kazanim": "DKAB.6.2.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Hurma",
+   "metin": "Peygamberimiz orucunu genellikle [hurma] ile açardı."
+  },
+  {
+   "kazanim": "DKAB.6.2.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Güven",
+   "metin": "\"Ve aleyke tevekkeltü\" ifadesi \"Sana [güvendim|tevekkül ettim]\" demektir."
+  },
+  {
+   "kazanim": "DKAB.6.3.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Doğruluk",
+   "ciftler": [
+    "Sıdk = Doğruluk",
+    "Kizb = Yalan",
+    "el-Emin = Peygamberimizin güvenilir lakabı",
+    "Şahitlik = Doğru tanıklık"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Durum",
+   "ciftler": [
+    "Yanlışını kabul etmek = Doğru sözlülük",
+    "Abartmak = Gerçeği çarpıtmak",
+    "Söz vermek ve tutmak = Güvenilirlik",
+    "Dedikodu = Doğrulukla bağdaşmaz"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Hayat",
+   "yonerge": "Hata yaptığında doğru sözlü davranmanın adımlarını sırala.",
+   "sira": [
+    "Hatayı fark et.",
+    "Doğrusunu söyle.",
+    "Özür dile.",
+    "Hatanı düzeltmeye çalış."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Güven",
+   "yonerge": "Doğru sözlülüğün sonuçlarını sırala.",
+   "sira": [
+    "Doğru söylerim.",
+    "İnsanlar bana güvenir.",
+    "İlişkilerim güçlenir.",
+    "Toplumda huzur artar."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Emin",
+   "metin": "Doğruluğu nedeniyle Peygamberimize \"[el-Emin|Emin]\" denirdi."
+  },
+  {
+   "kazanim": "DKAB.6.3.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Sıdk",
+   "metin": "Doğruluğa [sıdk] denir."
+  },
+  {
+   "kazanim": "DKAB.6.3.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Yalan",
+   "metin": "Gerçeğe aykırı söze [yalan] denir."
+  },
+  {
+   "kazanim": "DKAB.6.3.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Merhamet",
+   "ciftler": [
+    "Hayvanlara merhamet = Susuz köpeğe su vermek",
+    "Yaşlılara merhamet = Yardım etmek",
+    "Yetimlere merhamet = Başlarını okşamak",
+    "Doğaya merhamet = Ağaçları korumak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Söz",
+   "ciftler": [
+    "\"Merhamet etmeyene merhamet olunmaz.\" = Hadis",
+    "Rahman = Allah’ın merhamet sıfatı",
+    "Şefkat = Sevgiyle koruma",
+    "Acıma = Merhametin bir yönü"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Yorum",
+   "yonerge": "Merhametin günlük hayattaki yansımasını sırala.",
+   "sira": [
+    "Birinin sıkıntısını fark ederim.",
+    "Kendimi onun yerine koyarım.",
+    "Yardım etmek isterim.",
+    "Harekete geçerim."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Kıssa",
+   "yonerge": "Susamış köpeğe su veren adamın kıssasını sırala.",
+   "sira": [
+    "Adam yolda susadı.",
+    "Kuyudan su içti.",
+    "Susamış bir köpek gördü.",
+    "Ayakkabısıyla su çıkarıp köpeğe içirdi."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Merhamet",
+   "metin": "\"[Merhamet] etmeyene merhamet olunmaz.\""
+  },
+  {
+   "kazanim": "DKAB.6.3.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Rahman",
+   "metin": "Allah’ın her şeyi kuşatan merhamet ismi [Rahman] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.6.3.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Şefkat",
+   "metin": "Sevgi ve koruma duygusuna [şefkat] denir."
+  },
+  {
+   "kazanim": "DKAB.6.3.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Adap",
+   "ciftler": [
+    "Selamlaşma = Karşılaşınca selam vermek",
+    "Sofra adabı = Besmeleyle başlamak",
+    "Konuşma adabı = Sözü kesmemek",
+    "Ziyaret adabı = Önceden haber vermek"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Nezaket",
+   "ciftler": [
+    "Teşekkür etmek = Minnet bildirmek",
+    "Özür dilemek = Hatayı kabul etmek",
+    "Lütfen demek = Kibarca istemek",
+    "Yer vermek = Yaşlıya, hastaya oturacak yer açmak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Ziyaret",
+   "yonerge": "Ziyaret adabını sırala.",
+   "sira": [
+    "Önceden haber ver.",
+    "Kapıyı çal ve selam ver.",
+    "Kısa ve uygun süre otur.",
+    "Teşekkür ederek ayrıl."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Sofra",
+   "yonerge": "Sofra adabını sırala.",
+   "sira": [
+    "Ellerini yıka.",
+    "Besmele ile başla.",
+    "Önünden ve ölçülü ye.",
+    "Şükrederek kalk."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Adap",
+   "metin": "Toplumun benimsediği davranış kurallarına [adap] denir."
+  },
+  {
+   "kazanim": "DKAB.6.3.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Nezaket",
+   "metin": "İnce ve kibar davranışa [nezaket] denir."
+  },
+  {
+   "kazanim": "DKAB.6.3.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Selam",
+   "metin": "Karşılaşan iki kişiden biri önce [selam] verir."
+  },
+  {
+   "kazanim": "DKAB.6.3.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Vatan",
+   "ciftler": [
+    "Vatan = Üzerinde yaşadığımız topraklar",
+    "Şehit = Vatan uğruna canını veren",
+    "Gazi = Vatan savunmasında yaralanıp sağ kalan",
+    "Bayrak = Bağımsızlığın sembolü"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Sevgi",
+   "ciftler": [
+    "Kamu malını korumak = Vatan sevgisi",
+    "Çevreyi temiz tutmak = Vatana sahip çıkmak",
+    "Çalışkan olmak = Vatana katkı",
+    "Kültürünü yaşatmak = Millî değerleri korumak"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Çıkarım",
+   "yonerge": "Vatan sevgisinin önemine dair çıkarım yapmayı sırala.",
+   "sira": [
+    "Vatanın bize sağladıklarını düşün.",
+    "Vatanı kaybetmenin sonuçlarını düşün.",
+    "Vatanı korumanın yollarını listele.",
+    "Sorumluluğun hakkında çıkarım yap."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Davranış",
+   "yonerge": "Vatan sevgisini gösteren davranışları evden ülkeye sırala.",
+   "sira": [
+    "Evimizi temiz tutarız.",
+    "Okulumuzun eşyalarını koruruz.",
+    "Şehrimizin parklarına sahip çıkarız.",
+    "Ülkemizin kalkınmasına katkı sağlarız."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Şehit",
+   "metin": "Vatanı uğruna canını veren kişiye [şehit] denir."
+  },
+  {
+   "kazanim": "DKAB.6.3.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Gazi",
+   "metin": "Vatan savunmasında yaralanıp sağ kalan kişiye [gazi] denir."
+  },
+  {
+   "kazanim": "DKAB.6.3.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kamu",
+   "metin": "Kamu [malını|malı] korumak vatan sevgisinin göstergesidir."
+  },
+  {
+   "kazanim": "DKAB.6.3.5",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Kunut 1",
+   "ciftler": [
+    "Allâhümme innâ neste‘înüke = Allah’ım! Senden yardım isteriz",
+    "Ve nestağfirüke = Bağışlanma dileriz",
+    "Ve nestehdîke = Hidayet isteriz",
+    "Ve nü’minü bike = Sana inanırız"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.5",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Kunut duaları = Vitir namazında okunur",
+    "Vitir = Yatsıdan sonra kılınan namaz",
+    "Rekât = Üçüncü rekâtta okunur",
+    "Sayı = İki kunut duası vardır"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.5",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Kunut 1 duasının anlamının başlangıcını sırala.",
+   "sira": [
+    "Allah’ım! Senden yardım isteriz.",
+    "Bağışlanma dileriz.",
+    "Hidayet isteriz.",
+    "Sana inanırız.",
+    "Sana tövbe ederiz.",
+    "Sana güveniriz."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.5",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Vitir",
+   "yonerge": "Vitir namazının üçüncü rekâtını sırala.",
+   "sira": [
+    "Fatiha ve zamm-ı sure okunur.",
+    "Tekbir alınıp eller kaldırılır.",
+    "Kunut duaları okunur.",
+    "Rükûya gidilir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.3.5",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Vitir",
+   "metin": "Kunut duaları [vitir] namazında okunur."
+  },
+  {
+   "kazanim": "DKAB.6.3.5",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Rekât",
+   "metin": "Kunut duaları vitirin [üçüncü|3.] rekâtında okunur."
+  },
+  {
+   "kazanim": "DKAB.6.3.5",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Sayı",
+   "metin": "[İki|2] kunut duası vardır."
+  },
+  {
+   "kazanim": "DKAB.6.4.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Çevre",
+   "ciftler": [
+    "Mekke = Peygamberimizin doğduğu şehir",
+    "Kâbe = Mekke’nin merkezindeki kutsal yapı",
+    "Kureyş = Peygamberimizin kabilesi",
+    "Panayır = Ukaz gibi ticaret ve şiir fuarları"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Durum",
+   "ciftler": [
+    "Putperestlik = Yaygın inanç",
+    "Kan davaları = Kabileler arası çatışma",
+    "Kız çocuklarına haksızlık = Toplumsal sorun",
+    "Ticaret = Mekke’nin geçim kaynağı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Değerlendirme",
+   "yonerge": "Bir dönemi tarihsel bağlamda değerlendirmeyi sırala.",
+   "sira": [
+    "Coğrafi özellikleri incele.",
+    "Siyasi ve sosyal yapıyı belirle.",
+    "İnanç durumunu araştır.",
+    "Peygamberimizin geldiği ortamla ilişkilendir."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Doğum",
+   "yonerge": "Peygamberimizin doğumuyla ilgili olayları sırala.",
+   "sira": [
+    "Babası Abdullah vefat etti.",
+    "571 yılında Mekke’de doğdu.",
+    "Süt annesi Halime’ye verildi.",
+    "Annesi Âmine’nin yanına döndü."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Yıl",
+   "metin": "Peygamberimiz [571] yılında doğdu."
+  },
+  {
+   "kazanim": "DKAB.6.4.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kabile",
+   "metin": "Peygamberimizin kabilesi [Kureyş] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.6.4.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Cahiliye",
+   "metin": "İslam’dan önceki Arap toplumunun dönemine [Cahiliye] dönemi denir."
+  },
+  {
+   "kazanim": "DKAB.6.4.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Kişi",
+   "ciftler": [
+    "Abdullah = Babası",
+    "Âmine = Annesi",
+    "Abdülmuttalip = Dedesi",
+    "Ebu Talip = Amcası"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.2",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Olay",
+   "ciftler": [
+    "Süt annesi = Halime",
+    "Annesinin vefatı = 6 yaşında",
+    "Dedesinin vefatı = 8 yaşında",
+    "Bahira = Şam yolculuğunda karşılaştığı rahip"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Çocukluk",
+   "yonerge": "Peygamberimizin çocukluk yıllarını sırala.",
+   "sira": [
+    "Süt annesi Halime’nin yanında kaldı.",
+    "Annesi vefat etti.",
+    "Dedesi Abdülmuttalip baktı.",
+    "Amcası Ebu Talip’in yanında büyüdü."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.2",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Ticaret",
+   "yonerge": "Amcasıyla ilk Şam yolculuğunu sırala.",
+   "sira": [
+    "Amcası Ebu Talip ticarete çıktı.",
+    "Peygamberimiz de onunla gitti.",
+    "Busra’da rahip Bahira ile karşılaştılar.",
+    "Bahira amcasını uyardı."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Anne",
+   "metin": "Peygamberimizin annesi [Âmine|Amine] Hanım’dır."
+  },
+  {
+   "kazanim": "DKAB.6.4.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Süt",
+   "metin": "Peygamberimizin süt annesi [Halime] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.6.4.2",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Amca",
+   "metin": "Dedesinin ölümünden sonra Peygamberimize amcası Ebu [Talip] baktı."
+  },
+  {
+   "kazanim": "DKAB.6.4.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Gençlik",
+   "ciftler": [
+    "Hılfu’l-Fudul = Haksızlığa uğrayanları korumak için kurulan birlik",
+    "Ticaret = Dürüstlüğüyle tanındığı iş",
+    "Hz. Hatice = 25 yaşında evlendiği eşi",
+    "Hakemlik = Hacerü’l-esved’in yerine konması"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.3",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Lakap",
+   "ciftler": [
+    "el-Emin = Güvenilir",
+    "Muhammedü’l-Emin = Gençliğinde verilen ad",
+    "Dürüst tüccar = Hz. Hatice’nin güvendiği kişi",
+    "Hakem = Anlaşmazlığı çözen"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Hakem",
+   "yonerge": "Hacerü’l-esved olayını sırala.",
+   "sira": [
+    "Kâbe onarılıyordu.",
+    "Hacerü’l-esved’i kimin koyacağı tartışıldı.",
+    "Peygamberimiz hakem seçildi.",
+    "Taşı bir örtüye koyup kabile reisleriyle birlikte taşıttı."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.3",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Kronoloji",
+   "yonerge": "Peygamberimizin gençlik yıllarındaki olayları sırala.",
+   "sira": [
+    "Hılfu’l-Fudul’a katıldı.",
+    "Hz. Hatice’nin ticaret kervanını yönetti.",
+    "Hz. Hatice ile evlendi.",
+    "Hacerü’l-esved anlaşmazlığını çözdü."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Eş",
+   "metin": "Peygamberimiz Hz. [Hatice] ile evlendi."
+  },
+  {
+   "kazanim": "DKAB.6.4.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Birlik",
+   "metin": "Haksızlığa uğrayanları korumak için kurulan birliğe Hılfu’l-[Fudul|Fudûl] denir."
+  },
+  {
+   "kazanim": "DKAB.6.4.3",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Taş",
+   "metin": "Peygamberimizin hakemliğiyle yerine konulan taş Hacerü’l-[esved|esvet] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.6.4.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Fil",
+   "ciftler": [
+    "Elem tera keyfe fe‘ale rabbüke bi-ashâbi’l-fîl = Rabbinin fil sahiplerine ne yaptığını görmedin mi?",
+    "Elem yec‘al keydehüm fî tadlîl = Onların tuzaklarını boşa çıkarmadı mı?",
+    "Ve ersele aleyhim tayran ebâbîl = Üzerlerine sürü sürü kuşlar gönderdi",
+    "Fe-ce‘alehüm ke-asfin me’kûl = Onları yenik ekin yaprağı gibi yaptı"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.4",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Bilgi",
+   "ciftler": [
+    "Ebabil = Sürü sürü kuşlar",
+    "Ebrehe = Fil ordusunun komutanı",
+    "Fil Yılı = Peygamberimizin doğduğu yıl",
+    "Ayet sayısı = 5"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Anlam",
+   "yonerge": "Fil suresinin anlamını sırala.",
+   "sira": [
+    "Rabbinin fil sahiplerine ne yaptığını görmedin mi?",
+    "Onların tuzaklarını boşa çıkarmadı mı?",
+    "Üzerlerine sürü sürü kuşlar gönderdi.",
+    "Onlara pişkin çamurdan taşlar atıyorlardı.",
+    "Onları yenik ekin yaprağı gibi yaptı."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.4",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Olay",
+   "yonerge": "Fil Olayı’nı sırala.",
+   "sira": [
+    "Ebrehe Kâbe’yi yıkmak için ordu hazırladı.",
+    "Ordu fillerle Mekke’ye yaklaştı.",
+    "Ebabil kuşları taş attı.",
+    "Ordu dağıldı."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.4.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Kuş",
+   "metin": "Fil ordusuna taş atan kuşlara [Ebabil] denir."
+  },
+  {
+   "kazanim": "DKAB.6.4.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Komutan",
+   "metin": "Fil ordusunun komutanı [Ebrehe] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.6.4.4",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Ayet",
+   "metin": "Fil suresi [5|beş] ayettir."
+  },
+  {
+   "kazanim": "DKAB.6.5.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Gelenek",
+   "ciftler": [
+    "Mevlit = Peygamberimizin doğumunu anlatan eser",
+    "Kandil = Mübarek geceler",
+    "Ramazan Bayramı = Oruç ayının ardından",
+    "Kurban Bayramı = Kurban ibadetiyle kutlanır"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.5.1",
+   "sinif": 6,
+   "tur": "PAIRS",
+   "baslik": "Edebiyat ve musiki",
+   "ciftler": [
+    "Süleyman Çelebi = Vesiletü’n-Necat (Mevlid)",
+    "Yunus Emre = Tasavvufi şiirler",
+    "Naat = Peygamberimizi öven şiir",
+    "İlahi = Dinî ezgi"
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.5.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Özet",
+   "yonerge": "Dinin kültürümüzdeki izlerini özetlemenin adımlarını sırala.",
+   "sira": [
+    "Gelenekleri listele.",
+    "Edebî eserleri bul.",
+    "Musiki örneklerini dinle.",
+    "Ortak noktaları özetle."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.5.1",
+   "sinif": 6,
+   "tur": "SEQUENCE",
+   "baslik": "Edebiyat",
+   "yonerge": "Dinî edebiyat türlerini konularına göre sırala.",
+   "sira": [
+    "Tevhit: Allah’ın birliğini anlatır.",
+    "Münacat: Allah’a yakarış.",
+    "Naat: Peygamberimizi över.",
+    "Mevlit: Peygamberimizin doğumunu anlatır."
+   ]
+  },
+  {
+   "kazanim": "DKAB.6.5.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Mevlit",
+   "metin": "Mevlit’in yazarı Süleyman [Çelebi] olarak bilinir."
+  },
+  {
+   "kazanim": "DKAB.6.5.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "Naat",
+   "metin": "Peygamberimizi öven şiirlere [naat] denir."
+  },
+  {
+   "kazanim": "DKAB.6.5.1",
+   "sinif": 6,
+   "tur": "CLOZE",
+   "baslik": "İlahi",
+   "metin": "Allah sevgisini anlatan dinî ezgilere [ilahi] denir."
+  }
+ ]
+}

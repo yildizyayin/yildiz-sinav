@@ -1,0 +1,236 @@
+{
+  "id": "vstory_fb634_hayvan",
+  "outcomeCode": "FB.6.3.4",
+  "gradeLevel": 6,
+  "title": "Göletteki Değişim",
+  "summary": "Ela’nın belgeseli: Göletteki iribaşlar nereye kayboldu? Hayvanlarda üreme, büyüme ve gelişmeyi, başkalaşımı gözlemleyerek çıkarım yapıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Göletteki Değişim",
+        "media": "/video-hikaye/fb634/s1.mp4",
+        "poster": "/video-hikaye/fb634/s1.jpg",
+        "duration": 19.3,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence iribaşlar nereye gitti?",
+          "options": [
+            {
+              "id": "frog",
+              "text": "Kurbağaya dönüştüler",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "fish",
+              "text": "Balık oldular",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb634/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb634/s2a.mp4",
+        "poster": "/video-hikaye/fb634/s2a.jpg",
+        "duration": 14.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb634/s2b.mp4",
+        "poster": "/video-hikaye/fb634/s2b.jpg",
+        "duration": 14.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb634/s3.mp4",
+        "poster": "/video-hikaye/fb634/s3.jpg",
+        "duration": 32.6,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 6.4,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Kurbağanın gelişimi sırasında vücudunda büyük değişiklikler olmasına ne denir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Tomurcuklanma"
+                },
+                {
+                  "key": "B",
+                  "text": "Başkalaşım"
+                },
+                {
+                  "key": "C",
+                  "text": "Rejenerasyon"
+                },
+                {
+                  "key": "D",
+                  "text": "Çimlenme"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Başkalaşım",
+            "explain": "Bu büyük değişimlere başkalaşım denir.",
+            "voice": "/video-hikaye/fb634/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb634/ses/x-c1-a094086214a2.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 13.5,
+            "rewindTo": 6.6,
+            "kind": "SEQUENCE",
+            "prompt": "Kurbağanın gelişimini sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Bacaklı iribaş"
+                },
+                {
+                  "id": "w1",
+                  "text": "Yumurta"
+                },
+                {
+                  "id": "w4",
+                  "text": "Kurbağa"
+                },
+                {
+                  "id": "w2",
+                  "text": "İribaş"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Yumurta → İribaş → Bacaklı iribaş → Kurbağa",
+            "explain": "Yumurtadan iribaş çıkar, bacaklar oluşur, kuyruk kaybolur ve kurbağa olur.",
+            "voice": "/video-hikaye/fb634/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb634/ses/x-c2-3ad57bdd010a.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 19.9,
+            "rewindTo": 13.2,
+            "kind": "SEQUENCE",
+            "prompt": "Kelebeğin gelişimini sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Pupa"
+                },
+                {
+                  "id": "w1",
+                  "text": "Yumurta"
+                },
+                {
+                  "id": "w4",
+                  "text": "Kelebek"
+                },
+                {
+                  "id": "w2",
+                  "text": "Tırtıl"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Yumurta → Tırtıl → Pupa → Kelebek",
+            "explain": "Kelebekte yumurta, tırtıl, pupa ve ergin evreleri vardır.",
+            "voice": "/video-hikaye/fb634/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb634/ses/x-c3-84740f290259.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 31.6,
+            "rewindTo": 26.8,
+            "kind": "CHOICE",
+            "prompt": "Hangisi doğduğunda ergin hâline benzeyen bir hayvandır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kelebek"
+                },
+                {
+                  "key": "B",
+                  "text": "Kurbağa"
+                },
+                {
+                  "key": "C",
+                  "text": "Kedi"
+                },
+                {
+                  "key": "D",
+                  "text": "İpek böceği"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Kedi",
+            "explain": "Kedi yavrusu doğduğunda ergine benzer; başkalaşım geçirmez.",
+            "voice": "/video-hikaye/fb634/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb634/ses/x-c4-c9042a0ca0a3.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb634/s4.mp4",
+        "poster": "/video-hikaye/fb634/s4.jpg",
+        "duration": 27.2,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

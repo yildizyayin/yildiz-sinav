@@ -1,0 +1,10 @@
+/* Branş köşesi (1 Dec 2026) */
+.bc{border:1px solid var(--o-line,#e3e6ee);background:var(--o-surface,#fff);border-radius:16px;padding:14px 16px;margin:0 0 14px;position:relative;overflow:hidden}
+.bc::before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--o-accent,var(--primary,#3346d3))}
+.bc h2{margin:0 0 4px;font-size:16px;display:flex;align-items:center;gap:6px}
+.bc-sub{margin:0 0 8px;font-size:13px;color:var(--muted,#5d6675)}
+.bc ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.bc li p{margin:4px 0;font-size:14px;line-height:1.45}
+.bc-bar{height:6px;border-radius:999px;background:var(--o-surface2,#eef0f3);overflow:hidden}.bc-bar i{display:block;height:100%;border-radius:999px;background:var(--o-accent,var(--primary,#3346d3))}
+.bc-act{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.bc-act a{font-size:13px;font-weight:700}
+.bc-tool{margin-top:12px;padding:10px 12px;border-radius:12px;background:var(--o-on,#eef1ff)}.bc-tool p{margin:4px 0;font-size:14px}.bc-tool a{font-weight:700;font-size:13px}

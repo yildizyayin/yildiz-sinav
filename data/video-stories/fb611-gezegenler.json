@@ -1,0 +1,206 @@
+{
+  "id": "vstory_fb611_gezegen",
+  "outcomeCode": "FB.6.1.1",
+  "gradeLevel": 6,
+  "title": "Gezegen Avcıları",
+  "summary": "Nibiru Akademi bölümü: Kaan Satürn’e inmek istiyor! Gezegenleri niteliklerine göre iç ve dış gezegenler olarak sınıflandırıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Gezegen Avcıları",
+        "media": "/video-hikaye/fb611/s1.mp4",
+        "poster": "/video-hikaye/fb611/s1.jpg",
+        "duration": 20.1,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence Satürn’ün yüzeyine inip yürüyebilir miyiz?",
+          "options": [
+            {
+              "id": "no",
+              "text": "Hayır, gazdan oluşur",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "yes",
+              "text": "Evet, yürüyebiliriz",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb611/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb611/s2a.mp4",
+        "poster": "/video-hikaye/fb611/s2a.jpg",
+        "duration": 18.3,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb611/s2b.mp4",
+        "poster": "/video-hikaye/fb611/s2b.jpg",
+        "duration": 13.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb611/s3.mp4",
+        "poster": "/video-hikaye/fb611/s3.jpg",
+        "duration": 39.7,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 6.2,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Güneş sisteminde kaç gezegen vardır?",
+            "public": {
+              "unit": "gezegen"
+            },
+            "answer": {
+              "numeric": {
+                "value": 8,
+                "tolerance": 0
+              }
+            },
+            "show": "8",
+            "explain": "Güneş sisteminde sekiz gezegen vardır.",
+            "voice": "/video-hikaye/fb611/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb611/ses/x-c1-6d389222ad69.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 15.1,
+            "rewindTo": 6.4,
+            "kind": "CHOICE",
+            "prompt": "Hangisi iç gezegendir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Jüpiter"
+                },
+                {
+                  "key": "B",
+                  "text": "Mars"
+                },
+                {
+                  "key": "C",
+                  "text": "Satürn"
+                },
+                {
+                  "key": "D",
+                  "text": "Neptün"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Mars",
+            "explain": "Merkür, Venüs, Dünya ve Mars iç gezegenlerdir; yüzeyleri kayaçtır.",
+            "voice": "/video-hikaye/fb611/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb611/ses/x-c2-c63d0ce675b4.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 23.9,
+            "rewindTo": 14.8,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Jüpiter ve Satürn gibi dış gezegenler büyüktür ve çoğunlukla [b1] yapılıdır."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "gaz"
+                  ]
+                }
+              }
+            },
+            "show": "gaz",
+            "explain": "Dış gezegenler büyüktür ve çoğunlukla gazdan oluşur.",
+            "voice": "/video-hikaye/fb611/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb611/ses/x-c3-2b2f09aa50b7.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 38.6,
+            "rewindTo": 30.4,
+            "kind": "SEQUENCE",
+            "prompt": "İç gezegenleri Güneş’e yakından uzağa doğru sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Dünya"
+                },
+                {
+                  "id": "w1",
+                  "text": "Merkür"
+                },
+                {
+                  "id": "w4",
+                  "text": "Mars"
+                },
+                {
+                  "id": "w2",
+                  "text": "Venüs"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Merkür → Venüs → Dünya → Mars",
+            "explain": "Güneş’e en yakın Merkür’dür; ardından Venüs, Dünya ve Mars gelir.",
+            "voice": "/video-hikaye/fb611/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb611/ses/x-c4-0c98e2f1982f.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb611/s4.mp4",
+        "poster": "/video-hikaye/fb611/s4.jpg",
+        "duration": 24.2,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

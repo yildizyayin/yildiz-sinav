@@ -1,0 +1,127 @@
+{
+ "id": "vstory_mat512_deplasman",
+ "outcomeCode": "MAT.5.1.2",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "Şampiyonluk Yolu 3: Deplasman Bütçesi",
+ "summary": "Kartallar deplasmana gidiyor: Kaan vlogunda takımın bütçesini soruyor, Nibiru Hoca tahtada hesaplıyor, Bulut sahada Kartal Vuruşu'nu çıkarıyor. Doğal sayılarla dört işlem gerektiren problemleri çözüyoruz.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-17",
+  "not": "bu istediğim"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro Dev Final ile aynı: Nibiru Hoca, Ela, Kaan, futbolcular Kenan Marini ve Bulut (Aras Bulut Yıldız), maskot Kuantum. Rakip takımlar, yayın, sohbet ve kullanıcı adları uydurmadır. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Deplasman Bütçesi",
+    "media": "/video-hikaye/mat512/s1.mp4",
+    "poster": "/video-hikaye/mat512/s1.jpg",
+    "duration": 143.3,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 40.2,
+      "rewindTo": 29.6,
+      "kind": "CHOICE",
+      "prompt": "22 forma (tanesi 185 TL) ve otobüs kirası (3.250 TL) için toplam kaç TL harcanır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "6.320 TL"
+        },
+        {
+         "key": "B",
+         "text": "7.320 TL"
+        },
+        {
+         "key": "C",
+         "text": "7.230 TL"
+        },
+        {
+         "key": "D",
+         "text": "4.070 TL"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "7.320 TL",
+      "explain": "22 × 185 = 4.070 TL forma; 4.070 + 3.250 = 7.320 TL toplam harcama."
+     },
+     {
+      "id": "c2",
+      "at": 59.4,
+      "rewindTo": 54.3,
+      "kind": "NUMBER",
+      "prompt": "10.000 TL'lik bütçeden 7.320 TL harcandı. Kalan parayla tanesi 450 TL olan toplardan en fazla kaç tane alınabilir?",
+      "public": {
+       "unit": "top"
+      },
+      "answer": {
+       "numeric": {
+        "value": 5,
+        "tolerance": 0
+       }
+      },
+      "show": "5 top",
+      "explain": "10.000 − 7.320 = 2.680 TL kalır; 2.680 ÷ 450 = 5, kalan 230 TL. 6 top için 2.700 TL gerekir, yetmez."
+     },
+     {
+      "id": "c3",
+      "at": 65.6,
+      "rewindTo": 60.0,
+      "kind": "NUMBER",
+      "prompt": "Kalan 2.680 TL ile 5 top alındı. 6 top alabilmek için kaç TL daha gerekirdi?",
+      "public": {
+       "unit": "TL"
+      },
+      "answer": {
+       "numeric": {
+        "value": 20,
+        "tolerance": 0
+       }
+      },
+      "show": "20 TL",
+      "explain": "6 × 450 = 2.700 TL. 2.700 − 2.680 = 20 TL eksik."
+     },
+     {
+      "id": "c4",
+      "at": 141.6,
+      "rewindTo": 131.7,
+      "kind": "NUMBER",
+      "prompt": "Gelecek deplasmanda 22 yerine 11 forma alınacak. Tanesi 185 TL ise formalara kaç TL ödenir?",
+      "public": {
+       "unit": "TL"
+      },
+      "answer": {
+       "numeric": {
+        "value": 2035,
+        "tolerance": 0
+       }
+      },
+      "show": "2.035 TL",
+      "explain": "11 × 185 = 2.035. (10 × 185 = 1.850, 1 × 185 = 185; 1.850 + 185 = 2.035.)"
+     }
+    ],
+    "end": true
+   }
+  },
+  "reactions": {
+   "right": [
+    "/video-hikaye/nibiru/right1.mp3",
+    "/video-hikaye/nibiru/right2.mp3",
+    "/video-hikaye/nibiru/right3.mp3"
+   ],
+   "second": "/video-hikaye/nibiru/second.mp3",
+   "wrong": "/video-hikaye/nibiru/wrong.mp3",
+   "reveal": "/video-hikaye/nibiru/reveal.mp3",
+   "end": "/video-hikaye/nibiru/end.mp3"
+  }
+ }
+}

@@ -1,0 +1,220 @@
+{
+  "id": "vstory_fb636_sinir",
+  "outcomeCode": "FB.6.3.6",
+  "gradeLevel": 6,
+  "title": "Vücudun Haber Ağı",
+  "summary": "Ela ile Kaan sınıfta sinir sisteminin modelini kuruyor. Beyin, omurilik ve sinirlerin görevlerini model üzerinde gözlemliyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Vücudun Haber Ağı",
+        "media": "/video-hikaye/fb636/s1.mp4",
+        "poster": "/video-hikaye/fb636/s1.jpg",
+        "duration": 20.2,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sıcak bir bardağa dokunduğunda elini hemen çekmeni sence hangi yapı yönetir?",
+          "options": [
+            {
+              "id": "spine",
+              "text": "Omurilik",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "brain",
+              "text": "Beyin düşünüp karar verir",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb636/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb636/s2a.mp4",
+        "poster": "/video-hikaye/fb636/s2a.jpg",
+        "duration": 13.6,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb636/s2b.mp4",
+        "poster": "/video-hikaye/fb636/s2b.jpg",
+        "duration": 15,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb636/s3.mp4",
+        "poster": "/video-hikaye/fb636/s3.jpg",
+        "duration": 38.1,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 6.3,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Merkezî sinir sistemini oluşturan yapılar hangileridir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kalp ve akciğer"
+                },
+                {
+                  "key": "B",
+                  "text": "Beyin ve omurilik"
+                },
+                {
+                  "key": "C",
+                  "text": "Mide ve bağırsak"
+                },
+                {
+                  "key": "D",
+                  "text": "Kas ve kemik"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Beyin ve omurilik",
+            "explain": "Merkezî sinir sistemi beyin ve omurilikten oluşur.",
+            "voice": "/video-hikaye/fb636/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb636/ses/x-c1-4fdefa37abc6.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 14.3,
+            "rewindTo": 6.5,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Elimizi sıcak bir şeyden düşünmeden çekmemize [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "refleks"
+                  ]
+                }
+              }
+            },
+            "show": "refleks",
+            "explain": "İstemsiz ve hızlı tepkilere refleks denir; omurilik yönetir.",
+            "voice": "/video-hikaye/fb636/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb636/ses/x-c2-1af423de4350.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 22.3,
+            "rewindTo": 14.0,
+            "kind": "CHOICE",
+            "prompt": "Vücudumuzdaki haberleri beyne ve beyinden organlara taşıyan yapılar hangileridir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Damarlar"
+                },
+                {
+                  "key": "B",
+                  "text": "Sinirler"
+                },
+                {
+                  "key": "C",
+                  "text": "Kemikler"
+                },
+                {
+                  "key": "D",
+                  "text": "Kaslar"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Sinirler",
+            "explain": "Sinirler haberleri taşır.",
+            "voice": "/video-hikaye/fb636/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb636/ses/x-c3-8b2c5dd9c40e.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 37.1,
+            "rewindTo": 29.2,
+            "kind": "SEQUENCE",
+            "prompt": "Refleks sırasında haberin yolunu sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Omurilik kasa komut verir."
+                },
+                {
+                  "id": "w1",
+                  "text": "Deri sıcaklığı algılar."
+                },
+                {
+                  "id": "w4",
+                  "text": "El çekilir."
+                },
+                {
+                  "id": "w2",
+                  "text": "Haber sinirle omuriliğe gider."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Deri sıcaklığı algılar. → Haber sinirle omuriliğe gider. → Omurilik kasa komut verir. → El çekilir.",
+            "explain": "Algılanan uyarı omuriliğe gider, omurilik kasa komut verir ve el çekilir.",
+            "voice": "/video-hikaye/fb636/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb636/ses/x-c4-456a3da153a5.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb636/s4.mp4",
+        "poster": "/video-hikaye/fb636/s4.jpg",
+        "duration": 23.4,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

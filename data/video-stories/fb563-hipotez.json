@@ -1,0 +1,192 @@
+{
+  "id": "vstory_fb563_hipotez",
+  "outcomeCode": "FB.5.6.3",
+  "gradeLevel": 5,
+  "title": "Parlaklığın Sırrı",
+  "summary": "Ela ile Kaan ampul parlaklığını etkileyen değişkenler hakkında hipotez kuruyor ve deneyle test ediyor. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Parlaklığın Sırrı",
+        "media": "/video-hikaye/fb563/s1.mp4",
+        "poster": "/video-hikaye/fb563/s1.jpg",
+        "duration": 21.9,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence pil sayısını artırırsak ampulün parlaklığı ne olur?",
+          "options": [
+            {
+              "id": "up",
+              "text": "Artar",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "same",
+              "text": "Değişmez",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb563/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb563/s2a.mp4",
+        "poster": "/video-hikaye/fb563/s2a.jpg",
+        "duration": 16.7,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb563/s2b.mp4",
+        "poster": "/video-hikaye/fb563/s2b.jpg",
+        "duration": 15.3,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb563/s3.mp4",
+        "poster": "/video-hikaye/fb563/s3.jpg",
+        "duration": 33.2,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.6,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Hangisi bir hipotezdir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Ampul cam bir nesnedir."
+                },
+                {
+                  "key": "B",
+                  "text": "Pil sayısı artarsa ampul daha parlak yanar."
+                },
+                {
+                  "key": "C",
+                  "text": "Devrede kablo vardır."
+                },
+                {
+                  "key": "D",
+                  "text": "Bugün hava güzel."
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Pil sayısı artarsa ampul daha parlak yanar.",
+            "explain": "Hipotez, deneyle test edilebilen bir tahmindir.",
+            "voice": "/video-hikaye/fb563/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb563/ses/x-c1-dcc96619ead3.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 18.5,
+            "rewindTo": 11.3,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Devredeki ampul sayısı artarsa ampullerin parlaklığı [b1]."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "azalır"
+                  ]
+                }
+              }
+            },
+            "show": "azalır",
+            "explain": "Aynı pille ampul sayısı artarsa ampuller daha sönük yanar.",
+            "voice": "/video-hikaye/fb563/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb563/ses/x-c2-2ed660c2b061.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 25.2,
+            "rewindTo": 18.7,
+            "kind": "NUMBER",
+            "prompt": "Bir deneyde yalnızca pil sayısını değiştirdik. Kaç değişkeni değiştirmiş olduk?",
+            "public": {
+              "unit": "değişken"
+            },
+            "answer": {
+              "numeric": {
+                "value": 1,
+                "tolerance": 0
+              }
+            },
+            "show": "1",
+            "explain": "Doğru bir deneyde her seferinde yalnızca bir değişken değiştirilir.",
+            "voice": "/video-hikaye/fb563/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb563/ses/x-c4-8b63edcbfbea.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 32.2,
+            "rewindTo": 25.4,
+            "kind": "LETTERS",
+            "prompt": "Deneyle test edilebilen bilimsel tahmine ne denir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "P",
+                "H",
+                "O",
+                "İ",
+                "T",
+                "Z",
+                "E"
+              ]
+            },
+            "answer": {
+              "word": "HİPOTEZ"
+            },
+            "show": "HİPOTEZ",
+            "explain": "Deneyle test edilebilen tahmine hipotez denir.",
+            "voice": "/video-hikaye/fb563/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb563/ses/x-c3-f48fe40e065a.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb563/s4.mp4",
+        "poster": "/video-hikaye/fb563/s4.jpg",
+        "duration": 24.1,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

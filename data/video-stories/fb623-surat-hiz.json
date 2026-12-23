@@ -1,0 +1,185 @@
+{
+  "id": "vstory_fb623_surat",
+  "outcomeCode": "FB.6.2.3",
+  "gradeLevel": 6,
+  "title": "Kim Daha Hızlı?",
+  "summary": "Okul koşusunda Ela ve Kaan yarışıyor. Sürat ile hızın farkını keşfediyoruz: biri yön ister, biri istemez! Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Kim Daha Hızlı?",
+        "media": "/video-hikaye/fb623/s1.mp4",
+        "poster": "/video-hikaye/fb623/s1.jpg",
+        "duration": 17.1,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence sürat ile hız aynı şey midir?",
+          "options": [
+            {
+              "id": "no",
+              "text": "Hayır, hız yönü de içerir",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "yes",
+              "text": "Evet, ikisi aynıdır",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb623/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb623/s2a.mp4",
+        "poster": "/video-hikaye/fb623/s2a.jpg",
+        "duration": 15.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb623/s2b.mp4",
+        "poster": "/video-hikaye/fb623/s2b.jpg",
+        "duration": 14.7,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb623/s3.mp4",
+        "poster": "/video-hikaye/fb623/s3.jpg",
+        "duration": 32.7,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 8.7,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Ela 100 metreyi 20 saniyede koşuyor. Sürati kaç m/s’dir?",
+            "public": {
+              "unit": "m/s"
+            },
+            "answer": {
+              "numeric": {
+                "value": 5,
+                "tolerance": 0
+              }
+            },
+            "show": "5",
+            "explain": "Sürat = yol ÷ zaman = 100 ÷ 20 = 5 m/s.",
+            "voice": "/video-hikaye/fb623/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb623/ses/x-c1-f52370e3d19d.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 15.5,
+            "rewindTo": 8.9,
+            "kind": "CHOICE",
+            "prompt": "Hangisi hızı tam olarak anlatır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "5 m/s"
+                },
+                {
+                  "key": "B",
+                  "text": "Saatte 60 km"
+                },
+                {
+                  "key": "C",
+                  "text": "Doğuya doğru 5 m/s"
+                },
+                {
+                  "key": "D",
+                  "text": "Çok hızlı"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Doğuya doğru 5 m/s",
+            "explain": "Hız; büyüklük ve yön birlikte verildiğinde tam anlatılır.",
+            "voice": "/video-hikaye/fb623/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb623/ses/x-c2-6948a0264e26.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 21.8,
+            "rewindTo": 15.3,
+            "kind": "NUMBER",
+            "prompt": "Kaan 90 metreyi 30 saniyede koşuyor. Sürati kaç m/s’dir?",
+            "public": {
+              "unit": "m/s"
+            },
+            "answer": {
+              "numeric": {
+                "value": 3,
+                "tolerance": 0
+              }
+            },
+            "show": "3",
+            "explain": "90 ÷ 30 = 3 m/s.",
+            "voice": "/video-hikaye/fb623/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb623/ses/x-c3-e00192d9400e.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 31.7,
+            "rewindTo": 27.5,
+            "kind": "LETTERS",
+            "prompt": "Hızın, süratten farklı olarak sahip olduğu özellik nedir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "N",
+                "Ö",
+                "Y"
+              ]
+            },
+            "answer": {
+              "word": "YÖN"
+            },
+            "show": "YÖN",
+            "explain": "Hız yönlü bir büyüklüktür.",
+            "voice": "/video-hikaye/fb623/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb623/ses/x-c4-ce09b04d4f57.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb623/s4.mp4",
+        "poster": "/video-hikaye/fb623/s4.jpg",
+        "duration": 21.7,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

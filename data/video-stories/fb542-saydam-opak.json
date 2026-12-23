@@ -1,0 +1,189 @@
+{
+  "id": "vstory_fb542_saydam",
+  "outcomeCode": "FB.5.4.2",
+  "gradeLevel": 5,
+  "title": "Işığı Kim Geçirir?",
+  "summary": "Ela ile Kaan fenerle pencere camını, buzlu camı ve tahtayı deneyip maddeleri ışığı geçirme durumuna göre sınıflandırıyor. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Işığı geçirir mi?",
+        "media": "/video-hikaye/fb542/s1.mp4",
+        "poster": "/video-hikaye/fb542/s1.jpg",
+        "duration": 17.6,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence buzlu cam, ışığı geçirme durumuna göre nasıl bir maddedir?",
+          "options": [
+            {
+              "id": "semi",
+              "text": "Yarı saydam",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "clear",
+              "text": "Saydam",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb542/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Yarı saydam",
+        "media": "/video-hikaye/fb542/s2a.mp4",
+        "poster": "/video-hikaye/fb542/s2a.jpg",
+        "duration": 13.1,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Saydam mı?",
+        "media": "/video-hikaye/fb542/s2b.mp4",
+        "poster": "/video-hikaye/fb542/s2b.jpg",
+        "duration": 19,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Sınıflandıralım",
+        "media": "/video-hikaye/fb542/s3.mp4",
+        "poster": "/video-hikaye/fb542/s3.jpg",
+        "duration": 33.2,
+        "cues": [
+          {
+            "id": "c2",
+            "at": 14.5,
+            "rewindTo": 7.5,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Işığın bir kısmını geçiren maddelere yarı [b1] madde denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "saydam"
+                  ]
+                }
+              }
+            },
+            "show": "yarı saydam",
+            "explain": "Işığın bir kısmını geçiren maddelere yarı saydam madde denir.",
+            "voice": "/video-hikaye/fb542/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb542/ses/x-c2-ba93ec692569.mp3"
+          },
+          {
+            "id": "c1",
+            "at": 20.0,
+            "rewindTo": 14.3,
+            "kind": "CHOICE",
+            "prompt": "Hangisi opak bir maddedir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Pencere camı"
+                },
+                {
+                  "key": "B",
+                  "text": "Tül perde"
+                },
+                {
+                  "key": "C",
+                  "text": "Tahta"
+                },
+                {
+                  "key": "D",
+                  "text": "Temiz su"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "C"
+            },
+            "show": "Tahta",
+            "explain": "Tahta opaktır, ışığı geçirmez. Pencere camı ve temiz su saydam, tül perde yarı saydamdır.",
+            "voice": "/video-hikaye/fb542/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb542/ses/x-c1-f8d766ccccdb.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 24.5,
+            "rewindTo": 20.2,
+            "kind": "NUMBER",
+            "prompt": "Lambadan gelen 100 birim ışığın 40 birimi tül perdeden geçiyor. Kaç birimi geçmiyor?",
+            "public": {
+              "unit": "birim"
+            },
+            "answer": {
+              "numeric": {
+                "value": 60,
+                "tolerance": 0
+              }
+            },
+            "show": "60 birim",
+            "explain": "100 − 40 = 60.",
+            "voice": "/video-hikaye/fb542/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb542/ses/x-c3-e5608e17c034.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 32.2,
+            "rewindTo": 14.3,
+            "kind": "LETTERS",
+            "prompt": "Işığı hiç geçirmeyen maddelere ne denir? Harflerden kelimeyi kur.",
+            "public": {
+              "letters": [
+                "K",
+                "P",
+                "A",
+                "O"
+              ]
+            },
+            "answer": {
+              "word": "OPAK"
+            },
+            "show": "OPAK",
+            "explain": "Işığı geçirmeyen maddelere opak madde denir.",
+            "voice": "/video-hikaye/fb542/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb542/ses/x-c4-1fa74cc4bd3a.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb542/s4.mp4",
+        "poster": "/video-hikaye/fb542/s4.jpg",
+        "duration": 22.6,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

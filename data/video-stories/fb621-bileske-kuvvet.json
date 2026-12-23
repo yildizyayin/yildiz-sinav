@@ -1,0 +1,188 @@
+{
+  "id": "vstory_fb621_bileske",
+  "outcomeCode": "FB.6.2.1",
+  "gradeLevel": 6,
+  "title": "Halat Çekme Takımı",
+  "summary": "Halat çekme yarışında Ela ile Kaan aynı tarafta! Aynı doğrultudaki kuvvetleri toplayıp bileşke kuvveti buluyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Halat Çekme Takımı",
+        "media": "/video-hikaye/fb621/s1.mp4",
+        "poster": "/video-hikaye/fb621/s1.jpg",
+        "duration": 21.8,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Ela 30 N, Kaan 20 N ile aynı yöne çekiyor. Sence ikisinin toplam etkisi kaç newtondur?",
+          "options": [
+            {
+              "id": "sum",
+              "text": "50 N",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "diff",
+              "text": "10 N",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb621/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb621/s2a.mp4",
+        "poster": "/video-hikaye/fb621/s2a.jpg",
+        "duration": 13.7,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb621/s2b.mp4",
+        "poster": "/video-hikaye/fb621/s2b.jpg",
+        "duration": 13,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb621/s3.mp4",
+        "poster": "/video-hikaye/fb621/s3.jpg",
+        "duration": 31.4,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.6,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Aynı yöne 30 N ve 20 N’lik iki kuvvet uygulanıyor. Bileşke kuvvet kaç N’dir?",
+            "public": {
+              "unit": "N"
+            },
+            "answer": {
+              "numeric": {
+                "value": 50,
+                "tolerance": 0
+              }
+            },
+            "show": "50",
+            "explain": "Aynı yöndeki kuvvetler toplanır: 30 + 20 = 50 N.",
+            "voice": "/video-hikaye/fb621/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb621/ses/x-c1-050cedbc96fa.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 13.5,
+            "rewindTo": 5.8,
+            "kind": "NUMBER",
+            "prompt": "Zıt yönlere 40 N ve 25 N’lik iki kuvvet uygulanıyor. Bileşke kuvvet kaç N’dir?",
+            "public": {
+              "unit": "N"
+            },
+            "answer": {
+              "numeric": {
+                "value": 15,
+                "tolerance": 0
+              }
+            },
+            "show": "15",
+            "explain": "Zıt yönlü kuvvetler çıkarılır: 40 − 25 = 15 N; yönü büyük kuvvet yönündedir.",
+            "voice": "/video-hikaye/fb621/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb621/ses/x-c2-577a654bfbf9.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 18.5,
+            "rewindTo": 13.3,
+            "kind": "CHOICE",
+            "prompt": "Zıt yönlü iki kuvvetin bileşkesinin yönü nasıl bulunur?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Küçük kuvvetin yönündedir"
+                },
+                {
+                  "key": "B",
+                  "text": "Büyük kuvvetin yönündedir"
+                },
+                {
+                  "key": "C",
+                  "text": "Her zaman sağa doğrudur"
+                },
+                {
+                  "key": "D",
+                  "text": "Yönü yoktur"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Büyük kuvvetin yönündedir",
+            "explain": "Bileşke, büyük olan kuvvetin yönündedir.",
+            "voice": "/video-hikaye/fb621/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb621/ses/x-c3-0cce4e05b039.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 30.4,
+            "rewindTo": 25.1,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Eşit büyüklükte zıt yönlü iki kuvvetin bileşkesi [b1] newtondur."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "sıfır",
+                    "0"
+                  ]
+                }
+              }
+            },
+            "show": "sıfır",
+            "explain": "Eşit ve zıt yönlü kuvvetler birbirini dengeler; bileşke sıfırdır.",
+            "voice": "/video-hikaye/fb621/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb621/ses/x-c4-e5212b7bb8a8.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb621/s4.mp4",
+        "poster": "/video-hikaye/fb621/s4.jpg",
+        "duration": 20.4,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

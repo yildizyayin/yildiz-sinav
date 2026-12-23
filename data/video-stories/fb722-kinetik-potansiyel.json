@@ -1,0 +1,215 @@
+{
+  "id": "vstory_fb722_enerji",
+  "outcomeCode": "FB.7.2.2",
+  "gradeLevel": 7,
+  "title": "Rampadaki Top",
+  "summary": "Ela ile Kaan bir rampa kurup topları farklı yüksekliklerden bırakıyor. Kinetik ve potansiyel enerjiyi karşılaştırıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Rampadaki Top",
+        "media": "/video-hikaye/fb722/s1.mp4",
+        "poster": "/video-hikaye/fb722/s1.jpg",
+        "duration": 18.8,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence top daha yüksekten bırakılırsa aşağıdaki kutuyu daha uzağa iter mi?",
+          "options": [
+            {
+              "id": "more",
+              "text": "Evet, daha uzağa iter",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "same",
+              "text": "Hayır, fark etmez",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb722/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb722/s2a.mp4",
+        "poster": "/video-hikaye/fb722/s2a.jpg",
+        "duration": 14,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb722/s2b.mp4",
+        "poster": "/video-hikaye/fb722/s2b.jpg",
+        "duration": 14.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb722/s3.mp4",
+        "poster": "/video-hikaye/fb722/s3.jpg",
+        "duration": 27.4,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 4.5,
+            "rewindTo": 0,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Hareket eden cisimlerin sahip olduğu enerjiye [b1] enerji denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "kinetik"
+                  ]
+                }
+              }
+            },
+            "show": "kinetik",
+            "explain": "Hareket enerjisine kinetik enerji denir.",
+            "voice": "/video-hikaye/fb722/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb722/ses/x-c1-669df8117005.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 10.0,
+            "rewindTo": 4.7,
+            "kind": "CHOICE",
+            "prompt": "Yerden yüksekte duran bir cismin sahip olduğu enerji hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Çekim potansiyel enerjisi"
+                },
+                {
+                  "key": "B",
+                  "text": "Ses enerjisi"
+                },
+                {
+                  "key": "C",
+                  "text": "Işık enerjisi"
+                },
+                {
+                  "key": "D",
+                  "text": "Elektrik enerjisi"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Çekim potansiyel enerjisi",
+            "explain": "Yüksekteki cisim çekim potansiyel enerjisine sahiptir.",
+            "voice": "/video-hikaye/fb722/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb722/ses/x-c2-20b6ce08a97f.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 16.0,
+            "rewindTo": 9.8,
+            "kind": "CHOICE",
+            "prompt": "Kinetik enerji hangi iki niceliğe bağlıdır?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kütle ve sürat"
+                },
+                {
+                  "key": "B",
+                  "text": "Renk ve şekil"
+                },
+                {
+                  "key": "C",
+                  "text": "Sıcaklık ve hacim"
+                },
+                {
+                  "key": "D",
+                  "text": "Yükseklik ve renk"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Kütle ve sürat",
+            "explain": "Kinetik enerji kütle ve sürate bağlıdır.",
+            "voice": "/video-hikaye/fb722/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb722/ses/x-c3-ddee70f56f90.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 26.5,
+            "rewindTo": 21.1,
+            "kind": "CHOICE",
+            "prompt": "Aynı yükseklikteki iki toptan hangisinin potansiyel enerjisi büyüktür?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Kütlesi küçük olanın"
+                },
+                {
+                  "key": "B",
+                  "text": "Kütlesi büyük olanın"
+                },
+                {
+                  "key": "C",
+                  "text": "İkisi eşittir"
+                },
+                {
+                  "key": "D",
+                  "text": "Rengi koyu olanın"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Kütlesi büyük olanın",
+            "explain": "Aynı yükseklikte kütlesi büyük olanın potansiyel enerjisi büyüktür.",
+            "voice": "/video-hikaye/fb722/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb722/ses/x-c4-29a987da8388.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb722/s4.mp4",
+        "poster": "/video-hikaye/fb722/s4.jpg",
+        "duration": 20.4,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

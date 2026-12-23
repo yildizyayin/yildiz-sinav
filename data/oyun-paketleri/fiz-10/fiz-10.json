@@ -1,0 +1,1624 @@
+{
+ "paket": "10. sınıf Fizik · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "FİZ.10.1.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Sabit hız",
+   "ciftler": [
+    "Hız sabit = İvme sıfır",
+    "Konum-zaman grafiği = Eğik doğru",
+    "Hız-zaman grafiği = Yatay doğru",
+    "Yer değiştirme = Hız × zaman"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.1.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Grafik",
+   "ciftler": [
+    "Konum-zaman eğimi = Hız",
+    "Hız-zaman altındaki alan = Yer değiştirme",
+    "Eğim büyük = Hızlı hareket",
+    "Eğim negatif = Geri yönde hareket"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.1.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "72 km/h ile 30 s giden aracın yer değiştirmesini bulmayı sırala.",
+   "sira": [
+    "Hızı m/s’ye çevir: 72 ÷ 3,6",
+    "20 m/s",
+    "20 × 30",
+    "600 m"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.1.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Grafik",
+   "yonerge": "Konum-zaman grafiğinden hız bulmayı sırala.",
+   "sira": [
+    "Grafikte iki nokta seç.",
+    "Konum farkını bul.",
+    "Zaman farkını bul.",
+    "Konum farkını zaman farkına böl."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.1.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "İvme",
+   "metin": "Sabit hızlı harekette ivme [0|sıfır] olur."
+  },
+  {
+   "kazanim": "FİZ.10.1.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Eğim",
+   "metin": "Konum-zaman grafiğinin eğimi [hızı|hız] verir."
+  },
+  {
+   "kazanim": "FİZ.10.1.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Çevirme",
+   "metin": "36 km/h [10] m/s’dir."
+  },
+  {
+   "kazanim": "FİZ.10.1.1",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Yol",
+   "problem": "15 m/s sabit hızla giden bisikletli 2 dakikada kaç m yol alır?",
+   "adimlar": [
+    "2 dakika kaç saniyedir? = 120",
+    "15 × 120 = 1800"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.1.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "İvme",
+   "ciftler": [
+    "İvme = Hız değişimi ÷ zaman",
+    "Birim = m/s²",
+    "Hızlanan hareket = İvme ile hız aynı yönde",
+    "Yavaşlayan hareket = İvme ile hız zıt yönde"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.1.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "0’dan 20 m/s’ye 4 s = 5 m/s²",
+    "30’dan 10 m/s’ye 5 s = −4 m/s²",
+    "10’dan 10 m/s’ye = 0",
+    "0’dan 9 m/s’ye 3 s = 3 m/s²"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.1.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "Hızı 5 s’de 10 m/s’den 25 m/s’ye çıkan aracın ivmesini bulmayı sırala.",
+   "sira": [
+    "Hız değişimi: 25 − 10",
+    "15 m/s",
+    "15 ÷ 5",
+    "3 m/s²"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.1.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Örneklerden ivme kavramına ulaşmayı sırala.",
+   "sira": [
+    "Farklı araçların hız değişimlerini gözle.",
+    "Hız değişiminin farklı sürelerde olduğunu fark et.",
+    "Birim zamandaki hız değişimini karşılaştır.",
+    "İvmeyi tanımla."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.1.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "İvmenin SI birimi [m/s²|m/s2] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.10.1.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Yavaş",
+   "metin": "İvme hızla zıt yöndeyse cisim [yavaşlar] ve durabilir."
+  },
+  {
+   "kazanim": "FİZ.10.1.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Serbest",
+   "metin": "Serbest düşmede ivme yaklaşık [10] m/s² alınır."
+  },
+  {
+   "kazanim": "FİZ.10.1.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Grafik",
+   "ciftler": [
+    "Hız-zaman eğimi = İvme",
+    "Hız-zaman altındaki alan = Yer değiştirme",
+    "İvme-zaman altındaki alan = Hız değişimi",
+    "Konum-zaman parabol = Sabit ivmeli hareket"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.1.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Biçim",
+   "ciftler": [
+    "Düzgün hızlanan, hız-zaman = Yukarı eğik doğru",
+    "Düzgün yavaşlayan, hız-zaman = Aşağı eğik doğru",
+    "Sabit ivme, ivme-zaman = Zaman eksenine paralel doğru",
+    "Duran cisim, konum-zaman = Yatay doğru"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.1.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Alan",
+   "yonerge": "0’dan 4 s’de 20 m/s’ye düzgün hızlanan aracın yolunu grafikten bulmayı sırala.",
+   "sira": [
+    "Hız-zaman grafiğini çiz.",
+    "Altındaki şeklin üçgen olduğunu gör.",
+    "Alan: 4 × 20 ÷ 2",
+    "40 m"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.1.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Okuma",
+   "yonerge": "Bir hız-zaman grafiğini yorumlamayı sırala.",
+   "sira": [
+    "Eksenleri oku.",
+    "Eğimden ivmeyi bul.",
+    "Alandan yer değiştirmeyi bul.",
+    "Hareketi sözle anlat."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.1.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Eğim",
+   "metin": "Hız-zaman grafiğinin eğimi [ivmeyi|ivme] verir."
+  },
+  {
+   "kazanim": "FİZ.10.1.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Alan",
+   "metin": "Hız-zaman grafiğinin altındaki alan [yer değiştirmeyi|yer değiştirme] verir."
+  },
+  {
+   "kazanim": "FİZ.10.1.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Parabol",
+   "metin": "Sabit ivmeli harekette konum-zaman grafiği [parabol|paraboldür] biçimindedir."
+  },
+  {
+   "kazanim": "FİZ.10.1.3",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Yol",
+   "problem": "Duruştan 2 m/s² ivmeyle 6 s hızlanan araç kaç m yol alır?",
+   "adimlar": [
+    "6 s sonundaki hız (m/s) kaçtır? = 12",
+    "12 × 6 ÷ 2 = 36"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "İş",
+   "ciftler": [
+    "İş = Kuvvet × kuvvet yönündeki yer değiştirme",
+    "Birim = Joule",
+    "Kuvvet ile yol dik = İş sıfır",
+    "Kuvvet-yer değiştirme grafiği altındaki alan = İş"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "10 N, 5 m = 50 J",
+    "20 N, 3 m = 60 J",
+    "5 N, 0 m = 0 J",
+    "8 N, 4 m = 32 J"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Grafik",
+   "yonerge": "Kuvvet-yer değiştirme grafiğinden işi bulmayı sırala.",
+   "sira": [
+    "Grafiği incele.",
+    "Altında kalan şekli belirle.",
+    "Şeklin alanını hesapla.",
+    "Alanın iş olduğunu yaz."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Durum",
+   "yonerge": "Yapılan işi küçükten büyüğe sırala.",
+   "sira": [
+    "Çantayı tutarak beklemek",
+    "10 N ile 2 m itmek",
+    "10 N ile 5 m itmek",
+    "20 N ile 5 m itmek"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Dik",
+   "metin": "Kuvvet yer değiştirmeye dikse yapılan iş [0|sıfır] olur."
+  },
+  {
+   "kazanim": "FİZ.10.2.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "İş birimi [joule|J] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.10.2.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Alan",
+   "metin": "Kuvvet-yer değiştirme grafiği altındaki alan [işi|iş] verir."
+  },
+  {
+   "kazanim": "FİZ.10.2.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Enerji = İş yapabilme yeteneği",
+    "Güç = Birim zamanda yapılan iş",
+    "Güç birimi = Watt",
+    "Verim = Faydalı enerji ÷ harcanan enerji"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "600 J, 3 s = 200 W",
+    "1 000 J, 10 s = 100 W",
+    "1 kW = 1 000 W",
+    "1 kWh = 3,6 milyon J"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "50 kg yükü 4 m yukarı 10 s’de çıkaran vincin gücünü bulmayı sırala (g 10).",
+   "sira": [
+    "Ağırlık: 500 N",
+    "İş: 500 × 4 = 2 000 J",
+    "Güç: 2 000 ÷ 10",
+    "200 W"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Verim",
+   "yonerge": "Bir motorun verimini bulmayı sırala.",
+   "sira": [
+    "Harcanan enerjiyi belirle.",
+    "Faydalı enerjiyi belirle.",
+    "Faydalıyı harcanana böl.",
+    "Yüzdeye çevir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Güç",
+   "metin": "Birim zamanda yapılan işe [güç] denir."
+  },
+  {
+   "kazanim": "FİZ.10.2.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Watt",
+   "metin": "Güç birimi [watt|W] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.10.2.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Verim",
+   "metin": "Bir makinenin verimi her zaman %[100]’den küçüktür."
+  },
+  {
+   "kazanim": "FİZ.10.2.2",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Güç",
+   "problem": "3 000 J işi 15 s’de yapan motorun gücü kaç W’tır?",
+   "adimlar": [
+    "3000 ÷ 15 = 200",
+    "Güç (W) = 200"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Biçim",
+   "ciftler": [
+    "Kinetik enerji = Hareket enerjisi",
+    "Potansiyel enerji = Konum enerjisi",
+    "Kimyasal enerji = Bağlarda depolanan enerji",
+    "Nükleer enerji = Çekirdekte depolanan enerji"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Dönüşüm",
+   "ciftler": [
+    "Pil = Kimyasaldan elektriğe",
+    "Güneş paneli = Işıktan elektriğe",
+    "Elektrik motoru = Elektrikten harekete",
+    "Ampul = Elektrikten ışık ve ısıya"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Dönüşüm",
+   "yonerge": "Hidroelektrik santraldeki enerji dönüşümünü sırala.",
+   "sira": [
+    "Barajdaki suyun potansiyel enerjisi",
+    "Akan suyun kinetik enerjisi",
+    "Türbinin dönme enerjisi",
+    "Elektrik enerjisi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Besin",
+   "yonerge": "Besinden harekete enerji dönüşümünü sırala.",
+   "sira": [
+    "Güneş ışığı",
+    "Bitkide kimyasal enerji",
+    "Vücudumuzda kimyasal enerji",
+    "Kaslarda hareket enerjisi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Korunum",
+   "metin": "Enerji yoktan var edilemez, vardan yok edilemez, yalnızca [dönüşür|biçim değiştirir]."
+  },
+  {
+   "kazanim": "FİZ.10.2.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Kinetik",
+   "metin": "Hareket eden cisimlerin enerjisine [kinetik] enerji denir."
+  },
+  {
+   "kazanim": "FİZ.10.2.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Panel",
+   "metin": "Güneş paneli ışık enerjisini [elektrik] enerjisine dönüştürür."
+  },
+  {
+   "kazanim": "FİZ.10.2.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Mekanik",
+   "ciftler": [
+    "Kinetik enerji = ½ m v²",
+    "Çekim potansiyel enerjisi = m g h",
+    "Esneklik potansiyel enerjisi = Yayda depolanan",
+    "Mekanik enerji = Kinetik + potansiyel"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "2 kg, 3 m/s = 9 J kinetik",
+    "2 kg, 5 m yükseklik (g 10) = 100 J potansiyel",
+    "1 kg, 10 m/s = 50 J kinetik",
+    "4 kg, 2 m (g 10) = 80 J potansiyel"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Düşme",
+   "yonerge": "Sürtünmesiz düşen topun enerji değişimini sırala.",
+   "sira": [
+    "En tepede potansiyel enerji en büyük.",
+    "Düşerken potansiyel azalır, kinetik artar.",
+    "Yere yakınken kinetik en büyük.",
+    "Toplam mekanik enerji sabit kalır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Sarkaç",
+   "yonerge": "Sarkaç hareketinde enerjiyi sırala.",
+   "sira": [
+    "Uç noktada potansiyel en büyük.",
+    "İnerken kinetik artar.",
+    "En alt noktada kinetik en büyük.",
+    "Öteki uçta yine potansiyel en büyük."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Korunum",
+   "metin": "Sürtünmesiz ortamda mekanik enerji [korunur|sabit kalır] ve değişmez."
+  },
+  {
+   "kazanim": "FİZ.10.2.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Kinetik",
+   "metin": "Hızı iki katına çıkan cismin kinetik enerjisi [4|dört] katına çıkar."
+  },
+  {
+   "kazanim": "FİZ.10.2.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Potansiyel",
+   "metin": "Yüksekliği artan cismin çekim potansiyel enerjisi [artar] ve büyür."
+  },
+  {
+   "kazanim": "FİZ.10.2.4",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Hız",
+   "problem": "5 m yükseklikten sürtünmesiz düşen cismin yere çarpma hızı kaç m/s’dir? (g 10)",
+   "adimlar": [
+    "2 × 10 × 5 kaçtır? = 100",
+    "√100 = 10"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kaynak",
+   "ciftler": [
+    "Güneş = Yenilenebilir",
+    "Rüzgâr = Yenilenebilir hareket enerjisi",
+    "Kömür = Yenilenemez fosil yakıt",
+    "Doğal gaz = Yenilenemez fosil kaynak"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Karşılaştır",
+   "ciftler": [
+    "Jeotermal = Yer altı ısısı, yenilenebilir",
+    "Hidroelektrik = Akan su, yenilenebilir",
+    "Nükleer = Uranyum, yenilenemez",
+    "Petrol = Fosil, karbon salımı yüksek"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Değerlendirme",
+   "yonerge": "Bir enerji kaynağını değerlendirmeyi sırala.",
+   "sira": [
+    "Kaynağın yenilenebilir olup olmadığını belirle.",
+    "Maliyetini incele.",
+    "Çevreye etkisini değerlendir.",
+    "Sürdürülebilirliği hakkında karar ver."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Karbon",
+   "yonerge": "Kaynakları karbon salımı yüksekten düşüğe sırala.",
+   "sira": [
+    "Kömür",
+    "Petrol",
+    "Doğal gaz",
+    "Rüzgâr"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.2.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Fosil",
+   "metin": "Kömür, petrol ve doğal gaza [fosil] yakıtlar denir."
+  },
+  {
+   "kazanim": "FİZ.10.2.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Jeotermal",
+   "metin": "Yer altındaki ısıdan elde edilen enerjiye [jeotermal] enerji denir."
+  },
+  {
+   "kazanim": "FİZ.10.2.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sürdürülebilir",
+   "metin": "Gelecek kuşakların ihtiyacını tehlikeye atmayan kullanıma [sürdürülebilir] kullanım denir."
+  },
+  {
+   "kazanim": "FİZ.10.3.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Potansiyel fark = Yükleri harekete geçiren etki",
+    "Akım = Birim zamanda geçen yük miktarı",
+    "Direnç = Akıma karşı zorluk",
+    "Üreteç = Potansiyel fark sağlayan kaynak"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Birim",
+   "ciftler": [
+    "Potansiyel fark = Volt",
+    "Akım = Amper",
+    "Direnç = Ohm",
+    "Yük = Coulomb"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Devre",
+   "yonerge": "Basit bir devreyi kurmayı sırala.",
+   "sira": [
+    "Üreteci yerleştir.",
+    "Ampulü kablolarla üretece bağla.",
+    "Anahtarı devreye ekle.",
+    "Anahtarı kapatıp ampulün yandığını gözle."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Ölçüm",
+   "yonerge": "Ölçüm aletlerinin bağlanışını sırala.",
+   "sira": [
+    "Ampermetre devreye seri bağlanır.",
+    "Voltmetre ölçülecek elemana paralel bağlanır.",
+    "Ohmmetre devre akımsızken bağlanır.",
+    "Değerler okunur."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Volt",
+   "metin": "Potansiyel fark birimi [volt|V] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.10.3.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Seri",
+   "metin": "Ampermetre devreye [seri] bağlanır."
+  },
+  {
+   "kazanim": "FİZ.10.3.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Paralel",
+   "metin": "Voltmetre devreye [paralel] bağlanır."
+  },
+  {
+   "kazanim": "FİZ.10.3.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Akım",
+   "ciftler": [
+    "Akım = Yük ÷ zaman",
+    "Elektron hareketi = Negatif uçtan pozitif uca",
+    "Akım yönü (kabul) = Pozitif uçtan negatif uca",
+    "1 A = 1 saniyede 1 C yük geçişi"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "10 C, 2 s = 5 A",
+    "6 C, 3 s = 2 A",
+    "1 A, 60 s = 60 C",
+    "0,5 A, 10 s = 5 C"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "4 A akımın 1 dakikada taşıdığı yükü bulmayı sırala.",
+   "sira": [
+    "Süreyi saniyeye çevir: 60 s",
+    "Yük: akım × zaman",
+    "4 × 60",
+    "240 C"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Yön",
+   "yonerge": "Devrede yük hareketini sırala.",
+   "sira": [
+    "Üreteç potansiyel fark oluşturur.",
+    "Elektronlar negatif uçtan çıkar.",
+    "Devreden geçer.",
+    "Pozitif uca ulaşır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Coulomb",
+   "metin": "Yük birimi [coulomb|C] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.10.3.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Kabul",
+   "metin": "Akım yönü, elektron hareketinin [tersi|tersine] olarak kabul edilir."
+  },
+  {
+   "kazanim": "FİZ.10.3.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Akım",
+   "metin": "20 C yükün 4 s’de geçtiği iletkendeki akım [5] A olur."
+  },
+  {
+   "kazanim": "FİZ.10.3.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Ohm",
+   "ciftler": [
+    "V = I × R",
+    "12 V, 3 Ω = 4 A",
+    "2 A, 5 Ω = 10 V",
+    "9 V, 3 A = 3 Ω"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Grafik",
+   "ciftler": [
+    "V-I grafiği eğimi = Direnç",
+    "Ohmik direnç = V-I grafiği doğru",
+    "Direnç artarsa = Akım azalır",
+    "Potansiyel fark artarsa = Akım artar"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Ohm yasasını keşfetme deneyini sırala.",
+   "sira": [
+    "Sabit bir direnç seç.",
+    "Farklı gerilimler uygula.",
+    "Her gerilimde akımı ölç.",
+    "Gerilim/akım oranının sabit olduğunu gör."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Akım",
+   "yonerge": "Aynı 12 V gerilimde dirençleri akım büyükten küçüğe sırala.",
+   "sira": [
+    "2 Ω",
+    "3 Ω",
+    "4 Ω",
+    "6 Ω"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Ohm",
+   "metin": "Sabit sıcaklıkta gerilimin akıma oranı [dirence|direnç] eşittir."
+  },
+  {
+   "kazanim": "FİZ.10.3.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Hesap",
+   "metin": "24 V gerilim ve 8 Ω dirençte akım [3] A olur."
+  },
+  {
+   "kazanim": "FİZ.10.3.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Grafik",
+   "metin": "Ohmik bir direncin V-I grafiği [doğrusal|doğru] biçimdedir."
+  },
+  {
+   "kazanim": "FİZ.10.3.3",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Ohm",
+   "problem": "220 V’ta 4 A akım çeken ütünün direnci kaç Ω’dur?",
+   "adimlar": [
+    "220 ÷ 4 = 55",
+    "Direnç (Ω) = 55"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Bağlama",
+   "ciftler": [
+    "Seri bağlama = Dirençler toplanır",
+    "Paralel bağlama = Ters değerler toplanır",
+    "Seri devrede akım = Her yerde aynı",
+    "Paralel devrede gerilim = Her kolda aynı"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "3 Ω ve 6 Ω seri = 9 Ω",
+    "3 Ω ve 6 Ω paralel = 2 Ω",
+    "6 Ω ve 6 Ω paralel = 3 Ω",
+    "2, 3, 5 Ω seri = 10 Ω"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Paralel",
+   "yonerge": "6 Ω ve 3 Ω paralel dirençlerin eşdeğerini bulmayı sırala.",
+   "sira": [
+    "1/6 + 1/3",
+    "1/6 + 2/6",
+    "3/6, yani 1/2",
+    "Eşdeğer 2 Ω"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştır",
+   "yonerge": "Aynı iki 10 Ω dirençle eşdeğerleri küçükten büyüğe sırala.",
+   "sira": [
+    "Paralel bağlı: 5 Ω",
+    "Tek direnç: 10 Ω",
+    "Seri bağlı: 20 Ω"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Seri",
+   "metin": "Seri bağlı dirençlerde eşdeğer direnç dirençlerin [toplamına|toplamı] eşittir."
+  },
+  {
+   "kazanim": "FİZ.10.3.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Paralel",
+   "metin": "Paralel bağlamada eşdeğer direnç en küçük dirençten daha [küçüktür|küçük] olur."
+  },
+  {
+   "kazanim": "FİZ.10.3.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Ev",
+   "metin": "Evlerdeki prizler birbirine [paralel] bağlıdır."
+  },
+  {
+   "kazanim": "FİZ.10.3.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Üreteç",
+   "ciftler": [
+    "Seri bağlı üreteçler = Potansiyel farklar toplanır",
+    "Paralel bağlı özdeş üreteçler = Potansiyel fark tek üreteçle aynı",
+    "Paralel bağlamanın avantajı = Daha uzun kullanım süresi",
+    "Ters bağlı üreteç = Potansiyel farktan çıkarılır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "1,5 V’luk 2 pil seri = 3 V",
+    "1,5 V’luk 4 pil seri = 6 V",
+    "1,5 V’luk 3 pil paralel = 1,5 V",
+    "9 V ve 1,5 V ters seri = 7,5 V"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Kumanda",
+   "yonerge": "Uzaktan kumandaya pil yerleştirmeyi sırala.",
+   "sira": [
+    "Pil yuvasındaki + ve − işaretlerine bak.",
+    "Pilleri işaretlere uygun yerleştir.",
+    "Pillerin seri bağlandığını fark et.",
+    "Toplam gerilimin toplandığını yorumla."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Süre",
+   "yonerge": "Aynı ampulü yakan pil düzenlerini yanma süresi kısadan uzuna sırala.",
+   "sira": [
+    "Tek pil",
+    "İki pil paralel",
+    "Üç pil paralel"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Seri",
+   "metin": "Seri bağlı üreteçlerin potansiyel farkları [toplanır] ve artar."
+  },
+  {
+   "kazanim": "FİZ.10.3.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Paralel",
+   "metin": "Özdeş üreteçler paralel bağlanınca potansiyel fark [değişmez|aynı kalır] ama kullanım süresi uzar."
+  },
+  {
+   "kazanim": "FİZ.10.3.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Toplam",
+   "metin": "1,5 V’luk 6 pil seri bağlanırsa toplam [9] V olur."
+  },
+  {
+   "kazanim": "FİZ.10.3.6",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Tehlike",
+   "ciftler": [
+    "Islak elle prize dokunmak = Çarpılma riski",
+    "Aşırı yüklenmiş priz = Yangın riski",
+    "Hasarlı kablo = Kısa devre",
+    "Elektrik direği yakınında uçurtma = Hayati tehlike"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.6",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Önlem",
+   "ciftler": [
+    "Sigorta = Aşırı akımda devreyi keser",
+    "Kaçak akım rölesi = Kaçakta elektriği keser",
+    "Yalıtkan eldiven = Koruma sağlar",
+    "Çocuk prizi kapağı = Kazayı önler"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.6",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Çarpılma",
+   "yonerge": "Elektrik çarpmasına uğramış birine yardım etmeyi sırala.",
+   "sira": [
+    "Ona çıplak elle dokunma.",
+    "Sigortayı kapatarak elektriği kes.",
+    "Kuru tahta gibi yalıtkanla temas kesilir.",
+    "112’yi ara."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.6",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Güvenlik",
+   "yonerge": "Evde elektrik güvenliği kontrollerini sırala.",
+   "sira": [
+    "Kabloları hasar için kontrol et.",
+    "Prizleri aşırı yükleme.",
+    "Kaçak akım rölesini test et.",
+    "Islak zeminde elektrikli alet kullanma."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sigorta",
+   "metin": "Aşırı akımda devreyi kesen güvenlik elemanına [sigorta] denir."
+  },
+  {
+   "kazanim": "FİZ.10.3.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Kaçak",
+   "metin": "Kaçak akımda elektriği kesen cihaza kaçak akım [rölesi] denir."
+  },
+  {
+   "kazanim": "FİZ.10.3.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Islak",
+   "metin": "Islak elle elektrikli araçlara [dokunmamalıyız|dokunmayız] çünkü su iletkendir."
+  },
+  {
+   "kazanim": "FİZ.10.3.7",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Topraklama",
+   "ciftler": [
+    "Topraklama = Fazla yükü toprağa iletme",
+    "Topraklı priz = Üç uçlu priz",
+    "Paratoner = Yıldırımı toprağa iletir",
+    "Toprak hattı = Sarı-yeşil kablo"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.7",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Neden",
+   "ciftler": [
+    "Cihaz gövdesinde kaçak = Topraklama ile yük toprağa gider",
+    "Topraklama yok = Dokunan kişi çarpılabilir",
+    "Yüksek bina = Paratoner gerekir",
+    "Akaryakıt kamyonu = Zincirle statik yük boşaltılır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.7",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Paratoner",
+   "yonerge": "Paratonerin çalışmasını sırala.",
+   "sira": [
+    "Yıldırım yüklü buluttan iner.",
+    "Binanın tepesindeki sivri uca çekilir.",
+    "Kalın iletken kabloyla aşağı iner.",
+    "Yük güvenle toprağa geçer."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.7",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgula",
+   "yonerge": "Topraklamanın önemini sorgulamayı sırala.",
+   "sira": [
+    "Topraklamasız bir cihaz düşün.",
+    "Kaçak akımda ne olacağını tartış.",
+    "Topraklamanın yükü nereye ilettiğini açıkla.",
+    "Sonucu güvenlik açısından değerlendir."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.3.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Paratoner",
+   "metin": "Binaları yıldırımdan koruyan düzeneğe [paratoner|yıldırımsavar] denir."
+  },
+  {
+   "kazanim": "FİZ.10.3.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Kablo",
+   "metin": "Toprak hattı genellikle [sarı-yeşil|sarı yeşil] renkli kablodur."
+  },
+  {
+   "kazanim": "FİZ.10.3.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Toprak",
+   "metin": "Topraklama fazla yükü [toprağa|toprak] iletir."
+  },
+  {
+   "kazanim": "FİZ.10.4.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Periyodik",
+   "ciftler": [
+    "Periyot = Bir tam salınım süresi",
+    "Frekans = 1 saniyedeki salınım sayısı",
+    "Genlik = Denge konumundan en büyük uzaklık",
+    "Basit sarkaç = Periyodik hareket örneği"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "İlişki",
+   "ciftler": [
+    "Periyot ile frekans = Birbirinin tersi",
+    "Frekans birimi = Hertz",
+    "Sarkacın uzunluğu artarsa = Periyot artar",
+    "Sarkacın kütlesi değişirse = Periyot değişmez"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Ölçüm",
+   "yonerge": "Bir sarkacın periyodunu ölçmeyi sırala.",
+   "sira": [
+    "Sarkacı küçük açıyla bırak.",
+    "10 tam salınımın süresini ölç.",
+    "Süreyi 10’a böl.",
+    "Periyodu kaydet."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Uzunluk",
+   "yonerge": "Sarkaçları periyodu kısadan uzuna sırala.",
+   "sira": [
+    "25 cm ip",
+    "50 cm ip",
+    "1 m ip",
+    "2 m ip"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Frekans",
+   "metin": "Bir saniyedeki salınım sayısına [frekans] denir."
+  },
+  {
+   "kazanim": "FİZ.10.4.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Hertz",
+   "metin": "Frekans birimi [hertz|Hz] olarak bilinir."
+  },
+  {
+   "kazanim": "FİZ.10.4.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Ters",
+   "metin": "Periyodu 0,5 s olan hareketin frekansı [2] Hz olur."
+  },
+  {
+   "kazanim": "FİZ.10.4.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Dalga = Enerjinin yayılması",
+    "Dalga boyu = Ardışık iki tepe arası",
+    "Tepe = Dalganın en yüksek noktası",
+    "Çukur = Dalganın en alçak noktası"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Bağıntı",
+   "ciftler": [
+    "Dalga hızı = Dalga boyu × frekans",
+    "Dalga boyu 2 m, frekans 5 Hz = 10 m/s",
+    "Frekans dalga kaynağına bağlı = Ortam değişince değişmez",
+    "Hız = Ortama bağlıdır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Tanım",
+   "yonerge": "Bir yay dalgası oluşturarak kavramları operasyonel tanımlamayı sırala.",
+   "sira": [
+    "Yayı yere ser.",
+    "Bir ucunu düzenli salla.",
+    "Ardışık tepeler arasını ölç: dalga boyu.",
+    "1 saniyedeki tepe sayısını say: frekans."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "Dalga boyu 0,5 m, frekansı 8 Hz olan dalganın hızını bulmayı sırala.",
+   "sira": [
+    "Bağıntı: hız, dalga boyu ile frekansın çarpımı",
+    "0,5 × 8",
+    "4",
+    "4 m/s"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Boy",
+   "metin": "Ardışık iki tepe arasındaki uzaklığa dalga [boyu] denir."
+  },
+  {
+   "kazanim": "FİZ.10.4.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Madde",
+   "metin": "Dalgalar madde değil [enerji] taşır."
+  },
+  {
+   "kazanim": "FİZ.10.4.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Hız",
+   "metin": "Dalga boyu 3 m, frekansı 2 Hz olan dalganın hızı [6] m/s olur."
+  },
+  {
+   "kazanim": "FİZ.10.4.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Tür",
+   "ciftler": [
+    "Enine dalga = Titreşim yayılmaya dik",
+    "Boyuna dalga = Titreşim yayılmaya paralel",
+    "Mekanik dalga = Ortam gerektirir",
+    "Elektromanyetik dalga = Boşlukta da yayılır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Ses = Boyuna mekanik dalga",
+    "Işık = Elektromanyetik dalga",
+    "Su yüzeyi dalgası = Enine görünümlü mekanik dalga",
+    "Deprem P dalgası = Boyuna sismik dalga"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir dalgayı sınıflandırmayı sırala.",
+   "sira": [
+    "Ortam gerekip gerekmediğine bak.",
+    "Titreşim yönünü yayılma yönüyle karşılaştır.",
+    "Enine ya da boyuna olduğunu belirle.",
+    "Dalgayı adlandır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hız",
+   "yonerge": "Ortamları ses hızı yavaştan hızlıya sırala.",
+   "sira": [
+    "Hava",
+    "Su",
+    "Demir"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Ses",
+   "metin": "Ses [boyuna] bir dalgadır."
+  },
+  {
+   "kazanim": "FİZ.10.4.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Boşluk",
+   "metin": "Elektromanyetik dalgalar [boşlukta|boşluk] da yayılabilir."
+  },
+  {
+   "kazanim": "FİZ.10.4.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Enine",
+   "metin": "Titreşim yönü yayılma yönüne dik olan dalgalara [enine] dalga denir."
+  },
+  {
+   "kazanim": "FİZ.10.4.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Etken",
+   "ciftler": [
+    "Gerilmiş ipte gerilme artarsa = Dalga hızlanır",
+    "İp kalınlaşırsa = Dalga yavaşlar",
+    "Su derinliği artarsa = Su dalgası hızlanır",
+    "Ses için ortam yoğunlaşırsa (katı) = Genelde hızlanır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Gözlem",
+   "ciftler": [
+    "Frekans artarsa (aynı ortam) = Dalga boyu kısalır",
+    "Ortam aynı = Hız aynı",
+    "Sığ su = Dalga yavaş",
+    "Derin su = Dalga hızlı"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "İpteki dalga hızına gerilmenin etkisini incelemeyi sırala.",
+   "sira": [
+    "İpi bir ucundan sabitle.",
+    "Farklı gerilmelerle ger.",
+    "Aynı atmayı gönder.",
+    "Atmanın ulaşma sürelerini karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Gözlemden tahmin yürütmeyi sırala.",
+   "sira": [
+    "Sığ ve derin bölgede dalgaları gözle.",
+    "Dalga boylarını karşılaştır.",
+    "Hız farkını tahmin et.",
+    "Tahmini deneyle sına."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Gerilme",
+   "metin": "İpteki gerilme artarsa dalga [hızlanır] ve süre kısalır."
+  },
+  {
+   "kazanim": "FİZ.10.4.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Derin",
+   "metin": "Su dalgaları derin suda [daha hızlı|hızlı] ilerler."
+  },
+  {
+   "kazanim": "FİZ.10.4.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Kaynak",
+   "metin": "Dalganın frekansı [kaynağa|kaynak] bağlıdır, ortam değişince değişmez."
+  },
+  {
+   "kazanim": "FİZ.10.4.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Yansıma",
+   "ciftler": [
+    "Gelme açısı = Yansıma açısı",
+    "Düz engel = Dalga aynı açıyla yansır",
+    "Çukur engel = Dalgaları toplar",
+    "Tümsek engel = Dalgaları dağıtır"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kırılma",
+   "ciftler": [
+    "Derinden sığa = Dalga yavaşlar, normale yaklaşır",
+    "Sığdan derine = Dalga hızlanır, normalden uzaklaşır",
+    "Kırılmada frekans = Değişmez",
+    "Dik geliş = Kırılmadan geçer"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Kırılma",
+   "yonerge": "Derin sudan sığ suya geçen dalgayı izlemeyi sırala.",
+   "sira": [
+    "Dalga derin bölgede hızlıdır.",
+    "Sınıra eğik gelir.",
+    "Sığ bölgede yavaşlar ve dalga boyu kısalır.",
+    "Normale yaklaşarak kırılır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Yansıma",
+   "yonerge": "Dalga leğeninde yansıma deneyini sırala.",
+   "sira": [
+    "Leğene su koy.",
+    "Bir kenara düz engel yerleştir.",
+    "Düz dalga oluştur.",
+    "Gelme ve yansıma açılarını karşılaştır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Yansıma",
+   "metin": "Yansımada gelme açısı yansıma açısına [eşittir|eşit] olarak bulunur."
+  },
+  {
+   "kazanim": "FİZ.10.4.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sığ",
+   "metin": "Su dalgaları sığ bölgede [yavaşlar] ve dalga boyu kısalır."
+  },
+  {
+   "kazanim": "FİZ.10.4.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Frekans",
+   "metin": "Kırılmada dalganın [frekansı|frekans] değişmez."
+  },
+  {
+   "kazanim": "FİZ.10.4.6",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Rezonans",
+   "ciftler": [
+    "Rezonans = Doğal frekansla aynı frekansta zorlanma",
+    "Salıncağı itmek = Doğru zamanda itince genlik artar",
+    "Köprünün sallanması = Rüzgârla rezonans riski",
+    "Bina yüksekliği = Doğal frekansı etkiler"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.6",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Deprem",
+   "ciftler": [
+    "Fay = Yer kabuğundaki kırık",
+    "Odak = Depremin yer altındaki başlangıç noktası",
+    "Merkez üssü = Odağın yeryüzündeki izdüşümü",
+    "Sismograf = Deprem dalgalarını kaydeder"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.6",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Rezonans",
+   "yonerge": "Salıncakta rezonansı sırala.",
+   "sira": [
+    "Salıncak doğal frekansıyla sallanır.",
+    "Her salınımda doğru anda itilir.",
+    "Enerji birikir.",
+    "Genlik artar."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.6",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Dalga",
+   "yonerge": "Deprem dalgalarını istasyona ulaşma sırasına göre sırala.",
+   "sira": [
+    "P dalgası",
+    "S dalgası",
+    "Yüzey dalgaları"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Rezonans",
+   "metin": "Bir sistemin doğal frekansında zorlanıp büyük genlikle titreşmesine [rezonans] denir."
+  },
+  {
+   "kazanim": "FİZ.10.4.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Merkez",
+   "metin": "Odağın yeryüzündeki izdüşümüne [merkez üssü|dış merkez] denir."
+  },
+  {
+   "kazanim": "FİZ.10.4.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sismograf",
+   "metin": "Deprem dalgalarını kaydeden alete [sismograf] denir."
+  },
+  {
+   "kazanim": "FİZ.10.4.7",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Model",
+   "ciftler": [
+    "Fay hattı modeli = İki blok arasında enerji birikmesi",
+    "Sarsma masası = Binaların depreme tepkisi",
+    "Sönümleyici = Titreşimi azaltan düzenek",
+    "Taban izolatörü = Binayı yerden ayıran yastık"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.7",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Bina",
+   "ciftler": [
+    "Kolon ve kiriş = Taşıyıcı sistem",
+    "Zemin etüdü = Zeminin dayanıklılığını ölçer",
+    "Kısa kolon = Tehlikeli yapı hatası",
+    "Deprem yönetmeliği = Yapı kuralları"
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.7",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Basit bir deprem modeli kurmayı sırala.",
+   "sira": [
+    "Bir sarsma masası hazırla.",
+    "Farklı yükseklikte model binalar yerleştir.",
+    "Masayı farklı frekanslarda salla.",
+    "Hangi binanın daha çok sallandığını kaydet."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.7",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "İzolatör",
+   "yonerge": "Taban izolatörlü binanın depremdeki davranışını sırala.",
+   "sira": [
+    "Yer sarsılır.",
+    "İzolatör hareketi esneyerek karşılar.",
+    "Binaya daha az titreşim geçer.",
+    "Hasar azalır."
+   ]
+  },
+  {
+   "kazanim": "FİZ.10.4.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "İzolatör",
+   "metin": "Binayı yer hareketinden ayıran esnek yastıklara taban [izolatörü|izolatör] denir."
+  },
+  {
+   "kazanim": "FİZ.10.4.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Zemin",
+   "metin": "Bina yapılmadan önce zeminin incelenmesine zemin [etüdü] denir."
+  },
+  {
+   "kazanim": "FİZ.10.4.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sönüm",
+   "metin": "Titreşimi azaltan düzeneklere [sönümleyici] denir."
+  }
+ ]
+}

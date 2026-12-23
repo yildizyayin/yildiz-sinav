@@ -1,0 +1,13 @@
+/* Onay bekleyen yoklamalar (1 Dec 2026) */
+.att-appr{background:var(--o-surface,#fff);border:1px solid var(--o-line,#e3e8f3);border-radius:20px;padding:16px 18px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--o-glow,none)}
+.att-appr header{display:flex;flex-wrap:wrap;align-items:center;gap:12px}.att-appr header>div{flex:1;min-width:220px}
+.att-appr h2{margin:0;font-size:17px}.att-appr header p{margin:2px 0 0;font-size:13px;color:var(--o-soft,#5d6675)}
+.att-appr ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.att-appr li{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:10px 4px;border-top:1px solid var(--o-line,#eef0f3)}
+.att-appr li label{flex:1;min-width:220px;display:flex;align-items:center;gap:10px;cursor:pointer}
+.att-appr li label span{display:flex;flex-direction:column;font-size:14px}.att-appr li small{color:var(--o-soft,#5d6675);font-size:12px}
+.att-count{font-size:13px;font-weight:700;color:var(--o-good,#1f9d6b)}.att-count.warn{color:var(--o-bad,#d6364f)}
+.att-back{display:flex;gap:6px;align-items:center}.att-back input{height:34px;min-width:220px}
+.att-appr li label{display:flex!important;flex-direction:row!important;align-items:center!important;gap:12px!important;margin:0!important;font-weight:400}
+.att-appr li label input[type="checkbox"]{width:20px!important;height:20px!important;min-width:20px;flex:0 0 20px;margin:0!important;padding:0!important;accent-color:var(--o-accent,#3346d3);box-shadow:none!important}
+.att-appr li label span strong{font-size:15px}

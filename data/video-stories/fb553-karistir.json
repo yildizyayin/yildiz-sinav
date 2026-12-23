@@ -1,0 +1,207 @@
+{
+  "id": "vstory_fb553_karistir",
+  "outcomeCode": "FB.5.5.3",
+  "gradeLevel": 5,
+  "title": "Karıştır ve Gözle",
+  "summary": "Ela ile Kaan 60 °C ve 20 °C suyu karıştırıp ısı alışverişini gözlemliyor ve çıkarım yapıyor. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Karıştır ve Gözle",
+        "media": "/video-hikaye/fb553/s1.mp4",
+        "poster": "/video-hikaye/fb553/s1.jpg",
+        "duration": 22.8,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence karışımın sıcaklığı yaklaşık kaç °C olur?",
+          "options": [
+            {
+              "id": "forty",
+              "text": "Yaklaşık 40 °C",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "eighty",
+              "text": "80 °C",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb553/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb553/s2a.mp4",
+        "poster": "/video-hikaye/fb553/s2a.jpg",
+        "duration": 13.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb553/s2b.mp4",
+        "poster": "/video-hikaye/fb553/s2b.jpg",
+        "duration": 17.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb553/s3.mp4",
+        "poster": "/video-hikaye/fb553/s3.jpg",
+        "duration": 28.9,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.4,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Eşit miktarda 60 °C ve 20 °C su karışınca son sıcaklık yaklaşık kaç °C olur?",
+            "public": {
+              "unit": "°C"
+            },
+            "answer": {
+              "numeric": {
+                "value": 40,
+                "tolerance": 0
+              }
+            },
+            "show": "yaklaşık 40 °C",
+            "explain": "(60 + 20) ÷ 2 = 40.",
+            "voice": "/video-hikaye/fb553/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb553/ses/x-c1-f4f5fadee6c7.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 10.3,
+            "rewindTo": 5.6,
+            "kind": "CHOICE",
+            "prompt": "Isı hangi yönde akar?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Soğuk maddeden sıcak maddeye"
+                },
+                {
+                  "key": "B",
+                  "text": "Sıcak maddeden soğuk maddeye"
+                },
+                {
+                  "key": "C",
+                  "text": "Her iki yöne eşit"
+                },
+                {
+                  "key": "D",
+                  "text": "Hiç akmaz"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Sıcak maddeden soğuk maddeye",
+            "explain": "Isı her zaman sıcaklığı yüksek maddeden düşük maddeye akar.",
+            "voice": "/video-hikaye/fb553/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb553/ses/x-c2-43e92ca1562f.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 14.8,
+            "rewindTo": 10.1,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Isı alan maddenin sıcaklığı [b1]."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "artar",
+                    "yükselir"
+                  ]
+                }
+              }
+            },
+            "show": "artar",
+            "explain": "Isı alan maddenin sıcaklığı artar, ısı veren maddenin sıcaklığı azalır.",
+            "voice": "/video-hikaye/fb553/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb553/ses/x-c3-81bf3b22b799.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 22.3,
+            "rewindTo": 15.0,
+            "kind": "SEQUENCE",
+            "prompt": "Deney adımlarını sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Suları karıştır."
+                },
+                {
+                  "id": "w1",
+                  "text": "İki kaba eşit su koy."
+                },
+                {
+                  "id": "w4",
+                  "text": "Son sıcaklığı ölç."
+                },
+                {
+                  "id": "w2",
+                  "text": "Sıcaklıkları ölç."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "İki kaba eşit su koy. → Sıcaklıkları ölç. → Suları karıştır. → Son sıcaklığı ölç.",
+            "explain": "Önce eşit su konur, sıcaklıklar ölçülür, karıştırılır ve son sıcaklık ölçülür.",
+            "voice": "/video-hikaye/fb553/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb553/ses/x-c4-1b8eeb59572f.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb553/s4.mp4",
+        "poster": "/video-hikaye/fb553/s4.jpg",
+        "duration": 23.2,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

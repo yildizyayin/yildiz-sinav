@@ -1,0 +1,1535 @@
+{
+ "paket": "10. sınıf Kimya · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "KİM.10.1.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kanıt",
+   "ciftler": [
+    "Gaz çıkışı = Köpürme ve kabarcık",
+    "Renk değişimi = Kimyasal değişim kanıtı olabilir",
+    "Çökelek oluşumu = Çözeltide katı tortu",
+    "Isı ve ışık yayılması = Yanma tepkimesi kanıtı"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Değişim",
+   "ciftler": [
+    "Kâğıdın yanması = Kimyasal, hızlı",
+    "Buzun erimesi = Fiziksel, hâl değişimi",
+    "Demirin paslanması = Kimyasal, yavaş",
+    "Şekerin suda çözünmesi = Fiziksel, çözünme"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem",
+   "yonerge": "Sirke ile karbonat tepkimesini gözlemlemeyi sırala.",
+   "sira": [
+    "Kaba karbonat koy.",
+    "Üzerine sirke dök.",
+    "Köpürme ve gaz çıkışını gözle.",
+    "Kimyasal değişim olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Ayırt",
+   "yonerge": "Fiziksel ve kimyasal değişimi ayırt etmeyi sırala.",
+   "sira": [
+    "Maddenin kimliğinin değişip değişmediğine bak.",
+    "Yeni madde oluşup oluşmadığını kontrol et.",
+    "Kanıtları (gaz, çökelek, renk) ara.",
+    "Değişim türünü belirle."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Çökelek",
+   "metin": "Çözeltide oluşan katı tortuya [çökelek] denir."
+  },
+  {
+   "kazanim": "KİM.10.1.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Yeni",
+   "metin": "Kimyasal değişimde [yeni] madde oluşur."
+  },
+  {
+   "kazanim": "KİM.10.1.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Pas",
+   "metin": "Demirin paslanması [kimyasal] bir değişimdir."
+  },
+  {
+   "kazanim": "KİM.10.1.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Model",
+   "ciftler": [
+    "Çarpışma teorisi = Tanecikler etkin çarpışmalıdır",
+    "Aktifleşme enerjisi = Tepkime için gereken en düşük enerji",
+    "Uygun yönelim = Etkin çarpışma şartı",
+    "Katalizör = Aktifleşme enerjisini düşürür"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Etken",
+   "ciftler": [
+    "Sıcaklık artarsa = Etkin çarpışma sayısı artar",
+    "Derişim artarsa = Çarpışma sayısı artar",
+    "Yüzey alanı artarsa = Temas noktası artar",
+    "Katalizör eklenirse = Aktifleşme enerjisi düşer"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Çarpışma",
+   "yonerge": "Bir tepkimenin gerçekleşmesini sırala.",
+   "sira": [
+    "Tanecikler hareket eder.",
+    "Birbirleriyle çarpışır.",
+    "Yeterli enerji ve uygun yönelimle çarpışma etkin olur.",
+    "Ürünler oluşur."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hız",
+   "yonerge": "Aynı kütlede kalsiyum karbonatın asitle tepkime hızını yavaştan hızlıya sırala.",
+   "sira": [
+    "Tek parça büyük taş",
+    "Küçük parçalar",
+    "İri toz",
+    "İnce toz"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Aktifleşme",
+   "metin": "Tepkimenin başlaması için gereken en düşük enerjiye [aktifleşme] enerjisi denir."
+  },
+  {
+   "kazanim": "KİM.10.1.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Katalizör",
+   "metin": "Tepkimeyi hızlandırıp kendisi harcanmayan maddeye [katalizör] denir."
+  },
+  {
+   "kazanim": "KİM.10.1.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Etkin",
+   "metin": "Ürün oluşturan çarpışmaya [etkin] çarpışma denir."
+  },
+  {
+   "kazanim": "KİM.10.1.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Tür",
+   "ciftler": [
+    "Yanma = Oksijenle tepkime",
+    "Sentez = İki maddeden tek ürün",
+    "Analiz = Bir maddenin ayrışması",
+    "Nötrleşme = Asit ve bazdan tuz ve su"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Metanın yanması = Yanma tepkimesi",
+    "Hidrojen ve oksijenden su = Sentez tepkimesi",
+    "Suyun elektrolizi = Analiz tepkimesi",
+    "HCl ile NaOH = Nötrleşme tepkimesi"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem",
+   "yonerge": "Nötrleşme tepkimesini gözlemlemeyi sırala.",
+   "sira": [
+    "Bir miktar baz çözeltisine fenolftalein damlat.",
+    "Pembe rengi gözle.",
+    "Damla damla asit ekle.",
+    "Renk kaybolunca nötrleşmeyi kaydet."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Çökelme",
+   "yonerge": "Çökelme tepkimesi gözlemini sırala.",
+   "sira": [
+    "İki berrak çözelti hazırla.",
+    "Çözeltileri karıştır.",
+    "Bulanıklık oluştuğunu gözle.",
+    "Dibe çöken katıyı kaydet."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Nötrleşme",
+   "metin": "Asit ile bazın tuz ve su oluşturduğu tepkimeye [nötrleşme] denir."
+  },
+  {
+   "kazanim": "KİM.10.1.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Analiz",
+   "metin": "Bir bileşiğin daha basit maddelere ayrışmasına [analiz|ayrışma] tepkimesi denir."
+  },
+  {
+   "kazanim": "KİM.10.1.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Yanma",
+   "metin": "Maddenin oksijenle tepkimeye girmesine [yanma] denir."
+  },
+  {
+   "kazanim": "KİM.10.1.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Mol",
+   "ciftler": [
+    "1 mol = 6,02 × 10²³ tanecik",
+    "Avogadro sayısı = 6,02 × 10²³",
+    "Mol kütlesi = 1 molün gram cinsinden kütlesi",
+    "Normal koşullarda 1 mol gaz = 22,4 L"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "1 mol H₂O = 18 g",
+    "2 mol C = 24 g",
+    "0,5 mol O₂ = 16 g",
+    "1 mol NaCl = 58,5 g"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "36 g suyun mol sayısını bulmayı sırala.",
+   "sira": [
+    "Suyun mol kütlesi: 18 g/mol",
+    "Kütleyi mol kütlesine böl.",
+    "36 ÷ 18",
+    "2 mol"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Tanım",
+   "yonerge": "Mol kavramını operasyonel tanımlamayı sırala.",
+   "sira": [
+    "Sayılamayacak kadar küçük tanecikleri düşün.",
+    "Bir paket birimi seç: 6,02 × 10²³.",
+    "Bu pakete mol de.",
+    "Kütleyle ilişkisini mol kütlesiyle kur."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Avogadro",
+   "metin": "1 moldeki tanecik sayısına [Avogadro] sayısı denir."
+  },
+  {
+   "kazanim": "KİM.10.1.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Gaz",
+   "metin": "Normal koşullarda 1 mol gaz [22,4] L hacim kaplar."
+  },
+  {
+   "kazanim": "KİM.10.1.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Kütle",
+   "metin": "2 mol suyun kütlesi [36] g olur."
+  },
+  {
+   "kazanim": "KİM.10.1.4",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Mol",
+   "problem": "88 g CO₂ kaç moldür? (C: 12, O: 16)",
+   "adimlar": [
+    "CO₂’nin mol kütlesi kaçtır? = 44",
+    "88 ÷ 44 = 2"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Özellik",
+   "ciftler": [
+    "Yoğunluk = Kütle ÷ hacim",
+    "Erime noktası = Ayırt edici özellik",
+    "Kaynama noktası = Ayırt edici özellik, basınca bağlı",
+    "Kütle = Ayırt edici değil"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "20 g, 10 mL = 2 g/mL",
+    "50 g, 25 cm³ = 2 g/cm³",
+    "Su yoğunluğu = 1 g/mL",
+    "27 g alüminyum, 10 cm³ = 2,7 g/cm³"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "İlişki",
+   "yonerge": "Kütle-hacim grafiğinden yoğunluk bulmayı sırala.",
+   "sira": [
+    "Farklı hacimlerde maddenin kütlesini ölç.",
+    "Kütle-hacim grafiğini çiz.",
+    "Grafiğin doğru olduğunu gör.",
+    "Eğimin yoğunluk olduğunu bul."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Yoğunluk",
+   "yonerge": "Maddeleri yoğunluk küçükten büyüğe sırala.",
+   "sira": [
+    "Hava",
+    "Yağ",
+    "Su",
+    "Alüminyum",
+    "Demir"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Yoğunluk",
+   "metin": "Birim hacmin kütlesine [yoğunluk|özkütle] denir."
+  },
+  {
+   "kazanim": "KİM.10.1.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Ayırt",
+   "metin": "Kütle ve hacim ayırt edici özellik [değildir|değil] çünkü miktara bağlıdır."
+  },
+  {
+   "kazanim": "KİM.10.1.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Hesap",
+   "metin": "30 g kütleli 15 mL sıvının yoğunluğu [2] g/mL olur."
+  },
+  {
+   "kazanim": "KİM.10.1.6",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Denkleştirme",
+   "ciftler": [
+    "H₂ + O₂ → H₂O = 2H₂ + O₂ → 2H₂O",
+    "N₂ + H₂ → NH₃ = N₂ + 3H₂ → 2NH₃",
+    "Mg + O₂ → MgO = 2Mg + O₂ → 2MgO",
+    "CH₄ + O₂ → CO₂ + H₂O = CH₄ + 2O₂ → CO₂ + 2H₂O"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.6",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Kütlenin korunumu = Girenlerin kütlesi ürünlerinkine eşit",
+    "Katsayı = Tanecik sayısını gösterir",
+    "Alt indis = Değiştirilmez",
+    "Atom sayısı = Her iki tarafta eşit olmalı"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.6",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Denkleştir",
+   "yonerge": "Al + O₂ → Al₂O₃ tepkimesini denkleştirmeyi sırala.",
+   "sira": [
+    "Oksijen atomlarını eşitlemek için O₂ katsayısını 3, Al₂O₃ katsayısını 2 yap.",
+    "Sağda 4 Al oluştu.",
+    "Sol Al katsayısını 4 yap.",
+    "4Al + 3O₂ → 2Al₂O₃"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.6",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Kontrol",
+   "yonerge": "Denkleştirilmiş denklemi kontrol etmeyi sırala.",
+   "sira": [
+    "Soldaki her elementin atom sayısını say.",
+    "Sağdakileri say.",
+    "Karşılaştır.",
+    "Eşitse denklem denktir."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "İndis",
+   "metin": "Denkleştirmede formüllerdeki alt [indisler|indis] değiştirilmez."
+  },
+  {
+   "kazanim": "KİM.10.1.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Korunum",
+   "metin": "Kimyasal tepkimelerde [kütle] korunur."
+  },
+  {
+   "kazanim": "KİM.10.1.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Katsayı",
+   "metin": "2H₂ + O₂ → 2H₂O denkleminde suyun katsayısı [2] olur."
+  },
+  {
+   "kazanim": "KİM.10.1.7",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Stokiyometri",
+   "ciftler": [
+    "2H₂ + O₂ → 2H₂O, 4 mol H₂ = 4 mol H₂O",
+    "N₂ + 3H₂ → 2NH₃, 3 mol H₂ = 2 mol NH₃",
+    "1 mol CH₄ yanınca = 2 mol O₂ harcar",
+    "Sınırlayıcı bileşen = Önce tükenen madde"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.7",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Mol oranı = Katsayılardan bulunur",
+    "Artan madde = Fazla olan bileşen",
+    "Verim = Gerçek ürün ÷ kuramsal ürün",
+    "Kuramsal verim = Hesaplanan en fazla ürün"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.7",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "2H₂ + O₂ → 2H₂O tepkimesinde 8 g H₂’den kaç g su oluşur? Adımları sırala.",
+   "sira": [
+    "8 g H₂: 4 mol",
+    "Mol oranı 1:1, 4 mol H₂O",
+    "4 × 18",
+    "72 g"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.7",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Sınırlayıcı",
+   "yonerge": "Sınırlayıcı bileşeni bulmayı sırala.",
+   "sira": [
+    "Girenlerin mol sayılarını bul.",
+    "Mol oranlarını katsayılarla karşılaştır.",
+    "Önce tükenecek maddeyi belirle.",
+    "Ürün miktarını sınırlayıcıya göre hesapla."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sınırlayıcı",
+   "metin": "Tepkimede önce tükenen maddeye [sınırlayıcı] bileşen denir."
+  },
+  {
+   "kazanim": "KİM.10.1.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Oran",
+   "metin": "Mol oranları denklemdeki [katsayılardan|katsayılar] bulunur."
+  },
+  {
+   "kazanim": "KİM.10.1.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Verim",
+   "metin": "Gerçek ürünün kuramsal ürüne oranına [verim] denir."
+  },
+  {
+   "kazanim": "KİM.10.1.7",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Ürün",
+   "problem": "N₂ + 3H₂ → 2NH₃ tepkimesinde 6 mol H₂ tamamen harcanırsa kaç mol NH₃ oluşur?",
+   "adimlar": [
+    "6 ÷ 3 = 2",
+    "2 × 2 = 4"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.8",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Gaz özelliği",
+   "ciftler": [
+    "Sıkıştırılabilir = Tanecikler arası boşluk büyük",
+    "Yayılır = Bulunduğu kabı doldurur",
+    "Basınç uygular = Taneciklerin çeper çarpışmaları",
+    "Düşük yoğunluk = Katı ve sıvılardan hafif"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.8",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Değişken",
+   "ciftler": [
+    "Basınç = Pascal ya da atm",
+    "Hacim = Litre",
+    "Sıcaklık = Kelvin",
+    "Miktar = Mol"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.8",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem",
+   "yonerge": "Şırıngayla gaz sıkıştırma gözlemini sırala.",
+   "sira": [
+    "Şırıngaya hava çek.",
+    "Ucunu kapat.",
+    "Pistonu it.",
+    "Hacmin azaldığını, direncin arttığını gözle."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.8",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Yayılma",
+   "yonerge": "Kokunun odada yayılmasını sırala.",
+   "sira": [
+    "Parfüm şişesi açılır.",
+    "Gaz tanecikleri çıkar.",
+    "Tanecikler havada rastgele hareket eder.",
+    "Koku odanın her yerine yayılır."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.8",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sıkıştırma",
+   "metin": "Gazlar tanecikler arası boşluk büyük olduğu için [sıkıştırılabilir|sıkıştırılabilir.] ve hacmi azalır."
+  },
+  {
+   "kazanim": "KİM.10.1.8",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Kelvin",
+   "metin": "Gaz hesaplarında sıcaklık [kelvin] cinsinden kullanılır."
+  },
+  {
+   "kazanim": "KİM.10.1.8",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Basınç",
+   "metin": "Gaz basıncı taneciklerin kabın [çeperlerine|çeperine] çarpmasıyla oluşur."
+  },
+  {
+   "kazanim": "KİM.10.1.9",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Yasa",
+   "ciftler": [
+    "Boyle = Sabit sıcaklıkta basınç artarsa hacim azalır",
+    "Charles = Sabit basınçta sıcaklık artarsa hacim artar",
+    "Gay-Lussac = Sabit hacimde sıcaklık artarsa basınç artar",
+    "Avogadro = Mol artarsa hacim artar"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.9",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Dalgıçtan çıkan kabarcık yüzeye yaklaştıkça büyür = Boyle",
+    "Sıcakta balon şişer = Charles",
+    "Güneşte bırakılan sprey kutusu = Gay-Lussac",
+    "Balona hava üflemek = Avogadro"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.9",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Boyle",
+   "yonerge": "Boyle yasasını sorgulayan deneyi sırala.",
+   "sira": [
+    "Sabit sıcaklıkta gaz hacmini ölç.",
+    "Basıncı iki katına çıkar.",
+    "Hacmin yarıya indiğini gözle.",
+    "Basınç ile hacmin ters orantılı olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.9",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Charles",
+   "yonerge": "Charles yasasını gösteren gözlemi sırala.",
+   "sira": [
+    "Balonu şişir ve ağzını bağla.",
+    "Sıcak suya koy.",
+    "Balonun büyüdüğünü gözle.",
+    "Soğuk suya koyunca küçüldüğünü gör."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.9",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Boyle",
+   "metin": "Sabit sıcaklıkta basınç ile hacmin ters orantılı olduğunu söyleyen yasa [Boyle] yasasıdır."
+  },
+  {
+   "kazanim": "KİM.10.1.9",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Charles",
+   "metin": "Sabit basınçta hacim mutlak sıcaklıkla [doğru] orantılıdır."
+  },
+  {
+   "kazanim": "KİM.10.1.9",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sprey",
+   "metin": "Güneşte kalan sprey kutusu basınç [arttığı|artışı] için tehlikelidir."
+  },
+  {
+   "kazanim": "KİM.10.1.10",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "İdeal gaz",
+   "ciftler": [
+    "PV = nRT",
+    "R = Gaz sabiti, 0,082 L·atm/mol·K",
+    "Normal koşullar = 0 °C ve 1 atm",
+    "İdeal gaz = Tanecik hacmi ve etkileşimi ihmal edilen gaz"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.10",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "1 mol, 273 K, 1 atm = 22,4 L",
+    "2 mol, 273 K, 1 atm = 44,8 L",
+    "1 mol, 273 K, 2 atm = 11,2 L",
+    "4 mol, 273 K, 1 atm = 89,6 L"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.10",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "İdeal gaz denklemine ulaşmayı sırala.",
+   "sira": [
+    "Boyle: hacim basınçla ters orantılı.",
+    "Charles: hacim sıcaklıkla doğru orantılı.",
+    "Avogadro: hacim mol sayısıyla doğru orantılı.",
+    "Birleştir: PV = nRT"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.10",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "2 mol gazın 4 atm ve 273 K’deki hacmini bulmayı sırala.",
+   "sira": [
+    "V = nRT/P",
+    "2 × 0,082 × 273",
+    "Yaklaşık 44,8",
+    "44,8 ÷ 4 = 11,2 L"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.10",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sabit",
+   "metin": "İdeal gaz denklemindeki R’ye gaz [sabiti] denir."
+  },
+  {
+   "kazanim": "KİM.10.1.10",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Normal",
+   "metin": "Normal koşullar 0 °C ve [1] atm basınçtır."
+  },
+  {
+   "kazanim": "KİM.10.1.10",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "İdeal",
+   "metin": "Tanecikler arası etkileşimi ihmal edilen gaza [ideal] gaz denir."
+  },
+  {
+   "kazanim": "KİM.10.1.11",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Yayılma",
+   "ciftler": [
+    "Difüzyon = Gazın başka gaz içinde yayılması",
+    "Efüzyon = Gazın küçük delikten kaçması",
+    "Hafif gaz = Daha hızlı yayılır",
+    "Graham yasası = Yayılma hızı mol kütlesinin kareköküyle ters orantılı"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.11",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "NH₃ ve HCl cam boruda = Beyaz halka HCl tarafına yakın oluşur",
+    "Helyum balonu = Zamanla söner",
+    "Parfüm kokusu = Difüzyon",
+    "Lastikten hava kaçması = Efüzyon"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.11",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "NH₃ ve HCl difüzyon deneyini sırala.",
+   "sira": [
+    "Cam borunun iki ucuna pamuk koy.",
+    "Bir pamuğu NH₃, diğerini HCl ile ıslat.",
+    "Uçları kapat.",
+    "Beyaz halkanın HCl tarafına yakın oluştuğunu gözle."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.11",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hız",
+   "yonerge": "Gazları yayılma hızı yavaştan hızlıya sırala.",
+   "sira": [
+    "CO₂ (44)",
+    "O₂ (32)",
+    "N₂ (28)",
+    "He (4)",
+    "H₂ (2)"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.1.11",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Hafif",
+   "metin": "Mol kütlesi küçük gazlar daha [hızlı] yayılır."
+  },
+  {
+   "kazanim": "KİM.10.1.11",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Efüzyon",
+   "metin": "Gazın küçük bir delikten kaçmasına [efüzyon] denir."
+  },
+  {
+   "kazanim": "KİM.10.1.11",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Halka",
+   "metin": "NH₃ daha hafif olduğu için beyaz halka [HCl] tarafına yakın oluşur."
+  },
+  {
+   "kazanim": "KİM.10.2.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Çözünme",
+   "ciftler": [
+    "Çözücü = Ortamda çok olan madde",
+    "Çözünen = Ortamda az olan madde",
+    "Hidratasyon = Su moleküllerinin iyonları sarması",
+    "Solvatasyon = Çözücü moleküllerinin çözüneni sarması"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Model",
+   "ciftler": [
+    "Tuzun suda çözünmesi = İyonlar ayrılır ve su ile sarılır",
+    "Şekerin suda çözünmesi = Moleküller ayrılır, hidrojen bağı kurulur",
+    "İyot ve alkol = Moleküler çözünme",
+    "Yağ ve su = Çözünme olmaz"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Tuzun suda çözünme modelini sırala.",
+   "sira": [
+    "Su molekülleri tuz kristaline yaklaşır.",
+    "Polar su molekülleri iyonları çeker.",
+    "İyonlar kristalden kopar.",
+    "İyonlar su molekülleriyle sarılır."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hız",
+   "yonerge": "Çözünmeyi hızlandıran işlemleri sırala.",
+   "sira": [
+    "Katıyı toz hâline getir.",
+    "Karıştır.",
+    "Sıcaklığı artır.",
+    "Çözünmenin hızlandığını gözle."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Hidratasyon",
+   "metin": "Su moleküllerinin iyonları sarmasına [hidratasyon] denir."
+  },
+  {
+   "kazanim": "KİM.10.2.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Çözücü",
+   "metin": "Çözeltide miktarı çok olan maddeye [çözücü] denir."
+  },
+  {
+   "kazanim": "KİM.10.2.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Yağ",
+   "metin": "Yağ suda [çözünmez] çünkü apolardır."
+  },
+  {
+   "kazanim": "KİM.10.2.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Çözünürlük",
+   "ciftler": [
+    "Tuz-su = Çözünür, iyonik-polar",
+    "Yağ-benzin = Çözünür, apolar-apolar",
+    "Yağ-su = Çözünmez",
+    "İyot-karbon tetraklorür = Çözünür, moleküler apolar"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Kanıt",
+   "ciftler": [
+    "Karışım homojen = Çözünme gerçekleşti",
+    "İki faz ayrı = Çözünme yok",
+    "Elektrik iletimi = İyonik çözünme",
+    "Renk dağılımı = Çözünmenin göstergesi"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Açıklama",
+   "yonerge": "Bir maddenin çözünüp çözünmeyeceğini açıklamayı sırala.",
+   "sira": [
+    "Çözücü ve çözünenin polarlığını belirle.",
+    "Tanecikler arası etkileşimleri karşılaştır.",
+    "\"Benzer benzeri çözer\" ilkesini uygula.",
+    "Gözlemle kanıtla."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Leke",
+   "yonerge": "Yağ lekesini temizleme yöntemini sırala.",
+   "sira": [
+    "Lekenin apolar yağ olduğunu belirle.",
+    "Su ile çıkmadığını gözle.",
+    "Apolar bir çözücü ya da deterjan kullan.",
+    "Lekenin çözündüğünü gör."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Benzer",
+   "metin": "\"Benzer [benzeri] çözer\" ilkesi çözünürlüğü açıklar."
+  },
+  {
+   "kazanim": "KİM.10.2.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Faz",
+   "metin": "Çözünme gerçekleşmezse karışımda iki ayrı [faz] görülür."
+  },
+  {
+   "kazanim": "KİM.10.2.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Deterjan",
+   "metin": "Deterjan hem polar hem apolar uçlu olduğu için [yağı|yağ] suda dağıtabilir."
+  },
+  {
+   "kazanim": "KİM.10.2.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Tür",
+   "ciftler": [
+    "İyonik çözünme = Tuzun suda çözünmesi",
+    "Moleküler çözünme = Şekerin suda çözünmesi",
+    "Endotermik çözünme = Isı alarak, çözelti soğur",
+    "Ekzotermik çözünme = Isı vererek, çözelti ısınır"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.3",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Amonyum nitratın çözünmesi = Endotermik, soğuk kompres",
+    "NaOH’ın çözünmesi = Ekzotermik",
+    "Alkolün suda çözünmesi = Moleküler",
+    "KCl’nin suda çözünmesi = İyonik"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir çözünme olayını sınıflandırmayı sırala.",
+   "sira": [
+    "Çözünenin iyonik mi moleküler mi olduğuna bak.",
+    "Çözeltinin elektrik iletip iletmediğini test et.",
+    "Sıcaklık değişimini ölç.",
+    "Çözünme türünü adlandır."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.3",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Kompres",
+   "yonerge": "Anlık soğuk kompresin çalışmasını sırala.",
+   "sira": [
+    "Kompres sıkılır.",
+    "İçindeki su ile tuz karışır.",
+    "Tuz ısı alarak çözünür.",
+    "Kompres soğur."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Endotermik",
+   "metin": "Isı alarak gerçekleşen çözünmeye [endotermik] çözünme denir."
+  },
+  {
+   "kazanim": "KİM.10.2.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "İyonik",
+   "metin": "Tuzun suda çözünmesi [iyonik] çözünmedir."
+  },
+  {
+   "kazanim": "KİM.10.2.3",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Şeker",
+   "metin": "Şekerin suda çözünmesi [moleküler] çözünmedir."
+  },
+  {
+   "kazanim": "KİM.10.2.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Çözünürlük",
+   "ciftler": [
+    "Çözünürlük = Belli sıcaklıkta 100 g suda çözünebilen en fazla madde",
+    "Doymuş çözelti = Daha fazla çözemeyen",
+    "Doymamış çözelti = Daha çözebilen",
+    "Aşırı doymuş = Doymuştan fazla çözünen içeren, kararsız"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.4",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "100 g suda 36 g NaCl (20 °C) = Doymuş",
+    "100 g suda 20 g NaCl (20 °C) = Doymamış",
+    "50 g suda 18 g NaCl (20 °C) = Doymuş, oran aynı",
+    "200 g suda 72 g NaCl = Doymuş, iki katı"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Tanım",
+   "yonerge": "Çözünürlüğü operasyonel tanımlamayı sırala.",
+   "sira": [
+    "Sabit sıcaklıkta 100 g su al.",
+    "Azar azar tuz ekleyip karıştır.",
+    "Tuz çözünmeyip dibe çökünce dur.",
+    "Çözünen toplam kütle çözünürlüktür."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.4",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Doygunluk",
+   "yonerge": "Çözeltileri derişikliğe göre sırala (aynı sıcaklık).",
+   "sira": [
+    "Doymamış",
+    "Doymuş",
+    "Aşırı doymuş"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Doymuş",
+   "metin": "Daha fazla madde çözemeyen çözeltiye [doymuş] çözelti denir."
+  },
+  {
+   "kazanim": "KİM.10.2.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Aşırı",
+   "metin": "Kararsız olan ve çözünürlükten fazla madde içeren çözeltiye aşırı [doymuş] çözelti denir."
+  },
+  {
+   "kazanim": "KİM.10.2.4",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Hesap",
+   "metin": "20 °C’ta NaCl çözünürlüğü 36 g/100 g su ise 50 g suda en fazla [18] g çözünür."
+  },
+  {
+   "kazanim": "KİM.10.2.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Etken",
+   "ciftler": [
+    "Katıların çoğu, sıcaklık artarsa = Çözünürlük artar",
+    "Gazlar, sıcaklık artarsa = Çözünürlük azalır",
+    "Gazlar, basınç artarsa = Daha çok gaz çözünür",
+    "Karıştırma = Hızı artırır, çözünürlüğü değiştirmez"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.5",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Gazoz açılınca köpürmesi = Basınç düşer, gaz çıkar",
+    "Sıcak suda şeker = Daha çok çözünür",
+    "Sıcak yazda balık ölümleri = Suda oksijen azalır",
+    "Dalgıç hastalığı = Basınç değişimiyle gaz çözünürlüğü"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Kanıt",
+   "yonerge": "Gaz çözünürlüğüne sıcaklığın etkisini kanıtlamayı sırala.",
+   "sira": [
+    "İki şişe gazoz al.",
+    "Birini soğuk, birini ılık suya koy.",
+    "Kapaklarını aynı anda aç.",
+    "Ilık olanın daha çok köpürdüğünü gözle."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.5",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Ayırt",
+   "yonerge": "Hız ile çözünürlüğü ayırt etmeyi sırala.",
+   "sira": [
+    "Karıştırmanın çözünmeyi hızlandırdığını gözle.",
+    "Çözünebilen en fazla miktarı ölç.",
+    "Karıştırmanın bu miktarı değiştirmediğini gör.",
+    "Karıştırmanın yalnız hızı etkilediği sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Gaz",
+   "metin": "Sıcaklık arttıkça gazların sudaki çözünürlüğü [azalır] ve gaz kaçar."
+  },
+  {
+   "kazanim": "KİM.10.2.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Basınç",
+   "metin": "Basınç arttıkça gazların çözünürlüğü [artar] ve daha çok gaz çözünür."
+  },
+  {
+   "kazanim": "KİM.10.2.5",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Karıştırma",
+   "metin": "Karıştırma çözünürlüğü değil çözünme [hızını|hızı] etkiler."
+  },
+  {
+   "kazanim": "KİM.10.2.6",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Tür",
+   "ciftler": [
+    "Seyreltik = Az çözünen içerir",
+    "Derişik = Çok çözünen içerir",
+    "Elektrolit = Elektriği iletir",
+    "Elektrolit olmayan = Elektriği iletmez"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.6",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Tuzlu su = Elektrolit",
+    "Şekerli su = Elektrolit değil",
+    "Hava = Gaz çözelti",
+    "Pirinç alaşımı = Katı çözelti"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.6",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Sınıflama",
+   "yonerge": "Bir çözeltiyi sınıflandırmayı sırala.",
+   "sira": [
+    "Fiziksel hâlini belirle.",
+    "Elektrik iletip iletmediğini test et.",
+    "Çözünen miktarına bak.",
+    "Uygun sınıfa yerleştir."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.6",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hâl",
+   "yonerge": "Çözeltileri katı, sıvı, gaz hâline göre sırala.",
+   "sira": [
+    "Katı çözelti: çelik",
+    "Sıvı çözelti: tuzlu su",
+    "Gaz çözelti: hava"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Elektrolit",
+   "metin": "Elektriği ileten çözeltilere [elektrolit] denir."
+  },
+  {
+   "kazanim": "KİM.10.2.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Seyreltik",
+   "metin": "Az miktarda çözünen içeren çözeltiye [seyreltik] çözelti denir."
+  },
+  {
+   "kazanim": "KİM.10.2.6",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Alaşım",
+   "metin": "Metallerin oluşturduğu katı çözeltiye [alaşım] denir."
+  },
+  {
+   "kazanim": "KİM.10.2.7",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Molarite",
+   "ciftler": [
+    "Molarite = Mol ÷ litre çözelti",
+    "1 mol, 1 L = 1 M",
+    "0,5 mol, 250 mL = 2 M",
+    "2 mol, 4 L = 0,5 M"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.7",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Seyreltme",
+   "ciftler": [
+    "Su eklenirse = Mol sabit, molarite azalır",
+    "M₁V₁ = M₂V₂",
+    "Derişim yarıya = Hacim iki katı",
+    "Buharlaştırma = Molarite artar"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.7",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "20 g NaOH ile hazırlanan 500 mL çözeltinin molaritesini bulmayı sırala (NaOH: 40).",
+   "sira": [
+    "Mol sayısı: 20 ÷ 40",
+    "0,5 mol",
+    "Hacim: 0,5 L",
+    "Molarite 1 M"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.7",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Seyreltme",
+   "yonerge": "2 M 100 mL çözeltiyi 0,5 M yapmayı sırala.",
+   "sira": [
+    "Mol: 2 × 0,1 = 0,2",
+    "Gereken hacim: 0,2 ÷ 0,5",
+    "0,4 L",
+    "300 mL su ekle."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Molarite",
+   "metin": "Bir litre çözeltideki çözünen mol sayısına [molarite|molar derişim] denir."
+  },
+  {
+   "kazanim": "KİM.10.2.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Seyreltme",
+   "metin": "Çözeltiye su eklenince mol sayısı [değişmez|sabit kalır] ama molarite azalır."
+  },
+  {
+   "kazanim": "KİM.10.2.7",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Hesap",
+   "metin": "0,2 mol çözünen ile hazırlanan 400 mL çözelti [0,5] M olur."
+  },
+  {
+   "kazanim": "KİM.10.2.7",
+   "sinif": 10,
+   "tur": "STEPS",
+   "baslik": "Molarite",
+   "problem": "2 L çözeltide 3 mol çözünen varsa molarite kaçtır?",
+   "adimlar": [
+    "3 ÷ 2 = 1,5",
+    "Molarite (M) = 1,5"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.8",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Koligatif",
+   "ciftler": [
+    "Kaynama noktası yükselmesi = Çözünen tanecik sayısıyla artar",
+    "Donma noktası alçalması = Tanecik sayısı arttıkça büyür",
+    "NaCl = 2 tanecik verir",
+    "Şeker = 1 tanecik verir"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.8",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Yollara tuz atmak = Buzun donma noktasını düşürür",
+    "Antifriz = Radyatör suyunun donmasını önler",
+    "Makarna suyuna tuz = Kaynama noktası biraz yükselir",
+    "Deniz suyu = Tatlı sudan düşük sıcaklıkta donar"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.8",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Tanecik",
+   "yonerge": "Aynı derişimde çözeltileri donma noktası yüksekten düşüğe sırala.",
+   "sira": [
+    "Saf su",
+    "Şeker çözeltisi",
+    "NaCl çözeltisi",
+    "CaCl₂ çözeltisi"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.8",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Tuz",
+   "yonerge": "Yollara tuz atılınca olanları sırala.",
+   "sira": [
+    "Tuz buzun üstüne serpilir.",
+    "Tuz eriyen az miktar suda çözünür.",
+    "Çözeltinin donma noktası düşer.",
+    "Buz erir ve yol açılır."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.2.8",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Tanecik",
+   "metin": "Koligatif özellikler çözünenin türüne değil [tanecik] sayısına bağlıdır."
+  },
+  {
+   "kazanim": "KİM.10.2.8",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Antifriz",
+   "metin": "Radyatör suyunun donmasını önleyen maddeye [antifriz] denir."
+  },
+  {
+   "kazanim": "KİM.10.2.8",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "CaCl₂",
+   "metin": "CaCl₂ suda çözününce [3|üç] tanecik verir."
+  },
+  {
+   "kazanim": "KİM.10.3.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Mikro ölçek",
+   "ciftler": [
+    "Mikro ölçekli deney = Çok az kimyasal kullanımı",
+    "Avantaj = Az atık",
+    "Avantaj 2 = Daha güvenli",
+    "Avantaj 3 = Düşük maliyet"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.3.1",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Az kimyasal = Ekosisteme daha az yük",
+    "Küçük düzenek = Daha az enerji",
+    "Kısa süre = Zaman tasarrufu",
+    "Daha az atık su = Su kaynakları korunur"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.3.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Değerlendirme",
+   "yonerge": "Mikro ölçekli deneyin ekosisteme etkisini değerlendirmeyi sırala.",
+   "sira": [
+    "Geleneksel deneyde kullanılan kimyasal miktarını belirle.",
+    "Mikro ölçekli deneyde kullanılanı belirle.",
+    "Atık miktarlarını karşılaştır.",
+    "Ekosistem açısından sonucu yorumla."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.3.1",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Yeşil",
+   "yonerge": "Yeşil kimya ilkelerini deney planına uygulamayı sırala.",
+   "sira": [
+    "Atığı baştan önle.",
+    "Daha az tehlikeli madde seç.",
+    "Miktarları en aza indir.",
+    "Atıkları doğru biçimde bertaraf et."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.3.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Mikro",
+   "metin": "Çok az kimyasal kullanılan deneylere mikro [ölçekli] deney denir."
+  },
+  {
+   "kazanim": "KİM.10.3.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Atık",
+   "metin": "Mikro ölçekli deneyler daha az [atık] üretir."
+  },
+  {
+   "kazanim": "KİM.10.3.1",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Güvenlik",
+   "metin": "Az kimyasal kullanımı laboratuvar [güvenliğini|güvenliği] artırır."
+  },
+  {
+   "kazanim": "KİM.10.3.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Atmosfer",
+   "ciftler": [
+    "Sera etkisi = CO₂ ve metanın ısıyı tutması",
+    "Asit yağmuru = SO₂ ve NOₓ ile",
+    "Ozon tabakasının incelmesi = CFC gazları",
+    "Fotokimyasal sis = Egzoz gazları ve güneş ışığı"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.3.2",
+   "sinif": 10,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Asit yağmuru = Ormanlara ve tarihî eserlere zarar",
+    "Küresel ısınma = Buzulların erimesi",
+    "Ozon incelmesi = Morötesi ışın artışı",
+    "Okyanus asitlenmesi = Mercanlara zarar"
+   ]
+  },
+  {
+   "kazanim": "KİM.10.3.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Asit yağmuru",
+   "yonerge": "Asit yağmurunun oluşumunu sırala.",
+   "sira": [
+    "Fosil yakıtlar yakılır.",
+    "SO₂ ve azot oksitler havaya karışır.",
+    "Su buharıyla tepkimeye girip asit oluşur.",
+    "Asitli yağmur yağar."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.3.2",
+   "sinif": 10,
+   "tur": "SEQUENCE",
+   "baslik": "Sera",
+   "yonerge": "Sera etkisini sırala.",
+   "sira": [
+    "Güneş ışığı yeryüzünü ısıtır.",
+    "Yeryüzü ısıyı geri yayar.",
+    "Sera gazları ısının bir kısmını tutar.",
+    "Atmosfer ısınır."
+   ]
+  },
+  {
+   "kazanim": "KİM.10.3.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "CFC",
+   "metin": "Ozon tabakasını incelten gazlar [CFC|kloroflorokarbon] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.10.3.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Sera",
+   "metin": "CO₂ ve metan [sera] gazlarıdır."
+  },
+  {
+   "kazanim": "KİM.10.3.2",
+   "sinif": 10,
+   "tur": "CLOZE",
+   "baslik": "Asit",
+   "metin": "Kükürt dioksit ve azot oksitler [asit] yağmuruna yol açar."
+  }
+ ]
+}

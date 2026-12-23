@@ -1,0 +1,206 @@
+{
+  "id": "vstory_fb522_dinamometre",
+  "outcomeCode": "FB.5.2.2",
+  "gradeLevel": 5,
+  "title": "Kendi Dinamometremiz",
+  "summary": "Ela ile Kaan lastik, karton ve bardakla bir dinamometre modeli yapıp ölçeklendiriyor. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim animasyonudur; ölçekler gösterim amaçlıdır.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Malzemeler",
+        "media": "/video-hikaye/fb522/s1.mp4",
+        "poster": "/video-hikaye/fb522/s1.jpg",
+        "duration": 23,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence dinamometre için hangisini kullanmalıyız?",
+          "options": [
+            {
+              "id": "band",
+              "text": "Esnek bir lastik",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "rope",
+              "text": "İp",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb522/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Esnek parça",
+        "media": "/video-hikaye/fb522/s2a.mp4",
+        "poster": "/video-hikaye/fb522/s2a.jpg",
+        "duration": 14.1,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "İp olur mu?",
+        "media": "/video-hikaye/fb522/s2b.mp4",
+        "poster": "/video-hikaye/fb522/s2b.jpg",
+        "duration": 14.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Dinamometre yapalım",
+        "media": "/video-hikaye/fb522/s3.mp4",
+        "poster": "/video-hikaye/fb522/s3.jpg",
+        "duration": 35.5,
+        "cues": [
+          {
+            "id": "c3",
+            "at": 16.0,
+            "rewindTo": 8.9,
+            "kind": "CHOICE",
+            "prompt": "Dinamometreye neden bilinen ağırlıklar asıp işaret koyarız?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Lastiğin rengini görmek için"
+                },
+                {
+                  "key": "B",
+                  "text": "Her uzamanın kaç N’ye karşılık geldiğini belirlemek için"
+                },
+                {
+                  "key": "C",
+                  "text": "Bardağı ağırlaştırmak için"
+                },
+                {
+                  "key": "D",
+                  "text": "Lastiği kısaltmak için"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Her uzamanın kaç N’ye karşılık geldiğini belirlemek için",
+            "explain": "Bilinen ağırlıklarla işaret koyarak her uzamanın kaç newtonluk kuvvete karşılık geldiğini belirleriz; buna ölçeklendirme denir.",
+            "voice": "/video-hikaye/fb522/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb522/ses/x-c3-d5c48d94eb88.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 21.8,
+            "rewindTo": 16.2,
+            "kind": "NUMBER",
+            "prompt": "Lastik 1 N’de 3 cm uzuyor. 15 cm uzadıysa kaç N’lik kuvvet uygulanmıştır?",
+            "public": {
+              "unit": "N"
+            },
+            "answer": {
+              "numeric": {
+                "value": 5,
+                "tolerance": 0
+              }
+            },
+            "show": "5 N",
+            "explain": "15 ÷ 3 = 5; yani 5 N’lik kuvvet uygulanmıştır.",
+            "voice": "/video-hikaye/fb522/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb522/ses/x-c2-084aa20f8e43.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 32.1,
+            "rewindTo": 22.0,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Büyük kuvvetleri ölçmek için [b1] yaylı dinamometre kullanılır."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "kalın"
+                  ]
+                }
+              }
+            },
+            "show": "kalın",
+            "explain": "Büyük kuvvetler için kalın yaylı, küçük kuvvetler için ince yaylı dinamometre kullanılır.",
+            "voice": "/video-hikaye/fb522/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb522/ses/x-c4-e7bec504d207.mp3"
+          },
+          {
+            "id": "c1",
+            "at": 34.5,
+            "rewindTo": 0,
+            "kind": "SEQUENCE",
+            "prompt": "Dinamometre yapım adımlarını sıraya koy.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Bardak boşken sıfırı işaretle."
+                },
+                {
+                  "id": "w1",
+                  "text": "Lastiği kartona sabitle."
+                },
+                {
+                  "id": "w4",
+                  "text": "Bilinen ağırlıklarla ölçeği işaretle."
+                },
+                {
+                  "id": "w2",
+                  "text": "Lastiğin ucuna bardağı as."
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Sabitle → Bardağı as → Sıfırı işaretle → Ölçeği işaretle",
+            "explain": "Önce lastik sabitlenir, bardak asılır, boşken sıfır işaretlenir, sonra bilinen ağırlıklarla ölçek oluşturulur.",
+            "voice": "/video-hikaye/fb522/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb522/ses/x-c1-331a35a5a7ea.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb522/s4.mp4",
+        "poster": "/video-hikaye/fb522/s4.jpg",
+        "duration": 29.7,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

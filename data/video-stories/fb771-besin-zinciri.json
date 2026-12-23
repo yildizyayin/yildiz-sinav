@@ -1,0 +1,221 @@
+{
+  "id": "vstory_fb771_zincir",
+  "outcomeCode": "FB.7.7.1",
+  "gradeLevel": 7,
+  "title": "Kim Kimi Yer?",
+  "summary": "Ela ile Kaan bir çayırda belgesel çekiyor: ot, çekirge, kurbağa ve yılan! Besin zincirindeki canlılar arasındaki ilişkileri yapılandırıyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Kim Kimi Yer?",
+        "media": "/video-hikaye/fb771/s1.mp4",
+        "poster": "/video-hikaye/fb771/s1.jpg",
+        "duration": 20.2,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence besin zincirindeki oklar neyi gösterir?",
+          "options": [
+            {
+              "id": "energy",
+              "text": "Besinin ve enerjinin aktarıldığı yönü",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "hunt",
+              "text": "Avcının nereye koştuğunu",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb771/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb771/s2a.mp4",
+        "poster": "/video-hikaye/fb771/s2a.jpg",
+        "duration": 15.8,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb771/s2b.mp4",
+        "poster": "/video-hikaye/fb771/s2b.jpg",
+        "duration": 14.5,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb771/s3.mp4",
+        "poster": "/video-hikaye/fb771/s3.jpg",
+        "duration": 36.2,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 6.7,
+            "rewindTo": 0,
+            "kind": "CHOICE",
+            "prompt": "Besin zincirinin ilk halkası hangisidir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Üretici (yeşil bitki)"
+                },
+                {
+                  "key": "B",
+                  "text": "Etçil"
+                },
+                {
+                  "key": "C",
+                  "text": "Ayrıştırıcı"
+                },
+                {
+                  "key": "D",
+                  "text": "Hepçil"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Üretici (yeşil bitki)",
+            "explain": "Zincir, besinini kendi üreten bitkilerle başlar.",
+            "voice": "/video-hikaye/fb771/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb771/ses/x-c1-d953610d71b0.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 13.0,
+            "rewindTo": 6.9,
+            "kind": "SEQUENCE",
+            "prompt": "Besin zincirini sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Kurbağa"
+                },
+                {
+                  "id": "w1",
+                  "text": "Ot"
+                },
+                {
+                  "id": "w4",
+                  "text": "Yılan"
+                },
+                {
+                  "id": "w2",
+                  "text": "Çekirge"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "Ot → Çekirge → Kurbağa → Yılan",
+            "explain": "Ot → çekirge → kurbağa → yılan.",
+            "voice": "/video-hikaye/fb771/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb771/ses/x-c2-b17dfbd53bf1.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 19.5,
+            "rewindTo": 12.8,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Ölü canlıları parçalayan bakteri ve mantarlara [b1] denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "ayrıştırıcı",
+                    "ayrıştırıcılar"
+                  ]
+                }
+              }
+            },
+            "show": "ayrıştırıcı",
+            "explain": "Bunlara ayrıştırıcılar denir.",
+            "voice": "/video-hikaye/fb771/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb771/ses/x-c3-c97331cc6659.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 35.2,
+            "rewindTo": 27.8,
+            "kind": "CHOICE",
+            "prompt": "Zincirden kurbağalar yok olursa çekirge sayısı başlangıçta nasıl değişir?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Artar"
+                },
+                {
+                  "key": "B",
+                  "text": "Azalır"
+                },
+                {
+                  "key": "C",
+                  "text": "Değişmez"
+                },
+                {
+                  "key": "D",
+                  "text": "Hemen sıfır olur"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Artar",
+            "explain": "Çekirgeleri yiyen kurbağa olmayınca çekirge sayısı artar.",
+            "voice": "/video-hikaye/fb771/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb771/ses/x-c4-a32e83e8fa43.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb771/s4.mp4",
+        "poster": "/video-hikaye/fb771/s4.jpg",
+        "duration": 18.9,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

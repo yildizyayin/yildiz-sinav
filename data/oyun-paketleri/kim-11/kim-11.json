@@ -1,0 +1,1807 @@
+{
+ "paket": "11. sınıf Kimya · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "KİM.11.1.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Enerji",
+   "ciftler": [
+    "Ekzotermik = Isı veren olay",
+    "Endotermik = Isı alan olay",
+    "Yanma = Ekzotermik tepkime",
+    "Buzun erimesi = Endotermik fiziksel olay"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Suyun donması = Ekzotermik",
+    "Suyun buharlaşması = Endotermik",
+    "Fotosentez = Güneş enerjisini depolar",
+    "Hücresel solunum = Enerji açığa çıkarır"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Deney",
+   "yonerge": "Bir tepkimenin enerji değişimini ölçme deneyini sırala.",
+   "sira": [
+    "Kalorimetreye su koy ve sıcaklığını ölç.",
+    "Tepkimeye girecek maddeleri ekle.",
+    "Son sıcaklığı ölç.",
+    "Sıcaklık artmışsa ekzotermik, azalmışsa endotermik de."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hâl",
+   "yonerge": "Hâl değişimlerini ısı alan ve ısı veren olarak sırala.",
+   "sira": [
+    "Erime: ısı alır",
+    "Buharlaşma: ısı alır",
+    "Yoğuşma: ısı verir",
+    "Donma: ısı verir"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ekzotermik",
+   "metin": "Isı veren olaylara [ekzotermik] olay denir."
+  },
+  {
+   "kazanim": "KİM.11.1.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Endotermik",
+   "metin": "Isı alan olaylara [endotermik] olay denir."
+  },
+  {
+   "kazanim": "KİM.11.1.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kalorimetre",
+   "metin": "Isı değişimini ölçen düzeneğe [kalorimetre] denir."
+  },
+  {
+   "kazanim": "KİM.11.1.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kaynak",
+   "ciftler": [
+    "Fosil yakıtlar = Karbon temelli enerji",
+    "Hidrojen = Yanınca yalnızca su verir",
+    "Biyokütle = Bitkisel ve hayvansal atık",
+    "Pil = Kimyasal enerjiyi elektriğe çevirir"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Ölçüt",
+   "ciftler": [
+    "Yanma ısısı = Birim kütlede açığa çıkan enerji",
+    "Karbon salımı = Çevre etkisi",
+    "Bulunabilirlik = Kaynağın yaygınlığı",
+    "Güvenlik = Depolama ve taşıma riski"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hipotez",
+   "yonerge": "Bir maddenin enerji kaynağı olma potansiyeline hipotez kurmayı sırala.",
+   "sira": [
+    "Maddeyi seç.",
+    "Yanma ısısını ve ürünlerini araştır.",
+    "Bir hipotez kur.",
+    "Hipotezi verilerle sına."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Yanma ısısı",
+   "yonerge": "Yakıtları birim kütle başına enerji düşükten yükseğe sırala.",
+   "sira": [
+    "Odun",
+    "Kömür",
+    "Benzin",
+    "Hidrojen"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Hidrojen",
+   "metin": "Yanınca yalnızca su veren yakıt [hidrojen] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.11.1.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Biyokütle",
+   "metin": "Bitkisel ve hayvansal atıklardan elde edilen enerji kaynağına [biyokütle] denir."
+  },
+  {
+   "kazanim": "KİM.11.1.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Salım",
+   "metin": "Fosil yakıtların yanması [karbondioksit|CO₂] salımına yol açar."
+  },
+  {
+   "kazanim": "KİM.11.1.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Bağ enerjisi",
+   "ciftler": [
+    "Bağ kırılması = Enerji gerektirir",
+    "Bağ oluşması = Enerji açığa çıkar",
+    "Entalpi değişimi = Kırılan bağlar − oluşan bağlar",
+    "Negatif entalpi = Ekzotermik tepkime"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Kırılan 500 kJ, oluşan 700 kJ = −200 kJ",
+    "Kırılan 800 kJ, oluşan 600 kJ = +200 kJ",
+    "Kırılan 400 kJ, oluşan 400 kJ = 0 kJ",
+    "Kırılan 300 kJ, oluşan 450 kJ = −150 kJ"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "Bağ enerjileriyle entalpi değişimini hesaplamayı sırala.",
+   "sira": [
+    "Girenlerde kırılan bağları listele.",
+    "Ürünlerde oluşan bağları listele.",
+    "Kırılan bağ enerjilerinin toplamından oluşanların toplamını çıkar.",
+    "İşarete göre ekzotermik ya da endotermik de."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Tümevarım",
+   "yonerge": "Bağ enerjisi ile entalpi ilişkisine ulaşmayı sırala.",
+   "sira": [
+    "Birkaç tepkimenin bağ enerjilerini incele.",
+    "Oluşan bağ enerjisi büyükse ısı açığa çıktığını gör.",
+    "Kırılan büyükse ısı alındığını gör.",
+    "Genellemeyi yap."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kırılma",
+   "metin": "Bağ kırılması enerji [gerektirir|alır]."
+  },
+  {
+   "kazanim": "KİM.11.1.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Oluşma",
+   "metin": "Bağ oluşurken enerji [açığa çıkar|verilir]."
+  },
+  {
+   "kazanim": "KİM.11.1.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "İşaret",
+   "metin": "Ekzotermik tepkimelerde entalpi değişimi [negatiftir|negatif] olarak bulunur."
+  },
+  {
+   "kazanim": "KİM.11.1.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Oluşum entalpisi",
+   "ciftler": [
+    "Elementlerin standart oluşum entalpisi = Sıfır",
+    "Standart koşullar = 25 °C ve 1 atm",
+    "Tepkime entalpisi = Ürünler − girenler",
+    "Hess yasası = Entalpiler toplanabilir"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Ürünler −400, girenler −100 = −300 kJ",
+    "Ürünler −200, girenler −250 = +50 kJ",
+    "Ürünler −394, girenler 0 = −394 kJ",
+    "Ürünler −286, girenler 0 = −286 kJ"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "Oluşum entalpilerinden tepkime entalpisi hesaplamayı sırala.",
+   "sira": [
+    "Denklemi denkleştir.",
+    "Ürünlerin oluşum entalpilerini katsayılarla çarpıp topla.",
+    "Girenler için aynısını yap.",
+    "Ürünlerden girenleri çıkar."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hess",
+   "yonerge": "Hess yasasıyla bilinmeyen entalpiyi bulmayı sırala.",
+   "sira": [
+    "Verilen ara tepkimeleri yaz.",
+    "Gerekirse ters çevir ya da katsayıyla çarp.",
+    "Tepkimeleri topla.",
+    "Entalpileri de aynı şekilde topla."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sıfır",
+   "metin": "Elementlerin standart oluşum entalpisi [0|sıfır] kabul edilir."
+  },
+  {
+   "kazanim": "KİM.11.1.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Hess",
+   "metin": "Tepkime entalpilerinin toplanabilir olduğunu söyleyen yasa [Hess] yasasıdır."
+  },
+  {
+   "kazanim": "KİM.11.1.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ters",
+   "metin": "Tepkime ters çevrilince entalpinin [işareti|işaret] değişir."
+  },
+  {
+   "kazanim": "KİM.11.1.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Şart",
+   "ciftler": [
+    "Entalpi = Ekzotermik eğilim",
+    "Entropi = Düzensizlik eğilimi",
+    "Aktifleşme enerjisi = Başlama için gereken enerji",
+    "İstemli tepkime = Kendiliğinden yürüyen"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Demirin paslanması = İstemli ama yavaş",
+    "Kibritin yanması = Aktifleşme enerjisi gerekir",
+    "Buzun oda sıcaklığında erimesi = Entropi artışı",
+    "Suyun elektrolizi = İstemsiz, enerji gerekir"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Kanıt",
+   "yonerge": "Bir tepkimenin gerçekleşme şartlarını kanıtla açıklamayı sırala.",
+   "sira": [
+    "Tepkimeyi tanımla.",
+    "Entalpi değişimine bak.",
+    "Düzensizlik değişimini değerlendir.",
+    "Aktifleşme engelini tartış."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Kibrit",
+   "yonerge": "Kibritin yanma sürecini sırala.",
+   "sira": [
+    "Kibrit sürtünür.",
+    "Sürtünme ısısı aktifleşme enerjisini sağlar.",
+    "Tepkime başlar.",
+    "Açığa çıkan ısı yanmayı sürdürür."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Entropi",
+   "metin": "Düzensizlik ölçüsüne [entropi] denir."
+  },
+  {
+   "kazanim": "KİM.11.1.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "İstemli",
+   "metin": "Kendiliğinden gerçekleşen tepkimeye [istemli] tepkime denir."
+  },
+  {
+   "kazanim": "KİM.11.1.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Aktifleşme",
+   "metin": "Kibritin yanması için başlangıçta [aktifleşme] enerjisi gerekir."
+  },
+  {
+   "kazanim": "KİM.11.1.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hız",
+   "ciftler": [
+    "Tepkime başında = Hız en büyük",
+    "Zamanla = Girenler azaldığı için hız azalır",
+    "Ortalama hız = Derişim değişimi ÷ zaman",
+    "Anlık hız = Belirli andaki hız"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Grafik",
+   "ciftler": [
+    "Giren derişimi-zaman = Azalan eğri",
+    "Ürün derişimi-zaman = Artan eğri",
+    "Eğimin büyüklüğü = Hız",
+    "Eğri yataylaşınca = Tepkime bitiyor"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Veriden hızın zamanla değişimini tahmin etmeyi sırala.",
+   "sira": [
+    "Derişim-zaman tablosunu incele.",
+    "Ardışık aralıklarda derişim değişimini hesapla.",
+    "Değişimin küçüldüğünü gör.",
+    "Hızın zamanla azaldığını tahmin et."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "0,8 M’den 20 s’de 0,4 M’ye düşen girenin ortalama hızını bulmayı sırala.",
+   "sira": [
+    "Derişim değişimi: 0,4 M",
+    "Süre: 20 s",
+    "0,4 ÷ 20",
+    "0,02 M/s"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Azalır",
+   "metin": "Tepkime ilerledikçe girenler azaldığı için hız [azalır] ve yavaşlar."
+  },
+  {
+   "kazanim": "KİM.11.1.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Eğim",
+   "metin": "Derişim-zaman grafiğinin [eğimi|eğim] hızı gösterir."
+  },
+  {
+   "kazanim": "KİM.11.1.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Birim",
+   "metin": "Tepkime hızının birimi genellikle [M/s|mol/L·s] olur."
+  },
+  {
+   "kazanim": "KİM.11.1.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Etken",
+   "ciftler": [
+    "Sıcaklık = Taneciklerin enerjisi ve çarpışma sayısı",
+    "Derişim = Birim hacimdeki tanecik sayısı",
+    "Katalizör = Alternatif yol, düşük aktifleşme",
+    "Temas yüzeyi = Katının parçalanma derecesi"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Buzdolabında yiyecek = Düşük sıcaklık, yavaş bozulma",
+    "Enzimler = Biyolojik katalizör",
+    "Toz şeker çabuk çözünür = Büyük yüzey",
+    "Saf oksijende yanma = Yüksek derişim, hızlı"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgulama",
+   "yonerge": "Bir faktörün hıza etkisini sorgulamayı sırala.",
+   "sira": [
+    "Bir soru belirle.",
+    "Yalnızca o faktörü değiştiren deney tasarla.",
+    "Hızı ölç.",
+    "Sonucu yorumla."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Sıcaklık",
+   "yonerge": "Aynı tepkimeyi sıcaklığa göre yavaştan hızlıya sırala.",
+   "sira": [
+    "0 °C",
+    "20 °C",
+    "40 °C",
+    "60 °C"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Enzim",
+   "metin": "Canlılardaki biyolojik katalizörlere [enzim] denir."
+  },
+  {
+   "kazanim": "KİM.11.1.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Buzdolabı",
+   "metin": "Yiyecekler buzdolabında daha [yavaş] bozulur çünkü tepkime hızı düşer."
+  },
+  {
+   "kazanim": "KİM.11.1.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Yüzey",
+   "metin": "Katı toz hâline getirilince temas [yüzeyi|yüzey] artar ve tepkime hızlanır."
+  },
+  {
+   "kazanim": "KİM.11.1.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hız denklemi",
+   "ciftler": [
+    "Hız = k [A]ᵐ [B]ⁿ",
+    "k = Hız sabiti",
+    "Derece = Üslerin toplamı",
+    "Üsler = Deneysel olarak bulunur"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Veri",
+   "ciftler": [
+    "[A] 2 katı, hız 2 katı = A’ya göre 1. derece",
+    "[A] 2 katı, hız 4 katı = A’ya göre 2. derece",
+    "[A] 2 katı, hız değişmez = A’ya göre 0. derece",
+    "[A] 3 katı, hız 9 katı = A’ya göre 2. derece, 3²"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Deney verisinden hız denklemini tahmin etmeyi sırala.",
+   "sira": [
+    "B sabitken A’yı değiştiren deneyleri seç.",
+    "Hızdaki değişimden A’nın üssünü bul.",
+    "A sabitken B’yi değiştiren deneylerden B’nin üssünü bul.",
+    "Hız denklemini yaz."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Derece",
+   "yonerge": "Tepkimeleri toplam derecesine göre sırala.",
+   "sira": [
+    "k (0. derece)",
+    "k[A] (1. derece)",
+    "k[A][B] (2. derece)",
+    "k[A]²[B] (3. derece)"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.1.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Deneysel",
+   "metin": "Hız denklemindeki üsler [deneysel|deney] olarak bulunur."
+  },
+  {
+   "kazanim": "KİM.11.1.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sabit",
+   "metin": "Hız denklemindeki k’ye hız [sabiti] denir."
+  },
+  {
+   "kazanim": "KİM.11.1.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Derece",
+   "metin": "Hız = k[A]²[B] tepkimesinin toplam derecesi [3] olur."
+  },
+  {
+   "kazanim": "KİM.11.2.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Tersinir",
+   "ciftler": [
+    "Tersinir tepkime = İki yönde de gerçekleşebilen",
+    "Tersinmez = Tek yönde tamamlanan",
+    "Çift ok = Tersinirliği gösterir",
+    "Kapalı kap = Dengeye ulaşmak için gerekir"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "NO₂ ve N₂O₄ = Tersinir, renk değişimi",
+    "Kâğıdın yanması = Tersinmez",
+    "Kobalt klorür kâğıdı = Neme göre renk değiştirir, tersinir",
+    "Doymuş tuz çözeltisi = Çözünme-çökelme dengesi"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem",
+   "yonerge": "NO₂-N₂O₄ dengesini gözlemlemeyi sırala.",
+   "sira": [
+    "Kahverengi NO₂ gazını kapalı tüpe al.",
+    "Tüpü buzlu suya koy, renk açılır.",
+    "Tüpü sıcak suya koy, renk koyulaşır.",
+    "Tepkimenin iki yönde yürüdüğü sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Denge",
+   "yonerge": "Kapalı kapta dengeye gidişi sırala.",
+   "sira": [
+    "Başta yalnız girenler vardır.",
+    "İleri tepkime hızlıdır.",
+    "Ürünler arttıkça geri tepkime hızlanır.",
+    "İki hız eşitlenince denge kurulur."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ok",
+   "metin": "Tersinir tepkimeler [çift] okla gösterilir."
+  },
+  {
+   "kazanim": "KİM.11.2.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kapalı",
+   "metin": "Dengenin kurulabilmesi için sistemin [kapalı] olması gerekir."
+  },
+  {
+   "kazanim": "KİM.11.2.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Tersinmez",
+   "metin": "Kâğıdın yanması [tersinmez] bir tepkimedir."
+  },
+  {
+   "kazanim": "KİM.11.2.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Denge",
+   "ciftler": [
+    "Dinamik denge = İleri ve geri hız eşit",
+    "Makroskobik özellikler = Sabit kalır",
+    "Mikroskobik düzeyde = Tepkimeler sürer",
+    "Derişimler = Sabit ama eşit olmak zorunda değil"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Gözlem",
+   "ciftler": [
+    "Renk = Değişmez hâle gelir",
+    "Basınç = Sabit değere ulaşır",
+    "Sıcaklık = Sabit tutulur",
+    "İzotop deneyi = Dengenin dinamik olduğunu gösterir"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Gözleme dayalı denge tahminini sırala.",
+   "sira": [
+    "Sistemin rengini izle.",
+    "Rengin değişmeyi bıraktığı anı belirle.",
+    "Basıncın sabitlendiğini kontrol et.",
+    "Dengeye ulaşıldığını tahmin et."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hız",
+   "yonerge": "Dengeye giderken ileri ve geri hızları sırala.",
+   "sira": [
+    "Başta ileri hız en büyük, geri hız sıfır.",
+    "İleri hız azalır, geri hız artar.",
+    "Hızlar yaklaşır.",
+    "Hızlar eşitlenir."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Dinamik",
+   "metin": "Kimyasal denge [dinamik] bir dengedir."
+  },
+  {
+   "kazanim": "KİM.11.2.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Eşit",
+   "metin": "Dengede ileri ve geri tepkime hızları [eşittir|eşit] olarak bulunur."
+  },
+  {
+   "kazanim": "KİM.11.2.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Derişim",
+   "metin": "Dengede derişimler sabittir ama birbirine [eşit] olmak zorunda değildir."
+  },
+  {
+   "kazanim": "KİM.11.2.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "İfade",
+   "ciftler": [
+    "aA + bB ⇌ cC = Kc, [C]ᶜ ÷ ([A]ᵃ[B]ᵇ)",
+    "Saf katılar = İfadeye yazılmaz",
+    "Saf sıvılar = Derişimleri sabit, yazılmaz",
+    "Gazlar ve çözünenler = İfadeye yazılır"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Anlam",
+   "ciftler": [
+    "Kc çok büyük = Denge ürünler lehine",
+    "Kc çok küçük = Denge girenler lehine",
+    "Kc yaklaşık 1 = Girenler ve ürünler benzer",
+    "Kc sıcaklıkla = Değişir"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Oluşturma",
+   "yonerge": "N₂ + 3H₂ ⇌ 2NH₃ için denge ifadesi yazmayı sırala.",
+   "sira": [
+    "Ürün derişimini katsayısı kadar üslü yaz: [NH₃]²",
+    "Girenleri üslü yaz: [N₂][H₂]³",
+    "Ürünleri pay, girenleri payda yap.",
+    "Kc, [NH₃]² ÷ ([N₂][H₂]³)"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Büyüklük",
+   "yonerge": "Kc değerlerini ürün lehine olma derecesine göre sırala.",
+   "sira": [
+    "10⁻⁵",
+    "0,1",
+    "1",
+    "10⁵"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Katı",
+   "metin": "Saf katılar denge ifadesine [yazılmaz] çünkü derişimleri sabittir."
+  },
+  {
+   "kazanim": "KİM.11.2.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sıcaklık",
+   "metin": "Denge sabiti yalnızca [sıcaklıkla|sıcaklık] değişir."
+  },
+  {
+   "kazanim": "KİM.11.2.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Büyük",
+   "metin": "Kc çok büyükse denge [ürünler|ürün] lehinedir."
+  },
+  {
+   "kazanim": "KİM.11.2.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Karşılaştırma",
+   "ciftler": [
+    "Qc, Kc’ye eşit = Sistem dengede",
+    "Qc, Kc’den küçük = İleri yönde ilerler",
+    "Qc, Kc’den büyük = Geri yönde ilerler",
+    "Qc = Anlık derişimlerle tepkime oranı"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.4",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "Kc 4, Qc 4 = Denge",
+    "Kc 4, Qc 1 = Ürünlere doğru",
+    "Kc 4, Qc 9 = Girenlere doğru",
+    "Kc 0,5, Qc 0,1 = Ürünlere doğru, daha fazla ürün oluşur"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Tahmin",
+   "yonerge": "Bir sistemin dengede olup olmadığını tahmin etmeyi sırala.",
+   "sira": [
+    "Anlık derişimleri belirle.",
+    "Tepkime oranı Qc’yi hesapla.",
+    "Qc’yi Kc ile karşılaştır.",
+    "Yön ya da denge kararını ver."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.4",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Yön",
+   "yonerge": "Qc’nin Kc’ye göre durumlarını sırala: ileri, denge, geri.",
+   "sira": [
+    "Qc küçük",
+    "Qc eşit",
+    "Qc büyük"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Oran",
+   "metin": "Anlık derişimlerle hesaplanan orana tepkime [oranı|oranı Qc] denir."
+  },
+  {
+   "kazanim": "KİM.11.2.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Küçük",
+   "metin": "Qc, Kc’den küçükse tepkime [ileri] yönde ilerler."
+  },
+  {
+   "kazanim": "KİM.11.2.4",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Eşit",
+   "metin": "Qc, Kc’ye eşitse sistem [dengededir|dengede] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.11.2.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Le Chatelier",
+   "ciftler": [
+    "Giren eklenirse = Denge ürünlere kayar",
+    "Ürün çekilirse = Eksilen ürünü tamamlamak için ileri kayar",
+    "Basınç artırılırsa = Az mol gaz tarafına kayar",
+    "Ekzotermik tepkimede sıcaklık artarsa = Denge girenlere kayar"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.5",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Katalizör = Dengeyi kaydırmaz, hızlandırır",
+    "Sıcaklık değişimi = Kc’yi değiştirir",
+    "Derişim değişimi = Kc’yi değiştirmez",
+    "Soy gaz eklemek (sabit hacim) = Dengeyi etkilemez"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Haber",
+   "yonerge": "Amonyak üretiminde (ekzotermik) verimi artırmayı sırala.",
+   "sira": [
+    "Azot ve hidrojen derişimini artır.",
+    "Basıncı artır (4 mol gazdan 2 mole).",
+    "Oluşan amonyağı ortamdan çek.",
+    "Uygun sıcaklık ve katalizör kullan."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.5",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgula",
+   "yonerge": "Bir etkinin dengeye etkisini sorgulamayı sırala.",
+   "sira": [
+    "Etkiyi belirle.",
+    "Le Chatelier’e göre sistemin tepkisini öngör.",
+    "Dengenin kayma yönünü yaz.",
+    "Derişimlerin nasıl değişeceğini açıkla."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Le Chatelier",
+   "metin": "Dengedeki sistemin etkiyi azaltacak yönde kaymasına [Le Chatelier] ilkesi denir."
+  },
+  {
+   "kazanim": "KİM.11.2.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Katalizör",
+   "metin": "Katalizör dengeyi [kaydırmaz|etkilemez] ama dengeye daha hızlı ulaştırır."
+  },
+  {
+   "kazanim": "KİM.11.2.5",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Basınç",
+   "metin": "Basınç artırılırsa denge gaz mol sayısı [az|daha az] olan tarafa kayar."
+  },
+  {
+   "kazanim": "KİM.11.2.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Otoiyonizasyon",
+   "ciftler": [
+    "Su molekülleri = Kendi arasında iyonlaşır",
+    "H₃O⁺ = Hidronyum iyonu",
+    "OH⁻ = Hidroksit iyonu",
+    "Kw = 25 °C’ta 1 × 10⁻¹⁴"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.6",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Saf su",
+   "ciftler": [
+    "[H⁺] (25 °C) = 1 × 10⁻⁷ M",
+    "[OH⁻] (25 °C) = [H⁺] ile eşit",
+    "pH (25 °C) = 7",
+    "Sıcaklık artarsa = Kw artar"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Gözlem",
+   "yonerge": "Saf suyun az da olsa iletken olduğunu gözlemlemeyi sırala.",
+   "sira": [
+    "Çok saf su al.",
+    "Duyarlı iletkenlik ölçerle ölç.",
+    "Çok küçük iletkenlik gözle.",
+    "Az miktarda iyon bulunduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.6",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Denge",
+   "yonerge": "Suyun otoiyonizasyon dengesini sırala.",
+   "sira": [
+    "İki su molekülü çarpışır.",
+    "Bir proton aktarılır.",
+    "H₃O⁺ ve OH⁻ oluşur.",
+    "İyonlar yeniden su oluşturabilir, denge kurulur."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kw",
+   "metin": "25 °C’ta suyun iyonlaşma sabiti 1 × 10⁻[14] olur."
+  },
+  {
+   "kazanim": "KİM.11.2.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Nötr",
+   "metin": "25 °C’ta saf suyun pH değeri [7] olur."
+  },
+  {
+   "kazanim": "KİM.11.2.6",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Hidronyum",
+   "metin": "H₃O⁺ iyonuna [hidronyum] iyonu denir."
+  },
+  {
+   "kazanim": "KİM.11.2.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Teori",
+   "ciftler": [
+    "Arrhenius asidi = Suda H⁺ verir",
+    "Arrhenius bazı = Suda OH⁻ verir",
+    "Brønsted-Lowry asidi = Proton verir",
+    "Brønsted-Lowry bazı = Proton alır"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.7",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "HCl suda = Arrhenius asidi",
+    "NaOH suda = Arrhenius bazı",
+    "NH₃ = Brønsted bazı, OH⁻ içermez",
+    "Su = Hem asit hem baz olabilir, amfoter"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştır",
+   "yonerge": "Asit-baz teorilerini karşılaştırmayı sırala.",
+   "sira": [
+    "Arrhenius tanımını yaz.",
+    "Brønsted-Lowry tanımını yaz.",
+    "NH₃ gibi örnekte hangisinin açıkladığına bak.",
+    "Brønsted’in daha kapsamlı olduğu sonucuna var."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.7",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Eşlenik",
+   "yonerge": "NH₃ + H₂O tepkimesindeki asit-baz çiftlerini sırala.",
+   "sira": [
+    "NH₃ proton alır: baz",
+    "H₂O proton verir: asit",
+    "NH₄⁺ eşlenik asittir.",
+    "OH⁻ eşlenik bazdır."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Proton",
+   "metin": "Brønsted-Lowry asidi [proton] verir."
+  },
+  {
+   "kazanim": "KİM.11.2.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Amfoter",
+   "metin": "Hem asit hem baz gibi davranabilen maddeye [amfoter] denir."
+  },
+  {
+   "kazanim": "KİM.11.2.7",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "NH₃",
+   "metin": "NH₃ yapısında OH⁻ bulunmadığı hâlde [Brønsted|Brönsted|Bronsted] tanımına göre bazdır."
+  },
+  {
+   "kazanim": "KİM.11.2.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kuvvet",
+   "ciftler": [
+    "Kuvvetli asit = Suda tamamen iyonlaşır",
+    "Zayıf asit = Kısmen iyonlaşır",
+    "Ka büyük = Asit kuvvetli",
+    "Kuvvetli baz = Tamamen iyonlaşır"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.8",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "HCl = Kuvvetli asit",
+    "CH₃COOH = Zayıf asit, sirke",
+    "NaOH = Kuvvetli baz",
+    "NH₃ = Zayıf baz"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Sorgula",
+   "yonerge": "Aynı derişimdeki iki asidin kuvvetini karşılaştırmayı sırala.",
+   "sira": [
+    "pH’larını ölç.",
+    "Elektrik iletkenliklerini ölç.",
+    "Magnezyumla tepkime hızlarını gözle.",
+    "Kuvvetli asidin daha düşük pH ve hızlı tepkime verdiğini gör."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.8",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Asitlik",
+   "yonerge": "Aynı derişimde asitleri pH küçükten büyüğe sırala.",
+   "sira": [
+    "HCl",
+    "HF",
+    "CH₃COOH",
+    "Saf su"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Tamamen",
+   "metin": "Kuvvetli asitler suda [tamamen] iyonlaşır."
+  },
+  {
+   "kazanim": "KİM.11.2.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Sirke",
+   "metin": "Sirkedeki asit [asetik|etanoik] asittir."
+  },
+  {
+   "kazanim": "KİM.11.2.8",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ka",
+   "metin": "Asitlik sabiti Ka büyüdükçe asit daha [kuvvetli] olur."
+  },
+  {
+   "kazanim": "KİM.11.2.9",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "pH",
+   "ciftler": [
+    "pH = −log[H⁺]",
+    "[H⁺] 10⁻³ M = pH 3",
+    "[H⁺] 10⁻⁵ M = pH 5",
+    "pH + pOH (25 °C) = 14"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.9",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "0,01 M HCl = pH 2",
+    "0,001 M NaOH = pH 11",
+    "0,1 M HCl = pH 1",
+    "0,1 M NaOH = pH 13"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.9",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "0,001 M HCl çözeltisinin pH’ını bulmayı sırala.",
+   "sira": [
+    "HCl tamamen iyonlaşır.",
+    "[H⁺]: 10⁻³ M",
+    "−log(10⁻³)",
+    "pH 3"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.9",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Zayıf",
+   "yonerge": "Zayıf asidin pH hesabını sırala.",
+   "sira": [
+    "Ka ifadesini yaz.",
+    "[H⁺] için x de.",
+    "x² ÷ derişim ile Ka’yı eşitle.",
+    "x’i bulup pH’ı hesapla."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Nötr",
+   "metin": "25 °C’ta pH 7 olan çözelti [nötrdür|nötr] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.11.2.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Bazik",
+   "metin": "pH’ı 7’den büyük çözeltiler [baziktir|bazik] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.11.2.9",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Toplam",
+   "metin": "25 °C’ta pH ile pOH toplamı [14] olur."
+  },
+  {
+   "kazanim": "KİM.11.2.9",
+   "sinif": 11,
+   "tur": "STEPS",
+   "baslik": "pH",
+   "problem": "0,01 M NaOH çözeltisinin pH’ı kaçtır?",
+   "adimlar": [
+    "pOH kaçtır? = 2",
+    "14 − 2 = 12"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.10",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Nötralleşme",
+   "ciftler": [
+    "Asit + baz = Tuz + su",
+    "HCl + NaOH = NaCl + H₂O",
+    "Nötralleşme = Ekzotermik",
+    "Tam nötralleşme = H⁺ ve OH⁻ mol sayıları eşit"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.10",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Mide ekşimesinde antiasit = Nötralleşme",
+    "Arı sokmasına sirke değil kabartma tozu = Asidik zehri nötralleştirme",
+    "Toprağa kireç = Asitliği azaltma",
+    "Diş macunu = Ağızdaki asidi nötralleştirme"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.10",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Tanım",
+   "yonerge": "Nötralleşmeyi operasyonel tanımlamayı sırala.",
+   "sira": [
+    "Asit çözeltisine indikatör ekle.",
+    "Damla damla baz ekle.",
+    "İndikatör renginin değiştiği noktayı bul.",
+    "Bu noktada asit ve bazın birbirini nötralleştirdiğini tanımla."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.10",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Isı",
+   "yonerge": "Nötralleşmenin ekzotermik olduğunu gözlemlemeyi sırala.",
+   "sira": [
+    "Asit çözeltisinin sıcaklığını ölç.",
+    "Baz çözeltisini ekle.",
+    "Sıcaklığı yeniden ölç.",
+    "Sıcaklığın arttığını gözle."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ürün",
+   "metin": "Asit ve bazın tepkimesinden tuz ve [su] oluşur."
+  },
+  {
+   "kazanim": "KİM.11.2.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Antiasit",
+   "metin": "Mide asidini nötralleştiren ilaçlara [antiasit] denir."
+  },
+  {
+   "kazanim": "KİM.11.2.10",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Isı",
+   "metin": "Nötralleşme tepkimeleri [ekzotermiktir|ekzotermik] olarak bilinir."
+  },
+  {
+   "kazanim": "KİM.11.2.11",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Titrasyon",
+   "ciftler": [
+    "Titrant = Derişimi bilinen çözelti",
+    "Analit = Derişimi bulunacak çözelti",
+    "Dönüm noktası = Nötralleşmenin tamamlandığı an",
+    "Büret = Titrantı ölçerek ekleyen cam alet"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.11",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Hesap",
+   "ciftler": [
+    "0,1 M NaOH 20 mL, 10 mL HCl = HCl 0,2 M",
+    "0,2 M NaOH 15 mL, 30 mL HCl = HCl 0,1 M",
+    "0,5 M HCl 10 mL, 25 mL NaOH = NaOH 0,2 M",
+    "Ma × Va = Mb × Vb (1:1)"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.11",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Titrasyon",
+   "yonerge": "Titrasyon işlemini sırala.",
+   "sira": [
+    "Büreti titrantla doldur.",
+    "Erlene analit ve indikatör koy.",
+    "Titrantı damla damla ekleyip karıştır.",
+    "Renk değişince harcanan hacmi oku."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.11",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "25 mL HCl’yi 0,1 M 50 mL NaOH nötrleştirirse HCl derişimini bulmayı sırala.",
+   "sira": [
+    "NaOH mol sayısı: 0,1 × 0,05",
+    "0,005 mol",
+    "HCl mol sayısı da 0,005",
+    "0,005 ÷ 0,025: 0,2 M"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.11",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Büret",
+   "metin": "Titrasyonda titrantı ölçerek ekleyen alete [büret] denir."
+  },
+  {
+   "kazanim": "KİM.11.2.11",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Dönüm",
+   "metin": "Nötralleşmenin tamamlandığı noktaya [dönüm] noktası denir."
+  },
+  {
+   "kazanim": "KİM.11.2.11",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "İndikatör",
+   "metin": "Fenolftalein bazik ortamda [pembe] renk verir."
+  },
+  {
+   "kazanim": "KİM.11.2.11",
+   "sinif": 11,
+   "tur": "STEPS",
+   "baslik": "Derişim",
+   "problem": "20 mL HCl’yi 0,2 M 30 mL NaOH nötrleştiriyor. HCl kaç M’dir?",
+   "adimlar": [
+    "NaOH mol sayısı (0,2 × 0,03) kaçtır? = 0,006",
+    "0,006 ÷ 0,02 = 0,3"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.12",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Ürün",
+   "ciftler": [
+    "Lavabo açıcı = Kuvvetli baz",
+    "Kireç çözücü = Asit",
+    "Sabun = Bazik",
+    "Şampuan pH = Hafif asidik, cilde uygun"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.12",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Seçim",
+   "ciftler": [
+    "Kireç lekesi = Asidik temizleyici",
+    "Yağ lekesi = Bazik temizleyici",
+    "Hassas cilt = pH’ı 5,5 civarı ürün",
+    "Mermer zemin = Asitli ürün kullanılmaz"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.12",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Karar",
+   "yonerge": "En uygun temizlik ürününü seçmeyi sırala.",
+   "sira": [
+    "Kirin ya da lekenin türünü belirle.",
+    "Asidik mi bazik mi ürün gerektiğini düşün.",
+    "Yüzeyin dayanıklılığını kontrol et.",
+    "Güvenlik uyarılarına uyarak seç."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.12",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "pH",
+   "yonerge": "Ürünleri pH değeri küçükten büyüğe sırala.",
+   "sira": [
+    "Limon suyu",
+    "Sirke",
+    "Saf su",
+    "Sabun",
+    "Lavabo açıcı"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.12",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Kireç",
+   "metin": "Kireç lekesini [asidik|asitli] temizleyiciler çözer."
+  },
+  {
+   "kazanim": "KİM.11.2.12",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Mermer",
+   "metin": "Mermer yüzeylerde [asitli|asidik] ürünler kullanılmaz çünkü yüzeye zarar verir."
+  },
+  {
+   "kazanim": "KİM.11.2.12",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Cilt",
+   "metin": "Cilt bakım ürünlerinin pH’ı [hafif asidik|asidik] olmalıdır."
+  },
+  {
+   "kazanim": "KİM.11.2.13",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Çözünürlük",
+   "ciftler": [
+    "Az çözünen tuz = Doymuş çözeltide denge kurulur",
+    "Ksp = Çözünürlük çarpımı",
+    "AgCl = Az çözünen tuz",
+    "Ksp ifadesi = İyon derişimlerinin çarpımı"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.13",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "İfade",
+   "ciftler": [
+    "AgCl için Ksp = [Ag⁺][Cl⁻]",
+    "CaF₂ için Ksp = [Ca²⁺][F⁻]²",
+    "BaSO₄ için Ksp = [Ba²⁺][SO₄²⁻]",
+    "PbI₂ için Ksp = [Pb²⁺][I⁻]²"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.13",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Model",
+   "yonerge": "Az çözünen tuz dengesini modellemeyi sırala.",
+   "sira": [
+    "Katı tuz suya atılır.",
+    "Az miktarı iyonlarına ayrışır.",
+    "Çözelti doygunlaşır.",
+    "Katı ile iyonlar arasında denge kurulur."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.13",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Hesap",
+   "yonerge": "AgCl çözünürlüğü s ise Ksp ifadesini yazmayı sırala.",
+   "sira": [
+    "AgCl ⇌ Ag⁺ + Cl⁻",
+    "[Ag⁺]: s",
+    "[Cl⁻]: s",
+    "Ksp: s²"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.13",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ksp",
+   "metin": "Az çözünen tuzların çözünürlük dengesindeki sabite çözünürlük [çarpımı] denir."
+  },
+  {
+   "kazanim": "KİM.11.2.13",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Katı",
+   "metin": "Ksp ifadesine katı tuz [yazılmaz] çünkü derişimi sabittir."
+  },
+  {
+   "kazanim": "KİM.11.2.13",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Doymuş",
+   "metin": "Ksp dengesi [doymuş] çözeltide kurulur."
+  },
+  {
+   "kazanim": "KİM.11.2.14",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Etken",
+   "ciftler": [
+    "Ortak iyon eklenirse = Çözünürlük azalır",
+    "Sıcaklık artarsa (çoğu tuz) = Çözünürlük artar",
+    "Ksp küçükse = Tuz az çözünür",
+    "Saf su yerine tuzlu su = AgCl daha az çözünür"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.14",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "AgCl’ye NaCl eklemek = Ortak iyon etkisi",
+    "Böbrek taşı = Kalsiyum oksalatın çökmesi",
+    "Kireç kaplanması = CaCO₃ çökmesi",
+    "Diş minesi florürle = Daha dayanıklı mine oluşumu"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.14",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Ortak iyon",
+   "yonerge": "Ortak iyon etkisini sırala.",
+   "sira": [
+    "AgCl doymuş çözeltisi dengededir.",
+    "NaCl eklenir, Cl⁻ artar.",
+    "Denge sola kayar.",
+    "AgCl çöker, çözünürlük azalır."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.14",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Karşılaştır",
+   "yonerge": "Tuzları çözünürlük çoktan aza sırala (Ksp değerlerine göre, aynı iyon oranı).",
+   "sira": [
+    "Ksp 10⁻⁵",
+    "Ksp 10⁻⁸",
+    "Ksp 10⁻¹⁰",
+    "Ksp 10⁻¹⁵"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.2.14",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Ortak",
+   "metin": "Ortak iyon eklenince az çözünen tuzun çözünürlüğü [azalır] ve çökelme olur."
+  },
+  {
+   "kazanim": "KİM.11.2.14",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Taş",
+   "metin": "Böbrek taşı az çözünen tuzların [çökmesiyle|çökmesi] oluşabilir."
+  },
+  {
+   "kazanim": "KİM.11.2.14",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Küçük",
+   "metin": "Ksp değeri küçük olan tuz daha [az] çözünür."
+  },
+  {
+   "kazanim": "KİM.11.3.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Yeşil hidrojen",
+   "ciftler": [
+    "Yeşil hidrojen = Yenilenebilir kaynaktan üretilen hidrojen",
+    "Fermantasyon = Mikroorganizmaların organik maddeyi ayrıştırması",
+    "Evsel atık = Organik madde kaynağı",
+    "Gri hidrojen = Fosil yakıttan üretilen hidrojen"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.3.1",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Süreç",
+   "ciftler": [
+    "Ön işlem = Atığın parçalanması",
+    "Karanlık fermantasyon = Hidrojen üreten bakteriler",
+    "Gaz toplama = Hidrojenin ayrılması",
+    "Depolama = Basınçlı tank"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.3.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Süreç",
+   "yonerge": "Evsel atıktan yeşil hidrojen elde etme sürecini sırala.",
+   "sira": [
+    "Organik atıklar toplanır.",
+    "Parçalanıp ön işlemden geçirilir.",
+    "Oksijensiz ortamda fermantasyon yapılır.",
+    "Açığa çıkan hidrojen toplanır."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.3.1",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Renk",
+   "yonerge": "Hidrojen türlerini çevre etkisi yüksekten düşüğe sırala.",
+   "sira": [
+    "Gri hidrojen (doğal gazdan)",
+    "Mavi hidrojen (karbon yakalamalı)",
+    "Yeşil hidrojen (yenilenebilir)"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.3.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Yeşil",
+   "metin": "Yenilenebilir kaynaklardan üretilen hidrojene [yeşil] hidrojen denir."
+  },
+  {
+   "kazanim": "KİM.11.3.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Fermantasyon",
+   "metin": "Mikroorganizmaların oksijensiz ortamda organik maddeyi ayrıştırmasına [fermantasyon] denir."
+  },
+  {
+   "kazanim": "KİM.11.3.1",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Su",
+   "metin": "Hidrojen yandığında yalnızca [su] oluşur."
+  },
+  {
+   "kazanim": "KİM.11.3.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Ürün",
+   "ciftler": [
+    "Nano gümüşlü çorap = Koku önleyici",
+    "Nano titanyum dioksitli güneş kremi = UV koruma",
+    "Kendi kendini temizleyen cam = Nano kaplama",
+    "Nano kaplı kumaş = Su ve leke itici"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.3.2",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Ölçüt",
+   "ciftler": [
+    "Gerçek fayda = Ürünün iddiasının kanıtı",
+    "Sağlık riski = Nanoparçacıkların vücuda geçişi",
+    "Çevre etkisi = Yıkamayla doğaya karışma",
+    "Etiket bilgisi = İçerik şeffaflığı"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.3.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Eleştirel",
+   "yonerge": "Nanoteknolojik ürün seçmeyi sırala.",
+   "sira": [
+    "Ürünün iddiasını belirle.",
+    "Bilimsel kanıtları araştır.",
+    "Sağlık ve çevre risklerini değerlendir.",
+    "Gerçek ihtiyaca göre karar ver."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.3.2",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Döngü",
+   "yonerge": "Nano gümüşün çevreye geçişini sırala.",
+   "sira": [
+    "Çorap giyilir.",
+    "Yıkanır.",
+    "Nano gümüş atık suya karışır.",
+    "Sudaki faydalı bakterileri etkileyebilir."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.3.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "İddia",
+   "metin": "Ürün seçerken reklam [iddiasını|iddia] bilimsel kanıtla karşılaştırmalıyız."
+  },
+  {
+   "kazanim": "KİM.11.3.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Güneş",
+   "metin": "Bazı güneş kremlerinde nano titanyum [dioksit] bulunur."
+  },
+  {
+   "kazanim": "KİM.11.3.2",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Atık",
+   "metin": "Nanoparçacıklar yıkama suyuyla [doğaya|çevreye] karışabilir."
+  },
+  {
+   "kazanim": "KİM.11.3.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Plastik",
+   "ciftler": [
+    "Mikroplastik = 5 mm’den küçük plastik parçası",
+    "Nanoplastik = 1 mikrometreden küçük plastik",
+    "Birincil mikroplastik = Doğrudan küçük üretilen",
+    "İkincil mikroplastik = Büyük plastiğin parçalanması"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.3.3",
+   "sinif": 11,
+   "tur": "PAIRS",
+   "baslik": "Kaynak",
+   "ciftler": [
+    "Sentetik kıyafet yıkama = Mikrolif salımı",
+    "Araç lastiği aşınması = Mikroplastik kaynağı",
+    "Plastik şişe = Güneşte parçalanma",
+    "Bazı kozmetikler = Mikro boncuklar"
+   ]
+  },
+  {
+   "kazanim": "KİM.11.3.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Döngü",
+   "yonerge": "Mikroplastiğin besin zincirine girişini sırala.",
+   "sira": [
+    "Plastik denize ulaşır.",
+    "Güneş ve dalgayla parçalanır.",
+    "Plankton ve balıklar yutar.",
+    "İnsanlara deniz ürünleriyle geçer."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.3.3",
+   "sinif": 11,
+   "tur": "SEQUENCE",
+   "baslik": "Önlem",
+   "yonerge": "Mikroplastik kirliliğini azaltmayı sırala.",
+   "sira": [
+    "Tek kullanımlık plastiği azalt.",
+    "Doğal lifli kıyafet tercih et.",
+    "Plastikleri doğru geri dönüştür.",
+    "Sahil temizliğine katıl."
+   ]
+  },
+  {
+   "kazanim": "KİM.11.3.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Boyut",
+   "metin": "Mikroplastik [5] mm’den küçük plastik parçalarıdır."
+  },
+  {
+   "kazanim": "KİM.11.3.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "İkincil",
+   "metin": "Büyük plastiklerin parçalanmasıyla oluşan mikroplastiğe [ikincil] mikroplastik denir."
+  },
+  {
+   "kazanim": "KİM.11.3.3",
+   "sinif": 11,
+   "tur": "CLOZE",
+   "baslik": "Lif",
+   "metin": "Sentetik kıyafetler yıkanırken mikro[lif|lifler] salar."
+  }
+ ]
+}

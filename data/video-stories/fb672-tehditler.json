@@ -1,0 +1,201 @@
+{
+  "id": "vstory_fb672_tehdit",
+  "outcomeCode": "FB.6.7.2",
+  "gradeLevel": 6,
+  "title": "Kayıp Kelebeklerin Peşinde",
+  "summary": "Kuantum veri ekranı açtı! Bir derenin kıyısındaki kelebek sayıları yıllara göre düşüyor. Biyoçeşitliliği tehdit eden faktörleri verilere dayanarak tahmin ediyoruz. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Kayıp Kelebeklerin Peşinde",
+        "media": "/video-hikaye/fb672/s1.mp4",
+        "poster": "/video-hikaye/fb672/s1.jpg",
+        "duration": 16.5,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Sence kelebek sayısı neden azalmış olabilir?",
+          "options": [
+            {
+              "id": "habitat",
+              "text": "Yaşam alanları yok olduğu için",
+              "to": "s2a",
+              "fit": "RIGHT"
+            },
+            {
+              "id": "weather",
+              "text": "Sadece kötü hava yüzünden",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            }
+          ],
+          "voice": "/video-hikaye/fb672/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Doğru yol",
+        "media": "/video-hikaye/fb672/s2a.mp4",
+        "poster": "/video-hikaye/fb672/s2a.jpg",
+        "duration": 13.6,
+        "cues": [],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Bir daha bakalım",
+        "media": "/video-hikaye/fb672/s2b.mp4",
+        "poster": "/video-hikaye/fb672/s2b.jpg",
+        "duration": 14.4,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Konu",
+        "media": "/video-hikaye/fb672/s3.mp4",
+        "poster": "/video-hikaye/fb672/s3.jpg",
+        "duration": 31.2,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.6,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Kelebek sayısı 2020’de 120, 2026’da 45 oldu. Kaç kelebek azaldı?",
+            "public": {
+              "unit": "kelebek"
+            },
+            "answer": {
+              "numeric": {
+                "value": 75,
+                "tolerance": 0
+              }
+            },
+            "show": "75",
+            "explain": "120 − 45 = 75.",
+            "voice": "/video-hikaye/fb672/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb672/ses/x-c1-64a42b324837.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 11.8,
+            "rewindTo": 5.8,
+            "kind": "CHOICE",
+            "prompt": "Hangisi biyoçeşitliliği tehdit eden bir faktördür?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Ağaç dikmek"
+                },
+                {
+                  "key": "B",
+                  "text": "Yaşam alanlarının yok edilmesi"
+                },
+                {
+                  "key": "C",
+                  "text": "Milli park kurmak"
+                },
+                {
+                  "key": "D",
+                  "text": "Tohum bankası"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "B"
+            },
+            "show": "Yaşam alanlarının yok edilmesi",
+            "explain": "Yaşam alanlarının yok edilmesi en büyük tehditlerden biridir.",
+            "voice": "/video-hikaye/fb672/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb672/ses/x-c2-fa1ded95adf3.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 17.5,
+            "rewindTo": 11.6,
+            "kind": "CLOZE",
+            "prompt": "Boşluğu doldur.",
+            "public": {
+              "text": "Bir ekosisteme dışarıdan gelip yerli türlere zarar veren türlere [b1] tür denir."
+            },
+            "answer": {
+              "blanks": {
+                "b1": {
+                  "accept": [
+                    "istilacı"
+                  ]
+                }
+              }
+            },
+            "show": "istilacı",
+            "explain": "İstilacı türler yerli türlerin besinini ve yaşam alanını ele geçirebilir.",
+            "voice": "/video-hikaye/fb672/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb672/ses/x-c3-69f734617133.mp3"
+          },
+          {
+            "id": "c4",
+            "at": 30.2,
+            "rewindTo": 23.2,
+            "kind": "CHOICE",
+            "prompt": "Grafikte ilaçlama başladıktan sonra arı sayısı hızla düştü. En uygun tahmin hangisi?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "İlaçlama arıları etkilemiş olabilir"
+                },
+                {
+                  "key": "B",
+                  "text": "Arılar başka gezegene gitti"
+                },
+                {
+                  "key": "C",
+                  "text": "Arı sayısı hep aynıdır"
+                },
+                {
+                  "key": "D",
+                  "text": "Grafik bir şey söylemez"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "İlaçlama arıları etkilemiş olabilir",
+            "explain": "Veriler ilaçlama ile arı azalması arasında bir ilişki olabileceğini düşündürür.",
+            "voice": "/video-hikaye/fb672/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb672/ses/x-c4-309d0cd42668.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb672/s4.mp4",
+        "poster": "/video-hikaye/fb672/s4.jpg",
+        "duration": 21.3,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

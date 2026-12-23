@@ -1,0 +1,221 @@
+{
+  "id": "vstory_fb514_model",
+  "outcomeCode": "FB.5.1.4",
+  "gradeLevel": 5,
+  "title": "Güneş, Dünya ve Ay Modeli",
+  "summary": "Ela ile Kaan, Güneş, Dünya ve Ay’ın modelini gerçek oranlarla kuruyor ve hareketlerini keşfediyor. Senin seçimlerin hikâyeyi değiştirir.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "APPROVED",
+    "kim": "Sahip",
+    "tarih": "2026-12-07",
+    "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
+  },
+  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim animasyonudur; ölçekler gösterim amaçlıdır.",
+  "graph": {
+    "start": "s1",
+    "scenes": {
+      "s1": {
+        "title": "Model zamanı",
+        "media": "/video-hikaye/fb514/s1.mp4",
+        "poster": "/video-hikaye/fb514/s1.jpg",
+        "duration": 18.7,
+        "cues": [],
+        "decision": {
+          "id": "d1",
+          "prompt": "Dünya bir nohut kadarsa Güneş’i neyle gösterelim?",
+          "options": [
+            {
+              "id": "orange",
+              "text": "Bir portakalla",
+              "to": "s2b",
+              "fit": "MISCONCEPTION"
+            },
+            {
+              "id": "ball",
+              "text": "Yaklaşık 1 metrelik bir topla",
+              "to": "s2a",
+              "fit": "RIGHT"
+            }
+          ],
+          "voice": "/video-hikaye/fb514/ses/d1.mp3"
+        }
+      },
+      "s2a": {
+        "title": "Gerçek oranlar",
+        "media": "/video-hikaye/fb514/s2a.mp4",
+        "poster": "/video-hikaye/fb514/s2a.jpg",
+        "duration": 15.7,
+        "cues": [
+          {
+            "id": "c4",
+            "at": 10.7,
+            "rewindTo": 0,
+            "kind": "STEPS",
+            "prompt": "Dünya 1 cm’lik bir nohutsa Güneş kaç cm olur? Sonra Güneş’in çapının Ay’ınkinin yaklaşık kaç katı olduğunu bul.",
+            "public": {
+              "steps": [
+                {
+                  "id": "t1",
+                  "prompt": "1 × 109 ="
+                },
+                {
+                  "id": "t2",
+                  "prompt": "109 × 4 ="
+                }
+              ]
+            },
+            "answer": {
+              "steps": {
+                "t1": {
+                  "numeric": {
+                    "value": 109
+                  }
+                },
+                "t2": {
+                  "numeric": {
+                    "value": 436
+                  }
+                }
+              }
+            },
+            "show": "1 × 109 = 109 cm · 109 × 4 = 436 (≈ 400 kat)",
+            "explain": "Güneş’in çapı Dünya’nınkinin yaklaşık 109 katı, Dünya’nınki de Ay’ınkinin yaklaşık 4 katıdır: 109 × 4 = 436.",
+            "voice": "/video-hikaye/fb514/ses/c4.mp3",
+            "explainVoice": "/video-hikaye/fb514/ses/x-c4-b1a474d2b50c.mp3"
+          }
+        ],
+        "next": "s3"
+      },
+      "s2b": {
+        "title": "Portakal mı?",
+        "media": "/video-hikaye/fb514/s2b.mp4",
+        "poster": "/video-hikaye/fb514/s2b.jpg",
+        "duration": 18.9,
+        "cues": [],
+        "next": "s3"
+      },
+      "s3": {
+        "title": "Büyüklük ve hareket",
+        "media": "/video-hikaye/fb514/s3.mp4",
+        "poster": "/video-hikaye/fb514/s3.jpg",
+        "duration": 34,
+        "cues": [
+          {
+            "id": "c1",
+            "at": 5.0,
+            "rewindTo": 0,
+            "kind": "NUMBER",
+            "prompt": "Modelde Ay 1 cm ise Dünya yaklaşık kaç cm olmalı?",
+            "public": {
+              "unit": "cm"
+            },
+            "answer": {
+              "numeric": {
+                "value": 4,
+                "tolerance": 0
+              }
+            },
+            "show": "yaklaşık 4 cm",
+            "explain": "Dünya’nın çapı Ay’ınkinin yaklaşık 4 katıdır.",
+            "voice": "/video-hikaye/fb514/ses/c1.mp3",
+            "explainVoice": "/video-hikaye/fb514/ses/x-c1-f270df4c5384.mp3"
+          },
+          {
+            "id": "c2",
+            "at": 17.4,
+            "rewindTo": 9.9,
+            "kind": "CHOICE",
+            "prompt": "Gece ve gündüz hangi hareketle oluşur?",
+            "public": {
+              "options": [
+                {
+                  "key": "A",
+                  "text": "Dünya’nın kendi ekseni etrafında dönmesiyle"
+                },
+                {
+                  "key": "B",
+                  "text": "Dünya’nın Güneş etrafında dolanmasıyla"
+                },
+                {
+                  "key": "C",
+                  "text": "Ay’ın Dünya etrafında dolanmasıyla"
+                },
+                {
+                  "key": "D",
+                  "text": "Güneş’in Dünya etrafında dönmesiyle"
+                }
+              ]
+            },
+            "answer": {
+              "correct": "A"
+            },
+            "show": "Dünya’nın kendi ekseni etrafında dönmesiyle",
+            "explain": "Dünya kendi ekseni etrafında yaklaşık 24 saatte döner; Güneş’e dönük yarıda gündüz, diğer yarıda gece yaşanır.",
+            "voice": "/video-hikaye/fb514/ses/c2.mp3",
+            "explainVoice": "/video-hikaye/fb514/ses/x-c2-d3062216ffe8.mp3"
+          },
+          {
+            "id": "c3",
+            "at": 33.1,
+            "rewindTo": 9.9,
+            "kind": "SEQUENCE",
+            "prompt": "Hareketleri süresi kısadan uzuna doğru sırala.",
+            "public": {
+              "items": [
+                {
+                  "id": "w3",
+                  "text": "Ay’ın evrelerinin tamamlanması (≈ 29,5 gün)"
+                },
+                {
+                  "id": "w1",
+                  "text": "Dünya’nın kendi ekseni etrafında dönmesi (≈ 1 gün)"
+                },
+                {
+                  "id": "w4",
+                  "text": "Dünya’nın Güneş etrafında dolanması (≈ 365 gün)"
+                },
+                {
+                  "id": "w2",
+                  "text": "Ay’ın Dünya etrafında dolanması (≈ 27 gün)"
+                }
+              ]
+            },
+            "answer": {
+              "order": [
+                "w1",
+                "w2",
+                "w3",
+                "w4"
+              ]
+            },
+            "show": "1 gün → 27 gün → 29,5 gün → 365 gün",
+            "explain": "Dönme yaklaşık 1 gün, Ay’ın dolanması yaklaşık 27 gün, evreler yaklaşık 29,5 gün, Dünya’nın dolanması yaklaşık 365 gün sürer.",
+            "voice": "/video-hikaye/fb514/ses/c3.mp3",
+            "explainVoice": "/video-hikaye/fb514/ses/x-c3-a6318ac740fa.mp3"
+          }
+        ],
+        "next": "s4"
+      },
+      "s4": {
+        "title": "Neler öğrendik?",
+        "media": "/video-hikaye/fb514/s4.mp4",
+        "poster": "/video-hikaye/fb514/s4.jpg",
+        "duration": 28.8,
+        "cues": [],
+        "end": true
+      }
+    },
+    "reactions": {
+      "right": [
+        "/video-hikaye/nibiru/right1.mp3",
+        "/video-hikaye/nibiru/right2.mp3",
+        "/video-hikaye/nibiru/right3.mp3"
+      ],
+      "second": "/video-hikaye/nibiru/second.mp3",
+      "wrong": "/video-hikaye/nibiru/wrong.mp3",
+      "reveal": "/video-hikaye/nibiru/reveal.mp3",
+      "end": "/video-hikaye/nibiru/end.mp3"
+    }
+  }
+}

@@ -1,0 +1,1293 @@
+{
+ "paket": "5. sınıf Sosyal Bilgiler · oyun paketleri",
+ "hak": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "sahip": "3 Aralık 2026: tüm oyunları tüm kazanımlara göre yap, sisteme kayıt et ve onayla; problemli olursa iptal ederiz."
+ },
+ "not": "ANUNEX’in kendi yazdığı etkinlikler (Claude ile). Kazanım metinleri 2027-2028 doğrulanmış müfredattan.",
+ "etkinlikler": [
+  {
+   "kazanim": "SB.5.1.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Gruplar",
+   "ciftler": [
+    "Aile = Çocuk, kardeş rolü",
+    "Okul = Öğrenci rolü",
+    "Spor takımı = Oyuncu ya da kaptan rolü",
+    "Mahalle = Komşu rolü"
+   ]
+  },
+  {
+   "kazanim": "SB.5.1.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Rol ve sorumluluk",
+   "ciftler": [
+    "Öğrenci = Derslerine hazırlanmak",
+    "Takım kaptanı = Takımı yönlendirmek",
+    "Abla ya da ağabey = Kardeşine destek olmak",
+    "Sınıf başkanı = Sınıfı temsil etmek"
+   ]
+  },
+  {
+   "kazanim": "SB.5.1.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Roller",
+   "yonerge": "Bir gün içinde üstlendiğin rolleri sırala.",
+   "sira": [
+    "Sabah evde çocuk ve kardeş",
+    "Okulda öğrenci",
+    "Akşam spor kulübünde oyuncu",
+    "Hafta sonu mahallede komşu"
+   ]
+  },
+  {
+   "kazanim": "SB.5.1.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Çatışma",
+   "yonerge": "Rollerin çakıştığı bir durumu çözmenin adımlarını sırala.",
+   "sira": [
+    "Çakışan sorumlulukları belirle.",
+    "Öncelikleri sırala.",
+    "İlgili kişilerle konuş.",
+    "Bir plan yap ve uygula."
+   ]
+  },
+  {
+   "kazanim": "SB.5.1.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Rol",
+   "metin": "Bir kişinin grupta üstlendiği göreve [rol] denir."
+  },
+  {
+   "kazanim": "SB.5.1.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Sorumluluk",
+   "metin": "Her rolün beraberinde getirdiği görevlere [sorumluluk] denir."
+  },
+  {
+   "kazanim": "SB.5.1.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Grup",
+   "metin": "Ortak amaç etrafında bir araya gelen kişilere [grup] denir."
+  },
+  {
+   "kazanim": "SB.5.1.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kültür",
+   "ciftler": [
+    "Yöresel yemek = Kültürel özellik",
+    "Halk oyunu = Kültürel özellik örneği",
+    "Düğün gelenekleri = Yaşayan kültür",
+    "Kıyafetler = Bölgeye göre değişen kültür ögesi"
+   ]
+  },
+  {
+   "kazanim": "SB.5.1.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Saygı",
+   "ciftler": [
+    "Farklı şiveyle konuşan arkadaş = Alay etmeden dinlemek",
+    "Farklı bayram geleneği = Merak edip öğrenmek",
+    "Farklı yemek kültürü = Önyargısız tatmak",
+    "Farklı giyim = Kişisel tercihe saygı"
+   ]
+  },
+  {
+   "kazanim": "SB.5.1.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Birlikte yaşam",
+   "yonerge": "Kültürel farklılıklara saygının sonuçlarını sırala.",
+   "sira": [
+    "Farklılıkları tanırız.",
+    "Önyargılarımız azalır.",
+    "Hoşgörü gelişir.",
+    "Huzur içinde birlikte yaşarız."
+   ]
+  },
+  {
+   "kazanim": "SB.5.1.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Tanıtım",
+   "yonerge": "Bir yörenin kültürünü sınıfa tanıtmanın adımlarını sırala.",
+   "sira": [
+    "Yöreyi seç.",
+    "Yemek, kıyafet ve geleneklerini araştır.",
+    "Görsellerle sunum hazırla.",
+    "Sınıfa sun ve soruları yanıtla."
+   ]
+  },
+  {
+   "kazanim": "SB.5.1.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Hoşgörü",
+   "metin": "Farklılıkları anlayışla karşılamaya [hoşgörü] denir."
+  },
+  {
+   "kazanim": "SB.5.1.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Önyargı",
+   "metin": "Tanımadan bir kişi ya da grup hakkında olumsuz yargıya varmaya [önyargı] denir."
+  },
+  {
+   "kazanim": "SB.5.1.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kültür",
+   "metin": "Bir toplumun yaşam biçimi, gelenek ve değerlerinin bütününe [kültür] denir."
+  },
+  {
+   "kazanim": "SB.5.1.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kurumlar",
+   "ciftler": [
+    "Kızılay = Afetlerde yardım",
+    "Yeşilay = Bağımlılıkla mücadele",
+    "AFAD = Afet ve acil durum yönetimi",
+    "Vakıflar = Hayır işleri, burs, yardım"
+   ]
+  },
+  {
+   "kazanim": "SB.5.1.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Gelenekler",
+   "ciftler": [
+    "İmece = Birlikte iş görme",
+    "Askıda ekmek = İhtiyacı olana ekmek bırakma",
+    "Ahilik = Dürüst ticaret ve yardımlaşma geleneği",
+    "Kermes = Yardım amaçlı satış"
+   ]
+  },
+  {
+   "kazanim": "SB.5.1.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Kermes",
+   "yonerge": "Okulda kermes düzenlemenin adımlarını sırala.",
+   "sira": [
+    "Amaç belirle.",
+    "Görev dağılımı yap.",
+    "Ürünleri hazırla ve sat.",
+    "Geliri ihtiyaç sahibine ulaştır."
+   ]
+  },
+  {
+   "kazanim": "SB.5.1.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Dayanışma",
+   "yonerge": "Afet sonrası dayanışmayı sırala.",
+   "sira": [
+    "Afet olur.",
+    "İhtiyaçlar belirlenir.",
+    "Yardımlar toplanır.",
+    "Yardımlar bölgeye ulaştırılır."
+   ]
+  },
+  {
+   "kazanim": "SB.5.1.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kızılay",
+   "metin": "Afetlerde yardım ulaştıran kurumumuz [Kızılay] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.5.1.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Ahilik",
+   "metin": "Dürüst ticareti ve yardımlaşmayı esas alan geleneğimize [Ahilik] denir."
+  },
+  {
+   "kazanim": "SB.5.1.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Askı",
+   "metin": "İhtiyacı olanlar için fırında ekmek bırakılmasına askıda [ekmek] denir."
+  },
+  {
+   "kazanim": "SB.5.2.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Göreceli konum",
+   "ciftler": [
+    "Denize kıyısı var = Göreceli konum özelliği",
+    "Komşu iller = Göreceli konum",
+    "Önemli yollar üzerinde = Ticarete etkisi",
+    "Dağlık alanda = Ulaşımı zorlaştırabilir"
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Konum türü",
+   "ciftler": [
+    "Matematik konum = Enlem ve boylamla belirlenen yer",
+    "Göreceli konum = Bir yerin çevresine göre durumu",
+    "Enlem = Ekvatora paralel çizgiler",
+    "Boylam = Kutuptan kutba uzanan yarım çemberler"
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Tanıtım",
+   "yonerge": "İlinin göreceli konumunu anlatmanın adımlarını sırala.",
+   "sira": [
+    "İlinin haritadaki yerini bul.",
+    "Komşu illerini say.",
+    "Deniz, dağ ya da göl gibi yakın unsurları belirt.",
+    "Bu konumun ile etkilerini açıkla."
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Ölçek",
+   "yonerge": "Yerleri büyükten küçüğe sırala.",
+   "sira": [
+    "Türkiye",
+    "Bölge",
+    "İl",
+    "İlçe"
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Göreceli",
+   "metin": "Bir yerin çevresindeki yerlere göre durumuna [göreceli] konum denir."
+  },
+  {
+   "kazanim": "SB.5.2.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Komşu",
+   "metin": "Bir ile sınırı olan illere [komşu] iller denir."
+  },
+  {
+   "kazanim": "SB.5.2.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Matematik",
+   "metin": "Enlem ve boylamla belirtilen konuma [matematik|mutlak] konum denir."
+  },
+  {
+   "kazanim": "SB.5.2.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Değişim",
+   "ciftler": [
+    "Yeni baraj = Tarım alanlarının sulanması",
+    "Fabrika kurulması = Göç alması ve nüfus artışı",
+    "Kentleşme = Tarım arazilerinin azalması",
+    "Orman yangını = Bitki örtüsünün yok olması"
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Çevre",
+   "ciftler": [
+    "Doğal çevre = Dağ, akarsu, iklim",
+    "Beşerî çevre = Yerleşme, yol, fabrika",
+    "Nüfus = Bir yerde yaşayan insan sayısı",
+    "Göç = Bir yerden başka yere yerleşme"
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Neden sonuç",
+   "yonerge": "Bir ile fabrika kurulmasının etkilerini sırala.",
+   "sira": [
+    "Fabrika kurulur.",
+    "İş imkânı artar.",
+    "Çevre illerden göç gelir.",
+    "Konut ve okul ihtiyacı artar."
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Kentleşme",
+   "yonerge": "Kentleşmenin doğal çevreye etkisini sırala.",
+   "sira": [
+    "Nüfus artar.",
+    "Yeni konutlar yapılır.",
+    "Tarım ve orman alanları daralır.",
+    "Yeşil alan ihtiyacı doğar."
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Göç",
+   "metin": "İnsanların yaşadıkları yeri değiştirmesine [göç] denir."
+  },
+  {
+   "kazanim": "SB.5.2.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Beşerî",
+   "metin": "İnsanların oluşturduğu yerleşme ve yollar [beşerî] çevreyi oluşturur."
+  },
+  {
+   "kazanim": "SB.5.2.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Nüfus",
+   "metin": "Bir yerde yaşayan insanların sayısına [nüfus] denir."
+  },
+  {
+   "kazanim": "SB.5.2.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Afet",
+   "ciftler": [
+    "Deprem = Yer kabuğunun sarsılması",
+    "Sel = Aşırı yağışla suyun taşması",
+    "Heyelan = Toprağın kayması",
+    "Çığ = Kar kütlesinin kayması"
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Önlem",
+   "ciftler": [
+    "Deprem = Sağlam zemine dayanıklı bina",
+    "Sel = Dere yatağına yapı yapmamak",
+    "Heyelan = Eğimli yamaçları ağaçlandırmak",
+    "Orman yangını = Ormana çöp bırakmamak"
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Etkinlik",
+   "yonerge": "Afet farkındalık etkinliğini sırala.",
+   "sira": [
+    "İlinde görülen afetleri araştır.",
+    "Bir afet seç ve önlemleri listele.",
+    "Afiş ya da sunum hazırla.",
+    "Okulda paylaş."
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Plan",
+   "yonerge": "Aile afet planı hazırlamanın adımlarını sırala.",
+   "sira": [
+    "Olası afetleri konuş.",
+    "Toplanma alanını belirle.",
+    "Acil iletişim kişilerini yaz.",
+    "Afet çantasını hazırla."
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Heyelan",
+   "metin": "Toprağın eğim yönünde kaymasına [heyelan] denir."
+  },
+  {
+   "kazanim": "SB.5.2.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "AFAD",
+   "metin": "Afet ve acil durumlarla ilgilenen kurumumuz [AFAD] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.5.2.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Bina",
+   "metin": "Depremden korunmak için [dayanıklı|sağlam] binalarda yaşamalıyız."
+  },
+  {
+   "kazanim": "SB.5.2.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kara sınırı",
+   "ciftler": [
+    "Yunanistan = Batıda komşu",
+    "Bulgaristan = Kuzeybatıda komşu",
+    "Gürcistan = Kuzeydoğuda komşu",
+    "Suriye = Güneyde komşu"
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Başkentler",
+   "ciftler": [
+    "Yunanistan = Atina",
+    "Bulgaristan = Sofya",
+    "Gürcistan = Tiflis",
+    "İran = Tahran"
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Bilgi",
+   "yonerge": "Bir komşu ülke hakkında bilgi toplamanın adımlarını sırala.",
+   "sira": [
+    "Ülkeyi haritada bul.",
+    "Başkent ve dilini öğren.",
+    "Türkiye ile ilişkilerini araştır.",
+    "Bilgileri kart hâline getir."
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Saat yönü",
+   "yonerge": "Kara sınırı komşularımızı batıdan başlayıp saat yönünde sırala.",
+   "sira": [
+    "Yunanistan",
+    "Bulgaristan",
+    "Gürcistan",
+    "Ermenistan",
+    "Nahçıvan (Azerbaycan)",
+    "İran",
+    "Irak",
+    "Suriye"
+   ]
+  },
+  {
+   "kazanim": "SB.5.2.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Sayı",
+   "metin": "Türkiye’nin kara sınırı komşusu [8|sekiz] ülkedir."
+  },
+  {
+   "kazanim": "SB.5.2.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Başkent",
+   "metin": "Gürcistan’ın başkenti [Tiflis] olur."
+  },
+  {
+   "kazanim": "SB.5.2.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Uzun",
+   "metin": "Türkiye’nin en uzun kara sınırı [Suriye] iledir."
+  },
+  {
+   "kazanim": "SB.5.3.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Miras",
+   "ciftler": [
+    "Tarihî cami ve kilise = Somut kültürel miras",
+    "Halk türküleri = Somut olmayan kültürel miras",
+    "Yöresel düğün geleneği = Yaşayan miras",
+    "Ören yerleri = Arkeolojik miras"
+   ]
+  },
+  {
+   "kazanim": "SB.5.3.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Koruma",
+   "ciftler": [
+    "UNESCO = Dünya mirası listesi",
+    "Müze = Eserleri korur ve sergiler",
+    "Restorasyon = Tarihî yapıyı aslına uygun onarma",
+    "Envanter = Miras ögelerinin kayıt altına alınması"
+   ]
+  },
+  {
+   "kazanim": "SB.5.3.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Ürün",
+   "yonerge": "İlindeki bir miras ögesi için tanıtım broşürü hazırlamayı sırala.",
+   "sira": [
+    "Ögeyi seç.",
+    "Tarihini ve özelliklerini araştır.",
+    "Fotoğraf ve kısa metin ekle.",
+    "Broşürü paylaş."
+   ]
+  },
+  {
+   "kazanim": "SB.5.3.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Koruma",
+   "yonerge": "Bir tarihî yapının korunma sürecini sırala.",
+   "sira": [
+    "Yapı tespit edilir.",
+    "Kayıt altına alınır.",
+    "Restore edilir.",
+    "Ziyarete açılır."
+   ]
+  },
+  {
+   "kazanim": "SB.5.3.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "UNESCO",
+   "metin": "Dünya mirası listesini hazırlayan kuruluş [UNESCO] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.5.3.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Onarım",
+   "metin": "Tarihî yapının aslına uygun onarılmasına [restorasyon] denir."
+  },
+  {
+   "kazanim": "SB.5.3.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Somut",
+   "metin": "Dokunulabilen tarihî yapı ve eserler [somut] kültürel mirastır."
+  },
+  {
+   "kazanim": "SB.5.3.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Yerleşim",
+   "ciftler": [
+    "Çatalhöyük = Konya’da bir ilk yerleşim yeri",
+    "Göbeklitepe = Şanlıurfa’da en eski tapınak alanı",
+    "Çayönü = Diyarbakır’da ilk yerleşim",
+    "Hacılar = Burdur’da bir ilk yerleşim yeri"
+   ]
+  },
+  {
+   "kazanim": "SB.5.3.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Yaşam",
+   "ciftler": [
+    "Avcılık ve toplayıcılık = Yerleşik hayattan önce",
+    "Tarım = Yerleşik hayata geçiş",
+    "Hayvanları evcilleştirme = Hayvancılığın başlangıcı",
+    "Duvar resimleri = Sanatın ilk örnekleri"
+   ]
+  },
+  {
+   "kazanim": "SB.5.3.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Gelişim",
+   "yonerge": "İnsanların yaşam biçimindeki değişimi sırala.",
+   "sira": [
+    "Avcılık ve toplayıcılık",
+    "Tarımla yerleşik hayat",
+    "Köylerin kurulması",
+    "Kentlerin oluşması"
+   ]
+  },
+  {
+   "kazanim": "SB.5.3.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Çatalhöyük",
+   "yonerge": "Çatalhöyük evlerinin özelliklerini keşfetmeyi sırala.",
+   "sira": [
+    "Evler bitişik yapılmıştı.",
+    "Sokak yoktu.",
+    "Evlere çatıdan girilirdi.",
+    "Duvarlarda resimler vardı."
+   ]
+  },
+  {
+   "kazanim": "SB.5.3.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Göbeklitepe",
+   "metin": "Bilinen en eski tapınak alanı Şanlıurfa’daki [Göbeklitepe] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.5.3.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Çatı",
+   "metin": "Çatalhöyük’te evlere [çatıdan|çatı] girilirdi."
+  },
+  {
+   "kazanim": "SB.5.3.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Yerleşik",
+   "metin": "Tarımla birlikte insanlar [yerleşik] hayata geçti."
+  },
+  {
+   "kazanim": "SB.5.3.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Medeniyet",
+   "ciftler": [
+    "Sümerler = Çivi yazısını buldu",
+    "Babiller = Hammurabi Kanunları",
+    "Hititler = Kadeş Antlaşması",
+    "Lidyalılar = Parayı ilk kullandı"
+   ]
+  },
+  {
+   "kazanim": "SB.5.3.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Katkı",
+   "ciftler": [
+    "Asurlular = Ticaret kolonileriyle Anadolu’ya yazıyı getirdi",
+    "Urartular = Su kanalları ve barajlar",
+    "Frigler = Tarımı koruyan yasalar",
+    "İyonlar = Bilim ve felsefe"
+   ]
+  },
+  {
+   "kazanim": "SB.5.3.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Zaman",
+   "yonerge": "Gelişmeleri tarih sırasına koy.",
+   "sira": [
+    "Sümerlerin yazıyı bulması",
+    "Hammurabi Kanunları",
+    "Kadeş Antlaşması",
+    "Lidyalıların parayı kullanması"
+   ]
+  },
+  {
+   "kazanim": "SB.5.3.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Etki",
+   "yonerge": "Yazının bulunmasının sonuçlarını sırala.",
+   "sira": [
+    "Yazı bulundu.",
+    "Olaylar kaydedildi.",
+    "Tarih çağları başladı.",
+    "Bilgi kuşaktan kuşağa aktarıldı."
+   ]
+  },
+  {
+   "kazanim": "SB.5.3.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Yazı",
+   "metin": "Çivi yazısını [Sümerler] buldu."
+  },
+  {
+   "kazanim": "SB.5.3.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Para",
+   "metin": "Parayı ilk kullanan medeniyet [Lidyalılar|Lidya] olarak bilinir."
+  },
+  {
+   "kazanim": "SB.5.3.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Antlaşma",
+   "metin": "Bilinen ilk yazılı antlaşma [Kadeş] Antlaşması’dır."
+  },
+  {
+   "kazanim": "SB.5.4.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kavram",
+   "ciftler": [
+    "Demokrasi = Halkın yönetime katıldığı yönetim biçimi",
+    "Cumhuriyet = Halkın seçtiği temsilcilerle yönetilen devlet",
+    "Seçim = Temsilcilerin belirlenmesi",
+    "Egemenlik = Ülkeyi yönetme yetkisi"
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "İlke",
+   "ciftler": [
+    "Eşitlik = Herkes yasalar önünde eşittir",
+    "Özgürlük = Düşünceyi ifade edebilme",
+    "Çoğulculuk = Farklı fikirlerin bir arada olması",
+    "Hukukun üstünlüğü = Herkesin yasalara uyması"
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Seçim",
+   "yonerge": "Demokratik seçim sürecini sırala.",
+   "sira": [
+    "Adaylar belirlenir.",
+    "Seçim kampanyası yapılır.",
+    "Vatandaşlar gizli oy kullanır.",
+    "Oylar açık sayılır, sonuç ilan edilir."
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "İlişki",
+   "yonerge": "Cumhuriyet ile demokrasi arasındaki ilişkiyi kuran adımları sırala.",
+   "sira": [
+    "Egemenlik millete aittir.",
+    "Millet temsilcilerini seçer.",
+    "Temsilciler yasaları yapar.",
+    "Halk düzenli seçimlerle yönetimi denetler."
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Egemenlik",
+   "metin": "\"Egemenlik kayıtsız şartsız [milletindir|millete aittir].\""
+  },
+  {
+   "kazanim": "SB.5.4.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Cumhuriyet",
+   "metin": "Türkiye’de cumhuriyet 29 Ekim [1923] tarihinde ilan edildi."
+  },
+  {
+   "kazanim": "SB.5.4.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Eşitlik",
+   "metin": "Demokraside herkes yasalar önünde [eşittir|eşit] kabul edilir."
+  },
+  {
+   "kazanim": "SB.5.4.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Etkin vatandaş",
+   "ciftler": [
+    "Seçimlere katılmak = Yönetime katılım",
+    "Vergi ödemek = Kamu hizmetlerine katkı",
+    "Çevreyi korumak = Toplumsal sorumluluk",
+    "Gönüllü çalışmak = Dayanışma"
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Sonuç",
+   "ciftler": [
+    "Kurallara uymak = Toplum düzeni sağlanır",
+    "Duyarsız kalmak = Sorunlar büyür",
+    "Fikir bildirmek = Yönetim halkın ihtiyacını öğrenir",
+    "Kamu malını korumak = Herkes hizmetten yararlanır"
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Katılım",
+   "yonerge": "Mahalledeki bir sorunu çözmek için etkin vatandaşlık adımlarını sırala.",
+   "sira": [
+    "Sorunu fark et.",
+    "Komşularla konuş.",
+    "İlgili kuruma dilekçe ver.",
+    "Sonucu takip et."
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Okul",
+   "yonerge": "Okulda etkin öğrenci olmanın adımlarını sırala.",
+   "sira": [
+    "Okul kurallarını öğren.",
+    "Seçimlere katıl.",
+    "Önerilerini ilet.",
+    "Sorumluluk al."
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Etkin",
+   "metin": "Haklarını kullanıp sorumluluklarını yerine getiren kişiye [etkin] vatandaş denir."
+  },
+  {
+   "kazanim": "SB.5.4.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Vergi",
+   "metin": "Kamu hizmetlerinin finansmanı için ödenen paraya [vergi] denir."
+  },
+  {
+   "kazanim": "SB.5.4.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Gönüllü",
+   "metin": "Karşılık beklemeden yapılan topluma yararlı çalışmaya [gönüllü] çalışma denir."
+  },
+  {
+   "kazanim": "SB.5.4.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Hak",
+   "ciftler": [
+    "Eğitim hakkı = Okula gitmek",
+    "Sağlık hakkı = Tedavi olmak",
+    "Oyun hakkı = Dinlenmek ve oynamak",
+    "Yaşama hakkı = En temel hak"
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Sorumluluk",
+   "ciftler": [
+    "Eğitim hakkı = Derslere düzenli katılmak",
+    "Sağlık hakkı = Sağlıklı beslenmek",
+    "Oyun hakkı = Oyun alanlarını temiz tutmak",
+    "Söz hakkı = Başkasının sözünü kesmemek"
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Çocuk hakları",
+   "yonerge": "Bir hakkın ihlal edildiği durumda yapılacakları sırala.",
+   "sira": [
+    "Durumu fark et.",
+    "Güvendiğin bir büyüğe anlat.",
+    "Gerekirse ilgili kuruma başvur.",
+    "Sonucu takip et."
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Denge",
+   "yonerge": "Hak ve sorumluluk dengesini kuran adımları sırala.",
+   "sira": [
+    "Hakkımı bilirim.",
+    "Başkalarının da aynı hakkı olduğunu bilirim.",
+    "Sorumluluğumu yerine getiririm.",
+    "Böylece herkes hakkını kullanır."
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Temel",
+   "metin": "Doğuştan sahip olunan ve devredilemeyen haklara [temel] haklar denir."
+  },
+  {
+   "kazanim": "SB.5.4.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Yaşama",
+   "metin": "En temel insan hakkı [yaşama] hakkıdır."
+  },
+  {
+   "kazanim": "SB.5.4.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Sorumluluk",
+   "metin": "Her hak beraberinde bir [sorumluluk] getirir."
+  },
+  {
+   "kazanim": "SB.5.4.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Kurum",
+   "ciftler": [
+    "112 = Acil çağrı merkezi",
+    "Muhtarlık = Mahalle işleri",
+    "Belediye = Su, çöp, park hizmetleri",
+    "Hastane = Sağlık hizmeti"
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.4",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "İhtiyaç",
+   "ciftler": [
+    "Sokak lambası yanmıyor = Belediyeye başvuru",
+    "İkametgâh belgesi = Muhtarlık ya da e-Devlet",
+    "Yangın = 112 Acil",
+    "Kayıp çocuk = Emniyete başvuru"
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Başvuru",
+   "yonerge": "Bir kuruma dilekçe vermenin adımlarını sırala.",
+   "sira": [
+    "Sorunu açıkça belirle.",
+    "Doğru kurumu bul.",
+    "Dilekçeyi yaz ve imzala.",
+    "Teslim et ve sonucu takip et."
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.4",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Acil",
+   "yonerge": "112’yi aramanın adımlarını sırala.",
+   "sira": [
+    "Sakin ol ve 112’yi ara.",
+    "Ne olduğunu kısaca anlat.",
+    "Adresi net söyle.",
+    "Görevli kapatana kadar hattı kapatma."
+   ]
+  },
+  {
+   "kazanim": "SB.5.4.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Acil",
+   "metin": "Türkiye’de acil çağrı numarası [112] olur."
+  },
+  {
+   "kazanim": "SB.5.4.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Muhtar",
+   "metin": "Mahallenin seçilmiş yöneticisine [muhtar] denir."
+  },
+  {
+   "kazanim": "SB.5.4.4",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Dilekçe",
+   "metin": "Bir kuruma yazılı istek bildirmek için [dilekçe] yazılır."
+  },
+  {
+   "kazanim": "SB.5.5.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Verimli kullanım",
+   "ciftler": [
+    "Damla sulama = Suyu verimli kullanma",
+    "LED ampul = Elektrik tasarrufu",
+    "Geri dönüşüm = Hammadde tasarrufu",
+    "Toplu taşıma = Yakıt tasarrufu"
+   ]
+  },
+  {
+   "kazanim": "SB.5.5.1",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Bilinçsiz su tüketimi = Kuraklık riski",
+    "Aşırı avlanma = Balık türlerinin azalması",
+    "Ağaç kesimi = Erozyon",
+    "Fosil yakıt = Hava kirliliği"
+   ]
+  },
+  {
+   "kazanim": "SB.5.5.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Geri dönüşüm",
+   "yonerge": "Plastik şişenin geri dönüşümünü sırala.",
+   "sira": [
+    "Şişe geri dönüşüm kutusuna atılır.",
+    "Tesiste ayrıştırılır.",
+    "Eritilip hammadde yapılır.",
+    "Yeni ürüne dönüşür."
+   ]
+  },
+  {
+   "kazanim": "SB.5.5.1",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Tasarruf",
+   "yonerge": "Evde enerji tasarrufu için yapılanları sırala.",
+   "sira": [
+    "Gereksiz lambaları söndür.",
+    "Cihazları fişten çek.",
+    "Tasarruflu ampul kullan.",
+    "Kapı ve pencereleri yalıt."
+   ]
+  },
+  {
+   "kazanim": "SB.5.5.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Verim",
+   "metin": "Kaynakları israf etmeden kullanmaya [verimli] kullanım denir."
+  },
+  {
+   "kazanim": "SB.5.5.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Damla",
+   "metin": "Tarımda suyu tasarruflu kullanmak için [damla] sulama yapılır."
+  },
+  {
+   "kazanim": "SB.5.5.1",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Dönüşüm",
+   "metin": "Atıkların yeniden hammadde olarak kullanılmasına geri [dönüşüm] denir."
+  },
+  {
+   "kazanim": "SB.5.5.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Bütçe",
+   "ciftler": [
+    "Gelir = Kazanılan ya da alınan para",
+    "Gider = Harcanan para",
+    "Bütçe = Gelir ve gider planı",
+    "Birikim = Gelirden artan para"
+   ]
+  },
+  {
+   "kazanim": "SB.5.5.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Durum",
+   "ciftler": [
+    "Gelir giderden fazla = Birikim yapılır",
+    "Gider gelirden fazla = Borç oluşur",
+    "Gelir gidere eşit = Denk bütçe",
+    "Plansız harcama = Bütçe bozulur"
+   ]
+  },
+  {
+   "kazanim": "SB.5.5.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Plan",
+   "yonerge": "Haftalık harçlık bütçesi hazırlamanın adımlarını sırala.",
+   "sira": [
+    "Haftalık gelirini yaz.",
+    "Zorunlu giderlerini listele.",
+    "Birikim için bir pay ayır.",
+    "Kalanla isteklerini planla."
+   ]
+  },
+  {
+   "kazanim": "SB.5.5.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Öncelik",
+   "yonerge": "Bir ailenin bütçesindeki giderleri öncelikten başlayarak sırala.",
+   "sira": [
+    "Gıda ve barınma",
+    "Fatura ödemeleri",
+    "Eğitim giderleri",
+    "Tatil ve eğlence"
+   ]
+  },
+  {
+   "kazanim": "SB.5.5.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Denk",
+   "metin": "Geliri giderine eşit olan bütçeye [denk] bütçe denir."
+  },
+  {
+   "kazanim": "SB.5.5.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Gider",
+   "metin": "Harcanan paraya [gider] denir."
+  },
+  {
+   "kazanim": "SB.5.5.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Birikim",
+   "metin": "Gelirden harcanmayıp ayrılan paraya [birikim] denir."
+  },
+  {
+   "kazanim": "SB.5.5.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Ekonomik faaliyet",
+   "ciftler": [
+    "Tarım = Toprağı işleyerek ürün elde etme",
+    "Hayvancılık = Hayvan yetiştirme",
+    "Sanayi = Hammaddeyi işleyerek ürün yapma",
+    "Turizm = Gezi ve konaklama hizmetleri"
+   ]
+  },
+  {
+   "kazanim": "SB.5.5.3",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Örnek",
+   "ciftler": [
+    "Rize = Çay tarımı",
+    "Erzurum = Büyükbaş hayvancılık",
+    "Kocaeli = Sanayi",
+    "Antalya = Turizm"
+   ]
+  },
+  {
+   "kazanim": "SB.5.5.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Faaliyet",
+   "yonerge": "Bir ilin ekonomik faaliyetlerini özetlemenin adımlarını sırala.",
+   "sira": [
+    "İlin doğal özelliklerini incele.",
+    "Öne çıkan ürünleri araştır.",
+    "Faaliyetleri türlerine göre grupla.",
+    "Kısa bir özet yaz."
+   ]
+  },
+  {
+   "kazanim": "SB.5.5.3",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Sektör",
+   "yonerge": "Ekonomik faaliyetleri hammaddeden hizmete doğru sırala.",
+   "sira": [
+    "Tarım ve madencilik",
+    "Sanayi",
+    "Ticaret",
+    "Turizm ve hizmet"
+   ]
+  },
+  {
+   "kazanim": "SB.5.5.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Çay",
+   "metin": "Türkiye’de çay tarımı en çok [Rize’de|Rize] yapılır."
+  },
+  {
+   "kazanim": "SB.5.5.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Sanayi",
+   "metin": "Hammaddenin işlenerek ürüne dönüştürülmesine [sanayi] denir."
+  },
+  {
+   "kazanim": "SB.5.5.3",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Turizm",
+   "metin": "Gezi ve tatil amaçlı yolculuklara dayalı faaliyete [turizm] denir."
+  },
+  {
+   "kazanim": "SB.5.6.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Bilinçli kullanım",
+   "ciftler": [
+    "Ekran süresi sınırı = Göz ve uyku sağlığı",
+    "Doğru oturuş = Duruş bozukluğunu önler",
+    "Güvenilir kaynak = Doğru bilgiye ulaşma",
+    "E-atık kutusu = Çevreyi korur"
+   ]
+  },
+  {
+   "kazanim": "SB.5.6.2",
+   "sinif": 5,
+   "tur": "PAIRS",
+   "baslik": "Etki",
+   "ciftler": [
+    "Aşırı kullanım = Bağımlılık riski",
+    "Bilinçli kullanım = Öğrenmeyi destekler",
+    "Uzun süre ekrana bakmak = Göz yorgunluğu",
+    "Gece kullanım = Uyku düzeninin bozulması"
+   ]
+  },
+  {
+   "kazanim": "SB.5.6.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Ürün",
+   "yonerge": "Bilinçli teknoloji kullanımı afişi hazırlamanın adımlarını sırala.",
+   "sira": [
+    "Konuyu seç.",
+    "Bilgi topla.",
+    "Kısa ve dikkat çekici mesaj yaz.",
+    "Afişi tasarla ve paylaş."
+   ]
+  },
+  {
+   "kazanim": "SB.5.6.2",
+   "sinif": 5,
+   "tur": "SEQUENCE",
+   "baslik": "Kural",
+   "yonerge": "Ekran süresini düzenlemenin adımlarını sırala.",
+   "sira": [
+    "Günlük süre belirle.",
+    "Ödevleri önce bitir.",
+    "Her 20 dakikada uzağa bak.",
+    "Yatmadan önce cihazı kapat."
+   ]
+  },
+  {
+   "kazanim": "SB.5.6.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Bağımlılık",
+   "metin": "Teknolojiyi kontrolsüz ve aşırı kullanmak [bağımlılığa|bağımlılık] yol açabilir."
+  },
+  {
+   "kazanim": "SB.5.6.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Atık",
+   "metin": "Bozuk elektronik cihazlar [e-atık|elektronik atık] kutusuna atılır."
+  },
+  {
+   "kazanim": "SB.5.6.2",
+   "sinif": 5,
+   "tur": "CLOZE",
+   "baslik": "Kaynak",
+   "metin": "İnternette bilgi ararken [güvenilir] kaynakları tercih etmeliyiz."
+  }
+ ]
+}
