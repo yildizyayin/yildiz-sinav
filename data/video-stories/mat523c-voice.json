@@ -1,0 +1,311 @@
+{
+  "story": "mat523c",
+  "voices": {
+    "O": {
+      "name": "Leyla Öğretmen",
+      "voice": "Vindemiatrix",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "A": {
+      "name": "Ali",
+      "voice": "Algieba",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    },
+    "B": {
+      "name": "Bulut",
+      "voice": "Fenrir",
+      "style": ""
+    },
+    "M": {
+      "name": "Kenan",
+      "voice": "Achird",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "K": {
+      "name": "Kaan",
+      "voice": "Puck",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.5,
+          19.2
+        ],
+        "lines": [
+          [
+            "O",
+            "Bugün Yerli Malı Haftası! Standımızda üç köşe var: topraktan, el emeğinden ve teknolojiden."
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.8,
+          29.2
+        ],
+        "lines": [
+          [
+            "D",
+            "Topraktan köşesinde Malatya kayısısı ile Giresun fındığını sıraya diziyorum: bir kayısı, iki fındık, bir kayısı, iki fındık..."
+          ]
+        ]
+      },
+      {
+        "at": [
+          29.8,
+          33.1
+        ],
+        "lines": [
+          [
+            "A",
+            "Ben rastgele koyarım. Nasılsa hepsi lezzetli!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          33.7,
+          39.6
+        ],
+        "lines": [
+          [
+            "L",
+            "Ama Ali, böyle düzen bozulur. Bir kurala göre tekrar eden dizilime örüntü denir."
+          ]
+        ]
+      },
+      {
+        "at": [
+          40.2,
+          43.7
+        ],
+        "lines": [
+          [
+            "T",
+            "Defne, bu dizide onuncu sırada hangi ürün olur?"
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          8.1
+        ],
+        "lines": [
+          [
+            "D",
+            "Kural üçlü tekrar ediyor: kayısı, fındık, fındık. Dokuzuncu ürün üçlüyü bitirir, onuncu yeniden kayısı!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          8.7,
+          16.9
+        ],
+        "lines": [
+          [
+            "Z",
+            "Ben de Rize çayı paketlerini kat kat diziyorum: birinci katta üç, ikinci katta altı, üçüncü katta dokuz paket."
+          ]
+        ]
+      },
+      {
+        "at": [
+          17.5,
+          19.7
+        ],
+        "lines": [
+          [
+            "B",
+            "Her katta üç paket artıyor!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          20.3,
+          23.5
+        ],
+        "lines": [
+          [
+            "M",
+            "Bu kurala göre altıncı katta kaç paket olur?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          24.1,
+          29.5
+        ],
+        "lines": [
+          [
+            "Y",
+            "Altıncı katta on sekiz paket. Ama... Kuantum! Diziden bir fındık kaptın!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          30.1,
+          35.9
+        ],
+        "lines": [
+          [
+            "L",
+            "Dizide bir boşluk kaldı. Örüntünün kuralına bakarsak eksik ürünü hemen buluruz."
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          7.2
+        ],
+        "lines": [
+          [
+            "O",
+            "Şimdi el emeği köşesine bakalım: Kütahya çinisi, el dokuması kilim ve Gaziantep bakır işi."
+          ]
+        ]
+      },
+      {
+        "at": [
+          7.8,
+          13.7
+        ],
+        "lines": [
+          [
+            "D",
+            "Bakın, kilimdeki motifler de bir örüntü: üçgen, kare, kare, üçgen, kare, kare..."
+          ]
+        ]
+      },
+      {
+        "at": [
+          14.3,
+          22.2
+        ],
+        "lines": [
+          [
+            "N",
+            "Örüntüler sadece matematikte değil, sanatta da var. Ustalar yüzyıllardır desenlerini böyle kurallarla örer."
+          ]
+        ]
+      },
+      {
+        "at": [
+          22.8,
+          25.5
+        ],
+        "lines": [
+          [
+            "T",
+            "Kilimde sıradaki motif hangisi olur?"
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          7.4
+        ],
+        "lines": [
+          [
+            "M",
+            "Teknoloji köşesinde yerli üretim bir elektrikli otomobil maketi ve yerli bir uydu maketi var!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          8.0,
+          11.2
+        ],
+        "lines": [
+          [
+            "D",
+            "Benim robotum da burada. Hepsi yerli üretim!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          11.8,
+          17.0
+        ],
+        "lines": [
+          [
+            "A",
+            "Yerli ürün emek demek. Ben bundan sonra hiçbir şeyi israf etmeyeceğim."
+          ]
+        ]
+      },
+      {
+        "at": [
+          17.6,
+          21.0
+        ],
+        "lines": [
+          [
+            "O",
+            "Aferin çocuklar. Emeğe saygı, en güzel örüntü."
+          ]
+        ]
+      },
+      {
+        "at": [
+          21.6,
+          26.2
+        ],
+        "lines": [
+          [
+            "K",
+            "Gelecek bölümde: Robot Yarışması! ANUNEX Sınıfı devam ediyor!"
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}
