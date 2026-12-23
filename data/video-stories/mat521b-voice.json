@@ -1,0 +1,364 @@
+{
+  "story": "mat521b",
+  "voices": {
+    "A": {
+      "name": "Ali",
+      "voice": "Algieba",
+      "style": ""
+    },
+    "B": {
+      "name": "Bulut",
+      "voice": "Fenrir",
+      "style": ""
+    },
+    "C": {
+      "name": "Sınıf",
+      "voice": "Puck",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "K": {
+      "name": "Kaan",
+      "voice": "Puck",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "M": {
+      "name": "Kenan",
+      "voice": "Achird",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "O": {
+      "name": "Leyla Öğretmen",
+      "voice": "Vindemiatrix",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.5,
+          19.2
+        ],
+        "lines": [
+          [
+            "L",
+            "Yarın Öğretmenler Günü! Leyla Öğretmen'e ve Nibiru Hoca'ya iki hediye kutusu hazırlıyoruz."
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.8,
+          24.7
+        ],
+        "lines": [
+          [
+            "D",
+            "Kurabiyeleri iki kutuya eşit paylaştıralım. Bakın, terazi getirdim!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          25.3,
+          29.6
+        ],
+        "lines": [
+          [
+            "T",
+            "Sol kefede üç paket, sağ kefede üç paket. Terazi dengede!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          30.2,
+          34.2
+        ],
+        "lines": [
+          [
+            "A",
+            "Ben de bir paket getirdim. Hemen sol kefeye koyuyorum!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          34.8,
+          38.7
+        ],
+        "lines": [
+          [
+            "Y",
+            "Ali, terazinin dengesi bozuldu! Sol taraf ağır bastı."
+          ]
+        ]
+      },
+      {
+        "at": [
+          39.3,
+          42.9
+        ],
+        "lines": [
+          [
+            "Z",
+            "Terazi yeniden dengeye gelsin diye ne yapmalıyız?"
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          5.2
+        ],
+        "lines": [
+          [
+            "L",
+            "Sağ kefeye de aynı paketten bir tane koyarsak denge geri gelir."
+          ]
+        ]
+      },
+      {
+        "at": [
+          5.8,
+          13.2
+        ],
+        "lines": [
+          [
+            "N",
+            "Bir eşitliğin iki tarafına aynı şeyi ekler ya da iki tarafından aynı şeyi çıkarırsak eşitlik korunur."
+          ]
+        ]
+      },
+      {
+        "at": [
+          13.8,
+          17.9
+        ],
+        "lines": [
+          [
+            "B",
+            "Eyvah! Kuantum sağ kefeye atladı! Şimdi sağ taraf ağır!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          18.5,
+          23.6
+        ],
+        "lines": [
+          [
+            "M",
+            "Eklediğimizi geri çıkarırsak denge yerine gelir. Hadi Kuantum, aşağı!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          24.2,
+          28.5
+        ],
+        "lines": [
+          [
+            "A",
+            "Kimse bakmıyor... Sağ kefeden bir paket alıp yiyeyim bari."
+          ]
+        ]
+      },
+      {
+        "at": [
+          29.1,
+          33.0
+        ],
+        "lines": [
+          [
+            "Y",
+            "Terazi sola yattı! Biri sağ kefeden bir paket almış!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          33.6,
+          37.5
+        ],
+        "lines": [
+          [
+            "Z",
+            "Dengeyi korumak için sol kefeden kaç paket almalıyız?"
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          4.3
+        ],
+        "lines": [
+          [
+            "A",
+            "O paketi ben aldım... Özür dilerim, çok acıkmıştım."
+          ]
+        ]
+      },
+      {
+        "at": [
+          4.9,
+          9.8
+        ],
+        "lines": [
+          [
+            "O",
+            "Doğruyu söylediğin için teşekkürler Ali. Dürüstlük en güzel hediye."
+          ]
+        ]
+      },
+      {
+        "at": [
+          10.4,
+          18.6
+        ],
+        "lines": [
+          [
+            "N",
+            "Şimdi bir deney: sol kefeye önce üç, sonra beş kurabiye koyalım. Sağ kefeye önce beş, sonra üç. Sizce ne olur?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.2,
+          24.0
+        ],
+        "lines": [
+          [
+            "L",
+            "Terazi dengede kaldı! Üç artı beş de sekiz, beş artı üç de sekiz."
+          ]
+        ]
+      },
+      {
+        "at": [
+          24.6,
+          28.4
+        ],
+        "lines": [
+          [
+            "N",
+            "Toplamada sayıların yeri değişse de sonuç değişmez."
+          ]
+        ]
+      },
+      {
+        "at": [
+          29.0,
+          35.1
+        ],
+        "lines": [
+          [
+            "D",
+            "İki kutuda da on ikişer kurabiye var. İkisinden de dörder kurabiye alırsak ne olur?"
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          5.5
+        ],
+        "lines": [
+          [
+            "T",
+            "İki taraftan da dört çıkardık. Sekiz ve sekiz, terazi hâlâ dengede!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          6.1,
+          8.4
+        ],
+        "lines": [
+          [
+            "C",
+            "Öğretmenler Gününüz kutlu olsun!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          9.0,
+          12.9
+        ],
+        "lines": [
+          [
+            "O",
+            "Teşekkürler çocuklar. Bu yılın en tatlı dersi buydu."
+          ]
+        ]
+      },
+      {
+        "at": [
+          13.5,
+          16.2
+        ],
+        "lines": [
+          [
+            "B",
+            "Kuantum! O kurabiye öğretmenimizindi!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          16.8,
+          21.6
+        ],
+        "lines": [
+          [
+            "K",
+            "Gelecek bölümde: Kızlar Takımı Maçı! ANUNEX Sınıfı devam ediyor!"
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}

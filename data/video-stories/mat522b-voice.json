@@ -1,0 +1,340 @@
+{
+  "story": "mat522b",
+  "voices": {
+    "A": {
+      "name": "Ali",
+      "voice": "Algieba",
+      "style": ""
+    },
+    "B": {
+      "name": "Bulut",
+      "voice": "Fenrir",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "E": {
+      "name": "Ela",
+      "voice": "Leda",
+      "style": ""
+    },
+    "K": {
+      "name": "Kaan",
+      "voice": "Puck",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "M": {
+      "name": "Kenan",
+      "voice": "Achird",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "X": {
+      "name": "Mert",
+      "voice": "Sadachbia",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.5,
+          18.6
+        ],
+        "lines": [
+          [
+            "E",
+            "Okul turnuvasında bugün sürpriz maç: Kartallar ile 5-A Kızlar Takımı karşı karşıya!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.2,
+          23.2
+        ],
+        "lines": [
+          [
+            "B",
+            "Kızlarla mı oynuyoruz? Bu maç kolay, rahat kazanırız!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          23.8,
+          26.0
+        ],
+        "lines": [
+          [
+            "M",
+            "Bence ısınmaya bile gerek yok."
+          ]
+        ]
+      },
+      {
+        "at": [
+          26.6,
+          28.8
+        ],
+        "lines": [
+          [
+            "Z",
+            "Bakalım. Sahada görüşürüz!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          29.4,
+          33.9
+        ],
+        "lines": [
+          [
+            "E",
+            "Turnuva kuralı şöyle: her gol iki puan, galibiyet de üç puan."
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          4.9
+        ],
+        "lines": [
+          [
+            "E",
+            "Top Defne'de! Defne'den Zeynep'e, Zeynep'ten Elif'e... Gol!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          5.5,
+          8.1
+        ],
+        "lines": [
+          [
+            "B",
+            "Nasıl oldu bu? Pası göremedim bile!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          8.7,
+          12.1
+        ],
+        "lines": [
+          [
+            "E",
+            "Kızlar Takımı durmuyor! Zeynep'in şutu... Gol!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          12.7,
+          16.4
+        ],
+        "lines": [
+          [
+            "M",
+            "Bulut, bunlar çok iyi oynuyor. Ciddiye almalıydık!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          17.0,
+          20.3
+        ],
+        "lines": [
+          [
+            "E",
+            "Maç bitti! Kızlar Takımı dört, Kartallar bir!"
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          4.9
+        ],
+        "lines": [
+          [
+            "K",
+            "Puan zamanı! Kızlar Takımının puanı: üç artı iki çarpı dört."
+          ]
+        ]
+      },
+      {
+        "at": [
+          5.5,
+          8.9
+        ],
+        "lines": [
+          [
+            "A",
+            "Kolay! Üç artı iki beş, beş çarpı dört yirmi!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          9.5,
+          11.7
+        ],
+        "lines": [
+          [
+            "T",
+            "Dur Ali! Önce çarpma yapılır."
+          ]
+        ]
+      },
+      {
+        "at": [
+          12.3,
+          18.9
+        ],
+        "lines": [
+          [
+            "N",
+            "İşlem önceliği şöyledir: önce parantez, sonra çarpma ve bölme, en son toplama ve çıkarma."
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.5,
+          24.9
+        ],
+        "lines": [
+          [
+            "L",
+            "İki çarpı dört sekiz, üç eklersek on bir. Kızlar Takımı on bir puan aldı!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          25.5,
+          31.3
+        ],
+        "lines": [
+          [
+            "Y",
+            "Peki Ali'nin yaptığı gibi önce toplamak istersek, parantez kullanmamız gerekir."
+          ]
+        ]
+      },
+      {
+        "at": [
+          31.9,
+          39.8
+        ],
+        "lines": [
+          [
+            "D",
+            "Kartallar sadece bir gol attı. On iki eksi altı bölü iki gibi bir işlemde de önce bölme yapılır, değil mi?"
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          4.6
+        ],
+        "lines": [
+          [
+            "B",
+            "Kızlar, sizi küçümsedik. Özür dileriz, harika oynadınız."
+          ]
+        ]
+      },
+      {
+        "at": [
+          5.2,
+          9.8
+        ],
+        "lines": [
+          [
+            "Z",
+            "Teşekkürler Bulut. Bir dahaki maçta karışık takım kuralım mı?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          10.4,
+          13.5
+        ],
+        "lines": [
+          [
+            "X",
+            "Kartallar kızlara mı yenildi? Vay vay vay!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          14.1,
+          19.0
+        ],
+        "lines": [
+          [
+            "M",
+            "Evet Mert, çünkü onlar bizden iyi oynadı. Bunu söylemek ayıp değil."
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.6,
+          24.6
+        ],
+        "lines": [
+          [
+            "K",
+            "Gelecek bölümde: Yerli Malı Haftası! Şampiyonluk Yolu devam ediyor!"
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}
