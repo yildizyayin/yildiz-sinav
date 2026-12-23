@@ -7,7 +7,7 @@ function kid(key, x, o = {}) { student(key, x, 705, o.s || .56, { ...STAND, la: 
 function wideStand(t) { hall(t); standBanner(t); cornerSign(250, 200, 'TOPRAKTAN', '#16a34a'); cornerSign(640, 200, 'EL EMEĞİNDEN', '#b91c1c'); cornerSign(1030, 200, 'TEKNOLOJİDEN', '#2563eb');
   table(250, 380, 330); table(640, 380, 330); table(1030, 380, 330);
   kayisi(120, 340, 32); findik(175, 346, 26); findik(220, 346, 26); incir(275, 338, 30); fistik(330, 346, 24); cayPaketi(385, 318, .62);
-  cini(530, 318, .46); bakir(655, 352, .52); g.save(); g.translate(760, 322); g.scale(.36, .36); kilim(0, 0, 300, 180, ['tri', 'sq', 'sq', 'tri']); g.restore();
+  cini(530, 318, .46); bakir(650, 340, .5); g.save(); g.translate(760, 322); g.scale(.36, .36); kilim(0, 0, 300, 180, ['tri', 'sq', 'sq', 'tri']); g.restore();
   otomobil(955, 340, .4, t); uydu(1105, 285, .36, t); robotKit(1130, 350, .42, t); }
 function closeTable(t, title, col) { hall(t); cornerSign(640, 70, title, col); table(640, 470, 1100); }
 const ROWX = 130, STEP = 100;
@@ -39,7 +39,7 @@ S.s2 = { d: 37.4, sfx: [[0, 'sy-fon-dusunme', .3], [1, 'ding', .5], [6.5, 'pop']
 const KSEQ = ['tri', 'sq', 'sq', 'tri', 'sq', 'sq', 'tri'];
 S.s3 = { d: 26.2, sfx: [[0, 'sy-fon-dusunme', .3], [1, 'whoosh'], [8.4, 'pop'], [9.2, 'pop'], [10, 'pop'], [10.8, 'pop'], [11.6, 'pop'], [12.4, 'pop'], [22.8, 'sy-vurgu', .6]],
   draw(t) {
-    if (t < 7.6) { closeTable(t, 'EL EMEĞİNDEN', '#b91c1c'); cini(250, 360, 1.3); cityTag(250, 500, 'KÜTAHYA ÇİNİSİ'); kilim(640, 360, 300, 200, ['tri', 'sq', 'tri'], { ms: 34 }); cityTag(640, 500, 'EL DOKUMASI KİLİM'); bakir(1000, 420, 1.25); cityTag(1000, 500, 'GAZİANTEP BAKIRI'); kid('leyla', 1190, { s: .5 }); }
+    if (t < 7.6) { closeTable(t, 'EL EMEĞİNDEN', '#b91c1c'); cini(250, 360, 1.3); cityTag(250, 500, 'KÜTAHYA ÇİNİSİ'); kilim(640, 360, 300, 200, ['tri', 'sq', 'tri'], { ms: 34 }); cityTag(640, 500, 'EL DOKUMASI KİLİM'); bakir(990, 400, 1.05); cityTag(990, 500, 'GAZİANTEP BAKIRI'); kid('leyla', 1190, { s: .5 }); }
     else if (t < 14.1) { hall(t); cornerSign(640, 70, 'KİLİM MOTİFLERİ', '#b91c1c'); const n = Math.min(6, Math.floor((t - 8.2) / .8) + 1); kilim(640, 340, 1100, 300, KSEQ.slice(0, n), { slots: 8, ms: 48 }); txt('üçgen · kare · kare · üçgen · kare · kare', 640, 520, 30, '#7f1d1d', F.disp, 'center', eOut(k01(t, 12.8, 13.2))); kid('defne', 130, { s: .5 }); }
     else if (t < 22.6) { hall(t); cornerSign(640, 70, 'SANATTA ÖRÜNTÜ', '#7c3aed'); kilim(470, 300, 820, 260, KSEQ.slice(0, 6), { slots: 6, ms: 42 }); for (let i = 0; i < 5; i++) cini(170 + i * 150, 540, .55); bust('nibiru', 1110, 790, 1.0, { arms: 'point', look: [-.6, -.2], expr: 'happy' }); }
     else { hall(t); cornerSign(640, 70, 'KİLİM MOTİFLERİ', '#b91c1c'); kilim(640, 340, 1100, 300, [...KSEQ, '?'], { slots: 8, ms: 48 }); kid('mete', 130, { s: .5 }); bannerQ(t, 23, 'Sıradaki motif hangisi?', 640, 560); }
