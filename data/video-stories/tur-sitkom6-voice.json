@@ -1,249 +1,249 @@
 {
- "story": "tur-sitkom6",
- "voices": {
-  "O": {
-   "name": "Leyla Öğretmen",
-   "voice": "Vindemiatrix",
-   "style": ""
+  "story": "tur-sitkom6",
+  "voices": {
+    "O": {
+      "name": "Leyla Öğretmen",
+      "voice": "Vindemiatrix",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "A": {
+      "name": "Ali",
+      "voice": "Algieba",
+      "style": ""
+    },
+    "B": {
+      "name": "Bulut",
+      "voice": "Fenrir",
+      "style": ""
+    },
+    "M": {
+      "name": "Kenan",
+      "voice": "Achird",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    },
+    "G": {
+      "name": "Babaanne",
+      "voice": "Gacrux",
+      "style": ""
+    },
+    "C": {
+      "name": "Sınıf",
+      "voice": "Puck",
+      "style": ""
+    }
   },
-  "T": {
-   "name": "Mete",
-   "voice": "Iapetus",
-   "style": ""
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          10.5,
+          16.0
+        ],
+        "lines": [
+          [
+            "O",
+            "Bugün okul tiyatrosunda Nasreddin Hoca'nın kazan fıkrasını sahneliyoruz."
+          ]
+        ]
+      },
+      {
+        "at": [
+          16.7,
+          21.8
+        ],
+        "lines": [
+          [
+            "A",
+            "Nasreddin Hoca benim! Ama Hoca olmak için kocaman bir kavuk lazım."
+          ]
+        ]
+      },
+      {
+        "at": [
+          22.5,
+          28.7
+        ],
+        "lines": [
+          [
+            "Z",
+            "Ben de Kuantum kuklasıyla anlatıcı kedi olacağım. Miyav, hikâyeyi ben anlatırım!"
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          8.7
+        ],
+        "lines": [
+          [
+            "Z",
+            "Bir zamanlar Akşehir'de Nasreddin Hoca yaşarmış. Bir akşam, ay gökyüzünde gümüş bir tepsi gibi parlıyormuş."
+          ]
+        ]
+      },
+      {
+        "at": [
+          9.4,
+          12.2
+        ],
+        "lines": [
+          [
+            "A",
+            "Komşu, kazanını ödünç alabilir miyim?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          12.9,
+          15.0
+        ],
+        "lines": [
+          [
+            "B",
+            "Al Hocam, güle güle kullan."
+          ]
+        ]
+      },
+      {
+        "at": [
+          15.7,
+          20.5
+        ],
+        "lines": [
+          [
+            "A",
+            "Komşu, müjde! Kazanın doğurdu. İşte yavrusu, küçük bir tencere!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          21.2,
+          25.4
+        ],
+        "lines": [
+          [
+            "B",
+            "Kazan doğurur mu hiç? Ama madem öyle diyorsun, alırım."
+          ]
+        ]
+      },
+      {
+        "at": [
+          26.1,
+          28.9
+        ],
+        "lines": [
+          [
+            "A",
+            "Komşu, başın sağ olsun. Kazanın öldü."
+          ]
+        ]
+      },
+      {
+        "at": [
+          29.6,
+          31.5
+        ],
+        "lines": [
+          [
+            "B",
+            "Kazan ölür mü hiç Hocam?!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          32.2,
+          36.1
+        ],
+        "lines": [
+          [
+            "A",
+            "Doğurduğuna inandın da öldüğüne neden inanmıyorsun?"
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          9.7
+        ],
+        "lines": [
+          [
+            "O",
+            "Kazana doğurmak ve ölmek gibi insan özellikleri verdik. Buna kişileştirme denir. Konuşan kedi kuklamız da kişileştirme."
+          ]
+        ]
+      },
+      {
+        "at": [
+          10.4,
+          15.6
+        ],
+        "lines": [
+          [
+            "D",
+            "Ay gökyüzünde gümüş bir tepsi gibi parlıyordu dedik. Bu da benzetme!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          16.3,
+          19.5
+        ],
+        "lines": [
+          [
+            "A",
+            "Bir dahaki gösteride de ben kazan olayım!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          20.2,
+          24.6
+        ],
+        "lines": [
+          [
+            "O",
+            "Hepinizle gurur duydum. Görüşmek üzere çocuklar!"
+          ]
+        ]
+      }
+    ]
   },
-  "A": {
-   "name": "Ali",
-   "voice": "Algieba",
-   "style": ""
-  },
-  "B": {
-   "name": "Bulut",
-   "voice": "Fenrir",
-   "style": ""
-  },
-  "M": {
-   "name": "Kenan",
-   "voice": "Achird",
-   "style": ""
-  },
-  "D": {
-   "name": "Defne",
-   "voice": "Despina",
-   "style": ""
-  },
-  "L": {
-   "name": "Elif",
-   "voice": "Sulafat",
-   "style": ""
-  },
-  "Y": {
-   "name": "Can",
-   "voice": "Umbriel",
-   "style": ""
-  },
-  "Z": {
-   "name": "Zeynep",
-   "voice": "Kore",
-   "style": ""
-  },
-  "G": {
-   "name": "Babaanne",
-   "voice": "Gacrux",
-   "style": ""
-  },
-  "C": {
-   "name": "Sınıf",
-   "voice": "Puck",
-   "style": ""
-  }
- },
- "scenes": {
-  "s1": [
-   {
-    "at": [
-     10.5,
-     16.0
-    ],
-    "lines": [
-     [
-      "O",
-      "Bugün okul tiyatrosunda Nasreddin Hoca'nın kazan fıkrasını sahneliyoruz."
-     ]
-    ]
-   },
-   {
-    "at": [
-     16.7,
-     21.8
-    ],
-    "lines": [
-     [
-      "A",
-      "Nasreddin Hoca benim! Ama Hoca olmak için kocaman bir kavuk lazım."
-     ]
-    ]
-   },
-   {
-    "at": [
-     22.5,
-     28.7
-    ],
-    "lines": [
-     [
-      "Z",
-      "Ben de Kuantum kuklasıyla anlatıcı kedi olacağım. Miyav, hikâyeyi ben anlatırım!"
-     ]
-    ]
-   }
-  ],
-  "s2": [
-   {
-    "at": [
-     0.5,
-     8.7
-    ],
-    "lines": [
-     [
-      "Z",
-      "Bir zamanlar Akşehir'de Nasreddin Hoca yaşarmış. Bir akşam, ay gökyüzünde gümüş bir tepsi gibi parlıyormuş."
-     ]
-    ]
-   },
-   {
-    "at": [
-     9.4,
-     12.2
-    ],
-    "lines": [
-     [
-      "A",
-      "Komşu, kazanını ödünç alabilir miyim?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     12.9,
-     15.0
-    ],
-    "lines": [
-     [
-      "B",
-      "Al Hocam, güle güle kullan."
-     ]
-    ]
-   },
-   {
-    "at": [
-     15.7,
-     20.5
-    ],
-    "lines": [
-     [
-      "A",
-      "Komşu, müjde! Kazanın doğurdu. İşte yavrusu, küçük bir tencere!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     21.2,
-     25.4
-    ],
-    "lines": [
-     [
-      "B",
-      "Kazan doğurur mu hiç? Ama madem öyle diyorsun, alırım."
-     ]
-    ]
-   },
-   {
-    "at": [
-     26.1,
-     28.9
-    ],
-    "lines": [
-     [
-      "A",
-      "Komşu, başın sağ olsun. Kazanın öldü."
-     ]
-    ]
-   },
-   {
-    "at": [
-     29.6,
-     31.5
-    ],
-    "lines": [
-     [
-      "B",
-      "Kazan ölür mü hiç Hocam?!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     32.2,
-     36.1
-    ],
-    "lines": [
-     [
-      "A",
-      "Doğurduğuna inandın da öldüğüne neden inanmıyorsun?"
-     ]
-    ]
-   }
-  ],
-  "s3": [
-   {
-    "at": [
-     0.5,
-     9.7
-    ],
-    "lines": [
-     [
-      "O",
-      "Kazana doğurmak ve ölmek gibi insan özellikleri verdik. Buna kişileştirme denir. Konuşan kedi kuklamız da kişileştirme."
-     ]
-    ]
-   },
-   {
-    "at": [
-     10.4,
-     15.6
-    ],
-    "lines": [
-     [
-      "D",
-      "Ay gökyüzünde gümüş bir tepsi gibi parlıyordu dedik. Bu da benzetme!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     16.3,
-     19.5
-    ],
-    "lines": [
-     [
-      "A",
-      "Bir dahaki gösteride de ben kazan olayım!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     20.2,
-     24.6
-    ],
-    "lines": [
-     [
-      "O",
-      "Bu sezon hepinizle gurur duydum. Görüşmek üzere çocuklar!"
-     ]
-    ]
-   }
-  ]
- },
- "clips": {}
+  "clips": {}
 }
