@@ -1,0 +1,155 @@
+{
+ "id": "vstory_mat521_ogretmenler_gunu",
+ "outcomeCode": "MAT.5.2.1",
+ "gradeLevel": 5,
+ "tarz": "SINIF_MACERASI",
+ "title": "ANUNEX Sınıfı: Öğretmenler Günü Terazisi",
+ "summary": "5-A öğretmenlerine iki eşit hediye kutusu hazırlıyor. Terazinin dengesi bozulunca sınıf, eşitliğin iki tarafına aynı şeyi eklemenin ya da çıkarmanın eşitliği koruduğunu keşfediyor; Ali'nin dürüstlüğü de günün en güzel hediyesi oluyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-23",
+  "not": "tamamdır"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Elif, Defne, Mete, Ali, Can, Zeynep, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Öğretmenler Günü Terazisi",
+    "media": "/video-hikaye/mat521/s1.mp4",
+    "poster": "/video-hikaye/mat521/s1.jpg",
+    "duration": 143.5,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 43.0,
+      "rewindTo": 30.0,
+      "kind": "CHOICE",
+      "prompt": "Ali sol kefeye bir paket ekledi ve terazinin dengesi bozuldu. Denge nasıl yeniden kurulur?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Sağ kefeye de aynı paketten bir tane koymak"
+        },
+        {
+         "key": "B",
+         "text": "Sol kefeden iki paket almak"
+        },
+        {
+         "key": "C",
+         "text": "Hiçbir şey yapmamak"
+        },
+        {
+         "key": "D",
+         "text": "Sağ kefeden bir paket almak"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Sağ kefeye de aynı paketten bir tane koymak",
+      "explain": "Eşitliğin iki tarafına aynı şeyi eklersek eşitlik korunur: 4 = 3 + 1."
+     },
+     {
+      "id": "c2",
+      "at": 81.8,
+      "rewindTo": 74.0,
+      "kind": "NUMBER",
+      "prompt": "Sağ kefeden bir paket alındı ve terazi sola yattı. Dengeyi yeniden kurmak için sol kefeden kaç paket almalıyız?",
+      "public": {
+       "unit": "paket"
+      },
+      "answer": {
+       "numeric": {
+        "value": 1,
+        "tolerance": 0
+       }
+      },
+      "show": "1 paket",
+      "explain": "Bir taraftan 1 paket çıktıysa diğer taraftan da 1 paket çıkarırız: 4 − 1 = 4 − 1."
+     },
+     {
+      "id": "c3",
+      "at": 102.2,
+      "rewindTo": 92.0,
+      "kind": "CHOICE",
+      "prompt": "Sol kefeye önce 3 sonra 5 kurabiye, sağ kefeye önce 5 sonra 3 kurabiye koyuyoruz. Terazi ne olur?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Dengede kalır"
+        },
+        {
+         "key": "B",
+         "text": "Sola yatar"
+        },
+        {
+         "key": "C",
+         "text": "Sağa yatar"
+        },
+        {
+         "key": "D",
+         "text": "Kurabiyeleri koyma sırasına göre değişir"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Dengede kalır",
+      "explain": "Toplamada sayıların yeri değişse de sonuç değişmez: 3 + 5 = 5 + 3 = 8."
+     },
+     {
+      "id": "c4",
+      "at": 119.0,
+      "rewindTo": 113.0,
+      "kind": "CHOICE",
+      "prompt": "İki kutuda da 12'şer kurabiye var. İki kutudan da 4'er kurabiye alırsak ne olur?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Kutular yine eşit olur, her birinde 8 kurabiye kalır"
+        },
+        {
+         "key": "B",
+         "text": "Soldaki kutu ağır basar"
+        },
+        {
+         "key": "C",
+         "text": "Kutular artık karşılaştırılamaz"
+        },
+        {
+         "key": "D",
+         "text": "Her kutuda 16 kurabiye olur"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Kutular yine eşit olur, her birinde 8 kurabiye kalır",
+      "explain": "Eşitliğin iki tarafından aynı sayıyı çıkarırsak eşitlik korunur: 12 − 4 = 12 − 4 = 8."
+     }
+    ]
+   }
+  },
+  "reactions": {
+   "right": [
+    "/video-hikaye/nibiru/right1.mp3",
+    "/video-hikaye/nibiru/right2.mp3",
+    "/video-hikaye/nibiru/right3.mp3"
+   ],
+   "second": "/video-hikaye/nibiru/second.mp3",
+   "wrong": "/video-hikaye/nibiru/wrong.mp3",
+   "reveal": "/video-hikaye/nibiru/reveal.mp3",
+   "end": "/video-hikaye/nibiru/end.mp3"
+  }
+ }
+}
