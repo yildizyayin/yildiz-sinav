@@ -2272,7 +2272,7 @@ S.s1 = { d: 49, sfx: [[0, 'jen-okul-full', 1.6], [12, 'sy-fon-yayin', .3], [18.6
 function numLine(t, hops, t0) { const x0 = 170, x1 = 1060, y = 420, X = (v) => lerp(x0, x1, v / 18); g.strokeStyle = '#1e3a8a'; g.lineWidth = 6; g.beginPath(); g.moveTo(x0 - 20, y); g.lineTo(x1 + 20, y); g.stroke();
   for (let v = 0; v <= 18; v++) { g.lineWidth = v % 3 ? 2 : 4; g.beginPath(); g.moveTo(X(v), y - (v % 3 ? 10 : 18)); g.lineTo(X(v), y + (v % 3 ? 10 : 18)); g.stroke(); if (v % 3 === 0) txt(String(v), X(v), y + 44, 28, '#1e3a8a', F.disp); }
   let pos = 18, n = 0; for (let i = 0; i < 6; i++) { const k = k01(t, t0 + i * .8, t0 + i * .8 + .6); if (k <= 0) break; const a = 18 - i * 3, b = a - 3; g.strokeStyle = '#f97316'; g.lineWidth = 5; g.beginPath(); for (let j = 0; j <= 20 * k; j++) { const u = j / 20, xx = lerp(X(a), X(b), u), yy = y - 20 - Math.sin(u * Math.PI) * 80; j ? g.lineTo(xx, yy) : g.moveTo(xx, yy); } g.stroke();
-    if (k >= 1) { n = i + 1; pos = b; txt(String(i + 1), lerp(X(a), X(b), .5), y - 120, 32, '#dc2626', F.disp); } else pos = lerp(a, b, k); }
+    if (k >= 1) { n = i + 1; pos = b; if (t > 11.2) txt(String(i + 1), lerp(X(a), X(b), .5), y - 120, 32, '#dc2626', F.disp); } else pos = lerp(a, b, k); }
   return { x: X(pos), n }; }
 S.s2 = { d: 24.2, sfx: [[0, 'sy-fon-dusunme', .3], [.6, 'unlock', .5], [5.9, 'tick'], [6.7, 'tick'], [7.5, 'tick'], [8.3, 'tick'], [9.1, 'tick'], [9.9, 'tick'], [11.5, 'ding', .6], [21, 'sy-miyav'], [21.3, 'whoosh'], [21.6, 'sy-kahkaha', .6]],
   draw(t) { gym(t);
