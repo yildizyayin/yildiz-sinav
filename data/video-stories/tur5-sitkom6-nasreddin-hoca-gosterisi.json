@@ -3,7 +3,7 @@
  "outcomeCode": "T.D.5.16",
  "gradeLevel": 5,
  "tarz": "MAC_ANLATIMI",
- "title": "5-A'da Bir Gün 6: Nasreddin Hoca Gösterisi",
+ "title": "5-A'da Bir Gün 4: Nasreddin Hoca Gösterisi",
  "summary": "5-A, Nasreddin Hoca'nın 'Kazan doğurdu' fıkrasını sahneliyor; anlatıcı da Zeynep'in Kuantum kuklası. Leyla Öğretmen kişileştirme ve benzetmeyi oyundaki örneklerle anlatıyor.",
  "rights": "OWNED",
  "onay": {
@@ -20,7 +20,7 @@
     "title": "Nasreddin Hoca Gösterisi",
     "media": "/video-hikaye/tur-sitkom6/s1.mp4",
     "poster": "/video-hikaye/tur-sitkom6/s1.jpg",
-    "duration": 95.5,
+    "duration": 94.8,
     "cues": [
      {
       "id": "c1",
@@ -56,7 +56,7 @@
      },
      {
       "id": "c2",
-      "at": 95.3,
+      "at": 94.2,
       "rewindTo": 71.6,
       "kind": "CHOICE",
       "prompt": "'Ay, gökyüzünde gümüş bir tepsi gibi parlıyordu.' cümlesinde hangi söz sanatı vardır?",

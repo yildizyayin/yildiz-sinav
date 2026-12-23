@@ -71,6 +71,42 @@
       },
       "show": "5 top",
       "explain": "10.000 − 7.320 = 2.680 TL kalır; 2.680 ÷ 450 = 5, kalan 230 TL. 6 top için 2.700 TL gerekir, yetmez."
+     },
+     {
+      "id": "c3",
+      "at": 65.6,
+      "rewindTo": 60.0,
+      "kind": "NUMBER",
+      "prompt": "Kalan 2.680 TL ile 5 top alındı. 6 top alabilmek için kaç TL daha gerekirdi?",
+      "public": {
+       "unit": "TL"
+      },
+      "answer": {
+       "numeric": {
+        "value": 20,
+        "tolerance": 0
+       }
+      },
+      "show": "20 TL",
+      "explain": "6 × 450 = 2.700 TL. 2.700 − 2.680 = 20 TL eksik."
+     },
+     {
+      "id": "c4",
+      "at": 141.6,
+      "rewindTo": 131.7,
+      "kind": "NUMBER",
+      "prompt": "Gelecek deplasmanda 22 yerine 11 forma alınacak. Tanesi 185 TL ise formalara kaç TL ödenir?",
+      "public": {
+       "unit": "TL"
+      },
+      "answer": {
+       "numeric": {
+        "value": 2035,
+        "tolerance": 0
+       }
+      },
+      "show": "2.035 TL",
+      "explain": "11 × 185 = 2.035. (10 × 185 = 1.850, 1 × 185 = 185; 1.850 + 185 = 2.035.)"
      }
     ],
     "end": true
