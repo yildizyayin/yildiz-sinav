@@ -1,0 +1,155 @@
+{
+ "id": "vstory_mat523_yerli_mali",
+ "outcomeCode": "MAT.5.2.3",
+ "gradeLevel": 5,
+ "tarz": "SINIF_MACERASI",
+ "title": "ANUNEX Sınıfı: Yerli Malı Haftası",
+ "summary": "5-A, Yerli Malı Haftası için üç köşeli bir stant kuruyor: topraktan, el emeğinden ve teknolojiden. Malatya kayısısı ile Giresun fındığı dizisinde, Rize çayı rafında ve kilim motiflerinde örüntülerin kuralını buluyorlar.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-23",
+  "not": "tamamdır bu olur"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Ali, Elif, Mete, Zeynep, Bulut, Kenan, Can ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Kaan ve kedi Kuantum uydurma karakterlerdir. Ürünler genel çizimlerdir; hiçbir markayı temsil etmez. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Yerli Malı Haftası",
+    "media": "/video-hikaye/mat523/s1.mp4",
+    "poster": "/video-hikaye/mat523/s1.jpg",
+    "duration": 145.4,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 44.6,
+      "rewindTo": 39.0,
+      "kind": "CHOICE",
+      "prompt": "Dizi şöyle: kayısı, fındık, fındık, kayısı, fındık, fındık… Bu kurala göre 10. sırada hangi ürün olur?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Kayısı"
+        },
+        {
+         "key": "B",
+         "text": "Fındık"
+        },
+        {
+         "key": "C",
+         "text": "İncir"
+        },
+        {
+         "key": "D",
+         "text": "Fıstık"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Kayısı",
+      "explain": "Kural üçlü tekrar ediyor: kayısı, fındık, fındık. 9. ürün üçüncü üçlüyü bitirir, 10. ürün yeni üçlünün ilki: kayısı."
+     },
+     {
+      "id": "c2",
+      "at": 68.8,
+      "rewindTo": 54.0,
+      "kind": "NUMBER",
+      "prompt": "Rize çayı rafında 1. katta 3, 2. katta 6, 3. katta 9 paket var. Bu kurala göre 6. katta kaç paket olur?",
+      "public": {
+       "unit": "paket"
+      },
+      "answer": {
+       "numeric": {
+        "value": 18,
+        "tolerance": 0
+       }
+      },
+      "show": "18 paket",
+      "explain": "Her katta 3 paket artıyor: kat numarasının 3 katı. 6 × 3 = 18."
+     },
+     {
+      "id": "c3",
+      "at": 84.1,
+      "rewindTo": 78.0,
+      "kind": "CHOICE",
+      "prompt": "Kuantum diziden bir ürün kaptı: kayısı, fındık, fındık, kayısı, ?, fındık, kayısı. Boşluğa hangi ürün gelmeli?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Fındık"
+        },
+        {
+         "key": "B",
+         "text": "Kayısı"
+        },
+        {
+         "key": "C",
+         "text": "İncir"
+        },
+        {
+         "key": "D",
+         "text": "Çay"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Fındık",
+      "explain": "Kayısıdan sonra iki fındık gelir; boşluk ilk fındığın yeri."
+     },
+     {
+      "id": "c4",
+      "at": 115.3,
+      "rewindTo": 107.0,
+      "kind": "CHOICE",
+      "prompt": "Kilim motifleri: üçgen, kare, kare, üçgen, kare, kare, üçgen, ? Sıradaki motif hangisi?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Kare"
+        },
+        {
+         "key": "B",
+         "text": "Üçgen"
+        },
+        {
+         "key": "C",
+         "text": "Daire"
+        },
+        {
+         "key": "D",
+         "text": "Yıldız"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Kare",
+      "explain": "Motifler üçlü tekrar ediyor: üçgen, kare, kare. Üçgenden sonra kare gelir."
+     }
+    ]
+   }
+  },
+  "reactions": {
+   "right": [
+    "/video-hikaye/nibiru/right1.mp3",
+    "/video-hikaye/nibiru/right2.mp3",
+    "/video-hikaye/nibiru/right3.mp3"
+   ],
+   "second": "/video-hikaye/nibiru/second.mp3",
+   "wrong": "/video-hikaye/nibiru/wrong.mp3",
+   "reveal": "/video-hikaye/nibiru/reveal.mp3",
+   "end": "/video-hikaye/nibiru/end.mp3"
+  }
+ }
+}
