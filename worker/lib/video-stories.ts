@@ -34,6 +34,14 @@ const LU_KIND: Record<CueKind, string> = { CHOICE: 'QUESTION', CLOZE: 'CLOZE', L
 const MEDIA = /^\/video-hikaye\/[a-z0-9/_-]+\.(mp4|webm|jpg|png|mp3)$/;
 
 /** Checks a story before it is saved or approved: every path leads somewhere, every cue can be graded, media is ours. */
+/** Curriculum order, not text order: T.D.5.6 before T.D.5.11, MAT.5.1.2 before MAT.5.1.10; same outcome → by title (owner, 23 Dec 2026). */
+export function byOutcomeOrder(a: any, b: any): number {
+  const ga = Number(a.gradeLevel ?? a.grade_level ?? 0), gb = Number(b.gradeLevel ?? b.grade_level ?? 0);
+  if (ga !== gb) return ga - gb;
+  const c = String(a.outcome?.code ?? a.outcome_code ?? '').localeCompare(String(b.outcome?.code ?? b.outcome_code ?? ''), 'tr', { numeric: true });
+  return c || String(a.title ?? '').localeCompare(String(b.title ?? ''), 'tr', { numeric: true });
+}
+
 export function validateGraph(g: StoryGraph): string[] {
   const errors: string[] = [];
   const scenes = g?.scenes || {};
@@ -136,11 +144,11 @@ async function listStories(env: Env, user: AuthUser) {
       if (oid && !(await studentMayOpenStory(env, user.student_id!, r.id, oid))) continue;   // fen: only inside a Nibiru study
       const o = oid && oid !== r.outcome_id ? await one<any>(env.DB.prepare(`SELECT code,title FROM outcomes WHERE id=?`).bind(oid)) : null;
       out.push(card({ ...r, ...(o ? { outcome_code: o.code, outcome_title: o.title } : {}), grade_level: e.grade_level })); }
-    return out.sort((a, b) => String(a.outcome.code).localeCompare(String(b.outcome.code), 'tr', { numeric: true }));
+    return out.sort(byOutcomeOrder);
   }
   const statuses = user.role === 'SUPER_ADMIN' ? `('REVIEW','APPROVED')` : `('APPROVED')`;
   const sc = await teacherScope(env, user, 'v.grade_level', 'o.subject_id');
-  return (await all<any>(env.DB.prepare(`SELECT v.*,o.code outcome_code,o.title outcome_title,sj.name subject_name FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id LEFT JOIN subjects sj ON sj.id=o.subject_id WHERE v.status IN ${statuses}${sc ? ` AND ${sc.sql}` : ''} ORDER BY v.grade_level,o.code`).bind(...(sc ? sc.args : [])))).map(card);
+  return (await all<any>(env.DB.prepare(`SELECT v.*,o.code outcome_code,o.title outcome_title,sj.name subject_name FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id LEFT JOIN subjects sj ON sj.id=o.subject_id WHERE v.status IN ${statuses}${sc ? ` AND ${sc.sql}` : ''} ORDER BY v.grade_level,o.code`).bind(...(sc ? sc.args : [])))).map(card).sort(byOutcomeOrder);
 }
 
 /** A finished viewing → one Öğrenme Evreni play of the outcome (first tries), XP once. Only students; only once. */
