@@ -20,7 +20,7 @@
     "title": "Fener Alayı",
     "media": "/video-hikaye/mat513/s1.mp4",
     "poster": "/video-hikaye/mat513/s1.jpg",
-    "duration": 139.7,
+    "duration": 135.6,
     "cues": [
      {
       "id": "c1",
@@ -85,6 +85,56 @@
       },
       "show": "C noktası (6/8 = 3/4)",
       "explain": "Dörtte birlik her parça, sekizde birlik iki parçaya eşittir. 3/4 = 6/8."
+     },
+     {
+      "id": "c3",
+      "at": 83.5,
+      "rewindTo": 79.1,
+      "kind": "NUMBER",
+      "prompt": "Pastada 8 dilimin 3'ü kırmızı. Aynı kesri 16 eşit parçalı bir şeritte göstermek için kaç parça boyanmalı?",
+      "public": {
+       "unit": "parça"
+      },
+      "answer": {
+       "numeric": {
+        "value": 6,
+        "tolerance": 0
+       }
+      },
+      "show": "6 parça",
+      "explain": "3/8 = 6/16: pay ve paydayı 2 ile genişletiriz."
+     },
+     {
+      "id": "c4",
+      "at": 134.9,
+      "rewindTo": 124.0,
+      "kind": "CHOICE",
+      "prompt": "Bir sınıfın 24 fenerinin 15'i beyaz. Beyaz fenerler hangi kesre eşittir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "5/8"
+        },
+        {
+         "key": "B",
+         "text": "3/8"
+        },
+        {
+         "key": "C",
+         "text": "15/8"
+        },
+        {
+         "key": "D",
+         "text": "3/5"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "5/8",
+      "explain": "15/24'te pay ve paydayı 3'e böleriz: 5/8."
      }
     ],
     "end": true

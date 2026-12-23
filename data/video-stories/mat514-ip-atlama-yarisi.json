@@ -85,6 +85,70 @@
       },
       "show": "2/3 < 3/4 < 4/5 < 5/6",
       "explain": "Hepsinde bütüne bir parça eksik; parçalar küçüldükçe eksik kısım azalır, kesir büyür."
+     },
+     {
+      "id": "c3",
+      "at": 99.6,
+      "rewindTo": 93.7,
+      "kind": "CHOICE",
+      "prompt": "Hangi kesir 3/4'ten büyüktür?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "2/3"
+        },
+        {
+         "key": "B",
+         "text": "5/8"
+        },
+        {
+         "key": "C",
+         "text": "7/8"
+        },
+        {
+         "key": "D",
+         "text": "1/2"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "7/8",
+      "explain": "Paydaları 8'de eşitleriz: 3/4 = 6/8. 7/8, 6/8'den büyüktür."
+     },
+     {
+      "id": "c4",
+      "at": 163.4,
+      "rewindTo": 150.6,
+      "kind": "CHOICE",
+      "prompt": "Eşit uzunlukta iki ipten biri 4, diğeri 6 eşit parçaya bölünmüş. Hangi parça daha uzundur?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "1/4, çünkü bütün daha az parçaya bölündü"
+        },
+        {
+         "key": "B",
+         "text": "1/6, çünkü 6 daha büyük bir sayı"
+        },
+        {
+         "key": "C",
+         "text": "İkisi eşit uzunlukta"
+        },
+        {
+         "key": "D",
+         "text": "Karşılaştırılamaz"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "1/4",
+      "explain": "Pay aynıysa paydası küçük olan kesir daha büyüktür: bütün daha az parçaya bölününce her parça uzar."
      }
     ],
     "end": true
