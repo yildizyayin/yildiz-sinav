@@ -435,7 +435,7 @@ S.s2 = { d: 15.5, sfx: [[0, 'sy-fon-dusunme', .4], [0.4, 'chalk'], [0.8, 'pop'],
   kuantum(1180, 640, .55, t); vignette(.35); caption('tv');
 } };
 S.s3 = { d: 23.5, sfx: [[0.3, 'chalk'], [1.2, 'pop'], [2.8, 'sy-kasa', .9], [5.6, 'whoosh'], [5.7, 'sy-fon-roportaj', .4], [5.7, 'sy-tribun', .25], [6.3, 'whistle', .5], [12.8, 'cheer', .4], [19.4, 'sy-miyav', .7]], draw(t) {
-  if (t < 5.6) { board(t, 'NİBİRU HOCA\'NIN TAHTASI'); sum(t, [['2.680 ÷ 450', '→ 5 top', .4, '#7cd4ff'], ['5 × 450', '= 2.250 TL', 1.6], ['2.680 − 2.250', '= 230 TL artar', 2.8, '#7fe0a0']], 600, 170);
+  if (t < 5.6) { board(t, 'NİBİRU HOCA\'NIN TAHTASI'); sum(t, [['2.680 ÷ 450', '→ 5 top', .4, '#7cd4ff'], ['5 × 450', '= 2.250 TL', 1.6], ['2.680 − 2.250', '= 430 TL artar', 2.8, '#7fe0a0']], 600, 170);
     bust('nibiru', 150, 770, .95, { arms: 'point', look: [.6, -.2], expr: 'happy' }); kuantum(1180, 640, .55, t); fade(k01(t, 5.3, 5.6)); }
   else { const lt = t - 5.6; pressBoard(t);
     const sp = window.CAP && window.CAP.who;
