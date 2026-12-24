@@ -1,0 +1,122 @@
+{
+ "id": "vstory_mat551_buyuk_derbi",
+ "outcomeCode": "MAT.5.5.1",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "Şampiyonluk Yolu: Büyük Derbi",
+ "summary": "Kartallar, Şimşekler karşısında 0–2 geriye düşer; oyuna giren Bulut ve Kenan Kartal Kanadı, Yıldırım Pikesi, Kartal Şutu ve Kasırga Falsosu ile maçı 4–2 çevirir. Sınıf maçın verilerini çetele, sıklık tablosu ve sütun grafiğiyle düzenleyip veriye dayalı karar verir.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-24",
+  "not": "bunu ekle"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Büyük Derbi",
+    "media": "/video-hikaye/mat551/s1.mp4",
+    "poster": "/video-hikaye/mat551/s1.jpg",
+    "duration": 251.9,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 191.07,
+      "rewindTo": 180,
+      "kind": "CHOICE",
+      "prompt": "Sütun grafiğine bak: hangi takım daha çok isabetli şut attı?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Kartallar"
+        },
+        {
+         "key": "B",
+         "text": "Şimşekler"
+        },
+        {
+         "key": "C",
+         "text": "İkisi eşit"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Kartallar",
+      "explain": "Kartallar 6, Şimşekler 3 isabetli şut attı. Şimşekler daha çok şut attı ama isabetli şutu daha az."
+     },
+     {
+      "id": "c2",
+      "at": 218.85,
+      "rewindTo": 208,
+      "kind": "NUMBER",
+      "prompt": "Kartallar 5, Şimşekler 3 korner kullandı. Toplam kaç korner kullanıldı?",
+      "public": {
+       "unit": "korner"
+      },
+      "answer": {
+       "numeric": {
+        "value": 8,
+        "tolerance": 0
+       }
+      },
+      "show": "8 korner",
+      "explain": "5 + 3 = 8 korner."
+     },
+     {
+      "id": "c3",
+      "at": 228.47,
+      "rewindTo": 219,
+      "kind": "CHOICE",
+      "prompt": "Ankete göre maçın oyuncusu kim?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Bulut"
+        },
+        {
+         "key": "B",
+         "text": "Kenan"
+        },
+        {
+         "key": "C",
+         "text": "Mert"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Bulut",
+      "explain": "Bulut 14 oyla en çok oyu aldı; karar veriye göre verilir."
+     },
+     {
+      "id": "c4",
+      "at": 242.39,
+      "rewindTo": 229,
+      "kind": "NUMBER",
+      "prompt": "Bulut 14, Kenan 10 oy aldı. Aralarında kaç oy fark var?",
+      "public": {
+       "unit": "oy"
+      },
+      "answer": {
+       "numeric": {
+        "value": 4,
+        "tolerance": 0
+       }
+      },
+      "show": "4 oy",
+      "explain": "14 − 10 = 4 oy."
+     }
+    ]
+   }
+  }
+ }
+}
