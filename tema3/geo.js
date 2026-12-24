@@ -31,7 +31,7 @@ function iletki(x, y, R, o = {}) { // protractor, centre at (x,y), base on +x ax
   g.save(); g.translate(x, y); g.fillStyle = 'rgba(224,242,254,.82)'; g.beginPath(); g.arc(0, 0, R, Math.PI, 0); g.closePath(); g.fill(); g.strokeStyle = '#0369a1'; g.lineWidth = 3; g.stroke();
   for (let d = 0; d <= 180; d += 5) { const a = Math.PI + d / 180 * Math.PI, L = d % 10 ? 10 : 20; g.strokeStyle = '#0c4a6e'; g.lineWidth = d % 10 ? 1.5 : 2.5; g.beginPath(); g.moveTo(Math.cos(a) * R, Math.sin(a) * R); g.lineTo(Math.cos(a) * (R - L), Math.sin(a) * (R - L)); g.stroke(); }
   for (let d = 0; d <= 180; d += 10) { const a = Math.PI + d / 180 * Math.PI; // outer row: 180..0 from left to right; inner row: 0..180 from right... (two rows)
-    txt(String(180 - d), Math.cos(a) * (R - 36), Math.sin(a) * (R - 36) + 2, R * .07, o.hi === 'outer' ? '#dc2626' : '#0c4a6e', F.heavy); txt(String(d), Math.cos(a) * (R - 66), Math.sin(a) * (R - 66) + 2, R * .065, o.hi === 'inner' ? '#16a34a' : '#475569', F.heavy); }
+    txt(String(180 - d), Math.cos(a) * (R - 36), Math.sin(a) * (R - 36) + 2, R * .07, o.hi === 'outer' ? '#16a34a' : '#0c4a6e', F.heavy); txt(String(d), Math.cos(a) * (R - 66), Math.sin(a) * (R - 66) + 2, R * .065, o.hi === 'inner' ? '#dc2626' : '#475569', F.heavy); }
   g.fillStyle = '#0369a1'; g.beginPath(); g.arc(0, 0, 6, 0, 7); g.fill(); g.restore(); }
 function angleRays(x, y, deg, L, k = 1, col = '#f8fafc') { chalk([[x + L, y], [x, y]], 1, { col, w: 6 }); const a = -deg * Math.PI / 180; chalk([[x, y], [x + Math.cos(a) * L, y + Math.sin(a) * L]], k, { col, w: 6 });
   if (k >= 1) { g.strokeStyle = '#facc15'; g.lineWidth = 4; g.beginPath(); g.arc(x, y, 50, a, 0); g.stroke(); } }
