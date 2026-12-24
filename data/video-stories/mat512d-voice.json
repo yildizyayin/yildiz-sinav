@@ -1,0 +1,27 @@
+{
+  "story": "mat512",
+  "voices": {
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s3": [
+      {
+        "at": [
+          0.3,
+          5.0
+        ],
+        "lines": [
+          [
+            "N",
+            "Beş top alırız: beş çarpı dört yüz elli, iki bin iki yüz elli. Dört yüz otuz lira da artar."
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}
