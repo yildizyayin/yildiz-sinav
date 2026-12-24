@@ -1,0 +1,769 @@
+{
+ "mat541": {
+  "title": "Okul Bahçesi Çiti",
+  "cues": [
+   [
+    "s2",
+    14.4,
+    "Çevre yirmi dört metre ise bir kısa ve bir uzun kenarın toplamı kaç metredir?"
+   ],
+   [
+    "s2",
+    24.9,
+    "O zaman kısa kenarı dört metre yapalım. Uzun kenar kaç metre olur?"
+   ],
+   [
+    "s3",
+    19.8,
+    "Kare de bir dikdörtgendir. Kenarları doğal sayı olan kaç farklı bahçe bulduk?"
+   ],
+   [
+    "s4",
+    15.0,
+    "Uzun kenar kısa kenarın iki katı ve çevre yirmi dört metre. Kısa kenar kaç metre olmalı?"
+   ]
+  ],
+  "d": {
+   "s1": 38.0,
+   "s2": 33.3,
+   "s3": 25.9,
+   "s4": 33.6
+  },
+  "segs": {
+   "s1": [
+    [
+     12.8,
+     18.8
+    ],
+    [
+     19.4,
+     24.5
+    ],
+    [
+     25.1,
+     31.3
+    ],
+    [
+     31.9,
+     37.0
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     7.2
+    ],
+    [
+     7.8,
+     13.5
+    ],
+    [
+     15.9,
+     18.5
+    ],
+    [
+     19.1,
+     24.0
+    ],
+    [
+     26.4,
+     32.3
+    ]
+   ],
+   "s3": [
+    [
+     0.5,
+     7.3
+    ],
+    [
+     7.9,
+     12.6
+    ],
+    [
+     13.2,
+     18.9
+    ],
+    [
+     21.3,
+     24.9
+    ]
+   ],
+   "s4": [
+    [
+     0.5,
+     6.9
+    ],
+    [
+     7.5,
+     14.1
+    ],
+    [
+     16.5,
+     21.8
+    ],
+    [
+     22.4,
+     27.7
+    ],
+    [
+     28.3,
+     32.6
+    ]
+   ]
+  }
+ },
+ "mat542": {
+  "title": "Mozaik Duvarı",
+  "cues": [
+   [
+    "s2",
+    13.3,
+    "Dört sırada altışar birim kare var. Bu dikdörtgen kaç birim kareden oluşur?"
+   ],
+   [
+    "s3",
+    6.4,
+    "Benim panom beş sıra, her sırada yedi fayans. Alanı kaç birim kare?"
+   ],
+   [
+    "s3",
+    22.3,
+    "Üçe sekiz ile dörde altı dikdörtgeninin alanları için hangisi doğru?"
+   ],
+   [
+    "s4",
+    14.1,
+    "İki metreye üç metrelik duvara kaç tane bir metrekarelik fayans gerekir?"
+   ]
+  ],
+  "d": {
+   "s1": 31.0,
+   "s2": 27.5,
+   "s3": 29.8,
+   "s4": 25.0
+  },
+  "segs": {
+   "s1": [
+    [
+     12.8,
+     19.5
+    ],
+    [
+     20.1,
+     24.0
+    ],
+    [
+     24.6,
+     30.0
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     6.2
+    ],
+    [
+     6.8,
+     12.4
+    ],
+    [
+     14.8,
+     18.5
+    ],
+    [
+     19.1,
+     26.5
+    ]
+   ],
+   "s3": [
+    [
+     0.5,
+     5.5
+    ],
+    [
+     7.9,
+     10.5
+    ],
+    [
+     11.1,
+     15.8
+    ],
+    [
+     16.4,
+     21.4
+    ],
+    [
+     23.8,
+     28.8
+    ]
+   ],
+   "s4": [
+    [
+     0.5,
+     7.3
+    ],
+    [
+     7.9,
+     13.2
+    ],
+    [
+     15.6,
+     18.6
+    ],
+    [
+     19.2,
+     24.0
+    ]
+   ]
+  }
+ },
+ "mat543": {
+  "title": "Kitap Fuarı Standı",
+  "cues": [
+   [
+    "s2",
+    11.5,
+    "Şimdi ikiye on sekiz deneyelim. Bu dikdörtgenin çevresi kaç metre?"
+   ],
+   [
+    "s2",
+    31.8,
+    "Alanı otuz altı metrekare olan bu dikdörtgenlerden hangisinin çevresi en kısadır?"
+   ],
+   [
+    "s3",
+    13.1,
+    "Çevresi yirmi metre olan dikdörtgenlerden kısa kenarı iki metre olanın alanı kaç metrekaredir?"
+   ],
+   [
+    "s3",
+    31.0,
+    "Çevresi yirmi metre olan dikdörtgenlerden alanı en büyük olan hangisidir?"
+   ]
+  ],
+  "d": {
+   "s1": 33.4,
+   "s2": 40.2,
+   "s3": 37.8,
+   "s4": 12.9
+  },
+  "segs": {
+   "s1": [
+    [
+     12.8,
+     18.1
+    ],
+    [
+     18.7,
+     25.0
+    ],
+    [
+     25.6,
+     28.7
+    ],
+    [
+     29.3,
+     32.4
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     5.1
+    ],
+    [
+     5.7,
+     10.6
+    ],
+    [
+     13.0,
+     19.2
+    ],
+    [
+     19.8,
+     24.3
+    ],
+    [
+     24.9,
+     30.9
+    ],
+    [
+     33.3,
+     39.2
+    ]
+   ],
+   "s3": [
+    [
+     0.5,
+     4.6
+    ],
+    [
+     5.2,
+     12.2
+    ],
+    [
+     14.6,
+     18.9
+    ],
+    [
+     19.5,
+     24.1
+    ],
+    [
+     24.7,
+     30.1
+    ],
+    [
+     32.5,
+     36.8
+    ]
+   ],
+   "s4": [
+    [
+     0.5,
+     6.1
+    ],
+    [
+     6.7,
+     11.9
+    ]
+   ]
+  }
+ },
+ "mat544": {
+  "title": "Yeni Antrenman Sahası",
+  "cues": [
+   [
+    "s2",
+    9.9,
+    "Uzun kenar kırk, kısa kenar yirmi metre. Sahanın çevresi kaç metredir?"
+   ],
+   [
+    "s2",
+    21.4,
+    "Antrenör üç tur dedi. Üç tur koşunca kaç metre koşmuş oluruz?"
+   ],
+   [
+    "s3",
+    11.3,
+    "Kırk metreye yirmi metrelik sahanın alanı kaç metrekaredir?"
+   ],
+   [
+    "s3",
+    26.5,
+    "Sekiz yüz metrekarelik sahaya dört metrekarelik çim rulosundan kaç tane gerekir?"
+   ]
+  ],
+  "d": {
+   "s1": 28.5,
+   "s2": 26.8,
+   "s3": 31.5,
+   "s4": 16.3
+  },
+  "segs": {
+   "s1": [
+    [
+     12.8,
+     17.9
+    ],
+    [
+     18.5,
+     23.3
+    ],
+    [
+     23.9,
+     27.5
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     3.2
+    ],
+    [
+     3.8,
+     9.0
+    ],
+    [
+     11.4,
+     15.4
+    ],
+    [
+     16.0,
+     20.5
+    ],
+    [
+     22.9,
+     25.8
+    ]
+   ],
+   "s3": [
+    [
+     0.5,
+     5.5
+    ],
+    [
+     6.1,
+     10.4
+    ],
+    [
+     12.8,
+     15.6
+    ],
+    [
+     16.2,
+     19.1
+    ],
+    [
+     19.7,
+     25.6
+    ],
+    [
+     28.0,
+     30.5
+    ]
+   ],
+   "s4": [
+    [
+     0.5,
+     5.3
+    ],
+    [
+     5.9,
+     10.1
+    ],
+    [
+     10.7,
+     15.3
+    ]
+   ]
+  }
+ },
+ "mat552": {
+  "title": "Mert'in Vlogu",
+  "cues": [
+   [
+    "s2",
+    11.9,
+    "Hangi yorum verilerin tamamına dayanıyor?"
+   ],
+   [
+    "s3",
+    14.7,
+    "Anket sadece Şimşekler taraftarlarına yapıldı. Bu sonuç bütün okulun görüşünü gösterir mi?"
+   ],
+   [
+    "s4",
+    11.4,
+    "Kartallar ile Şimşekler arasında kaç oy fark var?"
+   ],
+   [
+    "s4",
+    19.0,
+    "Peki bu ankete kaç kişi katıldı?"
+   ]
+  ],
+  "d": {
+   "s1": 31.8,
+   "s2": 28.7,
+   "s3": 23.2,
+   "s4": 35.7
+  },
+  "segs": {
+   "s1": [
+    [
+     12.8,
+     19.4
+    ],
+    [
+     20.0,
+     25.2
+    ],
+    [
+     25.8,
+     30.8
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     7.3
+    ],
+    [
+     7.9,
+     11.0
+    ],
+    [
+     13.4,
+     20.5
+    ],
+    [
+     21.1,
+     27.7
+    ]
+   ],
+   "s3": [
+    [
+     0.5,
+     2.7
+    ],
+    [
+     3.3,
+     6.6
+    ],
+    [
+     7.2,
+     13.8
+    ],
+    [
+     16.2,
+     22.2
+    ]
+   ],
+   "s4": [
+    [
+     0.5,
+     6.3
+    ],
+    [
+     6.9,
+     10.5
+    ],
+    [
+     12.9,
+     15.1
+    ],
+    [
+     15.7,
+     18.1
+    ],
+    [
+     20.5,
+     23.4
+    ],
+    [
+     24.0,
+     29.7
+    ],
+    [
+     30.3,
+     34.7
+    ]
+   ]
+  }
+ },
+ "mat561": {
+  "title": "Bilim Şenliği",
+  "cues": [
+   [
+    "s2",
+    21.4,
+    "İçinde sadece kırmızı bilye olan kavanozdan mavi bilye çıkma olasılığı kaçtır?"
+   ],
+   [
+    "s3",
+    11.0,
+    "Aynı kavanozdan kırmızı bilye çıkma olasılığı kaçtır?"
+   ],
+   [
+    "s3",
+    27.5,
+    "Madenî parayla yazı gelme olasılığı olasılık doğrusunda nerededir?"
+   ],
+   [
+    "s4",
+    10.0,
+    "Yarın sabah güneşin doğması nasıl bir olaydır?"
+   ]
+  ],
+  "d": {
+   "s1": 30.2,
+   "s2": 27.8,
+   "s3": 33.3,
+   "s4": 21.1
+  },
+  "segs": {
+   "s1": [
+    [
+     12.8,
+     18.0
+    ],
+    [
+     18.6,
+     21.6
+    ],
+    [
+     22.2,
+     29.2
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     7.2
+    ],
+    [
+     7.8,
+     14.1
+    ],
+    [
+     14.7,
+     20.5
+    ],
+    [
+     22.9,
+     26.8
+    ]
+   ],
+   "s3": [
+    [
+     0.5,
+     5.6
+    ],
+    [
+     6.2,
+     10.1
+    ],
+    [
+     12.5,
+     16.5
+    ],
+    [
+     17.1,
+     21.1
+    ],
+    [
+     21.7,
+     26.6
+    ],
+    [
+     29.0,
+     32.3
+    ]
+   ],
+   "s4": [
+    [
+     0.5,
+     5.1
+    ],
+    [
+     5.7,
+     9.1
+    ],
+    [
+     11.5,
+     14.9
+    ],
+    [
+     15.5,
+     20.1
+    ]
+   ]
+  }
+ },
+ "mat562": {
+  "title": "Yıl Sonu Pikniği",
+  "cues": [
+   [
+    "s2",
+    13.3,
+    "Yedi elma suyu ve üç ayran olan sepetten bakmadan alınca hangisinin gelmesi daha olasıdır?"
+   ],
+   [
+    "s2",
+    22.8,
+    "O sepetten bakmadan ayran almak az olası mı, çok olası mı?"
+   ],
+   [
+    "s3",
+    12.1,
+    "Bugün pikniğimizde yağmur yağması az olası mı, çok olası mı?"
+   ],
+   [
+    "s4",
+    9.3,
+    "Sepette yedi elma suyu ve üç ayran var. Hangi değişiklik ayranın gelmesini elma suyundan daha olası yapar?"
+   ]
+  ],
+  "d": {
+   "s1": 29.8,
+   "s2": 29.5,
+   "s3": 23.1,
+   "s4": 25.2
+  },
+  "segs": {
+   "s1": [
+    [
+     12.8,
+     17.5
+    ],
+    [
+     18.1,
+     22.5
+    ],
+    [
+     23.1,
+     28.8
+    ]
+   ],
+   "s2": [
+    [
+     0.5,
+     5.1
+    ],
+    [
+     5.7,
+     12.4
+    ],
+    [
+     14.8,
+     17.0
+    ],
+    [
+     17.6,
+     21.9
+    ],
+    [
+     24.3,
+     28.5
+    ]
+   ],
+   "s3": [
+    [
+     0.5,
+     6.2
+    ],
+    [
+     6.8,
+     11.2
+    ],
+    [
+     13.6,
+     16.5
+    ],
+    [
+     17.1,
+     22.1
+    ]
+   ],
+   "s4": [
+    [
+     0.5,
+     8.4
+    ],
+    [
+     10.8,
+     15.9
+    ],
+    [
+     16.5,
+     19.1
+    ],
+    [
+     19.7,
+     24.2
+    ]
+   ]
+  }
+ }
+}

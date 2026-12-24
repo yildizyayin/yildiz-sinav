@@ -1,0 +1,270 @@
+{
+  "story": "mat544",
+  "voices": {
+    "K": {
+      "name": "Kaan",
+      "voice": "Puck",
+      "style": ""
+    },
+    "E": {
+      "name": "Ela",
+      "voice": "Leda",
+      "style": ""
+    },
+    "X": {
+      "name": "Mert",
+      "voice": "Sadachbia",
+      "style": ""
+    },
+    "H": {
+      "name": "Antrenör",
+      "voice": "Orus",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "B": {
+      "name": "Bulut",
+      "voice": "Fenrir",
+      "style": ""
+    },
+    "M": {
+      "name": "Kenan",
+      "voice": "Achird",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.8,
+          17.9
+        ],
+        "lines": [
+          [
+            "K",
+            "Merhaba Kartal ailesi! Kaan TV bugün okulun yeni antrenman sahasında!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          18.5,
+          23.3
+        ],
+        "lines": [
+          [
+            "E",
+            "Saha dikdörtgen: uzun kenarı kırk metre, kısa kenarı yirmi metre."
+          ]
+        ]
+      },
+      {
+        "at": [
+          23.9,
+          27.5
+        ],
+        "lines": [
+          [
+            "X",
+            "Ne kadar küçük! Bizim sahamız daha büyük olacak."
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          3.2
+        ],
+        "lines": [
+          [
+            "H",
+            "Isınma: sahanın çevresinde koşacağız."
+          ]
+        ]
+      },
+      {
+        "at": [
+          3.8,
+          9.0
+        ],
+        "lines": [
+          [
+            "N",
+            "Uzun kenar kırk, kısa kenar yirmi metre. Sahanın çevresi kaç metredir?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          11.4,
+          15.4
+        ],
+        "lines": [
+          [
+            "B",
+            "Kırk artı yirmi artı kırk artı yirmi, yüz yirmi metre!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          16.0,
+          20.5
+        ],
+        "lines": [
+          [
+            "M",
+            "Antrenör üç tur dedi. Üç tur koşunca kaç metre koşmuş oluruz?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          22.9,
+          25.8
+        ],
+        "lines": [
+          [
+            "D",
+            "Üç kere yüz yirmi, üç yüz altmış metre."
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          5.5
+        ],
+        "lines": [
+          [
+            "E",
+            "Sahaya yeni çim serilecek. Önce sahanın alanını bulmamız gerekiyor."
+          ]
+        ]
+      },
+      {
+        "at": [
+          6.1,
+          10.4
+        ],
+        "lines": [
+          [
+            "N",
+            "Kırk metreye yirmi metrelik sahanın alanı kaç metrekaredir?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          12.8,
+          15.6
+        ],
+        "lines": [
+          [
+            "L",
+            "Kırk kere yirmi, sekiz yüz metrekare."
+          ]
+        ]
+      },
+      {
+        "at": [
+          16.2,
+          19.1
+        ],
+        "lines": [
+          [
+            "E",
+            "Bir rulo çim dört metrekareyi kaplıyor."
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.7,
+          25.6
+        ],
+        "lines": [
+          [
+            "N",
+            "Sekiz yüz metrekarelik sahaya dört metrekarelik çim rulosundan kaç tane gerekir?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          28.0,
+          30.5
+        ],
+        "lines": [
+          [
+            "Y",
+            "Sekiz yüz bölü dört, iki yüz rulo!"
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          5.3
+        ],
+        "lines": [
+          [
+            "X",
+            "Tamam, tamam. Sahanız güzel olmuş. Ama rövanşta yine görüşeceğiz!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          5.9,
+          10.1
+        ],
+        "lines": [
+          [
+            "B",
+            "Gel Mert, birlikte çim serelim. Sonra da bir maç yaparız."
+          ]
+        ]
+      },
+      {
+        "at": [
+          10.7,
+          15.3
+        ],
+        "lines": [
+          [
+            "K",
+            "Gelecek bölümde: Mert'in Vlogu! Şampiyonluk Yolu devam ediyor!"
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}

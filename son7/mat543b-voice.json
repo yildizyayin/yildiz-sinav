@@ -1,0 +1,292 @@
+{
+  "story": "mat543",
+  "voices": {
+    "E": {
+      "name": "Ela",
+      "voice": "Leda",
+      "style": ""
+    },
+    "O": {
+      "name": "Leyla Öğretmen",
+      "voice": "Vindemiatrix",
+      "style": ""
+    },
+    "A": {
+      "name": "Ali",
+      "voice": "Algieba",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "M": {
+      "name": "Kenan",
+      "voice": "Achird",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    },
+    "B": {
+      "name": "Bulut",
+      "voice": "Fenrir",
+      "style": ""
+    },
+    "K": {
+      "name": "Kaan",
+      "voice": "Puck",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.8,
+          18.1
+        ],
+        "lines": [
+          [
+            "E",
+            "Okulun kitap fuarı başlıyor! 5-A'nın standı otuz altı metrekare olacak."
+          ]
+        ]
+      },
+      {
+        "at": [
+          18.7,
+          25.0
+        ],
+        "lines": [
+          [
+            "O",
+            "Standın etrafını şeritle çevireceğiz. Şerit pahalı, o yüzden en az şeridi kullanalım."
+          ]
+        ]
+      },
+      {
+        "at": [
+          25.6,
+          28.7
+        ],
+        "lines": [
+          [
+            "A",
+            "Alan aynıysa şerit de aynıdır. Fark etmez!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          29.3,
+          32.4
+        ],
+        "lines": [
+          [
+            "N",
+            "Emin misin Ali? Birim karelerle deneyelim."
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          5.1
+        ],
+        "lines": [
+          [
+            "Z",
+            "Bire otuz altı: upuzun bir koridor. Çevresi yetmiş dört metre!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          5.7,
+          10.6
+        ],
+        "lines": [
+          [
+            "D",
+            "Şimdi ikiye on sekiz deneyelim. Bu dikdörtgenin çevresi kaç metre?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          13.0,
+          19.2
+        ],
+        "lines": [
+          [
+            "M",
+            "İki artı on sekiz, yirmi. İki katı, kırk metre. Üçe on ikinin çevresi de otuz metre."
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.8,
+          24.3
+        ],
+        "lines": [
+          [
+            "L",
+            "Dörde dokuz: yirmi altı metre. Altıya altı: yirmi dört metre."
+          ]
+        ]
+      },
+      {
+        "at": [
+          24.9,
+          30.9
+        ],
+        "lines": [
+          [
+            "N",
+            "Alanı otuz altı metrekare olan bu dikdörtgenlerden hangisinin çevresi en kısadır?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          33.3,
+          39.2
+        ],
+        "lines": [
+          [
+            "A",
+            "Altıya altı, yani kare olan! Yanılmışım: alan aynı olsa da çevre değişebiliyor."
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          4.6
+        ],
+        "lines": [
+          [
+            "T",
+            "Şimdi tersini deneyelim. Elimizde yirmi metre şerit var."
+          ]
+        ]
+      },
+      {
+        "at": [
+          5.2,
+          12.2
+        ],
+        "lines": [
+          [
+            "T",
+            "Çevresi yirmi metre olan dikdörtgenlerden kısa kenarı iki metre olanın alanı kaç metrekaredir?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          14.6,
+          18.9
+        ],
+        "lines": [
+          [
+            "Y",
+            "Uzun kenar sekiz metre. İki kere sekiz, on altı metrekare."
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.5,
+          24.1
+        ],
+        "lines": [
+          [
+            "B",
+            "Beşe beş yaparsak alan yirmi beş metrekare olur. En büyüğü bu!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          24.7,
+          30.1
+        ],
+        "lines": [
+          [
+            "N",
+            "Çevresi yirmi metre olan dikdörtgenlerden alanı en büyük olan hangisidir?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          32.5,
+          36.8
+        ],
+        "lines": [
+          [
+            "M",
+            "Beşe beş olan kare. Çevre aynı olsa da alan değişebiliyor."
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          6.1
+        ],
+        "lines": [
+          [
+            "O",
+            "Standımız altıya altı oldu. Yirmi dört metre şerit yetti, kitaplar da sığdı."
+          ]
+        ]
+      },
+      {
+        "at": [
+          6.7,
+          11.9
+        ],
+        "lines": [
+          [
+            "K",
+            "Gelecek bölümde: Yeni Antrenman Sahası! Şampiyonluk Yolu devam ediyor!"
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}
