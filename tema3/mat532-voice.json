@@ -1,0 +1,275 @@
+{
+  "story": "mat532",
+  "voices": {
+    "O": {
+      "name": "Leyla Öğretmen",
+      "voice": "Vindemiatrix",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    },
+    "A": {
+      "name": "Ali",
+      "voice": "Algieba",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "M": {
+      "name": "Kenan",
+      "voice": "Achird",
+      "style": ""
+    },
+    "B": {
+      "name": "Bulut",
+      "voice": "Fenrir",
+      "style": ""
+    },
+    "K": {
+      "name": "Kaan",
+      "voice": "Puck",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.5,
+          17.8
+        ],
+        "lines": [
+          [
+            "O",
+            "Sınıfta çizim sergisi var! Herkes çizimini ve nasıl çizdiğini anlatacak."
+          ]
+        ]
+      },
+      {
+        "at": [
+          18.4,
+          23.8
+        ],
+        "lines": [
+          [
+            "Z",
+            "Ben okulumuzun planını çizdim. Önce cetvelle binanın kenarlarını çizdim."
+          ]
+        ]
+      },
+      {
+        "at": [
+          24.4,
+          28.3
+        ],
+        "lines": [
+          [
+            "A",
+            "Benimki daha hızlı oldu: hepsini serbest elle çizdim!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          28.9,
+          34.4
+        ],
+        "lines": [
+          [
+            "Y",
+            "Ama Ali, senin planında sınıfın duvarları birbirine dik değil. Kapı kaymış!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          35.0,
+          39.1
+        ],
+        "lines": [
+          [
+            "T",
+            "Zeynep, köşeleri dik yapmak için hangi aracı kullandın?"
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          4.4
+        ],
+        "lines": [
+          [
+            "Z",
+            "Gönyeyi cetvele dayadım ve köşeleri gönyeyle çizdim."
+          ]
+        ]
+      },
+      {
+        "at": [
+          5.0,
+          11.0
+        ],
+        "lines": [
+          [
+            "D",
+            "Ben de paralel çizgiler için bir yöntem buldum: gönyeyi cetvel boyunca kaydırdım."
+          ]
+        ]
+      },
+      {
+        "at": [
+          11.6,
+          18.7
+        ],
+        "lines": [
+          [
+            "N",
+            "Harika! Bir çizimi anlatırken hangi aracı, hangi sırayla kullandığınızı söylemek de matematiktir."
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.3,
+          25.4
+        ],
+        "lines": [
+          [
+            "L",
+            "Defne gönyeyi cetvel boyunca kaydırınca oluşan çizgiler birbirine göre nasıl olur?"
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          4.9
+        ],
+        "lines": [
+          [
+            "M",
+            "Paralel olur! Hepsi aynı açıyla çizildiği için hiç kesişmez."
+          ]
+        ]
+      },
+      {
+        "at": [
+          5.5,
+          9.6
+        ],
+        "lines": [
+          [
+            "B",
+            "Ben sahanın orta yuvarlağını çizemedim, hep yamuk oldu."
+          ]
+        ]
+      },
+      {
+        "at": [
+          10.2,
+          16.6
+        ],
+        "lines": [
+          [
+            "O",
+            "Yuvarlak çizmek için pergel kullanırız. Ucu merkeze sabitlenir, kalem etrafında döner."
+          ]
+        ]
+      },
+      {
+        "at": [
+          17.2,
+          21.6
+        ],
+        "lines": [
+          [
+            "A",
+            "Anladım. Hızlı çizmek değil, doğru araçla çizmek önemliymiş."
+          ]
+        ]
+      },
+      {
+        "at": [
+          22.2,
+          26.4
+        ],
+        "lines": [
+          [
+            "Y",
+            "Peki Ali, planını düzeltmek için ilk önce ne yapmalısın?"
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          6.1
+        ],
+        "lines": [
+          [
+            "A",
+            "Önce cetvelle duvarları çizeceğim, sonra köşeleri gönyeyle kontrol edeceğim!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          6.7,
+          13.2
+        ],
+        "lines": [
+          [
+            "O",
+            "Çiziminizi anlatmak, başkasının da aynı çizimi yapabilmesini sağlar. Hepinizi kutlarım."
+          ]
+        ]
+      },
+      {
+        "at": [
+          13.8,
+          18.3
+        ],
+        "lines": [
+          [
+            "K",
+            "Gelecek bölümde: Korner Açısı! Şampiyonluk Yolu devam ediyor!"
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}

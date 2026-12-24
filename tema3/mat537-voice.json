@@ -1,0 +1,263 @@
+{
+  "story": "mat537",
+  "voices": {
+    "O": {
+      "name": "Leyla Öğretmen",
+      "voice": "Vindemiatrix",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "A": {
+      "name": "Ali",
+      "voice": "Algieba",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    },
+    "M": {
+      "name": "Kenan",
+      "voice": "Achird",
+      "style": ""
+    },
+    "B": {
+      "name": "Bulut",
+      "voice": "Fenrir",
+      "style": ""
+    },
+    "K": {
+      "name": "Kaan",
+      "voice": "Puck",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.5,
+          17.2
+        ],
+        "lines": [
+          [
+            "O",
+            "Okul logosu yarışması var! Logoyu pergel ve cetvelle çizeceğiz."
+          ]
+        ]
+      },
+      {
+        "at": [
+          17.8,
+          23.1
+        ],
+        "lines": [
+          [
+            "D",
+            "Önce iki merkez nokta koyuyorum: A ve B. Aralarında altı santimetre var."
+          ]
+        ]
+      },
+      {
+        "at": [
+          23.7,
+          28.1
+        ],
+        "lines": [
+          [
+            "L",
+            "A merkezli, altı santimetre yarıçaplı bir çember çiziyorum."
+          ]
+        ]
+      },
+      {
+        "at": [
+          28.7,
+          33.9
+        ],
+        "lines": [
+          [
+            "Z",
+            "Ben de B merkezli, yine altı santimetre yarıçaplı bir çember çiziyorum."
+          ]
+        ]
+      },
+      {
+        "at": [
+          34.5,
+          38.2
+        ],
+        "lines": [
+          [
+            "T",
+            "İki çember iki noktada kesişti! Birine C diyelim."
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          5.5
+        ],
+        "lines": [
+          [
+            "N",
+            "Şimdi A, B ve C noktalarını cetvelle birleştirin. Bir üçgen oluştu."
+          ]
+        ]
+      },
+      {
+        "at": [
+          6.1,
+          10.4
+        ],
+        "lines": [
+          [
+            "A",
+            "AC ve BC kenarları da altı santimetre çıktı! Nasıl oldu bu?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          11.0,
+          16.6
+        ],
+        "lines": [
+          [
+            "N",
+            "AC, A merkezli çemberin yarıçapıdır. BC de B merkezli çemberin yarıçapıdır."
+          ]
+        ]
+      },
+      {
+        "at": [
+          17.2,
+          22.0
+        ],
+        "lines": [
+          [
+            "Y",
+            "AB de altı santimetre. Üç kenarı da eşit olan bu üçgene ne denir?"
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          2.7
+        ],
+        "lines": [
+          [
+            "M",
+            "Eşkenar üçgen!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          3.3,
+          10.5
+        ],
+        "lines": [
+          [
+            "B",
+            "Ben yarıçapları dört santimetre yaptım, AB yine altı. Bu sefer üçgenin hangi kenarları eşit oldu?"
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          5.3
+        ],
+        "lines": [
+          [
+            "D",
+            "AC ile BC eşit! İkisi de dört santimetre. Bu bir ikizkenar üçgen."
+          ]
+        ]
+      },
+      {
+        "at": [
+          5.9,
+          11.6
+        ],
+        "lines": [
+          [
+            "N",
+            "Yarıçaplar eşitse, kesişim noktasından merkezlere olan uzaklıklar da eşittir."
+          ]
+        ]
+      },
+      {
+        "at": [
+          12.2,
+          17.2
+        ],
+        "lines": [
+          [
+            "A",
+            "Pergel sadece yuvarlak çizmiyormuş, eşit uzunlukları da buluyormuş!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          17.8,
+          22.9
+        ],
+        "lines": [
+          [
+            "O",
+            "Logonuz hazır: bir eşkenar üçgen ve içinde bir yıldız. Tebrikler 5-A!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          23.5,
+          27.9
+        ],
+        "lines": [
+          [
+            "K",
+            "Gelecek bölümde: Çevre ve Alan! ANUNEX Sınıfı devam ediyor!"
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}

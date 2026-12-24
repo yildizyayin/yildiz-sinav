@@ -1,0 +1,419 @@
+{
+ "story": "mat535",
+ "voices": {
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "R": {
+   "name": "Köşegen",
+   "voice": "Alnilam",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     13.8,
+     16.4
+    ],
+    "lines": [
+     [
+      "B",
+      "Kenan, bu kapı dün burada yoktu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.9,
+     19.2
+    ],
+    "lines": [
+     [
+      "M",
+      "Üstünde soru işaretleri var. Hadi, girelim!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     1.0,
+     3.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Vay canına! Her yer blok, her şey şekil!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.0,
+     6.5
+    ],
+    "lines": [
+     [
+      "M",
+      "Bak! Havada dev üçgenler, altıgenler uçuyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.0,
+     10.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Kuantum?! Sen de mi geldin?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.5,
+     15.0
+    ],
+    "lines": [
+     [
+      "R",
+      "Hoş geldiniz! Ben Köşegen. Burası Çokgenler Evreni."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.5,
+     20.0
+    ],
+    "lines": [
+     [
+      "R",
+      "Adalar arasındaki köprü yıkıldı. Okula dönmek için köprüyü onarmalısınız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.5,
+     24.5
+    ],
+    "lines": [
+     [
+      "R",
+      "Ama dikkat! Köprü taşları yalnızca çokgen olursa yerine oturur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.0,
+     28.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Çokgen mi? Şekil şekildir, ne fark eder ki?"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     3.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Kolay! Ben şu bloklardan hemen bir taş yaparım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.2,
+     10.5
+    ],
+    "lines": [
+     [
+      "R",
+      "Taş yerleştiriliyor... Hata! Bu şeklin bir ucu açık."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.0,
+     15.5
+    ],
+    "lines": [
+     [
+      "M",
+      "Kuantum açıklıktan kaçtı! Taş dağıldı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.0,
+     22.0
+    ],
+    "lines": [
+     [
+      "R",
+      "Çokgenin kenarları uç uca eklenir ve şekil kapanır. Arada hiç boşluk kalmaz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.5,
+     26.0
+    ],
+    "lines": [
+     [
+      "R",
+      "Şimdi sıra sende! Köprünün ilk taşı için doğru bloğu seç."
+     ]
+    ]
+   },
+   {
+    "at": [
+     27.0,
+     30.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Kare yerine oturdu! Dört düz kenar, kapalı şekil."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     4.5
+    ],
+    "lines": [
+     [
+      "M",
+      "Sıra bende! Bu yuvarlak taşın hiç boşluğu yok, kesin olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.0,
+     10.0
+    ],
+    "lines": [
+     [
+      "R",
+      "Şekil kapalı, evet. Ama kenarı eğri. Çokgenin bütün kenarları düz doğru parçalarıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.5,
+     13.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Yani daire çokgen değil. Anladım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.5,
+     16.0
+    ],
+    "lines": [
+     [
+      "R",
+      "İkinci taş! Hangisi çokgen, sen seç."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.0,
+     20.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Beşgen yerleşti! Beş düz kenar, beş köşe."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.5,
+     24.0
+    ],
+    "lines": [
+     [
+      "R",
+      "Üçüncü taş bir altıgen. Kaç kenarı var, say bakalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.0,
+     28.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Altı kenar! Geriye tek bir taş kaldı!"
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     5.0
+    ],
+    "lines": [
+     [
+      "R",
+      "Son taş en küçük çokgen olacak. Bir çokgen en az kaç kenarlı olabilir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.0,
+     10.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Üç! İki çizgi bir şekli kapatamaz. En az üç kenar gerekir: üçgen!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.5,
+     13.0
+    ],
+    "lines": [
+     [
+      "R",
+      "Tebrikler! Köprü tamamlandı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.5,
+     19.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Kenan, ben acele edince taşım dağıldı. Birlikte düşününce başardık."
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.5,
+     23.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Her kenar diğerine bağlandı, tıpkı bizim gibi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.5,
+     28.0
+    ],
+    "lines": [
+     [
+      "R",
+      "Unutmayın: düz kenarlar, uç uca, kapalı şekil. İşte çokgen!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     28.5,
+     31.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Hadi Kenan, zil çalmadan okula dönelim!"
+     ]
+    ]
+   }
+  ],
+  "s6": [
+   {
+    "at": [
+     3.0,
+     6.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Ne maceraydı ama! Bir an köprüden düşeceğiz sandım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.0,
+     10.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Peki biz neden kütüphanedeyiz? Kapı koridordaydı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.5,
+     14.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Boş ver, kitabımızı alalım. Maç antrenmanına geç kalmayalım."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

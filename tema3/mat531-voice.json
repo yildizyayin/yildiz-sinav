@@ -1,0 +1,280 @@
+{
+  "story": "mat531",
+  "voices": {
+    "O": {
+      "name": "Leyla Öğretmen",
+      "voice": "Vindemiatrix",
+      "style": ""
+    },
+    "B": {
+      "name": "Bulut",
+      "voice": "Fenrir",
+      "style": ""
+    },
+    "M": {
+      "name": "Kenan",
+      "voice": "Achird",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    },
+    "A": {
+      "name": "Ali",
+      "voice": "Algieba",
+      "style": ""
+    },
+    "X": {
+      "name": "Mert",
+      "voice": "Sadachbia",
+      "style": ""
+    },
+    "K": {
+      "name": "Kaan",
+      "voice": "Puck",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.5,
+          18.6
+        ],
+        "lines": [
+          [
+            "O",
+            "Okul bahçesine yeni bir mini futbol sahası çiziyoruz. Bugün çizim ustası sizsiniz!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.2,
+          22.4
+        ],
+        "lines": [
+          [
+            "B",
+            "Ben gözümle çizerim, hiç gerek yok cetvele!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          23.0,
+          25.9
+        ],
+        "lines": [
+          [
+            "M",
+            "Bulut, senin çizgin yılan gibi kıvrıldı!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          26.5,
+          32.4
+        ],
+        "lines": [
+          [
+            "D",
+            "İki köşeye birer nokta koyalım: A ve B. Sonra ipi gerip aralarını birleştirelim."
+          ]
+        ]
+      },
+      {
+        "at": [
+          33.0,
+          36.1
+        ],
+        "lines": [
+          [
+            "L",
+            "A ile B arasındaki bu çizgiye ne diyoruz?"
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          6.6
+        ],
+        "lines": [
+          [
+            "N",
+            "İki noktası arasında kalan düz çizgiye doğru parçası denir. Başı ve sonu bellidir."
+          ]
+        ]
+      },
+      {
+        "at": [
+          7.2,
+          12.4
+        ],
+        "lines": [
+          [
+            "Y",
+            "Peki el fenerimin ışığı? Bir noktadan başlıyor ve hiç bitmeden gidiyor."
+          ]
+        ]
+      },
+      {
+        "at": [
+          13.0,
+          20.9
+        ],
+        "lines": [
+          [
+            "N",
+            "Bir noktadan başlayıp bir yönde sonsuza giden çizgiye ışın denir. İki yönde de sonsuza giderse doğru olur."
+          ]
+        ]
+      },
+      {
+        "at": [
+          21.5,
+          26.7
+        ],
+        "lines": [
+          [
+            "T",
+            "Kale çizgisi kenar çizgisine tam dik olmalı. Bunu hangi araçla çizeriz?"
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          3.6
+        ],
+        "lines": [
+          [
+            "Z",
+            "Gönye ile! Gönyenin köşesi tam dik açıdır."
+          ]
+        ]
+      },
+      {
+        "at": [
+          4.2,
+          10.9
+        ],
+        "lines": [
+          [
+            "A",
+            "Ben de tabletteki geometri uygulamasıyla sahanın planını çizdim. Bakın, çizgiler kusursuz!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          11.5,
+          16.7
+        ],
+        "lines": [
+          [
+            "O",
+            "Cetvel, gönye, ip ya da teknoloji. Doğru aracı seçmek, işin yarısıdır."
+          ]
+        ]
+      },
+      {
+        "at": [
+          17.3,
+          23.3
+        ],
+        "lines": [
+          [
+            "L",
+            "İki kenar çizgisi hiç kesişmeden yan yana gidiyor. Bu çizgiler nasıl çizgilerdir?"
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          3.8
+        ],
+        "lines": [
+          [
+            "D",
+            "Paralel! Aralarındaki uzaklık her yerde aynı."
+          ]
+        ]
+      },
+      {
+        "at": [
+          4.4,
+          10.4
+        ],
+        "lines": [
+          [
+            "B",
+            "Tamam, kabul ediyorum. Gözle çizmek olmuyormuş. Bir dahaki sefere önce ölçeceğim!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          11.0,
+          15.6
+        ],
+        "lines": [
+          [
+            "X",
+            "Kartalların sahası çizgi çizgi olmuş! Ama bu sefer düz çizgi!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          16.2,
+          20.5
+        ],
+        "lines": [
+          [
+            "K",
+            "Gelecek bölümde: Çizim Sergisi! ANUNEX Sınıfı devam ediyor!"
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}
