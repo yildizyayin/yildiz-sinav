@@ -52,36 +52,36 @@
       {
         "at": [
           12.8,
-          18.7
+          18.0
         ],
         "lines": [
           [
             "O",
-            "Okul kermesinde 5-A'nın standı bir şans köşesi! Torbalar, çarklar ve yazı tura."
+            "Okulun bilim şenliği başladı! 5-A bu yıl olasılık deneyleri hazırladı."
           ]
         ]
       },
       {
         "at": [
-          19.3,
-          22.5
+          18.6,
+          21.6
         ],
         "lines": [
           [
             "Y",
-            "Ben her oyunu kazanırım. Şans benim yanımda!"
+            "Ben her deneyin sonucunu önceden bilirim!"
           ]
         ]
       },
       {
         "at": [
-          23.1,
-          27.8
+          22.2,
+          29.2
         ],
         "lines": [
           [
             "N",
-            "Şansı ölçebiliriz. Olasılık sıfır ile bir arasında bir sayıdır."
+            "Bazı sonuçları bilebiliriz, bazılarını bilemeyiz. Olasılık sıfır ile bir arasında bir sayıdır."
           ]
         ]
       }
@@ -90,48 +90,48 @@
       {
         "at": [
           0.5,
-          7.3
+          7.2
         ],
         "lines": [
           [
             "N",
-            "Sıfır imkânsız demek, bir kesin demek. Arada az olası, eşit şanslı ve çok olası olaylar var."
+            "Sıfır imkânsız demek, bir kesin demek. Arada az olası, eşit olası ve çok olası olaylar var."
           ]
         ]
       },
       {
         "at": [
-          7.9,
-          13.0
+          7.8,
+          14.1
         ],
         "lines": [
           [
             "Z",
-            "Bu torbada sadece kırmızı bilyeler var. Can, mavi bilye çek bakalım!"
+            "Bu kavanozda sadece kırmızı bilyeler var. Can, bakmadan bir mavi bilye çıkar bakalım!"
           ]
         ]
       },
       {
         "at": [
-          13.6,
-          19.2
+          14.7,
+          20.5
         ],
         "lines": [
           [
             "N",
-            "İçinde sadece kırmızı bilye olan torbadan mavi bilye çekme olasılığı kaçtır?"
+            "İçinde sadece kırmızı bilye olan kavanozdan mavi bilye çıkma olasılığı kaçtır?"
           ]
         ]
       },
       {
         "at": [
-          21.6,
-          25.3
+          22.9,
+          26.8
         ],
         "lines": [
           [
             "Y",
-            "Sıfır! Torbada hiç mavi yok. Bu imkânsız bir olay."
+            "Sıfır! Kavanozda hiç mavi yok. Bu imkânsız bir olay."
           ]
         ]
       }
@@ -140,55 +140,55 @@
       {
         "at": [
           0.5,
-          3.6
+          5.6
         ],
         "lines": [
           [
             "D",
-            "Şimdi aynı torbadan kırmızı bilye çekelim."
+            "Şimdi aynı kavanozdan bakmadan bir bilye çıkaralım. Kırmızı mı çıkar?"
           ]
         ]
       },
       {
         "at": [
-          4.2,
-          8.0
+          6.2,
+          10.1
         ],
         "lines": [
           [
             "N",
-            "Aynı torbadan kırmızı bilye çekme olasılığı kaçtır?"
+            "Aynı kavanozdan kırmızı bilye çıkma olasılığı kaçtır?"
           ]
         ]
       },
       {
         "at": [
-          10.4,
-          14.2
+          12.5,
+          16.5
         ],
         "lines": [
           [
             "L",
-            "Bir! Torbadaki her bilye kırmızı. Bu kesin bir olay."
+            "Bir! Kavanozdaki her bilye kırmızı. Bu kesin bir olay."
           ]
         ]
       },
       {
         "at": [
-          14.8,
-          18.0
+          17.1,
+          21.1
         ],
         "lines": [
           [
             "T",
-            "Yazı tura atıyorum. Yazı mı gelir, tura mı?"
+            "Madenî parayı havaya atıyorum. Yazı mı gelir, tura mı?"
           ]
         ]
       },
       {
         "at": [
-          18.6,
-          23.5
+          21.7,
+          26.6
         ],
         "lines": [
           [
@@ -199,13 +199,13 @@
       },
       {
         "at": [
-          25.9,
-          29.2
+          29.0,
+          32.3
         ],
         "lines": [
           [
             "A",
-            "Tam ortada, yarıda. Yazı ve tura eşit şanslı."
+            "Tam ortada, yarıda. Yazı ve tura eşit olası."
           ]
         ]
       }
@@ -214,48 +214,48 @@
       {
         "at": [
           0.5,
-          4.2
+          5.1
         ],
         "lines": [
           [
             "O",
-            "Son oyun: çarkın dört dilimi var ve dördü de sarı."
+            "Son soru deneyden değil, doğadan: yarın sabah güneşin doğması."
           ]
         ]
       },
       {
         "at": [
-          4.8,
-          9.5
+          5.7,
+          9.1
         ],
         "lines": [
           [
             "N",
-            "Dört dilimi de sarı olan çarkta sarı gelmesi nasıl bir olaydır?"
+            "Yarın sabah güneşin doğması nasıl bir olaydır?"
           ]
         ]
       },
       {
         "at": [
-          11.9,
-          16.1
+          11.5,
+          14.9
         ],
         "lines": [
           [
             "Y",
-            "Kesin! Olasılığı bir. Şans değil, matematik kazandırıyor!"
+            "Kesin! Olasılığı bir. Tahmin değil, matematik!"
           ]
         ]
       },
       {
         "at": [
-          16.7,
-          21.3
+          15.5,
+          20.1
         ],
         "lines": [
           [
             "K",
-            "Gelecek bölümde: Yılbaşı Çekilişi! ANUNEX Sınıfı devam ediyor!"
+            "Gelecek bölümde: Yıl Sonu Pikniği! ANUNEX Sınıfı devam ediyor!"
           ]
         ]
       }
