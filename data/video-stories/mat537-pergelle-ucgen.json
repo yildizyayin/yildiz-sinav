@@ -1,0 +1,132 @@
+{
+ "id": "vstory_mat537_pergelle_ucgen",
+ "outcomeCode": "MAT.5.3.7",
+ "gradeLevel": 5,
+ "tarz": "SINIF_MACERASI",
+ "title": "ANUNEX Sınıfı: Pergelle Üçgen",
+ "summary": "Okul logosu yarışması için sınıf pergel ve cetvelle üçgen çiziyor. İki noktada kesişen çemberlerin merkezleri ve kesişim noktasıyla çizilen üçgende, yarıçaplar eşitse iki kenarın da eşit olduğunu keşfediyorlar.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-24",
+  "not": "devam edelim. kalanları yapalım"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Pergelle Üçgen",
+    "media": "/video-hikaye/mat537/s1.mp4",
+    "poster": "/video-hikaye/mat537/s1.jpg",
+    "duration": 108.9,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 51.08,
+      "rewindTo": 33,
+      "kind": "CHOICE",
+      "prompt": "AC ve BC kenarları da 6 cm çıktı. Bunun nedeni nedir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Rastgele oldu"
+        },
+        {
+         "key": "B",
+         "text": "İkisi de 6 cm yarıçaplı çemberin yarıçapı"
+        },
+        {
+         "key": "C",
+         "text": "Cetvel bozuk"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "İkisi de 6 cm yarıçaplı çemberin yarıçapı",
+      "explain": "C noktası iki çemberin üzerinde; merkezlere uzaklığı yarıçap kadardır."
+     },
+     {
+      "id": "c2",
+      "at": 65.19,
+      "rewindTo": 52,
+      "kind": "CHOICE",
+      "prompt": "Üç kenarı da eşit olan bu üçgene ne denir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Eşkenar üçgen"
+        },
+        {
+         "key": "B",
+         "text": "İkizkenar üçgen"
+        },
+        {
+         "key": "C",
+         "text": "Çeşitkenar üçgen"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Eşkenar üçgen",
+      "explain": "Üç kenarı eşit üçgen eşkenar üçgendir."
+     },
+     {
+      "id": "c3",
+      "at": 76.16,
+      "rewindTo": 66,
+      "kind": "CHOICE",
+      "prompt": "Yarıçaplar 4 cm, AB yine 6 cm. Bu sefer hangi kenarlar eşit oldu?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "AB ile AC"
+        },
+        {
+         "key": "B",
+         "text": "AC ile BC"
+        },
+        {
+         "key": "C",
+         "text": "Hiçbiri"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "AC ile BC",
+      "explain": "AC ve BC yarıçaplardır, ikisi de 4 cm; üçgen ikizkenar olur."
+     },
+     {
+      "id": "c4",
+      "at": 108.29,
+      "rewindTo": 77,
+      "kind": "NUMBER",
+      "prompt": "Yarıçapları 5 cm olan iki çemberle üçgen çizdik. AC + BC kaç cm olur?",
+      "public": {
+       "unit": "cm"
+      },
+      "answer": {
+       "numeric": {
+        "value": 10,
+        "tolerance": 0
+       }
+      },
+      "show": "10 cm",
+      "explain": "AC ve BC yarıçaptır: 5 + 5 = 10 cm."
+     }
+    ]
+   }
+  }
+ }
+}
