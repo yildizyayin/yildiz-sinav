@@ -1,0 +1,122 @@
+{
+ "id": "vstory_mat535_cokgenler_evreni",
+ "outcomeCode": "MAT.5.3.5",
+ "gradeLevel": 5,
+ "tarz": "SINIF_MACERASI",
+ "title": "ANUNEX Sınıfı: Çokgenler Evreni",
+ "summary": "Bulut ve Kenan gizemli bir kapıdan 3D Çokgenler Evreni'ne geçiyor. Köprünün taşlarını kendileri seçip yerleştirirken çokgenin düz kenarlı, uç uca eklenmiş kapalı bir şekil olduğunu ve en az üç kenarı olduğunu keşfediyorlar.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-24",
+  "not": "devam edelim. kalanları yapalım"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Çokgenler Evreni",
+    "media": "/video-hikaye/mat535/s1.mp4",
+    "poster": "/video-hikaye/mat535/s1.jpg",
+    "duration": 199.0,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 89.98,
+      "rewindTo": 70,
+      "kind": "CHOICE",
+      "prompt": "Köprünün ilk taşı için doğru bloğu seç: hangisi çokgen?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Ucu açık U"
+        },
+        {
+         "key": "B",
+         "text": "Kare"
+        },
+        {
+         "key": "C",
+         "text": "Daire"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Kare",
+      "explain": "Kare düz kenarlı ve kapalıdır. Ucu açık U kapanmaz, dairenin kenarı eğridir."
+     },
+     {
+      "id": "c2",
+      "at": 116.97,
+      "rewindTo": 100,
+      "kind": "CHOICE",
+      "prompt": "İkinci taş! Hangisi çokgen?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Beşgen"
+        },
+        {
+         "key": "B",
+         "text": "Daire"
+        },
+        {
+         "key": "C",
+         "text": "Ucu açık zikzak"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Beşgen",
+      "explain": "Beşgenin beş düz kenarı uç uca eklenip kapanır."
+     },
+     {
+      "id": "c3",
+      "at": 126.72,
+      "rewindTo": 118,
+      "kind": "NUMBER",
+      "prompt": "Üçüncü taş bir altıgen. Kaç kenarı var?",
+      "public": {
+       "unit": "kenar"
+      },
+      "answer": {
+       "numeric": {
+        "value": 6,
+        "tolerance": 0
+       }
+      },
+      "show": "6 kenar",
+      "explain": "Altıgenin altı kenarı vardır."
+     },
+     {
+      "id": "c4",
+      "at": 137.59,
+      "rewindTo": 128,
+      "kind": "NUMBER",
+      "prompt": "Bir çokgen en az kaç kenarlı olabilir?",
+      "public": {
+       "unit": "kenar"
+      },
+      "answer": {
+       "numeric": {
+        "value": 3,
+        "tolerance": 0
+       }
+      },
+      "show": "3 kenar",
+      "explain": "İki çizgi bir şekli kapatamaz; en az üç kenar gerekir: üçgen."
+     }
+    ]
+   }
+  }
+ }
+}
