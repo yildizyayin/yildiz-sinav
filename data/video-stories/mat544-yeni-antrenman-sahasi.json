@@ -1,0 +1,102 @@
+{
+ "id": "vstory_mat544_yeni_antrenman_sahasi",
+ "outcomeCode": "MAT.5.4.4",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "Şampiyonluk Yolu: Yeni Antrenman Sahası",
+ "summary": "Kartallar 40 m'ye 20 m'lik yeni antrenman sahasında. Isınma koşusu için çevreyi, yeni çim ruloları için alanı hesaplayarak problemleri çözüyorlar.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-24",
+  "not": "bu 7 videoyu planla ve hazırla hepsini birden yap"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Yeni Antrenman Sahası",
+    "media": "/video-hikaye/mat544/s1.mp4",
+    "poster": "/video-hikaye/mat544/s1.jpg",
+    "duration": 107.2,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "NUMBER",
+      "prompt": "Uzun kenarı 40 m, kısa kenarı 20 m olan sahanın çevresi kaç metredir?",
+      "public": {
+       "unit": "m"
+      },
+      "answer": {
+       "numeric": {
+        "value": 120,
+        "tolerance": 0
+       }
+      },
+      "show": "120 m",
+      "explain": "40 + 20 + 40 + 20 = 120.",
+      "at": 40.69,
+      "rewindTo": 26.7
+     },
+     {
+      "id": "c2",
+      "kind": "NUMBER",
+      "prompt": "Sahanın çevresinde 3 tur koşulursa kaç metre koşulur?",
+      "public": {
+       "unit": "m"
+      },
+      "answer": {
+       "numeric": {
+        "value": 360,
+        "tolerance": 0
+       }
+      },
+      "show": "360 m",
+      "explain": "3 × 120 = 360.",
+      "at": 54.4,
+      "rewindTo": 40.4
+     },
+     {
+      "id": "c3",
+      "kind": "NUMBER",
+      "prompt": "40 m'ye 20 m'lik sahanın alanı kaç m²dir?",
+      "public": {
+       "unit": "m²"
+      },
+      "answer": {
+       "numeric": {
+        "value": 800,
+        "tolerance": 0
+       }
+      },
+      "show": "800 m²",
+      "explain": "40 × 20 = 800.",
+      "at": 71.6,
+      "rewindTo": 57.6
+     },
+     {
+      "id": "c4",
+      "kind": "NUMBER",
+      "prompt": "800 m²lik sahaya 4 m²lik çim rulosundan kaç tane gerekir?",
+      "public": {
+       "unit": "rulo"
+      },
+      "answer": {
+       "numeric": {
+        "value": 200,
+        "tolerance": 0
+       }
+      },
+      "show": "200 rulo",
+      "explain": "800 ÷ 4 = 200.",
+      "at": 86.81,
+      "rewindTo": 72.8
+     }
+    ]
+   }
+  }
+ }
+}
