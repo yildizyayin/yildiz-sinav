@@ -1,0 +1,112 @@
+{
+ "id": "vstory_mat542_mozaik_duvari",
+ "outcomeCode": "MAT.5.4.2",
+ "gradeLevel": 5,
+ "tarz": "SINIF_MACERASI",
+ "title": "ANUNEX Sınıfı: Mozaik Duvarı",
+ "summary": "Okul girişindeki duvar kare fayanslarla süsleniyor. Sınıf fayansları tek tek saymak yerine sıra ve sütunlarla birim kareleri sayıp dikdörtgenin alanını buluyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-24",
+  "not": "bu 7 videoyu planla ve hazırla hepsini birden yap"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Mozaik Duvarı",
+    "media": "/video-hikaye/mat542/s1.mp4",
+    "poster": "/video-hikaye/mat542/s1.jpg",
+    "duration": 116.9,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "NUMBER",
+      "prompt": "4 sırada altışar birim kare var. Bu dikdörtgen kaç birim kareden oluşur?",
+      "public": {
+       "unit": "birim kare"
+      },
+      "answer": {
+       "numeric": {
+        "value": 24,
+        "tolerance": 0
+       }
+      },
+      "show": "24 birim kare",
+      "explain": "4 × 6 = 24.",
+      "at": 45.69,
+      "rewindTo": 31.7
+     },
+     {
+      "id": "c2",
+      "kind": "NUMBER",
+      "prompt": "Mete'nin panosu 5 sıra, her sırada 7 fayans. Alanı kaç birim karedir?",
+      "public": {
+       "unit": "birim kare"
+      },
+      "answer": {
+       "numeric": {
+        "value": 35,
+        "tolerance": 0
+       }
+      },
+      "show": "35 birim kare",
+      "explain": "5 × 7 = 35.",
+      "at": 67.36,
+      "rewindTo": 53.4
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "3 × 8 ile 4 × 6 dikdörtgenlerinin alanları için hangisi doğrudur?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "İkisinin alanı eşittir"
+        },
+        {
+         "key": "B",
+         "text": "3 × 8 daha büyüktür"
+        },
+        {
+         "key": "C",
+         "text": "4 × 6 daha büyüktür"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "İkisinin alanı eşittir",
+      "explain": "3 × 8 = 24, 4 × 6 = 24: şekil farklı, alan aynı.",
+      "at": 83.94,
+      "rewindTo": 69.9
+     },
+     {
+      "id": "c4",
+      "kind": "NUMBER",
+      "prompt": "2 m'ye 3 m'lik duvara kaç tane 1 m²lik fayans gerekir?",
+      "public": {
+       "unit": "fayans"
+      },
+      "answer": {
+       "numeric": {
+        "value": 6,
+        "tolerance": 0
+       }
+      },
+      "show": "6 fayans",
+      "explain": "2 × 3 = 6.",
+      "at": 105.57,
+      "rewindTo": 91.6
+     }
+    ]
+   }
+  }
+ }
+}
