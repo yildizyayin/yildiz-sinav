@@ -20,7 +20,7 @@
     "title": "Deplasman Bütçesi",
     "media": "/video-hikaye/mat512/s1.mp4",
     "poster": "/video-hikaye/mat512/s1.jpg",
-    "duration": 143.3,
+    "duration": 143.7,
     "cues": [
      {
       "id": "c1",
@@ -70,11 +70,11 @@
        }
       },
       "show": "5 top",
-      "explain": "10.000 − 7.320 = 2.680 TL kalır; 2.680 ÷ 450 = 5, kalan 230 TL. 6 top için 2.700 TL gerekir, yetmez."
+      "explain": "10.000 − 7.320 = 2.680 TL kalır; 2.680 ÷ 450 = 5, kalan 430 TL (5 × 450 = 2.250; 2.680 − 2.250 = 430). 6 top için 2.700 TL gerekir, yetmez."
      },
      {
       "id": "c3",
-      "at": 65.6,
+      "at": 65.98,
       "rewindTo": 60.0,
       "kind": "NUMBER",
       "prompt": "Kalan 2.680 TL ile 5 top alındı. 6 top alabilmek için kaç TL daha gerekirdi?",
@@ -92,8 +92,8 @@
      },
      {
       "id": "c4",
-      "at": 141.6,
-      "rewindTo": 131.7,
+      "at": 141.98,
+      "rewindTo": 132.08,
       "kind": "NUMBER",
       "prompt": "Gelecek deplasmanda 22 yerine 11 forma alınacak. Tanesi 185 TL ise formalara kaç TL ödenir?",
       "public": {
