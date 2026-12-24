@@ -1,0 +1,248 @@
+{
+  "story": "mat562",
+  "voices": {
+    "O": {
+      "name": "Leyla Öğretmen",
+      "voice": "Vindemiatrix",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "M": {
+      "name": "Kenan",
+      "voice": "Achird",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "A": {
+      "name": "Ali",
+      "voice": "Algieba",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.8,
+          19.4
+        ],
+        "lines": [
+          [
+            "O",
+            "Yeni yıla az kaldı! 5-A'da yılbaşı çekilişi yapıyoruz. Herkes torbadan bir şeker çekecek."
+          ]
+        ]
+      },
+      {
+        "at": [
+          20.0,
+          24.7
+        ],
+        "lines": [
+          [
+            "D",
+            "Torbada yedi çilekli, üç naneli şeker var. Ben naneli istiyorum!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          25.3,
+          29.0
+        ],
+        "lines": [
+          [
+            "M",
+            "Hangisini çekmen daha olası, biliyor musun Defne?"
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          4.5
+        ],
+        "lines": [
+          [
+            "N",
+            "Hangi renkten daha çok varsa onu çekmek daha olasıdır."
+          ]
+        ]
+      },
+      {
+        "at": [
+          5.1,
+          11.1
+        ],
+        "lines": [
+          [
+            "N",
+            "Yedi çilekli ve üç naneli şekerin olduğu torbadan hangisini çekmek daha olasıdır?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          13.5,
+          15.7
+        ],
+        "lines": [
+          [
+            "Z",
+            "Çilekli! Yedi, üçten fazla."
+          ]
+        ]
+      },
+      {
+        "at": [
+          16.3,
+          20.5
+        ],
+        "lines": [
+          [
+            "N",
+            "O torbadan naneli şeker çekmek az olası mı, çok olası mı?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          22.9,
+          27.2
+        ],
+        "lines": [
+          [
+            "D",
+            "Az olası. Ama imkânsız değil, çünkü torbada üç naneli var."
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          5.5
+        ],
+        "lines": [
+          [
+            "T",
+            "Hediye çarkımızda büyük bir kırmızı dilim, küçük bir mavi dilim var."
+          ]
+        ]
+      },
+      {
+        "at": [
+          6.1,
+          9.9
+        ],
+        "lines": [
+          [
+            "N",
+            "Çark döndüğünde hangi renkte durması daha olasıdır?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          12.3,
+          15.0
+        ],
+        "lines": [
+          [
+            "L",
+            "Kırmızıda! Kırmızı dilim daha büyük."
+          ]
+        ]
+      },
+      {
+        "at": [
+          15.6,
+          21.0
+        ],
+        "lines": [
+          [
+            "D",
+            "Torbaya biraz daha naneli şeker koysak? Naneli çekmem daha olası olur mu?"
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          7.8
+        ],
+        "lines": [
+          [
+            "O",
+            "Torbada yedi çilekli ve üç naneli var. Hangi değişiklik naneli çekmeyi çilekliden daha olası yapar?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          10.2,
+          15.6
+        ],
+        "lines": [
+          [
+            "A",
+            "Torbaya beş naneli daha eklersek naneli sekiz olur. Sekiz, yediden fazla!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          16.2,
+          19.3
+        ],
+        "lines": [
+          [
+            "D",
+            "Ve işte naneli şekerim! Mutlu yıllar 5-A!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.9,
+          24.2
+        ],
+        "lines": [
+          [
+            "O",
+            "Mutlu yıllar çocuklar! Yeni yılda da birlikte keşfedeceğiz."
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}

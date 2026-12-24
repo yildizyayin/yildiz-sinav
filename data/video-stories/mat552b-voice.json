@@ -1,0 +1,277 @@
+{
+  "story": "mat552",
+  "voices": {
+    "X": {
+      "name": "Mert",
+      "voice": "Sadachbia",
+      "style": ""
+    },
+    "K": {
+      "name": "Kaan",
+      "voice": "Puck",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    },
+    "A": {
+      "name": "Ali",
+      "voice": "Algieba",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.8,
+          19.4
+        ],
+        "lines": [
+          [
+            "X",
+            "Selam Şimşek ailesi! Mert'in vlogu yayında! Bugün derbinin gerçek hikâyesini anlatacağım."
+          ]
+        ]
+      },
+      {
+        "at": [
+          20.0,
+          25.2
+        ],
+        "lines": [
+          [
+            "X",
+            "Biz on beş şut attık, Kartallar on iki. Demek ki biz daha iyi oynadık!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          25.8,
+          30.8
+        ],
+        "lines": [
+          [
+            "K",
+            "Mert yine veriyi kendine göre yorumluyor. Hadi birlikte inceleyelim."
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          7.3
+        ],
+        "lines": [
+          [
+            "N",
+            "Şut sayısı tek başına yeterli mi? İsabetli şutlara da bakalım: Şimşekler üç, Kartallar altı."
+          ]
+        ]
+      },
+      {
+        "at": [
+          7.9,
+          11.0
+        ],
+        "lines": [
+          [
+            "N",
+            "Hangi yorum verilerin tamamına dayanıyor?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          13.4,
+          20.5
+        ],
+        "lines": [
+          [
+            "Z",
+            "Şimşekler daha çok şut attı ama Kartallar daha çok isabetli şut attı. Tek veriyle karar verilmez."
+          ]
+        ]
+      },
+      {
+        "at": [
+          21.1,
+          27.7
+        ],
+        "lines": [
+          [
+            "X",
+            "Peki ya anketim? Okulun en iyi takımı kim diye sordum. On kişiden dokuzu Şimşekler dedi!"
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          2.7
+        ],
+        "lines": [
+          [
+            "D",
+            "Mert, anketi kimlere yaptın?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          3.3,
+          6.6
+        ],
+        "lines": [
+          [
+            "X",
+            "Şey... Şimşekler tribünündeki arkadaşlarıma."
+          ]
+        ]
+      },
+      {
+        "at": [
+          7.2,
+          13.8
+        ],
+        "lines": [
+          [
+            "N",
+            "Anket sadece Şimşekler taraftarlarına yapıldı. Bu sonuç bütün okulun görüşünü gösterir mi?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          16.2,
+          22.2
+        ],
+        "lines": [
+          [
+            "L",
+            "Göstermez! Herkese sormak gerekir. Kartallar taraftarlarına da, kararsızlara da."
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          6.3
+        ],
+        "lines": [
+          [
+            "T",
+            "Sınıfta herkese sorduk: Kartallar on altı, Şimşekler dokuz, kararsız beş kişi."
+          ]
+        ]
+      },
+      {
+        "at": [
+          6.9,
+          10.5
+        ],
+        "lines": [
+          [
+            "N",
+            "Kartallar ile Şimşekler arasında kaç oy fark var?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          12.9,
+          15.1
+        ],
+        "lines": [
+          [
+            "Y",
+            "On altı eksi dokuz, yedi oy."
+          ]
+        ]
+      },
+      {
+        "at": [
+          15.7,
+          18.1
+        ],
+        "lines": [
+          [
+            "N",
+            "Peki bu ankete kaç kişi katıldı?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          20.5,
+          23.4
+        ],
+        "lines": [
+          [
+            "A",
+            "On altı artı dokuz artı beş, otuz kişi."
+          ]
+        ]
+      },
+      {
+        "at": [
+          24.0,
+          29.7
+        ],
+        "lines": [
+          [
+            "X",
+            "Tamam, kabul. Verinin tamamına bakmak gerekiyormuş. Ama rövanşta göreceksiniz!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          30.3,
+          34.6
+        ],
+        "lines": [
+          [
+            "K",
+            "Gelecek bölümde: Kermes Çarkı! ANUNEX Sınıfı devam ediyor!"
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}

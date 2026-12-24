@@ -1,0 +1,265 @@
+{
+  "story": "mat561",
+  "voices": {
+    "O": {
+      "name": "Leyla Öğretmen",
+      "voice": "Vindemiatrix",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "A": {
+      "name": "Ali",
+      "voice": "Algieba",
+      "style": ""
+    },
+    "K": {
+      "name": "Kaan",
+      "voice": "Puck",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.8,
+          18.7
+        ],
+        "lines": [
+          [
+            "O",
+            "Okul kermesinde 5-A'nın standı bir şans köşesi! Torbalar, çarklar ve yazı tura."
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.3,
+          22.5
+        ],
+        "lines": [
+          [
+            "Y",
+            "Ben her oyunu kazanırım. Şans benim yanımda!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          23.1,
+          27.8
+        ],
+        "lines": [
+          [
+            "N",
+            "Şansı ölçebiliriz. Olasılık sıfır ile bir arasında bir sayıdır."
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          7.3
+        ],
+        "lines": [
+          [
+            "N",
+            "Sıfır imkânsız demek, bir kesin demek. Arada az olası, eşit şanslı ve çok olası olaylar var."
+          ]
+        ]
+      },
+      {
+        "at": [
+          7.9,
+          13.0
+        ],
+        "lines": [
+          [
+            "Z",
+            "Bu torbada sadece kırmızı bilyeler var. Can, mavi bilye çek bakalım!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          13.6,
+          19.2
+        ],
+        "lines": [
+          [
+            "N",
+            "İçinde sadece kırmızı bilye olan torbadan mavi bilye çekme olasılığı kaçtır?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          21.6,
+          25.3
+        ],
+        "lines": [
+          [
+            "Y",
+            "Sıfır! Torbada hiç mavi yok. Bu imkânsız bir olay."
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          3.6
+        ],
+        "lines": [
+          [
+            "D",
+            "Şimdi aynı torbadan kırmızı bilye çekelim."
+          ]
+        ]
+      },
+      {
+        "at": [
+          4.2,
+          8.0
+        ],
+        "lines": [
+          [
+            "N",
+            "Aynı torbadan kırmızı bilye çekme olasılığı kaçtır?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          10.4,
+          14.2
+        ],
+        "lines": [
+          [
+            "L",
+            "Bir! Torbadaki her bilye kırmızı. Bu kesin bir olay."
+          ]
+        ]
+      },
+      {
+        "at": [
+          14.8,
+          18.0
+        ],
+        "lines": [
+          [
+            "T",
+            "Yazı tura atıyorum. Yazı mı gelir, tura mı?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          18.6,
+          23.5
+        ],
+        "lines": [
+          [
+            "N",
+            "Madenî parayla yazı gelme olasılığı olasılık doğrusunda nerededir?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          25.9,
+          29.2
+        ],
+        "lines": [
+          [
+            "A",
+            "Tam ortada, yarıda. Yazı ve tura eşit şanslı."
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          4.2
+        ],
+        "lines": [
+          [
+            "O",
+            "Son oyun: çarkın dört dilimi var ve dördü de sarı."
+          ]
+        ]
+      },
+      {
+        "at": [
+          4.8,
+          9.5
+        ],
+        "lines": [
+          [
+            "N",
+            "Dört dilimi de sarı olan çarkta sarı gelmesi nasıl bir olaydır?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          11.9,
+          16.1
+        ],
+        "lines": [
+          [
+            "Y",
+            "Kesin! Olasılığı bir. Şans değil, matematik kazandırıyor!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          16.7,
+          21.3
+        ],
+        "lines": [
+          [
+            "K",
+            "Gelecek bölümde: Yılbaşı Çekilişi! ANUNEX Sınıfı devam ediyor!"
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}

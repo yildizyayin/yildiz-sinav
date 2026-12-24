@@ -1,0 +1,287 @@
+{
+  "story": "mat541",
+  "voices": {
+    "O": {
+      "name": "Leyla Öğretmen",
+      "voice": "Vindemiatrix",
+      "style": ""
+    },
+    "A": {
+      "name": "Ali",
+      "voice": "Algieba",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "B": {
+      "name": "Bulut",
+      "voice": "Fenrir",
+      "style": ""
+    },
+    "M": {
+      "name": "Kenan",
+      "voice": "Achird",
+      "style": ""
+    },
+    "K": {
+      "name": "Kaan",
+      "voice": "Puck",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.8,
+          18.8
+        ],
+        "lines": [
+          [
+            "O",
+            "Günaydın 5-A! Okul bahçesine bir sebze bahçesi yapıyoruz. Etrafına çit çekeceğiz."
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.4,
+          24.5
+        ],
+        "lines": [
+          [
+            "A",
+            "Depoda yirmi dört metre çit var. Ben hemen kocaman bir bahçe yaparım!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          25.1,
+          31.3
+        ],
+        "lines": [
+          [
+            "O",
+            "Bahçe dikdörtgen olacak ve kenarları tam metre olacak. Çitin tamamını kullanacağız."
+          ]
+        ]
+      },
+      {
+        "at": [
+          31.9,
+          37.0
+        ],
+        "lines": [
+          [
+            "Z",
+            "Yirmi dört metre, bahçenin çevre uzunluğu demek. Dört kenarın toplamı."
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          7.2
+        ],
+        "lines": [
+          [
+            "N",
+            "Dikdörtgende karşılıklı kenarlar eşittir. Bir uzun, bir kısa kenar çevrenin yarısını yapar."
+          ]
+        ]
+      },
+      {
+        "at": [
+          7.8,
+          13.5
+        ],
+        "lines": [
+          [
+            "N",
+            "Çevre yirmi dört metre ise bir kısa ve bir uzun kenarın toplamı kaç metredir?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          15.9,
+          18.5
+        ],
+        "lines": [
+          [
+            "D",
+            "On iki metre! Yirmi dördün yarısı."
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.1,
+          24.0
+        ],
+        "lines": [
+          [
+            "A",
+            "O zaman kısa kenarı dört metre yapalım. Uzun kenar kaç metre olur?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          26.4,
+          32.3
+        ],
+        "lines": [
+          [
+            "L",
+            "On iki eksi dört, sekiz metre. Dört artı sekiz artı dört artı sekiz, yirmi dört!"
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          7.3
+        ],
+        "lines": [
+          [
+            "Y",
+            "Başka hangi bahçeleri yapabiliriz? Tabloya yazalım: bir ve on bir, iki ve on, üç ve dokuz..."
+          ]
+        ]
+      },
+      {
+        "at": [
+          7.9,
+          12.6
+        ],
+        "lines": [
+          [
+            "T",
+            "Dört ve sekiz, beş ve yedi, altı ve altı. Altıya altı bir kare!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          13.2,
+          18.9
+        ],
+        "lines": [
+          [
+            "N",
+            "Kare de bir dikdörtgendir. Kenarları doğal sayı olan kaç farklı bahçe bulduk?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          21.3,
+          24.9
+        ],
+        "lines": [
+          [
+            "B",
+            "Altı tane! Bir ve on birden altı ve altıya kadar."
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          6.9
+        ],
+        "lines": [
+          [
+            "O",
+            "Son bir şart var: uzun kenar, kısa kenarın iki katı olsun. Çünkü domates sıraları uzun."
+          ]
+        ]
+      },
+      {
+        "at": [
+          7.5,
+          14.1
+        ],
+        "lines": [
+          [
+            "O",
+            "Uzun kenar kısa kenarın iki katı ve çevre yirmi dört metre. Kısa kenar kaç metre olmalı?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          16.5,
+          21.8
+        ],
+        "lines": [
+          [
+            "M",
+            "Dört metre! Uzun kenar sekiz. Dört, sekizin yarısı ve toplamları on iki."
+          ]
+        ]
+      },
+      {
+        "at": [
+          22.4,
+          27.7
+        ],
+        "lines": [
+          [
+            "A",
+            "Kocaman bahçe hayalim bitti ama en doğru bahçeyi bulduk. Çit tam yetti!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          28.3,
+          32.6
+        ],
+        "lines": [
+          [
+            "K",
+            "Gelecek bölümde: Mozaik Duvarı! ANUNEX Sınıfı devam ediyor!"
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}
