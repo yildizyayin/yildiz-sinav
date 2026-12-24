@@ -1,0 +1,819 @@
+{
+ "mat531": {
+  "file": "saha-cizgileri",
+  "slug": "saha-cizgileri",
+  "code": "MAT.5.3.1",
+  "tarz": "SINIF_MACERASI",
+  "title": "ANUNEX Sınıfı: Saha Çizgileri",
+  "dur": 109.4,
+  "summary": "Sınıf okul bahçesine mini futbol sahası çiziyor. Bulut gözle çizince çizgiler eğri çıkıyor; sınıf doğru parçası, ışın, dik ve paralel çizgileri cetvel, gönye ve iple çizmeyi öğreniyor.",
+  "cues": [
+   {
+    "id": "c1",
+    "at": 36.93,
+    "rewindTo": 22,
+    "kind": "CHOICE",
+    "prompt": "A noktasından başlayıp B noktasında biten bu düz çizgiye ne denir?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Doğru parçası"
+      },
+      {
+       "key": "B",
+       "text": "Işın"
+      },
+      {
+       "key": "C",
+       "text": "Doğru"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "A"
+    },
+    "show": "Doğru parçası",
+    "explain": "İki ucu da belli olan, A ile B arasında biten düz çizgi doğru parçasıdır."
+   },
+   {
+    "id": "c2",
+    "at": 63.23,
+    "rewindTo": 45,
+    "kind": "CHOICE",
+    "prompt": "Kale çizgisi kenar çizgisine tam dik olmalı. Bunu hangi araçla çizeriz?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Pergel"
+      },
+      {
+       "key": "B",
+       "text": "Gönye"
+      },
+      {
+       "key": "C",
+       "text": "İletki olmadan gözle"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "B"
+    },
+    "show": "Gönye",
+    "explain": "Gönyenin dik köşesi, iki çizgiyi birbirine dik çizmemizi sağlar."
+   },
+   {
+    "id": "c3",
+    "at": 88.16,
+    "rewindTo": 70,
+    "kind": "CHOICE",
+    "prompt": "İki kenar çizgisi hiç kesişmeden yan yana gidiyor. Bu çizgiler nasıl çizgilerdir?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Dik"
+      },
+      {
+       "key": "B",
+       "text": "Kesişen"
+      },
+      {
+       "key": "C",
+       "text": "Paralel"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "C"
+    },
+    "show": "Paralel",
+    "explain": "Hiç kesişmeyen ve aralarındaki uzaklık her yerde aynı olan çizgiler paraleldir."
+   },
+   {
+    "id": "c4",
+    "at": 108.8,
+    "rewindTo": 89,
+    "kind": "CHOICE",
+    "prompt": "Can'ın el fenerinin ışığı bir noktadan başlıyor ve hiç bitmeden gidiyor. Bu çizgiye ne denir?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Doğru parçası"
+      },
+      {
+       "key": "B",
+       "text": "Işın"
+      },
+      {
+       "key": "C",
+       "text": "Çember"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "B"
+    },
+    "show": "Işın",
+    "explain": "Bir başlangıç noktası olup bir yönde sonsuza giden çizgi ışındır."
+   }
+  ]
+ },
+ "mat532": {
+  "file": "cizim-sergisi",
+  "slug": "cizim-sergisi",
+  "code": "MAT.5.3.2",
+  "tarz": "SINIF_MACERASI",
+  "title": "ANUNEX Sınıfı: Çizim Sergisi",
+  "dur": 109.0,
+  "summary": "Sınıfta çizim sergisi var. Öğrenciler çizimlerini ve hangi araçla nasıl çizdiklerini anlatıyor; Ali eğri çıkan planını önce cetvel sonra gönye kullanarak düzeltiyor.",
+  "cues": [
+   {
+    "id": "c1",
+    "at": 38.1,
+    "rewindTo": 22,
+    "kind": "CHOICE",
+    "prompt": "Zeynep çiziminde köşeleri dik yapmak için hangi aracı kullandı?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Gönye"
+      },
+      {
+       "key": "B",
+       "text": "Pergel"
+      },
+      {
+       "key": "C",
+       "text": "İp"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "A"
+    },
+    "show": "Gönye",
+    "explain": "Dik köşeleri gönyenin dik açılı köşesiyle çizeriz."
+   },
+   {
+    "id": "c2",
+    "at": 63.09,
+    "rewindTo": 45,
+    "kind": "CHOICE",
+    "prompt": "Defne gönyeyi cetvel boyunca kaydırarak çizgiler çizdi. Bu çizgiler birbirine göre nasıldır?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Dik"
+      },
+      {
+       "key": "B",
+       "text": "Paralel"
+      },
+      {
+       "key": "C",
+       "text": "Kesişen"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "B"
+    },
+    "show": "Paralel",
+    "explain": "Gönye cetvel boyunca kayınca hep aynı yönde çizgiler çıkar; bunlar paraleldir."
+   },
+   {
+    "id": "c3",
+    "at": 90.75,
+    "rewindTo": 70,
+    "kind": "CHOICE",
+    "prompt": "Ali planını düzeltmek için ne yapmalı?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Gözle yeniden çizmeli"
+      },
+      {
+       "key": "B",
+       "text": "Önce cetvelle duvarları çizip sonra köşeleri gönyeyle kontrol etmeli"
+      },
+      {
+       "key": "C",
+       "text": "Sadece pergel kullanmalı"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "B"
+    },
+    "show": "Önce cetvelle duvarları çizip sonra köşeleri gönyeyle kontrol etmeli",
+    "explain": "Düz kenarları cetvelle çizer, dik köşeleri gönyeyle kontrol ederiz."
+   },
+   {
+    "id": "c4",
+    "at": 108.76,
+    "rewindTo": 91,
+    "kind": "CHOICE",
+    "prompt": "Sergideki planına yuvarlak bir havuz eklemek isteyen biri hangi aracı kullanmalı?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Gönye"
+      },
+      {
+       "key": "B",
+       "text": "Cetvel"
+      },
+      {
+       "key": "C",
+       "text": "Pergel"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "C"
+    },
+    "show": "Pergel",
+    "explain": "Yuvarlak, yani çember çizmek için pergel kullanılır."
+   }
+  ]
+ },
+ "mat533": {
+  "file": "korner-acisi",
+  "slug": "korner-acisi",
+  "code": "MAT.5.3.3",
+  "tarz": "MAC_ANLATIMI",
+  "title": "Şampiyonluk Yolu: Korner Açısı",
+  "dur": 118.4,
+  "summary": "Kartallar korner antrenmanında. Öğrenciler iletkiyle açı ölçmeyi, sıfırdan başlayan sırayı okumayı öğreniyor; korneri ve şutu kendileri çekiyor. Bulut'un Kartal Şutu tam köşeye gidiyor.",
+  "cues": [
+   {
+    "id": "c1",
+    "at": 43.11,
+    "rewindTo": 26,
+    "kind": "CHOICE",
+    "prompt": "İletkiyle açı ölçerken hangi sıradaki sayıyı okumalıyız?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Her zaman üstteki sıra"
+      },
+      {
+       "key": "B",
+       "text": "Açının kolunun sıfırdan başladığı sıra"
+      },
+      {
+       "key": "C",
+       "text": "Her zaman alttaki sıra"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "B"
+    },
+    "show": "Açının kolunun sıfırdan başladığı sıra",
+    "explain": "Açının bir kolu hangi sıranın sıfırındaysa o sıradaki sayıyı okuruz."
+   },
+   {
+    "id": "c2",
+    "at": 64.04,
+    "rewindTo": 46,
+    "kind": "CHOICE",
+    "prompt": "Bulut'un şut açısı 120 derece çıktı. Bu açı ne tür bir açıdır?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Dar açı"
+      },
+      {
+       "key": "B",
+       "text": "Dik açı"
+      },
+      {
+       "key": "C",
+       "text": "Geniş açı"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "C"
+    },
+    "show": "Geniş açı",
+    "explain": "90 dereceden büyük, 180 dereceden küçük açılar geniş açıdır."
+   },
+   {
+    "id": "c3",
+    "at": 80.13,
+    "rewindTo": 66,
+    "kind": "NUMBER",
+    "prompt": "Kale direği ile yer arasındaki açı kaç derece olmalı?",
+    "public": {
+     "unit": "derece"
+    },
+    "answer": {
+     "numeric": {
+      "value": 90,
+      "tolerance": 0
+     }
+    },
+    "show": "90 derece",
+    "explain": "Direk yere dik durur; dik açı 90 derecedir."
+   },
+   {
+    "id": "c4",
+    "at": 91.11,
+    "rewindTo": 81,
+    "kind": "NUMBER",
+    "prompt": "Korner: top kenar çizgisiyle kaç derece açı yapıyor? İletkiden oku.",
+    "public": {
+     "unit": "derece"
+    },
+    "answer": {
+     "numeric": {
+      "value": 40,
+      "tolerance": 0
+     }
+    },
+    "show": "40 derece",
+    "explain": "Kol sıfırdan başlayan sırada 40'ı gösteriyor."
+   },
+   {
+    "id": "c5",
+    "at": 97.41,
+    "rewindTo": 92,
+    "kind": "CHOICE",
+    "prompt": "Şut yolu kale çizgisiyle nasıl bir açı yapıyor?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Dik açı"
+      },
+      {
+       "key": "B",
+       "text": "Dar açı"
+      },
+      {
+       "key": "C",
+       "text": "Geniş açı"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "A"
+    },
+    "show": "Dik açı",
+    "explain": "Şut yolu kale çizgisine diktir; aradaki açı 90 derecedir."
+   },
+   {
+    "id": "c6",
+    "at": 117.55,
+    "rewindTo": 98,
+    "kind": "CHOICE",
+    "prompt": "180 derecelik açıya ne denir?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Tam açı"
+      },
+      {
+       "key": "B",
+       "text": "Doğru açı"
+      },
+      {
+       "key": "C",
+       "text": "Dik açı"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "B"
+    },
+    "show": "Doğru açı",
+    "explain": "Kolları bir doğru oluşturan 180 derecelik açı doğru açıdır."
+   }
+  ]
+ },
+ "mat534": {
+  "file": "kavsaktaki-acilar",
+  "slug": "kavsaktaki-acilar",
+  "code": "MAT.5.3.4",
+  "tarz": "SINIF_MACERASI",
+  "title": "ANUNEX Sınıfı: Kavşaktaki Açılar",
+  "dur": 101.4,
+  "summary": "Trafik haftasında sınıf okul önündeki kavşağa yaya geçidi çiziyor. Kesişen yolların oluşturduğu ters açıların eşit, bir doğru üzerindeki açıların toplamının 180 derece olduğunu keşfediyorlar.",
+  "cues": [
+   {
+    "id": "c1",
+    "at": 40.3,
+    "rewindTo": 24,
+    "kind": "NUMBER",
+    "prompt": "Altmış derecelik açının ters açısı kaç derecedir?",
+    "public": {
+     "unit": "derece"
+    },
+    "answer": {
+     "numeric": {
+      "value": 60,
+      "tolerance": 0
+     }
+    },
+    "show": "60 derece",
+    "explain": "Ters açılar eşittir: 60 derece."
+   },
+   {
+    "id": "c2",
+    "at": 61.15,
+    "rewindTo": 44,
+    "kind": "NUMBER",
+    "prompt": "Altmış derecelik açının yanındaki açı kaç derecedir?",
+    "public": {
+     "unit": "derece"
+    },
+    "answer": {
+     "numeric": {
+      "value": 120,
+      "tolerance": 0
+     }
+    },
+    "show": "120 derece",
+    "explain": "Yan yana duran bu iki açı bir doğru üzerinde: 180 − 60 = 120."
+   },
+   {
+    "id": "c3",
+    "at": 78.24,
+    "rewindTo": 63,
+    "kind": "NUMBER",
+    "prompt": "Bir doğru üzerindeki üç açıdan ikisi 50 ve 70 derece. Üçüncüsü kaç derecedir?",
+    "public": {
+     "unit": "derece"
+    },
+    "answer": {
+     "numeric": {
+      "value": 60,
+      "tolerance": 0
+     }
+    },
+    "show": "60 derece",
+    "explain": "50 + 70 = 120; 180 − 120 = 60."
+   },
+   {
+    "id": "c4",
+    "at": 100.96,
+    "rewindTo": 80,
+    "kind": "CHOICE",
+    "prompt": "Kesişen iki doğrunun oluşturduğu ters açılar için hangisi doğrudur?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Ters açılar eşittir"
+      },
+      {
+       "key": "B",
+       "text": "Ters açıların toplamı her zaman 90 derecedir"
+      },
+      {
+       "key": "C",
+       "text": "Ters açılar hiç eşit olmaz"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "A"
+    },
+    "show": "Ters açılar eşittir",
+    "explain": "Kesişen iki doğruda karşılıklı duran ters açıların ölçüleri eşittir."
+   }
+  ]
+ },
+ "mat535": {
+  "file": null,
+  "slug": "cokgenler-evreni",
+  "code": "MAT.5.3.5",
+  "tarz": "SINIF_MACERASI",
+  "title": "ANUNEX Sınıfı: Çokgenler Evreni",
+  "dur": 199.0,
+  "summary": "Bulut ve Kenan gizemli bir kapıdan 3D Çokgenler Evreni'ne geçiyor. Köprünün taşlarını kendileri seçip yerleştirirken çokgenin düz kenarlı, uç uca eklenmiş kapalı bir şekil olduğunu ve en az üç kenarı olduğunu keşfediyorlar.",
+  "cues": [
+   {
+    "id": "c1",
+    "at": 89.98,
+    "rewindTo": 70,
+    "kind": "CHOICE",
+    "prompt": "Köprünün ilk taşı için doğru bloğu seç: hangisi çokgen?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Ucu açık U"
+      },
+      {
+       "key": "B",
+       "text": "Kare"
+      },
+      {
+       "key": "C",
+       "text": "Daire"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "B"
+    },
+    "show": "Kare",
+    "explain": "Kare düz kenarlı ve kapalıdır. Ucu açık U kapanmaz, dairenin kenarı eğridir."
+   },
+   {
+    "id": "c2",
+    "at": 116.97,
+    "rewindTo": 100,
+    "kind": "CHOICE",
+    "prompt": "İkinci taş! Hangisi çokgen?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Beşgen"
+      },
+      {
+       "key": "B",
+       "text": "Daire"
+      },
+      {
+       "key": "C",
+       "text": "Ucu açık zikzak"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "A"
+    },
+    "show": "Beşgen",
+    "explain": "Beşgenin beş düz kenarı uç uca eklenip kapanır."
+   },
+   {
+    "id": "c3",
+    "at": 126.72,
+    "rewindTo": 118,
+    "kind": "NUMBER",
+    "prompt": "Üçüncü taş bir altıgen. Kaç kenarı var?",
+    "public": {
+     "unit": "kenar"
+    },
+    "answer": {
+     "numeric": {
+      "value": 6,
+      "tolerance": 0
+     }
+    },
+    "show": "6 kenar",
+    "explain": "Altıgenin altı kenarı vardır."
+   },
+   {
+    "id": "c4",
+    "at": 137.59,
+    "rewindTo": 128,
+    "kind": "NUMBER",
+    "prompt": "Bir çokgen en az kaç kenarlı olabilir?",
+    "public": {
+     "unit": "kenar"
+    },
+    "answer": {
+     "numeric": {
+      "value": 3,
+      "tolerance": 0
+     }
+    },
+    "show": "3 kenar",
+    "explain": "İki çizgi bir şekli kapatamaz; en az üç kenar gerekir: üçgen."
+   }
+  ]
+ },
+ "mat536": {
+  "file": "cokgen-dedektifleri",
+  "slug": "cokgen-dedektifleri",
+  "code": "MAT.5.3.6",
+  "tarz": "SINIF_MACERASI",
+  "title": "ANUNEX Sınıfı: Çokgen Dedektifleri",
+  "dur": 106.1,
+  "summary": "Çokgen dedektifleri okulda gördükleri çokgenleri bulup özelliklerini yazıyor. Kenar, köşe ve açı sayılarının eşit olduğunu, düzgün çokgende bütün kenarların ve açıların eşit olduğunu keşfediyorlar.",
+  "cues": [
+   {
+    "id": "c1",
+    "at": 41.15,
+    "rewindTo": 24,
+    "kind": "CHOICE",
+    "prompt": "Bir çokgende kenar sayısı ile köşe sayısı arasında nasıl bir ilişki var?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Kenar sayısı köşe sayısına eşittir"
+      },
+      {
+       "key": "B",
+       "text": "Köşe sayısı her zaman bir fazladır"
+      },
+      {
+       "key": "C",
+       "text": "Hiçbir ilişki yoktur"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "A"
+    },
+    "show": "Kenar sayısı köşe sayısına eşittir",
+    "explain": "Her kenar iki köşeyi birleştirir ve şekil kapanır; kenar ve köşe sayısı eşittir."
+   },
+   {
+    "id": "c2",
+    "at": 68.98,
+    "rewindTo": 50,
+    "kind": "CHOICE",
+    "prompt": "Sınıfımızın dikdörtgen kapısı düzgün bir çokgen midir?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Evet, dört köşesi var"
+      },
+      {
+       "key": "B",
+       "text": "Hayır, kenarlarının hepsi eşit değil"
+      },
+      {
+       "key": "C",
+       "text": "Evet, çünkü kapıdır"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "B"
+    },
+    "show": "Hayır, kenarlarının hepsi eşit değil",
+    "explain": "Düzgün çokgende bütün kenarlar eşittir. Kapının uzun ve kısa kenarları var."
+   },
+   {
+    "id": "c3",
+    "at": 89.27,
+    "rewindTo": 72,
+    "kind": "NUMBER",
+    "prompt": "Bir çokgenin on iki köşesi varsa kaç kenarı vardır?",
+    "public": {
+     "unit": "kenar"
+    },
+    "answer": {
+     "numeric": {
+      "value": 12,
+      "tolerance": 0
+     }
+    },
+    "show": "12 kenar",
+    "explain": "Kenar sayısı köşe sayısına eşittir: 12."
+   },
+   {
+    "id": "c4",
+    "at": 105.51,
+    "rewindTo": 90,
+    "kind": "NUMBER",
+    "prompt": "Yedi kenarlı bir çokgenin kaç açısı vardır?",
+    "public": {
+     "unit": "açı"
+    },
+    "answer": {
+     "numeric": {
+      "value": 7,
+      "tolerance": 0
+     }
+    },
+    "show": "7 açı",
+    "explain": "Her köşede bir açı vardır; 7 kenar, 7 köşe, 7 açı."
+   }
+  ]
+ },
+ "mat537": {
+  "file": "pergelle-ucgen",
+  "slug": "pergelle-ucgen",
+  "code": "MAT.5.3.7",
+  "tarz": "SINIF_MACERASI",
+  "title": "ANUNEX Sınıfı: Pergelle Üçgen",
+  "dur": 108.9,
+  "summary": "Okul logosu yarışması için sınıf pergel ve cetvelle üçgen çiziyor. İki noktada kesişen çemberlerin merkezleri ve kesişim noktasıyla çizilen üçgende, yarıçaplar eşitse iki kenarın da eşit olduğunu keşfediyorlar.",
+  "cues": [
+   {
+    "id": "c1",
+    "at": 51.08,
+    "rewindTo": 33,
+    "kind": "CHOICE",
+    "prompt": "AC ve BC kenarları da 6 cm çıktı. Bunun nedeni nedir?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Rastgele oldu"
+      },
+      {
+       "key": "B",
+       "text": "İkisi de 6 cm yarıçaplı çemberin yarıçapı"
+      },
+      {
+       "key": "C",
+       "text": "Cetvel bozuk"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "B"
+    },
+    "show": "İkisi de 6 cm yarıçaplı çemberin yarıçapı",
+    "explain": "C noktası iki çemberin üzerinde; merkezlere uzaklığı yarıçap kadardır."
+   },
+   {
+    "id": "c2",
+    "at": 65.19,
+    "rewindTo": 52,
+    "kind": "CHOICE",
+    "prompt": "Üç kenarı da eşit olan bu üçgene ne denir?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Eşkenar üçgen"
+      },
+      {
+       "key": "B",
+       "text": "İkizkenar üçgen"
+      },
+      {
+       "key": "C",
+       "text": "Çeşitkenar üçgen"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "A"
+    },
+    "show": "Eşkenar üçgen",
+    "explain": "Üç kenarı eşit üçgen eşkenar üçgendir."
+   },
+   {
+    "id": "c3",
+    "at": 76.16,
+    "rewindTo": 66,
+    "kind": "CHOICE",
+    "prompt": "Yarıçaplar 4 cm, AB yine 6 cm. Bu sefer hangi kenarlar eşit oldu?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "AB ile AC"
+      },
+      {
+       "key": "B",
+       "text": "AC ile BC"
+      },
+      {
+       "key": "C",
+       "text": "Hiçbiri"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "B"
+    },
+    "show": "AC ile BC",
+    "explain": "AC ve BC yarıçaplardır, ikisi de 4 cm; üçgen ikizkenar olur."
+   },
+   {
+    "id": "c4",
+    "at": 108.29,
+    "rewindTo": 77,
+    "kind": "NUMBER",
+    "prompt": "Yarıçapları 5 cm olan iki çemberle üçgen çizdik. AC + BC kaç cm olur?",
+    "public": {
+     "unit": "cm"
+    },
+    "answer": {
+     "numeric": {
+      "value": 10,
+      "tolerance": 0
+     }
+    },
+    "show": "10 cm",
+    "explain": "AC ve BC yarıçaptır: 5 + 5 = 10 cm."
+   }
+  ]
+ }
+}

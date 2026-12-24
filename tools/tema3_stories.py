@@ -1,0 +1,53 @@
+import json
+NOTE = "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Ela, Kaan, Mert ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir."
+def ch(i, at, rw, prompt, opts, correct, explain):
+    return {"id": f"c{i}", "at": at, "rewindTo": rw, "kind": "CHOICE", "prompt": prompt, "public": {"options": [{"key": k, "text": t} for k, t in zip("ABC", opts)]}, "answer": {"correct": correct}, "show": dict(zip("ABC", opts))[correct], "explain": explain}
+def num(i, at, rw, prompt, v, unit, explain):
+    return {"id": f"c{i}", "at": at, "rewindTo": rw, "kind": "NUMBER", "prompt": prompt, "public": {"unit": unit}, "answer": {"numeric": {"value": v, "tolerance": 0}}, "show": f"{v} {unit}".strip(), "explain": explain}
+S = {
+ 'mat531': dict(file='saha-cizgileri', slug='saha-cizgileri', code='MAT.5.3.1', tarz='SINIF_MACERASI', title='ANUNEX Sınıfı: Saha Çizgileri', dur=109.4,
+   summary="Sınıf okul bahçesine mini futbol sahası çiziyor. Bulut gözle çizince çizgiler eğri çıkıyor; sınıf doğru parçası, ışın, dik ve paralel çizgileri cetvel, gönye ve iple çizmeyi öğreniyor.",
+   cues=[ch(1, 36.93, 22, "A noktasından başlayıp B noktasında biten bu düz çizgiye ne denir?", ["Doğru parçası", "Işın", "Doğru"], "A", "İki ucu da belli olan, A ile B arasında biten düz çizgi doğru parçasıdır."),
+         ch(2, 63.23, 45, "Kale çizgisi kenar çizgisine tam dik olmalı. Bunu hangi araçla çizeriz?", ["Pergel", "Gönye", "İletki olmadan gözle"], "B", "Gönyenin dik köşesi, iki çizgiyi birbirine dik çizmemizi sağlar."),
+         ch(3, 88.16, 70, "İki kenar çizgisi hiç kesişmeden yan yana gidiyor. Bu çizgiler nasıl çizgilerdir?", ["Dik", "Kesişen", "Paralel"], "C", "Hiç kesişmeyen ve aralarındaki uzaklık her yerde aynı olan çizgiler paraleldir."),
+         ch(4, 108.8, 89, "Can'ın el fenerinin ışığı bir noktadan başlıyor ve hiç bitmeden gidiyor. Bu çizgiye ne denir?", ["Doğru parçası", "Işın", "Çember"], "B", "Bir başlangıç noktası olup bir yönde sonsuza giden çizgi ışındır.")]),
+ 'mat532': dict(file='cizim-sergisi', slug='cizim-sergisi', code='MAT.5.3.2', tarz='SINIF_MACERASI', title='ANUNEX Sınıfı: Çizim Sergisi', dur=109.0,
+   summary="Sınıfta çizim sergisi var. Öğrenciler çizimlerini ve hangi araçla nasıl çizdiklerini anlatıyor; Ali eğri çıkan planını önce cetvel sonra gönye kullanarak düzeltiyor.",
+   cues=[ch(1, 38.1, 22, "Zeynep çiziminde köşeleri dik yapmak için hangi aracı kullandı?", ["Gönye", "Pergel", "İp"], "A", "Dik köşeleri gönyenin dik açılı köşesiyle çizeriz."),
+         ch(2, 63.09, 45, "Defne gönyeyi cetvel boyunca kaydırarak çizgiler çizdi. Bu çizgiler birbirine göre nasıldır?", ["Dik", "Paralel", "Kesişen"], "B", "Gönye cetvel boyunca kayınca hep aynı yönde çizgiler çıkar; bunlar paraleldir."),
+         ch(3, 90.75, 70, "Ali planını düzeltmek için ne yapmalı?", ["Gözle yeniden çizmeli", "Önce cetvelle duvarları çizip sonra köşeleri gönyeyle kontrol etmeli", "Sadece pergel kullanmalı"], "B", "Düz kenarları cetvelle çizer, dik köşeleri gönyeyle kontrol ederiz."),
+         ch(4, 108.76, 91, "Sergideki planına yuvarlak bir havuz eklemek isteyen biri hangi aracı kullanmalı?", ["Gönye", "Cetvel", "Pergel"], "C", "Yuvarlak, yani çember çizmek için pergel kullanılır.")]),
+ 'mat533': dict(file='korner-acisi', slug='korner-acisi', code='MAT.5.3.3', tarz='MAC_ANLATIMI', title='Şampiyonluk Yolu: Korner Açısı', dur=118.4,
+   summary="Kartallar korner antrenmanında. Öğrenciler iletkiyle açı ölçmeyi, sıfırdan başlayan sırayı okumayı öğreniyor; korneri ve şutu kendileri çekiyor. Bulut'un Kartal Şutu tam köşeye gidiyor.",
+   cues=[ch(1, 43.11, 26, "İletkiyle açı ölçerken hangi sıradaki sayıyı okumalıyız?", ["Her zaman üstteki sıra", "Açının kolunun sıfırdan başladığı sıra", "Her zaman alttaki sıra"], "B", "Açının bir kolu hangi sıranın sıfırındaysa o sıradaki sayıyı okuruz."),
+         ch(2, 64.04, 46, "Bulut'un şut açısı 120 derece çıktı. Bu açı ne tür bir açıdır?", ["Dar açı", "Dik açı", "Geniş açı"], "C", "90 dereceden büyük, 180 dereceden küçük açılar geniş açıdır."),
+         num(3, 80.13, 66, "Kale direği ile yer arasındaki açı kaç derece olmalı?", 90, "derece", "Direk yere dik durur; dik açı 90 derecedir."),
+         num(4, 91.11, 81, "Korner: top kenar çizgisiyle kaç derece açı yapıyor? İletkiden oku.", 40, "derece", "Kol sıfırdan başlayan sırada 40'ı gösteriyor."),
+         ch(5, 97.41, 92, "Şut yolu kale çizgisiyle nasıl bir açı yapıyor?", ["Dik açı", "Dar açı", "Geniş açı"], "A", "Şut yolu kale çizgisine diktir; aradaki açı 90 derecedir."),
+         ch(6, 117.55, 98, "180 derecelik açıya ne denir?", ["Tam açı", "Doğru açı", "Dik açı"], "B", "Kolları bir doğru oluşturan 180 derecelik açı doğru açıdır.")]),
+ 'mat534': dict(file='kavsaktaki-acilar', slug='kavsaktaki-acilar', code='MAT.5.3.4', tarz='SINIF_MACERASI', title='ANUNEX Sınıfı: Kavşaktaki Açılar', dur=101.4,
+   summary="Trafik haftasında sınıf okul önündeki kavşağa yaya geçidi çiziyor. Kesişen yolların oluşturduğu ters açıların eşit, bir doğru üzerindeki açıların toplamının 180 derece olduğunu keşfediyorlar.",
+   cues=[num(1, 40.3, 24, "Altmış derecelik açının ters açısı kaç derecedir?", 60, "derece", "Ters açılar eşittir: 60 derece."),
+         num(2, 61.15, 44, "Altmış derecelik açının yanındaki açı kaç derecedir?", 120, "derece", "Yan yana duran bu iki açı bir doğru üzerinde: 180 − 60 = 120."),
+         num(3, 78.24, 63, "Bir doğru üzerindeki üç açıdan ikisi 50 ve 70 derece. Üçüncüsü kaç derecedir?", 60, "derece", "50 + 70 = 120; 180 − 120 = 60."),
+         ch(4, 100.96, 80, "Kesişen iki doğrunun oluşturduğu ters açılar için hangisi doğrudur?", ["Ters açılar eşittir", "Ters açıların toplamı her zaman 90 derecedir", "Ters açılar hiç eşit olmaz"], "A", "Kesişen iki doğruda karşılıklı duran ters açıların ölçüleri eşittir.")]),
+ 'mat535': dict(file=None, slug='cokgenler-evreni', code='MAT.5.3.5', tarz='SINIF_MACERASI', title='ANUNEX Sınıfı: Çokgenler Evreni', dur=199.0,
+   summary="Bulut ve Kenan gizemli bir kapıdan 3D Çokgenler Evreni'ne geçiyor. Köprünün taşlarını kendileri seçip yerleştirirken çokgenin düz kenarlı, uç uca eklenmiş kapalı bir şekil olduğunu ve en az üç kenarı olduğunu keşfediyorlar.",
+   cues=[ch(1, 89.98, 70, "Köprünün ilk taşı için doğru bloğu seç: hangisi çokgen?", ["Ucu açık U", "Kare", "Daire"], "B", "Kare düz kenarlı ve kapalıdır. Ucu açık U kapanmaz, dairenin kenarı eğridir."),
+         ch(2, 116.97, 100, "İkinci taş! Hangisi çokgen?", ["Beşgen", "Daire", "Ucu açık zikzak"], "A", "Beşgenin beş düz kenarı uç uca eklenip kapanır."),
+         num(3, 126.72, 118, "Üçüncü taş bir altıgen. Kaç kenarı var?", 6, "kenar", "Altıgenin altı kenarı vardır."),
+         num(4, 137.59, 128, "Bir çokgen en az kaç kenarlı olabilir?", 3, "kenar", "İki çizgi bir şekli kapatamaz; en az üç kenar gerekir: üçgen.")]),
+ 'mat536': dict(file='cokgen-dedektifleri', slug='cokgen-dedektifleri', code='MAT.5.3.6', tarz='SINIF_MACERASI', title='ANUNEX Sınıfı: Çokgen Dedektifleri', dur=106.1,
+   summary="Çokgen dedektifleri okulda gördükleri çokgenleri bulup özelliklerini yazıyor. Kenar, köşe ve açı sayılarının eşit olduğunu, düzgün çokgende bütün kenarların ve açıların eşit olduğunu keşfediyorlar.",
+   cues=[ch(1, 41.15, 24, "Bir çokgende kenar sayısı ile köşe sayısı arasında nasıl bir ilişki var?", ["Kenar sayısı köşe sayısına eşittir", "Köşe sayısı her zaman bir fazladır", "Hiçbir ilişki yoktur"], "A", "Her kenar iki köşeyi birleştirir ve şekil kapanır; kenar ve köşe sayısı eşittir."),
+         ch(2, 68.98, 50, "Sınıfımızın dikdörtgen kapısı düzgün bir çokgen midir?", ["Evet, dört köşesi var", "Hayır, kenarlarının hepsi eşit değil", "Evet, çünkü kapıdır"], "B", "Düzgün çokgende bütün kenarlar eşittir. Kapının uzun ve kısa kenarları var."),
+         num(3, 89.27, 72, "Bir çokgenin on iki köşesi varsa kaç kenarı vardır?", 12, "kenar", "Kenar sayısı köşe sayısına eşittir: 12."),
+         num(4, 105.51, 90, "Yedi kenarlı bir çokgenin kaç açısı vardır?", 7, "açı", "Her köşede bir açı vardır; 7 kenar, 7 köşe, 7 açı.")]),
+ 'mat537': dict(file='pergelle-ucgen', slug='pergelle-ucgen', code='MAT.5.3.7', tarz='SINIF_MACERASI', title='ANUNEX Sınıfı: Pergelle Üçgen', dur=108.9,
+   summary="Okul logosu yarışması için sınıf pergel ve cetvelle üçgen çiziyor. İki noktada kesişen çemberlerin merkezleri ve kesişim noktasıyla çizilen üçgende, yarıçaplar eşitse iki kenarın da eşit olduğunu keşfediyorlar.",
+   cues=[ch(1, 51.08, 33, "AC ve BC kenarları da 6 cm çıktı. Bunun nedeni nedir?", ["Rastgele oldu", "İkisi de 6 cm yarıçaplı çemberin yarıçapı", "Cetvel bozuk"], "B", "C noktası iki çemberin üzerinde; merkezlere uzaklığı yarıçap kadardır."),
+         ch(2, 65.19, 52, "Üç kenarı da eşit olan bu üçgene ne denir?", ["Eşkenar üçgen", "İkizkenar üçgen", "Çeşitkenar üçgen"], "A", "Üç kenarı eşit üçgen eşkenar üçgendir."),
+         ch(3, 76.16, 66, "Yarıçaplar 4 cm, AB yine 6 cm. Bu sefer hangi kenarlar eşit oldu?", ["AB ile AC", "AC ile BC", "Hiçbiri"], "B", "AC ve BC yarıçaplardır, ikisi de 4 cm; üçgen ikizkenar olur."),
+         num(4, 108.29, 77, "Yarıçapları 5 cm olan iki çemberle üçgen çizdik. AC + BC kaç cm olur?", 10, "cm", "AC ve BC yarıçaptır: 5 + 5 = 10 cm.")]),
+}
+json.dump(S, open('/home/claude/seri/tools/tema3_stories.json', 'w'), ensure_ascii=False, indent=1)
