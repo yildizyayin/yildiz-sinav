@@ -37,3 +37,8 @@ function angleRays(x, y, deg, L, k = 1, col = '#f8fafc') { chalk([[x + L, y], [x
   if (k >= 1) { g.strokeStyle = '#facc15'; g.lineWidth = 4; g.beginPath(); g.arc(x, y, 50, a, 0); g.stroke(); } }
 
 function boardBg(t) { classroom(t, { boardText: ' ' }); g.fillStyle = '#14532d'; rr(140, 90, 1000, 470, 16); g.fill(); g.strokeStyle = '#a16207'; g.lineWidth = 10; g.stroke(); }
+
+function siraSende(t, t0, t1) { if (t < t0 || t > t1) return; const k = eBack(k01(t, t0, t0 + .4)), p = 1 + .05 * Math.sin(t * 8); g.save(); g.translate(640, 70); g.scale(k * p, k * p);
+  g.fillStyle = '#facc15'; rr(-190, -36, 380, 72, 36); g.fill(); g.strokeStyle = '#0e0c18'; g.lineWidth = 5; g.stroke();
+  g.fillStyle = '#0e0c18'; rr(-170, -16, 52, 32, 12); g.fill(); g.fillStyle = '#facc15'; g.fillRect(-160, -3, 16, 6); g.fillRect(-155, -8, 6, 16); g.beginPath(); g.arc(-131, -4, 4, 0, 7); g.arc(-127, 5, 4, 0, 7); g.fill();
+  txt('SIRA SENDE!', 30, 2, 40, '#0e0c18', F.disp, 'center', 1, { ls: 3 }); g.restore(); }

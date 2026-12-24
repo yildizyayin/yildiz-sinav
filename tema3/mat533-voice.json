@@ -1,0 +1,292 @@
+{
+ "story": "mat533",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "Y": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "X": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     12.5,
+     16.8
+    ],
+    "lines": [
+     [
+      "E",
+      "Şampiyonluk Yolu'nda bugün Kartallar korner antrenmanında!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.4,
+     21.9
+    ],
+    "lines": [
+     [
+      "B",
+      "Kornerden topu kaleye kıvırmak için doğru açıyı bulmam lazım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.5,
+     26.7
+    ],
+    "lines": [
+     [
+      "M",
+      "Antrenörümüz açıları ölçmemizi istedi. İletkiyi getirdim!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     27.3,
+     33.6
+    ],
+    "lines": [
+     [
+      "T",
+      "İletkinin merkezini açının köşesine, sıfır çizgisini de bir kenarın üstüne koyuyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     34.2,
+     36.9
+    ],
+    "lines": [
+     [
+      "A",
+      "Bu açı yüz otuz derece! Okudum işte!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     37.5,
+     43.0
+    ],
+    "lines": [
+     [
+      "L",
+      "Dur Ali! Açı dar görünüyor. İletkinin hangi sırasındaki sayıyı okumalıyız?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     5.6
+    ],
+    "lines": [
+     [
+      "N",
+      "İletkide iki sıra sayı vardır. Sıfırdan başlayan sırayı okumalısınız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.2,
+     10.4
+    ],
+    "lines": [
+     [
+      "A",
+      "Haklısınız. Sıfırdan başlayan sırada elli derece yazıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.0,
+     16.1
+    ],
+    "lines": [
+     [
+      "Z",
+      "Doksan dereceden küçük açılara dar açı denir. Elli derece dar açıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.7,
+     22.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Bulut'un şut açısı da yüz yirmi derece çıktı. Bu açı ne tür bir açıdır?"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     5.0
+    ],
+    "lines": [
+     [
+      "Y",
+      "Doksandan büyük, yüz seksenden küçük olduğu için geniş açı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.6,
+     10.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Tam doksan derece dik açı, tam yüz seksen derece doğru açıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.8,
+     16.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Şimdi kale direği ile yer arasındaki açıyı ölçelim. Bu açı kaç derece olmalı?"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     3.2
+    ],
+    "lines": [
+     [
+      "D",
+      "Doksan derece! Direk yere dik durur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.2,
+     22.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Doğru açıyı ölçtüm, topu da tam köşeye kıvırdım! Gol!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.7,
+     26.7
+    ],
+    "lines": [
+     [
+      "X",
+      "Kartallar iletkiyle mi antrenman yapıyor? Vay vay vay!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     27.3,
+     29.5
+    ],
+    "lines": [
+     [
+      "M",
+      "Evet Mert. Ölçen kazanır!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     30.1,
+     34.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Gelecek bölümde: Kavşaktaki Açılar! ANUNEX Sınıfı devam ediyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}
