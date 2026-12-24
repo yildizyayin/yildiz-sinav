@@ -1,0 +1,102 @@
+{
+ "id": "vstory_mat541_okul_bahcesi_citi",
+ "outcomeCode": "MAT.5.4.1",
+ "gradeLevel": 5,
+ "tarz": "SINIF_MACERASI",
+ "title": "ANUNEX Sınıfı: Okul Bahçesi Çiti",
+ "summary": "5-A, 24 metre çitle dikdörtgen bir sebze bahçesi yapıyor. Çevre uzunluğu bilinen dikdörtgenin kenar uzunluklarını bulup kenarları doğal sayı olan bütün bahçeleri listeliyorlar.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-24",
+  "not": "bu 7 videoyu planla ve hazırla hepsini birden yap"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Okul Bahçesi Çiti",
+    "media": "/video-hikaye/mat541/s1.mp4",
+    "poster": "/video-hikaye/mat541/s1.jpg",
+    "duration": 138.8,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "NUMBER",
+      "prompt": "Çevresi 24 m olan dikdörtgende bir kısa ve bir uzun kenarın toplamı kaç metredir?",
+      "public": {
+       "unit": "m"
+      },
+      "answer": {
+       "numeric": {
+        "value": 12,
+        "tolerance": 0
+       }
+      },
+      "show": "12 m",
+      "explain": "Karşılıklı kenarlar eşit: 24 ÷ 2 = 12.",
+      "at": 52.93,
+      "rewindTo": 38.9
+     },
+     {
+      "id": "c2",
+      "kind": "NUMBER",
+      "prompt": "Çevre 24 m, kısa kenar 4 m. Uzun kenar kaç metredir?",
+      "public": {
+       "unit": "m"
+      },
+      "answer": {
+       "numeric": {
+        "value": 8,
+        "tolerance": 0
+       }
+      },
+      "show": "8 m",
+      "explain": "12 − 4 = 8; 4 + 8 + 4 + 8 = 24.",
+      "at": 63.74,
+      "rewindTo": 49.7
+     },
+     {
+      "id": "c3",
+      "kind": "NUMBER",
+      "prompt": "Çevresi 24 m ve kenarları doğal sayı olan kaç farklı dikdörtgen bahçe vardır?",
+      "public": {
+       "unit": "bahçe"
+      },
+      "answer": {
+       "numeric": {
+        "value": 6,
+        "tolerance": 0
+       }
+      },
+      "show": "6 bahçe",
+      "explain": "1-11, 2-10, 3-9, 4-8, 5-7, 6-6: altı bahçe.",
+      "at": 95.59,
+      "rewindTo": 81.6
+     },
+     {
+      "id": "c4",
+      "kind": "NUMBER",
+      "prompt": "Uzun kenar kısa kenarın 2 katı, çevre 24 m. Kısa kenar kaç metredir?",
+      "public": {
+       "unit": "m"
+      },
+      "answer": {
+       "numeric": {
+        "value": 4,
+        "tolerance": 0
+       }
+      },
+      "show": "4 m",
+      "explain": "Kısa 4, uzun 8: 4 + 8 = 12, 12 × 2 = 24.",
+      "at": 118.56,
+      "rewindTo": 104.6
+     }
+    ]
+   }
+  }
+ }
+}
