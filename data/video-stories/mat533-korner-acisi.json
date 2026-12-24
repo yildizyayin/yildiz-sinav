@@ -1,0 +1,178 @@
+{
+ "id": "vstory_mat533_korner_acisi",
+ "outcomeCode": "MAT.5.3.3",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "Şampiyonluk Yolu: Korner Açısı",
+ "summary": "Kartallar korner antrenmanında. Öğrenciler iletkiyle açı ölçmeyi, sıfırdan başlayan sırayı okumayı öğreniyor; korneri ve şutu kendileri çekiyor. Bulut'un Kartal Şutu tam köşeye gidiyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-24",
+  "not": "devam edelim. kalanları yapalım"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Korner Açısı",
+    "media": "/video-hikaye/mat533/s1.mp4",
+    "poster": "/video-hikaye/mat533/s1.jpg",
+    "duration": 118.4,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 43.11,
+      "rewindTo": 26,
+      "kind": "CHOICE",
+      "prompt": "İletkiyle açı ölçerken hangi sıradaki sayıyı okumalıyız?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Her zaman üstteki sıra"
+        },
+        {
+         "key": "B",
+         "text": "Açının kolunun sıfırdan başladığı sıra"
+        },
+        {
+         "key": "C",
+         "text": "Her zaman alttaki sıra"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Açının kolunun sıfırdan başladığı sıra",
+      "explain": "Açının bir kolu hangi sıranın sıfırındaysa o sıradaki sayıyı okuruz."
+     },
+     {
+      "id": "c2",
+      "at": 64.04,
+      "rewindTo": 46,
+      "kind": "CHOICE",
+      "prompt": "Bulut'un şut açısı 120 derece çıktı. Bu açı ne tür bir açıdır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Dar açı"
+        },
+        {
+         "key": "B",
+         "text": "Dik açı"
+        },
+        {
+         "key": "C",
+         "text": "Geniş açı"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Geniş açı",
+      "explain": "90 dereceden büyük, 180 dereceden küçük açılar geniş açıdır."
+     },
+     {
+      "id": "c3",
+      "at": 80.13,
+      "rewindTo": 66,
+      "kind": "NUMBER",
+      "prompt": "Kale direği ile yer arasındaki açı kaç derece olmalı?",
+      "public": {
+       "unit": "derece"
+      },
+      "answer": {
+       "numeric": {
+        "value": 90,
+        "tolerance": 0
+       }
+      },
+      "show": "90 derece",
+      "explain": "Direk yere dik durur; dik açı 90 derecedir."
+     },
+     {
+      "id": "c4",
+      "at": 91.11,
+      "rewindTo": 81,
+      "kind": "NUMBER",
+      "prompt": "Korner: top kenar çizgisiyle kaç derece açı yapıyor? İletkiden oku.",
+      "public": {
+       "unit": "derece"
+      },
+      "answer": {
+       "numeric": {
+        "value": 40,
+        "tolerance": 0
+       }
+      },
+      "show": "40 derece",
+      "explain": "Kol sıfırdan başlayan sırada 40'ı gösteriyor."
+     },
+     {
+      "id": "c5",
+      "at": 97.41,
+      "rewindTo": 92,
+      "kind": "CHOICE",
+      "prompt": "Şut yolu kale çizgisiyle nasıl bir açı yapıyor?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Dik açı"
+        },
+        {
+         "key": "B",
+         "text": "Dar açı"
+        },
+        {
+         "key": "C",
+         "text": "Geniş açı"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Dik açı",
+      "explain": "Şut yolu kale çizgisine diktir; aradaki açı 90 derecedir."
+     },
+     {
+      "id": "c6",
+      "at": 117.55,
+      "rewindTo": 98,
+      "kind": "CHOICE",
+      "prompt": "180 derecelik açıya ne denir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Tam açı"
+        },
+        {
+         "key": "B",
+         "text": "Doğru açı"
+        },
+        {
+         "key": "C",
+         "text": "Dik açı"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Doğru açı",
+      "explain": "Kolları bir doğru oluşturan 180 derecelik açı doğru açıdır."
+     }
+    ]
+   }
+  }
+ }
+}
