@@ -46,7 +46,7 @@ S.s4 = { d: 28.5, sfx: [[0, 'evren-oyun', .5], [.5, 'sy-top', .6], [5.2, 'type',
 S.s5 = { d: 32, sfx: [[0, 'evren-oyun', .5], [.8, 'pop'], [1.6, 'pop'], [2.4, 'buzz', .6], [6.2, 'pop'], [6.7, 'ding'], [8.6, 'whoosh'], [9.8, 'sparkle'], [9.8, 'ding'], [10.4, 'sy-zafer', .7], [10.6, 'firework', .6], [28.4, 'sy-kapi', .9], [30.6, 'sy-whoosh', .8]],
   draw(t) { gl('s5', t); hud(W3.STATE.bridge, 1 - k01(t, 13.5, 14.2)); siraSende(t, 2.6, 5.4); const wf = k01(t, 30.8, 32); if (wf > 0) { g.fillStyle = `rgba(255,255,255,${wf})`; g.fillRect(0, 0, W, H); } caption(); } };
 function hexInMouth(x, y, t) { g.save(); g.translate(x, y); g.rotate(Math.sin(t * 3) * .1); g.fillStyle = '#a855f7'; polyPath(6, 18, 0); g.fill(); g.strokeStyle = '#ffffff'; g.lineWidth = 3; g.stroke(); g.restore(); }
-S.s6 = { d: 22, sfx: [[0, 'sy-whoosh', .8], [.5, 'sy-kapi', .8], [1.1, 'thump'], [1.5, 'thump'], [14.6, 'sy-kapi', .6], [15.0, 'sy-miyav'], [15.2, 'sparkle'], [17.6, 'sy-devam', 1.0]],
+S.s6 = { d: 29, sfx: [[21.6, 'crowd', .35], [22.4, 'whistle', .5], [24.2, 'sparkle'], [0, 'sy-whoosh', .8], [.5, 'sy-kapi', .8], [1.1, 'thump'], [1.5, 'thump'], [14.6, 'sy-kapi', .6], [15.0, 'sy-miyav'], [15.2, 'sparkle'], [17.6, 'sy-devam', 1.0]],
   draw(t) { library(t); const op = eInOut(k01(t, .3, .7)) * (1 - eInOut(k01(t, 2.4, 2.9))) + eInOut(k01(t, 14.4, 14.8)) * (1 - eInOut(k01(t, 15.8, 16.3))); const da = 1 - k01(t, 16.4, 17.2);
     if (da > 0) { g.save(); g.globalAlpha = da; portalDoor(t, op); g.restore(); }
     const tb = eOut(k01(t, .6, 1.5)), tk = eOut(k01(t, 1.0, 1.9)); const bx = lerp(990, 520, tb), kx = lerp(990, 760, tk), by = 700 - Math.sin(tb * Math.PI) * 90, ky = 700 - Math.sin(tk * Math.PI) * 90;
@@ -56,4 +56,31 @@ S.s6 = { d: 22, sfx: [[0, 'sy-whoosh', .8], [.5, 'sy-kapi', .8], [1.1, 'thump'],
     caption();
     const e = k01(t, 17.6, 18.3); if (e > 0) { g.fillStyle = `rgba(46,16,101,${e})`; g.fillRect(0, 0, W, H);
       for (let i = 0; i < 12; i++) { g.save(); g.globalAlpha = e * .5; g.translate(100 + i * 100, 120 + (i % 3) * 200 + Math.sin(t + i) * 20); g.rotate(t * .5 + i); g.strokeStyle = ['#f59e0b', '#22d3ee', '#a855f7', '#10b981'][i % 4]; g.lineWidth = 5; polyPath(3 + i % 5, 30); g.stroke(); g.restore(); }
-      txt('ÇOKGENLER EVRENİ', 640, 320, 96, '#ffffff', F.disp, 'center', eOut(k01(t, 18, 18.6)), { ls: 6 }); txt('ANUNEX SINIFI · 5. SINIF MATEMATİK', 640, 420, 30, '#fde68a', F.heavy, 'center', eOut(k01(t, 18.5, 19.1)), { ls: 3 }); } } };
+      txt('ÇOKGENLER EVRENİ', 640, 320, 96, '#ffffff', F.disp, 'center', eOut(k01(t, 18, 18.6)), { ls: 6 }); txt('ANUNEX SINIFI · 5. SINIF MATEMATİK', 640, 420, 30, '#fde68a', F.heavy, 'center', eOut(k01(t, 18.5, 19.1)), { ls: 3 }); }
+    teaser6(t); } };
+// Owner, 24 Dec 2026: a suspicious hint that next year brings a match in the Polygon Universe.
+function teaser6(t) {
+  const e = k01(t, 21, 21.8); if (e <= 0) return;
+  g.fillStyle = `rgba(8,6,24,${e})`; g.fillRect(0, 0, W, H);
+  for (const [lx, dir] of [[140, 1], [1140, -1]]) { const gr = g.createLinearGradient(lx, 0, lx + dir * 420, 600); gr.addColorStop(0, `rgba(255,250,220,${.35 * e})`); gr.addColorStop(1, 'rgba(255,250,220,0)');
+    g.fillStyle = gr; g.beginPath(); g.moveTo(lx - 30, 0); g.lineTo(lx + 30, 0); g.lineTo(lx + dir * 520, 640); g.lineTo(lx + dir * 260, 640); g.closePath(); g.fill(); }
+  g.fillStyle = `rgba(22,101,52,${e})`; g.beginPath(); g.ellipse(640, 720, 760, 170, 0, 0, Math.PI * 2); g.fill();
+  g.strokeStyle = `rgba(255,255,255,${.6 * e})`; g.lineWidth = 3; g.beginPath(); g.ellipse(640, 690, 170, 40, 0, 0, Math.PI * 2); g.stroke();
+  // a football is a polygon ball: pentagons and hexagons
+  const k = eOut(k01(t, 21.8, 23)), bx = 640, by = lerp(-120, 560, k) - Math.abs(Math.sin(k01(t, 23, 26) * Math.PI * 2)) * 40 * (t < 26 ? 1 : 0), R = 92, rot = t * 1.6;
+  g.save(); g.translate(bx, by); g.globalAlpha = e;
+  g.fillStyle = 'rgba(0,0,0,.35)'; g.beginPath(); g.ellipse(0, 690 - by, R * .9, 16, 0, 0, Math.PI * 2); g.fill();
+  g.beginPath(); g.arc(0, 0, R, 0, Math.PI * 2); g.fillStyle = '#f8fafc'; g.fill(); g.save(); g.clip();
+  g.rotate(rot); g.strokeStyle = '#334155'; g.lineWidth = 3;
+  const pent = (x, y, r, a, fill) => { g.beginPath(); for (let i = 0; i < 5; i++) { const q = a + i * Math.PI * 2 / 5 - Math.PI / 2; g.lineTo(x + Math.cos(q) * r, y + Math.sin(q) * r); } g.closePath(); g.fillStyle = fill; g.fill(); g.stroke(); };
+  pent(0, 0, 30, 0, '#a855f7');
+  for (let i = 0; i < 5; i++) { const q = i * Math.PI * 2 / 5 - Math.PI / 2 + Math.PI / 5; const x = Math.cos(q) * 78, y = Math.sin(q) * 78; pent(x, y, 26, q + Math.PI / 2 + Math.PI / 5, ['#f59e0b', '#22d3ee', '#10b981', '#ef4444', '#3b82f6'][i]);
+    const q2 = q - Math.PI / 5; g.beginPath(); g.moveTo(Math.cos(q2) * 26, Math.sin(q2) * 26); g.lineTo(Math.cos(q2) * 60, Math.sin(q2) * 60); g.stroke(); }
+  g.restore(); g.beginPath(); g.arc(0, 0, R, 0, Math.PI * 2); g.lineWidth = 4; g.strokeStyle = '#0f172a'; g.stroke();
+  g.fillStyle = 'rgba(255,255,255,.35)'; g.beginPath(); g.ellipse(-30, -38, 26, 14, -.6, 0, Math.PI * 2); g.fill(); g.restore();
+  const q1 = eOut(k01(t, 23.2, 23.9)), q2 = eOut(k01(t, 25.2, 25.9));
+  txt('Çokgenler Evreni\'nde bir MAÇ mı planlanıyor?', 640, 150, 50, '#fde68a', F.disp, 'center', q1, { ls: 1 });
+  for (let i = 0; i < 3; i++) txt('?', 470 + i * 170 + Math.sin(t * 3 + i) * 10, 330 + Math.cos(t * 2 + i) * 10, 64, ['#a855f7', '#22d3ee', '#f59e0b'][i], F.disp, 'center', q1 * .8);
+  txt('Seneye görüşürüz...', 640, 232, 40, '#ffffff', F.heavy, 'center', q2, { ls: 2 });
+  g.fillStyle = `rgba(0,0,0,${k01(t, 28.2, 29)})`; g.fillRect(0, 0, W, H);
+}
