@@ -1,0 +1,122 @@
+{
+ "id": "vstory_mat536_cokgen_dedektifleri",
+ "outcomeCode": "MAT.5.3.6",
+ "gradeLevel": 5,
+ "tarz": "SINIF_MACERASI",
+ "title": "ANUNEX Sınıfı: Çokgen Dedektifleri",
+ "summary": "Çokgen dedektifleri okulda gördükleri çokgenleri bulup özelliklerini yazıyor. Kenar, köşe ve açı sayılarının eşit olduğunu, düzgün çokgende bütün kenarların ve açıların eşit olduğunu keşfediyorlar.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-24",
+  "not": "devam edelim. kalanları yapalım"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Çokgen Dedektifleri",
+    "media": "/video-hikaye/mat536/s1.mp4",
+    "poster": "/video-hikaye/mat536/s1.jpg",
+    "duration": 106.1,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 41.15,
+      "rewindTo": 24,
+      "kind": "CHOICE",
+      "prompt": "Bir çokgende kenar sayısı ile köşe sayısı arasında nasıl bir ilişki var?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Kenar sayısı köşe sayısına eşittir"
+        },
+        {
+         "key": "B",
+         "text": "Köşe sayısı her zaman bir fazladır"
+        },
+        {
+         "key": "C",
+         "text": "Hiçbir ilişki yoktur"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Kenar sayısı köşe sayısına eşittir",
+      "explain": "Her kenar iki köşeyi birleştirir ve şekil kapanır; kenar ve köşe sayısı eşittir."
+     },
+     {
+      "id": "c2",
+      "at": 68.98,
+      "rewindTo": 50,
+      "kind": "CHOICE",
+      "prompt": "Sınıfımızın dikdörtgen kapısı düzgün bir çokgen midir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Evet, dört köşesi var"
+        },
+        {
+         "key": "B",
+         "text": "Hayır, kenarlarının hepsi eşit değil"
+        },
+        {
+         "key": "C",
+         "text": "Evet, çünkü kapıdır"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Hayır, kenarlarının hepsi eşit değil",
+      "explain": "Düzgün çokgende bütün kenarlar eşittir. Kapının uzun ve kısa kenarları var."
+     },
+     {
+      "id": "c3",
+      "at": 89.27,
+      "rewindTo": 72,
+      "kind": "NUMBER",
+      "prompt": "Bir çokgenin on iki köşesi varsa kaç kenarı vardır?",
+      "public": {
+       "unit": "kenar"
+      },
+      "answer": {
+       "numeric": {
+        "value": 12,
+        "tolerance": 0
+       }
+      },
+      "show": "12 kenar",
+      "explain": "Kenar sayısı köşe sayısına eşittir: 12."
+     },
+     {
+      "id": "c4",
+      "at": 105.51,
+      "rewindTo": 90,
+      "kind": "NUMBER",
+      "prompt": "Yedi kenarlı bir çokgenin kaç açısı vardır?",
+      "public": {
+       "unit": "açı"
+      },
+      "answer": {
+       "numeric": {
+        "value": 7,
+        "tolerance": 0
+       }
+      },
+      "show": "7 açı",
+      "explain": "Her köşede bir açı vardır; 7 kenar, 7 köşe, 7 açı."
+     }
+    ]
+   }
+  }
+ }
+}
