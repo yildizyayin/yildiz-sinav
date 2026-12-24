@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat532_cizim_sergisi",
+ "outcomeCode": "MAT.5.3.2",
+ "gradeLevel": 5,
+ "tarz": "SINIF_MACERASI",
+ "title": "ANUNEX Sınıfı: Çizim Sergisi",
+ "summary": "Sınıfta çizim sergisi var. Öğrenciler çizimlerini ve hangi araçla nasıl çizdiklerini anlatıyor; Ali eğri çıkan planını önce cetvel sonra gönye kullanarak düzeltiyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-24",
+  "not": "devam edelim. kalanları yapalım"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Çizim Sergisi",
+    "media": "/video-hikaye/mat532/s1.mp4",
+    "poster": "/video-hikaye/mat532/s1.jpg",
+    "duration": 109.0,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 38.1,
+      "rewindTo": 22,
+      "kind": "CHOICE",
+      "prompt": "Zeynep çiziminde köşeleri dik yapmak için hangi aracı kullandı?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Gönye"
+        },
+        {
+         "key": "B",
+         "text": "Pergel"
+        },
+        {
+         "key": "C",
+         "text": "İp"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Gönye",
+      "explain": "Dik köşeleri gönyenin dik açılı köşesiyle çizeriz."
+     },
+     {
+      "id": "c2",
+      "at": 63.09,
+      "rewindTo": 45,
+      "kind": "CHOICE",
+      "prompt": "Defne gönyeyi cetvel boyunca kaydırarak çizgiler çizdi. Bu çizgiler birbirine göre nasıldır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Dik"
+        },
+        {
+         "key": "B",
+         "text": "Paralel"
+        },
+        {
+         "key": "C",
+         "text": "Kesişen"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Paralel",
+      "explain": "Gönye cetvel boyunca kayınca hep aynı yönde çizgiler çıkar; bunlar paraleldir."
+     },
+     {
+      "id": "c3",
+      "at": 90.75,
+      "rewindTo": 70,
+      "kind": "CHOICE",
+      "prompt": "Ali planını düzeltmek için ne yapmalı?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Gözle yeniden çizmeli"
+        },
+        {
+         "key": "B",
+         "text": "Önce cetvelle duvarları çizip sonra köşeleri gönyeyle kontrol etmeli"
+        },
+        {
+         "key": "C",
+         "text": "Sadece pergel kullanmalı"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Önce cetvelle duvarları çizip sonra köşeleri gönyeyle kontrol etmeli",
+      "explain": "Düz kenarları cetvelle çizer, dik köşeleri gönyeyle kontrol ederiz."
+     },
+     {
+      "id": "c4",
+      "at": 108.76,
+      "rewindTo": 91,
+      "kind": "CHOICE",
+      "prompt": "Sergideki planına yuvarlak bir havuz eklemek isteyen biri hangi aracı kullanmalı?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Gönye"
+        },
+        {
+         "key": "B",
+         "text": "Cetvel"
+        },
+        {
+         "key": "C",
+         "text": "Pergel"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Pergel",
+      "explain": "Yuvarlak, yani çember çizmek için pergel kullanılır."
+     }
+    ]
+   }
+  }
+ }
+}
