@@ -1,0 +1,275 @@
+{
+  "story": "mat536",
+  "voices": {
+    "O": {
+      "name": "Leyla Öğretmen",
+      "voice": "Vindemiatrix",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "A": {
+      "name": "Ali",
+      "voice": "Algieba",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "M": {
+      "name": "Kenan",
+      "voice": "Achird",
+      "style": ""
+    },
+    "B": {
+      "name": "Bulut",
+      "voice": "Fenrir",
+      "style": ""
+    },
+    "K": {
+      "name": "Kaan",
+      "voice": "Puck",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.5,
+          19.2
+        ],
+        "lines": [
+          [
+            "O",
+            "Çokgen dedektifleri göreve! Okulda gördüğünüz çokgenleri bulup özelliklerini yazacaksınız."
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.8,
+          24.0
+        ],
+        "lines": [
+          [
+            "Y",
+            "Okulun önündeki dur levhası bir çokgen! Sekiz kenarı var."
+          ]
+        ]
+      },
+      {
+        "at": [
+          24.6,
+          29.3
+        ],
+        "lines": [
+          [
+            "T",
+            "Kenarları sayalım, köşeleri de sayalım. Sekiz kenar, sekiz köşe."
+          ]
+        ]
+      },
+      {
+        "at": [
+          29.9,
+          35.2
+        ],
+        "lines": [
+          [
+            "A",
+            "Bence köşeler daha fazla. Köşeler sivri olduğu için daha çok görünüyor!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          35.8,
+          41.1
+        ],
+        "lines": [
+          [
+            "L",
+            "Bir çokgende kenar sayısı ile köşe sayısı arasında nasıl bir ilişki var?"
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          6.0
+        ],
+        "lines": [
+          [
+            "N",
+            "Her çokgende kenar sayısı, köşe sayısı ve iç açı sayısı birbirine eşittir."
+          ]
+        ]
+      },
+      {
+        "at": [
+          6.6,
+          12.1
+        ],
+        "lines": [
+          [
+            "Z",
+            "Kantinin önündeki karo da altıgen. Bal peteği gibi! Altı kenar, altı köşe."
+          ]
+        ]
+      },
+      {
+        "at": [
+          12.7,
+          16.9
+        ],
+        "lines": [
+          [
+            "D",
+            "Bu altıgenin bütün kenarları eşit, bütün açıları da eşit."
+          ]
+        ]
+      },
+      {
+        "at": [
+          17.5,
+          22.7
+        ],
+        "lines": [
+          [
+            "N",
+            "Bütün kenarları ve bütün açıları eşit olan çokgene düzgün çokgen denir."
+          ]
+        ]
+      },
+      {
+        "at": [
+          23.3,
+          26.9
+        ],
+        "lines": [
+          [
+            "M",
+            "Peki sınıfımızın kapısı düzgün bir çokgen midir?"
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          5.1
+        ],
+        "lines": [
+          [
+            "B",
+            "Hayır! Kapı dikdörtgen. Açıları eşit ama kenarları eşit değil."
+          ]
+        ]
+      },
+      {
+        "at": [
+          5.7,
+          12.2
+        ],
+        "lines": [
+          [
+            "O",
+            "Şimdi bir oyun: Ben kenar sayısını söyleyeceğim, siz köşe sayısını bulacaksınız. Beşgen?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          12.8,
+          15.0
+        ],
+        "lines": [
+          [
+            "L",
+            "Beş köşe!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          15.6,
+          19.4
+        ],
+        "lines": [
+          [
+            "T",
+            "Bir çokgenin on iki köşesi varsa kaç kenarı vardır?"
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          4.4
+        ],
+        "lines": [
+          [
+            "A",
+            "On iki! Artık köşeleri kenarlardan fazla sanmıyorum."
+          ]
+        ]
+      },
+      {
+        "at": [
+          5.0,
+          10.4
+        ],
+        "lines": [
+          [
+            "B",
+            "Kuantum! Mamasını altıgen kabın içinden yiyor. O da çokgen dedektifi oldu!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          11.0,
+          15.5
+        ],
+        "lines": [
+          [
+            "K",
+            "Gelecek bölümde: Pergelle Üçgen! ANUNEX Sınıfı devam ediyor!"
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}

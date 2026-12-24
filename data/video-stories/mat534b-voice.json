@@ -1,0 +1,263 @@
+{
+  "story": "mat534",
+  "voices": {
+    "O": {
+      "name": "Leyla Öğretmen",
+      "voice": "Vindemiatrix",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "A": {
+      "name": "Ali",
+      "voice": "Algieba",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    },
+    "M": {
+      "name": "Kenan",
+      "voice": "Achird",
+      "style": ""
+    },
+    "B": {
+      "name": "Bulut",
+      "voice": "Fenrir",
+      "style": ""
+    },
+    "K": {
+      "name": "Kaan",
+      "voice": "Puck",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.5,
+          17.5
+        ],
+        "lines": [
+          [
+            "O",
+            "Bugün trafik haftası. Okulun önündeki kavşağa yaya geçidi çizeceğiz."
+          ]
+        ]
+      },
+      {
+        "at": [
+          18.1,
+          23.1
+        ],
+        "lines": [
+          [
+            "T",
+            "Kavşakta iki yol kesişiyor. Kesişen iki doğru dört açı oluşturuyor."
+          ]
+        ]
+      },
+      {
+        "at": [
+          23.7,
+          29.3
+        ],
+        "lines": [
+          [
+            "D",
+            "Bu açılardan biri altmış derece. Hemen karşısındaki açıya ters açı deniyor."
+          ]
+        ]
+      },
+      {
+        "at": [
+          29.9,
+          35.0
+        ],
+        "lines": [
+          [
+            "A",
+            "Karşıdaki açı bence daha büyük, çünkü yol orada daha geniş görünüyor!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          35.6,
+          40.3
+        ],
+        "lines": [
+          [
+            "L",
+            "Ölçüp görelim. Altmış derecelik açının ters açısı kaç derecedir?"
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          6.4
+        ],
+        "lines": [
+          [
+            "N",
+            "Ters açılar birbirine eşittir. Altmış derecenin ters açısı da altmış derecedir."
+          ]
+        ]
+      },
+      {
+        "at": [
+          7.0,
+          12.5
+        ],
+        "lines": [
+          [
+            "Y",
+            "Yan yana duran iki açı da bir doğru üzerinde, toplamları yüz seksen derece."
+          ]
+        ]
+      },
+      {
+        "at": [
+          13.1,
+          17.1
+        ],
+        "lines": [
+          [
+            "Z",
+            "Yan yana duran bu açılara komşu bütünler açılar denir."
+          ]
+        ]
+      },
+      {
+        "at": [
+          17.7,
+          21.6
+        ],
+        "lines": [
+          [
+            "M",
+            "Altmış derecelik açının yanındaki açı kaç derecedir?"
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          4.2
+        ],
+        "lines": [
+          [
+            "B",
+            "Yüz seksenden altmışı çıkarırız: yüz yirmi derece!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          4.8,
+          10.7
+        ],
+        "lines": [
+          [
+            "O",
+            "Şimdi üçüncü bir yol ekleyelim. Üç doğru bir noktada kesişince altı açı oluşur."
+          ]
+        ]
+      },
+      {
+        "at": [
+          11.3,
+          17.2
+        ],
+        "lines": [
+          [
+            "D",
+            "Bir doğru üzerindeki üç açıdan ikisi elli ve yetmiş derece. Üçüncüsü kaç derece?"
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          6.4
+        ],
+        "lines": [
+          [
+            "L",
+            "Elli artı yetmiş yüz yirmi. Yüz seksenden yüz yirmiyi çıkarırsak altmış derece!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          7.0,
+          10.9
+        ],
+        "lines": [
+          [
+            "A",
+            "Gözüm beni yanıltmış. Açılar ölçülür, tahmin edilmez."
+          ]
+        ]
+      },
+      {
+        "at": [
+          11.5,
+          15.9
+        ],
+        "lines": [
+          [
+            "O",
+            "Unutmayın, yaya geçidinden geçmeden önce sağa ve sola bakın."
+          ]
+        ]
+      },
+      {
+        "at": [
+          16.5,
+          22.1
+        ],
+        "lines": [
+          [
+            "K",
+            "Gelecek bölümde: Çokgenler Evreni! Bu kez çok farklı bir dünyaya gidiyoruz!"
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {}
+}
