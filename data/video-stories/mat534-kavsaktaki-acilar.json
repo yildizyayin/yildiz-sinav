@@ -1,0 +1,112 @@
+{
+ "id": "vstory_mat534_kavsaktaki_acilar",
+ "outcomeCode": "MAT.5.3.4",
+ "gradeLevel": 5,
+ "tarz": "SINIF_MACERASI",
+ "title": "ANUNEX Sınıfı: Kavşaktaki Açılar",
+ "summary": "Trafik haftasında sınıf okul önündeki kavşağa yaya geçidi çiziyor. Kesişen yolların oluşturduğu ters açıların eşit, bir doğru üzerindeki açıların toplamının 180 derece olduğunu keşfediyorlar.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-24",
+  "not": "devam edelim. kalanları yapalım"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Kavşaktaki Açılar",
+    "media": "/video-hikaye/mat534/s1.mp4",
+    "poster": "/video-hikaye/mat534/s1.jpg",
+    "duration": 101.4,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 40.3,
+      "rewindTo": 24,
+      "kind": "NUMBER",
+      "prompt": "Altmış derecelik açının ters açısı kaç derecedir?",
+      "public": {
+       "unit": "derece"
+      },
+      "answer": {
+       "numeric": {
+        "value": 60,
+        "tolerance": 0
+       }
+      },
+      "show": "60 derece",
+      "explain": "Ters açılar eşittir: 60 derece."
+     },
+     {
+      "id": "c2",
+      "at": 61.15,
+      "rewindTo": 44,
+      "kind": "NUMBER",
+      "prompt": "Altmış derecelik açının yanındaki açı kaç derecedir?",
+      "public": {
+       "unit": "derece"
+      },
+      "answer": {
+       "numeric": {
+        "value": 120,
+        "tolerance": 0
+       }
+      },
+      "show": "120 derece",
+      "explain": "Yan yana duran bu iki açı bir doğru üzerinde: 180 − 60 = 120."
+     },
+     {
+      "id": "c3",
+      "at": 78.24,
+      "rewindTo": 63,
+      "kind": "NUMBER",
+      "prompt": "Bir doğru üzerindeki üç açıdan ikisi 50 ve 70 derece. Üçüncüsü kaç derecedir?",
+      "public": {
+       "unit": "derece"
+      },
+      "answer": {
+       "numeric": {
+        "value": 60,
+        "tolerance": 0
+       }
+      },
+      "show": "60 derece",
+      "explain": "50 + 70 = 120; 180 − 120 = 60."
+     },
+     {
+      "id": "c4",
+      "at": 100.96,
+      "rewindTo": 80,
+      "kind": "CHOICE",
+      "prompt": "Kesişen iki doğrunun oluşturduğu ters açılar için hangisi doğrudur?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Ters açılar eşittir"
+        },
+        {
+         "key": "B",
+         "text": "Ters açıların toplamı her zaman 90 derecedir"
+        },
+        {
+         "key": "C",
+         "text": "Ters açılar hiç eşit olmaz"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Ters açılar eşittir",
+      "explain": "Kesişen iki doğruda karşılıklı duran ters açıların ölçüleri eşittir."
+     }
+    ]
+   }
+  }
+ }
+}
