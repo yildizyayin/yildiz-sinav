@@ -1,0 +1,811 @@
+{
+  "story": "mat551",
+  "voices": {
+    "E": {
+      "name": "Ela",
+      "voice": "Leda",
+      "style": ""
+    },
+    "K": {
+      "name": "Kaan",
+      "voice": "Puck",
+      "style": ""
+    },
+    "X": {
+      "name": "Mert",
+      "voice": "Sadachbia",
+      "style": ""
+    },
+    "B": {
+      "name": "Bulut",
+      "voice": "Fenrir",
+      "style": ""
+    },
+    "H": {
+      "name": "Antrenör",
+      "voice": "Orus",
+      "style": ""
+    },
+    "M": {
+      "name": "Kenan",
+      "voice": "Achird",
+      "style": ""
+    },
+    "N": {
+      "name": "Nibiru Hoca",
+      "voice": "Charon",
+      "style": ""
+    },
+    "Z": {
+      "name": "Zeynep",
+      "voice": "Kore",
+      "style": ""
+    },
+    "D": {
+      "name": "Defne",
+      "voice": "Despina",
+      "style": ""
+    },
+    "L": {
+      "name": "Elif",
+      "voice": "Sulafat",
+      "style": ""
+    },
+    "T": {
+      "name": "Mete",
+      "voice": "Iapetus",
+      "style": ""
+    },
+    "Y": {
+      "name": "Can",
+      "voice": "Umbriel",
+      "style": ""
+    }
+  },
+  "scenes": {
+    "s1": [
+      {
+        "at": [
+          12.5,
+          19.3
+        ],
+        "lines": [
+          [
+            "E",
+            "Şampiyonluk Yolu'nda büyük gün! Okul liginin derbisi: Kartallar ile Şimşekler karşı karşıya!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.9,
+          24.4
+        ],
+        "lines": [
+          [
+            "K",
+            "Tribünler tıklım tıklım! Davullar çalıyor, pankartlar açıldı!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          25.0,
+          28.2
+        ],
+        "lines": [
+          [
+            "X",
+            "Bugün Kartalları uçurmayacağız! Kupa bizim!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          28.8,
+          34.3
+        ],
+        "lines": [
+          [
+            "E",
+            "Kartallarda sürpriz kadro: Bulut ve Kenan maça yedek kulübesinde başlıyor."
+          ]
+        ]
+      },
+      {
+        "at": [
+          34.9,
+          37.8
+        ],
+        "lines": [
+          [
+            "B",
+            "Kenan, sabırlı olalım. Sıramız gelecek."
+          ]
+        ]
+      }
+    ],
+    "s2": [
+      {
+        "at": [
+          0.5,
+          7.2
+        ],
+        "lines": [
+          [
+            "E",
+            "Maç başladı! Şimşekler hızlı başladı... Mert'ten ara pası... Gol! Şimşekler bir sıfır önde!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          7.8,
+          11.5
+        ],
+        "lines": [
+          [
+            "E",
+            "Şimşekler durmuyor! Kafa vuruşu... Gol! İki sıfır!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          12.1,
+          15.4
+        ],
+        "lines": [
+          [
+            "K",
+            "Kartallar şaşkın. Tribünlerde sessizlik var."
+          ]
+        ]
+      }
+    ],
+    "s3": [
+      {
+        "at": [
+          0.5,
+          3.5
+        ],
+        "lines": [
+          [
+            "H",
+            "Bulut, Kenan! Isının, oyuna giriyorsunuz!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          4.1,
+          8.1
+        ],
+        "lines": [
+          [
+            "E",
+            "Oyuncu değişikliği! Kartallarda Bulut ve Kenan oyunda!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          8.7,
+          11.8
+        ],
+        "lines": [
+          [
+            "B",
+            "Kenan, birlikte oynayalım. Pas, pas, pas!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          12.4,
+          16.5
+        ],
+        "lines": [
+          [
+            "E",
+            "Bulut'tan Kenan'a, Kenan'dan Bulut'a... Harika paslaşma!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          17.1,
+          19.3
+        ],
+        "lines": [
+          [
+            "M",
+            "Şimdi, Bulut! Kartal Kanadı!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          19.9,
+          22.1
+        ],
+        "lines": [
+          [
+            "E",
+            "Kartal Kanadı! Gol! İki bir!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          22.7,
+          29.0
+        ],
+        "lines": [
+          [
+            "E",
+            "Bulut ceza sahasının dışında... Top havada yükseliyor ve... Yıldırım Pikesi! İki iki!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          29.6,
+          32.7
+        ],
+        "lines": [
+          [
+            "K",
+            "Tribünler yıkılıyor! Kartallar geri döndü!"
+          ]
+        ]
+      }
+    ],
+    "s4": [
+      {
+        "at": [
+          0.5,
+          4.6
+        ],
+        "lines": [
+          [
+            "E",
+            "Doksanıncı dakika, uzatma iki dakika. Bulut topu aldı..."
+          ]
+        ]
+      },
+      {
+        "at": [
+          5.2,
+          7.4
+        ],
+        "lines": [
+          [
+            "B",
+            "Kartal Şutuuu!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          8.0,
+          10.4
+        ],
+        "lines": [
+          [
+            "E",
+            "Gol! Kartallar üç iki öne geçti!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          11.0,
+          18.2
+        ],
+        "lines": [
+          [
+            "E",
+            "Bulut gökkuşağı çalımına hazırlanıyor... Mert kayarak geldi... Faul! Hakem sarı kartı gösteriyor."
+          ]
+        ]
+      },
+      {
+        "at": [
+          18.8,
+          23.9
+        ],
+        "lines": [
+          [
+            "X",
+            "Özür dilerim Bulut. Gel, kalk. Topa değil sana geldim, hata bendeydi."
+          ]
+        ]
+      },
+      {
+        "at": [
+          24.5,
+          26.7
+        ],
+        "lines": [
+          [
+            "B",
+            "Sorun yok Mert. Maç bu."
+          ]
+        ]
+      },
+      {
+        "at": [
+          27.3,
+          30.5
+        ],
+        "lines": [
+          [
+            "E",
+            "Serbest vuruş Kenan'da. Doksan artı dört..."
+          ]
+        ]
+      },
+      {
+        "at": [
+          31.1,
+          33.3
+        ],
+        "lines": [
+          [
+            "M",
+            "Kasırga Falsosu!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          33.9,
+          38.9
+        ],
+        "lines": [
+          [
+            "E",
+            "Gol! Dört iki! Ve maç bitti! Kartallar derbiyi dört ikiyle kazandı!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          39.5,
+          43.8
+        ],
+        "lines": [
+          [
+            "X",
+            "Tebrikler Kartallar. Harika oynadınız. Rövanşta görüşürüz!"
+          ]
+        ]
+      }
+    ],
+    "s5": [
+      {
+        "at": [
+          0.5,
+          7.2
+        ],
+        "lines": [
+          [
+            "N",
+            "Maçın verilerini toplayalım. Şut, gol türü, korner ve kart bilgileri kategorik verilerdir."
+          ]
+        ]
+      },
+      {
+        "at": [
+          7.8,
+          15.9
+        ],
+        "lines": [
+          [
+            "Z",
+            "Şutları çeteleyle saydık: Kartallar on iki şut attı, altısı isabetli. Şimşekler on beş şut attı, üçü isabetli."
+          ]
+        ]
+      },
+      {
+        "at": [
+          16.5,
+          22.4
+        ],
+        "lines": [
+          [
+            "N",
+            "Bu verileri sütun grafiğinde gösterelim. Hangi takım daha çok isabetli şut attı?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          23.0,
+          28.2
+        ],
+        "lines": [
+          [
+            "D",
+            "Şimşekler daha çok şut attı ama Kartallar daha çok isabetli şut attı!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          28.8,
+          35.6
+        ],
+        "lines": [
+          [
+            "L",
+            "Gol türleri de kategorik veri: Kartal Kanadı, Yıldırım Pikesi, Kartal Şutu ve serbest vuruş."
+          ]
+        ]
+      },
+      {
+        "at": [
+          36.2,
+          42.8
+        ],
+        "lines": [
+          [
+            "T",
+            "Maç olayları: Kartallar beş korner, Şimşekler üç korner kullandı. Bir faul, bir sarı kart."
+          ]
+        ]
+      },
+      {
+        "at": [
+          43.4,
+          45.6
+        ],
+        "lines": [
+          [
+            "Y",
+            "Toplam kaç korner kullanıldı?"
+          ]
+        ]
+      },
+      {
+        "at": [
+          46.2,
+          52.1
+        ],
+        "lines": [
+          [
+            "Y",
+            "Tribün anketi: Maçın oyuncusu kim? Bulut on dört oy, Kenan on oy, Mert altı oy."
+          ]
+        ]
+      },
+      {
+        "at": [
+          52.7,
+          56.8
+        ],
+        "lines": [
+          [
+            "B",
+            "Ama bence Kenan da hak etti. O serbest vuruş harikaydı!"
+          ]
+        ]
+      },
+      {
+        "at": [
+          57.4,
+          64.2
+        ],
+        "lines": [
+          [
+            "N",
+            "Kararı verilere göre veririz: en çok oyu alan seçilir. Arkadaşını takdir etmek de çok güzel."
+          ]
+        ]
+      },
+      {
+        "at": [
+          64.8,
+          69.4
+        ],
+        "lines": [
+          [
+            "K",
+            "Gelecek bölümde: Mert'in vlogu! Şampiyonluk Yolu devam ediyor!"
+          ]
+        ]
+      }
+    ]
+  },
+  "clips": {
+    "kartallar-puck": [
+      "C:Puck",
+      "Kartallar! Kartallar!"
+    ],
+    "kartallar-fenrir": [
+      "C:Fenrir",
+      "Kartallar! Kartallar!"
+    ],
+    "kartallar-achird": [
+      "C:Achird",
+      "Kartallar! Kartallar!"
+    ],
+    "kartallar-orus": [
+      "C:Orus",
+      "Kartallar! Kartallar!"
+    ],
+    "kartallar-leda": [
+      "C:Leda",
+      "Kartallar! Kartallar!"
+    ],
+    "kartallar-kore": [
+      "C:Kore",
+      "Kartallar! Kartallar!"
+    ],
+    "kartallar-aoede": [
+      "C:Aoede",
+      "Kartallar! Kartallar!"
+    ],
+    "kartallar-sadachbia": [
+      "C:Sadachbia",
+      "Kartallar! Kartallar!"
+    ],
+    "kartallar-despina": [
+      "C:Despina",
+      "Kartallar! Kartallar!"
+    ],
+    "kartallar-algieba": [
+      "C:Algieba",
+      "Kartallar! Kartallar!"
+    ],
+    "kartallar-umbriel": [
+      "C:Umbriel",
+      "Kartallar! Kartallar!"
+    ],
+    "kartallar-iapetus": [
+      "C:Iapetus",
+      "Kartallar! Kartallar!"
+    ],
+    "bulut-puck": [
+      "C:Puck",
+      "Bulut! Bulut! Bulut!"
+    ],
+    "bulut-fenrir": [
+      "C:Fenrir",
+      "Bulut! Bulut! Bulut!"
+    ],
+    "bulut-achird": [
+      "C:Achird",
+      "Bulut! Bulut! Bulut!"
+    ],
+    "bulut-orus": [
+      "C:Orus",
+      "Bulut! Bulut! Bulut!"
+    ],
+    "bulut-leda": [
+      "C:Leda",
+      "Bulut! Bulut! Bulut!"
+    ],
+    "bulut-kore": [
+      "C:Kore",
+      "Bulut! Bulut! Bulut!"
+    ],
+    "bulut-aoede": [
+      "C:Aoede",
+      "Bulut! Bulut! Bulut!"
+    ],
+    "bulut-sadachbia": [
+      "C:Sadachbia",
+      "Bulut! Bulut! Bulut!"
+    ],
+    "bulut-despina": [
+      "C:Despina",
+      "Bulut! Bulut! Bulut!"
+    ],
+    "bulut-algieba": [
+      "C:Algieba",
+      "Bulut! Bulut! Bulut!"
+    ],
+    "bulut-umbriel": [
+      "C:Umbriel",
+      "Bulut! Bulut! Bulut!"
+    ],
+    "bulut-iapetus": [
+      "C:Iapetus",
+      "Bulut! Bulut! Bulut!"
+    ],
+    "kenan-puck": [
+      "C:Puck",
+      "Kenan! Kenan! Kenan!"
+    ],
+    "kenan-fenrir": [
+      "C:Fenrir",
+      "Kenan! Kenan! Kenan!"
+    ],
+    "kenan-achird": [
+      "C:Achird",
+      "Kenan! Kenan! Kenan!"
+    ],
+    "kenan-orus": [
+      "C:Orus",
+      "Kenan! Kenan! Kenan!"
+    ],
+    "kenan-leda": [
+      "C:Leda",
+      "Kenan! Kenan! Kenan!"
+    ],
+    "kenan-kore": [
+      "C:Kore",
+      "Kenan! Kenan! Kenan!"
+    ],
+    "kenan-aoede": [
+      "C:Aoede",
+      "Kenan! Kenan! Kenan!"
+    ],
+    "kenan-sadachbia": [
+      "C:Sadachbia",
+      "Kenan! Kenan! Kenan!"
+    ],
+    "kenan-despina": [
+      "C:Despina",
+      "Kenan! Kenan! Kenan!"
+    ],
+    "kenan-algieba": [
+      "C:Algieba",
+      "Kenan! Kenan! Kenan!"
+    ],
+    "kenan-umbriel": [
+      "C:Umbriel",
+      "Kenan! Kenan! Kenan!"
+    ],
+    "kenan-iapetus": [
+      "C:Iapetus",
+      "Kenan! Kenan! Kenan!"
+    ],
+    "gol-puck": [
+      "C:Puck",
+      "Gol! Gol! Gol!"
+    ],
+    "gol-fenrir": [
+      "C:Fenrir",
+      "Gol! Gol! Gol!"
+    ],
+    "gol-achird": [
+      "C:Achird",
+      "Gol! Gol! Gol!"
+    ],
+    "gol-orus": [
+      "C:Orus",
+      "Gol! Gol! Gol!"
+    ],
+    "gol-leda": [
+      "C:Leda",
+      "Gol! Gol! Gol!"
+    ],
+    "gol-kore": [
+      "C:Kore",
+      "Gol! Gol! Gol!"
+    ],
+    "gol-aoede": [
+      "C:Aoede",
+      "Gol! Gol! Gol!"
+    ],
+    "gol-sadachbia": [
+      "C:Sadachbia",
+      "Gol! Gol! Gol!"
+    ],
+    "gol-despina": [
+      "C:Despina",
+      "Gol! Gol! Gol!"
+    ],
+    "gol-algieba": [
+      "C:Algieba",
+      "Gol! Gol! Gol!"
+    ],
+    "gol-umbriel": [
+      "C:Umbriel",
+      "Gol! Gol! Gol!"
+    ],
+    "gol-iapetus": [
+      "C:Iapetus",
+      "Gol! Gol! Gol!"
+    ],
+    "haydi-puck": [
+      "C:Puck",
+      "Haydi Kartallar, haydi!"
+    ],
+    "haydi-fenrir": [
+      "C:Fenrir",
+      "Haydi Kartallar, haydi!"
+    ],
+    "haydi-achird": [
+      "C:Achird",
+      "Haydi Kartallar, haydi!"
+    ],
+    "haydi-orus": [
+      "C:Orus",
+      "Haydi Kartallar, haydi!"
+    ],
+    "haydi-leda": [
+      "C:Leda",
+      "Haydi Kartallar, haydi!"
+    ],
+    "haydi-kore": [
+      "C:Kore",
+      "Haydi Kartallar, haydi!"
+    ],
+    "haydi-aoede": [
+      "C:Aoede",
+      "Haydi Kartallar, haydi!"
+    ],
+    "haydi-sadachbia": [
+      "C:Sadachbia",
+      "Haydi Kartallar, haydi!"
+    ],
+    "haydi-despina": [
+      "C:Despina",
+      "Haydi Kartallar, haydi!"
+    ],
+    "haydi-algieba": [
+      "C:Algieba",
+      "Haydi Kartallar, haydi!"
+    ],
+    "haydi-umbriel": [
+      "C:Umbriel",
+      "Haydi Kartallar, haydi!"
+    ],
+    "haydi-iapetus": [
+      "C:Iapetus",
+      "Haydi Kartallar, haydi!"
+    ],
+    "simsekler-puck": [
+      "C:Puck",
+      "Şimşekler! Şimşekler!"
+    ],
+    "simsekler-fenrir": [
+      "C:Fenrir",
+      "Şimşekler! Şimşekler!"
+    ],
+    "simsekler-achird": [
+      "C:Achird",
+      "Şimşekler! Şimşekler!"
+    ],
+    "simsekler-orus": [
+      "C:Orus",
+      "Şimşekler! Şimşekler!"
+    ],
+    "simsekler-leda": [
+      "C:Leda",
+      "Şimşekler! Şimşekler!"
+    ],
+    "simsekler-kore": [
+      "C:Kore",
+      "Şimşekler! Şimşekler!"
+    ],
+    "simsekler-aoede": [
+      "C:Aoede",
+      "Şimşekler! Şimşekler!"
+    ],
+    "simsekler-sadachbia": [
+      "C:Sadachbia",
+      "Şimşekler! Şimşekler!"
+    ],
+    "simsekler-despina": [
+      "C:Despina",
+      "Şimşekler! Şimşekler!"
+    ],
+    "simsekler-algieba": [
+      "C:Algieba",
+      "Şimşekler! Şimşekler!"
+    ],
+    "simsekler-umbriel": [
+      "C:Umbriel",
+      "Şimşekler! Şimşekler!"
+    ],
+    "simsekler-iapetus": [
+      "C:Iapetus",
+      "Şimşekler! Şimşekler!"
+    ]
+  }
+}
