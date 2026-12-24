@@ -14,15 +14,15 @@ S.s1 = { d: SG.d.s1, sfx: [[0, 'jen-futbol-full', 1.3], [12, 'tribun-fon', .25],
 S.s2 = { d: SG.d.s2, sfx: [[0, 'whistle', .7], [en(SG.s2, 1), 'tick', .5], [at(SG.s2, 2), 'ding', .6], [en(SG.s2, 3), 'tick', .5], [at(SG.s2, 4), 'ding', .6]],
   draw(t) { const s = SG.s2; tahta(t, 'ISINMA KOŞUSU · SAHANIN ÇEVRESİ'); miniPitch(PX0, PY0, PW0, PH0, { dims: true });
     const run = t < at(s, 2) ? 0 : (t - at(s, 2)) * .12; if (t > at(s, 2)) { runner(PX0, PY0, PW0, PH0, run, 'aras'); runner(PX0, PY0, PW0, PH0, run - .05, 'kenan'); }
-    if (t > at(s, 2)) bigEq('40 + 20 + 40 + 20 = 120 m', 640, 570, k01(t, at(s, 2) + .5, at(s, 2) + 1), '#facc15', 42);
-    if (t > at(s, 4)) bigEq('3 × 120 = 360 m', 640, 630, k01(t, at(s, 4) + .5, at(s, 4) + 1), '#86efac', 42);
+    if (t > at(s, 2)) bigEq('40 + 20 + 40 + 20 = 120 m', 640, 548, k01(t, at(s, 2) + .5, at(s, 2) + 1), '#facc15', 42);
+    if (t > at(s, 4)) bigEq('3 × 120 = 360 m', 640, 598, k01(t, at(s, 4) + .5, at(s, 4) + 1), '#86efac', 42);
     qBan(t, s, 1, 'Sahanın çevresi kaç metredir?', 120); qBan(t, s, 3, '3 tur koşunca kaç metre koşulur?', 120); tahtaKisi(t); son(t); } };
 S.s3 = { d: SG.d.s3, sfx: [[0, 'sy-fon-dusunme', .3], [en(SG.s3, 1), 'tick', .5], [at(SG.s3, 2), 'ding', .6], [at(SG.s3, 3), 'pop'], [en(SG.s3, 4), 'tick', .5], [at(SG.s3, 5), 'sy-zafer', .6]],
   draw(t) { const s = SG.s3; tahta(t, 'YENİ ÇİM · SAHANIN ALANI'); miniPitch(PX0, PY0, PW0, PH0, { dims: true });
     if (t > at(s, 5)) { const k = k01(t, at(s, 5), at(s, 5) + 3); unitGrid(PX0, PY0, 20, 10, 30, k, { cols: ['#4ade80', '#22c55e'], line: 'rgba(20,83,45,.6)' }); }
-    if (t > at(s, 2)) bigEq('40 × 20 = 800 m²', 640, 570, k01(t, at(s, 2) + .5, at(s, 2) + 1), '#facc15', 42);
+    if (t > at(s, 2)) bigEq('40 × 20 = 800 m²', 640, 548, k01(t, at(s, 2) + .5, at(s, 2) + 1), '#facc15', 42);
     if (t > at(s, 3)) { g.fillStyle = '#4ade80'; g.fillRect(1010, 300, 60, 60); g.strokeStyle = '#fff'; g.lineWidth = 3; g.strokeRect(1010, 300, 60, 60); txt('1 rulo', 1040, 280, 22, '#ffffff', F.heavy); txt('2 m × 2 m = 4 m²', 1040, 385, 20, '#fde68a', F.heavy); }
-    if (t > at(s, 5)) bigEq('800 ÷ 4 = 200 rulo', 640, 630, k01(t, at(s, 5) + .5, at(s, 5) + 1), '#86efac', 42);
+    if (t > at(s, 5)) bigEq('800 ÷ 4 = 200 rulo', 640, 598, k01(t, at(s, 5) + .5, at(s, 5) + 1), '#86efac', 42);
     qBan(t, s, 1, 'Sahanın alanı kaç m²dir?', 120); qBan(t, s, 4, 'Kaç rulo çim gerekir?', 120); tahtaKisi(t); son(t); } };
 S.s4 = { d: SG.d.s4, sfx: [[0, 'sy-fon-yayin', .3], [at(SG.s4, 1), 'sy-zafer', .5], [at(SG.s4, 2), 'sy-devam', 1.1]],
   draw(t) { const s = SG.s4; if (t >= at(s, 2)) return endCard(t, at(s, 2), "Mert'in Vlogu");

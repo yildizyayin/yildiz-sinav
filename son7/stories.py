@@ -1,0 +1,35 @@
+import json
+def ch(i, prompt, opts, correct, explain): return {"id": f"c{i}", "kind": "CHOICE", "prompt": prompt, "public": {"options": [{"key": k, "text": t} for k, t in zip("ABC", opts)]}, "answer": {"correct": correct}, "show": dict(zip("ABC", opts))[correct], "explain": explain}
+def num(i, prompt, v, unit, explain): return {"id": f"c{i}", "kind": "NUMBER", "prompt": prompt, "public": {"unit": unit}, "answer": {"numeric": {"value": v, "tolerance": 0}}, "show": f"{v} {unit}".strip(), "explain": explain}
+S = {
+ 'mat541': dict(slug='okul-bahcesi-citi', code='MAT.5.4.1', tarz='SINIF_MACERASI', title='ANUNEX Sınıfı: Okul Bahçesi Çiti',
+  summary="5-A, 24 metre çitle dikdörtgen bir sebze bahçesi yapıyor. Çevre uzunluğu bilinen dikdörtgenin kenar uzunluklarını bulup kenarları doğal sayı olan bütün bahçeleri listeliyorlar.",
+  cues=[num(1, "Çevresi 24 m olan dikdörtgende bir kısa ve bir uzun kenarın toplamı kaç metredir?", 12, "m", "Karşılıklı kenarlar eşit: 24 ÷ 2 = 12."), num(2, "Çevre 24 m, kısa kenar 4 m. Uzun kenar kaç metredir?", 8, "m", "12 − 4 = 8; 4 + 8 + 4 + 8 = 24."),
+        num(3, "Çevresi 24 m ve kenarları doğal sayı olan kaç farklı dikdörtgen bahçe vardır?", 6, "bahçe", "1-11, 2-10, 3-9, 4-8, 5-7, 6-6: altı bahçe."), num(4, "Uzun kenar kısa kenarın 2 katı, çevre 24 m. Kısa kenar kaç metredir?", 4, "m", "Kısa 4, uzun 8: 4 + 8 = 12, 12 × 2 = 24.")]),
+ 'mat542': dict(slug='mozaik-duvari', code='MAT.5.4.2', tarz='SINIF_MACERASI', title='ANUNEX Sınıfı: Mozaik Duvarı',
+  summary="Okul girişindeki duvar kare fayanslarla süsleniyor. Sınıf fayansları tek tek saymak yerine sıra ve sütunlarla birim kareleri sayıp dikdörtgenin alanını buluyor.",
+  cues=[num(1, "4 sırada altışar birim kare var. Bu dikdörtgen kaç birim kareden oluşur?", 24, "birim kare", "4 × 6 = 24."), num(2, "Mete'nin panosu 5 sıra, her sırada 7 fayans. Alanı kaç birim karedir?", 35, "birim kare", "5 × 7 = 35."),
+        ch(3, "3 × 8 ile 4 × 6 dikdörtgenlerinin alanları için hangisi doğrudur?", ["İkisinin alanı eşittir", "3 × 8 daha büyüktür", "4 × 6 daha büyüktür"], "A", "3 × 8 = 24, 4 × 6 = 24: şekil farklı, alan aynı."), num(4, "2 m'ye 3 m'lik duvara kaç tane 1 m²lik fayans gerekir?", 6, "fayans", "2 × 3 = 6.")]),
+ 'mat543': dict(slug='kitap-fuari-standi', code='MAT.5.4.3', tarz='SINIF_MACERASI', title='ANUNEX Sınıfı: Kitap Fuarı Standı',
+  summary="Kitap fuarı için 36 m²lik stant en az şeritle çevrilecek. Sınıf, alanı aynı olan dikdörtgenlerin çevresinin, çevresi aynı olanların da alanının değişebildiğini keşfediyor.",
+  cues=[num(1, "Alanı 36 m² olan 2 × 18 dikdörtgeninin çevresi kaç metredir?", 40, "m", "2 + 18 = 20; 20 × 2 = 40."), ch(2, "Alanı 36 m² olan dikdörtgenlerden hangisinin çevresi en kısadır?", ["1 × 36", "4 × 9", "6 × 6"], "C", "6 × 6 karenin çevresi 24 m ile en kısadır."),
+        num(3, "Çevresi 20 m, kısa kenarı 2 m olan dikdörtgenin alanı kaç m²dir?", 16, "m²", "Uzun kenar 8 m; 2 × 8 = 16."), ch(4, "Çevresi 20 m olan dikdörtgenlerden alanı en büyük olan hangisidir?", ["1 × 9", "2 × 8", "5 × 5"], "C", "5 × 5 = 25 m², en büyük alan.")]),
+ 'mat544': dict(slug='yeni-antrenman-sahasi', code='MAT.5.4.4', tarz='MAC_ANLATIMI', title='Şampiyonluk Yolu: Yeni Antrenman Sahası',
+  summary="Kartallar 40 m'ye 20 m'lik yeni antrenman sahasında. Isınma koşusu için çevreyi, yeni çim ruloları için alanı hesaplayarak problemleri çözüyorlar.",
+  cues=[num(1, "Uzun kenarı 40 m, kısa kenarı 20 m olan sahanın çevresi kaç metredir?", 120, "m", "40 + 20 + 40 + 20 = 120."), num(2, "Sahanın çevresinde 3 tur koşulursa kaç metre koşulur?", 360, "m", "3 × 120 = 360."),
+        num(3, "40 m'ye 20 m'lik sahanın alanı kaç m²dir?", 800, "m²", "40 × 20 = 800."), num(4, "800 m²lik sahaya 4 m²lik çim rulosundan kaç tane gerekir?", 200, "rulo", "800 ÷ 4 = 200.")]),
+ 'mat552': dict(slug='mertin-vlogu', code='MAT.5.5.2', tarz='MAC_ANLATIMI', title="Şampiyonluk Yolu: Mert'in Vlogu",
+  summary="Mert vlogunda derbiyi kendi verileriyle yorumluyor. Sınıf, tek bir veriye bakarak ve sadece bir gruba yapılan ankete dayanarak çıkarılan sonuçları tartışıyor.",
+  cues=[ch(1, "Hangi yorum verilerin tamamına dayanıyor?", ["Şimşekler daha çok şut attı, Kartallar daha çok isabetli şut attı", "Şimşekler daha çok şut attığı için daha iyi oynadı", "Kartallar hiç şut atmadı"], "A", "Tüm şutlar ve isabetli şutlar birlikte değerlendirilmeli."),
+        ch(2, "Anket sadece Şimşekler taraftarlarına yapıldı. Sonuç bütün okulun görüşünü gösterir mi?", ["Gösterir", "Göstermez, herkese sorulmalı", "Sadece Kartallar'ı gösterir"], "B", "Bir gruba yapılan anket bütün okulu temsil etmez."),
+        num(3, "Kartallar 16, Şimşekler 9 oy aldı. Aralarında kaç oy fark var?", 7, "oy", "16 − 9 = 7."), num(4, "Kartallar 16, Şimşekler 9, kararsız 5 kişi. Ankete kaç kişi katıldı?", 30, "kişi", "16 + 9 + 5 = 30.")]),
+ 'mat561': dict(slug='bilim-senligi', code='MAT.5.6.1', tarz='SINIF_MACERASI', title='ANUNEX Sınıfı: Bilim Şenliği',
+  summary="Bilim şenliğinde 5-A olasılık deneyleri yapıyor. İmkânsız olayların olasılığının 0, kesin olayların 1 olduğunu, eşit olası olayların olasılık doğrusunun ortasında yer aldığını keşfediyorlar.",
+  cues=[num(1, "Sadece kırmızı bilye olan kavanozdan mavi bilye çıkma olasılığı kaçtır?", 0, "", "Kavanozda mavi yok: imkânsız, olasılık 0."), num(2, "Aynı kavanozdan kırmızı bilye çıkma olasılığı kaçtır?", 1, "", "Hepsi kırmızı: kesin, olasılık 1."),
+        ch(3, "Madenî parayla yazı gelme olasılığı olasılık doğrusunda nerededir?", ["0'da", "Tam ortada (½)", "1'de"], "B", "Yazı ve tura eşit olası: ½."), ch(4, "Yarın sabah güneşin doğması nasıl bir olaydır?", ["İmkânsız", "Eşit olası", "Kesin"], "C", "Kesin olay: olasılığı 1.")]),
+ 'mat562': dict(slug='yil-sonu-piknigi', code='MAT.5.6.2', tarz='SINIF_MACERASI', title='ANUNEX Sınıfı: Yıl Sonu Pikniği',
+  summary="Yıl sonu pikniğinde sepette 7 elma suyu ve 3 ayran var. Sınıf olayları az olası ya da çok olası diye sınıflandırıyor ve olasılığı değiştiren durumları tartışıyor.",
+  cues=[ch(1, "7 elma suyu ve 3 ayran olan sepetten bakmadan alınca hangisinin gelmesi daha olasıdır?", ["Elma suyu", "Ayran", "İkisi eşit"], "A", "Elma suyu daha çok: 7 > 3."), ch(2, "O sepetten bakmadan ayran almak nasıl bir olaydır?", ["Az olası", "Çok olası", "İmkânsız"], "A", "3 ayran var: az olası ama imkânsız değil."),
+        ch(3, "Hava bütün gün güneşli. Piknikte yağmur yağması nasıl bir olaydır?", ["Az olası", "Çok olası", "Kesin"], "A", "Gökyüzü açık: yağmur az olası."), ch(4, "Hangi değişiklik ayranın gelmesini elma suyundan daha olası yapar?", ["Sepete 5 ayran eklemek", "Sepete 2 elma suyu eklemek", "Sepetten 1 ayran çıkarmak"], "A", "Ayran 8 olur; 8 > 7.")]),
+}
+json.dump(S, open('/home/claude/seri/son7/stories.json', 'w'), ensure_ascii=False, indent=1)

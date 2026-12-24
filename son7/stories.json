@@ -1,0 +1,623 @@
+{
+ "mat541": {
+  "slug": "okul-bahcesi-citi",
+  "code": "MAT.5.4.1",
+  "tarz": "SINIF_MACERASI",
+  "title": "ANUNEX Sınıfı: Okul Bahçesi Çiti",
+  "summary": "5-A, 24 metre çitle dikdörtgen bir sebze bahçesi yapıyor. Çevre uzunluğu bilinen dikdörtgenin kenar uzunluklarını bulup kenarları doğal sayı olan bütün bahçeleri listeliyorlar.",
+  "cues": [
+   {
+    "id": "c1",
+    "kind": "NUMBER",
+    "prompt": "Çevresi 24 m olan dikdörtgende bir kısa ve bir uzun kenarın toplamı kaç metredir?",
+    "public": {
+     "unit": "m"
+    },
+    "answer": {
+     "numeric": {
+      "value": 12,
+      "tolerance": 0
+     }
+    },
+    "show": "12 m",
+    "explain": "Karşılıklı kenarlar eşit: 24 ÷ 2 = 12."
+   },
+   {
+    "id": "c2",
+    "kind": "NUMBER",
+    "prompt": "Çevre 24 m, kısa kenar 4 m. Uzun kenar kaç metredir?",
+    "public": {
+     "unit": "m"
+    },
+    "answer": {
+     "numeric": {
+      "value": 8,
+      "tolerance": 0
+     }
+    },
+    "show": "8 m",
+    "explain": "12 − 4 = 8; 4 + 8 + 4 + 8 = 24."
+   },
+   {
+    "id": "c3",
+    "kind": "NUMBER",
+    "prompt": "Çevresi 24 m ve kenarları doğal sayı olan kaç farklı dikdörtgen bahçe vardır?",
+    "public": {
+     "unit": "bahçe"
+    },
+    "answer": {
+     "numeric": {
+      "value": 6,
+      "tolerance": 0
+     }
+    },
+    "show": "6 bahçe",
+    "explain": "1-11, 2-10, 3-9, 4-8, 5-7, 6-6: altı bahçe."
+   },
+   {
+    "id": "c4",
+    "kind": "NUMBER",
+    "prompt": "Uzun kenar kısa kenarın 2 katı, çevre 24 m. Kısa kenar kaç metredir?",
+    "public": {
+     "unit": "m"
+    },
+    "answer": {
+     "numeric": {
+      "value": 4,
+      "tolerance": 0
+     }
+    },
+    "show": "4 m",
+    "explain": "Kısa 4, uzun 8: 4 + 8 = 12, 12 × 2 = 24."
+   }
+  ]
+ },
+ "mat542": {
+  "slug": "mozaik-duvari",
+  "code": "MAT.5.4.2",
+  "tarz": "SINIF_MACERASI",
+  "title": "ANUNEX Sınıfı: Mozaik Duvarı",
+  "summary": "Okul girişindeki duvar kare fayanslarla süsleniyor. Sınıf fayansları tek tek saymak yerine sıra ve sütunlarla birim kareleri sayıp dikdörtgenin alanını buluyor.",
+  "cues": [
+   {
+    "id": "c1",
+    "kind": "NUMBER",
+    "prompt": "4 sırada altışar birim kare var. Bu dikdörtgen kaç birim kareden oluşur?",
+    "public": {
+     "unit": "birim kare"
+    },
+    "answer": {
+     "numeric": {
+      "value": 24,
+      "tolerance": 0
+     }
+    },
+    "show": "24 birim kare",
+    "explain": "4 × 6 = 24."
+   },
+   {
+    "id": "c2",
+    "kind": "NUMBER",
+    "prompt": "Mete'nin panosu 5 sıra, her sırada 7 fayans. Alanı kaç birim karedir?",
+    "public": {
+     "unit": "birim kare"
+    },
+    "answer": {
+     "numeric": {
+      "value": 35,
+      "tolerance": 0
+     }
+    },
+    "show": "35 birim kare",
+    "explain": "5 × 7 = 35."
+   },
+   {
+    "id": "c3",
+    "kind": "CHOICE",
+    "prompt": "3 × 8 ile 4 × 6 dikdörtgenlerinin alanları için hangisi doğrudur?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "İkisinin alanı eşittir"
+      },
+      {
+       "key": "B",
+       "text": "3 × 8 daha büyüktür"
+      },
+      {
+       "key": "C",
+       "text": "4 × 6 daha büyüktür"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "A"
+    },
+    "show": "İkisinin alanı eşittir",
+    "explain": "3 × 8 = 24, 4 × 6 = 24: şekil farklı, alan aynı."
+   },
+   {
+    "id": "c4",
+    "kind": "NUMBER",
+    "prompt": "2 m'ye 3 m'lik duvara kaç tane 1 m²lik fayans gerekir?",
+    "public": {
+     "unit": "fayans"
+    },
+    "answer": {
+     "numeric": {
+      "value": 6,
+      "tolerance": 0
+     }
+    },
+    "show": "6 fayans",
+    "explain": "2 × 3 = 6."
+   }
+  ]
+ },
+ "mat543": {
+  "slug": "kitap-fuari-standi",
+  "code": "MAT.5.4.3",
+  "tarz": "SINIF_MACERASI",
+  "title": "ANUNEX Sınıfı: Kitap Fuarı Standı",
+  "summary": "Kitap fuarı için 36 m²lik stant en az şeritle çevrilecek. Sınıf, alanı aynı olan dikdörtgenlerin çevresinin, çevresi aynı olanların da alanının değişebildiğini keşfediyor.",
+  "cues": [
+   {
+    "id": "c1",
+    "kind": "NUMBER",
+    "prompt": "Alanı 36 m² olan 2 × 18 dikdörtgeninin çevresi kaç metredir?",
+    "public": {
+     "unit": "m"
+    },
+    "answer": {
+     "numeric": {
+      "value": 40,
+      "tolerance": 0
+     }
+    },
+    "show": "40 m",
+    "explain": "2 + 18 = 20; 20 × 2 = 40."
+   },
+   {
+    "id": "c2",
+    "kind": "CHOICE",
+    "prompt": "Alanı 36 m² olan dikdörtgenlerden hangisinin çevresi en kısadır?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "1 × 36"
+      },
+      {
+       "key": "B",
+       "text": "4 × 9"
+      },
+      {
+       "key": "C",
+       "text": "6 × 6"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "C"
+    },
+    "show": "6 × 6",
+    "explain": "6 × 6 karenin çevresi 24 m ile en kısadır."
+   },
+   {
+    "id": "c3",
+    "kind": "NUMBER",
+    "prompt": "Çevresi 20 m, kısa kenarı 2 m olan dikdörtgenin alanı kaç m²dir?",
+    "public": {
+     "unit": "m²"
+    },
+    "answer": {
+     "numeric": {
+      "value": 16,
+      "tolerance": 0
+     }
+    },
+    "show": "16 m²",
+    "explain": "Uzun kenar 8 m; 2 × 8 = 16."
+   },
+   {
+    "id": "c4",
+    "kind": "CHOICE",
+    "prompt": "Çevresi 20 m olan dikdörtgenlerden alanı en büyük olan hangisidir?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "1 × 9"
+      },
+      {
+       "key": "B",
+       "text": "2 × 8"
+      },
+      {
+       "key": "C",
+       "text": "5 × 5"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "C"
+    },
+    "show": "5 × 5",
+    "explain": "5 × 5 = 25 m², en büyük alan."
+   }
+  ]
+ },
+ "mat544": {
+  "slug": "yeni-antrenman-sahasi",
+  "code": "MAT.5.4.4",
+  "tarz": "MAC_ANLATIMI",
+  "title": "Şampiyonluk Yolu: Yeni Antrenman Sahası",
+  "summary": "Kartallar 40 m'ye 20 m'lik yeni antrenman sahasında. Isınma koşusu için çevreyi, yeni çim ruloları için alanı hesaplayarak problemleri çözüyorlar.",
+  "cues": [
+   {
+    "id": "c1",
+    "kind": "NUMBER",
+    "prompt": "Uzun kenarı 40 m, kısa kenarı 20 m olan sahanın çevresi kaç metredir?",
+    "public": {
+     "unit": "m"
+    },
+    "answer": {
+     "numeric": {
+      "value": 120,
+      "tolerance": 0
+     }
+    },
+    "show": "120 m",
+    "explain": "40 + 20 + 40 + 20 = 120."
+   },
+   {
+    "id": "c2",
+    "kind": "NUMBER",
+    "prompt": "Sahanın çevresinde 3 tur koşulursa kaç metre koşulur?",
+    "public": {
+     "unit": "m"
+    },
+    "answer": {
+     "numeric": {
+      "value": 360,
+      "tolerance": 0
+     }
+    },
+    "show": "360 m",
+    "explain": "3 × 120 = 360."
+   },
+   {
+    "id": "c3",
+    "kind": "NUMBER",
+    "prompt": "40 m'ye 20 m'lik sahanın alanı kaç m²dir?",
+    "public": {
+     "unit": "m²"
+    },
+    "answer": {
+     "numeric": {
+      "value": 800,
+      "tolerance": 0
+     }
+    },
+    "show": "800 m²",
+    "explain": "40 × 20 = 800."
+   },
+   {
+    "id": "c4",
+    "kind": "NUMBER",
+    "prompt": "800 m²lik sahaya 4 m²lik çim rulosundan kaç tane gerekir?",
+    "public": {
+     "unit": "rulo"
+    },
+    "answer": {
+     "numeric": {
+      "value": 200,
+      "tolerance": 0
+     }
+    },
+    "show": "200 rulo",
+    "explain": "800 ÷ 4 = 200."
+   }
+  ]
+ },
+ "mat552": {
+  "slug": "mertin-vlogu",
+  "code": "MAT.5.5.2",
+  "tarz": "MAC_ANLATIMI",
+  "title": "Şampiyonluk Yolu: Mert'in Vlogu",
+  "summary": "Mert vlogunda derbiyi kendi verileriyle yorumluyor. Sınıf, tek bir veriye bakarak ve sadece bir gruba yapılan ankete dayanarak çıkarılan sonuçları tartışıyor.",
+  "cues": [
+   {
+    "id": "c1",
+    "kind": "CHOICE",
+    "prompt": "Hangi yorum verilerin tamamına dayanıyor?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Şimşekler daha çok şut attı, Kartallar daha çok isabetli şut attı"
+      },
+      {
+       "key": "B",
+       "text": "Şimşekler daha çok şut attığı için daha iyi oynadı"
+      },
+      {
+       "key": "C",
+       "text": "Kartallar hiç şut atmadı"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "A"
+    },
+    "show": "Şimşekler daha çok şut attı, Kartallar daha çok isabetli şut attı",
+    "explain": "Tüm şutlar ve isabetli şutlar birlikte değerlendirilmeli."
+   },
+   {
+    "id": "c2",
+    "kind": "CHOICE",
+    "prompt": "Anket sadece Şimşekler taraftarlarına yapıldı. Sonuç bütün okulun görüşünü gösterir mi?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Gösterir"
+      },
+      {
+       "key": "B",
+       "text": "Göstermez, herkese sorulmalı"
+      },
+      {
+       "key": "C",
+       "text": "Sadece Kartallar'ı gösterir"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "B"
+    },
+    "show": "Göstermez, herkese sorulmalı",
+    "explain": "Bir gruba yapılan anket bütün okulu temsil etmez."
+   },
+   {
+    "id": "c3",
+    "kind": "NUMBER",
+    "prompt": "Kartallar 16, Şimşekler 9 oy aldı. Aralarında kaç oy fark var?",
+    "public": {
+     "unit": "oy"
+    },
+    "answer": {
+     "numeric": {
+      "value": 7,
+      "tolerance": 0
+     }
+    },
+    "show": "7 oy",
+    "explain": "16 − 9 = 7."
+   },
+   {
+    "id": "c4",
+    "kind": "NUMBER",
+    "prompt": "Kartallar 16, Şimşekler 9, kararsız 5 kişi. Ankete kaç kişi katıldı?",
+    "public": {
+     "unit": "kişi"
+    },
+    "answer": {
+     "numeric": {
+      "value": 30,
+      "tolerance": 0
+     }
+    },
+    "show": "30 kişi",
+    "explain": "16 + 9 + 5 = 30."
+   }
+  ]
+ },
+ "mat561": {
+  "slug": "bilim-senligi",
+  "code": "MAT.5.6.1",
+  "tarz": "SINIF_MACERASI",
+  "title": "ANUNEX Sınıfı: Bilim Şenliği",
+  "summary": "Bilim şenliğinde 5-A olasılık deneyleri yapıyor. İmkânsız olayların olasılığının 0, kesin olayların 1 olduğunu, eşit olası olayların olasılık doğrusunun ortasında yer aldığını keşfediyorlar.",
+  "cues": [
+   {
+    "id": "c1",
+    "kind": "NUMBER",
+    "prompt": "Sadece kırmızı bilye olan kavanozdan mavi bilye çıkma olasılığı kaçtır?",
+    "public": {
+     "unit": ""
+    },
+    "answer": {
+     "numeric": {
+      "value": 0,
+      "tolerance": 0
+     }
+    },
+    "show": "0",
+    "explain": "Kavanozda mavi yok: imkânsız, olasılık 0."
+   },
+   {
+    "id": "c2",
+    "kind": "NUMBER",
+    "prompt": "Aynı kavanozdan kırmızı bilye çıkma olasılığı kaçtır?",
+    "public": {
+     "unit": ""
+    },
+    "answer": {
+     "numeric": {
+      "value": 1,
+      "tolerance": 0
+     }
+    },
+    "show": "1",
+    "explain": "Hepsi kırmızı: kesin, olasılık 1."
+   },
+   {
+    "id": "c3",
+    "kind": "CHOICE",
+    "prompt": "Madenî parayla yazı gelme olasılığı olasılık doğrusunda nerededir?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "0'da"
+      },
+      {
+       "key": "B",
+       "text": "Tam ortada (½)"
+      },
+      {
+       "key": "C",
+       "text": "1'de"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "B"
+    },
+    "show": "Tam ortada (½)",
+    "explain": "Yazı ve tura eşit olası: ½."
+   },
+   {
+    "id": "c4",
+    "kind": "CHOICE",
+    "prompt": "Yarın sabah güneşin doğması nasıl bir olaydır?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "İmkânsız"
+      },
+      {
+       "key": "B",
+       "text": "Eşit olası"
+      },
+      {
+       "key": "C",
+       "text": "Kesin"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "C"
+    },
+    "show": "Kesin",
+    "explain": "Kesin olay: olasılığı 1."
+   }
+  ]
+ },
+ "mat562": {
+  "slug": "yil-sonu-piknigi",
+  "code": "MAT.5.6.2",
+  "tarz": "SINIF_MACERASI",
+  "title": "ANUNEX Sınıfı: Yıl Sonu Pikniği",
+  "summary": "Yıl sonu pikniğinde sepette 7 elma suyu ve 3 ayran var. Sınıf olayları az olası ya da çok olası diye sınıflandırıyor ve olasılığı değiştiren durumları tartışıyor.",
+  "cues": [
+   {
+    "id": "c1",
+    "kind": "CHOICE",
+    "prompt": "7 elma suyu ve 3 ayran olan sepetten bakmadan alınca hangisinin gelmesi daha olasıdır?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Elma suyu"
+      },
+      {
+       "key": "B",
+       "text": "Ayran"
+      },
+      {
+       "key": "C",
+       "text": "İkisi eşit"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "A"
+    },
+    "show": "Elma suyu",
+    "explain": "Elma suyu daha çok: 7 > 3."
+   },
+   {
+    "id": "c2",
+    "kind": "CHOICE",
+    "prompt": "O sepetten bakmadan ayran almak nasıl bir olaydır?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Az olası"
+      },
+      {
+       "key": "B",
+       "text": "Çok olası"
+      },
+      {
+       "key": "C",
+       "text": "İmkânsız"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "A"
+    },
+    "show": "Az olası",
+    "explain": "3 ayran var: az olası ama imkânsız değil."
+   },
+   {
+    "id": "c3",
+    "kind": "CHOICE",
+    "prompt": "Hava bütün gün güneşli. Piknikte yağmur yağması nasıl bir olaydır?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Az olası"
+      },
+      {
+       "key": "B",
+       "text": "Çok olası"
+      },
+      {
+       "key": "C",
+       "text": "Kesin"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "A"
+    },
+    "show": "Az olası",
+    "explain": "Gökyüzü açık: yağmur az olası."
+   },
+   {
+    "id": "c4",
+    "kind": "CHOICE",
+    "prompt": "Hangi değişiklik ayranın gelmesini elma suyundan daha olası yapar?",
+    "public": {
+     "options": [
+      {
+       "key": "A",
+       "text": "Sepete 5 ayran eklemek"
+      },
+      {
+       "key": "B",
+       "text": "Sepete 2 elma suyu eklemek"
+      },
+      {
+       "key": "C",
+       "text": "Sepetten 1 ayran çıkarmak"
+      }
+     ]
+    },
+    "answer": {
+     "correct": "A"
+    },
+    "show": "Sepete 5 ayran eklemek",
+    "explain": "Ayran 8 olur; 8 > 7."
+   }
+  ]
+ }
+}

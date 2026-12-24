@@ -15,17 +15,17 @@ S.s2 = { d: SG.d.s2, sfx: [[0, 'chalk', .5], [en(SG.s2, 1), 'tick', .5], [at(SG.
   draw(t) { const s = SG.s2; tahta(t, "NİBİRU HOCA'NIN TAHTASI · SEPET");
     for (let i = 0; i < 7; i++) juice(360 + i * 70, 220, 1.1, 'e'); for (let i = 0; i < 3; i++) juice(360 + i * 70, 360, 1.1, 'a'); txt('7', 900, 200, 50, '#86efac', F.disp); txt('3', 900, 340, 50, '#7dd3fc', F.disp);
     if (t > at(s, 2)) { g.strokeStyle = '#facc15'; g.lineWidth = 5; rr(320, 130, 520, 110, 14); g.stroke(); txt('DAHA OLASI', 1000, 200, 28, '#facc15', F.disp, 'center', eOut(k01(t, at(s, 2) + .3, at(s, 2) + .7))); }
-    if (t > at(s, 4)) probLine(320, 960, 520, [[.3, 'AYRAN', '#7dd3fc', k01(t, at(s, 4) + .5, at(s, 4) + .9)], [.7, 'ELMA SUYU', '#86efac', k01(t, at(s, 4) + 1, at(s, 4) + 1.4)]], eOut(k01(t, at(s, 4), at(s, 4) + .5)));
+    if (t > at(s, 4)) probLine(320, 960, 490, [[.3, 'AYRAN', '#7dd3fc', k01(t, at(s, 4) + .5, at(s, 4) + .9)], [.7, 'ELMA SUYU', '#86efac', k01(t, at(s, 4) + 1, at(s, 4) + 1.4)]], eOut(k01(t, at(s, 4), at(s, 4) + .5)));
     qBan(t, s, 1, 'Bakmadan alınca hangisinin gelmesi daha olası?', 470); qBan(t, s, 3, 'Ayran almak az olası mı, çok olası mı?', 470); tahtaKisi(t); son(t); } };
 S.s3 = { d: SG.d.s3, sfx: [[0, 'sy-fon-yayin', .3], [en(SG.s3, 1), 'tick', .5], [at(SG.s3, 2), 'ding', .6]],
   draw(t) { const s = SG.s3;
-    if (t < at(s, 2)) { picnicBg(t); g.fillStyle = 'rgba(6,10,30,.88)'; rr(760, 150, 360, 200, 20); g.fill(); txt('HAVA DURUMU', 940, 190, 26, '#7dd3fc', F.disp); txt('☀', 860, 270, 70, '#fde047', F.disp); txt('BÜTÜN GÜN', 1010, 250, 22, '#ffffff', F.heavy); txt('GÜNEŞLİ', 1010, 290, 30, '#fde047', F.heavy); qBan(t, s, 1, 'Piknikte yağmur yağması az olası mı, çok olası mı?', 480); konusan(t, 'T'); }
+    if (t < at(s, 2)) { picnicBg(t); g.fillStyle = 'rgba(6,10,30,.88)'; rr(760, 150, 360, 200, 20); g.fill(); txt('HAVA DURUMU', 940, 190, 26, '#7dd3fc', F.disp); txt('☀', 860, 270, 70, '#fde047', F.disp); txt('BÜTÜN GÜN', 1010, 250, 22, '#ffffff', F.heavy); txt('GÜNEŞLİ', 1010, 290, 30, '#fde047', F.heavy); qBan(t, s, 1, 'Piknikte yağmur yağması az olası mı, çok olası mı?', 420); konusan(t, 'T'); }
     else { tahta(t, 'OLASILIK DOĞRUSU'); probLine(300, 980, 280, [[.08, 'YAĞMUR', '#93c5fd', k01(t, at(s, 2) + .4, at(s, 2) + .8)], [.3, 'AYRAN', '#7dd3fc', 1], [.7, 'ELMA SUYU', '#86efac', 1]]); if (t > at(s, 3)) { basket(640, 580, 7, 3); txt('+ AYRAN?', 900, 560, 34, '#facc15', F.disp); } tahtaKisi(t); }
     son(t); } };
 S.s4 = { d: SG.d.s4, sfx: [[0, 'chalk', .5], [en(SG.s4, 0), 'tick', .5], [at(SG.s4, 1), 'pop'], [at(SG.s4, 1) + .4, 'pop'], [at(SG.s4, 1) + .8, 'pop'], [at(SG.s4, 2), 'sy-zafer', .7], [at(SG.s4, 3), 'cheer', .5]],
   draw(t) { const s = SG.s4;
     if (t < at(s, 2)) { tahta(t, "NİBİRU HOCA'NIN TAHTASI · SEPET"); const add = t > at(s, 1) ? Math.floor(k01(t, at(s, 1) + .3, at(s, 1) + 2) * 5) : 0; for (let i = 0; i < 7; i++) juice(330 + i * 62, 230, 1, 'e'); for (let i = 0; i < 3 + add; i++) juice(330 + i * 62, 380, 1, 'a');
-      txt('7', 900, 210, 50, '#86efac', F.disp); txt(String(3 + add), 900, 360, 50, '#7dd3fc', F.disp); if (add >= 5) bigEq('8 > 7', 640, 520, k01(t, at(s, 1) + 2.2, at(s, 1) + 2.6), '#facc15', 60);
+      txt('7', 900, 210, 50, '#86efac', F.disp); txt(String(3 + add), 900, 360, 50, '#7dd3fc', F.disp); if (add >= 5) bigEq('8 > 7', 640, 510, k01(t, at(s, 1) + 2.2, at(s, 1) + 2.6), '#facc15', 60);
       qBan(t, s, 0, 'Hangi değişiklik ayranı daha olası yapar?', 520); tahtaKisi(t); }
     else { picnicBg(t); basket(560, 600, 7, 8); confetti(t, at(s, 2), 640, 150, 160); const k = eBack(k01(t, at(s, 3), at(s, 3) + .6)); if (k > 0) { g.save(); g.translate(640, 200); g.scale(k, k); txt('İYİ TATİLLER 5-A!', 0, 0, 80, '#ffffff', F.disp, 'center', 1, { stroke: '#e11d48', sw: 12 }); txt('EYLÜLDE GÖRÜŞÜRÜZ', 0, 80, 34, '#1e3a8a', F.disp); g.restore(); } konusan(t, t < at(s, 3) ? 'D' : 'O'); }
     son(t); } };

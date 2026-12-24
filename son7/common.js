@@ -55,3 +55,8 @@ const FC = { A: ['ali', 'ALİ', '#f97316'], B: ['aras', 'BULUT', '#dc2626'], M: 
 function tahtaKisi(t) { bust('nibiru', 150, 800, .8, { arms: 'point', look: [.6, -.2], expr: 'happy' }); const w = window.CAP && window.CAP.who; if (w && FC[w]) facecam(FC[w][0], 1170, 150, 80, { name: FC[w][1], ring: FC[w][2], talk: true }); kuantum(1180, 650, .5, t); }
 function qBan(t, sg, i, s, y = 640) { if (t > en(sg, i) - .1 && t < en(sg, i) + 2.3) bannerQ(t, en(sg, i), s, 640, y); }
 function son(t) { fade(1 - k01(t, 0, .3)); vignette(.25); caption('tv'); }
+// compact caption low on the screen, so board content above y≈610 stays visible (son 7 bölüm)
+caption = function (style = 'tv') { const cap = window.CAP; if (!cap || cap.caption === false) return; const T = window.TNOW || 0; const k = clamp(Math.min((T - cap.a + .05) / .18, (cap.b + .2 - T) / .2)); if (k <= 0) return;
+  const [name, col] = WHO[cap.who] || ['', '#fff']; const lines = wrap(cap.text, 940, 24, F.med); const h = 22 + lines.length * 30, y = H - 12 - h; g.save(); g.globalAlpha = k; g.translate(0, (1 - k) * 10);
+  g.fillStyle = 'rgba(6,10,30,.8)'; rr(W / 2 - 500, y, 1000, h, 14); g.fill(); g.strokeStyle = rgba(col, .9); g.lineWidth = 2; g.stroke(); g.fillStyle = col; rr(W / 2 - 500 + 16, y - 13, tw(name.toLocaleUpperCase('tr-TR'), 15, F.heavy) + 22, 24, 12); g.fill(); txt(name.toLocaleUpperCase('tr-TR'), W / 2 - 500 + 27, y - 1, 15, '#0b0b1a', F.heavy, 'left');
+  lines.forEach((l, i) => txt(l, W / 2, y + 26 + i * 30, 24, '#ffffff', F.med)); g.restore(); };
