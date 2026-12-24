@@ -1,0 +1,127 @@
+{
+ "id": "vstory_mat524_robot_yarismasi",
+ "outcomeCode": "MAT.5.2.4",
+ "gradeLevel": 5,
+ "tarz": "SINIF_MACERASI",
+ "title": "ANUNEX Sınıfı: Robot Yarışması",
+ "summary": "Defne'nin robotu okul robot yarışmasında. Sınıf, algoritmanın sırayla izlenen adımlar olduğunu, adımların sırası değişince sonucun değiştiğini, bölmenin art arda çıkarma olduğunu ve bir algoritmanın tersten çözülebildiğini keşfediyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-24",
+  "not": "kalan işleri sırayla yap"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Nibiru Hoca, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Robot Yarışması",
+    "media": "/video-hikaye/mat524/s1.mp4",
+    "poster": "/video-hikaye/mat524/s1.jpg",
+    "duration": 110.7,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 32.6,
+      "rewindTo": 23.5,
+      "kind": "NUMBER",
+      "prompt": "Robotun algoritması: sayıyı al, 2 ile çarp, sonra 5 ekle. Kutuda 7 yazıyor. Robot hangi sayıyı söyler?",
+      "public": {
+       "unit": ""
+      },
+      "answer": {
+       "numeric": {
+        "value": 19,
+        "tolerance": 0
+       }
+      },
+      "show": "19",
+      "explain": "7 × 2 = 14, sonra 14 + 5 = 19."
+     },
+     {
+      "id": "c2",
+      "at": 49.4,
+      "rewindTo": 35.5,
+      "kind": "CHOICE",
+      "prompt": "Ali adımların yerini değiştirince robot 19 yerine 24 dedi. Bunun nedeni nedir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Adımların sırası değişti; önce 5 eklenince sonuç değişti"
+        },
+        {
+         "key": "B",
+         "text": "Robot bozuldu"
+        },
+        {
+         "key": "C",
+         "text": "Kutudaki sayı değişti"
+        },
+        {
+         "key": "D",
+         "text": "Çarpma her zaman toplamadan önce yapılmaz"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Adımların sırası değişti; önce 5 eklenince sonuç değişti",
+      "explain": "Algoritmada adımların sırası önemlidir: (7 + 5) × 2 = 24, ama 7 × 2 + 5 = 19."
+     },
+     {
+      "id": "c3",
+      "at": 64.2,
+      "rewindTo": 55.5,
+      "kind": "NUMBER",
+      "prompt": "18'den 3'ü sıfıra ulaşana kadar çıkardık. Kaç kez çıkardık?",
+      "public": {
+       "unit": "kez"
+      },
+      "answer": {
+       "numeric": {
+        "value": 6,
+        "tolerance": 0
+       }
+      },
+      "show": "6 kez",
+      "explain": "18 − 3 − 3 − 3 − 3 − 3 − 3 = 0: altı kez. Yani 18 ÷ 3 = 6."
+     },
+     {
+      "id": "c4",
+      "at": 86.7,
+      "rewindTo": 79.6,
+      "kind": "NUMBER",
+      "prompt": "Bir sayıyı al, 3 ile çarp, 4 çıkar. Sonuç 23 ise başta hangi sayı vardı?",
+      "public": {
+       "unit": ""
+      },
+      "answer": {
+       "numeric": {
+        "value": 9,
+        "tolerance": 0
+       }
+      },
+      "show": "9",
+      "explain": "Tersten gideriz: 23 + 4 = 27, 27 ÷ 3 = 9. Kontrol: 9 × 3 − 4 = 23."
+     }
+    ]
+   }
+  },
+  "reactions": {
+   "right": [
+    "/video-hikaye/nibiru/right1.mp3",
+    "/video-hikaye/nibiru/right2.mp3",
+    "/video-hikaye/nibiru/right3.mp3"
+   ],
+   "second": "/video-hikaye/nibiru/second.mp3",
+   "wrong": "/video-hikaye/nibiru/wrong.mp3",
+   "reveal": "/video-hikaye/nibiru/reveal.mp3",
+   "end": "/video-hikaye/nibiru/end.mp3"
+  }
+ }
+}
