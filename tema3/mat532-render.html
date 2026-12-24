@@ -2181,6 +2181,8 @@ function iletki(x, y, R, o = {}) { // protractor, centre at (x,y), base on +x ax
   g.fillStyle = '#0369a1'; g.beginPath(); g.arc(0, 0, 6, 0, 7); g.fill(); g.restore(); }
 function angleRays(x, y, deg, L, k = 1, col = '#f8fafc') { chalk([[x + L, y], [x, y]], 1, { col, w: 6 }); const a = -deg * Math.PI / 180; chalk([[x, y], [x + Math.cos(a) * L, y + Math.sin(a) * L]], k, { col, w: 6 });
   if (k >= 1) { g.strokeStyle = '#facc15'; g.lineWidth = 4; g.beginPath(); g.arc(x, y, 50, a, 0); g.stroke(); } }
+
+function boardBg(t) { classroom(t, { boardText: ' ' }); g.fillStyle = '#14532d'; rr(140, 90, 1000, 470, 16); g.fill(); g.strokeStyle = '#a16207'; g.lineWidth = 10; g.stroke(); }
 // ================= MAT.5.3.2 — Çizim Sergisi =================
 EP_TITLE = 'ÇİZİM SERGİSİ';
 function easel(x, y, w, h, draw, k = 1) { if (k <= 0) return; g.save(); g.translate(x, y); g.scale(k, k); g.strokeStyle = '#92400e'; g.lineWidth = 10; g.beginPath(); g.moveTo(-w * .35, h * .5); g.lineTo(-w * .45, h * .5 + 160); g.moveTo(w * .35, h * .5); g.lineTo(w * .45, h * .5 + 160); g.moveTo(0, -h * .5); g.lineTo(0, h * .5 + 160); g.stroke();
