@@ -79,8 +79,11 @@ async function plan(env: Env, body: Body) {
       WHERE o.code=? AND cv.academic_year=? AND cv.verified=1 AND o.official=1 AND o.active=1`).bind(code, PACKAGE_ACADEMIC_YEAR));
     const same = found.filter((o) => Number(o.grade_level) === grade);
     if (!same.length) outcomeError = `${code} doğrulanmış ${PACKAGE_ACADEMIC_YEAR} resmî ${grade}. sınıf kazanımları arasında yok; bu kazanımın soruları bekletilir.`;
-    else if (same.length > 1) outcomeError = `${code} birden fazla kazanıma karşılık geliyor; elle eşleştirilmeli.`;
-    else outcome = same[0];
+    // Türkçe (owner, 25 Dec 2026): Maarif lists the same Türkçe outcome under several themes, so one official code can sit
+    // in more than one verified curriculum version of the same subject and grade. Those rows are one outcome: the
+    // question links to every one of them. Rows of different subjects are still a real ambiguity and stay held.
+    else if (same.length > 1 && !same.every((o) => o.subject_id === same[0].subject_id)) outcomeError = `${code} birden fazla kazanıma karşılık geliyor; elle eşleştirilmeli.`;
+    else outcome = { ...same[0], alsoIds: same.slice(1).map((o) => o.id) };
   }
   const topicErrors: string[] = [];
   const topic = media(body.outcome?.topic, 'Konu videosu', topicErrors);
@@ -151,6 +154,7 @@ async function commit(env: Env, user: AuthUser, p: Awaited<ReturnType<typeof pla
       SELECT ?,'PLATFORM',?,?,?,?,'MULTIPLE_CHOICE',?,4,?,?,?,?,?,?,'REVIEW',?,'AI_GENERATED' WHERE NOT EXISTS(SELECT 1 FROM content_package_items WHERE external_id=?)`)
       .bind(qid, PACKAGE_ACADEMIC_YEAR, p.grade, o.subject_id, o.topic || null, r.difficulty, r.stem, JSON.stringify(r.options), r.answer, r.solution, `${p.sourceLabel} · ${r.id}`.slice(0, 120), p.copyright, user.id, r.id));
     stmts.push(env.DB.prepare(`INSERT INTO question_learning_links(question_id,node_id) SELECT ?,? WHERE EXISTS(SELECT 1 FROM question_bank WHERE id=?)`).bind(qid, `ln_${o.id}`, qid));
+    for (const extra of (o.alsoIds || []) as string[]) stmts.push(env.DB.prepare(`INSERT OR IGNORE INTO question_learning_links(question_id,node_id) SELECT ?,? WHERE EXISTS(SELECT 1 FROM question_bank WHERE id=?) AND EXISTS(SELECT 1 FROM learning_nodes WHERE id=?)`).bind(qid, `ln_${extra}`, qid, `ln_${extra}`));
     const asset = (type: string, placement: string, m: Media, mime: string, alt: string | null) => env.DB.prepare(`INSERT INTO question_assets(id,question_id,asset_type,r2_key,external_url,title,approved,placement,option_label,sort_order,alt_text,mime_type,rights_status,byte_sha256,byte_size,sealed_at)
       SELECT ?,?,?,?,NULL,NULL,1,?,NULL,0,?,?,'VERIFIED',?,?,CURRENT_TIMESTAMP WHERE EXISTS(SELECT 1 FROM question_bank WHERE id=?)`).bind(uuid('qa'), qid, type, mediaKey(m.sha256), placement, alt, mime, m.sha256, m.bytes, qid);
     if (r.image) stmts.push(asset('IMAGE', 'STEM', r.image, 'image/jpeg', r.image.alt));
