@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:AN;src:url(rx-anton.ttf)}body{margin:0}</style></head><body><canvas id="c" width="1600" height="1000"></canvas>
+<script src="head.js"></script><script>
+const c = document.getElementById('c'), g = c.getContext('2d'); const bg = g.createLinearGradient(0, 0, 0, 1000); bg.addColorStop(0, '#1b2440'); bg.addColorStop(1, '#0d1222'); g.fillStyle = bg; g.fillRect(0, 0, 1600, 1000);
+const KJ = ['#c81e1e', '#1e2f6b'], SJ = ['#7cc4f0', null];
+const row = (y, who, list, jer, name) => { g.font = '40px AN'; g.fillStyle = '#ffd166'; g.textAlign = 'left'; g.fillText(name, 30, y - 135); list.forEach((ex, i) => { g.save(); g.beginPath(); g.rect(60 + i * 300, y - 175, 300, 330); g.clip(); animeHead(g, 210 + i * 300, y - 10, 200, who, ex, { jersey: jer }); g.restore(); g.font = '22px AN'; g.fillStyle = '#e2e8f0'; g.textAlign = 'center'; g.fillText(ex.toUpperCase(), 210 + i * 300, y + 172); }); };
+document.fonts.load('30px AN').then(() => { row(205, 'bulut', ['kararli', 'saskin', 'aci', 'sevinc', 'dusunceli'], KJ, 'BULUT · 10'); row(535, 'kenan', ['kararli', 'bagir', 'sevinc', 'dusunceli', 'saskin'], KJ, 'KENAN · 9'); row(865, 'mert', ['alayci', 'kararli', 'saskin', 'aci', 'sevinc'], SJ, 'MERT · 8'); window.done = true; });
+</script></body></html>

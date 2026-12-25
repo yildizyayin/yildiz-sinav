@@ -1,0 +1,2 @@
+const { chromium } = require('/home/claude/seri/tema3/node_modules/playwright'); const path = require('path');
+(async () => { const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1600, height: 1000 } }); p.on('pageerror', (e) => console.log('ERR', e.message)); await p.goto('file://' + path.join(__dirname, process.argv[2])); await p.waitForFunction(() => window.done); await p.screenshot({ path: process.argv[3] }); await b.close(); })();
