@@ -1,0 +1,94 @@
+{
+ "id": "vstory_tur5_sitkom17_ayda_ziplamak",
+ "outcomeCode": "T.D.5.15",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "5-A'da Bir Gün 17: Ay'da Zıplamak",
+ "summary": "Kaan bilim köşesinde Ay'ı anlatıyor. 5-A tanımlama, karşılaştırma, sayısal veri ve örneklemeyi ayırt ediyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-25",
+  "not": "türkçeleride bitirelim"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Ay'da Zıplamak",
+    "media": "/video-hikaye/tur-sitkom17/s1.mp4",
+    "poster": "/video-hikaye/tur-sitkom17/s1.jpg",
+    "duration": 77.83,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 49.22,
+      "rewindTo": 24.2,
+      "kind": "CHOICE",
+      "prompt": "'Ay, Dünya'nın çevresinde dolanan doğal uydudur.' cümlesinde hangi yol kullanılmıştır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Tanımlama"
+        },
+        {
+         "key": "B",
+         "text": "Örnekleme"
+        },
+        {
+         "key": "C",
+         "text": "Sayısal veri"
+        },
+        {
+         "key": "D",
+         "text": "Tanık gösterme"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Tanımlama",
+      "explain": "Cümle Ay'ın ne olduğunu açıklıyor; bu tanımlamadır."
+     },
+     {
+      "id": "c2",
+      "at": 65.32,
+      "rewindTo": 49.4,
+      "kind": "CHOICE",
+      "prompt": "'Örneğin Dünya'da yarım metre zıplayan biri Ay'da yaklaşık üç metre zıplayabilir.' cümlesinde öne çıkan yol hangisidir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Tanımlama"
+        },
+        {
+         "key": "B",
+         "text": "Örnekleme"
+        },
+        {
+         "key": "C",
+         "text": "Tanık gösterme"
+        },
+        {
+         "key": "D",
+         "text": "Soru sorma"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Örnekleme",
+      "explain": "'Örneğin' ile somut bir örnek veriliyor; bu örneklemedir."
+     }
+    ],
+    "end": true
+   }
+  }
+ }
+}
