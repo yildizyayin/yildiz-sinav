@@ -3,7 +3,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { validateGraph } from '../worker/lib/video-stories';
 
 /** Şampiyonluk Yolu: Mert'in Vlogu (owner, 24 Dec 2026: "bu 7 videoyu planla ve hazırla hepsini birden yap"). */
-it('Mert'in Vlogu is whole, tied to MAT.5.5.2, and has at least 4 questions inside the video', () => {
+it('Mert\'in Vlogu is whole, tied to MAT.5.5.2, and has at least 4 questions inside the video', () => {
   const s = JSON.parse(readFileSync(new URL('../data/video-stories/mat552-mertin-vlogu.json', import.meta.url), 'utf8'));
   expect(s).toMatchObject({ outcomeCode: 'MAT.5.5.2', gradeLevel: 5, rights: 'OWNED', onay: { durum: 'APPROVED' } });
   expect(validateGraph(s.graph)).toEqual([]);
