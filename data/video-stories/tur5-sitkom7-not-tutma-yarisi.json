@@ -1,0 +1,94 @@
+{
+ "id": "vstory_tur5_sitkom7_not_tutma_yarisi",
+ "outcomeCode": "T.D.5.2",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "5-A'da Bir Gün 7: Not Tutma Yarışı",
+ "summary": "Leyla Öğretmen 5-A'ya bir müze rehberinin kaydını dinletiyor. Ali hafızasına güveniyor, Elif ve Mete not alıyor. Kim daha çok hatırlayacak?",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-25",
+  "not": "türkçeleride bitirelim"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan, dede ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Not Tutma Yarışı",
+    "media": "/video-hikaye/tur-sitkom7/s1.mp4",
+    "poster": "/video-hikaye/tur-sitkom7/s1.jpg",
+    "duration": 90.72,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 66.01,
+      "rewindTo": 41.0,
+      "kind": "CHOICE",
+      "prompt": "Elif'in kayıttaki bilgiyi hatırlamasını sağlayan ne oldu?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Süper hafızası"
+        },
+        {
+         "key": "B",
+         "text": "Anahtar kelimeleri not alması"
+        },
+        {
+         "key": "C",
+         "text": "Kaydı ezberlemesi"
+        },
+        {
+         "key": "D",
+         "text": "Ali'ye sorması"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Anahtar kelimeleri not alması",
+      "explain": "Elif dinlerken önemli kelimeleri yazdı; notuna bakarak bilgiyi hatırladı."
+     },
+     {
+      "id": "c2",
+      "at": 77.89,
+      "rewindTo": 66.2,
+      "kind": "CHOICE",
+      "prompt": "Hangisi dinlerken not almanın doğru yolu DEĞİLDİR?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Anahtar kelimeleri yazmak"
+        },
+        {
+         "key": "B",
+         "text": "Zihin haritası çizmek"
+        },
+        {
+         "key": "C",
+         "text": "Her kelimeyi eksiksiz yazmak"
+        },
+        {
+         "key": "D",
+         "text": "Anlamadığını sonra sormak"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Her kelimeyi eksiksiz yazmak",
+      "explain": "Uzun bir konuşmada her kelime yazılmaz; önemli kelimeler not alınır."
+     }
+    ],
+    "end": true
+   }
+  }
+ }
+}
