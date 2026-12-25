@@ -1,139 +1,139 @@
 {
-  "story": "mat552",
-  "voices": {
-    "X": {
-      "name": "Mert",
-      "voice": "Sadachbia",
-      "style": ""
-    },
-    "K": {
-      "name": "Kaan",
-      "voice": "Puck",
-      "style": ""
-    },
-    "N": {
-      "name": "Nibiru Hoca",
-      "voice": "Charon",
-      "style": ""
-    },
-    "Z": {
-      "name": "Zeynep",
-      "voice": "Kore",
-      "style": ""
-    },
-    "D": {
-      "name": "Defne",
-      "voice": "Despina",
-      "style": ""
-    },
-    "L": {
-      "name": "Elif",
-      "voice": "Sulafat",
-      "style": ""
-    },
-    "T": {
-      "name": "Mete",
-      "voice": "Iapetus",
-      "style": ""
-    },
-    "Y": {
-      "name": "Can",
-      "voice": "Umbriel",
-      "style": ""
-    },
-    "A": {
-      "name": "Ali",
-      "voice": "Algieba",
-      "style": ""
-    }
+ "story": "mat552",
+ "voices": {
+  "X": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
   },
-  "scenes": {
-    "s4": [
-      {
-        "at": [
-          0.5,
-          6.3
-        ],
-        "lines": [
-          [
-            "T",
-            "Sınıfta herkese sorduk: Kartallar on altı, Şimşekler dokuz, kararsız beş kişi."
-          ]
-        ]
-      },
-      {
-        "at": [
-          6.9,
-          10.5
-        ],
-        "lines": [
-          [
-            "N",
-            "Kartallar ile Şimşekler arasında kaç oy fark var?"
-          ]
-        ]
-      },
-      {
-        "at": [
-          12.9,
-          15.1
-        ],
-        "lines": [
-          [
-            "Y",
-            "On altı eksi dokuz, yedi oy."
-          ]
-        ]
-      },
-      {
-        "at": [
-          15.7,
-          18.1
-        ],
-        "lines": [
-          [
-            "N",
-            "Peki bu ankete kaç kişi katıldı?"
-          ]
-        ]
-      },
-      {
-        "at": [
-          20.5,
-          23.4
-        ],
-        "lines": [
-          [
-            "A",
-            "On altı artı dokuz artı beş, otuz kişi."
-          ]
-        ]
-      },
-      {
-        "at": [
-          24.0,
-          29.7
-        ],
-        "lines": [
-          [
-            "X",
-            "Tamam, kabul. Verinin tamamına bakmak gerekiyormuş. Ama rövanşta göreceksiniz!"
-          ]
-        ]
-      },
-      {
-        "at": [
-          30.3,
-          34.7
-        ],
-        "lines": [
-          [
-            "K",
-            "Gelecek bölümde: Bilim Şenliği! ANUNEX Sınıfı devam ediyor!"
-          ]
-        ]
-      }
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "Y": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s4": [
+   {
+    "at": [
+     0.5,
+     6.3
+    ],
+    "lines": [
+     [
+      "T",
+      "Sınıfta herkese sorduk: Kartallar on altı, Şimşekler dokuz, kararsız beş kişi."
+     ]
     ]
-  },
-  "clips": {}
+   },
+   {
+    "at": [
+     6.9,
+     10.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Kartallar ile Şimşekler arasında kaç oy fark var?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.9,
+     15.1
+    ],
+    "lines": [
+     [
+      "Y",
+      "On altı eksi dokuz, yedi oy."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.7,
+     18.1
+    ],
+    "lines": [
+     [
+      "N",
+      "Peki bu ankete kaç kişi katıldı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.5,
+     23.4
+    ],
+    "lines": [
+     [
+      "A",
+      "On altı artı dokuz artı beş, otuz kişi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.0,
+     29.7
+    ],
+    "lines": [
+     [
+      "X",
+      "Tamam, kabul. Verinin tamamına bakmak gerekiyormuş. Ama rövanşta göreceksiniz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     30.3,
+     34.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Gelecek bölümde: Bilim Şenliği! ANUNEX Sınıfı devam ediyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
 }

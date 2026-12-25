@@ -1,248 +1,248 @@
 {
-  "story": "mat562",
-  "voices": {
-    "O": {
-      "name": "Leyla Öğretmen",
-      "voice": "Vindemiatrix",
-      "style": ""
-    },
-    "D": {
-      "name": "Defne",
-      "voice": "Despina",
-      "style": ""
-    },
-    "M": {
-      "name": "Kenan",
-      "voice": "Achird",
-      "style": ""
-    },
-    "N": {
-      "name": "Nibiru Hoca",
-      "voice": "Charon",
-      "style": ""
-    },
-    "Z": {
-      "name": "Zeynep",
-      "voice": "Kore",
-      "style": ""
-    },
-    "T": {
-      "name": "Mete",
-      "voice": "Iapetus",
-      "style": ""
-    },
-    "L": {
-      "name": "Elif",
-      "voice": "Sulafat",
-      "style": ""
-    },
-    "A": {
-      "name": "Ali",
-      "voice": "Algieba",
-      "style": ""
-    }
+ "story": "mat562",
+ "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
   },
-  "scenes": {
-    "s1": [
-      {
-        "at": [
-          12.8,
-          17.5
-        ],
-        "lines": [
-          [
-            "O",
-            "Okulun son haftası! 5-A bugün bahçede yıl sonu pikniği yapıyor."
-          ]
-        ]
-      },
-      {
-        "at": [
-          18.1,
-          22.5
-        ],
-        "lines": [
-          [
-            "D",
-            "Sepette yedi elma suyu ve üç ayran var. Ben ayran istiyorum!"
-          ]
-        ]
-      },
-      {
-        "at": [
-          23.1,
-          28.8
-        ],
-        "lines": [
-          [
-            "M",
-            "Bakmadan bir kutu alırsan hangisinin gelmesi daha olası, biliyor musun Defne?"
-          ]
-        ]
-      }
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     12.8,
+     17.5
     ],
-    "s2": [
-      {
-        "at": [
-          0.5,
-          5.1
-        ],
-        "lines": [
-          [
-            "N",
-            "Sepette hangisinden daha çok varsa onun gelmesi daha olasıdır."
-          ]
-        ]
-      },
-      {
-        "at": [
-          5.7,
-          12.4
-        ],
-        "lines": [
-          [
-            "N",
-            "Yedi elma suyu ve üç ayran olan sepetten bakmadan alınca hangisinin gelmesi daha olasıdır?"
-          ]
-        ]
-      },
-      {
-        "at": [
-          14.8,
-          17.0
-        ],
-        "lines": [
-          [
-            "Z",
-            "Elma suyu! Yedi, üçten fazla."
-          ]
-        ]
-      },
-      {
-        "at": [
-          17.6,
-          21.9
-        ],
-        "lines": [
-          [
-            "N",
-            "O sepetten bakmadan ayran almak az olası mı, çok olası mı?"
-          ]
-        ]
-      },
-      {
-        "at": [
-          24.3,
-          28.5
-        ],
-        "lines": [
-          [
-            "D",
-            "Az olası. Ama imkânsız değil, çünkü sepette üç ayran var."
-          ]
-        ]
-      }
-    ],
-    "s3": [
-      {
-        "at": [
-          0.5,
-          6.2
-        ],
-        "lines": [
-          [
-            "T",
-            "Hava durumu bugün bütün gün güneşli diyor. Gökyüzünde tek bir bulut bile yok."
-          ]
-        ]
-      },
-      {
-        "at": [
-          6.8,
-          11.2
-        ],
-        "lines": [
-          [
-            "N",
-            "Bugün pikniğimizde yağmur yağması az olası mı, çok olası mı?"
-          ]
-        ]
-      },
-      {
-        "at": [
-          13.6,
-          16.5
-        ],
-        "lines": [
-          [
-            "L",
-            "Az olası! Hava güneşli ve gökyüzü açık."
-          ]
-        ]
-      },
-      {
-        "at": [
-          17.1,
-          22.1
-        ],
-        "lines": [
-          [
-            "D",
-            "Sepete biraz daha ayran koysak? Ayranın gelmesi daha olası olur mu?"
-          ]
-        ]
-      }
-    ],
-    "s4": [
-      {
-        "at": [
-          0.5,
-          8.4
-        ],
-        "lines": [
-          [
-            "O",
-            "Sepette yedi elma suyu ve üç ayran var. Hangi değişiklik ayranın gelmesini elma suyundan daha olası yapar?"
-          ]
-        ]
-      },
-      {
-        "at": [
-          10.8,
-          15.9
-        ],
-        "lines": [
-          [
-            "A",
-            "Sepete beş ayran daha eklersek ayran sekiz olur. Sekiz, yediden fazla!"
-          ]
-        ]
-      },
-      {
-        "at": [
-          16.5,
-          19.1
-        ],
-        "lines": [
-          [
-            "D",
-            "Ve işte ayranım! İyi tatiller 5-A!"
-          ]
-        ]
-      },
-      {
-        "at": [
-          19.7,
-          24.2
-        ],
-        "lines": [
-          [
-            "O",
-            "İyi tatiller çocuklar! Eylülde yeniden birlikte keşfedeceğiz."
-          ]
-        ]
-      }
+    "lines": [
+     [
+      "O",
+      "Okulun son haftası! 5-A bugün bahçede yıl sonu pikniği yapıyor."
+     ]
     ]
-  },
-  "clips": {}
+   },
+   {
+    "at": [
+     18.1,
+     22.5
+    ],
+    "lines": [
+     [
+      "D",
+      "Sepette yedi elma suyu ve üç ayran var. Ben ayran istiyorum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.1,
+     28.8
+    ],
+    "lines": [
+     [
+      "M",
+      "Bakmadan bir kutu alırsan hangisinin gelmesi daha olası, biliyor musun Defne?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     5.1
+    ],
+    "lines": [
+     [
+      "N",
+      "Sepette hangisinden daha çok varsa onun gelmesi daha olasıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.7,
+     12.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Yedi elma suyu ve üç ayran olan sepetten bakmadan alınca hangisinin gelmesi daha olasıdır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.8,
+     17.0
+    ],
+    "lines": [
+     [
+      "Z",
+      "Elma suyu! Yedi, üçten fazla."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.6,
+     21.9
+    ],
+    "lines": [
+     [
+      "N",
+      "O sepetten bakmadan ayran almak az olası mı, çok olası mı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.3,
+     28.5
+    ],
+    "lines": [
+     [
+      "D",
+      "Az olası. Ama imkânsız değil, çünkü sepette üç ayran var."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.2
+    ],
+    "lines": [
+     [
+      "T",
+      "Hava durumu bugün bütün gün güneşli diyor. Gökyüzünde tek bir bulut bile yok."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.8,
+     11.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Bugün pikniğimizde yağmur yağması az olası mı, çok olası mı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.6,
+     16.5
+    ],
+    "lines": [
+     [
+      "L",
+      "Az olası! Hava güneşli ve gökyüzü açık."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.1,
+     22.1
+    ],
+    "lines": [
+     [
+      "D",
+      "Sepete biraz daha ayran koysak? Ayranın gelmesi daha olası olur mu?"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     8.4
+    ],
+    "lines": [
+     [
+      "O",
+      "Sepette yedi elma suyu ve üç ayran var. Hangi değişiklik ayranın gelmesini elma suyundan daha olası yapar?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.8,
+     15.9
+    ],
+    "lines": [
+     [
+      "A",
+      "Sepete beş ayran daha eklersek ayran sekiz olur. Sekiz, yediden fazla!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.5,
+     19.1
+    ],
+    "lines": [
+     [
+      "D",
+      "Ve işte ayranım! İyi tatiller 5-A!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.7,
+     24.2
+    ],
+    "lines": [
+     [
+      "O",
+      "İyi tatiller çocuklar! Eylülde yeniden birlikte keşfedeceğiz."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
 }
