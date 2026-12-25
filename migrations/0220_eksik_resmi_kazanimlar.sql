@@ -27,8 +27,19 @@ UPDATE question_bank SET
   stem_text=replace(replace(replace(replace(stem_text,'Ela’in','Ela’nın'),'Arda’in','Arda’nın'),'Aslı’in','Aslı’nın'),'Duru’in','Duru’nun'),
   options_json=replace(replace(replace(replace(options_json,'Ela’in','Ela’nın'),'Arda’in','Arda’nın'),'Aslı’in','Aslı’nın'),'Duru’in','Duru’nun'),
   solution_text=replace(replace(replace(replace(solution_text,'Ela’in','Ela’nın'),'Arda’in','Arda’nın'),'Aslı’in','Aslı’nın'),'Duru’in','Duru’nun'),
-  review_revision=review_revision+1, updated_at=CURRENT_TIMESTAMP
-WHERE review_status IN ('REVIEW','DRAFT')
+  review_revision=review_revision+1, updated_at=CURRENT_TIMESTAMP,
+  review_checks_json=NULL, reviewed_by=NULL, reviewed_at=NULL,
+  content_edited_by='svc-soru-ajani', content_edit_note='Sahip kararı 25.12.2026: özel isim ekleri düzeltildi (Duru’nun, Ela’nın, Arda’nın, Aslı’nın).'
+WHERE review_status='REVIEW'
+  AND EXISTS(SELECT 1 FROM users WHERE id='svc-soru-ajani')
+  AND NOT EXISTS(SELECT 1 FROM studio_document_items WHERE question_id=question_bank.id)
+  AND NOT EXISTS(SELECT 1 FROM studio_exam_booklet_positions WHERE source_question_id=question_bank.id)
+  AND NOT EXISTS(SELECT 1 FROM coach_mini_test_questions WHERE question_id=question_bank.id)
+  AND NOT EXISTS(SELECT 1 FROM coach_question_exposures WHERE question_id=question_bank.id)
+  AND NOT EXISTS(SELECT 1 FROM question_practice_attempts WHERE question_id=question_bank.id)
+  AND NOT EXISTS(SELECT 1 FROM assessment_responses WHERE question_id=question_bank.id)
+  AND NOT EXISTS(SELECT 1 FROM student_personal_book_items WHERE bank_question_id=question_bank.id)
+  AND NOT EXISTS(SELECT 1 FROM zero_error_booklet_items WHERE bank_question_id=question_bank.id)
   AND (stem_text||COALESCE(options_json,'')||COALESCE(solution_text,'')) GLOB '*’in*'
   AND (instr(stem_text||COALESCE(options_json,'')||COALESCE(solution_text,''),'Ela’in')>0 OR instr(stem_text||COALESCE(options_json,'')||COALESCE(solution_text,''),'Arda’in')>0
     OR instr(stem_text||COALESCE(options_json,'')||COALESCE(solution_text,''),'Aslı’in')>0 OR instr(stem_text||COALESCE(options_json,'')||COALESCE(solution_text,''),'Duru’in')>0);
