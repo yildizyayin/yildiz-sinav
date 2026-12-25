@@ -1,0 +1,94 @@
+{
+ "id": "vstory_tur5_sitkom19_nasil_dinledik",
+ "outcomeCode": "T.D.5.20",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "5-A'da Bir Gün 19: Nasıl Dinledik?",
+ "summary": "5-A bir konuşmayı dinledikten sonra kendi dinleme sürecini değerlendiriyor: dikkatini ne dağıttı, not aldı mı, soru sordu mu?",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-25",
+  "not": "türkçeleride bitirelim"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Nasıl Dinledik?",
+    "media": "/video-hikaye/tur-sitkom19/s1.mp4",
+    "poster": "/video-hikaye/tur-sitkom19/s1.jpg",
+    "duration": 67.61,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 36.26,
+      "rewindTo": 11.3,
+      "kind": "CHOICE",
+      "prompt": "Ali'nin dikkati dağıldı. Ali bir dahaki sefere ne yapabilir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Kuantum'u izlemeye devam edebilir"
+        },
+        {
+         "key": "B",
+         "text": "Dikkatini dağıtan şeylerden uzak oturabilir"
+        },
+        {
+         "key": "C",
+         "text": "Not almayı bırakabilir"
+        },
+        {
+         "key": "D",
+         "text": "Daha hızlı konuşabilir"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Dikkatini dağıtan şeylerden uzak oturabilir",
+      "explain": "Dikkat dağıtan şeylerden uzak durmak dinlemeyi iyileştirir."
+     },
+     {
+      "id": "c2",
+      "at": 47.42,
+      "rewindTo": 36.5,
+      "kind": "CHOICE",
+      "prompt": "Dinlerken bazı yerleri kaçırdığımızda ne yapabiliriz?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Hiçbir şey yapmayız"
+        },
+        {
+         "key": "B",
+         "text": "Konuşmacıdan o yeri tekrar etmesini rica ederiz"
+        },
+        {
+         "key": "C",
+         "text": "Dinlemeyi bırakırız"
+        },
+        {
+         "key": "D",
+         "text": "Arkadaşımızla konuşuruz"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Konuşmacıdan o yeri tekrar etmesini rica ederiz",
+      "explain": "Kaçırdığımız yeri nazikçe tekrar ettirmek dinleme sürecini düzeltir."
+     }
+    ],
+    "end": true
+   }
+  }
+ }
+}
