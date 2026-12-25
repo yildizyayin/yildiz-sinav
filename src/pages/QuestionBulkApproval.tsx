@@ -157,12 +157,39 @@ export function QuestionBulkApproval() {
     }
   };
 
+  /** Görsel paketi (owner, 25 Dec 2026): drawn images for waiting questions that referred to a missing figure.
+   *  Files are named <soru-kimliği>.png; gorsel-paketi.json maps each id to its alternative text. */
+  const [packMsg, setPackMsg] = useState('');
+  const uploadPack = async (files: FileList | null) => {
+    if (!files?.length || busy) return;
+    const list = [...files]; const manifestFile = list.find(f => f.name.endsWith('.json'));
+    if (!manifestFile) { setPackMsg('gorsel-paketi.json dosyasını da seçin.'); return; }
+    let manifest: Record<string, string> = {};
+    try { manifest = JSON.parse(await manifestFile.text()); } catch { setPackMsg('gorsel-paketi.json okunamadı.'); return; }
+    setBusy('PACK'); let ok = 0; const bad: string[] = [];
+    for (const f of list.filter(x => /\.(png|jpe?g)$/i.test(x.name))) {
+      const id = f.name.replace(/\.(png|jpe?g)$/i, '');
+      const alt = manifest[id];
+      if (!alt) { bad.push(`${id}: açıklama yok`); continue; }
+      const body = new FormData(); body.append('file', f); body.append('alt', alt);
+      try { await api(`/api/question-bank-standard/${encodeURIComponent(id)}/image`, { method: 'POST', body }); ok++; setPackMsg(`${ok} görsel eklendi…`); }
+      catch (e: any) { bad.push(`${id}: ${e?.message || 'eklenemedi'}`); }
+    }
+    setBusy(''); setPackMsg(`${ok} görsel eklendi.${bad.length ? ` Eklenemeyenler: ${bad.join(' · ')}` : ''}`);
+    if (active) await openOutcome(active).catch(() => undefined);
+  };
+
   const toggle = (id: string) => { const next = new Set(selected); if (next.has(id)) next.delete(id); else next.add(id); setSelected(next); };
 
   return <div className="bulk-approval">
     <header className="bulk-approval-head">
       <div><span className="eyebrow">Soru havuzu</span><h1><ListChecks size={22} /> Toplu soru onayı</h1>
         <p className="muted">{totalWaiting} soru {outcomes.length} kazanımda onay bekliyor{unlinked ? ` · ${unlinked} soru henüz kazanıma bağlı değil` : ''}. Bir kazanım seçin, soruları gözden geçirin, beğenmediklerinizin işaretini kaldırın ve kalanları tek seferde onaylayın.</p></div>
+      <div className="bulk-approval-all">
+        <span className="attest">Görsel paketi: eksik görselleri ve <code>gorsel-paketi.json</code> dosyasını birlikte seçin. Görsel yalnız onay bekleyen sorulara eklenir.</span>
+        <label className="primary-like"><input type="file" multiple accept="image/png,image/jpeg,application/json" disabled={!!busy} onChange={e => void uploadPack(e.target.files)} /> {busy === 'PACK' ? 'Yükleniyor…' : 'Görsel paketi yükle'}</label>
+        {packMsg && <span className="muted small">{packMsg}</span>}
+      </div>
       {totalWaiting > 0 && <div className="bulk-approval-all">
         <label className="attest"><input type="checkbox" checked={allAttest} onChange={e => setAllAttest(e.target.checked)} disabled={!!busy} /> Listedeki ({grade ? `${grade}. sınıf` : 'tüm sınıflar'}) bekleyen soruların tamamını tek tek incelemeden kendi kararımla onaylıyorum. Kısıtlı telifli ve kapıdan geçmeyen sorular onaylanmaz.</label>
         <button type="button" className="primary" disabled={!allAttest || !!busy || !shown.length} onClick={() => void approveAll()}><CheckCircle2 size={16} /> {busy === 'ALL' ? (allProgress || 'Onaylanıyor…') : `Bekleyen tümünü onayla (${shown.reduce((n, o) => n + o.waiting, 0)})`}</button>
