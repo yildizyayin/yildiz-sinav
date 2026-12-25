@@ -1,0 +1,94 @@
+{
+ "id": "vstory_tur5_sitkom13_agac_diken_dede",
+ "outcomeCode": "T.D.5.10",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "5-A'da Bir Gün 13: Ağaç Diken Dede",
+ "summary": "5-A ceviz fidanı diken bir dedenin hikâyesini dinliyor. Öğrenciler dedenin sözünü yorumluyor ve düşüncelerini gerekçelendiriyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-25",
+  "not": "türkçeleride bitirelim"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan, dede ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Ağaç Diken Dede",
+    "media": "/video-hikaye/tur-sitkom13/s1.mp4",
+    "poster": "/video-hikaye/tur-sitkom13/s1.jpg",
+    "duration": 78.25,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 47.93,
+      "rewindTo": 22.9,
+      "kind": "CHOICE",
+      "prompt": "Dede bu sözüyle ne anlatmak istiyor?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Ağaç dikmek çok zordur"
+        },
+        {
+         "key": "B",
+         "text": "Bizden sonra gelecekler için de çalışmalıyız"
+        },
+        {
+         "key": "C",
+         "text": "Ceviz en güzel meyvedir"
+        },
+        {
+         "key": "D",
+         "text": "Gençler soru sormamalıdır"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Bizden sonra gelecekler için de çalışmalıyız",
+      "explain": "Dede, dedesinin ağaçlarından yararlandığını, şimdi de torunları için diktiğini söylüyor."
+     },
+     {
+      "id": "c2",
+      "at": 62.7,
+      "rewindTo": 48.1,
+      "kind": "CHOICE",
+      "prompt": "Defne yorumunu neye dayandırdı?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Kendi tahminine"
+        },
+        {
+         "key": "B",
+         "text": "Hikâyedeki dedenin sözüne"
+        },
+        {
+         "key": "C",
+         "text": "Ali'nin şakasına"
+        },
+        {
+         "key": "D",
+         "text": "Ağacın boyuna"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Hikâyedeki dedenin sözüne",
+      "explain": "Defne, dedenin 'dedemin ağaçlarının meyvesini yedim' sözünü gerekçe gösterdi."
+     }
+    ],
+    "end": true
+   }
+  }
+ }
+}
