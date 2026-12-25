@@ -1,0 +1,94 @@
+{
+ "id": "vstory_tur5_sitkom10_okul_haberleri",
+ "outcomeCode": "T.D.5.5",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "5-A'da Bir Gün 10: Okul Haberleri",
+ "summary": "Kaan okul haberlerini sunuyor: beşinci sınıflar müzeye gidecek. 5-A haberi dinlerken 5N 1K sorularının cevaplarını arıyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-25",
+  "not": "türkçeleride bitirelim"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan, dede ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Okul Haberleri",
+    "media": "/video-hikaye/tur-sitkom10/s1.mp4",
+    "poster": "/video-hikaye/tur-sitkom10/s1.jpg",
+    "duration": 81.73,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 49.45,
+      "rewindTo": 24.5,
+      "kind": "CHOICE",
+      "prompt": "Haberde 'Ne zaman?' sorusunun cevabı nedir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Pazartesi sabahı"
+        },
+        {
+         "key": "B",
+         "text": "Cuma günü sabah dokuzda"
+        },
+        {
+         "key": "C",
+         "text": "Cuma öğleden sonra"
+        },
+        {
+         "key": "D",
+         "text": "Hafta sonu"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Cuma günü sabah dokuzda",
+      "explain": "Haberde gezinin önümüzdeki cuma günü yapılacağı ve sabah dokuzda toplanılacağı söylendi."
+     },
+     {
+      "id": "c2",
+      "at": 69.25,
+      "rewindTo": 49.7,
+      "kind": "CHOICE",
+      "prompt": "Hangisi bu haberde açıkça söylenmeyen bir bilgidir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Gezinin otobüsle yapılacağı"
+        },
+        {
+         "key": "B",
+         "text": "Öğle yemeğinde ne yeneceği"
+        },
+        {
+         "key": "C",
+         "text": "Gezinin cuma günü olacağı"
+        },
+        {
+         "key": "D",
+         "text": "Öğrencilerin bahçede toplanacağı"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Öğle yemeğinde ne yeneceği",
+      "explain": "Yemek hakkında haberde hiçbir bilgi yok; söylenmeyen bilgiyi uyduramayız."
+     }
+    ],
+    "end": true
+   }
+  }
+ }
+}
