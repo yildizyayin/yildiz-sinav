@@ -20,7 +20,7 @@
     "title": "Kitap Fuarı Standı",
     "media": "/video-hikaye/mat543/s1.mp4",
     "poster": "/video-hikaye/mat543/s1.jpg",
-    "duration": 127.0,
+    "duration": 126.68,
     "end": true,
     "cues": [
      {
@@ -112,8 +112,8 @@
       },
       "show": "5 × 5",
       "explain": "5 × 5 = 25 m², en büyük alan.",
-      "at": 106.99,
-      "rewindTo": 93.0
+      "at": 106.74,
+      "rewindTo": 92.7
      }
     ]
    }
