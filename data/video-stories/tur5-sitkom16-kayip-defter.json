@@ -1,0 +1,94 @@
+{
+ "id": "vstory_tur5_sitkom16_kayip_defter",
+ "outcomeCode": "T.D.5.14",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "5-A'da Bir Gün 16: Kayıp Defter",
+ "summary": "Zeynep kütüphanede defterini unuttuğu günü anlatıyor. 5-A olayın giriş, gelişme ve sonuç bölümlerini buluyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-25",
+  "not": "türkçeleride bitirelim"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Kayıp Defter",
+    "media": "/video-hikaye/tur-sitkom16/s1.mp4",
+    "poster": "/video-hikaye/tur-sitkom16/s1.jpg",
+    "duration": 81.03,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 43.91,
+      "rewindTo": 18.9,
+      "kind": "CHOICE",
+      "prompt": "Zeynep'in anlatımında en heyecanlı yer hangisidir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Kütüphaneye gitmesi"
+        },
+        {
+         "key": "B",
+         "text": "Defterini unuttuğunu fark etmesi"
+        },
+        {
+         "key": "C",
+         "text": "Görevliye teşekkür etmesi"
+        },
+        {
+         "key": "D",
+         "text": "Kitap okumaya başlaması"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Defterini unuttuğunu fark etmesi",
+      "explain": "Olay, Zeynep defterini unuttuğunu fark edince büyür; burası gelişme bölümüdür."
+     },
+     {
+      "id": "c2",
+      "at": 55.24,
+      "rewindTo": 44.1,
+      "kind": "CHOICE",
+      "prompt": "Zeynep'in defterini geri alması anlatımın hangi bölümündedir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Giriş"
+        },
+        {
+         "key": "B",
+         "text": "Gelişme"
+        },
+        {
+         "key": "C",
+         "text": "Sonuç"
+        },
+        {
+         "key": "D",
+         "text": "Başlık"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Sonuç",
+      "explain": "Sorun sonuç bölümünde çözülür: Zeynep defterini geri alır ve teşekkür eder."
+     }
+    ],
+    "end": true
+   }
+  }
+ }
+}
