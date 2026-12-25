@@ -1,0 +1,1462 @@
+[
+ {
+  "id": "q_b77b6581-815b-49c4-ba07-a53d6e6f8187",
+  "s": "sub_din",
+  "st": "REVIEW",
+  "stem_text": "Açıklama: Araştırılan isim, anlam ve kaynağın bir tabloda birlikte belirtilmesi\n\nBilgi kartının başlığı olarak hangi ifade seçilebilir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Merhametin davranışa yansıması\"},{\"label\":\"B\",\"text\":\"Düzenli kayıt\"},{\"label\":\"C\",\"text\":\"Esmâ-i hüsnâ\"},{\"label\":\"D\",\"text\":\"Rahmân ve Rahîm\"}]",
+  "correct_answer": "B",
+  "sol": "Karttaki açıklama “Düzenli kayıt” başlığını karşılar. Kayıt hem araştırılan bilgiyi hem o bilgiye nasıl ulaşıldığını gösterir.",
+  "oc": "DKAB.5.1.3"
+ },
+ {
+  "id": "q_0c622500-5d9e-4466-8eee-eb658a8f5563",
+  "s": "sub_din",
+  "st": "REJECTED",
+  "stem_text": "Bir öğretmen, 5. sınıf öğrencilerine 'Güzel İsimler' konusunu işlerken, Allah'ın (cc) güzel isimlerinden 'El-Hakîm' (Her Şeyi Hikmetle Yapan) ismini anlatmaktadır. Öğrencilerden, bu ismin anlamını doğru yorumlayıp yorumlayamadıklarını anlamak için aşağıdaki olayı incelemeleri istenmiştir. Bir öğrenci, bir ağaçtan düşen bir yaprağın yere rastgele düşmediğini, her zaman belirli bir açıyla ve belirli bir noktada yere indiğini fark etmiştir. Bu olayı gözlemleyen öğrenci, 'El-Hakîm' isminin bir özelliği olarak 'Her Şeyi Hikmetle Yapan' anlamını nasıl yorumlamalıdır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Her şeyin rastgele oluştuğunu ve yönetilmediğini düşünmek.\"},{\"label\":\"B\",\"text\":\"Yaprağın düşüşünü sadece rüzgarın etkisiyle açıklamak.\"},{\"label\":\"C\",\"text\":\"Her şeyin en doğru, en faydalı ve en güzel şekilde yaratıldığını düşünmek.\"},{\"label\":\"D\",\"text\":\"Yaprağın düşüşünü tamamen tesadüfe atıf yapmak.\"}]",
+  "correct_answer": "C",
+  "sol": "Öğrenci, düşen yaprağın rastgele değil, belirli bir açıyla ve noktada yere indiğini gözlemlemelidir. Bu durum, Allah'ın (cc) her şeyi en doğru, en faydalı ve en güzel şekilde yaratıp yönettiğini gösterir. Bu gözlem, 'El-Hakîm' isminin anlamını doğru yorumlamanın temelidir. Doğru Cevap: C",
+  "oc": "DKAB.5.1.3"
+ },
+ {
+  "id": "q_f29ab3d2-dcf7-4c8d-b49a-b7eff5a3609e",
+  "s": "sub_din",
+  "st": "REVIEW",
+  "stem_text": "Bir öğrenci, namazın ruhsal ve fiziksel sağlığı üzerindeki olumlu etkilerini araştırıyor. Aşağıdaki tablodaki veriler, bir haftalık namaz uygulamasının öğrencilerin uyku kalitesi ve gün içindeki enerji düzeyleri üzerindeki etkisini göstermektedir. Tabloya göre, uygulama sonrası öğrencilerin uyku süresi ve enerji düzeyi ortalaması, uygulama öncesi değerlerine göre nasıl değişmiştir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Uyku süresi 30 dakika artmış, enerji düzeyi 1,5 artmıştır.\"},{\"label\":\"B\",\"text\":\"Uyku süresi 1 saat artmış, enerji düzeyi 1,0 artmıştır.\"},{\"label\":\"C\",\"text\":\"Uyku süresi 45 dakika azalmış, enerji düzeyi 2,0 artmıştır.\"},{\"label\":\"D\",\"text\":\"Uyku süresi 45 dakika artmış, enerji düzeyi 2,0 artmıştır.\"}]",
+  "correct_answer": "D",
+  "sol": "Tablodaki verilere göre, uygulama sonrası uyku süresi 7 saat 30 dakika, uygulama öncesi ise 6 saat 45 dakikadır. Fark: 7 saat 30 dakika - 6 saat 45 dakika = 45 dakikadır. Uygulama sonrası enerji düzeyi 8,5, uygulama öncesi ise 6,5'tir. Fark: 8,5 - 6,5 = 2,0'dır. Uyku süresi 45 dakika artmış, enerji ",
+  "oc": "DKAB.5.2.3"
+ },
+ {
+  "id": "q_4b4dcb3b-1b42-427d-b856-b7e678357e35",
+  "s": "sub_din",
+  "st": "REVIEW",
+  "stem_text": "Aşağıdaki tablo, Kur’an-ı Kerim’in ilk üç cüzünün (Juz 1‑3) Al‑Bakara Suresi’nin ayet dağılımını göstermektedir. Juz 1: Fatiha Suresi (7 ayet) + Al‑Bakara Suresi'nin 1‑20. ayetleri. Juz 2: Al‑Bakara Suresi'nin 21‑141. ayetleri. Juz 3: Al‑Bakara Suresi'nin 142‑252. ayetleri. Bu bilgilere dayanarak, Al‑Bakara Suresi’nin ilk üç cüzdeki konumu hakkında aşağıdaki ifadelerden hangisi doğrudur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Al‑Bakara Suresi 1. cüzde başlar ve 3. cüzde sona erer.\"},{\"label\":\"B\",\"text\":\"Al‑Bakara Suresi tamamen 2. cüz içinde yer alır.\"},{\"label\":\"C\",\"text\":\"Al‑Bakara Suresi 2. cüzde başlar ve 4. cüzde biter.\"},{\"label\":\"D\",\"text\":\"Al‑Bakara Suresi’nin ilk 20 ayeti 1. cüzde, geri kalanları 2. ve 3. cüzde; ancak 3. cüz aynı zamanda bir sonraki surenin ayetlerini de içerir.\"}]",
+  "correct_answer": "A",
+  "sol": "Tabloya göre Al‑Bakara Suresi 1. cüzde 1‑20 ayetleriyle başlar, 2. cüzde 21‑141 ayetlerini, 3. cüzde ise 142‑252 ayetlerini içerir. Dolayısıyla sure, 1. cüzde başlar ve 3. cüzde biter. Diğer seçeneklerde surenin tamamen bir cüzde olması ya da başka surelerin de aynı cüzde bulunması iddiası tabloyla ",
+  "oc": "DKAB.5.3.1"
+ },
+ {
+  "id": "q_8349b4af-4a89-4889-ae7f-7889a26a21b2",
+  "s": "sub_din",
+  "st": "REVIEW",
+  "stem_text": "Aşağıdaki tablo, Kur'an-ı Kerim'in temel nicel özelliklerini göstermektedir. Tabloya göre bir sure ortalama kaç ayetten oluşur? En yakın tam sayıyı seçiniz.",
+  "options_json": "[{\"label\":\"A\",\"text\":\"55\"},{\"label\":\"B\",\"text\":\"48\"},{\"label\":\"C\",\"text\":\"62\"},{\"label\":\"D\",\"text\":\"71\"}]",
+  "correct_answer": "A",
+  "sol": "Tabloda toplam ayet sayısı 6.236, toplam sure sayısı 114 olarak verilmiştir. Ortalama ayet sayısı = 6.236 ÷ 114 ≈ 54,7. En yakın tam sayı 55’tir. Dolayısıyla doğru seçenek A) 55.",
+  "oc": "DKAB.5.3.2"
+ },
+ {
+  "id": "q_5a9f1f7f-4612-4321-9da2-0fd4019ebf2f",
+  "s": "sub_din",
+  "st": "REVIEW",
+  "stem_text": "Aşağıdaki seçeneklerde, Kuran-ı Kerim’de sıkça vurgulanan iki ana konu – İbadet ve Ahlak – bazı temel kavramlara göre sınıflandırılmıştır. Hangi seçenek, bu kavramları doğru ana konu başlıkları altında toplar?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"İbadet: Namaz, Oruç; Ahlak: Sabır, Adalet, Yardımlaşma\"},{\"label\":\"B\",\"text\":\"İbadet: Sabır, Adalet; Ahlak: Namaz, Oruç, Yardımlaşma\"},{\"label\":\"C\",\"text\":\"İbadet: Namaz, Sabır; Ahlak: Oruç, Adalet, Yardımlaşma\"},{\"label\":\"D\",\"text\":\"İbadet: Oruç, Yardımlaşma; Ahlak: Namaz, Sabır, Adalet\"}]",
+  "correct_answer": "A",
+  "sol": "İlk adımda, namaz ve oruç gibi ibadet eylemlerini tanımlıyoruz. İkinci adımda, sabır, adalet ve yardımlaşma gibi ahlaki değerleri belirleyip her birini uygun kategoriye yerleştiriyoruz. Böylece yalnızca namaz ve oruç İbadet, sabır, adalet ve yardımlaşma ise Ahlak altında bulunur. Doğru cevap: A.",
+  "oc": "DKAB.5.3.3"
+ },
+ {
+  "id": "q_75249fd7-354d-4455-bfe2-3c02c6720cbf",
+  "s": "sub_din",
+  "st": "REVIEW",
+  "stem_text": "Aşağıda Kevser suresinin üç ayeti Türkçe çevirisi verilmiştir. Bu ayetleri okuyarak, surenin temel mesajını en doğru şekilde açıklayan yorum hangisidir? “Şüphesiz, Sana çokça nimet verdik; (bu nimet) Kevser. O hâlde Rabbin için dua et ve kurban kes. Şüphesiz, düşmanların sayısı kesiktir.”",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Kevser suresi, sadece Allah’ın insanlara su verdiğini anlatır.\"},{\"label\":\"B\",\"text\":\"Kevser suresi, Allah’ın Peygambere çokça nimet verdiğini, ona dua ve kurbanla düşmanlarını yenebileceğini vurgular.\"},{\"label\":\"C\",\"text\":\"Kevser suresi, Mekke’deki bir çöl vahasını betimler ve orada su aramayı öğütler.\"},{\"label\":\"D\",\"text\":\"Kevser suresi, sadece namazın nasıl kılınacağını detaylı olarak açıklar.\"}]",
+  "correct_answer": "B",
+  "sol": "Öncelikle ayetlerdeki ana kavramlar belirlenir: Allah’ın Peygambere çokça nimet (Kevser) vermesi, dua ve kurbanla O’na yönelmesi ve düşmanların sayısının azalması. Bu kavramların bütünleşmesi, surenin “Allah’ın Peygambere bol nimet verdiği ve ona düşmanlarını yenebileceği” mesajını verir. Diğer seçe",
+  "oc": "DKAB.5.3.4"
+ },
+ {
+  "id": "q_e80a646c-e212-4751-8041-7e00dcf3046b",
+  "s": "sub_din",
+  "st": "REVIEW",
+  "stem_text": "Kur'an’da Nuh peygamberin sabrı, İbrahim peygamberin güveni ve Yusuf peygamberin doğruluğu gibi öğütler bulunur. Aşağıdaki modern durum düşünülsün: 10. sınıf öğrencisi Ahmet, okul koridorunda kayıp bir cüzdan bulur; içinde 150 TL ve kimlik kartı vardır. Ahmet, cüzdanı ne yapmalı?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Cüzdanı alıp içinde bulunan parayı harcamadan, kimlik kartındaki iletişim bilgileriyle sahibine geri vermek için okul yönetimine bildirip, sahibine ulaştırmalıdır.\"},{\"label\":\"B\",\"text\":\"Cüzdanın içindeki parayı ihtiyaç sahiplerine bağışlamak, sahibinin kim olduğunu bilmediği için cüzdanı saklamak gerekir.\"},{\"label\":\"C\",\"text\":\"Cüzdanı kendine saklayarak, içinde bulunan parayı harcayabilir; bu, Allah’ın kendine verdiği bir nimet olarak görülür.\"},{\"label\":\"D\",\"text\":\"Cüzdanı okul güvenliğine teslim edip, okulun saklamasını beklemek en doğru adımdır; böylece sorumluluk okulda kalır.\"}]",
+  "correct_answer": "A",
+  "sol": "Nuh’un sabrı, İbrahim’in Allah’a güveni ve Yusuf’un doğruluğu, hepsi ‘dürüstlük’ ve ‘başkasının hakkını koruma’ temalarını içerir. Ahmet bu temaları cüzdanı alıp sahibine doğrudan geri vermekle hayata geçirir; parayı harcamaz, kimlikteki iletişimle sahibine ulaşır. Bu, kıssal öğütlerin en uygun sent",
+  "oc": "DKAB.5.4.2"
+ },
+ {
+  "id": "q_20b5aa9e-4d4c-403b-8dc0-519b6ac0b7aa",
+  "s": "sub_din",
+  "st": "REVIEW",
+  "stem_text": "Kureyş suresinin 4. ayeti şöyle çevrilir: “O, onlara açlıkta yemek verdi ve korkudan korudu.” Bu ayetin anlamını en doğru şekilde aşağıdaki ifadelerden hangisi açıklar?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Allah, Kureyş'e sadece ticaret yollarını açarak zenginlik sağladı ve bu yüzden onlara ibadet etmeleri gerektiğini söyledi.\"},{\"label\":\"B\",\"text\":\"Allah, Kureyş'e açlıkta yemek vererek ve korkudan koruyarak nimetlerini hatırlatıyor; bu yüzden onlara bu evin (Kâbe) Rabbine ibadet etmeleri gerektiğini hatırlatıyor.\"},{\"label\":\"C\",\"text\":\"Allah, Kureyş'e gelecekteki cennet vaatleriyle ödüllendireceğini söylemiş ve bu yüzden onları ibadet etmeye zorlamıştır.\"},{\"label\":\"D\",\"text\":\"Allah, Kureyş'in putlara tapmasını onaylamış ve onlara bu ibadeti sürdürmelerini emretmiştir.\"}]",
+  "correct_answer": "B",
+  "sol": "İlk adımda ayetin çevirisini okuruz: Allah, Kureyş’e açlıkta yemek verip korkudan korudu. İkinci adımda bu nimetlerin, Kureyş’in Allah’a ibadet etmesi gerektiğiyle bağlandığını fark ederiz. Üçüncü adımda seçenekleri bu bağlamda değerlendiririz. Seçenek B, Allah’ın bu iki nimeti hatırlatarak Kureyş’i",
+  "oc": "DKAB.5.4.3"
+ },
+ {
+  "id": "q_e2a3b681-dd86-4ff5-9689-1fec0ba26f8f",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "İşaretli top merkeze bakacak şekilde bir tur yürütülüyor. Turun sonunda niçin işaret başlangıçtaki yöne de geri gelir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Top, dolanma boyunca kendi ekseninde de bir tam dönüş yaptığı için\"},{\"label\":\"B\",\"text\":\"Topun laboratuvar dışına çıkarıldığı için\"},{\"label\":\"C\",\"text\":\"Dünya modelinin rengi değiştiği için\"},{\"label\":\"D\",\"text\":\"Top kendi ekseninde hiç dönmediği için\"}]",
+  "correct_answer": "A",
+  "sol": "İşaret farklı konumlarda farklı masa yönlerine bakar; tam tur sonunda başlangıç yönüne geri döner. Bu, bir tam dönmedir.",
+  "oc": "FB.5.1.2"
+ },
+ {
+  "id": "q_116f4148-8569-43cc-bbfa-4a467318afbc",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "İki görsel Ay’ın hep aynı yüzünü gösteriyor. Bir öğrenci bunlardan Ay’ın dönüş süresini kesin olarak hesaplıyor. Hangi değerlendirme uygundur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Aynı yüz görünüyorsa süre sıfırdır.\"},{\"label\":\"B\",\"text\":\"Kareler aynı yüzü gösterdiği için bir tur kesin tamamlanmıştır.\"},{\"label\":\"C\",\"text\":\"İki görsel yüzey benzerliğini gösterebilir. Süre için tarihli ve daha kapsamlı izleme gerekir.\"},{\"label\":\"D\",\"text\":\"Süre yalnız görsellerin dosya boyutuyla hesaplanır.\"}]",
+  "correct_answer": "C",
+  "sol": "İki fotoğrafın benzemesi bir tam turun başını ve sonunu göstermez. Dönme süresi için zamana dayalı daha çok kanıt gerekir.",
+  "oc": "FB.5.1.2"
+ },
+ {
+  "id": "q_9e9606dd-4448-4bd1-8ec2-44ff26c2ecd7",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir grup 5. sınıf öğrencisi, Ay’ın evrelerini gösteren bir model hazırlıyor. Modelde her evreyi temsil eden dairelerin içindeki aydınlatılmış kısmın yüzde oranı aşağıdaki gibi verilmiştir: Yeni Ay: %0, İlk Dördüncü: %50, Dolunay: %100, Son Dördüncü: %50. Modeli hazırlarken, her daireyi aynı boyutta kesiyor ve aydınlatılmış kısmı boyamak için uygun bir renk kullanıyorlar. Aşağıdaki ifadelerden hangisi, modelin Ay’ın gerçek evrelerini doğru temsil etmesi için doğrudur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"İlk Dördüncü ve Son Dördüncü evrelerinde aydınlatılmış kısım dairenin yarısıdır.\"},{\"label\":\"B\",\"text\":\"Yeni Ay’da dairenin tamamı aydınlatılmıştır.\"},{\"label\":\"C\",\"text\":\"Dolunayda aydınlatılmış kısım dairenin yarısıdır.\"},{\"label\":\"D\",\"text\":\"İlk Dördüncü evresinde aydınlatılmış kısım dairenin üçte biridir.\"}]",
+  "correct_answer": "A",
+  "sol": "Ay’ın evrelerinde aydınlatılan yüzey oranı yüzdeyle verilir. Yeni Ay’da %0 olduğu için daire hiç aydınlatılmaz; bu yüzden B yanlıştır. Dolunayda %100 yani dairenin tamamı aydınlatılır; bu yüzden C yanlıştır. İlk ve Son Dördüncü evrelerinde %50 aydınlatma vardır, yani dairenin yarısı aydınlatılmıştır",
+  "oc": "FB.5.1.3"
+ },
+ {
+  "id": "q_71eef148-feea-4ad5-906f-aa243eb9fc15",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir sınıfın çizelgesinde olay sırası doğru ama hangi görselin hangi konumda çizildiği belirtilmemiş. Bu modelin denetlenebilirliğini en çok ne artırır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Aynı fotoğrafı iki kez yazdırmak\"},{\"label\":\"B\",\"text\":\"En güzel görünen kareyi kapak yapmak\"},{\"label\":\"C\",\"text\":\"Evreleri alfabetik sıraya dizmek\"},{\"label\":\"D\",\"text\":\"Her görseli numaralı yörünge konumu ve sabit ışık oku ile eşleştirmek\"}]",
+  "correct_answer": "D",
+  "sol": "Konum-görünüş eşleşmesi ve ışık yönü yeniden gözlem yapılmasına ve hatanın bulunmasına yardım eder.",
+  "oc": "FB.5.1.3"
+ },
+ {
+  "id": "q_b42b4a69-22ba-4f96-ba4e-d5a68ec67286",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir öğrenci görselde son dördün adını yalnız sol taraf aydınlık diye koyuyor. Fotoğrafın dönüş yönü ve tarih bilgisi belirsiz. En güçlü bilimsel düzeltme nedir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Her fotoğrafta ekranın solunu kesin ölçüt ilan etmek\"},{\"label\":\"B\",\"text\":\"Yönü standartlaştırıp evrenin dolunaydan sonraki küçülme dönemine ait olduğunu tarihlerle doğrulamak\"},{\"label\":\"C\",\"text\":\"İlk ve son dördüne aynı ad verip geçmek\"},{\"label\":\"D\",\"text\":\"Açı bilgisi yerine kâğıt boyunu ölçmek\"}]",
+  "correct_answer": "B",
+  "sol": "Çerçeve yönü değişebilir. Zaman dizisi ile azalan aydınlık bölüm, son dördünü tanımlar.",
+  "oc": "FB.5.1.3"
+ },
+ {
+  "id": "q_79334767-4ce3-4432-8a95-a3158eb62f1d",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Dört gözlemde aydınlık şekiller beklenen sırayı izliyor ama ikinci fotoğraf ters yönden alınmış. Bilimsel raporda hangi düzeltme uygun olur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"İkinci görselin ters çekildiğini saklayıp etiketi zorla uydurmak\"},{\"label\":\"B\",\"text\":\"Bütün tarihleri silip sıralamayı renk tonuna bağlamak\"},{\"label\":\"C\",\"text\":\"Eksik koşulu sorgulamadan modelin kesin doğru olduğunu söylemek\"},{\"label\":\"D\",\"text\":\"Farklı bakışlı kaydı işaretleyip aynı Dünya görüşünden tekrar çekerek ilk ve düzeltilmiş kaydı karşılaştırmak\"}]",
+  "correct_answer": "D",
+  "sol": "Bilimsel model yeni kanıtla yenilenir. Bakış yönünü düzelterek görüntü değişiminin nedenini sınayabiliriz.",
+  "oc": "FB.5.1.3"
+ },
+ {
+  "id": "q_2e3defe8-cf13-4cd8-b7a5-665873266c9f",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Gösterge aynı çizgide duruyor. Bir öğrenci ölçeğe yukarıdan bakıp 5 N, diğeri aşağıdan bakıp 7 N okuyor. Bu uyuşmazlığı gidermek için ilk adım hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"7 N’yi seçmek, çünkü büyük değer daima doğrudur.\"},{\"label\":\"B\",\"text\":\"5 N ve 7 N değerlerini toplayıp 12 N yazmak.\"},{\"label\":\"C\",\"text\":\"Göstergeye daha fazla kuvvet uygulamak.\"},{\"label\":\"D\",\"text\":\"Gösterge hizasına geçip ölçeğe karşıdan bakarak yeniden okumak\"}]",
+  "correct_answer": "D",
+  "sol": "Açı değişince gösterge farklı çizgiyle hizalanmış gibi görünebilir. Ölçeğe karşıdan bakarak okumayı tekrarlamak gerekir.",
+  "oc": "FB.5.2.1"
+ },
+ {
+  "id": "q_9f2519e9-0039-4445-bf6e-2e5dcd44e723",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Öğretmen, kuvvetin hareketi hızlandırabildiğini gösteren bir etkinlik arıyor. Aşağıdaki gözlemlerden hangisi bu etkiye en doğrudan kanıt olur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Yumuşak bir sünger sıkılınca incelir.\"},{\"label\":\"B\",\"text\":\"İleri giden araba arkadan itildiğinde aynı yönde daha hızlı gider.\"},{\"label\":\"C\",\"text\":\"Duran top yandan dokunulduğunda kaymaya başlar.\"},{\"label\":\"D\",\"text\":\"Yuvarlanan bilye bir engele çarpınca durur.\"}]",
+  "correct_answer": "B",
+  "sol": "İlk gözlemde zaten hareket eden araba aynı yönde daha hızlı ilerler. Bu, hızlanmadır.",
+  "oc": "FB.5.2.1"
+ },
+ {
+  "id": "q_ce2817de-fdd2-48ff-a687-1e968adc0afa",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir sınıfın tablosunda kütlesi büyük olan kutunun ağırlığı da daha büyük çıkıyor. Kutular aynı sırada ölçülmüş. Bu bulgunun sınırı nedir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Dünya ve Ay’daki tüm cisimlerin ağırlık sıralaması her zaman kütlelerine uyar.\"},{\"label\":\"B\",\"text\":\"Ortak sıralama aynı yerde yapılan ölçümlerden çıkarılmıştır.\"},{\"label\":\"C\",\"text\":\"Kütle ve ağırlığın sayısal değerleri her zaman eşit olmalıdır.\"},{\"label\":\"D\",\"text\":\"Ağırlığın ölçülmesine gerek kalmamıştır.\"}]",
+  "correct_answer": "B",
+  "sol": "Aynı sırada yer çekimi koşulu ortaktır. Farklı konumlarda bu ortak koşul bulunmayabilir.",
+  "oc": "FB.5.2.3"
+ },
+ {
+  "id": "q_583db215-55ac-42fe-aafd-77fb668a69b6",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Dünya’da bir cismin kütlesi 1.200 g ölçülmüş. Ay’da aynı cismin kütlesi ders tablosuna kilogramla yazılacak. Hangi değer yazılır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"0,2 kg\"},{\"label\":\"B\",\"text\":\"12 kg\"},{\"label\":\"C\",\"text\":\"1,2 N\"},{\"label\":\"D\",\"text\":\"1,2 kg\"}]",
+  "correct_answer": "D",
+  "sol": "Bin gram bir kilogramdır. Bin iki yüz gram 1,2 kilogram eder ve Ay’a gidince kütle değişmez.",
+  "oc": "FB.5.2.3"
+ },
+ {
+  "id": "q_9c517fda-cff6-4acc-90e7-4ced7feaee3c",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir araba lastiğinin hava basıncı, lastiğin yoldaki sürtünmesini etkiler. Lastiğin yoldaki sürtünmesi arttığında, lastiğin aşınması hızlanır ve yakıt tüketimi artar. Aşağıdaki veri tablosunda, farklı hava basıncı değerlerine göre lastiğin aşınma hızı ve yakıt tüketimi verilmektedir. Bu tabloya göre, lastiğin aşınma hızı en düşük olan ve aynı zamanda yakıt tüketiminin en az olduğu hava basıncı değerini seçiniz. Lastiğin aşınma hızı ve yakıt tüketimi, hava basıncı arttıkça azalır. Tablo verileri: Hava Basıncı (psi): 28, 30, 32, 34. Aşınma Hızı (mm/ay): 0,45, 0,38, 0,32, 0,28. Yakıt Tüketimi (L/100km): 7,8, 7,2, 6,5, 6,0.",
+  "options_json": "[{\"label\":\"A\",\"text\":\"28 psi: Aşınma Hızı 0,45 mm/ay, Yakıt Tüketimi 7,8 L/100km\"},{\"label\":\"B\",\"text\":\"30 psi: Aşınma Hızı 0,38 mm/ay, Yakıt Tüketimi 7,2 L/100km\"},{\"label\":\"C\",\"text\":\"32 psi: Aşınma Hızı 0,32 mm/ay, Yakıt Tüketimi 6,5 L/100km\"},{\"label\":\"D\",\"text\":\"34 psi: Aşınma Hızı 0,28 mm/ay, Yakıt Tüketimi 6,0 L/100km\"}]",
+  "correct_answer": "D",
+  "sol": "Tabloya göre, hava basıncı arttıkça aşınma hızı ve yakıt tüketimi azalır. 34 psi değerinde aşınma hızı 0,28 mm/ay ve yakıt tüketimi 6,0 L/100km olarak en düşük değerlere sahiptir. Bu nedenle doğru cevap D'dir.",
+  "oc": "FB.5.2.4"
+ },
+ {
+  "id": "q_2efc5be0-0d94-493c-aba3-54aa163709a7",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Aşağıdaki bilgiler bir bitki hücresi (B) ve bir hayvan hücresi (H) için tipik organel sayısını ve bazı nitelikleri göstermektedir:  • Kloroplast: B = 2, H = 0  • Mitokondri: B = 12, H = 18  • Hücre duvarı: B = var, H = yok  • Vakuol: B = büyük, H = küçük  Bu verilere dayanarak, aşağıdaki ifadelerden hangisi doğrudur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Hayvan hücresi, bitki hücresinden daha fazla kloroplast içerir.\"},{\"label\":\"B\",\"text\":\"Bitki hücresi, hayvan hücresinden daha fazla mitokondri içerir.\"},{\"label\":\"C\",\"text\":\"Her iki hücre de hücre duvarına sahiptir.\"},{\"label\":\"D\",\"text\":\"Bitki hücresi, kloroplast içerdiği için fotosentez yapabilir; hayvan hücresi ise yapamaz.\"}]",
+  "correct_answer": "D",
+  "sol": "İlk olarak organel sayılarını ve özelliklerini karşılaştırıyoruz. Kloroplast sayısı B’de 2, H’de 0 olduğundan hayvan hücresi kloroplast içermez. Mitokondri sayısı B’de 12, H’de 18 olduğundan hayvan hücresi daha fazla mitokondriye sahiptir. Hücre duvarı sadece bitki hücresinde vardır. Dolayısıyla yal",
+  "oc": "FB.5.3.1"
+ },
+ {
+  "id": "q_f789fce7-0388-4b18-b26f-b15b8af93942",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir öğrenci kemikleri şekillerine göre üç kutuya ayırıyor. Hangi başlıklar uygundur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Uzun, kısa, yassı\"},{\"label\":\"B\",\"text\":\"Oynar, yarı oynar, oynamaz\"},{\"label\":\"C\",\"text\":\"Düz, çizgili, kalp\"},{\"label\":\"D\",\"text\":\"İstemli, istemsiz, hareketsiz\"}]",
+  "correct_answer": "A",
+  "sol": "Kemikler temel düzeyde uzun, kısa ve yassı olarak örneklendirilir.",
+  "oc": "FB.5.3.3"
+ },
+ {
+  "id": "q_519976a9-a4ff-4533-a43a-38c47262d5a0",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir kas görselinde kalbin duvarındaki kaslar işaretlenmiş. Hangi etiket kullanılmalıdır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Düz kas\"},{\"label\":\"B\",\"text\":\"Uyluk kemiği\"},{\"label\":\"C\",\"text\":\"Kalp kası\"},{\"label\":\"D\",\"text\":\"Dirsek eklemi\"}]",
+  "correct_answer": "C",
+  "sol": "Kalbin duvarında bulunan kas türü kalp kasıdır.",
+  "oc": "FB.5.3.3"
+ },
+ {
+  "id": "q_8cb52978-a0a4-475e-85e6-cbee14c2016d",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir kartta “Hem şekil verir hem bazı iç organları korur” yazıyor. Hangi yapı bu iki göreve birlikte örnek olur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"İskelet\"},{\"label\":\"B\",\"text\":\"Kan\"},{\"label\":\"C\",\"text\":\"Mide\"},{\"label\":\"D\",\"text\":\"Düz kas\"}]",
+  "correct_answer": "A",
+  "sol": "İskelet vücudu destekler ve kafatası ile göğüs kafesi gibi bölümleriyle koruma sağlar.",
+  "oc": "FB.5.3.3"
+ },
+ {
+  "id": "q_6a7757f6-c7b7-4d5a-aebb-91ea43dc78c7",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Öğrenci kas gruplarını “Üst kol, bağırsak duvarı, kalp duvarı” görselleriyle tanıtıyor. Hangi sıralama doğrudur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Düz kas, kalp kası, çizgili iskelet kası\"},{\"label\":\"B\",\"text\":\"Kalp kası, düz kas, çizgili iskelet kası\"},{\"label\":\"C\",\"text\":\"Üçü de düz kas\"},{\"label\":\"D\",\"text\":\"Çizgili iskelet kası, düz kas, kalp kası\"}]",
+  "correct_answer": "D",
+  "sol": "Kola bağlı iskelet kası çizgili, bağırsak duvarındaki düz, kalpteki kalp kasıdır.",
+  "oc": "FB.5.3.3"
+ },
+ {
+  "id": "q_176ad3e6-9569-4f92-bc65-0a5c41f02f8e",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir öğrenci, görselde uzun kol kemiğinin ortasına eklem etiketi koymuş. Görselde dirsek bağlantısı açıkça görülüyor. Etiketi nereye taşımalıdır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Üst kol kemiğinin en kalın olduğu yere\"},{\"label\":\"B\",\"text\":\"Kol kasının en yumuşak görünen kısmına\"},{\"label\":\"C\",\"text\":\"Omuzdan uzak herhangi bir yere\"},{\"label\":\"D\",\"text\":\"Üst ve ön kol kemiklerinin dirsekte birleştiği yere\"}]",
+  "correct_answer": "D",
+  "sol": "Aranan yer dirsekte iki kemiğin birleştiği bölgedir. Kemiğin ortası eklem değildir.",
+  "oc": "FB.5.3.3"
+ },
+ {
+  "id": "q_bbf6b890-789c-400c-ae62-e480afd5f62f",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir sınıfta karanlıkta bir el feneri 2 m uzağa bir beyaz perdeye yönlendirilmiştir. Fener ile perde arasına, fenerden 0,5 m uzakta, 1 cm genişliğinde dar bir yarık kesen opak bir karton yerleştirilir. Perdede görülen ışık izi yalnızca 2 cm uzunluğunda düz bir çizgidir. Aşağıdaki ifadelerden hangisi, ışığın her yönde doğrusal bir yol izlediği bilimsel iddiasını en doğru şekilde açıklar?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Işık düz hatta ilerler, yarık dar bir ışın demeti oluşturur ve perdeye düz bir çizgi olarak ulaşır.\"},{\"label\":\"B\",\"text\":\"Işık kenarlardan kıvrılarak geçer, bu yüzden perde üzerindeki iz uzun bir çizgi olur.\"},{\"label\":\"C\",\"text\":\"Işık her yönde yayılır; eğer doğruysa perde üzerindeki iz dairesel bir şekil olmalıydı.\"},{\"label\":\"D\",\"text\":\"Işık yarıktan yansır ve bu yansıma sonucu düz bir çizgi elde edilir.\"}]",
+  "correct_answer": "A",
+  "sol": "1. Işık kaynağından çıkan ışınların düz hat üzerinde hareket ettiğini biliriz. 2. Dar bir yarıktan geçen ışınlar da aynı doğrusal yoldan devam eder; bu yüzden perdeye ulaşan ışık dar bir çizgi oluşturur. Diğer seçeneklerde ışığın bükülmesi, yayılması ya da yansıtılması varsayılmıştır ki deneyde gözl",
+  "oc": "FB.5.4.1"
+ },
+ {
+  "id": "q_ad8bb826-c6a2-4923-9f75-6f9fb6a37c1a",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir deneyde 1 kg su 10 °C ısıtılıyor ve bir başka deneyde 1 kg buz 0 °C'den suya eriyor. Aşağıdaki ifadelerden hangisi, ısı (enerji) miktarı açısından doğruyu belirtir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Buzun 1 kg'ının erimesi için gereken ısı, suyun 1 kg'ını 10 °C ısıtmak için gereken ısıdan daha fazladır.\"},{\"label\":\"B\",\"text\":\"Su 1 kg'ını 10 °C ısıtmak, buz 1 kg'ını eritecek olandan daha fazla ısı gerektirir.\"},{\"label\":\"C\",\"text\":\"İki işlem de aynı miktarda ısı ister, çünkü kütleler aynıdır.\"},{\"label\":\"D\",\"text\":\"Isı miktarı sadece sıcaklık değişimine bağlıdır; erime sürecinde ısı yoktur.\"}]",
+  "correct_answer": "A",
+  "sol": "İlk olarak, suyun 1 kg'ını 10 °C ısıtmak için Q = m·c·ΔT formülüyle Q = 1 kg·4,18 kJ/kg·°C·10 °C = 41,8 kJ bulunur. Buzun 1 kg'ının erimesi için gizli ısı Q = m·L formülüyle Q = 1 kg·334 kJ/kg = 334 kJ olur. 334 kJ, 41,8 kJ’den çok daha büyüktür; dolayısıyla erime daha fazla ısı ister. Bu nedenle do",
+  "oc": "FB.5.5.2"
+ },
+ {
+  "id": "q_82b84edc-dcbb-4e98-9a0f-8637635580f5",
+  "s": "sub_fen",
+  "st": "APPROVED",
+  "stem_text": "Efe, suları karıştırdıktan sonra termometreyi farklı zamanlarda okuyor. Ölçümleri tabloya yazıyor.\n\nÖlçüm zamanı: 5. saniye · Termometre: 33 °C\nÖlçüm zamanı: 10. saniye · Termometre: 36 °C\nÖlçüm zamanı: 15. saniye · Termometre: 38 °C\nÖlçüm zamanı: 20. saniye · Termometre: 38 °C\n\nSıcaklık 15. saniyeden itibaren sabit kaldığına göre son sıcaklık olarak hangi değer yazılmalıdır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"33 °C\"},{\"label\":\"B\",\"text\":\"36 °C\"},{\"label\":\"C\",\"text\":\"37 °C\"},{\"label\":\"D\",\"text\":\"38 °C\"}]",
+  "correct_answer": "D",
+  "sol": "Her iki okumada da otuz sekiz derece yazıyor. Sıcaklık sabitlendiği için son sıcaklık otuz sekiz derece olarak kaydedilir.",
+  "oc": "FB.5.5.3"
+ },
+ {
+  "id": "q_c3e28fe4-35c5-499b-b7e9-774369638faf",
+  "s": "sub_fen",
+  "st": "APPROVED",
+  "stem_text": "Elif ve Deniz, yalıtımlı bir kapta 52 °C ve 22 °C sıcaklığındaki su örneklerini karıştırıyor.\n\nÖlçüm: K suyu, önce · Sıcaklık: 52 °C\nÖlçüm: L suyu, önce · Sıcaklık: 22 °C\nÖlçüm: Karışım, sonra · Sıcaklık: 34 °C\n\nTabloya göre hangi yorum ölçümlerle desteklenir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"K soğumuş, L ısınmıştır.\"},{\"label\":\"B\",\"text\":\"K ve L’nin ikisi de soğumuştur.\"},{\"label\":\"C\",\"text\":\"K ısınmış, L soğumuştur.\"},{\"label\":\"D\",\"text\":\"K ve L’nin sıcaklığı değişmemiştir.\"}]",
+  "correct_answer": "A",
+  "sol": "K’nın sıcaklığı elli ikiden otuz dörde iner. L’nin sıcaklığı yirmi ikiden otuz dörde çıkar. K soğurken L ısınmıştır.",
+  "oc": "FB.5.5.3"
+ },
+ {
+  "id": "q_e74513f3-a561-485e-aae9-abdd9b4a4510",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir bilim öğretmeni, sınıfındaki öğrencilerin ısı etkisiyle hâl değiştirebileceğini gözlemlemek için bir deney düzenlemiştir. Öğrencilerden bir grup, ısıya maruz bırakılmış bir buz küresinin erimesini ve oluşan suyun hacmini ölçmeleri istenmiştir. Deneyde kullanılan buz küresinin başlangıç hacmi 250 mililitre (mL) olarak belirtilmiştir. Buz küresi tamamen eridiğinde, ölçülen suyun hacmi 275 mililitre (mL) olarak bulunmuştur. Öğrencilerden, bu deney sonucuna dayanarak aşağıdakilerden hangisinin doğruluğunu değerlendirmeleri istenmektedir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Buz küresinin erimesi sonucunda oluşan suyun hacmi, başlangıç hacminden daha az olmalıdır.\"},{\"label\":\"B\",\"text\":\"Buz küresinin erimesi sonucunda oluşan suyun hacmi, başlangıç hacmiyle aynı olmalıdır.\"},{\"label\":\"C\",\"text\":\"Buz küresinin erimesi sonucunda oluşan suyun hacmi, başlangıç hacminden 25 mililitre (mL) daha az olmalıdır.\"},{\"label\":\"D\",\"text\":\"Buz küresinin erimesi sonucunda oluşan suyun hacmi, başlangıç hacminden daha fazla olmalıdır.\"}]",
+  "correct_answer": "D",
+  "sol": "Buz küresinin başlangıç hacmi 250 mL, erimesinden sonra oluşan suyun hacmi 275 mL'dir. Erime sürecinde buzun hacminin arttığı gözlemlenmiştir. Bu durum, buzun erimesiyle suya dönüşürken hacmin arttığı bilimsel gerçeğiyle örtüşmektedir. Dolayısıyla, buz küresinin erimesi sonucunda oluşan suyun hacmin",
+  "oc": "FB.5.5.4"
+ },
+ {
+  "id": "q_fbdd33a3-096f-44a5-91f0-be41022a413d",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir laboratuvar çalışmasında, farklı malzemelerin ısı iletim hızını ölçen bir cihaz kullanılmıştır. Cihazın verdiği sonuçlar aşağıdaki tabloda gösterilmiştir. Bu tabloya göre, ısı iletim hızının en yüksek olduğu malzeme hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Alüminyum (250,0 W/mK)\"},{\"label\":\"B\",\"text\":\"Çelik (50,0 W/mK)\"},{\"label\":\"C\",\"text\":\"Keramik (5,0 W/mK)\"},{\"label\":\"D\",\"text\":\"Bakır (1.000,5 W/mK)\"}]",
+  "correct_answer": "D",
+  "sol": "Tablodaki değerleri karşılaştırarak en büyük sayıyı buluruz. 1.000,5 W/mK değeri diğerlerinden daha büyüktür. Bu nedenle cevap D'dir: Bakır.",
+  "oc": "FB.5.5.5"
+ },
+ {
+  "id": "q_9ca32761-7ae4-4a5e-bb82-e348b38aef30",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir evin bodrum katındaki duvarın iç yüzeyinde ısı yalıtım malzemesi olarak polistiren köpük levha kullanılmıştır. Levha üzerindeki etiket bilgilerine göre, levha kalınlığı 5 santimetre (cm) ve ısı iletim katsayısı (U) 0,040 W/m²·K'dir. Evin iç ortam sıcaklığı 22 derece C (°C) ve dış ortam sıcaklığı 5 derece C (°C) olarak ölçülmüştür. Bu verilerle, duvar üzerinden geçen ısı akısının (Q) günlük miktarını hesaplayıp doğru bir bilimsel model oluşturmak için aşağıdaki ifadelerden hangisi doğrudur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"18,36 GJ (22 + 5 = 27 K farkı kullanılarak hesaplanmıştır)\"},{\"label\":\"B\",\"text\":\"18,36 GJ (R = 25 m²·K/W, ΔT = 17 K kullanılarak hesaplanmıştır)\"},{\"label\":\"C\",\"text\":\"18,36 GJ (Doğrudan U = 0,040 W/m²·K kullanılarak hesaplanmıştır)\"},{\"label\":\"D\",\"text\":\"18,36 GJ (Zamanı 24 saat olarak kullanılarak hesaplanmıştır)\"}]",
+  "correct_answer": "B",
+  "sol": "İstenen ısı akısı günlük miktarını hesaplamak için önce ısı iletim katsayısının tersini (R) alıp, ardından duvar yüzey alanını ve sıcaklık farkını kullanmalıyız. 1. R değeri: R = 1/U = 1 / 0,040 = 25 m²·K/W. 2. Sıcaklık farkı: ΔT = 22 - 5 = 17 K. 3. Günlük ısı akısı: Q = R × A × ΔT × t. Verilen duva",
+  "oc": "FB.5.5.6"
+ },
+ {
+  "id": "q_ea9fdece-9325-477d-9973-eb270f53ee38",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir devre şemasında aşağıdaki dört eleman bulunuyor: direnç, ampul, pil ve anahtar. Şemada direnç, ampul ve pilin standart sembolleri çizilmiş, ancak anahtar sadece iki uç arasında düz bir hat olarak gösterilmiş. Bu dört elemandan hangisi şemada standart bir sembolle gösterilmemiştir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Direnç\"},{\"label\":\"B\",\"text\":\"Ampul\"},{\"label\":\"C\",\"text\":\"Pil\"},{\"label\":\"D\",\"text\":\"Anahtar\"}]",
+  "correct_answer": "D",
+  "sol": "Şemada direnç (iki uçlu düz çizgi), ampul (iki paralel çizgi arasında dik çizgi) ve pil (yan yana iki çizgi) standart sembollerle gösterilmiştir. Anahtar ise sadece iki uç arasında düz bir hat olarak, standart bir sembol olmadan çizilmiştir. Dolayısıyla standart sembolle gösterilmeyen eleman anahtar",
+  "oc": "FB.5.6.1"
+ },
+ {
+  "id": "q_db0af102-688a-4b04-9ac8-2c1b60ea2d7a",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir deneyde, bir pil, bir anahtar ve bir ampul içeren basit bir devre kuruldu. Pilin voltajı ve devredeki ampul sayısı değiştirildi ve ampul parlaklığı 1 (çok az) ile 4 (çok parlak) arasında sayısal olarak kaydedildi. Aşağıdaki tablo gözlemleri göstermektedir:",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Parlaklık, bataryanın voltajı arttıkça artar; ampul sayısı arttıkça azalır.\"},{\"label\":\"B\",\"text\":\"Parlaklık sadece bataryanın voltajına bağlıdır; ampul sayısı değişmez.\"},{\"label\":\"C\",\"text\":\"Parlaklık sadece ampul sayısına bağlıdır; voltaj değişmez.\"},{\"label\":\"D\",\"text\":\"Parlaklık, bataryanın voltajı ve ampul sayısına bağlı değildir; sadece anahtarın açılma süresi etkiler.\"}]",
+  "correct_answer": "A",
+  "sol": "Tabloya bakıldığında, aynı ampul sayısında voltaj arttıkça parlaklık puanı yükselir (1.5 V → 2, 3 V → 4, 4.5 V → 4). Aynı voltajda ampul sayısı ikiye çıktığında parlaklık puanı düşer (ör. 3 V, 1 ampul = 4; 2 ampul = 2). Bu iki eğilim birlikte, parlaklığın voltajla artıp, serideki ampul sayısı arttık",
+  "oc": "FB.5.6.3"
+ },
+ {
+  "id": "q_d43c9244-2afa-46bf-beb4-8e677c9ab454",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bilim kulübü tablosu modelinde kullanılan plastik işlenerek yeniden üretime giriyor. Bu işlem nedir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Doğrudan yeniden kullanım\"},{\"label\":\"B\",\"text\":\"Atığı karışık çöpe atma\"},{\"label\":\"C\",\"text\":\"Geri dönüşüm\"},{\"label\":\"D\",\"text\":\"Yalnız atığı tartma\"}]",
+  "correct_answer": "C",
+  "sol": "Geri dönüşümde atık malzeme işlenerek üretimde yeniden değerlendirilir.",
+  "oc": "FB.5.7.2"
+ },
+ {
+  "id": "q_81b90c70-9b2d-403d-9737-1fac3ec429ea",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bilim kulübü tablosu. Plastik ürünü yapılırken yeni hammadde tasarrufu neyi ifade eder?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Ürün sayısının mutlaka artması\"},{\"label\":\"B\",\"text\":\"Maddenin etiketinin büyümesi\"},{\"label\":\"C\",\"text\":\"Aynı iş için daha az yeni kaynak kullanılması\"},{\"label\":\"D\",\"text\":\"Her üretimde hiç enerji harcanmaması\"}]",
+  "correct_answer": "C",
+  "sol": "Kaynak tasarrufu, yapılan iş için gereken yeni kaynak miktarının azaltılmasıdır.",
+  "oc": "FB.5.7.2"
+ },
+ {
+  "id": "q_d48532f8-fd84-4087-9ece-0340ad0179f0",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bilim kulübü tablosu raporunda iki üretim modeli karşılaştırılıyor. Hangi veri aynı birimle kayıt edilmeli?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Üretim gruplarının sevdiği renk\"},{\"label\":\"B\",\"text\":\"Kutuların sıradaki yeri\"},{\"label\":\"C\",\"text\":\"Proje panosunun çizim türü\"},{\"label\":\"D\",\"text\":\"İki yöntemin kullandığı yeni hammadde miktarı\"}]",
+  "correct_answer": "D",
+  "sol": "Aynı birimde kaydedilen hammadde değerleri doğrudan kıyaslanabilir.",
+  "oc": "FB.5.7.2"
+ },
+ {
+  "id": "q_b03d590d-99ab-4215-ac9a-bb1ba03e0c8f",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bilim kulübü tablosu etkinliğinde bir eşya işlenmeden tekrar aynı amaçla kullanılıyor. Bu hangi uygulamadır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Yeni hammadde çıkarma\"},{\"label\":\"B\",\"text\":\"Atığı uzaklaştırma\"},{\"label\":\"C\",\"text\":\"Geri dönüşüm\"},{\"label\":\"D\",\"text\":\"Yeniden kullanım\"}]",
+  "correct_answer": "D",
+  "sol": "İşlemeden tekrar kullanmak yeniden kullanımdır. İşleyerek üretime katmak geri dönüşümdür.",
+  "oc": "FB.5.7.2"
+ },
+ {
+  "id": "q_4b0fc81a-1ea3-4f33-a88d-092a5327b03f",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bilim kulübü tablosu defterinde ilk yöntem için “16 birim”, ikinci yöntem için birimsiz sayı yazılmış. Hangi düzeltme gerekir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"İkinci ölçümün aynı birimde olduğunu doğrulayıp kaydetmek\"},{\"label\":\"B\",\"text\":\"İki yöntemin adını aynı yazmak\"},{\"label\":\"C\",\"text\":\"İlk ölçümü listeden silmek\"},{\"label\":\"D\",\"text\":\"İkinci ölçümün sayısını rastgele büyütmek\"}]",
+  "correct_answer": "A",
+  "sol": "Birimi doğrulamadan iki sayı arasındaki fark anlamlı yorumlanamaz.",
+  "oc": "FB.5.7.2"
+ },
+ {
+  "id": "q_be090938-86ef-42bf-9571-2307fb755c08",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bilim kulübü tablosu modelinde yalnız hammadde ölçülmüş. “Kesinlikle daha az enerji kullanılmıştır” iddiası için ne eksik?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Yeni hammadde başlığı\"},{\"label\":\"B\",\"text\":\"Öğrencilerin isimlerinin sıralaması\"},{\"label\":\"C\",\"text\":\"Her modelin kâğıt rengi\"},{\"label\":\"D\",\"text\":\"İki yöntem için enerji tüketim verisi\"}]",
+  "correct_answer": "D",
+  "sol": "Hammadde verisi enerji tüketimini tek başına göstermez.",
+  "oc": "FB.5.7.2"
+ },
+ {
+  "id": "q_4b8920ec-f1c4-4376-b8b7-d4602e07d1a9",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bilim kulübü tablosu için daha sağlam bir karşılaştırma arandığında hangi kayıt planı seçilmeli?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Yalnız bir yöntemin adını yazmak\"},{\"label\":\"B\",\"text\":\"En iyi görünen tek denemeyi ilan etmek\"},{\"label\":\"C\",\"text\":\"Aynı tür ve miktarda ürün için iki yöntemin kullanım verilerini birkaç denemede kaydetmek\"},{\"label\":\"D\",\"text\":\"Farklı miktar ürünleri ölçmeden karşılaştırmak\"}]",
+  "correct_answer": "C",
+  "sol": "Ürün miktarını eşitlemek ve ölçümü tekrarlamak karşılaştırmanın gücünü artırır.",
+  "oc": "FB.5.7.2"
+ },
+ {
+  "id": "q_e4fe2528-9ca4-40d9-8765-797a933f7f92",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Kantin ambalaj kutusu ekibi “yanına atık türü görselleri kondu” yazıyor. Bu not deneyimin hangi bölümünü açıklar?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Belediyenin toplama gününü\"},{\"label\":\"B\",\"text\":\"Atığın kütlesini\"},{\"label\":\"C\",\"text\":\"Geleceğe ilişkin kesin sonucu\"},{\"label\":\"D\",\"text\":\"Yapılan düzenlemeyi\"}]",
+  "correct_answer": "D",
+  "sol": "Uygulama günlüğünde yapılan değişiklik sonuçlardan ayrı kaydedilir.",
+  "oc": "FB.5.7.3"
+ },
+ {
+  "id": "q_0a40ba41-3c0b-4f42-8769-b9d234330846",
+  "s": "sub_fen",
+  "st": "REVIEW",
+  "stem_text": "Bir ilkokul, haftalık yemek artıkları ve meyve‑sebze atıklarını kompost yaparak değerlendirmek istiyor. Okulun her hafta ürettiği organik atık miktarı şu şekildedir: sebze artığı 45 kg, meyve artığı 30 kg. Kompost kutusunun maksimum kapasitesi 200 kg’dır ve her hafta içinde %5 oranında (havalandırma nedeniyle) kayıp yaşanır. Okul, bu sistemin 4 hafta boyunca kapasiteyi aşmadan sürdürülebilir olup olmadığını belirlemek istiyor. Aşağıdaki seçeneklerden hangisi bu soruya doğru cevabı verir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Evet, 4 haftada kapasite aşılmaz.\"},{\"label\":\"B\",\"text\":\"Hayır, 4 haftada kapasite aşılır.\"},{\"label\":\"C\",\"text\":\"Evet, ama sadece 3 hafta sürdürülebilir.\"},{\"label\":\"D\",\"text\":\"Hayır, çünkü kağıt atıklarını da kompostlamamalı.\"}]",
+  "correct_answer": "B",
+  "sol": "1) Haftalık organik atık = 45 kg + 30 kg = 75 kg. 2) İlk hafta: 75 kg eklenir → %5 kayıp = 3,75 kg, kalan 71,25 kg. 3) İkinci hafta: 71,25 kg + 75 kg = 146,25 kg → %5 kayıp = 7,31 kg, kalan 139,44 kg. 4) Üçüncü hafta: 139,44 kg + 75 kg = 214,44 kg, bu değer 200 kg’ı aşar; kapasite dolmadan ekleme ya",
+  "oc": "FB.5.7.3"
+ },
+ {
+  "id": "q_90f5ea59-15f4-4585-8e69-8e5e9e6a91ec",
+  "s": "sub_ing",
+  "st": "REVIEW",
+  "stem_text": "Aile üyelerinin haftalık serbest zaman sınırı 10 saattir. Aşağıdaki tabloda, bu hafta her birinin şu ana kadar hobi ve aktivitelerine harcadığı saatler verilmiştir. Aile, Cumartesi akşamı 2 saat sürecek bir film izlemeye gitmek istiyor. Hangi aile üyesi, mevcut harcamalarını aşmadan bu filme katılabilir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Anne\"},{\"label\":\"B\",\"text\":\"Mehmet\"},{\"label\":\"C\",\"text\":\"Ayşe\"},{\"label\":\"D\",\"text\":\"Ali\"}]",
+  "correct_answer": "C",
+  "sol": "Tablodan harcanan saatler: Anne 9, Mehmet 9, Ayşe 6, Ali 9. Kalan zaman = 10 – harcanan. Anne:1 saat, Mehmet:1 saat, Ayşe:4 saat, Ali:1 saat. Film 2 saat süreceği için yalnızca kalan süresi 2 saatten fazla olan Ayşe katılabilir. Doğru seçenek C – Ayşe.",
+  "oc": "ENG.5.4.W5"
+ },
+ {
+  "id": "q_a2f3eb49-a554-4355-aa67-7e63d72c8257",
+  "s": "sub_ing",
+  "st": "REVIEW",
+  "stem_text": "Aşağıdaki dört cümle, doğada yaşayan hayvanların yaşam alanları hakkında bilgiler içermektedir. Bir beşinci sınıf öğrencisinin “Doğadaki yaşam ve hayvanların yaşam alanları” konulu kısa bir yazı taslağı hazırlaması isteniyor. Bu taslakta cümlelerin mantıklı bir akışta sıralanması gerekir. En uygun sıralamayı seçiniz.",
+  "options_json": "[{\"label\":\"A\",\"text\":\"4 – 2 – 1 – 3\"},{\"label\":\"B\",\"text\":\"1 – 2 – 3 – 4\"},{\"label\":\"C\",\"text\":\"2 – 4 – 1 – 3\"},{\"label\":\"D\",\"text\":\"4 – 1 – 2 – 3\"}]",
+  "correct_answer": "A",
+  "sol": "İlk adımda, genel bir giriş cümlesi arıyoruz; bu cümle 4 numaralı “Doğadaki hayvanların farklı yaşam alanları, ekosistemi dengeler.” ifadesidir ve konunun çerçevesini çizer. Bu cümle yazının başında yer almalıdır. Sonra, spesifik hayvanların yaşam alanları hakkında bilgiler gelir. Mantıklı bir akış ",
+  "oc": "ENG5.7.W3"
+ },
+ {
+  "id": "q_c046cb08-a365-4d7a-93ce-4ae6dfb0fc81",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "7.034.125 sayısının Türkçe okunuşu aşağıdakilerden hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"yedi milyon otuz beş bin yüz yirmi beş\"},{\"label\":\"B\",\"text\":\"yedi milyon otuz dört bin yüz yirmi beş\"},{\"label\":\"C\",\"text\":\"yedi milyon otuz üç bin yüz yirmi beş\"},{\"label\":\"D\",\"text\":\"sekiz milyon otuz dört bin yüz yirmi beş\"}]",
+  "correct_answer": "B",
+  "sol": "Sayıyı üçerli bölüklere ayırırız: 7.034.125. Sıfır olan bölükler atlanır. Doğru okunuş “yedi milyon otuz dört bin yüz yirmi beş” olur.",
+  "oc": "MAT.5.1.1"
+ },
+ {
+  "id": "q_6d13b385-30e2-4923-8aac-bdde04dc17e2",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "32.005.406 sayısının Türkçe okunuşu aşağıdakilerden hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"otuz iki milyon beş bin dört yüz altı\"},{\"label\":\"B\",\"text\":\"otuz iki milyon altı bin dört yüz altı\"},{\"label\":\"C\",\"text\":\"otuz iki milyon dört bin dört yüz altı\"},{\"label\":\"D\",\"text\":\"otuz üç milyon beş bin dört yüz altı\"}]",
+  "correct_answer": "A",
+  "sol": "Sayıyı üçerli bölüklere ayırırız: 32.005.406. Sıfır olan bölükler atlanır. Doğru okunuş “otuz iki milyon beş bin dört yüz altı” olur.",
+  "oc": "MAT.5.1.1"
+ },
+ {
+  "id": "q_3b306d71-69c6-48f7-ac52-e0a2836e61ec",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "4.600.008 sayısının Türkçe okunuşu aşağıdakilerden hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"dört milyon altı yüz bir bin sekiz\"},{\"label\":\"B\",\"text\":\"dört milyon beş yüz doksan dokuz bin sekiz\"},{\"label\":\"C\",\"text\":\"dört milyon altı yüz bin sekiz\"},{\"label\":\"D\",\"text\":\"beş milyon altı yüz bin sekiz\"}]",
+  "correct_answer": "C",
+  "sol": "Sayıyı üçerli bölüklere ayırırız: 4.600.008. Sıfır olan bölükler atlanır. Doğru okunuş “dört milyon altı yüz bin sekiz” olur.",
+  "oc": "MAT.5.1.1"
+ },
+ {
+  "id": "q_3ac705b2-0cf0-4ab2-9203-110532141dc1",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "15.000.019 sayısının Türkçe okunuşu aşağıdakilerden hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"on beş milyon bin on dokuz\"},{\"label\":\"B\",\"text\":\"on beş milyon on dokuz\"},{\"label\":\"C\",\"text\":\"on dört milyon dokuz yüz doksan dokuz bin on dokuz\"},{\"label\":\"D\",\"text\":\"on altı milyon on dokuz\"}]",
+  "correct_answer": "B",
+  "sol": "Sayıyı üçerli bölüklere ayırırız: 15.000.019. Sıfır olan bölükler atlanır. Doğru okunuş “on beş milyon on dokuz” olur.",
+  "oc": "MAT.5.1.1"
+ },
+ {
+  "id": "q_897a3fc7-cf3e-49af-9d44-55d26acad2de",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "67.800.090 sayısının Türkçe okunuşu aşağıdakilerden hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"altmış yedi milyon sekiz yüz bin doksan\"},{\"label\":\"B\",\"text\":\"altmış yedi milyon sekiz yüz bir bin doksan\"},{\"label\":\"C\",\"text\":\"altmış yedi milyon yedi yüz doksan dokuz bin doksan\"},{\"label\":\"D\",\"text\":\"altmış sekiz milyon sekiz yüz bin doksan\"}]",
+  "correct_answer": "A",
+  "sol": "Sayıyı üçerli bölüklere ayırırız: 67.800.090. Sıfır olan bölükler atlanır. Doğru okunuş “altmış yedi milyon sekiz yüz bin doksan” olur.",
+  "oc": "MAT.5.1.1"
+ },
+ {
+  "id": "q_6bbe30cc-aa37-4cf2-b6fd-a1ea08c666c0",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "908.070.050 sayısının Türkçe okunuşu aşağıdakilerden hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"dokuz yüz sekiz milyon yetmiş bir bin elli\"},{\"label\":\"B\",\"text\":\"dokuz yüz sekiz milyon altmış dokuz bin elli\"},{\"label\":\"C\",\"text\":\"dokuz yüz dokuz milyon yetmiş bin elli\"},{\"label\":\"D\",\"text\":\"dokuz yüz sekiz milyon yetmiş bin elli\"}]",
+  "correct_answer": "D",
+  "sol": "Sayıyı üçerli bölüklere ayırırız: 908.070.050. Sıfır olan bölükler atlanır. Doğru okunuş “dokuz yüz sekiz milyon yetmiş bin elli” olur.",
+  "oc": "MAT.5.1.1"
+ },
+ {
+  "id": "q_0066d653-2495-4153-9ea5-7a0e072a1f5d",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "106.004.200 sayısının Türkçe okunuşu aşağıdakilerden hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"yüz altı milyon dört bin iki yüz\"},{\"label\":\"B\",\"text\":\"yüz altı milyon beş bin iki yüz\"},{\"label\":\"C\",\"text\":\"yüz altı milyon üç bin iki yüz\"},{\"label\":\"D\",\"text\":\"yüz yedi milyon dört bin iki yüz\"}]",
+  "correct_answer": "A",
+  "sol": "Sayıyı üçerli bölüklere ayırırız: 106.004.200. Sıfır olan bölükler atlanır. Doğru okunuş “yüz altı milyon dört bin iki yüz” olur.",
+  "oc": "MAT.5.1.1"
+ },
+ {
+  "id": "q_dd885f46-6bbe-4d5f-93d6-4a3c1a9fb2d0",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "504.090.006 sayısının Türkçe okunuşu aşağıdakilerden hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"beş yüz dört milyon doksan bir bin altı\"},{\"label\":\"B\",\"text\":\"beş yüz dört milyon seksen dokuz bin altı\"},{\"label\":\"C\",\"text\":\"beş yüz beş milyon doksan bin altı\"},{\"label\":\"D\",\"text\":\"beş yüz dört milyon doksan bin altı\"}]",
+  "correct_answer": "D",
+  "sol": "Sayıyı üçerli bölüklere ayırırız: 504.090.006. Sıfır olan bölükler atlanır. Doğru okunuş “beş yüz dört milyon doksan bin altı” olur.",
+  "oc": "MAT.5.1.1"
+ },
+ {
+  "id": "q_362965c3-5db8-4466-99e9-10f337c3704e",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "1.002.300.040 sayısının Türkçe okunuşu aşağıdakilerden hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"bir milyar iki milyon üç yüz bir bin kırk\"},{\"label\":\"B\",\"text\":\"bir milyar iki milyon iki yüz doksan dokuz bin kırk\"},{\"label\":\"C\",\"text\":\"bir milyar iki milyon üç yüz bin kırk\"},{\"label\":\"D\",\"text\":\"bir milyar üç milyon üç yüz bin kırk\"}]",
+  "correct_answer": "C",
+  "sol": "Sayıyı üçerli bölüklere ayırırız: 1.002.300.040. Sıfır olan bölükler atlanır. Doğru okunuş “bir milyar iki milyon üç yüz bin kırk” olur.",
+  "oc": "MAT.5.1.1"
+ },
+ {
+  "id": "q_c3303bb6-bd07-4752-a973-398f59b94220",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "3.040.500.006 sayısının Türkçe okunuşu aşağıdakilerden hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"üç milyar kırk milyon beş yüz bir bin altı\"},{\"label\":\"B\",\"text\":\"üç milyar kırk milyon beş yüz bin altı\"},{\"label\":\"C\",\"text\":\"üç milyar kırk milyon dört yüz doksan dokuz bin altı\"},{\"label\":\"D\",\"text\":\"üç milyar kırk bir milyon beş yüz bin altı\"}]",
+  "correct_answer": "B",
+  "sol": "Sayıyı üçerli bölüklere ayırırız: 3.040.500.006. Sıfır olan bölükler atlanır. Doğru okunuş “üç milyar kırk milyon beş yüz bin altı” olur.",
+  "oc": "MAT.5.1.1"
+ },
+ {
+  "id": "q_242fd947-ba1c-4d10-bf77-827da79fb21d",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "9.000.000.501 sayısının Türkçe okunuşu aşağıdakilerden hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"dokuz milyar bin beş yüz bir\"},{\"label\":\"B\",\"text\":\"sekiz milyar dokuz yüz doksan dokuz milyon dokuz yüz doksan dokuz bin beş yüz bir\"},{\"label\":\"C\",\"text\":\"dokuz milyar bir milyon beş yüz bir\"},{\"label\":\"D\",\"text\":\"dokuz milyar beş yüz bir\"}]",
+  "correct_answer": "D",
+  "sol": "Sayıyı üçerli bölüklere ayırırız: 9.000.000.501. Sıfır olan bölükler atlanır. Doğru okunuş “dokuz milyar beş yüz bir” olur.",
+  "oc": "MAT.5.1.1"
+ },
+ {
+  "id": "q_7436fdd0-6dd0-4274-be1b-61aebab572b0",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "250.060.700 sayısının Türkçe okunuşu aşağıdakilerden hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"iki yüz elli milyon altmış bir bin yedi yüz\"},{\"label\":\"B\",\"text\":\"iki yüz elli milyon elli dokuz bin yedi yüz\"},{\"label\":\"C\",\"text\":\"iki yüz elli milyon altmış bin yedi yüz\"},{\"label\":\"D\",\"text\":\"iki yüz elli bir milyon altmış bin yedi yüz\"}]",
+  "correct_answer": "C",
+  "sol": "Sayıyı üçerli bölüklere ayırırız: 250.060.700. Sıfır olan bölükler atlanır. Doğru okunuş “iki yüz elli milyon altmış bin yedi yüz” olur.",
+  "oc": "MAT.5.1.1"
+ },
+ {
+  "id": "q_5d9013e5-a4a0-49ca-9ac3-30c1e736aa91",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir belediyenin tamamen örnek bir ağaçlandırma raporunda 107.030.005 yazıyor. Aşağıdaki okunuşlardan hangisi doğrudur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Yüz yedi milyon üç bin beş\"},{\"label\":\"B\",\"text\":\"Yüz yedi milyon üç yüz bin beş\"},{\"label\":\"C\",\"text\":\"Yüz yedi milyon otuz bin beş\"},{\"label\":\"D\",\"text\":\"Yüz yetmiş milyon otuz bin beş\"}]",
+  "correct_answer": "C",
+  "sol": "107 | 030 | 005; 107 milyon, 030 otuz bin ve 005 beş olarak okunur.",
+  "oc": "MAT.5.1.1"
+ },
+ {
+  "id": "q_a3fc2546-4686-44a7-bed7-412022f37bcc",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir öğrenci 2/3 kesrini yüzlük kart üzerinde tam kareler boyayarak göstermek istiyor. Aşağıdaki araçlardan hangisi 2/3'ü tam ve eş parçalarla göstermeye daha uygundur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"100 eş kareli yüzlük kart\"},{\"label\":\"B\",\"text\":\"Dört eş parçalı saat kadranı\"},{\"label\":\"C\",\"text\":\"Üç eş bölümlü kesir şeridi\"},{\"label\":\"D\",\"text\":\"On eş parçalı cetvel\"}]",
+  "correct_answer": "C",
+  "sol": "2/3, bütünü üç eş parçaya bölerek tam gösterilir. 100 sayısı 3'e tam bölünmediğinden yüzlük kart bu iş için doğrudan uygun değildir.",
+  "oc": "MAT.5.1.3"
+ },
+ {
+  "id": "q_a66ea488-2d9f-448f-88fd-dc3d0e27d289",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir öğrenci 0,125 ondalık sayısını kesre çevirdiğinde aşağıdakilerden hangisi doğrudur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"1/4\"},{\"label\":\"B\",\"text\":\"1/5\"},{\"label\":\"C\",\"text\":\"1/25\"},{\"label\":\"D\",\"text\":\"1/8\"}]",
+  "correct_answer": "D",
+  "sol": "0,125 = 125/1000; her ikisi 125'e bölünürse 1/8 elde edilir.",
+  "oc": "MAT.5.1.3"
+ },
+ {
+  "id": "q_dbbe8f4b-bfba-457e-b8fc-3fd9f4fe406a",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "4/5 ve %80 oranları için aşağıdakilerden hangisi doğrudur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"4/5 daha küçüktür\"},{\"label\":\"B\",\"text\":\"%80 daha küçüktür\"},{\"label\":\"C\",\"text\":\"Birbirine eşittir\"},{\"label\":\"D\",\"text\":\"Paydalar farklı olduğu için karşılaştırılamaz\"}]",
+  "correct_answer": "C",
+  "sol": "4/5 = 80/100 = %80.",
+  "oc": "MAT.5.1.4"
+ },
+ {
+  "id": "q_0450ab76-6ca2-4317-b0e0-446dbd8ca8c3",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Aşağıdaki sıralamalardan hangisi küçükten büyüğe doğrudur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"7/10 < 3/5 < 1/2\"},{\"label\":\"B\",\"text\":\"3/5 < 1/2 < 7/10\"},{\"label\":\"C\",\"text\":\"1/2 < 3/5 < 7/10\"},{\"label\":\"D\",\"text\":\"1/2 < 7/10 < 3/5\"}]",
+  "correct_answer": "C",
+  "sol": "1/2 = 0,5; 3/5 = 0,6; 7/10 = 0,7. Küçükten büyüğe 0,5 < 0,6 < 0,7.",
+  "oc": "MAT.5.1.4"
+ },
+ {
+  "id": "q_b3a5b19a-73a6-451a-b0ae-26699188df54",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Aşağıdaki değerlerden hangisi 0,4 ile 0,5 arasındadır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"1/4\"},{\"label\":\"B\",\"text\":\"%45\"},{\"label\":\"C\",\"text\":\"%60\"},{\"label\":\"D\",\"text\":\"0,55\"}]",
+  "correct_answer": "B",
+  "sol": "%45 = 0,45'tir ve 0,4 < 0,45 < 0,5 eşitsizliği sağlanır.",
+  "oc": "MAT.5.1.4"
+ },
+ {
+  "id": "q_7d0272c8-cdb9-4560-b050-29cc323d6390",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Aşağıdaki gösterimlerden hangisi 1/2'den büyük, 3/4'ten küçüktür?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"0,8\"},{\"label\":\"B\",\"text\":\"%45\"},{\"label\":\"C\",\"text\":\"0,6\"},{\"label\":\"D\",\"text\":\"1/4\"}]",
+  "correct_answer": "C",
+  "sol": "1/2 = 0,5 ve 3/4 = 0,75'tir. 0,5 < 0,6 < 0,75.",
+  "oc": "MAT.5.1.4"
+ },
+ {
+  "id": "q_3175e2c8-a72c-4a03-a54a-8b931cdbdf95",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Aşağıdaki tablonun 1. satırında 10, 2. satırında 13, 3. satırında 16 nesne var. Aynı kuralda 4. satırda kaç nesne olur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"18\"},{\"label\":\"B\",\"text\":\"20\"},{\"label\":\"C\",\"text\":\"19\"},{\"label\":\"D\",\"text\":\"16\"}]",
+  "correct_answer": "C",
+  "sol": "Her satırda 3 yeni nesne gelir. 16 + 3 = 19.",
+  "oc": "MAT.5.2.3"
+ },
+ {
+  "id": "q_7ec905a9-09d0-4469-960b-2f63759eeb75",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir şekil örüntüsünde birinci adımda 3, ikinci adımda 5, üçüncü adımda 7 nokta bulunuyor. Artış sabitse sekizinci adımda kaç nokta olur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"15\"},{\"label\":\"B\",\"text\":\"19\"},{\"label\":\"C\",\"text\":\"21\"},{\"label\":\"D\",\"text\":\"17\"}]",
+  "correct_answer": "D",
+  "sol": "İlk adımda 3 nokta ve her adımda 2 artış vardır. 3 + 7 × 2 = 17.",
+  "oc": "MAT.5.2.3"
+ },
+ {
+  "id": "q_8c2aba7a-730c-45e4-aafd-d608046f2638",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "7, 11, 15, 19, ... örüntüsü için aşağıdakilerden hangisi adım sayısından terimi bulma kuralıdır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Adım sayısının yedi katı\"},{\"label\":\"B\",\"text\":\"Adım sayısının dört katının üç eksiği\"},{\"label\":\"C\",\"text\":\"Adım sayısının dört katının üç fazlası\"},{\"label\":\"D\",\"text\":\"Adım sayısının üç katının dört fazlası\"}]",
+  "correct_answer": "C",
+  "sol": "n = 1 için 4 × 1 + 3 = 7; n = 2 için 4 × 2 + 3 = 11. Kural 4n + 3'tür.",
+  "oc": "MAT.5.2.3"
+ },
+ {
+  "id": "q_3d8519b4-b2f5-4087-8dff-8333e266d13c",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Yan yana bitişik karelerden bir şekil yapılıyor. 1 karede 4, 2 karede 7, 3 karede 10 çubuk kullanılıyor. Aynı düzende 7 kare için kaç çubuk gerekir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"21\"},{\"label\":\"B\",\"text\":\"22\"},{\"label\":\"C\",\"text\":\"28\"},{\"label\":\"D\",\"text\":\"25\"}]",
+  "correct_answer": "B",
+  "sol": "İlk kare 4, sonraki her kare ortak kenar nedeniyle 3 çubuk ekler. 4 + 6 × 3 = 22.",
+  "oc": "MAT.5.2.3"
+ },
+ {
+  "id": "q_d6d43d75-74e5-4a75-ac5a-fde9f26c56c1",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir tabloya göre 1. adım 8, 2. adım 11, 3. adım 14 değerini veriyor. 9. adımın değeri nedir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"29\"},{\"label\":\"B\",\"text\":\"32\"},{\"label\":\"C\",\"text\":\"35\"},{\"label\":\"D\",\"text\":\"38\"}]",
+  "correct_answer": "B",
+  "sol": "Kural her adımda 3 artıştır. 8 + 8 × 3 = 32.",
+  "oc": "MAT.5.2.3"
+ },
+ {
+  "id": "q_9d284f81-147d-431a-a2b2-35883d43514c",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir şekil örüntüsünde ilk adımda merkezde bir, iki yanda birer olmak üzere 3 kare vardır. Her adımda iki uca birer kare eklenirse 10. adımda kaç kare olur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"20\"},{\"label\":\"B\",\"text\":\"19\"},{\"label\":\"C\",\"text\":\"23\"},{\"label\":\"D\",\"text\":\"21\"}]",
+  "correct_answer": "D",
+  "sol": "İlk adım 3 kare, her adımda toplam 2 kare eklenir. 3 + 9 × 2 = 21.",
+  "oc": "MAT.5.2.3"
+ },
+ {
+  "id": "q_8db71e33-24ac-4381-8ef6-1bc6c7fabe09",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "'10, 20, 30 sayıları sırayla girilir; her biri 2 ile çarpılarak tabloya yazılır' yönergesinin çıktı sütunu hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"12, 22, 32\"},{\"label\":\"B\",\"text\":\"20, 40, 60\"},{\"label\":\"C\",\"text\":\"5, 10, 15\"},{\"label\":\"D\",\"text\":\"20, 30, 40\"}]",
+  "correct_answer": "B",
+  "sol": "Her sayı ikiyle çarpılır: 10 × 2 = 20, 20 × 2 = 40, 30 × 2 = 60.",
+  "oc": "MAT.5.2.4"
+ },
+ {
+  "id": "q_6acda0d0-0f73-4de5-aeb6-a46e57374641",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "'24 gir → 6 çıkar → 3'e böl' yönergesinde ara sonuçların bulunduğu tablo hangi ikiliyi içerir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"18 ve 6\"},{\"label\":\"B\",\"text\":\"24 ve 8\"},{\"label\":\"C\",\"text\":\"18 ve 8\"},{\"label\":\"D\",\"text\":\"6 ve 18\"}]",
+  "correct_answer": "A",
+  "sol": "İlk ara sonuç 24 − 6 = 18; ikinci 18 ÷ 3 = 6.",
+  "oc": "MAT.5.2.4"
+ },
+ {
+  "id": "q_e0897a05-d344-4ef8-9355-30a0302b9968",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir tabloya 'Başlangıç: 5, 6, 7; işlem: her sayıya 4 ekle' yazılıyor. Çıktı sırası hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"20, 24, 28\"},{\"label\":\"B\",\"text\":\"9, 10, 11\"},{\"label\":\"C\",\"text\":\"1, 2, 3\"},{\"label\":\"D\",\"text\":\"5, 10, 15\"}]",
+  "correct_answer": "B",
+  "sol": "5 + 4 = 9, 6 + 4 = 10, 7 + 4 = 11. Algoritma her girdiye aynı toplama işlemini uygular.",
+  "oc": "MAT.5.2.4"
+ },
+ {
+  "id": "q_bb874272-37e3-40d3-a9af-c785074139d1",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir algoritma önce 72 sayısını 9'a bölüyor, sonra bulunan değeri 5 ile çarpıyor. Tabloya yazılacak son değer kaçtır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"40\"},{\"label\":\"B\",\"text\":\"13\"},{\"label\":\"C\",\"text\":\"8\"},{\"label\":\"D\",\"text\":\"45\"}]",
+  "correct_answer": "A",
+  "sol": "72 ÷ 9 = 8, 8 × 5 = 40 olarak bulunur.",
+  "oc": "MAT.5.2.4"
+ },
+ {
+  "id": "q_5e90d36d-b875-4fa7-88c4-d58e09c9638e",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Akış şemasında başlangıç ve bitiş noktaları genellikle hangi şekille gösterilir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Eşkenar üçgen\"},{\"label\":\"B\",\"text\":\"Oval veya köşeleri yuvarlatılmış şekil\"},{\"label\":\"C\",\"text\":\"Daire içine alınmış çarpı\"},{\"label\":\"D\",\"text\":\"Yalnız kare\"}]",
+  "correct_answer": "B",
+  "sol": "Standart akış şemalarında başlangıç ve bitiş için oval/yuvarlatılmış uçlu simgeler kullanılır.",
+  "oc": "MAT.5.2.4"
+ },
+ {
+  "id": "q_1820b389-b68b-401f-9c4a-91aa4ddb25dd",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Standart akış şemasında '5 ekle' gibi işlem adımı en yaygın olarak hangi şekille gösterilir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Eşkenar üçgen\"},{\"label\":\"B\",\"text\":\"Karar eşkenar dörtgeni\"},{\"label\":\"C\",\"text\":\"Dikdörtgen\"},{\"label\":\"D\",\"text\":\"Başlangıç ovali\"}]",
+  "correct_answer": "C",
+  "sol": "Hesaplama veya işlem adımı dikdörtgenle gösterilir. Karar simgesi farklıdır.",
+  "oc": "MAT.5.2.4"
+ },
+ {
+  "id": "q_d15b9871-d7fb-4f44-be4a-a6b672f14bb2",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir şemada iki kola ayrılan karar adımı en yaygın olarak hangi şekille çizilir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Yalnız dikdörtgen\"},{\"label\":\"B\",\"text\":\"Oval\"},{\"label\":\"C\",\"text\":\"Birbirine paralel çizgiler\"},{\"label\":\"D\",\"text\":\"Eşkenar dörtgen\"}]",
+  "correct_answer": "D",
+  "sol": "Evet/hayır kararı için genellikle eşkenar dörtgen kullanılır; işlem adımı dikdörtgendir.",
+  "oc": "MAT.5.2.4"
+ },
+ {
+  "id": "q_cdd5ecf1-1729-49c9-b7bf-74f299acb90e",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir şekil çizme algoritmasında 'Önce kareyi çiz, sonra içine bir köşegen çiz' ile tersi yönergenin farkı nedir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"İki yönerge aynı sırayla yapılmıştır\"},{\"label\":\"B\",\"text\":\"Adımların sırası çizimi uygulamayı ve anlamayı etkiler\"},{\"label\":\"C\",\"text\":\"Köşegen kare çizilmeden kesin olarak belirlenebilir\"},{\"label\":\"D\",\"text\":\"Her algoritmada adımlar rastgele değiştirilebilir\"}]",
+  "correct_answer": "B",
+  "sol": "Çizilecek köşegeni belirlemek için önce karenin köşeleri oluşmalıdır. Anlamlı algoritma sırası gereklidir.",
+  "oc": "MAT.5.2.4"
+ },
+ {
+  "id": "q_34f84e87-cbbc-4b40-88fb-1a12925ae721",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir tablo algoritmasında her sayı 3 ile çarpılıp sonuçtan 2 çıkarılıyor. Girdiler 6, 8, 10 ise çıktılar hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"20, 26, 32\"},{\"label\":\"B\",\"text\":\"16, 20, 24\"},{\"label\":\"C\",\"text\":\"18, 24, 30\"},{\"label\":\"D\",\"text\":\"16, 22, 28\"}]",
+  "correct_answer": "D",
+  "sol": "6 × 3 − 2 = 16, 8 × 3 − 2 = 22, 10 × 3 − 2 = 28.",
+  "oc": "MAT.5.2.4"
+ },
+ {
+  "id": "q_69c8ee6f-4f72-4be9-9ff9-80965c1eed27",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir tablo 'girdi 10 → çıktı 23' ve 'girdi 12 → çıktı 27' gösteriyor. Hangi algoritma iki satıra da uygundur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Sayıya 2 ekle, sonra 3 ile çarp\"},{\"label\":\"B\",\"text\":\"Sayıdan 3 çıkar, sonra 2 ile çarp\"},{\"label\":\"C\",\"text\":\"Sayıyı 2 ile çarp, sonra 3 ekle\"},{\"label\":\"D\",\"text\":\"Sayıya 3 ekle, sonra 2 ile çarp\"}]",
+  "correct_answer": "C",
+  "sol": "10 × 2 + 3 = 23; 12 × 2 + 3 = 27. İki satır da aynı iki adımı doğrular.",
+  "oc": "MAT.5.2.4"
+ },
+ {
+  "id": "q_0987ca42-0fae-4d2d-a2f7-48e09437647a",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir tasarımda merkezi O olan ve O'ya eşit uzaklıktaki noktaların oluşturduğu şekil çizilecektir. Hangi araç seçilmelidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Açıölçer\"},{\"label\":\"B\",\"text\":\"Pergel\"},{\"label\":\"C\",\"text\":\"Kronometre\"},{\"label\":\"D\",\"text\":\"Silgi\"}]",
+  "correct_answer": "B",
+  "sol": "Çember üzerindeki bütün noktalar merkezden eşit uzaklıktadır. Pergelin iğnesi O noktasına sabitlenerek çember çizilir.",
+  "oc": "MAT.5.3.1"
+ },
+ {
+  "id": "q_cd967db4-99b7-419e-bee9-cd010ecb0c59",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Kâğıt üzerindeki A noktasından B yönünde başlayıp B'nin ötesine de devam eden bir ok çizilecek. Hangi geometrik şekil hedefleniyor?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"AB ışını\"},{\"label\":\"B\",\"text\":\"AB doğru parçası\"},{\"label\":\"C\",\"text\":\"AB'ye dik doğru\"},{\"label\":\"D\",\"text\":\"B merkezli çember\"}]",
+  "correct_answer": "A",
+  "sol": "A başlangıç noktasıdır ve şekil B yönünde devam eder; bu nedenle bir ışındır.",
+  "oc": "MAT.5.3.1"
+ },
+ {
+  "id": "q_ce353a89-d807-47ee-9114-89c98322da6a",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir öğrenci A'dan B'ye bir doğru parçası çizdi. Ardından A ile B'yi aynı hizada geçen çizgiyi her iki yönde uzattı. Son oluşan şekil hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Işın\"},{\"label\":\"B\",\"text\":\"Çember\"},{\"label\":\"C\",\"text\":\"Doğru\"},{\"label\":\"D\",\"text\":\"Açı\"}]",
+  "correct_answer": "C",
+  "sol": "İki uç noktadan sonra da devam eden şekil doğrudur. Doğru parçası ise iki uçta sınırlandırılmıştır.",
+  "oc": "MAT.5.3.1"
+ },
+ {
+  "id": "q_2e848b74-b8de-48b5-bc47-595c3042c190",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir defterde çizilmiş AB doğru parçası, çizgeç yardımıyla B yönünde uzatılıp A'da bitiriliyor. Ortaya çıkan geometrik şekil hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"İki yönde uzanan doğru\"},{\"label\":\"B\",\"text\":\"Sınırları A ve B olan doğru parçası\"},{\"label\":\"C\",\"text\":\"Merkezi A olan çember\"},{\"label\":\"D\",\"text\":\"A başlangıçlı ışın\"}]",
+  "correct_answer": "D",
+  "sol": "Çizgi A'da başlayıp B'nin ötesine devam ettiği için A başlangıçlı ışındır.",
+  "oc": "MAT.5.3.1"
+ },
+ {
+  "id": "q_413d2291-f7c4-4aa7-b748-aadbcf291608",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir ölçüm tablosunda 80° ve 100° açıları yazıyor. Bu açılar arasındaki hangi ilişki ölçülerinden kesin olarak anlaşılır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Tümler açılardır.\"},{\"label\":\"B\",\"text\":\"Ters açılar olmak zorundadırlar.\"},{\"label\":\"C\",\"text\":\"İkisi de dar açıdır.\"},{\"label\":\"D\",\"text\":\"Bütünler açılardır.\"}]",
+  "correct_answer": "D",
+  "sol": "80° + 100° = 180°; bütünler açıların toplamı 180°'dir. Komşuluk bilgisi yoktur.",
+  "oc": "MAT.5.3.4"
+ },
+ {
+  "id": "q_fa19b06f-bbf1-49d8-8967-46beb2059f6a",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Ölçüleri 80° ve 100° olan iki açı birbirinden ayrı şekillerde çizilmiş. Hangisi kesinlikle doğrudur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Mutlaka komşu bütünlerdir.\"},{\"label\":\"B\",\"text\":\"Ters açılardır.\"},{\"label\":\"C\",\"text\":\"Tümler açılardır.\"},{\"label\":\"D\",\"text\":\"Bütünlerdir, komşu olmaları gerekmez.\"}]",
+  "correct_answer": "D",
+  "sol": "80 + 100 = 180° olduğundan bütünlerdir. Komşu olmak için ortak köşe ve kol gerekir; bu örnekte yoktur.",
+  "oc": "MAT.5.3.4"
+ },
+ {
+  "id": "q_0c752e45-c557-43b8-953f-ee8eed2570f1",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir noktada kesişen iki doğrunun oluşturduğu küçük açılar ölçülüp tabloya 40°, 140°, 40° ve 140° yazıldı. Tabloya göre hangisi doğru çıkarımdır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Dört dik açı vardır.\"},{\"label\":\"B\",\"text\":\"Bir tek geniş açı vardır.\"},{\"label\":\"C\",\"text\":\"İki eş dar ve iki eş geniş açı vardır.\"},{\"label\":\"D\",\"text\":\"Dört dar açı vardır.\"}]",
+  "correct_answer": "C",
+  "sol": "40° dar, 140° geniş açıdır. Ölçüler ikişer kez görüldüğü için iki dar ve iki geniş açı bulunur.",
+  "oc": "MAT.5.3.4"
+ },
+ {
+  "id": "q_babd8543-c267-4903-8af0-834179cb3157",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Kesen doğru, iki ayrı doğruyu farklı birer noktada kesiyorsa aşağıdaki çıkarımlardan hangisi kesindir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"İlk iki doğru mutlaka paraleldir.\"},{\"label\":\"B\",\"text\":\"Kesen doğru ilk iki doğruya mutlaka diktir.\"},{\"label\":\"C\",\"text\":\"Üç doğru aynı noktada kesişir.\"},{\"label\":\"D\",\"text\":\"Üç doğru üzerinde en az iki farklı kesişim noktası bulunur.\"}]",
+  "correct_answer": "D",
+  "sol": "Tanım gereği kesen doğru ilk iki doğruyu farklı noktalarda keser. İlk iki doğrunun paralel olması zorunlu değildir.",
+  "oc": "MAT.5.3.4"
+ },
+ {
+  "id": "q_83687708-f4a8-4d3f-9266-3aabdc6d7f3b",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Aşağıdakilerden hangisi dış bükey bir çokgen için zorunludur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Düz doğru parçalarının uç uca birleşip kapalı sınır oluşturması\"},{\"label\":\"B\",\"text\":\"Sınırının yalnız eğri çizgilerden oluşması\"},{\"label\":\"C\",\"text\":\"En fazla iki kenarının bulunması\"},{\"label\":\"D\",\"text\":\"Sınırının bir noktasının açık kalması\"}]",
+  "correct_answer": "A",
+  "sol": "Çokgen düz doğru parçalarıyla sınırlandırılmış kapalı bir şekildir; tek başına eğri veya açık çizim çokgen oluşturmaz.",
+  "oc": "MAT.5.3.5"
+ },
+ {
+  "id": "q_cab8f860-2876-46eb-ac99-8ef66efdd926",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir mühendis dört düz yol parçasını uç uca birleştirerek başlangıç noktasına dönüyor. Parçalar yalnız komşu uçlarda birleşip dış bükey kapalı şekil oluşturuyorsa hangisi oluşur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Çember\"},{\"label\":\"B\",\"text\":\"Dörtgen\"},{\"label\":\"C\",\"text\":\"Üçgen\"},{\"label\":\"D\",\"text\":\"Işın\"}]",
+  "correct_answer": "B",
+  "sol": "Dört düz kenar ve kapanma koşulu dış bükey bir dörtgen oluşturur.",
+  "oc": "MAT.5.3.5"
+ },
+ {
+  "id": "q_2765a970-3e80-4df3-8902-56add4748ea7",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Düzlemde üç farklı doğru, ikişerli üç ayrı noktada kesişecek biçimde yerleştirildi. Ortadaki kapalı bölgenin sınırı hangi şekildir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Dörtgen\"},{\"label\":\"B\",\"text\":\"Beşgen\"},{\"label\":\"C\",\"text\":\"Üçgen\"},{\"label\":\"D\",\"text\":\"Çember\"}]",
+  "correct_answer": "C",
+  "sol": "Üç ayrı ikili kesişim noktası üç kenarı olan kapalı bir bölge belirler ve bu bir üçgendir.",
+  "oc": "MAT.5.3.5"
+ },
+ {
+  "id": "q_03041d27-36e9-4a00-b7d3-3b36789473a5",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Aşağıdaki örneklerden hangisi çokgen değildir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Üç düz kenarlı kapalı sınır\"},{\"label\":\"B\",\"text\":\"Yalnız eğri bir çember sınırı\"},{\"label\":\"C\",\"text\":\"Dört düz kenarlı kapalı sınır\"},{\"label\":\"D\",\"text\":\"Beş düz kenarlı kapalı sınır\"}]",
+  "correct_answer": "B",
+  "sol": "Çemberin sınırı eğridir. Çokgen sınırında düz doğru parçaları bulunur.",
+  "oc": "MAT.5.3.5"
+ },
+ {
+  "id": "q_b422d3d6-0173-4903-a61e-5b3526baabd5",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir şekil kapalı olmasına rağmen tüm sınırı tek bir düzgün eğriyle çizilmiş. Bu şeklin çokgen olmamasının nedeni hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Bir bölgeyi sınırlandırması\"},{\"label\":\"B\",\"text\":\"Kapalı olması\"},{\"label\":\"C\",\"text\":\"Bir iç bölgeye sahip olması\"},{\"label\":\"D\",\"text\":\"Düz kenarlarının bulunmaması\"}]",
+  "correct_answer": "D",
+  "sol": "Çokgenlerin sınırları düz doğru parçalarından oluşur. Eğri sınır kapalı olsa bile çokgen tanımına uymaz.",
+  "oc": "MAT.5.3.5"
+ },
+ {
+  "id": "q_57ebb53a-1032-4998-8073-490c8d373760",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir şekil beş düz kenarla kapanıyorsa, beşgen olarak adlandırılmasında en belirleyici özellik hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"İç bölgenin kırmızı renkte olması\"},{\"label\":\"B\",\"text\":\"Şeklin kareli kâğıtta çizilmesi\"},{\"label\":\"C\",\"text\":\"Bütün kenarların eşit uzunlukta olması\"},{\"label\":\"D\",\"text\":\"Kapalı sınırdaki düz kenar sayısının beş olması\"}]",
+  "correct_answer": "D",
+  "sol": "Bir çokgenin beşgen olmasını kenar sayısı belirler; bütün kenarların eşitliği gerekmez.",
+  "oc": "MAT.5.3.5"
+ },
+ {
+  "id": "q_1f5b15b6-f0c2-42e9-9340-2690d45e100f",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir öğrenci 'Her kapalı şekil çokgendir' iddiasında bulunuyor. Hangi örnek bu iddiayı çürütür?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Çember\"},{\"label\":\"B\",\"text\":\"Üçgen\"},{\"label\":\"C\",\"text\":\"Dörtgen\"},{\"label\":\"D\",\"text\":\"Dış bükey beşgen\"}]",
+  "correct_answer": "A",
+  "sol": "Çember kapalıdır ama düz kenarlardan oluşmadığı için çokgen değildir. Böylece her kapalı şeklin çokgen olmadığı görülür.",
+  "oc": "MAT.5.3.5"
+ },
+ {
+  "id": "q_e2f27a44-9359-4bb2-9df8-e21461a4fa08",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir öğrenci üçgen oluşturmak için üç doğruyu ilk ikisi birbirine paralel olacak şekilde seçti. Hangi adımı değiştirirse üçgen oluşturma şansına sahip olur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Paralel olan iki doğrunun kesişecek şekilde konumunu değiştirirse\"},{\"label\":\"B\",\"text\":\"Üçüncü doğruyu da ilk ikisine paralel yaparsa\"},{\"label\":\"C\",\"text\":\"Birinci doğrunun rengini değiştirirse\"},{\"label\":\"D\",\"text\":\"Bütün doğruları birbirinden uzaklaştırırsa\"}]",
+  "correct_answer": "A",
+  "sol": "Üçgenin üç köşesi için doğruların çiftler hâlinde üç ayrı noktada kesişmesi gerekir; ilk iki doğru paralel kalırsa bu sağlanmaz.",
+  "oc": "MAT.5.3.5"
+ },
+ {
+  "id": "q_50407ac4-05e7-4a35-9c93-8acce897765f",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Aşağıdaki kenar çiftlerinden hangisi 22 cm çevreli dikdörtgen oluşturamaz?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"5 cm ve 6 cm\"},{\"label\":\"B\",\"text\":\"2 cm ve 9 cm\"},{\"label\":\"C\",\"text\":\"1 cm ve 10 cm\"},{\"label\":\"D\",\"text\":\"5 cm ve 7 cm\"}]",
+  "correct_answer": "D",
+  "sol": "22 cm çevre için iki komşu kenar toplamı 11 olmalı. 5 + 7 = 12 olduğundan çevre 24 cm olur.",
+  "oc": "MAT.5.4.1"
+ },
+ {
+  "id": "q_2caa1dc3-c076-43c7-abf6-adbae692736b",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir tabloya dikdörtgen modelleri için satır 2, sütun 8 ve alan 16 yazılmış. Satır 4, sütun 4 olan modelin alanı kaç olmalıdır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"16\"},{\"label\":\"B\",\"text\":\"8\"},{\"label\":\"C\",\"text\":\"12\"},{\"label\":\"D\",\"text\":\"32\"}]",
+  "correct_answer": "A",
+  "sol": "4×4=16 kare. Aynı sayıdaki birim kareler farklı satır/sütun biçimlerinde düzenlenebilir.",
+  "oc": "MAT.5.4.2"
+ },
+ {
+  "id": "q_f38a2400-008c-4210-b3df-ec578782d82a",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Alanı 20 birim kare olan bir dikdörtgenin doğal sayı kenar çifti aşağıdakilerden hangisi olamaz?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"2 ve 10\"},{\"label\":\"B\",\"text\":\"4 ve 5\"},{\"label\":\"C\",\"text\":\"1 ve 20\"},{\"label\":\"D\",\"text\":\"3 ve 7\"}]",
+  "correct_answer": "D",
+  "sol": "3×7=21 olduğu için alan 20 olamaz. Öteki çiftlerin çarpımı 20'dir.",
+  "oc": "MAT.5.4.3"
+ },
+ {
+  "id": "q_7a4b012d-5d43-4dd1-bc12-1e06bf5f962c",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Bir tabloda aynı çevreli üç dikdörtgen bulunuyor: 1×9, 2×8 ve 3×7. Alan ölçüleri küçükten büyüğe nasıl sıralanır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"21 < 16 < 9\"},{\"label\":\"B\",\"text\":\"9 = 16 = 21\"},{\"label\":\"C\",\"text\":\"9 < 16 < 21\"},{\"label\":\"D\",\"text\":\"16 < 9 < 21\"}]",
+  "correct_answer": "C",
+  "sol": "Alanlar 1×9=9, 2×8=16, 3×7=21; çevre hepsinde 20 birimdir.",
+  "oc": "MAT.5.4.3"
+ },
+ {
+  "id": "q_a11657df-2f48-47b6-94ec-79ca8bd7fdb1",
+  "s": "sub_mat",
+  "st": "REVIEW",
+  "stem_text": "Birçok dikdörtgenin alan ve çevre bilgileri tablolaştırılıyor. 'Aynı alanı bulmak için kenarları aynı tutmalıyım' önermesine hangi örnek karşı çıkar?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"2×9 ve 3×6\"},{\"label\":\"B\",\"text\":\"3×6 ve 6×3\"},{\"label\":\"C\",\"text\":\"4×4 ve 4×4\"},{\"label\":\"D\",\"text\":\"2×8 ve 2×8\"}]",
+  "correct_answer": "A",
+  "sol": "2×9 ve 3×6 farklı kenar çiftleri olduğu hâlde her ikisinin alanı 18 birim karedir.",
+  "oc": "MAT.5.4.3"
+ },
+ {
+  "id": "q_300e2feb-b583-4f7d-a566-6771ffc743d7",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir öğretmen 4 cm × 6 cm dikdörtgeni kareli kâğıda çizdi. Bu şekil için kaç tane 1 cm² kare gerekir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"20\"},{\"label\":\"B\",\"text\":\"10\"},{\"label\":\"C\",\"text\":\"12\"},{\"label\":\"D\",\"text\":\"24\"}]",
+  "correct_answer": "D",
+  "sol": "Kenarlar boyunca 4 ve 6 kare bulunur. 4×6=24 kare yüzeyi kaplar.",
+  "oc": "MAT.5.4.4"
+ },
+ {
+  "id": "q_df328d83-4a8b-4912-aaf5-0eb0fd6e2260",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Sıklık tablosunda 'Kitap 9, Spor 13, Müzik 8' yazıyorsa en çok tercih edilen etkinlik hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Kitap\"},{\"label\":\"B\",\"text\":\"Müzik\"},{\"label\":\"C\",\"text\":\"Üçü eşit\"},{\"label\":\"D\",\"text\":\"Spor\"}]",
+  "correct_answer": "D",
+  "sol": "13, 9 ve 8'den büyüktür; spor en yüksek sıklıktadır.",
+  "oc": "MAT.5.5.1"
+ },
+ {
+  "id": "q_0a658a2e-16eb-4a60-a222-c49a41074fe5",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Tabloda 'Yürüme 14, Servis 16, Bisiklet 5' verileri var. Kaç öğrencinin ulaşım tercihi kaydedilmiştir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"30\"},{\"label\":\"B\",\"text\":\"35\"},{\"label\":\"C\",\"text\":\"21\"},{\"label\":\"D\",\"text\":\"16\"}]",
+  "correct_answer": "B",
+  "sol": "Tek seçimli ankette katılımcı sayısı sıklıkların toplamıdır: 14+16+5=35.",
+  "oc": "MAT.5.5.1"
+ },
+ {
+  "id": "q_2d530efa-fba7-404f-adbb-d6c07047ed79",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir öğrenci kategorilere ait sayıları karşılaştırmak için yatay eksende kategorilerin bulunduğu bir grafik seçiyor. Hangisi uygundur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Süre çizelgesi\"},{\"label\":\"B\",\"text\":\"Doğru parçasıyla çevre grafiği\"},{\"label\":\"C\",\"text\":\"Sütun grafiği\"},{\"label\":\"D\",\"text\":\"Sadece sayı doğrusu\"}]",
+  "correct_answer": "C",
+  "sol": "Sütun grafiğinde kategori başına yüksekliği sıklığı gösteren sütunlarla karşılaştırma yapılır.",
+  "oc": "MAT.5.5.1"
+ },
+ {
+  "id": "q_72fe6652-6a4d-44dd-b692-53b9db945feb",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Öğrenci kulüpleri tablosunda Doğa 8, Müzik 12, Spor 10. Bir öğrenci müzik sütununu 10 yüksekliğinde çizmiş. Hangi düzeltme gerekir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Doğa sütununu 12 yapmak\"},{\"label\":\"B\",\"text\":\"Müzik sütununu 12 değerine yükseltmek\"},{\"label\":\"C\",\"text\":\"Sporu tamamen silmek\"},{\"label\":\"D\",\"text\":\"Müzik sıklığını 8 kabul etmek\"}]",
+  "correct_answer": "B",
+  "sol": "Tabloda müzik 12 kişidir; sütun yüksekliği 12'yi göstermelidir.",
+  "oc": "MAT.5.5.1"
+ },
+ {
+  "id": "q_7d1c4ccd-f123-4550-95e6-a48e3272095e",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir öğrenci 'Sıklık tablosu mu sütun grafiği mi?' diye soruyor. Kategorilerin hangisinin daha çok seçildiğini hızlı göstermek için hangisi daha uygundur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Sadece öğrencilerin isimlerini sıralamak\"},{\"label\":\"B\",\"text\":\"Ölçü birimi olmayan harita\"},{\"label\":\"C\",\"text\":\"Sadece tarih çizelgesi\"},{\"label\":\"D\",\"text\":\"Sütun grafiği; yükseklikler kolay karşılaştırılır.\"}]",
+  "correct_answer": "D",
+  "sol": "Sütun grafiğinde kategorilerin sıklıkları gözle karşılaştırılabilir.",
+  "oc": "MAT.5.5.1"
+ },
+ {
+  "id": "q_9aef1b94-b878-43fd-9948-ffcec181e71f",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir sıklık tablosunda A=7, B=11, C=5 ve D=9. En az ve en çok seçilen kategoriler sırasıyla hangileridir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"A ve D\"},{\"label\":\"B\",\"text\":\"D ve C\"},{\"label\":\"C\",\"text\":\"B ve A\"},{\"label\":\"D\",\"text\":\"C ve B\"}]",
+  "correct_answer": "D",
+  "sol": "En küçük sıklık C=5, en büyük B=11'dir.",
+  "oc": "MAT.5.5.1"
+ },
+ {
+  "id": "q_8bae0e0a-90cc-4940-871d-a2764d9a0575",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir tabloda spor kulübüne katılım 6, 8 ve 11 olarak üç şube için verilmiş. Toplam katılım kaçtır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"19\"},{\"label\":\"B\",\"text\":\"25\"},{\"label\":\"C\",\"text\":\"17\"},{\"label\":\"D\",\"text\":\"11\"}]",
+  "correct_answer": "B",
+  "sol": "6+8+11=25 katılım kaydıdır. Aynı öğrenciler iki kez sayılmadıysa benzersiz öğrenci sayısı da 25 olur.",
+  "oc": "MAT.5.5.1"
+ },
+ {
+  "id": "q_c3f1189a-40aa-4491-8356-a4db62b5b8e9",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir araştırmada öğrencilerin müzik, spor veya sanat tercihi belirlenmiş fakat 5 yanıt tabloya eklenmemiş. En uygun adım hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Eksik yanıtları kontrol ederek tabloyu güncellemek\"},{\"label\":\"B\",\"text\":\"Sonucu eksik veriyle kesin ilan etmek\"},{\"label\":\"C\",\"text\":\"Eksik yanıtların hepsini müzik saymak\"},{\"label\":\"D\",\"text\":\"Bütün yanıtları değiştirmek\"}]",
+  "correct_answer": "A",
+  "sol": "Veri toplama ve düzenlemede eksik kayıtlar sonuçları etkileyebilir; öncelikle kontrol edilmelidir.",
+  "oc": "MAT.5.5.1"
+ },
+ {
+  "id": "q_d30340be-c10d-4a9d-8885-4b3619eb5818",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir öğrenci etkinlik seçimi tablosunu hazırladıktan sonra grafikte sıfırdan başlamayan düşey ölçek kullanıyor. Hangi önlem karşılaştırmayı daha açık kılar?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Eksen sayılarını tamamen gizlemek\"},{\"label\":\"B\",\"text\":\"En küçük sütunu silmek\"},{\"label\":\"C\",\"text\":\"Sütunları yan yana değil üst üste çizmek\"},{\"label\":\"D\",\"text\":\"Eksen aralıklarını ve başlangıcını açıkça gösterip uygun ölçek seçmek\"}]",
+  "correct_answer": "D",
+  "sol": "Grafikte eksen başlangıcı ve ölçek şeffaf olursa okur büyüklükleri doğru yorumlar.",
+  "oc": "MAT.5.5.1"
+ },
+ {
+  "id": "q_866ff7a1-3a38-4769-833a-246380b715c4",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir tabloda Kitap 10, Spor 20, Sanat 10, toplam 40 kişi. 'Spor yarı katılımcı tarafından seçildi' sonucu doğru mudur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Evet; 20/40=1/2.\"},{\"label\":\"B\",\"text\":\"Hayır; spor 10'dur.\"},{\"label\":\"C\",\"text\":\"Hayır; katılımcı toplamı 20'dir.\"},{\"label\":\"D\",\"text\":\"Evet; spor tüm katılımcılar tarafından seçilmiştir.\"}]",
+  "correct_answer": "A",
+  "sol": "Spor sıklığı 20, toplam 40'tır; 20/40=yarı.",
+  "oc": "MAT.5.5.2"
+ },
+ {
+  "id": "q_d48887fb-6063-4f1e-a90c-b91c2416bafa",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir öğretmen grafikte A=12, B=8 verisine rağmen B sütununu A'dan daha yüksek çiziyor. Öğrenci neyi işaretlemelidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"B her zaman A'dan fazla olmalıdır.\"},{\"label\":\"B\",\"text\":\"Sütun yüksekliği kategori sıklığını göstermez.\"},{\"label\":\"C\",\"text\":\"A ve B eşit sıklıktadır.\"},{\"label\":\"D\",\"text\":\"Sütun yüksekliği sıklık tablosuyla uyuşmuyor.\"}]",
+  "correct_answer": "D",
+  "sol": "A'nın sıklığı 12, B'nin 8'dir. Aynı ölçekte A sütunu daha yüksek çizilmelidir.",
+  "oc": "MAT.5.5.2"
+ },
+ {
+  "id": "q_88d1cf61-f625-4b21-a026-364ded55ca23",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir grafik üç kulüp için 6, 12 ve 18 sıklıklarını gösteriyor. 'En büyük kategori en küçüğün dört katıdır' yorumu nasıldır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Doğrudur; 18=4×6.\"},{\"label\":\"B\",\"text\":\"Yanlıştır; 18, 6'nın üç katıdır.\"},{\"label\":\"C\",\"text\":\"Doğrudur; 12 en büyük sayıdır.\"},{\"label\":\"D\",\"text\":\"Yanlıştır; bütün sayılar aynıdır.\"}]",
+  "correct_answer": "B",
+  "sol": "18÷6=3 olduğundan dört kat yorumu yanlıştır.",
+  "oc": "MAT.5.5.2"
+ },
+ {
+  "id": "q_f7e72c5f-1771-4844-9011-6224aab45adb",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir grafikte Kitap 8, Oyun 14, Müzik 6 yanıtı var. Bir yorumcu 'Oyun, kitaptan iki kat fazladır' diyor. Nasıl değerlendirilir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Doğrudur; 14 sayısı 8'in iki katıdır.\"},{\"label\":\"B\",\"text\":\"Yanlıştır; iki kat 16 olur, oyun 14'tür.\"},{\"label\":\"C\",\"text\":\"Yanlıştır; oyun yalnız 6'dır.\"},{\"label\":\"D\",\"text\":\"Doğrudur; bütün sütunlar eşittir.\"}]",
+  "correct_answer": "B",
+  "sol": "Oyun 14, kitap 8'dir; fark 6 ve iki kat koşulu 16'yı gerektirir.",
+  "oc": "MAT.5.5.2"
+ },
+ {
+  "id": "q_60a393cc-590a-4ee9-be35-0ddeb90ceab1",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir öğretmen 'Her öğrenci yalnız bir renk seçti' diyor. Tabloda Mavi 8, Yeşil 9, Kırmızı 7 ve toplam 20 yazılmış. Hangi tutarsızlık var?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Üç rengin olması hatadır.\"},{\"label\":\"B\",\"text\":\"Yeşil 9 olamaz.\"},{\"label\":\"C\",\"text\":\"Sıklıklar 24 eder; toplam 20 ile uyuşmaz.\"},{\"label\":\"D\",\"text\":\"8+9+7=20'dir.\"}]",
+  "correct_answer": "C",
+  "sol": "8+9+7=24 olduğundan tabloda verilen toplam veya kategori değerleri kontrol edilmelidir.",
+  "oc": "MAT.5.5.2"
+ },
+ {
+  "id": "q_7f3aad4d-821d-48f3-adf1-eca4e9aadeab",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir afişte 1 şekil=2 kişi açıklaması var. Müzik için 4 şekil çizilmiş ama 'Müzik 4 kişi' deniliyor. Hata nerededir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Dört şekil 2 kişiyi temsil eder.\"},{\"label\":\"B\",\"text\":\"Dört şekil 8 kişiyi temsil eder.\"},{\"label\":\"C\",\"text\":\"Bir şekil 4 kişiyi temsil eder.\"},{\"label\":\"D\",\"text\":\"Grafikte hiçbir açıklama yoktur.\"}]",
+  "correct_answer": "B",
+  "sol": "4 şekil × şekil başına 2 kişi = 8 kişi olur. Anahtar dikkate alınmalıdır.",
+  "oc": "MAT.5.5.2"
+ },
+ {
+  "id": "q_015d7569-2984-497c-af85-6838f556742f",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir öğrenci elindeki sıklık tablosuna bakarak 'En büyük kategori iki grupta aynı sıklıkta; tek kazanan yok' diyor. Hangi tablo bu yorumu destekler?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"A=9, B=8, C=5\"},{\"label\":\"B\",\"text\":\"A=6, B=7, C=8\"},{\"label\":\"C\",\"text\":\"A=9, B=9, C=5\"},{\"label\":\"D\",\"text\":\"A=5, B=6, C=7\"}]",
+  "correct_answer": "C",
+  "sol": "A ve B en yüksek 9 sıklığında eşittir; başka grup 5'tir. Tek en yüksek kategori bulunmaz.",
+  "oc": "MAT.5.5.2"
+ },
+ {
+  "id": "q_fef69342-32d3-4b90-a1b4-06a327ed9d87",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir tablo şu sıklıkları gösteriyor: A=4, B=7, C=9. Bir öğrenci 'A ve B birlikte C'den azdır' diyor. Yorum doğru mudur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Evet; 4+7=8'dir.\"},{\"label\":\"B\",\"text\":\"Evet; 11, 9'dan küçüktür.\"},{\"label\":\"C\",\"text\":\"Hayır; A ve B toplamı 9'dur.\"},{\"label\":\"D\",\"text\":\"Hayır; 4+7=11, 9'dan büyüktür.\"}]",
+  "correct_answer": "D",
+  "sol": "A ve B toplamı 11'dir. 11>9 olduğu için 'az' yorumu yanlıştır.",
+  "oc": "MAT.5.5.2"
+ },
+ {
+  "id": "q_f672af31-4b4b-4e85-b888-533ca7086c09",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir grafik dikey ekseni 90'dan başlatarak A=95, B=100 sayısını gösteriyor. 'B, A'nın iki katıdır' yorumu neden yanlıştır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Gerçek sıklıklar 100 ve 95'tir; iki kat ilişkisi yoktur.\"},{\"label\":\"B\",\"text\":\"B'nin sütunu daha uzun çizildiği için iki katı olmalıdır.\"},{\"label\":\"C\",\"text\":\"95 sayısı 100'den büyüktür.\"},{\"label\":\"D\",\"text\":\"İki kategori birbirine eşittir.\"}]",
+  "correct_answer": "A",
+  "sol": "Sıfırdan başlamayan eksen farkı abartılı gösterebilir; 100, 95'in iki katı değildir.",
+  "oc": "MAT.5.5.2"
+ },
+ {
+  "id": "q_2217630b-cb16-4659-823c-fc8f8a155d42",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "İki şubenin grafiklerinde A sınıfında 10/20, B sınıfında 15/30 öğrenci resim seçmiş. 'B'de daha yüksek tercih oranı var' yorumu doğru mudur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Evet; 15 her zaman 10'un iki katıdır.\"},{\"label\":\"B\",\"text\":\"Hayır; her ikisinde de tercih payı yarıdır.\"},{\"label\":\"C\",\"text\":\"Evet; B'deki herkes seçmiştir.\"},{\"label\":\"D\",\"text\":\"Hayır; A'da tercih oranı sıfırdır.\"}]",
+  "correct_answer": "B",
+  "sol": "10/20 ve 15/30 eşit 1/2'dir. Ham sayılar farklı olsa da tercih oranları aynıdır.",
+  "oc": "MAT.5.5.2"
+ },
+ {
+  "id": "q_2f9ec132-10c6-4e0c-8ea4-d5b5874ea285",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir infografikte yalnız en yüksek kategori gösterilmiş, öteki kategoriler gizlenmiştir. Hangi eleştiri geçerlidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Tam dağılım görülmeden karşılaştırma güvenilir yapılamaz.\"},{\"label\":\"B\",\"text\":\"En yüksek sütun bütün veriyi tek başına açıklar.\"},{\"label\":\"C\",\"text\":\"Gizlenen kategorilerin hiç yanıtı olmadığı kanıtlanır.\"},{\"label\":\"D\",\"text\":\"Renk varsa eksik veri önemli değildir.\"}]",
+  "correct_answer": "A",
+  "sol": "Tüm kategorilerin sıklıkları verilmeden dağılım ve farklılıklar değerlendirilemez.",
+  "oc": "MAT.5.5.2"
+ },
+ {
+  "id": "q_693b40de-8c35-4f3d-9eea-be38f748b283",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir grafikte iki kategori arasındaki fark 2 kişi; çizim sütunları sanki on kat farklı gösteriyor. Hangi denetim gereklidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Düşey eksenin başlangıç ve aralık değerlerini incelemek\"},{\"label\":\"B\",\"text\":\"Kategorilerin resimlerini büyütmek\"},{\"label\":\"C\",\"text\":\"Sayıları hiç okumamak\"},{\"label\":\"D\",\"text\":\"Sütunların rengini aynı yapmak\"}]",
+  "correct_answer": "A",
+  "sol": "Grafik ölçeği küçük farkları abartabilir; eksenin nereden başladığı ve aralıkları okunmalıdır.",
+  "oc": "MAT.5.5.2"
+ },
+ {
+  "id": "q_0f7b7b93-9645-4227-a6eb-773cd52258a6",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "İki grafik aynı veriyi gösteriyor, biri eksenini 0'dan, diğeri 45'ten başlatıyor. Hangi değerlendirme uygundur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"45'ten başlayan grafik her zaman yanlış veri içerir.\"},{\"label\":\"B\",\"text\":\"0'dan başlayan grafikte sıklık yoktur.\"},{\"label\":\"C\",\"text\":\"İki grafikteki veriler mutlaka farklıdır.\"},{\"label\":\"D\",\"text\":\"Eksen başlangıçları farklı olduğundan görsel izlenim değişebilir, gerçek değerler karşılaştırılmalıdır.\"}]",
+  "correct_answer": "D",
+  "sol": "Farklı ölçekler aynı verinin görüntüsünü etkileyebilir; değerler ve eksenler denetlenmelidir.",
+  "oc": "MAT.5.5.2"
+ },
+ {
+  "id": "q_016273ea-da9f-4f3c-8f10-4003ff6c3fe0",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Bir haberde iki farklı okulun yanıtları tek grafikte birleştirilip 'Her okulda spor en çok seçildi' deniliyor. Hangi durum bu sonuca karşı örnektir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Birinci okulda spor ilk, ikinci okulda müzik ilk olabilir.\"},{\"label\":\"B\",\"text\":\"Her iki okulda spor ilk olabilir.\"},{\"label\":\"C\",\"text\":\"İki okulun toplamında spor en yüksek olabilir.\"},{\"label\":\"D\",\"text\":\"Grafikte toplam katılımcı yazıyor olabilir.\"}]",
+  "correct_answer": "A",
+  "sol": "Birleşik toplamda spor önde olsa da ayrı ayrı her okulda sporun birinci olması gerekmez. Okul bazındaki dağılım incelenmelidir.",
+  "oc": "MAT.5.5.2"
+ },
+ {
+  "id": "q_240cacac-1959-4fd2-9969-4213f7c2b5a8",
+  "s": "sub_mat",
+  "st": "APPROVED",
+  "stem_text": "Aşağıdaki dört tahminden hangisi imkânsız olaya en yakındır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"0,25\"},{\"label\":\"B\",\"text\":\"0,5\"},{\"label\":\"C\",\"text\":\"0,8\"},{\"label\":\"D\",\"text\":\"0,05\"}]",
+  "correct_answer": "D",
+  "sol": "0,05, 0'a en yakın değerdir; diğerleri daha büyüktür.",
+  "oc": "MAT.5.6.1"
+ },
+ {
+  "id": "q_dbe64d17-8af0-4159-9290-3af9cc6ab705",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Kuzey: Sırt\nDoğu: Dere\nGüney: Ova\nBatı: Yamaç\n\nYeryüzü şekilleri — İl merkezinden Yamaç yönüne ilerleyen öğrenci hangi ana yöne gider?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Batı\"},{\"label\":\"B\",\"text\":\"Doğu\"},{\"label\":\"C\",\"text\":\"Kuzey\"},{\"label\":\"D\",\"text\":\"Güney\"}]",
+  "correct_answer": "A",
+  "sol": "Yamaç, örnek krokide il merkezinin batı yönündedir.",
+  "oc": "SB.5.2.1"
+ },
+ {
+  "id": "q_087814b3-db33-468c-b466-06254bfa0375",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Kuzey: Sırt\nDoğu: Dere\nGüney: Ova\nBatı: Yamaç\n\nYeryüzü şekilleri — İl merkezinden Sırt yönüne ilerleyen öğrenci hangi ana yöne gider?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Güney\"},{\"label\":\"B\",\"text\":\"Batı\"},{\"label\":\"C\",\"text\":\"Kuzey\"},{\"label\":\"D\",\"text\":\"Doğu\"}]",
+  "correct_answer": "C",
+  "sol": "Sırt, örnek krokide il merkezinin kuzey yönündedir.",
+  "oc": "SB.5.2.1"
+ },
+ {
+  "id": "q_af52be3d-affc-4f60-bb95-457826342af0",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Kuzey: Sırt\nDoğu: Dere\nGüney: Ova\nBatı: Yamaç\n\nYeryüzü şekilleri — Krokide il merkezinin doğu yönünde hangi nokta yer alır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Sırt\"},{\"label\":\"B\",\"text\":\"Yamaç\"},{\"label\":\"C\",\"text\":\"Ova\"},{\"label\":\"D\",\"text\":\"Dere\"}]",
+  "correct_answer": "D",
+  "sol": "Merkezin doğu tarafında Dere yer alır.",
+  "oc": "SB.5.2.1"
+ },
+ {
+  "id": "q_056c96d2-2348-431d-8bf6-6fc52b166180",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Kuzey: Sırt\nDoğu: Dere\nGüney: Ova\nBatı: Yamaç\n\nYeryüzü şekilleri — Ova ve Sırt il merkezine göre hangi yön çiftindedir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Kuzey ve Güney\"},{\"label\":\"B\",\"text\":\"Güney ve Kuzey\"},{\"label\":\"C\",\"text\":\"Batı ve Doğu\"},{\"label\":\"D\",\"text\":\"Güney ve Doğu\"}]",
+  "correct_answer": "B",
+  "sol": "Her noktayı verilen sırada, aynı referans noktasına göre değerlendir.",
+  "oc": "SB.5.2.1"
+ },
+ {
+  "id": "q_2df7fed1-8cdd-41ed-a294-6ae130f185ca",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Mezopotamya kartı: Uruk’ta yazı izli tablet\nAnadolu kartı: Hattuşa’da Aslanlı Kapı\n\nGörsel kaynak — Mezopotamya kartında tanıtılan örnek hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Uruk’ta yazı izli tablet\"},{\"label\":\"B\",\"text\":\"Yeni yapılmış bir dijital afiş\"},{\"label\":\"C\",\"text\":\"Roma dönemine ait bir yol tabelası\"},{\"label\":\"D\",\"text\":\"Hattuşa’da Aslanlı Kapı\"}]",
+  "correct_answer": "A",
+  "sol": "Kartın bölge başlığıyla aynı satırdaki örnek eşleştirilir.",
+  "oc": "SB.5.3.3"
+ },
+ {
+  "id": "q_0bd31a3c-730c-4fbb-a774-7cb7bf1fdcbc",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Mezopotamya kartı: Uruk’ta yazı izli tablet\nAnadolu kartı: Hattuşa’da Aslanlı Kapı\n\nGörsel kaynak — İki örneğin ortak yönü hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Örnekler yalnız günümüzü anlamaya yarar.\"},{\"label\":\"B\",\"text\":\"İki nesne de incelenebilen maddi kalıntıdır.\"},{\"label\":\"C\",\"text\":\"İkisi de aynı kazı alanında bulunmuştur.\"},{\"label\":\"D\",\"text\":\"Her iki örnek aynı amaç için yapılmıştır.\"}]",
+  "correct_answer": "B",
+  "sol": "Bir ortak yön olarak şunu söyleyebiliriz: İki nesne de incelenebilen maddi kalıntıdır.",
+  "oc": "SB.5.3.3"
+ },
+ {
+  "id": "q_5440546f-a7ac-4eaf-a312-1479641e2667",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Mezopotamya kartı: Uruk’ta yazı izli tablet\nAnadolu kartı: Hattuşa’da Aslanlı Kapı\n\nGörsel kaynak — Kartlar arasındaki fark hangi cümlede ifade edilmiştir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"İki örnek de aynı yerde bulunmuştur.\"},{\"label\":\"B\",\"text\":\"Yazı izinin işlevi ile anıtsal kapının işlevi aynı değildir.\"},{\"label\":\"C\",\"text\":\"İki kart arasında fark incelenemez.\"},{\"label\":\"D\",\"text\":\"İkisi de tam olarak aynı toplumun aynı ürünü olarak tanıtılmıştır.\"}]",
+  "correct_answer": "B",
+  "sol": "Farkı açıklarken iki örnekten de bilgi kullanılır.",
+  "oc": "SB.5.3.3"
+ },
+ {
+  "id": "q_6e65d2ae-9097-4011-9d52-a1329619c949",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Mezopotamya kartı: Uruk’ta yazı izli tablet\nAnadolu kartı: Hattuşa’da Aslanlı Kapı\n\nGörsel kaynak — İki kartı tarihî miras sergisinde birlikte kullanmanın yararı nedir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Farklı yerlerdeki katkıları aynı ölçütle karşılaştırmayı kolaylaştırır\"},{\"label\":\"B\",\"text\":\"Bir kartı ötekinin yerine geçmiş sayar\"},{\"label\":\"C\",\"text\":\"Kaynak bilgisini gereksiz hâle getirir\"},{\"label\":\"D\",\"text\":\"Her iki katkının tarihini aynı kabul ettirir\"}]",
+  "correct_answer": "A",
+  "sol": "Karşılaştırma, örnekleri kendi bağlamlarını koruyarak yan yana incelemeyi sağlar.",
+  "oc": "SB.5.3.3"
+ },
+ {
+  "id": "q_417e3f60-1532-41e5-8e11-82b0e9e8b276",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Karar öncesi: farklı adaylar önerilerini açıkladı\nKatılım veya oy: sonuç herkesin görebileceği şekilde duyuruldu\nKarar sonrası: temsilcilerin sonraki dönemde yeniden seçilmesi gerekiyor\n\nOkul meclisi — Bu sınıf modelinde demokratik katılmaya örnek olan kayıt hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Oylamaya yalnız başkanın katılması\"},{\"label\":\"B\",\"text\":\"Karşı görüşün kayda alınmadan yasaklanması\"},{\"label\":\"C\",\"text\":\"Bir kişinin herkesten habersiz karar vermesi\"},{\"label\":\"D\",\"text\":\"Farklı adaylar önerilerini açıkladı\"}]",
+  "correct_answer": "D",
+  "sol": "Farklı görüşlerin duyulmasına alan açılması demokratik katılımı destekler.",
+  "oc": "SB.5.4.1"
+ },
+ {
+  "id": "q_95e4448e-d3bc-42a1-9e29-02ce28d94b09",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Karar öncesi: farklı adaylar önerilerini açıkladı\nKatılım veya oy: sonuç herkesin görebileceği şekilde duyuruldu\nKarar sonrası: temsilcilerin sonraki dönemde yeniden seçilmesi gerekiyor\n\nOkul meclisi — Demokrasi kavramına daha uygun olan ilke hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Yalnız güçlü olanın karar vermesi\"},{\"label\":\"B\",\"text\":\"Katılım, eşitlik ve hakların gözetilmesi\"},{\"label\":\"C\",\"text\":\"Eleştirinin hiçbir durumda dinlenmemesi\"},{\"label\":\"D\",\"text\":\"Oy kullanınca bütün hakların sona ermesi\"}]",
+  "correct_answer": "B",
+  "sol": "Demokrasi katılımın yanında eşitliği ve temel hakların korunmasını içerir.",
+  "oc": "SB.5.4.1"
+ },
+ {
+  "id": "q_ee26e195-6ffb-4682-b3b0-d09bb040d3ff",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Karar öncesi: farklı adaylar önerilerini açıkladı\nKatılım veya oy: sonuç herkesin görebileceği şekilde duyuruldu\nKarar sonrası: temsilcilerin sonraki dönemde yeniden seçilmesi gerekiyor\n\nOkul meclisi — Cumhuriyet ve demokrasi ilişkisi için doğru açıklama hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"İki kavram yalnızca aynı oylama kutusunun adıdır\"},{\"label\":\"B\",\"text\":\"Cumhuriyet yönetimin biçimini, demokrasi katılım ve haklarla ilgili ilkeleri açıklar\"},{\"label\":\"C\",\"text\":\"Cumhuriyette kamu görevleri mutlaka aile içinde devredilir\"},{\"label\":\"D\",\"text\":\"Demokratik bir kararda haklara gerek kalmaz\"}]",
+  "correct_answer": "B",
+  "sol": "Cumhuriyet ve demokrasi ilişkilidir ancak terimler farklı özellikleri anlatır.",
+  "oc": "SB.5.4.1"
+ },
+ {
+  "id": "q_17fdbcb8-ecdf-4b0e-8799-5d6934799847",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Karar öncesi: farklı adaylar önerilerini açıkladı\nKatılım veya oy: sonuç herkesin görebileceği şekilde duyuruldu\nKarar sonrası: temsilcilerin sonraki dönemde yeniden seçilmesi gerekiyor\n\nOkul meclisi — Oylama sonucu açıklanmış olsa da hangi uygulama demokratik süreci güçlendirir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Yalnız kazanan görüşü dinlemek\"},{\"label\":\"B\",\"text\":\"Kararın nasıl alındığını gizlemek\"},{\"label\":\"C\",\"text\":\"Sonucun gerekçesini açıklamak ve farklı görüşlere saygı göstermek\"},{\"label\":\"D\",\"text\":\"Çoğunluk dışındaki görüşleri yok saymak\"}]",
+  "correct_answer": "C",
+  "sol": "Kararın açık olması ve katılımcıların haklarının gözetilmesi süreci güçlendirir.",
+  "oc": "SB.5.4.1"
+ },
+ {
+  "id": "q_6cda22cd-5248-4908-817a-a0bba9dbca60",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Kaynak: karton\nKullanım kararı: sağlam kartonları farklı projelerde yeniden kullanmak\nBeklenen sonuç: malzeme israfını azaltmak\nKorunacak koşul: sağlamlık ve güvenli kullanımı kontrol etmek\n\nGrafik malzemeleri — Örnekte hangi kaynak daha verimli kullanılmaya çalışılıyor?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"ders adı\"},{\"label\":\"B\",\"text\":\"karton\"},{\"label\":\"C\",\"text\":\"öğrenci numarası\"},{\"label\":\"D\",\"text\":\"oylama süresi\"}]",
+  "correct_answer": "B",
+  "sol": "Kullanım kararı belirli bir kaynağın israfını azaltmayı hedefler.",
+  "oc": "SB.5.5.1"
+ },
+ {
+  "id": "q_c59145e6-d3fe-4d3a-aa4a-b8cca71bd92f",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Kaynak: karton\nKullanım kararı: sağlam kartonları farklı projelerde yeniden kullanmak\nBeklenen sonuç: malzeme israfını azaltmak\nKorunacak koşul: sağlamlık ve güvenli kullanımı kontrol etmek\n\nGrafik malzemeleri — Bu yaklaşımın beklenen etkisi hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Ortak ihtiyacı karşılamayı bırakmak\"},{\"label\":\"B\",\"text\":\"Malzeme israfını azaltmak\"},{\"label\":\"C\",\"text\":\"Hedeflenen kaynağı hiç ölçmeden artırmak\"},{\"label\":\"D\",\"text\":\"Kaynakla ilgisi olmayan bütün etkinlikleri durdurmak\"}]",
+  "correct_answer": "B",
+  "sol": "Verimli kullanım, gerekli hizmeti sürdürürken israfı azaltabilir.",
+  "oc": "SB.5.5.1"
+ },
+ {
+  "id": "q_ed874f41-0f13-4e0d-adfb-ed89bc381c8e",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Kaynak: karton\nKullanım kararı: sağlam kartonları farklı projelerde yeniden kullanmak\nBeklenen sonuç: malzeme israfını azaltmak\nKorunacak koşul: sağlamlık ve güvenli kullanımı kontrol etmek\n\nGrafik malzemeleri — Verimlilik planında hangi koşul mutlaka göz önünde tutulmalıdır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Kullanım sonucu bilinmeden başarı ilan etmek\"},{\"label\":\"B\",\"text\":\"Herkesin kullanım hakkını rastgele kaldırmak\"},{\"label\":\"C\",\"text\":\"Verinin nereden geldiğini saklamak\"},{\"label\":\"D\",\"text\":\"Sağlamlık ve güvenli kullanımı kontrol etmek\"}]",
+  "correct_answer": "D",
+  "sol": "Tasarruf planının uygunluğu insanların gerçek ihtiyaçlarını karşılamayı sürdürmesine bağlıdır.",
+  "oc": "SB.5.5.1"
+ },
+ {
+  "id": "q_cf4272e4-8946-45ec-b623-bbcc8d5dbed8",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Kaynak: karton\nKullanım kararı: sağlam kartonları farklı projelerde yeniden kullanmak\nBeklenen sonuç: malzeme israfını azaltmak\nKorunacak koşul: sağlamlık ve güvenli kullanımı kontrol etmek\n\nGrafik malzemeleri — Bu uygulamanın etkisine ilişkin en sağlam değerlendirme hangisidir?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Yalnız bir günü ölçüp her zaman için sonuç yazmak\"},{\"label\":\"B\",\"text\":\"Önce ve sonra kullanımını benzer koşullarda karşılaştırmak\"},{\"label\":\"C\",\"text\":\"Başka bir kaynağın sonucunu aynen aktarmak\"},{\"label\":\"D\",\"text\":\"Uygulama yapılmadan sayıları tahmin edip gözlem gibi sunmak\"}]",
+  "correct_answer": "B",
+  "sol": "Karşılaştırılabilir veriler kaynağın kullanımındaki değişimi görmeye yardım eder.",
+  "oc": "SB.5.5.1"
+ },
+ {
+  "id": "q_31be328a-3d4d-44a6-8878-a1768cb8da24",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Dijital durum: Kaynaklı sunum\nGözlenen güçlük: kaynağı belirsiz görselin sunuma eklenmesi\nBilinçli yaklaşım: kullanım koşulu ve kaynağı belli bir görsel seçmek\nPaylaşılacak ürün: sunumda kaynak gösterme kartı\n\nKaynaklı sunum — Verilen örnekte bilinçli kullanım için hangi davranış daha uygundur?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Bir sorun olduğunu fark edince kanıtı incelemeden karar vermek\"},{\"label\":\"B\",\"text\":\"Kimden geldiğini bilmeden paylaşımı yaymak\"},{\"label\":\"C\",\"text\":\"Kullanım koşulu ve kaynağı belli bir görsel seçmek\"},{\"label\":\"D\",\"text\":\"Kişisel bilgileri daha çok kişiye göndermek\"}]",
+  "correct_answer": "C",
+  "sol": "Bilinçli kullanım bir riskin farkına varıp ona uygun, düşünülmüş bir seçim yapmayı gerektirir.",
+  "oc": "SB.5.6.2"
+ },
+ {
+  "id": "q_263f796f-c38e-4ac3-bfd5-7fd6498139a4",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Dijital durum: Kaynaklı sunum\nGözlenen güçlük: kaynağı belirsiz görselin sunuma eklenmesi\nBilinçli yaklaşım: kullanım koşulu ve kaynağı belli bir görsel seçmek\nPaylaşılacak ürün: sunumda kaynak gösterme kartı\n\nKaynaklı sunum — Örnekte hazırlanan ürünün temel konusu ne olmalıdır?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Etkinliğe yalnız en hızlı kişinin katılması\"},{\"label\":\"B\",\"text\":\"Kaynağı belirsiz görselin sunuma eklenmesi\"},{\"label\":\"C\",\"text\":\"Kimin en yeni cihazı aldığı\"},{\"label\":\"D\",\"text\":\"Görsellerin hangi renkte basıldığı\"}]",
+  "correct_answer": "B",
+  "sol": "Ürünün ana mesajı bilinçli kullanım gerektiren gerçek soruna dayanır.",
+  "oc": "SB.5.6.2"
+ },
+ {
+  "id": "q_ed5d9950-9874-4a3d-baf4-d220e5d0d03e",
+  "s": "sub_sos",
+  "st": "REVIEW",
+  "stem_text": "Dijital durum: Kaynaklı sunum\nGözlenen güçlük: kaynağı belirsiz görselin sunuma eklenmesi\nBilinçli yaklaşım: kullanım koşulu ve kaynağı belli bir görsel seçmek\nPaylaşılacak ürün: sunumda kaynak gösterme kartı\n\nKaynaklı sunum — Ürünün sınıf arkadaşları için yararlı olup olmadığını nasıl kontrol edebilirsin?",
+  "options_json": "[{\"label\":\"A\",\"text\":\"Bir arkadaşından ürünün önerdiği davranışı kendi cümlesiyle söylemesini isteyerek\"},{\"label\":\"B\",\"text\":\"Yalnız dosya adını değiştirerek\"},{\"label\":\"C\",\"text\":\"Üründe örnek veya açıklama bulunmamasını sağlayarak\"},{\"label\":\"D\",\"text\":\"İçerik okunmadan yalnız rengini sorarak\"}]",
+  "correct_answer": "A",
+  "sol": "Anlaşılırlık, okuyanın öneriyi açıklayabilmesiyle değerlendirilebilir.",
+  "oc": "SB.5.6.2"
+ }
+]
