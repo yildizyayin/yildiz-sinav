@@ -1,0 +1,171 @@
+{
+ "story": "tur-sitkom7",
+ "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "G": {
+   "name": "Rehber",
+   "voice": "Schedar",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     17.4
+    ],
+    "lines": [
+     [
+      "O",
+      "Bugün müze rehberinin kaydını dinleyeceğiz. Sonra kim en çok bilgiyi hatırlayacak, göreceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.0,
+     22.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Hiç not tutmama gerek yok. Benim hafızam süper bilgisayar gibi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.3,
+     28.2
+    ],
+    "lines": [
+     [
+      "L",
+      "Ben yine de defterimi açıyorum. Sadece önemli kelimeleri yazacağım."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     10.1
+    ],
+    "lines": [
+     [
+      "G",
+      "Kapadokya peri bacaları milyonlarca yıl önce yanardağ külünden oluştu. Rüzgâr ve yağmur onları aşındırarak bugünkü şeklini verdi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.7,
+     18.1
+    ],
+    "lines": [
+     [
+      "T",
+      "Ben dinlerken küçük bir zihin haritası çiziyorum. Ortada peri bacaları, kollarda kül, rüzgâr, yağmur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.7,
+     22.2
+    ],
+    "lines": [
+     [
+      "O",
+      "Kayıt bitti. Peri bacaları neyden oluşmuş, Ali?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.8,
+     26.2
+    ],
+    "lines": [
+     [
+      "A",
+      "Şey... Bacadan mı? Bilgisayarım donmuş galiba."
+     ]
+    ]
+   },
+   {
+    "at": [
+     26.8,
+     31.2
+    ],
+    "lines": [
+     [
+      "L",
+      "Notuma bakıyorum: yanardağ külü, rüzgâr ve yağmurla aşınma."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     10.6
+    ],
+    "lines": [
+     [
+      "O",
+      "Uzun bir konuşmayı dinlerken her kelimeyi yazmayız. Anahtar kelimeleri not alırız, zihin haritası çizeriz, anlamadığımızı sonra sorarız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.0,
+     19.3
+    ],
+    "lines": [
+     [
+      "A",
+      "Tamam, bir dahaki sefere ben de not tutacağım. Ama defterime bilgisayar resmi çizerek!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.9,
+     22.8
+    ],
+    "lines": [
+     [
+      "O",
+      "Anlaştık Ali. Görüşmek üzere çocuklar!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

@@ -1,0 +1,147 @@
+{
+ "story": "tur-sitkom10",
+ "voices": {
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     14.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Merhaba, ANUNEX Okul Haberleri'ne hoş geldiniz! Ben Kaan."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.3,
+     22.8
+    ],
+    "lines": [
+     [
+      "O",
+      "Haberi dinlerken beş N bir K sorularının cevaplarını arayın: ne, nerede, ne zaman, nasıl, neden, kim."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Beşinci sınıflar, önümüzdeki cuma günü bilim müzesine gidiyor. Gezi otobüsle yapılacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.5,
+     16.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Gezinin amacı, derste öğrendiğimiz deneyleri müzede yakından görmek. Öğrenciler sabah dokuzda okul bahçesinde toplanacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.1,
+     21.8
+    ],
+    "lines": [
+     [
+      "Z",
+      "Kim? Beşinci sınıflar. Ne? Müze gezisi. Nereye? Bilim müzesine."
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.2,
+     30.9
+    ],
+    "lines": [
+     [
+      "D",
+      "Ne zaman? Cuma günü, sabah dokuzda. Nasıl? Otobüsle. Neden? Deneyleri yakından görmek için."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     5.7
+    ],
+    "lines": [
+     [
+      "O",
+      "Harika! Haberin yüzey anlamını, yani açıkça söylenen bilgileri bulduk."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.1,
+     10.8
+    ],
+    "lines": [
+     [
+      "A",
+      "Peki öğlen yemeği ne? Haberde o yok!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.4,
+     16.9
+    ],
+    "lines": [
+     [
+      "O",
+      "Çünkü haberde söylenmeyen bilgiyi uyduramayız Ali. Görüşmek üzere çocuklar!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

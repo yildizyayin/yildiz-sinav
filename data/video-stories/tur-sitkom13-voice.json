@@ -1,0 +1,152 @@
+{
+ "story": "tur-sitkom13",
+ "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "R": {
+   "name": "Dede",
+   "voice": "Rasalgethi",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     17.6
+    ],
+    "lines": [
+     [
+      "O",
+      "Bugün kısa bir hikâye dinleyip yorumlayacağız. Herkes kendi düşüncesini gerekçesiyle söyleyecek."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     10.4
+    ],
+    "lines": [
+     [
+      "Z",
+      "Yaşlı bir adam bahçesine ceviz fidanı dikiyormuş. Bir genç sormuş: Dede, bu ağaç meyve verdiğinde sen olmayacaksın, neden dikiyorsun?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.0,
+     17.8
+    ],
+    "lines": [
+     [
+      "R",
+      "Evlat, ben dedemin diktiği ağaçların meyvesini yedim. Şimdi ben de torunlarım için dikiyorum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     21.6
+    ],
+    "lines": [
+     [
+      "O",
+      "Sizce dede bu sözüyle ne anlatmak istiyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.2,
+     28.4
+    ],
+    "lines": [
+     [
+      "M",
+      "Bence sadece kendimiz için değil, bizden sonra gelecekler için de çalışmalıyız diyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     30.8,
+     36.7
+    ],
+    "lines": [
+     [
+      "D",
+      "Ben de katılıyorum. Çünkü dede, dedesinin ağaçlarından yararlandığını söylüyor."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     5.1
+    ],
+    "lines": [
+     [
+      "O",
+      "Yorum yaparken düşüncemizi hikâyedeki ipuçlarına dayandırırız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.5,
+     14.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Ben de okul bahçesine bir fidan dikmek istiyorum. Ceviz olsun, ben bekleyemem ama Kuantum bekler!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.3,
+     18.9
+    ],
+    "lines": [
+     [
+      "O",
+      "Çok güzel bir fikir Ali. Görüşmek üzere çocuklar!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

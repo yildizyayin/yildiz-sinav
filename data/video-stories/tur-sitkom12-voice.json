@@ -1,0 +1,147 @@
+{
+ "story": "tur-sitkom12",
+ "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     17.5
+    ],
+    "lines": [
+     [
+      "O",
+      "Bugün ses avcısıyız! Teneffüste okulun seslerini kaydettik. Şimdi dinleyip gruplara ayıracağız."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     7.2
+    ],
+    "lines": [
+     [
+      "T",
+      "Birinci ses: kuş cıvıltısı. İkinci ses: okul zili. Üçüncü ses: arkadaşlarımızın gülüşmesi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.8,
+     14.1
+    ],
+    "lines": [
+     [
+      "Z",
+      "Dördüncü ses: rüzgâr. Beşinci ses: fotokopi makinesi. Altıncı ses: öğretmenin düdüğü."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.7,
+     20.6
+    ],
+    "lines": [
+     [
+      "O",
+      "Bu sesleri üç gruba ayıralım: doğa sesleri, insan sesleri ve araç gereç sesleri."
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.2,
+     25.8
+    ],
+    "lines": [
+     [
+      "D",
+      "Doğa sesleri: kuş cıvıltısı ve rüzgâr. İnsan sesleri: gülüşme."
+     ]
+    ]
+   },
+   {
+    "at": [
+     26.4,
+     30.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Araç gereç sesleri: okul zili, fotokopi makinesi ve düdük!"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     4.7
+    ],
+    "lines": [
+     [
+      "O",
+      "Dinlediklerimizi ortak özelliklerine göre sınıflandırdık."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.1,
+     11.1
+    ],
+    "lines": [
+     [
+      "A",
+      "Peki öğretmenim, benim midemin guruldaması hangi grup?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.7,
+     16.7
+    ],
+    "lines": [
+     [
+      "O",
+      "İnsan sesi Ali, hem de teneffüs zili gibi. Görüşmek üzere çocuklar!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

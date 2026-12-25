@@ -1,0 +1,164 @@
+{
+ "story": "tur-sitkom9",
+ "voices": {
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "R": {
+   "name": "Dede",
+   "voice": "Rasalgethi",
+   "style": ""
+  },
+  "Y": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     14.9
+    ],
+    "lines": [
+     [
+      "A",
+      "Bugün dedem sınıfa geldi. Elinde eski bir tahta sandık var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.5,
+     20.0
+    ],
+    "lines": [
+     [
+      "R",
+      "Çocuklar, bu sandıkta köyümün hikâyesi var. Dinleyin bakalım."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     8.2
+    ],
+    "lines": [
+     [
+      "R",
+      "Yazın hepimiz yaylaya çıkardık. Biri hastalanınca bütün köy toplanır, onun tarlasını imece ile biçerdik."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.8,
+     13.6
+    ],
+    "lines": [
+     [
+      "R",
+      "Ben de omzuma heybemi atardım. İçinde ekmek, peynir ve su olurdu."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.2,
+     16.4
+    ],
+    "lines": [
+     [
+      "Y",
+      "İmece ne demek? Hiç duymadım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.0,
+     25.6
+    ],
+    "lines": [
+     [
+      "O",
+      "Bilmediğimiz kelimenin anlamını cümlenin gelişinden tahmin edebiliriz. Bütün köy toplanıp birinin tarlasını biçiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     26.2,
+     31.4
+    ],
+    "lines": [
+     [
+      "L",
+      "O zaman imece, köylülerin bir işi hep birlikte, yardımlaşarak yapması!"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     4.9
+    ],
+    "lines": [
+     [
+      "M",
+      "Heybe de omuza atılan, içine yiyecek konan bir çanta olmalı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.5,
+     10.1
+    ],
+    "lines": [
+     [
+      "R",
+      "Aferin! Heybe iki gözlü bir çantadır. İşte, sandıkta duruyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.5,
+     20.0
+    ],
+    "lines": [
+     [
+      "O",
+      "Önce tahmin ettik, sonra sözlükle ve dedeyle kontrol ettik. Teşekkürler dede, görüşmek üzere çocuklar!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

@@ -1,0 +1,183 @@
+{
+ "story": "tur-sitkom8",
+ "voices": {
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "Y": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     16.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Okul radyosunda bugün yeni bir radyo tiyatrosu var. Adı: Kuantum ve Kayıp Anahtar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.2,
+     25.8
+    ],
+    "lines": [
+     [
+      "O",
+      "Dinlemeden önce bir tahmin oyunu oynayalım. Başlığa ve açılış müziğine bakarak hikâyenin ne anlatacağını tahmin edin."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     4.7
+    ],
+    "lines": [
+     [
+      "D",
+      "Kuantum bizim kedimiz. Bence kayıp bir anahtarı arayacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.3,
+     9.3
+    ],
+    "lines": [
+     [
+      "Y",
+      "Müzik çok gizemli. Bence bir dedektif hikâyesi olacak!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.9,
+     12.9
+    ],
+    "lines": [
+     [
+      "A",
+      "Bence Kuantum anahtarı yutmuştur. Miyav!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.5,
+     20.4
+    ],
+    "lines": [
+     [
+      "O",
+      "Tahminlerinizi tahtaya yazdım. Başlık, görseller, ilk cümleler ve müzik tahmin için ipucudur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.8,
+     30.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Radyo tiyatrosu başlıyor. Kuantum, okulun kilitli kütüphane kapısının anahtarını bulmak için iz sürüyor."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     5.3
+    ],
+    "lines": [
+     [
+      "O",
+      "Şimdi tahminlerimizi kontrol edelim. Hangi tahminler doğru çıktı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.9,
+     9.2
+    ],
+    "lines": [
+     [
+      "D",
+      "Benimki doğru: Kuantum kayıp anahtarı arıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.8,
+     13.0
+    ],
+    "lines": [
+     [
+      "Y",
+      "Benimki de: iz sürüyor, yani dedektif gibi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.4,
+     19.2
+    ],
+    "lines": [
+     [
+      "A",
+      "Benimki yanlış çıktı ama bence hâlâ en eğlencelisi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.8,
+     25.0
+    ],
+    "lines": [
+     [
+      "O",
+      "Tahmin etmek dinlemeye hazırlanmamızı sağlar. Görüşmek üzere çocuklar!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}
