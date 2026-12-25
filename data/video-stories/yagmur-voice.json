@@ -1,0 +1,208 @@
+{
+ "story": "yagmur",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "X": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
+  },
+  "J": {
+   "name": "Demir",
+   "voice": "Gacrux",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "f1": [
+   {
+    "at": [
+     1.0,
+     5.8
+    ],
+    "lines": [
+     [
+      "E",
+      "Şampiyonluk Yolu'nda yağmur altında dev maç! Tribünler sırılsıklam ama kimse yerinden kalkmadı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.5,
+     21.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Ve hakem düdüğü çalıyor, top Kenan Marini'de!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.2,
+     28.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Kenan'dan Bulut'a! Bulut koşuyor! Bulut koşuyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     30.2,
+     35.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir! İki! Üç! Üç oyuncuyu da geçti! Bu nasıl bir çalım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     35.2,
+     37.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Bu yağmurda topu ayakta tutmak bile zor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     46.4,
+     49.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Kırmızı kart! Hakem tereddüt etmedi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     50.3,
+     51.6
+    ],
+    "lines": [
+     [
+      "M",
+      "Bulut, iyi misin?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     51.7,
+     52.9
+    ],
+    "lines": [
+     [
+      "B",
+      "İyiyim. Hadi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     52.9,
+     54.2
+    ],
+    "lines": [
+     [
+      "X",
+      "Tuna, sakin ol. Bu faul."
+     ]
+    ]
+   },
+   {
+    "at": [
+     54.4,
+     57.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Penaltı! Ve topun başına Bulut geçiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     63.2,
+     66.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Karşısında Demir. Tam on beş maçtır kalesinde gol görmedi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     73.1,
+     75.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Goool! Ters köşe!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     75.3,
+     77.6
+    ],
+    "lines": [
+     [
+      "J",
+      "Hayır... hayır, olamaz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     78.6,
+     81.6
+    ],
+    "lines": [
+     [
+      "K",
+      "On beş maçlık seri bu yağmurda bitti!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}
