@@ -1,0 +1,94 @@
+{
+ "id": "vstory_tur5_sitkom11_ayni_mac_iki_anlatim",
+ "outcomeCode": "T.D.5.8",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "5-A'da Bir Gün 11: Aynı Maç, İki Anlatım",
+ "summary": "Okul takımının maçını Bulut sahadan, Defne tribünden anlatıyor. 5-A iki anlatımı karşılaştırıyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-25",
+  "not": "türkçeleride bitirelim"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan, dede ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Aynı Maç, İki Anlatım",
+    "media": "/video-hikaye/tur-sitkom11/s1.mp4",
+    "poster": "/video-hikaye/tur-sitkom11/s1.jpg",
+    "duration": 77.02,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 42.78,
+      "rewindTo": 17.8,
+      "kind": "CHOICE",
+      "prompt": "Bulut ile Defne'nin anlatımları arasındaki fark nedir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Maçın skoru"
+        },
+        {
+         "key": "B",
+         "text": "Maçı nereden yaşayıp anlattıkları"
+        },
+        {
+         "key": "C",
+         "text": "Hangi takımın kazandığı"
+        },
+        {
+         "key": "D",
+         "text": "Maçın günü"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Maçı nereden yaşayıp anlattıkları",
+      "explain": "Bulut sahadan golü, Defne tribünden yağmuru ve seyirciyi anlatıyor; skor ikisinde de aynı."
+     },
+     {
+      "id": "c2",
+      "at": 65.61,
+      "rewindTo": 43.0,
+      "kind": "CHOICE",
+      "prompt": "Kenan maçı anlatsaydı anlatım neden farklı olurdu?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Skor değişirdi"
+        },
+        {
+         "key": "B",
+         "text": "Kendi gördüğünü ve yaptığını öne çıkarırdı"
+        },
+        {
+         "key": "C",
+         "text": "Maç başka gün oynanırdı"
+        },
+        {
+         "key": "D",
+         "text": "Yağmur yağmazdı"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Kendi gördüğünü ve yaptığını öne çıkarırdı",
+      "explain": "Anlatan kişinin yeri ve rolü anlatımı değiştirir; Kenan pasını öne çıkarırdı."
+     }
+    ],
+    "end": true
+   }
+  }
+ }
+}
