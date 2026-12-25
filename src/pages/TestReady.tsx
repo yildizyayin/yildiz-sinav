@@ -12,7 +12,7 @@ import '../components/test-check-dialog.css';
  * like is replaced with one tap ("Başka soru") or taken out. Three ways on: the board, print, homework — the first
  * time any of them is used the teacher confirms once that the questions suit the class (their responsibility).
  */
-type Item = { position: number; id: string; stem: string; options: Array<{ label: string; text: string }>; band: string; outcomes: string | null; passage?: { title: string | null; text: string } };
+type Item = { position: number; id: string; stem: string; images?: Array<{ url: string; alt: string }>; options: Array<{ label: string; text: string }>; band: string; outcomes: string | null; passage?: { title: string | null; text: string } };
 type Sheet = '' | 'PRINT' | 'HOMEWORK';
 const BAND: Record<string, string> = { EASY: 'Kolay', MEDIUM: 'Orta', HARD: 'Zor' };
 const plusDays = (n: number) => { const d = new Date(); d.setDate(d.getDate() + n); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
@@ -80,6 +80,7 @@ export function TestReady() {
       <div className="tr-q">
         {q.passage && <p className="tr-passage">{q.passage.title ? <b>{q.passage.title} </b> : null}{q.passage.text}</p>}
         <p className="tr-stem">{q.stem}</p>
+        {(q.images || []).map((im) => <img key={im.url} className="tr-img" src={im.url} alt={im.alt} loading="lazy" />)}
         <div className="tr-opts">{q.options.map((o) => <span key={o.label}><b>{o.label})</b> {o.text}</span>)}</div>
         <span className="tr-meta">{[q.outcomes, BAND[q.band]].filter(Boolean).join(' · ')}</span>
       </div>
