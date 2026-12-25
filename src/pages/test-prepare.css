@@ -59,6 +59,7 @@
 .tr-no{flex:0 0 40px;height:40px;border-radius:13px;background:var(--ink);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-family:"Space Grotesk",Inter,sans-serif;font-weight:700;font-size:18px}
 .tr-q{flex:1;min-width:0;display:flex;flex-direction:column;gap:10px}
 .tr-stem{margin:0;font-size:17px;line-height:1.5;font-weight:500;white-space:pre-wrap;overflow-wrap:anywhere}
+.tr-img{display:block;max-width:min(100%,520px);height:auto;margin:10px 0;border-radius:8px;border:1px solid var(--line,#e5e7eb);background:#fff}
 .tr-passage{margin:0;padding:12px 14px;border-radius:14px;background:#F7F8FC;font-size:15px;line-height:1.55;white-space:pre-wrap}
 .tr-opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:6px}
 .tr-opts span{padding:8px 12px;border-radius:12px;background:#F7F8FC;font-size:15px;line-height:1.4;overflow-wrap:anywhere}

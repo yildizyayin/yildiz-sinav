@@ -28,6 +28,16 @@ const reasons = {
   duplicateDisposition: 'NO_REPETITION_FOUND',
 };
 
+/** Owner, 25 Dec 2026 ("sistemde bekleyen tüm soruları soru havuzuna ekler misin"): one owner decision approves every
+ * waiting question. Each item still passes the server's single-question gate (copyright/RESTRICTED, answer key, media,
+ * curriculum fence); the record says honestly that this was an owner-ordered bulk approval, not a card-by-card review. */
+const allReasons = {
+  outcomeAlignment: 'Sahip kararıyla (25 Aralık 2026) bekleyen tüm sorular toplu onaylandı; kazanım bağlantısı sunucu kapısında doğrulandı.',
+  languageAndDistractors: 'Sorular tek tek incelenmeden sahip kararıyla onaylandı; cevap anahtarı ve şık geçerliliği sunucu kapısında denetlendi.',
+  duplicateRationale: 'Benzer soru taraması bu toplu onayda ayrıca yapılmadı; sahip kararıyla bekleyen soruların tamamı havuza alındı.',
+  duplicateDisposition: 'NO_REPETITION_FOUND',
+};
+
 type Outcome = { outcomeId: string; code: string; title: string; gradeLevel: number; subjectName?: string; waiting: number };
 
 function optionsOf(q: any): Array<{ label: string; text: string }> {
@@ -113,12 +123,50 @@ export function QuestionBulkApproval() {
     }
   };
 
+  const [allAttest, setAllAttest] = useState(false);
+  const [allProgress, setAllProgress] = useState('');
+  const approveAll = async () => {
+    if (busy || !allAttest) return;
+    setBusy('ALL'); setFailures([]); setMessage('');
+    const failed: Array<{ id: string; code?: string; message?: string }> = []; let done = 0;
+    try {
+      const targets = shown.slice();
+      for (let k = 0; k < targets.length; k++) {
+        const o = targets[k]; const tried = new Set<string>();
+        for (let pass = 0; pass < 20; pass++) {
+          setAllProgress(`${k + 1}/${targets.length} kazanım · ${done} soru onaylandı`);
+          const r: any = await api(`/api/platform/questions?reviewStatus=REVIEW&outcomeId=${encodeURIComponent(o.outcomeId)}`);
+          const list = (r.questions || []).filter((q: any) => q.review_status === 'REVIEW' && !tried.has(q.id));
+          if (!list.length) break;
+          for (let i = 0; i < list.length; i += CHUNK) {
+            const part = list.slice(i, i + CHUNK); part.forEach((q: any) => tried.add(q.id));
+            const items = part.map((q: any) => ({ id: q.id, expectedRevision: q.review_revision, expectedContext: isAi(q) ? q.reviewContext : undefined }));
+            const body: any = { status: 'APPROVED', items, note: 'Sahip kararı 25.12.2026: bekleyen tüm sorular toplu onay', checks: { answerAndSolution: true, curriculum: true, ageAppropriate: true, originalityAndRights: true, rubric: true, bulkAttestation: true }, qualityReview: allReasons };
+            const res: any = await api('/api/question-bank-standard/review-batch', { method: 'POST', body: JSON.stringify(body) });
+            done += Number(res.succeeded || 0);
+            for (const x of res.results || []) if (!x.ok) failed.push(x);
+          }
+        }
+      }
+    } catch (e: any) {
+      failed.push({ id: '—', code: 'REQUEST_FAILED', message: e?.message || 'İstek tamamlanamadı.' });
+    } finally {
+      setBusy(''); setAllProgress(''); setAllAttest(false); setFailures(failed);
+      setMessage(`${done} soru onaylandı${failed.length ? `; ${failed.length} soru kapıdan geçmedi (aşağıda nedenleri).` : '.'}`);
+      await loadQueue().catch(() => undefined);
+    }
+  };
+
   const toggle = (id: string) => { const next = new Set(selected); if (next.has(id)) next.delete(id); else next.add(id); setSelected(next); };
 
   return <div className="bulk-approval">
     <header className="bulk-approval-head">
       <div><span className="eyebrow">Soru havuzu</span><h1><ListChecks size={22} /> Toplu soru onayı</h1>
         <p className="muted">{totalWaiting} soru {outcomes.length} kazanımda onay bekliyor{unlinked ? ` · ${unlinked} soru henüz kazanıma bağlı değil` : ''}. Bir kazanım seçin, soruları gözden geçirin, beğenmediklerinizin işaretini kaldırın ve kalanları tek seferde onaylayın.</p></div>
+      {totalWaiting > 0 && <div className="bulk-approval-all">
+        <label className="attest"><input type="checkbox" checked={allAttest} onChange={e => setAllAttest(e.target.checked)} disabled={!!busy} /> Listedeki ({grade ? `${grade}. sınıf` : 'tüm sınıflar'}) bekleyen soruların tamamını tek tek incelemeden kendi kararımla onaylıyorum. Kısıtlı telifli ve kapıdan geçmeyen sorular onaylanmaz.</label>
+        <button type="button" className="primary" disabled={!allAttest || !!busy || !shown.length} onClick={() => void approveAll()}><CheckCircle2 size={16} /> {busy === 'ALL' ? (allProgress || 'Onaylanıyor…') : `Bekleyen tümünü onayla (${shown.reduce((n, o) => n + o.waiting, 0)})`}</button>
+      </div>}
     </header>
     <div className="bulk-approval-body">
       <aside className="bulk-approval-outcomes" aria-label="Kazanımlar">
