@@ -2,7 +2,7 @@ import json, subprocess, sys, os, re
 exec(open('/home/claude/seri/sezon2/qs.py').read())
 plan = json.load(open('/home/claude/seri/sezon2/plan.json'))
 REPO = '/home/claude/yildiz-sinav'
-SLUG = {7: 'not-tutma-yarisi', 8: 'basliktan-tahmin', 9: 'dedemin-sandigi', 10: 'okul-haberleri', 11: 'ayni-mac-iki-anlatim', 12: 'ses-avcilari', 13: 'agac-diken-dede'}
+SLUG = {14: 'arilar-nasil-haberlesir', 15: 'anahtar-kelime-avi', 16: 'kayip-defter', 17: 'ayda-ziplamak', 18: 'tanitim-videosu', 19: 'nasil-dinledik', 7: 'not-tutma-yarisi', 8: 'basliktan-tahmin', 9: 'dedemin-sandigi', 10: 'okul-haberleri', 11: 'ayni-mac-iki-anlatim', 12: 'ses-avcilari', 13: 'agac-diken-dede'}
 def sh(*a, **k): return subprocess.run(a, cwd=REPO, check=True, capture_output=True, text=True, **k).stdout.strip()
 def story(n, cues, dur):
     k = f'tur-sitkom{n}'; p = plan[k]; summ, qs = QS[k]
@@ -12,7 +12,7 @@ def story(n, cues, dur):
         cl.append({"id": f"c{i+1}", "at": at, "rewindTo": rw, "kind": "CHOICE", "prompt": pr, "public": {"options": [{"key": "ABCD"[j], "text": o} for j, o in enumerate(opts)]}, "answer": {"correct": cor}, "show": opts["ABCD".index(cor)], "explain": ex})
     return {"id": f"vstory_tur5_sitkom{n}_{SLUG[n].replace('-', '_')}", "outcomeCode": p['code'], "gradeLevel": 5, "tarz": "MAC_ANLATIMI", "title": f"5-A'da Bir Gün {n}: {p['title']}", "summary": summ, "rights": "OWNED",
      "onay": {"durum": "APPROVED", "kim": "Sahip", "tarih": "2026-12-25", "not": "türkçeleride bitirelim"},
-     "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan, dede ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+     "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
      "graph": {"start": "s1", "scenes": {"s1": {"title": p['title'], "media": f"/video-hikaye/{k}/s1.mp4", "poster": f"/video-hikaye/{k}/s1.jpg", "duration": dur, "cues": cl, "end": True}}}}
 def make(n, times):
     k = f'tur-sitkom{n}'; cues, dur = times['cues'], times['dur']
