@@ -1,0 +1,122 @@
+{
+ "id": "vstory_mat552_mertin_vlogu",
+ "outcomeCode": "MAT.5.5.2",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "Şampiyonluk Yolu: Mert'in Vlogu",
+ "summary": "Mert vlogunda derbiyi kendi verileriyle yorumluyor. Sınıf, tek bir veriye bakarak ve sadece bir gruba yapılan ankete dayanarak çıkarılan sonuçları tartışıyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-24",
+  "not": "bu 7 videoyu planla ve hazırla hepsini birden yap"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Mert'in Vlogu",
+    "media": "/video-hikaye/mat552/s1.mp4",
+    "poster": "/video-hikaye/mat552/s1.jpg",
+    "duration": 125.9,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "Hangi yorum verilerin tamamına dayanıyor?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Şimşekler daha çok şut attı, Kartallar daha çok isabetli şut attı"
+        },
+        {
+         "key": "B",
+         "text": "Şimşekler daha çok şut attığı için daha iyi oynadı"
+        },
+        {
+         "key": "C",
+         "text": "Kartallar hiç şut atmadı"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Şimşekler daha çok şut attı, Kartallar daha çok isabetli şut attı",
+      "explain": "Tüm şutlar ve isabetli şutlar birlikte değerlendirilmeli.",
+      "at": 42.03,
+      "rewindTo": 28.0
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "Anket sadece Şimşekler taraftarlarına yapıldı. Sonuç bütün okulun görüşünü gösterir mi?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Gösterir"
+        },
+        {
+         "key": "B",
+         "text": "Göstermez, herkese sorulmalı"
+        },
+        {
+         "key": "C",
+         "text": "Sadece Kartallar'ı gösterir"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Göstermez, herkese sorulmalı",
+      "explain": "Bir gruba yapılan anket bütün okulu temsil etmez.",
+      "at": 77.7,
+      "rewindTo": 63.7
+     },
+     {
+      "id": "c3",
+      "kind": "NUMBER",
+      "prompt": "Kartallar 16, Şimşekler 9 oy aldı. Aralarında kaç oy fark var?",
+      "public": {
+       "unit": "oy"
+      },
+      "answer": {
+       "numeric": {
+        "value": 7,
+        "tolerance": 0
+       }
+      },
+      "show": "7 oy",
+      "explain": "16 − 9 = 7.",
+      "at": 99.51,
+      "rewindTo": 85.5
+     },
+     {
+      "id": "c4",
+      "kind": "NUMBER",
+      "prompt": "Kartallar 16, Şimşekler 9, kararsız 5 kişi. Ankete kaç kişi katıldı?",
+      "public": {
+       "unit": "kişi"
+      },
+      "answer": {
+       "numeric": {
+        "value": 30,
+        "tolerance": 0
+       }
+      },
+      "show": "30 kişi",
+      "explain": "16 + 9 + 5 = 30.",
+      "at": 107.35,
+      "rewindTo": 93.3
+     }
+    ]
+   }
+  }
+ }
+}

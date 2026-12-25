@@ -1,0 +1,122 @@
+{
+ "id": "vstory_mat561_bilim_senligi",
+ "outcomeCode": "MAT.5.6.1",
+ "gradeLevel": 5,
+ "tarz": "SINIF_MACERASI",
+ "title": "ANUNEX Sınıfı: Bilim Şenliği",
+ "summary": "Bilim şenliğinde 5-A olasılık deneyleri yapıyor. İmkânsız olayların olasılığının 0, kesin olayların 1 olduğunu, eşit olası olayların olasılık doğrusunun ortasında yer aldığını keşfediyorlar.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-24",
+  "not": "bu 7 videoyu planla ve hazırla hepsini birden yap"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Bilim Şenliği",
+    "media": "/video-hikaye/mat561/s1.mp4",
+    "poster": "/video-hikaye/mat561/s1.jpg",
+    "duration": 116.1,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "NUMBER",
+      "prompt": "Sadece kırmızı bilye olan kavanozdan mavi bilye çıkma olasılığı kaçtır?",
+      "public": {
+       "unit": ""
+      },
+      "answer": {
+       "numeric": {
+        "value": 0,
+        "tolerance": 0
+       }
+      },
+      "show": "0",
+      "explain": "Kavanozda mavi yok: imkânsız, olasılık 0.",
+      "at": 52.39,
+      "rewindTo": 38.4
+     },
+     {
+      "id": "c2",
+      "kind": "NUMBER",
+      "prompt": "Aynı kavanozdan kırmızı bilye çıkma olasılığı kaçtır?",
+      "public": {
+       "unit": ""
+      },
+      "answer": {
+       "numeric": {
+        "value": 1,
+        "tolerance": 0
+       }
+      },
+      "show": "1",
+      "explain": "Hepsi kırmızı: kesin, olasılık 1.",
+      "at": 69.8,
+      "rewindTo": 55.8
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "Madenî parayla yazı gelme olasılığı olasılık doğrusunda nerededir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "0'da"
+        },
+        {
+         "key": "B",
+         "text": "Tam ortada (½)"
+        },
+        {
+         "key": "C",
+         "text": "1'de"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Tam ortada (½)",
+      "explain": "Yazı ve tura eşit olası: ½.",
+      "at": 86.46,
+      "rewindTo": 72.5
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "Yarın sabah güneşin doğması nasıl bir olaydır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "İmkânsız"
+        },
+        {
+         "key": "B",
+         "text": "Eşit olası"
+        },
+        {
+         "key": "C",
+         "text": "Kesin"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Kesin",
+      "explain": "Kesin olay: olasılığı 1.",
+      "at": 103.45,
+      "rewindTo": 89.5
+     }
+    ]
+   }
+  }
+ }
+}
