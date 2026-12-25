@@ -1,0 +1,94 @@
+{
+ "id": "vstory_tur5_sitkom8_basliktan_tahmin",
+ "outcomeCode": "T.D.5.3",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "5-A'da Bir Gün 8: Başlıktan Tahmin",
+ "summary": "Okul radyosunda yeni bir radyo tiyatrosu başlıyor: Kuantum ve Kayıp Anahtar. 5-A dinlemeden önce başlıktan ve müzikten tahmin yürütüyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-25",
+  "not": "türkçeleride bitirelim"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan, dede ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Başlıktan Tahmin",
+    "media": "/video-hikaye/tur-sitkom8/s1.mp4",
+    "poster": "/video-hikaye/tur-sitkom8/s1.jpg",
+    "duration": 90.99,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 51.94,
+      "rewindTo": 26.9,
+      "kind": "CHOICE",
+      "prompt": "Dinlemeden önce tahmin yaparken hangisinden yararlanamayız?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Başlık"
+        },
+        {
+         "key": "B",
+         "text": "Açılış müziği"
+        },
+        {
+         "key": "C",
+         "text": "Hikâyenin sonu"
+        },
+        {
+         "key": "D",
+         "text": "Görseller"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Hikâyenin sonu",
+      "explain": "Hikâyenin sonunu dinlemeden bilemeyiz; başlık, görsel, müzik ve ilk cümleler tahmin için ipucudur."
+     },
+     {
+      "id": "c2",
+      "at": 77.86,
+      "rewindTo": 52.1,
+      "kind": "CHOICE",
+      "prompt": "Hangi öğrencinin tahmini yanlış çıktı?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Defne'nin"
+        },
+        {
+         "key": "B",
+         "text": "Can'ın"
+        },
+        {
+         "key": "C",
+         "text": "Ali'nin"
+        },
+        {
+         "key": "D",
+         "text": "Hiçbirinin"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Ali'nin",
+      "explain": "Kuantum anahtarı yutmadı, iz sürerek arıyor; Ali'nin tahmini tutmadı."
+     }
+    ],
+    "end": true
+   }
+  }
+ }
+}
