@@ -66,7 +66,7 @@ EP = {
  's2': [('T', 'Birinci ses: kuş cıvıltısı. İkinci ses: okul zili. Üçüncü ses: arkadaşlarımızın gülüşmesi.'),
         ('Z', 'Dördüncü ses: rüzgâr. Beşinci ses: fotokopi makinesi. Altıncı ses: öğretmenin düdüğü.'),
         ('O', 'Bu sesleri üç gruba ayıralım: doğa sesleri, insan sesleri ve araç gereç sesleri.'),
-        ('D', 'Doğa sesleri: kuş cıvıltısı ve rüzgâr. İnsan sesleri: gülüşme.'),
+        ('D', 'Kuş cıvıltısı ve rüzgâr doğa sesi. Arkadaşlarımızın gülüşmesi de insan sesi.'),
         ('A', 'Araç gereç sesleri: okul zili, fotokopi makinesi ve düdük!', Q)],
  's3': [('O', 'Dinlediklerimizi ortak özelliklerine göre sınıflandırdık.', Q),
         ('A', 'Peki öğretmenim, benim midemin guruldaması hangi grup?'),
