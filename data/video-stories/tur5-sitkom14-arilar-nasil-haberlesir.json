@@ -1,0 +1,94 @@
+{
+ "id": "vstory_tur5_sitkom14_arilar_nasil_haberlesir",
+ "outcomeCode": "T.D.5.12",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "5-A'da Bir Gün 14: Arılar Nasıl Haberleşir?",
+ "summary": "Kaan okul radyosunda arıların nasıl haberleştiğini anlatıyor. 5-A dinlerken sıralama ve neden sonuç sözcüklerini yakalıyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-25",
+  "not": "türkçeleride bitirelim"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Arılar Nasıl Haberleşir?",
+    "media": "/video-hikaye/tur-sitkom14/s1.mp4",
+    "poster": "/video-hikaye/tur-sitkom14/s1.jpg",
+    "duration": 73.76,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 33.78,
+      "rewindTo": 10.5,
+      "kind": "CHOICE",
+      "prompt": "Kâşif arı kovana döndükten sonra ne yapar?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Çiçekli bir tarla bulur"
+        },
+        {
+         "key": "B",
+         "text": "Dans etmeye başlar"
+        },
+        {
+         "key": "C",
+         "text": "Bal yapmaya başlar"
+        },
+        {
+         "key": "D",
+         "text": "Uyumaya gider"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Dans etmeye başlar",
+      "explain": "Kaan 'Sonra kovana döner ve dans etmeye başlar.' dedi; 'sonra' sözcüğü sırayı gösterir."
+     },
+     {
+      "id": "c2",
+      "at": 62.63,
+      "rewindTo": 34.0,
+      "kind": "CHOICE",
+      "prompt": "Hangisi neden sonuç ilişkisi kuran bir sözcüktür?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "önce"
+        },
+        {
+         "key": "B",
+         "text": "sonra"
+        },
+        {
+         "key": "C",
+         "text": "çünkü"
+        },
+        {
+         "key": "D",
+         "text": "en sonunda"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "çünkü",
+      "explain": "'Çünkü' bir sonucun nedenini anlatır; diğerleri sıralama sözcükleridir."
+     }
+    ],
+    "end": true
+   }
+  }
+ }
+}
