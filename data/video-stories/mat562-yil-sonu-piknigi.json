@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat562_yil_sonu_piknigi",
+ "outcomeCode": "MAT.5.6.2",
+ "gradeLevel": 5,
+ "tarz": "SINIF_MACERASI",
+ "title": "ANUNEX Sınıfı: Yıl Sonu Pikniği",
+ "summary": "Yıl sonu pikniğinde sepette 7 elma suyu ve 3 ayran var. Sınıf olayları az olası ya da çok olası diye sınıflandırıyor ve olasılığı değiştiren durumları tartışıyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-24",
+  "not": "bu 7 videoyu planla ve hazırla hepsini birden yap"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Yıl Sonu Pikniği",
+    "media": "/video-hikaye/mat562/s1.mp4",
+    "poster": "/video-hikaye/mat562/s1.jpg",
+    "duration": 110.4,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "7 elma suyu ve 3 ayran olan sepetten bakmadan alınca hangisinin gelmesi daha olasıdır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Elma suyu"
+        },
+        {
+         "key": "B",
+         "text": "Ayran"
+        },
+        {
+         "key": "C",
+         "text": "İkisi eşit"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Elma suyu",
+      "explain": "Elma suyu daha çok: 7 > 3.",
+      "at": 42.96,
+      "rewindTo": 29.0
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "O sepetten bakmadan ayran almak nasıl bir olaydır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Az olası"
+        },
+        {
+         "key": "B",
+         "text": "Çok olası"
+        },
+        {
+         "key": "C",
+         "text": "İmkânsız"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Az olası",
+      "explain": "3 ayran var: az olası ama imkânsız değil.",
+      "at": 53.39,
+      "rewindTo": 39.4
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "Hava bütün gün güneşli. Piknikte yağmur yağması nasıl bir olaydır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Az olası"
+        },
+        {
+         "key": "B",
+         "text": "Çok olası"
+        },
+        {
+         "key": "C",
+         "text": "Kesin"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Az olası",
+      "explain": "Gökyüzü açık: yağmur az olası.",
+      "at": 72.71,
+      "rewindTo": 58.7
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "Hangi değişiklik ayranın gelmesini elma suyundan daha olası yapar?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Sepete 5 ayran eklemek"
+        },
+        {
+         "key": "B",
+         "text": "Sepete 2 elma suyu eklemek"
+        },
+        {
+         "key": "C",
+         "text": "Sepetten 1 ayran çıkarmak"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Sepete 5 ayran eklemek",
+      "explain": "Ayran 8 olur; 8 > 7.",
+      "at": 93.23,
+      "rewindTo": 79.2
+     }
+    ]
+   }
+  }
+ }
+}
