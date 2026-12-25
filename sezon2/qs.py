@@ -22,3 +22,23 @@ QS = {
  ("Dede bu sözüyle ne anlatmak istiyor?", ["Ağaç dikmek çok zordur", "Bizden sonra gelecekler için de çalışmalıyız", "Ceviz en güzel meyvedir", "Gençler soru sormamalıdır"], 'B', "Dede, dedesinin ağaçlarından yararlandığını, şimdi de torunları için diktiğini söylüyor."),
  ("Defne yorumunu neye dayandırdı?", ["Kendi tahminine", "Hikâyedeki dedenin sözüne", "Ali'nin şakasına", "Ağacın boyuna"], 'B', "Defne, dedenin 'dedemin ağaçlarının meyvesini yedim' sözünü gerekçe gösterdi.")]),
 }
+QS.update({
+'tur-sitkom14': ("Kaan okul radyosunda arıların nasıl haberleştiğini anlatıyor. 5-A dinlerken sıralama ve neden sonuç sözcüklerini yakalıyor.", [
+ ("Kâşif arı kovana döndükten sonra ne yapar?", ["Çiçekli bir tarla bulur", "Dans etmeye başlar", "Bal yapmaya başlar", "Uyumaya gider"], 'B', "Kaan 'Sonra kovana döner ve dans etmeye başlar.' dedi; 'sonra' sözcüğü sırayı gösterir."),
+ ("Hangisi neden sonuç ilişkisi kuran bir sözcüktür?", ["önce", "sonra", "çünkü", "en sonunda"], 'C', "'Çünkü' bir sonucun nedenini anlatır; diğerleri sıralama sözcükleridir.")]),
+'tur-sitkom15': ("Okul radyosunda bir duyuru yapılıyor. Ali tekrar edilen kelimeyi anahtar kelime sanıyor; sınıf asıl anahtar kelimeleri buluyor.", [
+ ("Duyurunun anahtar kelimeleri hangileridir?", ["dikkat ve bu", "koro, konser, cuma, spor salonu", "var ve gelebilirsiniz", "ücretsiz ve aile"], 'B', "Duyurunun konusu cuma günü spor salonundaki koro konseridir; anahtar kelimeler bunlardır."),
+ ("Ali anahtar kelimeyi bulurken neden yanıldı?", ["Duyuruyu hiç dinlemedi", "Tekrar edilen kelimeyi anahtar kelime sandı", "Kelimeyi yanlış yazdı", "Konseri sevmedi"], 'B', "Tekrar edilen her kelime anahtar kelime değildir; anahtar kelime konuyu taşır.")]),
+'tur-sitkom16': ("Zeynep kütüphanede defterini unuttuğu günü anlatıyor. 5-A olayın giriş, gelişme ve sonuç bölümlerini buluyor.", [
+ ("Zeynep'in anlatımında en heyecanlı yer hangisidir?", ["Kütüphaneye gitmesi", "Defterini unuttuğunu fark etmesi", "Görevliye teşekkür etmesi", "Kitap okumaya başlaması"], 'B', "Olay, Zeynep defterini unuttuğunu fark edince büyür; burası gelişme bölümüdür."),
+ ("Zeynep'in defterini geri alması anlatımın hangi bölümündedir?", ["Giriş", "Gelişme", "Sonuç", "Başlık"], 'C', "Sorun sonuç bölümünde çözülür: Zeynep defterini geri alır ve teşekkür eder.")]),
+'tur-sitkom17': ("Kaan bilim köşesinde Ay'ı anlatıyor. 5-A tanımlama, karşılaştırma, sayısal veri ve örneklemeyi ayırt ediyor.", [
+ ("'Ay, Dünya'nın çevresinde dolanan doğal uydudur.' cümlesinde hangi yol kullanılmıştır?", ["Tanımlama", "Örnekleme", "Sayısal veri", "Tanık gösterme"], 'A', "Cümle Ay'ın ne olduğunu açıklıyor; bu tanımlamadır."),
+ ("'Örneğin Dünya'da yarım metre zıplayan biri Ay'da yaklaşık üç metre zıplayabilir.' cümlesinde öne çıkan yol hangisidir?", ["Tanımlama", "Örnekleme", "Tanık gösterme", "Soru sorma"], 'B', "'Örneğin' ile somut bir örnek veriliyor; bu örneklemedir.")]),
+'tur-sitkom18': ("5-A kitap takas günü için hazırladığı tanıtım videosunu izliyor ve videodaki müzik, çizim, yazı ve grafiği inceliyor.", [
+ ("Tanıtım videosunda neşeli bir müzik kullanılmasının amacı ne olabilir?", ["Tarihi söylemek", "İzleyicinin ilgisini çekmek", "Videoyu uzatmak", "Kitap sayısını göstermek"], 'B', "Müzik bilgi vermekten çok duygu ve ilgi uyandırmak için kullanılır."),
+ ("Geçen yıl kaç kitap takas edildiğini gösteren öge hangisidir?", ["Müzik", "Grafik", "Ses efekti", "Uçan kitap çizimi"], 'B', "Sayısal bilgiyi sütunlu grafik gösteriyordu.")]),
+'tur-sitkom19': ("5-A bir konuşmayı dinledikten sonra kendi dinleme sürecini değerlendiriyor: dikkatini ne dağıttı, not aldı mı, soru sordu mu?", [
+ ("Ali'nin dikkati dağıldı. Ali bir dahaki sefere ne yapabilir?", ["Kuantum'u izlemeye devam edebilir", "Dikkatini dağıtan şeylerden uzak oturabilir", "Not almayı bırakabilir", "Daha hızlı konuşabilir"], 'B', "Dikkat dağıtan şeylerden uzak durmak dinlemeyi iyileştirir."),
+ ("Dinlerken bazı yerleri kaçırdığımızda ne yapabiliriz?", ["Hiçbir şey yapmayız", "Konuşmacıdan o yeri tekrar etmesini rica ederiz", "Dinlemeyi bırakırız", "Arkadaşımızla konuşuruz"], 'B', "Kaçırdığımız yeri nazikçe tekrar ettirmek dinleme sürecini düzeltir.")]),
+})
