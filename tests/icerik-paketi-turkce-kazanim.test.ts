@@ -14,5 +14,6 @@ it('adds the three missing official grade-5 outcomes and fixes the name suffixes
   const sql = read('migrations/0220_eksik_resmi_kazanimlar.sql');
   for (const code of ['FB.5.7.1', 'SB.5.6.1', 'ENG5.7.R3']) expect(sql).toContain(`'${code}'`);
   expect(sql).toContain("'Duru’in','Duru’nun'");
-  expect(sql).toMatch(/review_status IN \('REVIEW','DRAFT'\)/);
+  expect(sql).toMatch(/WHERE review_status='REVIEW'/);
+  expect(sql).toMatch(/content_edit_note=/);
 });
