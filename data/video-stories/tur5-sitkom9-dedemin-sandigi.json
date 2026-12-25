@@ -1,0 +1,94 @@
+{
+ "id": "vstory_tur5_sitkom9_dedemin_sandigi",
+ "outcomeCode": "T.D.5.4",
+ "gradeLevel": 5,
+ "tarz": "MAC_ANLATIMI",
+ "title": "5-A'da Bir Gün 9: Dedemin Sandığı",
+ "summary": "Ali'nin dedesi sınıfa eski bir sandıkla geliyor ve köyünü anlatıyor. Can 'imece' kelimesini ilk kez duyuyor; sınıf anlamını tahmin edip kontrol ediyor.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-25",
+  "not": "türkçeleride bitirelim"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan, dede ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Dedemin Sandığı",
+    "media": "/video-hikaye/tur-sitkom9/s1.mp4",
+    "poster": "/video-hikaye/tur-sitkom9/s1.jpg",
+    "duration": 79.15,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 56.0,
+      "rewindTo": 31.0,
+      "kind": "CHOICE",
+      "prompt": "'İmece' kelimesinin anlamını nasıl tahmin ettik?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Sözlüğe bakarak"
+        },
+        {
+         "key": "B",
+         "text": "Cümlenin gelişinden, bağlamdan"
+        },
+        {
+         "key": "C",
+         "text": "Kelimeyi ezberleyerek"
+        },
+        {
+         "key": "D",
+         "text": "Resme bakarak"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Cümlenin gelişinden, bağlamdan",
+      "explain": "Bütün köyün toplanıp birinin tarlasını biçtiği anlatılıyordu; anlamı bu bağlamdan çıkardık."
+     },
+     {
+      "id": "c2",
+      "at": 68.92,
+      "rewindTo": 56.2,
+      "kind": "CHOICE",
+      "prompt": "Bilmediğimiz bir kelimenin anlamını tahmin ettikten sonra ne yapmalıyız?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Hemen unutmalıyız"
+        },
+        {
+         "key": "B",
+         "text": "Sözlükten ya da bilen birinden kontrol etmeliyiz"
+        },
+        {
+         "key": "C",
+         "text": "Tahminimizin kesin doğru olduğunu kabul etmeliyiz"
+        },
+        {
+         "key": "D",
+         "text": "Kelimeyi atlamalıyız"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Sözlükten ya da bilen birinden kontrol etmeliyiz",
+      "explain": "Tahminimizi sözlükle ya da bilen biriyle kontrol ederiz; sınıf da dedeye sordu."
+     }
+    ],
+    "end": true
+   }
+  }
+ }
+}
