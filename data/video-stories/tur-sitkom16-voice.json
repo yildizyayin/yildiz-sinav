@@ -1,0 +1,171 @@
+{
+ "story": "tur-sitkom16",
+ "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "Y": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     18.1
+    ],
+    "lines": [
+     [
+      "O",
+      "Zeynep bize başından geçen bir olayı anlatacak. Siz de olayın bölümlerini bulun: giriş, gelişme, sonuç."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.1
+    ],
+    "lines": [
+     [
+      "Z",
+      "Geçen hafta kütüphaneye gittim. Masaya oturdum ve kitabımı okumaya başladım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.7,
+     14.1
+    ],
+    "lines": [
+     [
+      "Z",
+      "Çıkarken defterimi unutmuşum! Eve gelince fark ettim, çok üzüldüm. Ertesi sabah kütüphaneye koştum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.7,
+     20.1
+    ],
+    "lines": [
+     [
+      "Z",
+      "Görevli defterimi saklamıştı. Defterimi geri aldım ve ona teşekkür ettim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.7,
+     23.5
+    ],
+    "lines": [
+     [
+      "O",
+      "Sizce olayın en heyecanlı yeri neresi?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.9,
+     29.3
+    ],
+    "lines": [
+     [
+      "Y",
+      "Defterin kaybolduğu yer. Orası gelişme bölümü!"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     3.9
+    ],
+    "lines": [
+     [
+      "O",
+      "Peki giriş ve sonuç bölümlerinde neler oluyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.3,
+     12.2
+    ],
+    "lines": [
+     [
+      "D",
+      "Girişte Zeynep kütüphaneye gidiyor. Sonuçta defterini geri alıp teşekkür ediyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.8,
+     17.3
+    ],
+    "lines": [
+     [
+      "O",
+      "Giriş olayı başlatır, gelişmede olay büyür, sonuçta çözülür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.9,
+     22.6
+    ],
+    "lines": [
+     [
+      "A",
+      "Benim defter hikâyemde sadece sonuç var: Defterimi evde unuttum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.2,
+     26.3
+    ],
+    "lines": [
+     [
+      "O",
+      "Yarın getir Ali. Görüşmek üzere çocuklar!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

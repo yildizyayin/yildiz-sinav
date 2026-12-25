@@ -1,0 +1,147 @@
+{
+ "story": "tur-sitkom14",
+ "voices": {
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     16.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Okul radyosunda bilim köşesi başlıyor. Bugünkü başlığımız: Arılar nasıl haberleşir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.2,
+     24.1
+    ],
+    "lines": [
+     [
+      "O",
+      "Dinlerken metnin yapısına dikkat edin. Sıralama ve neden sonuç bildiren sözcükleri yakalayın."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Önce kâşif arı çiçekli bir tarla bulur. Sonra kovana döner ve dans etmeye başlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.9,
+     16.2
+    ],
+    "lines": [
+     [
+      "K",
+      "En sonunda diğer arılar dansı izleyip tarlaya uçar. Çünkü dansın yönü, çiçeklerin yönünü gösterir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.8,
+     20.8
+    ],
+    "lines": [
+     [
+      "T",
+      "Önce, sonra, en sonunda... Bunlar sıralama sözcükleri!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.4,
+     24.9
+    ],
+    "lines": [
+     [
+      "L",
+      "Çünkü sözcüğü de bir sonucun nedenini anlatıyor."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     7.8
+    ],
+    "lines": [
+     [
+      "O",
+      "Bilgilendirici metinde sıralama ve neden sonuç yapıları, önemli bilgileri bulmamızı kolaylaştırır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.2,
+     13.8
+    ],
+    "lines": [
+     [
+      "A",
+      "Ben de dans ederek haber vereyim: Teneffüs geldi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.4,
+     17.5
+    ],
+    "lines": [
+     [
+      "O",
+      "Güzel deneme Ali. Görüşmek üzere çocuklar!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

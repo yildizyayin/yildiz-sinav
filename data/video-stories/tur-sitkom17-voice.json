@@ -1,0 +1,171 @@
+{
+ "story": "tur-sitkom17",
+ "voices": {
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     14.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Bilim köşesine hoş geldiniz. Bugünkü konumuz Ay!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.7,
+     22.7
+    ],
+    "lines": [
+     [
+      "O",
+      "Dinlerken düşüncenin nasıl geliştirildiğine dikkat edin: tanımlama, karşılaştırma, sayısal veri ve örnekleme."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     4.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Ay, Dünya'nın çevresinde dolanan doğal uydudur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.6,
+     11.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Ay, Dünya'dan çok daha küçüktür. Ay'daki çekim gücü de Dünya'dakinin yaklaşık altıda biridir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.1,
+     18.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Örneğin Dünya'da yarım metre zıplayan biri, Ay'da yaklaşık üç metre zıplayabilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.7,
+     22.7
+    ],
+    "lines": [
+     [
+      "O",
+      "İlk cümlede Ay'ın ne olduğu açıklandı. Buna ne diyoruz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.1,
+     27.3
+    ],
+    "lines": [
+     [
+      "L",
+      "Tanımlama!"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.3
+    ],
+    "lines": [
+     [
+      "T",
+      "Altıda bir ifadesi sayısal veri. Ay ile Dünya'yı kıyaslaması da karşılaştırma."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.9,
+     10.2
+    ],
+    "lines": [
+     [
+      "O",
+      "Peki zıplama cümlesinde hangi yol kullanıldı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.6,
+     17.5
+    ],
+    "lines": [
+     [
+      "A",
+      "Örnekleme! Ben de Ay'da basketbol oynamak istiyorum, smaç garanti!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.1,
+     22.0
+    ],
+    "lines": [
+     [
+      "O",
+      "Önce Dünya'da çalışalım Ali. Görüşmek üzere çocuklar!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

@@ -1,0 +1,152 @@
+{
+ "story": "tur-sitkom18",
+ "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "Y": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     17.8
+    ],
+    "lines": [
+     [
+      "O",
+      "Kitap takas günü için kısa bir tanıtım videosu hazırladık. İzlerken videodaki ögelere dikkat edin."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     5.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Okuduğun kitap rafta beklemesin! Kitap takas gününe sen de gel."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.6,
+     12.0
+    ],
+    "lines": [
+     [
+      "D",
+      "Videoda neşeli bir müzik vardı. Bir de uçan kitap çizimleri."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.6,
+     17.4
+    ],
+    "lines": [
+     [
+      "Y",
+      "Ekranda büyük harflerle tarih yazıyordu: Cumartesi, okul bahçesi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.0,
+     22.5
+    ],
+    "lines": [
+     [
+      "O",
+      "Peki geçen yıl kaç kitap takas edildiğini hangi öge gösterdi?"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     4.0
+    ],
+    "lines": [
+     [
+      "T",
+      "Grafik! Sütunlar her yıl biraz daha yükseliyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.6,
+     10.1
+    ],
+    "lines": [
+     [
+      "O",
+      "Görsel, müzik, yazı ve grafik birlikte kullanılınca mesaj daha etkili olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.7,
+     15.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Ben olsam bir de ses efekti koyardım: sayfa çevirme sesi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.6,
+     19.8
+    ],
+    "lines": [
+     [
+      "O",
+      "Bu da bir çoklu ortam ögesi Ali. Görüşmek üzere çocuklar!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

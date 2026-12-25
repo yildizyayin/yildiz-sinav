@@ -1,0 +1,159 @@
+{
+ "story": "tur-sitkom19",
+ "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     16.6
+    ],
+    "lines": [
+     [
+      "O",
+      "Az önce kısa bir konuşma dinledik. Şimdi de nasıl dinlediğimizi değerlendireceğiz."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.1
+    ],
+    "lines": [
+     [
+      "O",
+      "Kendinize sorun: Dikkatimi ne dağıttı? Not aldım mı? Anlamadığımı sordum mu?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.7,
+     12.8
+    ],
+    "lines": [
+     [
+      "A",
+      "Benim dikkatimi Kuantum dağıttı. Pencereden kuşları izliyordu, ben de onu izledim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.4,
+     17.7
+    ],
+    "lines": [
+     [
+      "L",
+      "Ben not aldım ama hızlı konuşulunca bazı yerleri kaçırdım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.1,
+     24.2
+    ],
+    "lines": [
+     [
+      "M",
+      "Ben anlamadığım bir kelimeyi konuşmanın sonunda sordum."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     3.7
+    ],
+    "lines": [
+     [
+      "O",
+      "Bazı yerleri kaçırdığımızda ne yapabiliriz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.1,
+     9.9
+    ],
+    "lines": [
+     [
+      "D",
+      "Konuşmacıdan o yeri tekrar etmesini rica edebiliriz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.5,
+     16.6
+    ],
+    "lines": [
+     [
+      "O",
+      "Dinledikten sonra kendimizi değerlendirirsek, bir dahaki sefere daha iyi dinleriz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.2,
+     22.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Ben de bir dahaki sefere pencereden uzak oturacağım. Kusura bakma Kuantum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.3,
+     25.5
+    ],
+    "lines": [
+     [
+      "O",
+      "Görüşmek üzere çocuklar!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

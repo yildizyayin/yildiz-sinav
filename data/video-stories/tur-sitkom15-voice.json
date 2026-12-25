@@ -1,0 +1,147 @@
+{
+ "story": "tur-sitkom15",
+ "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     10.5,
+     16.6
+    ],
+    "lines": [
+     [
+      "O",
+      "Bugün kısa bir duyuru dinleyeceğiz. Sonra duyurunun anahtar kelimelerini bulacağız."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     8.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Dikkat dikkat! Bu cuma okul spor salonunda koro konseri var. Konser ücretsiz, ailenizle gelebilirsiniz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.7,
+     12.5
+    ],
+    "lines": [
+     [
+      "A",
+      "Anahtar kelimeyi buldum: dikkat! İki kere söylendi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.1,
+     19.0
+    ],
+    "lines": [
+     [
+      "O",
+      "Anahtar kelime, metnin konusunu taşıyan kelimedir. Duyuru en çok neyi anlatıyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.4,
+     25.9
+    ],
+    "lines": [
+     [
+      "Z",
+      "Koro konserini! Ne zaman? Cuma. Nerede? Okul spor salonunda."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     5.5
+    ],
+    "lines": [
+     [
+      "D",
+      "Anahtar kelimelerin altını çizdik: koro, konser, cuma, spor salonu."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.9,
+     15.5
+    ],
+    "lines": [
+     [
+      "O",
+      "Doğru. Tekrar edilen her kelime anahtar kelime değildir. Asıl önemli olan, konuyu taşıyan kelimelerdir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.1,
+     21.9
+    ],
+    "lines": [
+     [
+      "A",
+      "Tamam, anlaştık. Benim yeni anahtar kelimem: konser! Ben de koroya katılıyorum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.5,
+     25.2
+    ],
+    "lines": [
+     [
+      "O",
+      "Harika Ali. Görüşmek üzere çocuklar!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}
