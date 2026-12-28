@@ -1,0 +1,86 @@
+{
+ "id": "vstory_tur6_sitkom01_yanlis_yayin",
+ "outcomeCode": "T.D.6.1",
+ "gradeLevel": 6,
+ "tarz": "CANLI_YAYIN",
+ "title": "6-A'da Bir Gün 1: Yanlış Yayın",
+ "summary": "Okul radyosunda canlı yayın: Ali önce maç kaydını, sonra kırk dakikalık söyleşiyi, en sonunda kedi videosunu açar. Ela amaç, konu, kaynak ve süreye bakarak doğru kaydı seçmeyi gösterir.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-28",
+  "not": "evet bu olmuş ... bunu sisteme ekle"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (6. sınıf Türkçe sitkomu); radyo stüdyosu sahnesi ChatGPT taslağından uyarlandı. Ela, Kaan, Ali, Leyla Öğretmen ve kedi Kuantum uydurma karakterlerdir. ANUNEX TV giriş ve çıkışı ile müzik ve efektlerin bir kısmı ANUNEX’in kendi sentezidir; seyirci gülmesi, alkış ve tribün sesleri Pixabay İçerik Lisansı ile kullanılmıştır. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Yanlış Yayın",
+    "media": "/video-hikaye/tur6-01/s1.mp4",
+    "poster": "/video-hikaye/tur6-01/s1.jpg",
+    "duration": 112.8,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 52.71,
+      "rewindTo": 38.7,
+      "kind": "CHOICE",
+      "prompt": "Üç dakikalık yayında Türkçenin zenginliğini anlatacağız. Hangi kayıt uygun?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Maç Sonu (8 dakika)"
+        },
+        {
+         "key": "B",
+         "text": "Türkçenin Zenginliği: Deyimler (2 dakika)"
+        },
+        {
+         "key": "C",
+         "text": "Kuantum'un Günü (1 dakika)"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Türkçenin Zenginliği: Deyimler (2 dakika)",
+      "explain": "Önce amaca ve konuya, sonra kaynağa ve süreye bakarız. Konusu uygun ve süresi yeten kayıt bu."
+     },
+     {
+      "id": "c2",
+      "at": 91.84,
+      "rewindTo": 77.8,
+      "kind": "CHOICE",
+      "prompt": "Dinlediğin kayıt amacına uygun değilse ne yapmalısın?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Sonuna kadar dinlerim"
+        },
+        {
+         "key": "B",
+         "text": "Durdurup amacıma uygun bir kayıt seçerim"
+        },
+        {
+         "key": "C",
+         "text": "Sesini kısarım"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Durdurup amacıma uygun bir kayıt seçerim",
+      "explain": "Materyal seçimini yönetmek, uygun olmayan kaydı bırakıp amaca uygun olanı seçmektir."
+     }
+    ]
+   }
+  }
+ }
+}
