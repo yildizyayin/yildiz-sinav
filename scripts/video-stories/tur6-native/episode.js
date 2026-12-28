@@ -118,7 +118,7 @@
     else tablet(t-12,mode,mode==='topics'?1:0);
     caption('tv');
   }
-  S.main={d:186,sfx:[[0,'sy-jenerik-sitkom',1.0],[3,'whoosh'],[12,'sy-kapi',.7],[26,'sy-kalabalik-gol',.7],[29,'sy-cali',.8],[32,'pop'],[49,'pop'],[55,'sy-kahkaha',.5],[66,'pop'],[86,'pop'],[94,'sy-miyav',.6],[114,'pop'],[121,'sy-bravo',.5],[154,'pop'],[166,'sy-miyav',.7],[172,'whoosh'],[183.5,'sy-devam',.8]],draw:renderMain};
-  S.remedy1={d:18,sfx:[[0,'whoosh'],[5,'pop'],[12,'sy-vurgu',.5]],draw:t=>remedy(t,'topics')};
-  S.remedy2={d:18,sfx:[[0,'whoosh'],[6,'pop'],[12,'sy-vurgu',.5]],draw:t=>remedy(t,'duration')};
+  S.main={d:186,sfx:[[0,'t6-whoosh',1.0],[3,'t6-whoosh'],[12,'t6-door',.7],[26,'t6-static',.7],[29,'t6-error',.8],[32,'t6-click'],[49,'t6-click'],[55,'t6-click',.5],[66,'t6-click'],[86,'t6-click'],[94,'t6-cat',.6],[114,'t6-click'],[121,'t6-success',.5],[154,'t6-click'],[166,'t6-cat',.7],[172,'t6-whoosh'],[183.5,'t6-whoosh',.8]],draw:renderMain};
+  S.remedy1={d:18,sfx:[[0,'t6-whoosh'],[5,'t6-click'],[12,'t6-success',.5]],draw:t=>remedy(t,'topics')};
+  S.remedy2={d:18,sfx:[[0,'t6-whoosh'],[6,'t6-click'],[12,'t6-success',.5]],draw:t=>remedy(t,'duration')};
 })();
