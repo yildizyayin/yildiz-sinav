@@ -59,8 +59,8 @@
     if(o.cat) kuantum(1120-95*eOut(k01(t,o.catAt||0,(o.catAt||0)+2)),615,.54,t,{jump:o.jump});
   }
   function close(k,t,expr='happy',gesture='point') {
-    camera(t,()=>{studio(t);actor(k,640,790,1.32,t,{expr,gesture,look:[0,-.05]});desk(t);},{zoom:1.025+Math.sin(t*.6)*.018,cx:640,cy:335}); 
-    panel(1000,40,225,45,'rgba(9,24,39,.85)','#64859a',10);label(k==='ali'?'ALİ':k==='ela'?'ELA':'KAAN',1112,63,21,colors[k],'center');
+    camera(t,()=>{studio(t);actor(k,800,790,1.32,t,{expr,gesture,look:[0,-.05]});desk(t);},{zoom:1.025+Math.sin(t*.6)*.018,cx:640,cy:335}); 
+    panel(40,40,225,45,'rgba(9,24,39,.85)','#64859a',10);label(k==='ali'?'ALİ':k==='ela'?'ELA':'KAAN',152,63,21,colors[k],'center');
   }
   function card(x,y,w,h,icon,title,desc,duration,sel,t,idx=0) {
     const a=eOut(k01(t,idx*.22,idx*.22+.4));g.save();g.globalAlpha=a;g.translate(0,18*(1-a));
@@ -75,7 +75,7 @@
     panel(330,38,895,590,'#13283c','#7396ac',24);label(mode==='topics'?'KAYIT ARŞİVİ':'KONU: TÜRKÇENİN ZENGİNLİĞİ',360,76,27,'#e5f2f7');
     const opts=mode==='topics'?[['⚽','Maç Sonu','Spor yorumları','08:24'],['♫','Türkçenin Zenginliği','Deyimler ve söz varlığı','02:00'],['●','Kuantum’un Günü','Evcil hayvan vlogu','01:10']]:[['♫','Konu özeti','Deyimler ve örnekler','02:00'],['♫','Uzun söyleşi','Dil uzmanıyla tam sohbet','40:00'],['●','Komik kedi videosu','Eğlence','00:30']];
     opts.forEach((o,i)=>card(355,110+i*145,845,126,...o,sel===i,t,i));
-    actor(window.CAP?.who==='K'?'kaan':window.CAP?.who==='A'?'ali':'ela',166,666,.99,t,{gesture:'point',look:[1,0]});kuantum(123,620,.4,t);
+    actor(window.CAP?.who==='K'?'kaan':window.CAP?.who==='A'?'ali':'ela',170,700,.9,t,{gesture:'point',look:[1,0]});kuantum(123,620,.4,t);
     if(withPrompt){panel(400,555,730,60,'#071624','#9fe8cc',14);label(mode==='topics'?'Hangi kayıt amacımıza uygun?':'Üç dakikamız var. Hangi kayıt?',765,584,24,'#e5fff3','center');}
   }
   function title(t) {
@@ -88,7 +88,7 @@
     txt('MAÇ SONU!',640,165,77,'#ffd166',F.disp,'center',1,{stroke:'#101627',sw:10,glow:'#ffc65c'});flash(t,0,.3);
   }
   function recap(t) {
-    studio(t);g.fillStyle='rgba(7,18,30,.68)';g.fillRect(0,0,W,H);label('DOĞRU MATERYALİ SEÇ',640,87,40,'#fff','center');
+    studio(t);g.fillStyle='rgba(7,18,30,.9)';g.fillRect(0,0,W,H);label('DOĞRU MATERYALİ SEÇ',640,87,40,'#fff','center');
     const rules=[['01','AMAÇ','Ne öğrenmek istiyorum?'],['02','KONU','Başlık ve açıklama uygun mu?'],['03','KAYNAK','Güvenilir mi?'],['04','SÜRE','Zamanıma uygun mu?']];
     rules.forEach(([n,h,b],i)=>{const a=eOut(k01(t,i*.48,i*.48+.4));g.save();g.globalAlpha=a;let x=60+i*304;panel(x,160,278,290,'#233e50','#6a9ea5',18);txt(n,x+139,216,54,'#fcd34d',F.disp);txt(h,x+139,287,32,'#fff',F.heavy);wrap(b,242,22,F.med).forEach((l,j)=>txt(l,x+139,345+j*27,22,'#cce6ed',F.med));g.restore();});kuantum(1153,590,.56,t,{jump:true});
   }
@@ -126,7 +126,7 @@
     else tablet(t-12,mode,mode==='topics'?1:0);
     caption('tv');
   }
-  S.main={d:186,sfx:[[0,'t6-whoosh',1.0],[3,'t6-whoosh'],[12,'t6-door',.7],[26,'t6-static',.7],[29,'t6-error',.8],[32,'t6-click'],[49,'t6-click'],[55,'t6-click',.5],[66,'t6-click'],[86,'t6-click'],[94,'t6-cat',.6],[114,'t6-click'],[121,'t6-success',.5],[154,'t6-click'],[166,'t6-cat',.7],[172,'t6-whoosh'],[183.5,'t6-whoosh',.8]],draw:renderMain};
-  S.remedy1={d:18,sfx:[[0,'t6-whoosh'],[5,'t6-click'],[12,'t6-success',.5]],draw:t=>remedy(t,'topics')};
+  S.main={d:186,sfx:[[0,'t6-whoosh',1.0],[3,'t6-whoosh'],[12,'t6-door',.7],[26,'t6-static',.7],[29,'t6-error',.8],[32,'t6-click'],[49,'t6-click'],[55,'t6-click',.5],[66,'t6-click'],[86,'t6-click'],[94,'t6-cat',.6],[114,'t6-click'],[121,'t6-success',.5],[154,'t6-click'],[166,'t6-cat',.7],[172,'t6-whoosh'],[183.5,'t6-whoosh',.8],[28.8,'sy-kahkaha',.8],[59.8,'sy-kahkaha',.9],[98.8,'sy-kahkaha',.9],[147.8,'sy-kahkaha',.6],[171.8,'sy-kahkaha',1],[184.8,'sy-kahkaha',.9],[185.2,'sy-alkis',.8]],draw:renderMain};
+  S.remedy1={d:18,sfx:[[0,'t6-whoosh'],[4.8,'sy-kahkaha',.7],[5,'t6-click'],[12,'t6-success',.5]],draw:t=>remedy(t,'topics')};
   S.remedy2={d:18,sfx:[[0,'t6-whoosh'],[6,'t6-click'],[12,'t6-success',.5]],draw:t=>remedy(t,'duration')};
 })();
