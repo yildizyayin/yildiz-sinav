@@ -5,6 +5,14 @@
   WHO.A=['Ali','#fdba74']; WHO.E=['Ela','#fcd34d']; WHO.K=['Kaan','#34d399'];
   OUTFIT.ela.c1='#f4cc51'; OUTFIT.ela.c2='#fff9dd'; PAL.ela.top='#f4cc51'; PAL.ela.topD='#d6a83b';
   for (const k of ['ali','ela','kaan']) { OUTFIT[k].bottom='pants'; }
+  // The shared full-body head rig omits Ela's existing round glasses (bust() has them).
+  // Restore her established accessory without changing facial geometry.
+  const originalHead=head;
+  head=function(key,o={}) {
+    originalHead(key,o);
+    if(key==='ela') glasses(0,4,26,19,'#14215a',3.5);
+    if(key==='ali') { g.fillStyle=PAL.ali.hair;g.beginPath();g.ellipse(0,-68,42,7,0,0,7);g.fill(); }
+  };
   const keyFor={A:'ali',E:'ela',K:'kaan'};
   const colors={ali:'#f59e0b',ela:'#f5ce51',kaan:'#34d399'};
   const ctime=()=>window.TNOW||0;
