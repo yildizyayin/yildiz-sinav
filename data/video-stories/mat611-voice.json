@@ -1,0 +1,362 @@
+{
+ "story": "mat611",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     6.0,
+     12.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Eylül. ANUNEX Ortaokulu'nda yeni yılın ilk haftası. Geçen yılın beş A sınıfı artık altı A!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.3,
+     22.0
+    ],
+    "lines": [
+     [
+      "O",
+      "Çocuklar, tanışma şenliği için yirmi dört sandalyemiz var. Hepsini eşit sıralara dizeceğiz, boşta sandalye kalmayacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.6,
+     26.6
+    ],
+    "lines": [
+     [
+      "M",
+      "Kolay! Tek sıra yaparız, yirmi dört sandalye yan yana."
+     ]
+    ]
+   },
+   {
+    "at": [
+     27.2,
+     30.7
+    ],
+    "lines": [
+     [
+      "B",
+      "O zaman en kenardakiler sahneyi dürbünle izler!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     3.5
+    ],
+    "lines": [
+     [
+      "O",
+      "Başka nasıl dizebiliriz? Haydi deneyelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.1,
+     6.3
+    ],
+    "lines": [
+     [
+      "B",
+      "İki sıra, on ikişer sandalye."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.9,
+     9.1
+    ],
+    "lines": [
+     [
+      "M",
+      "Üç sıra, sekizer sandalye."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.7,
+     13.3
+    ],
+    "lines": [
+     [
+      "B",
+      "Dört sıra, altışar sandalye! Bence en güzeli bu."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.9,
+     25.5
+    ],
+    "lines": [
+     [
+      "O",
+      "Her diziliş bir çarpma işlemi. Bir, iki, üç, dört, altı, sekiz, on iki ve yirmi dört, yirmi dördün çarpanlarıdır. Yani yirmi dördü kalansız bölen sayılardır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     26.1,
+     31.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Yirmi dört sandalyeyi altı sıraya eşit dizersek her sırada kaç sandalye olur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     34.2,
+     38.7
+    ],
+    "lines": [
+     [
+      "M",
+      "Dört! Dört çarpı altı da, altı çarpı dört de yirmi dört eder."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     2.7
+    ],
+    "lines": [
+     [
+      "M",
+      "Bir de beşli sıra deneyelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.3,
+     8.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Beş sıraya dörder sandalye koyduk ama dört sandalye arta kaldı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.6,
+     11.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Beş, neden yirmi dördün çarpanı değildir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.0,
+     20.0
+    ],
+    "lines": [
+     [
+      "O",
+      "Çünkü yirmi dört beşe kalansız bölünmüyor. Beşerli dizince sandalye arta kalıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.6,
+     27.6
+    ],
+    "lines": [
+     [
+      "O",
+      "Çarpanlar hep çift çift gelir: bir ile yirmi dört, iki ile on iki, üç ile sekiz, dört ile altı."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     7.2
+    ],
+    "lines": [
+     [
+      "O",
+      "Şenlikte bir de bayrak yarışı var. Kenan üç adımda bir, Bulut dört adımda bir koni koyacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.8,
+     10.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Üç, altı, dokuz, on iki..."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.6,
+     15.3
+    ],
+    "lines": [
+     [
+      "B",
+      "Dört, sekiz, on iki... Aa, on ikide konilerimiz üst üste geldi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.9,
+     22.9
+    ],
+    "lines": [
+     [
+      "O",
+      "Üçer üçer sayınca üçün katlarını buluruz. Katlar sonsuza kadar sürer, çarpanlar ise sınırlıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.5,
+     26.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Kenan'ın yedinci konisi kaçıncı adımda olur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     29.2,
+     32.7
+    ],
+    "lines": [
+     [
+      "M",
+      "Yirmi birinci adımda! Yedi çarpı üç, yirmi bir."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     6.4
+    ],
+    "lines": [
+     [
+      "O",
+      "Son bir düşünme sorusu. Gelecek yıl şenliğe otuz altı sandalye gelirse ne olur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.0,
+     10.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Otuz altı sandalyeyle hangi diziliş yapılamaz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.8,
+     19.4
+    ],
+    "lines": [
+     [
+      "B",
+      "Sekiz eşit sıra yapılamaz! Otuz altı sekize kalansız bölünmüyor, dört sandalye arta kalır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.0,
+     22.8
+    ],
+    "lines": [
+     [
+      "O",
+      "Harika bir muhakeme! Şenlik başlasın!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.4,
+     25.7
+    ],
+    "lines": [
+     [
+      "M",
+      "Kuantum, o sandalye senin değil!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}
