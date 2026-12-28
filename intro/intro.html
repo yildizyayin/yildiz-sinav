@@ -1,0 +1,64 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:AN;src:url(rx-anton.ttf)}@font-face{font-family:PB;src:url(rx-poppins-bold.ttf)}@font-face{font-family:PM;src:url(rx-poppins-med.ttf)}
+html,body{margin:0;background:#000}canvas{display:block}</style></head><body><canvas id="c" width="1920" height="1080"></canvas><script>
+// ANUNEX TV girişi — tamamen kodla çizilmiş özgün logo animasyonu (ortaokul / lise)
+const W = 1920, H = 1080, c = document.getElementById('c'), g = c.getContext('2d');
+const cl = (v, a = 0, b = 1) => Math.max(a, Math.min(b, v)), k01 = (t, a, b) => cl((t - a) / (b - a));
+const eOut = (v) => 1 - Math.pow(1 - cl(v), 3), eIO = (v) => { v = cl(v); return v < .5 ? 4 * v * v * v : 1 - Math.pow(-2 * v + 2, 3) / 2; };
+const eBack = (v) => { v = cl(v); const c1 = 1.7, c3 = c1 + 1; return 1 + c3 * Math.pow(v - 1, 3) + c1 * Math.pow(v - 1, 2); };
+const rnd = (s) => { const x = Math.sin(s * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const V = {
+  ortaokul: { bg1: '#0b1030', bg2: '#020414', cols: ['#3b82f6', '#22c55e', '#ef4444', '#f59e0b', '#a855f7'], word: '#ffffff', tv: '#ffd166', tvInk: '#1a1030', tag: 'ORTAOKUL', tagCol: '#ffd166', speed: 1, width: 26 },
+  lise: { bg1: '#070b16', bg2: '#000000', cols: ['#67e8f9', '#a5b4fc', '#e2e8f0', '#c084fc', '#38bdf8'], word: '#e2e8f0', tv: '#67e8f9', tvInk: '#04121a', tag: 'LİSE', tagCol: '#a5f3fc', speed: .9, width: 16 }
+};
+// "A" monogramı: sol çizgi, sağ çizgi, ara çizgi (logo merkezi solda)
+const AX = 560, AY = 520, AS = 220;
+const AP = [[[AX - AS * .62, AY + AS], [AX, AY - AS]], [[AX, AY - AS], [AX + AS * .62, AY + AS]], [[AX - AS * .32, AY + AS * .28], [AX + AS * .32, AY + AS * .28]]];
+function bez(p0, p1, p2, p3, u) { const v = 1 - u; return [v * v * v * p0[0] + 3 * v * v * u * p1[0] + 3 * v * u * u * p2[0] + u * u * u * p3[0], v * v * v * p0[1] + 3 * v * v * u * p1[1] + 3 * v * u * u * p2[1] + u * u * u * p3[1]]; }
+function ribbon(i, t, v) { // her ders rengi bir şerit: ekran kenarından gelip A'nın bir parçasına oturur
+  const seg = AP[i % 3], col = v.cols[i];
+  const starts = [[-200, 1250], [2100, -150], [-250, 300], [2150, 900], [960, -260]];
+  const s = starts[i], k = eIO(k01(t, .1 + i * .08, 1.45 + i * .05));
+  const p0 = s, p3 = i < 3 ? seg[1] : [AX + (i === 3 ? 1 : -1) * 40, AY + AS * .28];
+  const p1 = [s[0] * .6 + W * .2, s[1] * .4 + H * .3 + (i % 2 ? -300 : 300)], p2 = [p3[0] + (i % 2 ? 380 : -380), p3[1] + (i % 2 ? 200 : -260)];
+  const N = 60, head = k, tail = Math.max(0, k - .45);
+  const fadeR = 1 - k01(t, 1.7, 2.2); if (fadeR <= 0) return;
+  g.save(); g.lineCap = 'round'; g.globalCompositeOperation = 'lighter'; g.globalAlpha = fadeR;
+  for (let pass = 0; pass < 2; pass++) { g.beginPath(); for (let j = 0; j <= N; j++) { const u = tail + (head - tail) * j / N; const [x, y] = bez(p0, p1, p2, p3, u); j ? g.lineTo(x, y) : g.moveTo(x, y); }
+    g.strokeStyle = col; g.lineWidth = pass ? v.width * .45 : v.width * 2.2; g.globalAlpha = fadeR * (pass ? 1 : .22); g.shadowColor = col; g.shadowBlur = pass ? 18 : 60; g.stroke(); }
+  g.restore();
+}
+function strokeA(t, v, a) { // oturmuş A: degrade çizgiler
+  if (a <= 0) return; g.save(); g.lineCap = 'round'; g.lineJoin = 'round'; g.globalAlpha = a;
+  const gr = g.createLinearGradient(AX - AS, AY + AS, AX + AS, AY - AS); v.cols.forEach((col, i) => gr.addColorStop(i / (v.cols.length - 1), col));
+  g.shadowColor = v.cols[0]; g.shadowBlur = 40; g.strokeStyle = gr; g.lineWidth = v.width * 3.2;
+  g.beginPath(); g.moveTo(...AP[0][0]); g.lineTo(...AP[0][1]); g.lineTo(...AP[1][1]); g.stroke();
+  g.beginPath(); g.moveTo(...AP[2][0]); g.lineTo(...AP[2][1]); g.stroke(); g.restore();
+}
+const OFF = document.createElement('canvas'); OFF.width = W; OFF.height = H; const o2 = OFF.getContext('2d');
+function word(t, v) { // NUNEX harfleri A'nın arkasından kayarak çıkar; parlama yalnız harflerin üstünde
+  o2.setTransform(1, 0, 0, 1, 0, 0); o2.clearRect(0, 0, W, H); o2.font = '290px AN'; o2.textBaseline = 'alphabetic';
+  let x = AX + AS * .78; const y = AY + AS; o2.save(); o2.beginPath(); o2.rect(AX + AS * .55, 0, W, H); o2.clip();
+  'NUNEX'.split('').forEach((L, i) => { const k = eOut(k01(t, 1.95 + i * .07, 2.45 + i * .07)); const w = o2.measureText(L).width; o2.globalAlpha = k; o2.fillStyle = v.word; o2.fillText(L, x - (1 - k) * 260, y); x += w + 6; });
+  o2.restore(); o2.globalAlpha = 1;
+  const sw = k01(t, 2.9, 3.6); if (sw > 0 && sw < 1) { o2.globalCompositeOperation = 'source-atop'; const sx = AX + 150 + sw * 1100; const gr = o2.createLinearGradient(sx - 110, 0, sx + 110, 0); gr.addColorStop(0, 'rgba(255,255,255,0)'); gr.addColorStop(.5, v.tv); gr.addColorStop(1, 'rgba(255,255,255,0)'); o2.fillStyle = gr; o2.fillRect(0, 0, W, H); o2.globalCompositeOperation = 'source-over'; }
+  g.save(); g.shadowColor = 'rgba(255,255,255,.3)'; g.shadowBlur = 24; g.drawImage(OFF, 0, 0); g.restore(); return x;
+}
+function tvBadge(t, v, x) { const k = eBack(k01(t, 2.55, 2.9)); if (k <= 0) return; g.save(); g.translate(x + 115, AY + AS - 140); g.rotate(-.06); g.scale(k, k);
+  g.fillStyle = v.tv; g.shadowColor = v.tv; g.shadowBlur = 40; g.beginPath(); g.roundRect(-110, -95, 220, 170, 34); g.fill(); g.shadowBlur = 0;
+  g.fillStyle = v.tvInk; g.font = '130px AN'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText('TV', 0, -6);
+  g.strokeStyle = v.tv; g.lineWidth = 10; g.lineCap = 'round'; g.beginPath(); g.moveTo(-40, -95); g.lineTo(-70, -150); g.moveTo(40, -95); g.lineTo(70, -150); g.stroke(); g.restore(); }
+function tag(t, v) { const k = eOut(k01(t, 3.0, 3.5)); if (k <= 0) return; g.save(); g.globalAlpha = k; g.font = '64px PB'; g.textAlign = 'center'; g.letterSpacing = (24 - 10 * k) + 'px'; g.fillStyle = v.tagCol; g.fillText(v.tag, W / 2 + 60, AY + AS + 150); g.restore(); }
+function particles(t, v) { g.save(); g.globalCompositeOperation = 'lighter'; for (let i = 0; i < 140; i++) { const a = rnd(i) * 6.28, sp = 200 + rnd(i + 1) * 900, life = k01(t, 1.85, 3.6); if (life <= 0 || life >= 1) continue; const r = sp * eOut(life); const x = AX + Math.cos(a) * r, y = AY + Math.sin(a) * r * .7; g.globalAlpha = (1 - life) * .9; g.fillStyle = v.cols[i % 5]; g.beginPath(); g.arc(x, y, 2 + rnd(i + 2) * 4, 0, 7); g.fill(); } g.restore(); }
+function bg(t, v) { const gr = g.createRadialGradient(W / 2, H / 2, 50, W / 2, H / 2, W * .75); gr.addColorStop(0, v.bg1); gr.addColorStop(1, v.bg2); g.fillStyle = gr; g.fillRect(0, 0, W, H);
+  g.save(); g.globalAlpha = .08; for (let i = 0; i < 18; i++) { g.strokeStyle = v.cols[i % 5]; g.lineWidth = 1; g.beginPath(); const y = (i * 70 + t * 40) % H; g.moveTo(0, y); g.lineTo(W, y + 120); g.stroke(); } g.restore(); }
+window.draw = (t, name) => { const v = V[name]; const tt = t * v.speed; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.shadowBlur = 0;
+  // son: A'nın içine dalış
+  const dive = eIO(k01(tt, 4.1, 4.9)); const z = 1 + dive * 14; g.setTransform(z, 0, 0, z, AX - AX * z, (AY + AS * .2) - (AY + AS * .2) * z);
+  bg(tt, v); for (let i = 0; i < 5; i++) ribbon(i, tt, v); strokeA(tt, v, k01(tt, 1.55, 1.85));
+  const fl = k01(tt, 1.8, 1.9) * (1 - k01(tt, 1.9, 2.3)); if (fl > 0) { g.save(); g.globalCompositeOperation = 'lighter'; const rg = g.createRadialGradient(AX, AY, 0, AX, AY, 700); rg.addColorStop(0, `rgba(255,255,255,${fl})`); rg.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = rg; g.fillRect(0, 0, W, H); g.restore(); }
+  particles(tt, v); const x = word(tt, v); tvBadge(tt, v, x); tag(tt, v);
+  g.setTransform(1, 0, 0, 1, 0, 0); if (dive > .6) { g.fillStyle = `rgba(0,0,0,${(dive - .6) / .4})`; g.fillRect(0, 0, W, H); }
+  return c.toDataURL('image/jpeg', .92); };
+window.ready = Promise.all(['300px AN', '60px PB', '60px PM'].map((f) => document.fonts.load(f))).then(() => true);
+</script></body></html>
