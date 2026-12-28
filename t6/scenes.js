@@ -32,7 +32,7 @@
   function endCard(t, t0) { const k = eOut(k01(t, t0, t0 + .5)); if (k <= 0) return; g.save(); g.globalAlpha = k; g.fillStyle = 'rgba(6,18,28,.78)'; g.fillRect(0, 0, W, H); txt('6-A’DA BİR GÜN', 640, 300, 72, '#ffda8a', F.disp, 'center', 1, { stroke: '#112139', sw: 8 }); txt('gelecek bölümde görüşmek üzere!', 640, 380, 30, '#fff', F.med); g.restore(); }
 
   const SG2 = SG; // plan zamanları
-  S.s1 = { d: SG2.d.s1, sfx: [[0, 't6-jingle', 1.1], [9.4, 'sy-whoosh', .5], [11.75, 't6-click', 1], [11.9, 't6-mac', 1.9], [12.0, 'crowd', .5], [16.4, 'sy-vurgu', .6]].concat(LAUGH([15.0, 22.6])),
+  S.s1 = { d: SG2.d.s1, sfx: [[0, 't6-jingle', 1.1], [9.4, 'sy-whoosh', .5], [11.75, 't6-click', 1], [11.9, 't6-mac', 1.9], [11.95, 't6-stad', 1.3], [14.9, 't6-gul-b', 1.5], [22.55, 't6-gul-a', 1.3]],
     draw(t) {
       if (t < 3.4) { title(t); return; }
       if (t < 9.3) { studio3(t, { cat: true }); onAir(true); }
@@ -43,7 +43,7 @@
       else { close('ali', t, 'happy', 'down'); }
       fade(1 - k01(t, 3.4, 3.7)); vignette(.18); caption('tv');
     } };
-  S.s2 = { d: SG2.d.s2, sfx: [[0.4, 'sy-vurgu', .5], [5.6, 't6-click', 1], [5.8, 't6-soylesi', 1.8], [8.3, 'sy-fon-dusunme', .3], [14.8, 'sy-fon-dusunme', .35], [22.8, 'ding', .6]].concat(LAUGH([9.8])),
+  S.s2 = { d: SG2.d.s2, sfx: [[5.6, 't6-click', 1], [5.8, 't6-soylesi', 1.8], [9.7, 't6-gul-c', 1.4], [22.8, 'ding', .6]],
     draw(t) {
       if (t < 3.2) { studio3(t, { elaE: 'shock', elaG: 'shock', kaanE: 'pop', aliE: 'happy', cat: true }); onAir(true); }
       else if (t < 5.8) { studio3(t, { aliG: 'point', aliE: 'happy', elaE: 'think', kaanE: 'think', cat: true }); onAir(true); }
@@ -55,7 +55,7 @@
       else { tablet(t - 22.6 + 5, 'topics', 1); panel(353, 558, 847, 62, '#143b3b', '#75d6a9', 12); label('Amaç • Konu • Kaynak • Süre', 777, 588, 23, '#d7fff0', 'center'); }
       fade(1 - k01(t, 0, .3)); vignette(.18); caption('tv');
     } };
-  S.s3 = { d: SG2.d.s3, sfx: [[2.8, 't6-click', 1], [3.0, 'sy-miyav', 1.0], [3.4, 'sy-whoosh', .6], [4.4, 'thump', .6], [9.95, 't6-success', .5], [10.0, 't6-deyim', 1.8], [15.0, 'sy-alkis', .6]].concat(LAUGH([5.2, 22.0])).concat([[9.9, 'sy-kahkaha', .5]]),
+  S.s3 = { d: SG2.d.s3, sfx: [[2.8, 't6-click', 1], [3.0, 'sy-miyav', 1.0], [3.4, 'sy-whoosh', .6], [4.4, 'thump', .6], [5.1, 't6-gul-f', 1.5], [9.85, 't6-gul-d', .9], [9.95, 't6-success', .5], [10.0, 't6-deyim', 1.8], [15.0, 't6-alkis', 1.2], [21.95, 't6-gul-g', 1.4]],
     draw(t) {
       if (t < 2.8) { close('ali', t, 'happy', 'point'); }
       else if (t < 7.1) { studio(t); catVideo(t); const k = eOut(k01(t, 3.2, 4.4)); kuantum(lerp(1120, 650, k), lerp(615, 250, k) - Math.sin(k * Math.PI) * 120, .6, t, { jump: true });
@@ -67,7 +67,7 @@
       else { const look = t > 21.8; studio3(t, { aliG: 'up', aliE: 'happy', elaLook: look ? [1, 0] : [.6, 0], kaanLook: look ? [1, 0] : [.6, 0], elaE: look ? 'angry' : 'happy', kaanE: look ? 'angry' : 'happy', cat: true }); }
       fade(1 - k01(t, 0, .3)); vignette(.18); caption('tv');
     } };
-  S.s4 = { d: SG2.d.s4 + 3.2, sfx: [[0.4, 'sy-fon-dusunme', .35], [7.2, 'ding', .5], [15.3, 't6-click', 1], [15.4, 't6-mac', 1.9], [15.5, 'crowd', .5], [19.0, 'sy-alkis', .7]].concat(LAUGH([16.4, 18.2], 1)),
+  S.s4 = { d: SG2.d.s4 + 3.2, sfx: [[7.2, 'ding', .5], [15.3, 't6-click', 1], [15.4, 't6-mac', 1.9], [15.45, 't6-kal-tez', 1.2], [16.3, 't6-gul-e', 1.4], [17.6, 't6-gul-b', 1.5], [19.4, 't6-alkis-tez', 1.4]],
     draw(t) {
       if (t < 6.8) { studio3(t, { kaanE: 'think', kaanG: 'point', cat: true }); prompt('Kayıt amacımıza uymazsa ne yaparız?'); }
       else if (t < 12.6) { studio3(t, { elaG: 'up', elaE: 'happy', cat: true }); panel(330, 560, 620, 56, '#143b3b', '#75d6a9', 14); label('DURDUR → UYGUN KAYDI SEÇ', 640, 588, 23, '#d7fff0', 'center'); }
