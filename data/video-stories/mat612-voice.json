@@ -1,0 +1,355 @@
+{
+ "story": "mat612",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     6.0,
+     11.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Eylülün üçüncü haftası, İlköğretim Haftası! Okulumuza bağış kitapları geldi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.2,
+     19.2
+    ],
+    "lines": [
+     [
+      "O",
+      "Tam bin iki yüz otuz altı kitap! Sınıflara ve masalara eşit dağıtacağız, hiç kitap artmayacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.8,
+     23.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Okulda on sınıf var. Herkese eşit, çok kolay!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.7,
+     29.1
+    ],
+    "lines": [
+     [
+      "M",
+      "Dur Bulut, önce bölünüp bölünmediğine bakalım. Hem de hiç bölme yapmadan!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     29.7,
+     32.0
+    ],
+    "lines": [
+     [
+      "L",
+      "Bölme yapmadan mı? Nasıl yani?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     32.6,
+     37.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Sayıların içinde ipuçları saklıdır. Haydi, desen avına çıkalım!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     5.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Onun katlarına bakın: on, yirmi, otuz, kırk. Son basamaklar ne söylüyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     8.6
+    ],
+    "lines": [
+     [
+      "L",
+      "Hepsi sıfırla bitiyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.2,
+     12.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Beşin katları: beş, on, on beş, yirmi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.6,
+     14.8
+    ],
+    "lines": [
+     [
+      "M",
+      "Son basamak ya sıfır ya beş!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.4,
+     21.2
+    ],
+    "lines": [
+     [
+      "N",
+      "İkinin katları ise hep çift rakamla biter: sıfır, iki, dört, altı ya da sekiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.8,
+     26.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Bin iki yüz otuz altı kitap, on sınıfa eşit dağıtılabilir mi?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     28.7,
+     34.6
+    ],
+    "lines": [
+     [
+      "B",
+      "Dağıtılamaz! Son basamağı altı, sıfır değil. Ama altı çift, yani ikiye bölünür!"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     8.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Şimdi üçün katlarının rakamlarını toplayalım. On iki: bir artı iki, üç. Yirmi yedi: iki artı yedi, dokuz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.9,
+     14.4
+    ],
+    "lines": [
+     [
+      "L",
+      "Toplamların hepsi üçün katı! Dokuzun katlarında da toplam hep dokuzun katı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.0,
+     18.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Bin iki yüz otuz altının rakamları toplamı kaçtır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.1,
+     27.3
+    ],
+    "lines": [
+     [
+      "M",
+      "On iki! On iki üçün katı ama dokuzun katı değil. Yani üçe bölünür, dokuza bölünmez."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     5.2
+    ],
+    "lines": [
+     [
+      "O",
+      "Kitapları dörder dörder paketleyeceğiz. Peki dörde bölünüyor mu?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.8,
+     12.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Dört için son iki basamağa bakarız. Son iki basamak dördün katıysa, sayı da dörde bölünür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.1,
+     17.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Bin iki yüz otuz altı, hangi sayıya kalansız bölünür?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.4,
+     23.2
+    ],
+    "lines": [
+     [
+      "L",
+      "Dörde! Son iki basamak otuz altı, dokuz çarpı dört."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     4.2
+    ],
+    "lines": [
+     [
+      "B",
+      "Peki altıya bölünür mü? Altı, iki çarpı üç ediyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.8,
+     9.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Bin iki yüz otuz altı, altıya kalansız bölünür mü? Neden?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.4,
+     17.6
+    ],
+    "lines": [
+     [
+      "L",
+      "Bölünür! Hem ikiye hem üçe bölündüğü için altıya da bölünür. Hepsini deftere yazdım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.2,
+     22.3
+    ],
+    "lines": [
+     [
+      "O",
+      "Harika bir çıkarım! Kitaplar yeni sahiplerini bekliyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.9,
+     26.1
+    ],
+    "lines": [
+     [
+      "M",
+      "Kuantum! O koli kitaplar için, yatak değil!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}
