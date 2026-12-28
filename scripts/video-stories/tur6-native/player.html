@@ -1,0 +1,31 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ANUNEX TV · Yanlış Yayın</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101c2a;color:#eef4f6;font:16px system-ui,sans-serif;min-height:100vh;display:grid;place-items:center;padding:24px}main{max-width:1050px;width:100%}header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}header strong{letter-spacing:2px;color:#f9d17e}h1{font-size:clamp(20px,3vw,30px);margin:6px 0}.screen{position:relative;background:#07111c;border-radius:20px;overflow:hidden;border:1px solid #425b70}video{display:block;width:100%;aspect-ratio:16/9;background:#07111c}.question{position:absolute;inset:0;background:rgba(7,18,29,.93);display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto}.question[hidden]{display:none}.card{width:min(650px,100%);padding:20px;background:#1d3447;border:1px solid #65869b;border-radius:16px}h2{font-size:clamp(18px,3vw,26px);margin:12px 0 20px}button{font:inherit;font-weight:650;cursor:pointer;border:1px solid #67889b;border-radius:10px;background:#29465b;color:#fff;padding:13px;text-align:left;min-height:42px}button:hover,button:focus-visible{background:#416e7c;outline:2px solid #fcd34d}#options{display:grid;gap:10px}#message{color:#bae9e3;min-height:22px;margin:8px 0}#start{background:#eac175;color:#182533;border:0;text-align:center;padding:10px 20px}#meta{color:#a1bbca;font-size:13px}footer{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:15px}@media(max-width:600px){body{padding:10px}.question{position:relative;min-height:220px}.card{padding:12px}header{align-items:flex-start}footer{flex-wrap:wrap}}
+</style>
+<main><header><div><strong>ANUNEX TV</strong><h1>6-A’da Bir Gün · Yanlış Yayın</h1><span id="meta">6. Sınıf Türkçe · T.D.6.1</span></div><button id="start">Başlat</button></header>
+<div class="screen"><video id="video" playsinline preload="metadata" controls></video><div id="question" class="question" hidden><div class="card"><small id="progress"></small><h2 id="prompt"></h2><div id="options"></div><p id="message" role="status"></p></div></div></div>
+<footer><span id="state" role="status">Başlat’a basarak bölümü izle.</span><span id="count"></span></footer></main>
+<script>
+(async()=>{
+const video=document.getElementById('video'),question=document.getElementById('question'),opts=document.getElementById('options'),msg=document.getElementById('message'),state=document.getElementById('state'),count=document.getElementById('count'),button=document.getElementById('start');
+const story=await fetch('story.json').then(r=>{if(!r.ok)throw Error('Story missing');return r.json()});
+const timing=await fetch('timing.json').then(r=>r.ok?r.json():null).catch(()=>null);
+const questions=story.scenes[0].questions.map(q=>({...q,time:timing?.main?.map?.[q.time]??q.time}));
+let mode='main',solved=new Set(),pending=null,locked=false,seekAfter=null;
+function status(){count.textContent=solved.size+' / '+questions.length+' tamamlandı'}
+function setVideo(id,seek=0){mode=id;seekAfter=seek;video.src=id+'.mp4';video.load();}
+function play(){video.play().catch(()=>{state.textContent='Devam etmek için oynat düğmesine bas.'})}
+function ask(q){locked=true;pending=q;video.pause();video.currentTime=q.time;video.controls=false;question.hidden=false;document.getElementById('progress').textContent='SORU '+(questions.indexOf(q)+1)+' / '+questions.length;document.getElementById('prompt').textContent=q.prompt;msg.textContent='';opts.replaceChildren();
+q.options.forEach((o,i)=>{let b=document.createElement('button');b.textContent=o;b.onclick=()=>choose(q,i);opts.append(b)});opts.firstElementChild?.focus();}
+function choose(q,i){if(!locked||pending!==q)return;opts.querySelectorAll('button').forEach(b=>b.disabled=true);
+ if(i===q.answer){solved.add(q.id);pending=null;locked=false;question.hidden=true;status();state.textContent='Doğru! Hikâye devam ediyor.';video.controls=true;video.currentTime=Math.min(video.duration,q.time+.08);play();}
+ else {state.textContent='Birlikte düşünelim. Açıklamayı izleyip tekrar dene.';question.hidden=true;locked=false;setVideo(q.wrong);play();}}
+video.addEventListener('loadedmetadata',()=>{if(seekAfter!==null){video.currentTime=Math.min(seekAfter,video.duration||seekAfter);seekAfter=null;}});
+video.addEventListener('timeupdate',()=>{if(mode!=='main'||locked||pending)return;const q=questions.find(q=>!solved.has(q.id)&&video.currentTime>=q.time);if(q)ask(q);});
+video.addEventListener('seeked',()=>{if(mode!=='main'||locked||pending)return;const q=questions.find(q=>!solved.has(q.id)&&video.currentTime>=q.time);if(q)ask(q);});
+video.addEventListener('ended',()=>{if(mode!=='main'&&pending){let q=pending;setVideo('main',q.time);video.addEventListener('loadedmetadata',()=>ask(q),{once:true});return;}if(mode==='main'){const q=questions.find(q=>!solved.has(q.id));if(q)ask(q);else{state.textContent='Bölüm tamamlandı!';button.textContent='Tekrar başlat';}}});
+video.addEventListener('error',()=>state.textContent='Video henüz üretilmedi veya dosya okunamadı.');
+button.onclick=()=>{solved.clear();pending=null;locked=false;question.hidden=true;video.controls=true;setVideo('main');status();state.textContent='İzle ve soruları çöz.';button.textContent='Baştan başlat';play();};
+status();setVideo('main');
+})().catch(e=>document.getElementById('state').textContent='Bölüm yüklenemedi: '+e.message);
+</script></html>
