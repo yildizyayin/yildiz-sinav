@@ -34,27 +34,29 @@ elif MOD == 'pist':
     frames = [(n, [(x, 5.6) for x in [0] * 0], (o, b)) for n, o, b in st]
 # kamera
 bpy.ops.object.empty_add(location=(0, 1.2, 0.4)); tgt = bpy.context.object
-CAMS = {'ust': ((0, -9.5, 10.5), 28, (0, 1.6, 0)), 'genel': ((12, -17, 7.5), 34, (0, 1.5, 1.2)), 'alcak': ((4.8, -8.8, 1.45), 30, (0, 1.3, 0.8)), 'pist': ((-3.5, -9.5, 2.4), 24, (1.2, -1.6, 0.3))}
+CAMS = {'ust': ((0, -9.5, 10.5), 28, (0, 1.6, 0)), 'genel': ((12, -17, 7.5), 34, (0, 1.5, 1.2)), 'alcak': ((4.8, -8.8, 1.45), 30, (0, 1.3, 0.8)), 'pist': ((0.0, -11.0, 3.6), 24, (0.0, -0.4, 0.2))}
 loc, lens, tl = CAMS[MOD]; tgt.location = tl
 bpy.ops.object.camera_add(location=loc); cam = bpy.context.object; sc.camera = cam; cam.data.lens = lens
 tr = cam.constraints.new('TRACK_TO'); tr.target = tgt; tr.track_axis = 'TRACK_NEGATIVE_Z'; tr.up_axis = 'UP_Y'
 cam.data.dof.use_dof = MOD in ('alcak', 'pist'); cam.data.dof.focus_object = tgt; cam.data.dof.aperture_fstop = 3.5
 # pist: adım çizgileri ve koniler
-STEP = 0.8; X0 = -8.0; TY = -1.6
+STEP = 0.56; X0 = -6.7; TY = -1.4
 cones = {}
 if MOD == 'pist':
     setlay(layout(4))
-    for o in chairs: o.location.y += 2.6
+    for o in chairs: o.location.y += 3.2
+    for o in sc.objects:
+        if o.instance_collection and o.instance_collection.name == 'standing_chalkboard_01': o.hide_render = True
     LINE = flat('cizgi', (0.95, 0.95, 0.92), 0.6)
     box((X0 + 12 * STEP, TY, 0.035), (25 * STEP, 0.06, 0.01), LINE)
     for k in range(25): box((X0 + k * STEP, TY, 0.035), (0.05, 0.5, 0.012), LINE)
     OR = flat('turuncu', (0.95, 0.35, 0.05), 0.45); BL = flat('mavi', (0.1, 0.35, 0.95), 0.45); WH = flat('beyaz', (0.95, 0.95, 0.95), 0.5)
     def cone(x, y, m):
-        bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=0.17, radius2=0.03, depth=0.45, location=(x, y, 0.245)); c = bpy.context.object; c.data.materials.append(m)
-        bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.115, depth=0.07, location=(x, y, 0.3)); w = bpy.context.object; w.data.materials.append(WH)
+        bpy.ops.mesh.primitive_cone_add(vertices=32, radius1=0.2, radius2=0.035, depth=0.55, location=(x, y, 0.295)); c = bpy.context.object; c.data.materials.append(m)
+        bpy.ops.mesh.primitive_cylinder_add(vertices=32, radius=0.135, depth=0.08, location=(x, y, 0.36)); w = bpy.context.object; w.data.materials.append(WH)
         box((x, y, 0.03), (0.4, 0.4, 0.04), m); return [c, w, bpy.context.object]
-    for k in range(3, 25, 3): cones[('o', k)] = cone(X0 + k * STEP, TY + 0.2, OR)
-    for k in range(4, 25, 4): cones[('b', k)] = cone(X0 + k * STEP, TY - 0.2, BL)
+    for k in range(3, 25, 3): cones[('o', k)] = cone(X0 + k * STEP, TY + 0.28, OR)
+    for k in range(4, 25, 4): cones[('b', k)] = cone(X0 + k * STEP, TY - 0.28, BL)
 sc.render.engine = 'BLENDER_EEVEE'; ee = sc.eevee; ee.taa_render_samples = SAMPLES
 for k, v in (('use_raytracing', True), ('use_shadows', True), ('shadow_ray_count', 2), ('shadow_step_count', 8), ('use_gtao', True)):
     try: setattr(ee, k, v)
