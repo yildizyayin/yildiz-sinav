@@ -1,421 +1,14 @@
 {
  "story": "tur6-01",
- "scenes": {
-  "main": [
-   {
-    "at": [
-     3,
-     7
-    ],
-    "lines": [
-     [
-      "E",
-      "Yeni yılın ilk yayınına hoş geldiniz!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     7,
-     12
-    ],
-    "lines": [
-     [
-      "K",
-      "Bugünkü konumuz Türkçenin zenginliği."
-     ]
-    ]
-   },
-   {
-    "at": [
-     12,
-     16
-    ],
-    "lines": [
-     [
-      "A",
-      "Yayını ben açarım! Hazır mısınız?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     17,
-     22
-    ],
-    "lines": [
-     [
-      "E",
-      "Dur Ali! Önce doğru kaydı seçmeliyiz."
-     ]
-    ]
-   },
-   {
-    "at": [
-     23,
-     29
-    ],
-    "lines": [
-     [
-      "A",
-      "Ama bu kapakta bir mikrofon var. Kesin bizim yayın!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     29,
-     36
-    ],
-    "lines": [
-     [
-      "K",
-      "Mikrofon tek başına ipucu değil. Bu kaydın başlığı: Maç Sonu."
-     ]
-    ]
-   },
-   {
-    "at": [
-     36,
-     42
-    ],
-    "lines": [
-     [
-      "E",
-      "Biz Türkçenin zenginliğini anlatacağız. Önce amacımızı düşünelim."
-     ]
-    ]
-   },
-   {
-    "at": [
-     42,
-     49
-    ],
-    "lines": [
-     [
-      "K",
-      "Hangi kayıt bu amaca uygun? Seçimi sen yap."
-     ]
-    ]
-   },
-   {
-    "at": [
-     55,
-     60
-    ],
-    "lines": [
-     [
-      "A",
-      "Hah! Ben kapağa bakıp acele etmişim."
-     ]
-    ]
-   },
-   {
-    "at": [
-     60,
-     66
-    ],
-    "lines": [
-     [
-      "E",
-      "Başlığı ve açıklamayı birlikte incelemek gerekir."
-     ]
-    ]
-   },
-   {
-    "at": [
-     66,
-     73
-    ],
-    "lines": [
-     [
-      "K",
-      "Bir kaydın konusu, kimden geldiği ve süresi bize yardımcı olur."
-     ]
-    ]
-   },
-   {
-    "at": [
-     73,
-     80
-    ],
-    "lines": [
-     [
-      "A",
-      "Peki, hepsi aynı konudaysa en uzun olanı mı seçiyoruz?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     80,
-     86
-    ],
-    "lines": [
-     [
-      "E",
-      "Hayır. Bir dakikamız varsa kısa ve anlaşılır bir kayıt daha uygun olabilir."
-     ]
-    ]
-   },
-   {
-    "at": [
-     86,
-     93
-    ],
-    "lines": [
-     [
-      "K",
-      "İşte iki kayıt. Biri iki dakikalık özet, diğeri kırk dakikalık söyleşi."
-     ]
-    ]
-   },
-   {
-    "at": [
-     93,
-     99
-    ],
-    "lines": [
-     [
-      "A",
-      "Kırk dakika mı? Kuantum çoktan uyur!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     99,
-     107
-    ],
-    "lines": [
-     [
-      "E",
-      "Hazırlık süremiz üç dakika. Hedefimize göre karar vermeliyiz."
-     ]
-    ]
-   },
-   {
-    "at": [
-     107,
-     114
-    ],
-    "lines": [
-     [
-      "K",
-      "Peki şimdi hangi kaydı seçsek daha uygun olur?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     121,
-     127
-    ],
-    "lines": [
-     [
-      "A",
-      "Tamam, iki dakikalık kaydı açıyorum. Bu sefer sebebim de var!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     127,
-     134
-    ],
-    "lines": [
-     [
-      "E",
-      "Önce konuyu öğrendik, sonra süreyi ve kaynağı kontrol ettik."
-     ]
-    ]
-   },
-   {
-    "at": [
-     134,
-     141
-    ],
-    "lines": [
-     [
-      "K",
-      "Bir kayıt bizi amacımıza ulaştırmıyorsa değiştirmek de doğru bir seçimdir."
-     ]
-    ]
-   },
-   {
-    "at": [
-     141,
-     148
-    ],
-    "lines": [
-     [
-      "A",
-      "Yani başta seçtiğim için sonuna kadar dinlemek zorunda değilim?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     148,
-     154
-    ],
-    "lines": [
-     [
-      "E",
-      "Aynen! İçerik uygun değilse durdurup daha uygun bir kayıt seçebilirsin."
-     ]
-    ]
-   },
-   {
-    "at": [
-     154,
-     160
-    ],
-    "lines": [
-     [
-      "K",
-      "Hedef, kaynak, başlık, süre. Dört ipucuyla seçimimizi yönetiyoruz."
-     ]
-    ]
-   },
-   {
-    "at": [
-     160,
-     166
-    ],
-    "lines": [
-     [
-      "A",
-      "Peki Kuantum? Sen hangi yayını seçtin?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     166,
-     172
-    ],
-    "lines": [
-     [
-      "K",
-      "Kuantum'un tek kriteri mama galiba!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     172,
-     180
-    ],
-    "lines": [
-     [
-      "E",
-      "Gelecek yayında dinlemeden önce nasıl tahminde bulunacağımızı keşfedeceğiz."
-     ]
-    ]
-   },
-   {
-    "at": [
-     180,
-     185
-    ],
-    "lines": [
-     [
-      "A",
-      "O zamana kadar yayın düğmesi bende! Yoksa değil mi?"
-     ]
-    ]
-   }
-  ],
-  "remedy1": [
-   {
-    "at": [
-     1,
-     5
-    ],
-    "lines": [
-     [
-      "A",
-      "Ben de mikrofon resmine kanmıştım!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     5,
-     11
-    ],
-    "lines": [
-     [
-      "E",
-      "Kapak sadece bir ipucu. Konu ve açıklama bizim amacımıza uymalı."
-     ]
-    ]
-   },
-   {
-    "at": [
-     11,
-     17
-    ],
-    "lines": [
-     [
-      "K",
-      "Başlıkları tekrar karşılaştır, Türkçenin zenginliğiyle ilgili olanı seç."
-     ]
-    ]
-   }
-  ],
-  "remedy2": [
-   {
-    "at": [
-     1,
-     6
-    ],
-    "lines": [
-     [
-      "A",
-      "Sadece kısa olması yeterli mi?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     6,
-     12
-    ],
-    "lines": [
-     [
-      "E",
-      "Hayır. Önce konu uygun olmalı, sonra süreyi kontrol etmeliyiz."
-     ]
-    ]
-   },
-   {
-    "at": [
-     12,
-     17
-    ],
-    "lines": [
-     [
-      "K",
-      "Üç dakika içinde konuyu anlatan kaydı tekrar seç."
-     ]
-    ]
-   }
-  ]
- },
- "cueTimes": {
-  "main": [
-   50,
-   115
-  ],
-  "remedy1": [],
-  "remedy2": []
- },
  "voices": {
-  "E": {
-   "name": "Ela",
-   "voice": "Leda",
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "Z": {
+   "name": "Kayıt",
+   "voice": "Aoede",
    "style": ""
   },
   "K": {
@@ -423,11 +16,241 @@
    "voice": "Puck",
    "style": ""
   },
-  "A": {
-   "name": "Ali",
-   "voice": "Algieba",
+  "S": {
+   "name": "Spiker",
+   "voice": "Sadaltager",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "U": {
+   "name": "Söyleşi konuğu",
+   "voice": "Enceladus",
    "style": ""
   }
  },
- "clips": {}
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     3.5,
+     8.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Okul radyosundan herkese günaydın! Bugünkü konumuz: Türkçenin zenginliği."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.5,
+     11.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Müziği ben veriyorum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.5,
+     18.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Ali! Bu dünkü maçın kaydı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.3,
+     22.5
+    ],
+    "lines": [
+     [
+      "A",
+      "Ama kapağında mikrofon vardı, radyo sandım!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     2.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Çabuk, başka bir kayıt aç!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.3,
+     5.5
+    ],
+    "lines": [
+     [
+      "A",
+      "Bu uzun, kesin iyidir!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.1,
+     14.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Ali, kırk dakikamız yok, üç dakikamız var!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.8,
+     20.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Üç dakikalık yayında Türkçenin zenginliğini anlatacağız. Hangi kayıt uygun?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.8,
+     28.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Önce amaç ve konu, sonra kaynak ve süre. İki dakikalık deyimler kaydı!"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     2.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Tamam, açıyorum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.3,
+     9.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Kuantum! Konumuz kedi maması değil!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.0,
+     18.2
+    ],
+    "lines": [
+     [
+      "O",
+      "Bravo altı A, işte radyo yayını böyle olur!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.4,
+     21.8
+    ],
+    "lines": [
+     [
+      "A",
+      "Ben baştan beri biliyordum zaten."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     4.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Peki dinlediğimiz kayıt amacımıza uymasaydı ne yapacaktık?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.2,
+     12.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Durdurup amacımıza uygun bir kayıt seçecektik. Yarın görüşmek üzere!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.8,
+     15.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Ohh, nihayet bitti..."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "mac": [
+   "S",
+   "Gooool! İnanılmaz bir gol! Kartallar öne geçti!"
+  ],
+  "soylesi": [
+   "U",
+   "Dil, çok eski bir konudur. Şimdi ilk yüzyıla dönelim ve sesleri tek tek inceleyelim."
+  ],
+  "deyim": [
+   "Z",
+   "Deyimler dilimizin renkleridir. Mesela kulak vermek, dikkatle dinlemek demektir."
+  ]
+ }
 }
