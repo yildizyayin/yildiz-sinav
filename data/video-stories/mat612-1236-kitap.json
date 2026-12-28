@@ -1,0 +1,132 @@
+{
+ "id": "vstory_mat612_1236_kitap",
+ "outcomeCode": "MAT.6.1.2",
+ "gradeLevel": 6,
+ "tarz": "SINIF_MACERASI",
+ "title": "6-A: 1236 Kitap",
+ "summary": "İlköğretim Haftası'nda okula 1236 bağış kitabı gelir. 6-A, kitapları eşit dağıtmak için bölme yapmadan 2, 3, 4, 5, 6, 9 ve 10 ile bölünebilme kurallarını sayıların desenlerinden çıkarır.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-28",
+  "not": "evet onaylıyorum ... tamam sen yap sabah kontrolleri sağlarım"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Okul bahçesi sahneleri ANUNEX'in Blender çalışmasıdır (Poly Haven CC0 modeller ve dokular). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "1236 Kitap",
+    "media": "/video-hikaye/mat612/s1.mp4",
+    "poster": "/video-hikaye/mat612/s1.jpg",
+    "duration": 183.4,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "1236 kitap 10 sınıfa eşit dağıtılabilir mi?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Evet, dağıtılabilir"
+        },
+        {
+         "key": "B",
+         "text": "Hayır, son basamağı 0 olmadığı için dağıtılamaz"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Hayır, son basamağı 0 olmadığı için dağıtılamaz",
+      "explain": "10'a kalansız bölünen sayıların son basamağı 0'dır. 1236'nın son basamağı 6.",
+      "at": 79.69,
+      "rewindTo": 65.7
+     },
+     {
+      "id": "c2",
+      "kind": "NUMBER",
+      "prompt": "1236'nın rakamları toplamı kaçtır?",
+      "public": {
+       "unit": ""
+      },
+      "answer": {
+       "numeric": {
+        "value": 12,
+        "tolerance": 0
+       }
+      },
+      "show": "12",
+      "explain": "1 + 2 + 3 + 6 = 12. 12, 3'ün katı olduğu için 1236 da 3'e bölünür; 9'un katı olmadığı için 9'a bölünmez.",
+      "at": 112.57,
+      "rewindTo": 98.6
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "1236 hangi sayıya kalansız bölünür?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "5"
+        },
+        {
+         "key": "B",
+         "text": "9"
+        },
+        {
+         "key": "C",
+         "text": "4"
+        },
+        {
+         "key": "D",
+         "text": "10"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "4",
+      "explain": "Son iki basamak 36 ve 36 = 9 × 4. Son iki basamağı 4'ün katı olan sayı 4'e bölünür.",
+      "at": 140.39,
+      "rewindTo": 126.4
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "1236, 6'ya kalansız bölünür mü? Neden?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Hayır, son basamağı 6 olduğu için bölünmez"
+        },
+        {
+         "key": "B",
+         "text": "Evet, hem 2'ye hem 3'e bölündüğü için bölünür"
+        },
+        {
+         "key": "C",
+         "text": "Evet, çift sayı olduğu için bölünür"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Evet, hem 2'ye hem 3'e bölündüğü için bölünür",
+      "explain": "6 = 2 × 3. Hem 2'ye hem 3'e bölünen sayı 6'ya da bölünür.",
+      "at": 159.37,
+      "rewindTo": 145.4
+     }
+    ]
+   }
+  }
+ }
+}
