@@ -1,0 +1,255 @@
+{
+  "title": "6-A’da Bir Gün — Yanlış Yayın",
+  "grade": 6,
+  "subject": "Türkçe",
+  "outcomeCode": "T.D.6.1",
+  "outcome": "Dinlemede/izlemede materyal seçimini yönetebilme",
+  "duration": 186,
+  "scenes": [
+    {
+      "id": "main",
+      "duration": 186,
+      "lines": [
+        [
+          3,
+          7,
+          "E",
+          "Yeni yılın ilk yayınına hoş geldiniz!"
+        ],
+        [
+          7,
+          12,
+          "K",
+          "Bugünkü konumuz Türkçenin zenginliği."
+        ],
+        [
+          12,
+          16,
+          "A",
+          "Yayını ben açarım! Hazır mısınız?"
+        ],
+        [
+          17,
+          22,
+          "E",
+          "Dur Ali! Önce doğru kaydı seçmeliyiz."
+        ],
+        [
+          23,
+          29,
+          "A",
+          "Ama bu kapakta bir mikrofon var. Kesin bizim yayın!"
+        ],
+        [
+          29,
+          36,
+          "K",
+          "Mikrofon tek başına ipucu değil. Bu kaydın başlığı: Maç Sonu."
+        ],
+        [
+          36,
+          42,
+          "E",
+          "Biz Türkçenin zenginliğini anlatacağız. Önce amacımızı düşünelim."
+        ],
+        [
+          42,
+          49,
+          "K",
+          "Hangi kayıt bu amaca uygun? Seçimi sen yap."
+        ],
+        [
+          55,
+          60,
+          "A",
+          "Hah! Ben kapağa bakıp acele etmişim."
+        ],
+        [
+          60,
+          66,
+          "E",
+          "Başlığı ve açıklamayı birlikte incelemek gerekir."
+        ],
+        [
+          66,
+          73,
+          "K",
+          "Bir kaydın konusu, kimden geldiği ve süresi bize yardımcı olur."
+        ],
+        [
+          73,
+          80,
+          "A",
+          "Peki, hepsi aynı konudaysa en uzun olanı mı seçiyoruz?"
+        ],
+        [
+          80,
+          86,
+          "E",
+          "Hayır. Bir dakikamız varsa kısa ve anlaşılır bir kayıt daha uygun olabilir."
+        ],
+        [
+          86,
+          93,
+          "K",
+          "İşte iki kayıt. Biri iki dakikalık özet, diğeri kırk dakikalık söyleşi."
+        ],
+        [
+          93,
+          99,
+          "A",
+          "Kırk dakika mı? Kuantum çoktan uyur!"
+        ],
+        [
+          99,
+          107,
+          "E",
+          "Hazırlık süremiz üç dakika. Hedefimize göre karar vermeliyiz."
+        ],
+        [
+          107,
+          114,
+          "K",
+          "Peki şimdi hangi kaydı seçsek daha uygun olur?"
+        ],
+        [
+          121,
+          127,
+          "A",
+          "Tamam, iki dakikalık kaydı açıyorum. Bu sefer sebebim de var!"
+        ],
+        [
+          127,
+          134,
+          "E",
+          "Önce konuyu öğrendik, sonra süreyi ve kaynağı kontrol ettik."
+        ],
+        [
+          134,
+          141,
+          "K",
+          "Bir kayıt bizi amacımıza ulaştırmıyorsa değiştirmek de doğru bir seçimdir."
+        ],
+        [
+          141,
+          148,
+          "A",
+          "Yani başta seçtiğim için sonuna kadar dinlemek zorunda değilim?"
+        ],
+        [
+          148,
+          154,
+          "E",
+          "Aynen! İçerik uygun değilse durdurup daha uygun bir kayıt seçebilirsin."
+        ],
+        [
+          154,
+          160,
+          "K",
+          "Hedef, kaynak, başlık, süre. Dört ipucuyla seçimimizi yönetiyoruz."
+        ],
+        [
+          160,
+          166,
+          "A",
+          "Peki Kuantum? Sen hangi yayını seçtin?"
+        ],
+        [
+          166,
+          172,
+          "K",
+          "Kuantum'un tek kriteri mama galiba!"
+        ],
+        [
+          172,
+          180,
+          "E",
+          "Gelecek yayında dinlemeden önce nasıl tahminde bulunacağımızı keşfedeceğiz."
+        ],
+        [
+          180,
+          185,
+          "A",
+          "O zamana kadar yayın düğmesi bende! Yoksa değil mi?"
+        ]
+      ],
+      "questions": [
+        {
+          "time": 50,
+          "id": "q1",
+          "prompt": "Türkçenin zenginliğini tanıtmak için hangi kaydı seçmeliyiz?",
+          "options": [
+            "Maç Sonu – Spor yorumları",
+            "Türkçenin Zenginliği – Deyimler ve söz varlığı",
+            "Kuantum'un günü – Evcil hayvan vlogu"
+          ],
+          "answer": 1,
+          "wrong": "remedy1",
+          "explanation": "Başlık ve açıklama dinleme amacına uygun olmalı."
+        },
+        {
+          "time": 115,
+          "id": "q2",
+          "prompt": "Üç dakikalık hazırlık süremiz var. Hangisi daha uygun?",
+          "options": [
+            "2 dakikalık konu özeti",
+            "40 dakikalık söyleşi",
+            "İlgisiz 30 saniyelik komik video"
+          ],
+          "answer": 0,
+          "wrong": "remedy2",
+          "explanation": "Hem amaca hem de eldeki süreye uygun materyal seçilir."
+        }
+      ]
+    },
+    {
+      "id": "remedy1",
+      "duration": 18,
+      "lines": [
+        [
+          1,
+          5,
+          "A",
+          "Ben de mikrofon resmine kanmıştım!"
+        ],
+        [
+          5,
+          11,
+          "E",
+          "Kapak sadece bir ipucu. Konu ve açıklama bizim amacımıza uymalı."
+        ],
+        [
+          11,
+          17,
+          "K",
+          "Başlıkları tekrar karşılaştır, Türkçenin zenginliğiyle ilgili olanı seç."
+        ]
+      ]
+    },
+    {
+      "id": "remedy2",
+      "duration": 18,
+      "lines": [
+        [
+          1,
+          6,
+          "A",
+          "Sadece kısa olması yeterli mi?"
+        ],
+        [
+          6,
+          12,
+          "E",
+          "Hayır. Önce konu uygun olmalı, sonra süreyi kontrol etmeliyiz."
+        ],
+        [
+          12,
+          17,
+          "K",
+          "Üç dakika içinde konuyu anlatan kaydı tekrar seç."
+        ]
+      ]
+    }
+  ],
+  "status": "DRAFT_PENDING_EXISTING_GEMINI_VOICES"
+}
