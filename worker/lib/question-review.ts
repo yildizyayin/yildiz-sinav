@@ -37,7 +37,7 @@ export function validMultipleChoiceQuestion(q:any){
 // the preview read: a curriculum change must not pass an old review decision.
 export const AI_REVIEW_CONTEXT_SQL=`EXISTS(SELECT 1 FROM question_learning_links l WHERE l.question_id=question_bank.id)
  AND NOT EXISTS(SELECT 1 FROM question_learning_links l
- LEFT JOIN outcomes o ON l.node_id='ln_'||o.id
+ LEFT JOIN outcomes o ON o.id=substr(l.node_id,4)
  LEFT JOIN curriculum_versions cv ON cv.id=o.curriculum_version_id
  WHERE l.question_id=question_bank.id AND (o.id IS NULL OR o.active IS NOT 1 OR cv.id IS NULL OR cv.verified IS NOT 1
  OR o.grade_level IS NOT question_bank.grade_level OR cv.grade_level IS NOT question_bank.grade_level
@@ -87,7 +87,7 @@ export async function reviewQuestionWithGate(request:Request,env:Env,user:AuthUs
    const context=await one<any>(env.DB.prepare(`SELECT id FROM question_bank WHERE id=? AND ${AI_REVIEW_CONTEXT_SQL}`).bind(id));
    if(!context)return badRequest('AI taslağı aynı yıl, sınıf ve dersteki doğrulanmış aktif öğrenme çıktısına bağlanmalıdır.','VERIFIED_CURRICULUM_REQUIRED');
    const refs=await all<any>(env.DB.prepare(`SELECT o.id outcome_id,o.curriculum_version_id,o.subject_id,o.grade_level,cv.academic_year,cv.program_version
-    FROM question_learning_links l JOIN outcomes o ON l.node_id='ln_'||o.id JOIN curriculum_versions cv ON cv.id=o.curriculum_version_id WHERE l.question_id=? ORDER BY o.id LIMIT 16`).bind(id));
+    FROM question_learning_links l JOIN outcomes o ON o.id=substr(l.node_id,4) JOIN curriculum_versions cv ON cv.id=o.curriculum_version_id WHERE l.question_id=? ORDER BY o.id LIMIT 16`).bind(id));
    if(!refs.length||refs.length>15)return badRequest('AI incelemesi 1–15 öğrenme çıktısı içermelidir.','VERIFIED_CURRICULUM_REQUIRED');
    const expected=body.expectedContext;
    const current=refs.map(ref=>({outcomeId:ref.outcome_id,curriculumVersionId:ref.curriculum_version_id,subjectId:ref.subject_id,gradeLevel:ref.grade_level,academicYear:ref.academic_year,programVersion:ref.program_version}));

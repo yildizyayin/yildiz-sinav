@@ -10,7 +10,7 @@ import {all,forbidden,json} from './db';
 export async function reviewQueueOutcomes(env:Env,user:AuthUser){
  if(user.role!=='SUPER_ADMIN')return forbidden('Toplu onay listesini yalnız Süper Admin görebilir.');
  const outcomes=await all<any>(env.DB.prepare(`SELECT o.id outcomeId,o.code,o.title,o.grade_level gradeLevel,o.subject_id subjectId,s.name subjectName,COUNT(DISTINCT q.id) waiting
-  FROM question_bank q JOIN question_learning_links l ON l.question_id=q.id JOIN outcomes o ON l.node_id='ln_'||o.id LEFT JOIN subjects s ON s.id=o.subject_id
+  FROM question_bank q JOIN question_learning_links l ON l.question_id=q.id JOIN outcomes o ON o.id=substr(l.node_id,4) LEFT JOIN subjects s ON s.id=o.subject_id
   WHERE q.review_status='REVIEW' AND NOT (q.owner_type='USER' AND COALESCE(q.origin_kind,'')='TEACHER_WRITTEN')
   GROUP BY o.id ORDER BY o.grade_level,s.name,o.code`));
  const unlinked=await all<any>(env.DB.prepare(`SELECT COUNT(*) n FROM question_bank q WHERE q.review_status='REVIEW' AND NOT EXISTS(SELECT 1 FROM question_learning_links l WHERE l.question_id=q.id) AND NOT (q.owner_type='USER' AND COALESCE(q.origin_kind,'')='TEACHER_WRITTEN')`));
