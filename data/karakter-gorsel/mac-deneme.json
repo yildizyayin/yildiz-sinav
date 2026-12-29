@@ -1,0 +1,30 @@
+{
+  "note": "15 saniyelik maç denemesi (sahip, 29 Aralık 2026): Bulut koşar, çalım atar, şut çeker, gol. Bulut sahibin gerçek çocuğudur; yalnızca çizgi film karakteri olarak çizilir. Formalarda marka yok.",
+  "style": "Keep exactly the art style of the reference images: clean dark outlines, soft cel shading, children's 2D animation look, natural proportions of 11-year-old kids, detailed hands. Pure plain white background. No text, no letters, no labels, no logos, no brand marks, no ground shadow. Each pose is a separate full-body figure with white space around it, all figures the same scale.",
+  "jobs": [
+    {
+      "id": "bulut-top",
+      "refs": ["ref/bulut-model.png", "@../bulut-v2/sayfa"],
+      "aspect": "21:9",
+      "prompt": "The same boy Bulut (same face and same dark brown shaggy hair covering the ears) now in his football kit: red and navy vertical striped jersey with a white number 10 on the chest, navy shorts, red socks, black football boots. Four poses in one row, side view facing right, running fast while dribbling a black-and-white football: pose 1 right foot touching the ball forward, pose 2 both arms pumping mid-stride with the ball just ahead, pose 3 left foot landing beside the ball, pose 4 leaning forward pushing the ball with the outside of the right foot. Determined, focused face. The four poses must be clearly different."
+    },
+    {
+      "id": "bulut-calim-sut",
+      "refs": ["ref/bulut-model.png", "@bulut-top"],
+      "aspect": "21:9",
+      "prompt": "The same boy Bulut in the same football kit (red and navy stripes, number 10). Four poses in one row, side view facing right, with the football: pose 1 step-over trick, right leg circling over the ball, body leaning; pose 2 jumping and hopping forward over an imaginary sliding player, ball under him; pose 3 shooting wind-up, kicking right leg swung far back, arms wide for balance, eyes on the ball; pose 4 powerful strike follow-through, right leg high after kicking, the ball just leaving his foot."
+    },
+    {
+      "id": "bulut-sevinc",
+      "refs": ["ref/bulut-model.png", "@bulut-top"],
+      "aspect": "16:9",
+      "prompt": "The same boy Bulut in the same football kit (red and navy stripes, number 10). Three goal-celebration poses in one row, facing the viewer: pose 1 jumping high with both fists up and mouth open shouting with joy; pose 2 sliding on his knees with arms wide open; pose 3 running with one arm raised pointing to the sky, big smile."
+    },
+    {
+      "id": "rakipler",
+      "refs": ["ref/6a-model-sayfasi.png"],
+      "aspect": "21:9",
+      "prompt": "Two boys from the rival team, in the same art style as the reference model sheet. Rival kit: light blue jersey with white collar, white shorts, light blue socks. Four poses in one row: pose 1 defender Emre (number 5, short black hair) standing ready, side view facing left; pose 2 the same defender doing a sliding tackle on the grass, side view facing left, one leg stretched forward; pose 3 goalkeeper Barış (tall, short brown hair, orange goalkeeper shirt with number 1, black shorts, gloves) in ready stance facing left; pose 4 the same goalkeeper diving to his right in the air, arms stretched, side view facing left."
+    }
+  ]
+}
