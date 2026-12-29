@@ -1,0 +1,247 @@
+{
+ "story": "mat652",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     4.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Ocak sonu. Şimşekler'in kaptanı Mert yine bir vlog çekti!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.3,
+     10.9
+    ],
+    "lines": [
+     [
+      "B",
+      "Mert diyor ki: Bu sezonun en golcü takımı biziz, grafik de bunu kanıtlıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.5,
+     15.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Grafiğe bir bakalım. Bir şey çok tuhaf duruyor."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     8.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Mert'in grafiğinde dikey eksen sıfırdan değil, on beşten başlıyor. Bu yüzden küçük fark çok büyük görünüyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.1,
+     14.5
+    ],
+    "lines": [
+     [
+      "L",
+      "Şimşekler on sekiz gol, Kartallar on altı gol atmış. Fark sadece iki gol!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.1,
+     17.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Mert'in grafiği neden yanıltıcıdır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.1,
+     25.1
+    ],
+    "lines": [
+     [
+      "M",
+      "Çünkü eksen sıfırdan başlamıyor, iki gollük fark dev gibi görünüyor."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.0
+    ],
+    "lines": [
+     [
+      "O",
+      "Bir de maç sayısına bakalım. Şimşekler on maç, Kartallar sekiz maç oynadı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.6,
+     11.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Maç başına gol, toplam golün maç sayısına bölünmesiyle bulunur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.8,
+     14.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Kartallar maç başına kaç gol attı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.8,
+     24.2
+    ],
+    "lines": [
+     [
+      "L",
+      "Maç başına iki gol attı! On altı bölü sekiz, iki. Şimşekler ise maç başına bir virgül sekiz gol attı."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     3.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu verilere göre hangi yorum daha doğrudur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.1,
+     9.2
+    ],
+    "lines": [
+     [
+      "B",
+      "Maç başına gole bakınca biz daha golcüyüz!"
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     6.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Sütun grafiklerini karşılaştırırken dikey eksen genellikle nereden başlamalıdır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.8,
+     15.6
+    ],
+    "lines": [
+     [
+      "O",
+      "Sıfırdan başlamalıdır. Bir iddiayı duyunca veriye, eksene ve hesaplama yöntemine bakmalıyız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.2,
+     20.8
+    ],
+    "lines": [
+     [
+      "M",
+      "Mert'e bir yorum yazalım: Grafiğinin eksenini sıfırdan başlat!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.4,
+     23.6
+    ],
+    "lines": [
+     [
+      "B",
+      "Derbide görüşürüz Mert!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

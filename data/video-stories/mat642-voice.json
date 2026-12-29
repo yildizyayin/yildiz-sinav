@@ -1,0 +1,220 @@
+{
+ "story": "mat642",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     3.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Mayıs ortası. Bulut evde ders çalışıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.1,
+     8.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Ödevim paralelkenarın alanı. Ama formülü hiç hatırlamıyorum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.1,
+     14.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Formülü ezberlemek yerine birlikte bulalım. Bir makas ve bir kâğıt yeter."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     7.6
+    ],
+    "lines": [
+     [
+      "B",
+      "Paralelkenarın bir köşesinden dik bir çizgi çektim, oluşan üçgeni kesip öbür tarafa yapıştırdım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.2,
+     12.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Bak, paralelkenar dikdörtgene dönüştü ve alanı hiç değişmedi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.3,
+     19.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Tabanı altı, yüksekliği dört santimetre olan paralelkenarın alanı kaç santimetrekaredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.2,
+     26.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Yirmi dört santimetrekaredir! Taban çarpı yükseklik."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     5.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Şimdi paralelkenarı köşegeninden ikiye kes. İki eş üçgen oluştu."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.8,
+     10.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir üçgenin alanı, paralelkenarın alanının ne kadarıdır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     16.9
+    ],
+    "lines": [
+     [
+      "B",
+      "Yarısıdır! Yani üçgenin alanı taban çarpı yükseklik bölü iki."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     6.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Tabanı on, yüksekliği altı santimetre olan üçgenin alanı kaç santimetrekaredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.8,
+     13.6
+    ],
+    "lines": [
+     [
+      "B",
+      "Otuz santimetrekaredir! On çarpı altı altmış, ikiye bölünce otuz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.2,
+     18.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika! Dikdörtgenden yola çıkıp iki formülü de kendin buldun."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     7.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Tabanı sekiz, yüksekliği beş santimetre olan paralelkenarın alanı kaç santimetrekaredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.4,
+     12.4
+    ],
+    "lines": [
+     [
+      "B",
+      "Kırk santimetrekaredir! Ödevim de bitti."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.0,
+     16.2
+    ],
+    "lines": [
+     [
+      "B",
+      "Kuantum! Kestiğim üçgenleri lütfen dağıtma!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

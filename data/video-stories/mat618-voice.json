@@ -1,0 +1,247 @@
+{
+ "story": "mat618",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     4.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Aralık ortası. Altı A, doğa gezisinde define avına çıktı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.3,
+     9.2
+    ],
+    "lines": [
+     [
+      "L",
+      "Haritada yazıyor: köprüden sonra iki bin metre yürü."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.8,
+     12.1
+    ],
+    "lines": [
+     [
+      "B",
+      "İki bin metre çok mu uzak acaba?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.7,
+     17.1
+    ],
+    "lines": [
+     [
+      "O",
+      "Metreyi kilometreye çevirelim. Bin metre, bir kilometredir."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     2.8
+    ],
+    "lines": [
+     [
+      "N",
+      "İki bin metre kaç kilometredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.2,
+     9.3
+    ],
+    "lines": [
+     [
+      "M",
+      "İki kilometredir! Çünkü bin metre bir kilometre ediyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.9,
+     17.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Uzunluk birimleri onar onar büyür: milimetre, santimetre, desimetre ve metre. Kilometre ise bin metredir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     4.9
+    ],
+    "lines": [
+     [
+      "L",
+      "İkinci ipucu: büyük ağacın dibinden yüz elli santimetre kaz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.5,
+     8.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Yüz elli santimetre kaç metredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.4,
+     15.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Bir virgül beş metredir! Çünkü yüz santimetre bir metre ediyor."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     8.0
+    ],
+    "lines": [
+     [
+      "O",
+      "Define sandığının uzunluğu altı yüz milimetre. Çantamız ise elli santimetre. Sandık çantaya sığar mı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.6,
+     11.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Altı yüz milimetre kaç santimetredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.7,
+     19.5
+    ],
+    "lines": [
+     [
+      "M",
+      "Altmış santimetredir! Çanta elli santimetre olduğu için sandık çantaya sığmaz."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     2.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Hangisi en uzundur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.1,
+     10.2
+    ],
+    "lines": [
+     [
+      "L",
+      "Bir virgül iki kilometre en uzunudur, çünkü bin iki yüz metre ediyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.8,
+     14.2
+    ],
+    "lines": [
+     [
+      "B",
+      "Sandık açıldı! İçinden hikâye kitapları çıktı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.8,
+     17.6
+    ],
+    "lines": [
+     [
+      "M",
+      "Kuantum da sandığın içine girdi bile!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

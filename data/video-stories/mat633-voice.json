@@ -1,0 +1,242 @@
+{
+ "story": "mat633",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     4.1
+    ],
+    "lines": [
+     [
+      "N",
+      "Şubat sonu. Yeni icadım: makaslı katlanır köprü!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.7,
+     9.1
+    ],
+    "lines": [
+     [
+      "M",
+      "Köprünün çubukları çapraz bağlanmış, tam ortadan birleşiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.7,
+     16.1
+    ],
+    "lines": [
+     [
+      "L",
+      "Çubuklar birbirini tam ortadan kesiyor. Buna köşegenlerin birbirini ortalaması deniyor."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     5.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Köşegenleri birbirini ortalayan her dörtgen bir paralelkenardır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.8,
+     11.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Çubukları açıp kapatınca şekil değişiyor ama hep paralelkenar kalıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.6,
+     15.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Köşegenleri birbirini ortalayan dörtgen hangisidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.8,
+     23.4
+    ],
+    "lines": [
+     [
+      "M",
+      "Paralelkenardır! Köşegenler birbirini ortalıyorsa o dörtgen paralelkenardır."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Köşegenler hem birbirini ortalıyor hem de eşit uzunlukta ise dörtgen bir dikdörtgendir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.5,
+     13.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Köşegenleri birbirini ortalayan ve eşit uzunlukta olan dörtgen hangisidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.4,
+     19.8
+    ],
+    "lines": [
+     [
+      "L",
+      "Dikdörtgendir! Köprü dikdörtgen olunca tam dengede duruyor."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     8.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Köşegenler birbirini ortalayıp dik kesişiyorsa dörtgen eşkenar dörtgendir. Hem eşit hem dik ise karedir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.8,
+     14.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Köşegenleri birbirini dik ortalayan ve eşit uzunlukta olan dörtgen hangisidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.0,
+     20.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Karedir! Köşegenleri hem eşit hem de dik."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     7.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir dörtgenin köşegenleri birbirini ortalıyor ve dik kesişiyor ama eşit değil. Bu dörtgen nedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.0,
+     13.8
+    ],
+    "lines": [
+     [
+      "M",
+      "Eşkenar dörtgendir! Köşegenleri dik ama eşit değil."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.4,
+     17.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Köprü hazır! Haydi karşıya geçelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.6,
+     20.0
+    ],
+    "lines": [
+     [
+      "L",
+      "Kuantum köprüden ilk geçen oldu!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

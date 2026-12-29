@@ -1,0 +1,283 @@
+{
+ "story": "mat645",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     5.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Haziran. Ortaokullar Ligi finali: Kartallar ile Şimşekler karşı karşıya!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     10.1
+    ],
+    "lines": [
+     [
+      "M",
+      "Tribünler tıklım tıklım! Isınma turuna çıkıyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.7,
+     15.6
+    ],
+    "lines": [
+     [
+      "B",
+      "Orta yuvarlağın yarıçapı dokuz metre. Etrafında bir tur koşacağız."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     5.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Çemberin uzunluğu iki çarpı pi çarpı yarıçaptır. Pi sayısını üç alalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     11.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Yarıçapı dokuz metre olan orta yuvarlağın uzunluğu yaklaşık kaç metredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.2,
+     17.5
+    ],
+    "lines": [
+     [
+      "L",
+      "Elli dört metredir! İki çarpı üç çarpı dokuz."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     4.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Maç başladı! Şimşekler ilk golü attı, skor bir sıfır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.0,
+     9.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Moral bozmak yok! Topu sağ kanattan Bulut'a veriyorum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.6,
+     11.8
+    ],
+    "lines": [
+     [
+      "B",
+      "Ve gol! Skor bir bir!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     19.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Topun çapı yirmi santimetre. Pi sayısını üç alırsak topun çevresi yaklaşık kaç santimetredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.7,
+     25.5
+    ],
+    "lines": [
+     [
+      "L",
+      "Altmış santimetredir! Çap çarpı pi, yirmi çarpı üç."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     4.1
+    ],
+    "lines": [
+     [
+      "N",
+      "Son dakikalar! Kenan orta sahadan hızla koşuyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.7,
+     6.9
+    ],
+    "lines": [
+     [
+      "M",
+      "Bulut, kafa vuruşu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.5,
+     10.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Gooool! Skor iki bir! Kartallar şampiyon!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.1,
+     19.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Kupa töreni için çapı otuz metre olan bir çember çizilecek. Pi sayısını üç alırsak çember yaklaşık kaç metredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.8,
+     24.1
+    ],
+    "lines": [
+     [
+      "M",
+      "Doksan metredir! Otuz çarpı üç."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     4.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Yarıçapı iki katına çıkan bir çemberin uzunluğu ne olur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.0,
+     9.9
+    ],
+    "lines": [
+     [
+      "L",
+      "Çemberin uzunluğu da iki katına çıkar!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.5,
+     15.1
+    ],
+    "lines": [
+     [
+      "O",
+      "Tebrikler Kartallar! Hem sahada hem matematikte şampiyonsunuz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.7,
+     19.2
+    ],
+    "lines": [
+     [
+      "M",
+      "Mert, maçtan sonra birlikte bir vlog çekelim mi?"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

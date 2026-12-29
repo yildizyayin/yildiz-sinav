@@ -1,0 +1,247 @@
+{
+ "story": "mat646",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     4.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Haziran sonu. Yıl sonu şenliği ve kocaman bir dönme dolap!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.4,
+     10.1
+    ],
+    "lines": [
+     [
+      "L",
+      "Dönme dolapta on iki kabin var, hepsi eşit aralıklarla dizilmiş."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.7,
+     15.4
+    ],
+    "lines": [
+     [
+      "B",
+      "Ben kırmızı kabine bindim! Dolap dönünce ne kadar yol alacağım?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     9.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Tam tur üç yüz altmış derecedir. On iki kabin eşit aralıkla dizildiğine göre iki kabin arasındaki merkez açı eşit olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.9,
+     13.8
+    ],
+    "lines": [
+     [
+      "N",
+      "İki komşu kabin arasındaki merkez açı kaç derecedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.2,
+     19.6
+    ],
+    "lines": [
+     [
+      "M",
+      "Otuz derecedir! Üç yüz altmışı on ikiye böldük."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     8.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Dolabın çevresi yetmiş iki metre. Tam turda yetmiş iki metre, yarım turda otuz altı metre yol alınır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.6,
+     12.7
+    ],
+    "lines": [
+     [
+      "L",
+      "Merkez açı yarıya inince yay uzunluğu da yarıya iniyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.3,
+     17.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Doksan derecelik merkez açının gördüğü yay kaç metredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.8,
+     26.8
+    ],
+    "lines": [
+     [
+      "B",
+      "On sekiz metredir! Doksan derece tam turun dörtte biri, yetmiş ikinin dörtte biri de on sekiz."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     6.1
+    ],
+    "lines": [
+     [
+      "N",
+      "Desen şu: Merkez açı kaç katına çıkarsa gördüğü yay da o kadar katına çıkar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.7,
+     10.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Otuz derecelik merkez açının gördüğü yay kaç metredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.1,
+     16.9
+    ],
+    "lines": [
+     [
+      "M",
+      "Altı metredir! Otuz derece tam turun on ikide biri."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     5.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Merkez açı iki katına çıkarsa gördüğü yayın uzunluğu ne olur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.4,
+     10.0
+    ],
+    "lines": [
+     [
+      "L",
+      "Yayın uzunluğu da iki katına çıkar!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.6,
+     15.4
+    ],
+    "lines": [
+     [
+      "O",
+      "Altı A, bu yıl birlikte çok şey öğrendik. Hepinize iyi tatiller!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.0,
+     18.8
+    ],
+    "lines": [
+     [
+      "B",
+      "Kuantum da dönme dolaba binmek istiyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

@@ -1,0 +1,271 @@
+{
+ "story": "mat632",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     4.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Şubat ortası. Kuantum kayboldu! Altı A, iz sürmeye başladı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.5,
+     10.5
+    ],
+    "lines": [
+     [
+      "L",
+      "Haritaya bakın: İki paralel cadde var, iki sokak da bunları kesiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.1,
+     16.4
+    ],
+    "lines": [
+     [
+      "M",
+      "Bu dört yol bir dörtgen oluşturuyor. Kuantum bu dörtgenin içinde olmalı!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     9.2
+    ],
+    "lines": [
+     [
+      "N",
+      "İki paralel doğruyu iki kesen kesince bir dörtgen oluşur. Kesenler de birbirine paralelse bu dörtgen paralelkenardır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.8,
+     14.6
+    ],
+    "lines": [
+     [
+      "B",
+      "Ama bizim iki sokak birbirine paralel değil, gittikçe yaklaşıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.2,
+     21.3
+    ],
+    "lines": [
+     [
+      "N",
+      "O zaman yalnızca bir çift kenarı paralel olan bir dörtgen oluşur. Buna yamuk denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.9,
+     26.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Yalnızca bir çift karşılıklı kenarı paralel olan dörtgene ne denir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     29.3,
+     32.6
+    ],
+    "lines": [
+     [
+      "L",
+      "Yamuk denir! Demek ki Kuantum yamuğun içinde."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     5.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Yamukta, aynı yan kenara bitişik iki açının toplamı yüz seksen derecedir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.5,
+     12.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Yamuğun bir açısı altmış derece ise aynı yan kenardaki diğer açı kaç derecedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.8,
+     18.6
+    ],
+    "lines": [
+     [
+      "M",
+      "Yüz yirmi derecedir! Yüz seksenden altmışı çıkardık."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     6.6
+    ],
+    "lines": [
+     [
+      "O",
+      "Haritayı bilgisayardaki çizim programında açalım ve iki sokağı da paralel yapalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.2,
+     14.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Kesenler de paralel olunca paralelkenar oluşur. Karşılıklı kenarları da karşılıklı açıları da eşit olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.5,
+     19.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Paralelkenarda karşılıklı açılar için hangisi doğrudur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.0,
+     26.2
+    ],
+    "lines": [
+     [
+      "B",
+      "Karşılıklı açılar eşittir! Program da aynısını gösteriyor."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     5.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Paralelkenarın bir açısı yetmiş derece ise komşu açısı kaç derecedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.0,
+     12.3
+    ],
+    "lines": [
+     [
+      "L",
+      "Yüz on derecedir, çünkü komşu açıların toplamı yüz seksen."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.9,
+     17.3
+    ],
+    "lines": [
+     [
+      "M",
+      "Kuantum bulundu! Kütüphanenin önünde mışıl mışıl uyuyormuş."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.9,
+     21.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Kuantum, bir dahaki sefere bize haber ver!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

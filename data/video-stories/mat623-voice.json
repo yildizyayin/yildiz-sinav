@@ -1,0 +1,235 @@
+{
+ "story": "mat623",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     4.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Nisan sonu. Okul spor salonunda teknoloji fuarı var!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.0,
+     8.4
+    ],
+    "lines": [
+     [
+      "M",
+      "Bizim robotumuz her komutta beş adım ilerliyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.0,
+     14.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Algoritmamız şu: Başla, komut sayısını beşle çarp, adım sayısını yaz!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Komut sayısını n ile gösterirsek adım sayısı beş n olur. Buna cebirsel ifade denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.2,
+     10.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Robot sekiz komut alırsa kaç adım ilerler?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.8,
+     15.8
+    ],
+    "lines": [
+     [
+      "L",
+      "Kırk adım ilerler! Beş çarpı sekiz, kırk."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.4
+    ],
+    "lines": [
+     [
+      "O",
+      "Robot başlangıçta üç adım önde başlıyor. Toplam adım sayısı beş n artı üç olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.0,
+     9.8
+    ],
+    "lines": [
+     [
+      "N",
+      "n dört olduğunda beş n artı üç kaçtır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.2,
+     16.4
+    ],
+    "lines": [
+     [
+      "M",
+      "Yirmi üçtür! Beş çarpı dört yirmi, üç ekleyince yirmi üç."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     6.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Algoritmayı adım adım izleyelim: Giriş sayısını iki ile çarp, sonra yedi ekle."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.9,
+     9.1
+    ],
+    "lines": [
+     [
+      "N",
+      "Giriş altı ise çıkış kaçtır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.5,
+     15.9
+    ],
+    "lines": [
+     [
+      "B",
+      "On dokuzdur! Altı çarpı iki on iki, yedi ekleyince on dokuz."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     5.1
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir sayının üç katının dört fazlası hangi ifadeyle gösterilir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.5,
+     10.2
+    ],
+    "lines": [
+     [
+      "L",
+      "Üç n artı dört ifadesiyle gösterilir!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.8,
+     14.0
+    ],
+    "lines": [
+     [
+      "O",
+      "Robotunuz fuarın en beğenilen projesi oldu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.6,
+     16.9
+    ],
+    "lines": [
+     [
+      "M",
+      "Kuantum robotun peşine takıldı!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

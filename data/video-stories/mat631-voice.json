@@ -1,0 +1,242 @@
+{
+ "story": "mat631",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     8.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Şubat başı. Profesör Nibiru'nun laboratuvarına hoş geldiniz! Bugün yeni icadım Lazer Labirenti'ni göstereceğim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.3,
+     15.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Lazer ışınları iki paralel raydan geçiyor, çapraz bir ışın da onları kesiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.6,
+     18.7
+    ],
+    "lines": [
+     [
+      "L",
+      "Kesişim noktalarında tam sekiz açı oluştu!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     9.5
+    ],
+    "lines": [
+     [
+      "N",
+      "İki paralel doğru bir kesenle kesilince, aynı konumda duran açılara yöndeş açılar denir. Yöndeş açıların ölçüleri eşittir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.1,
+     17.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Üstteki kesişimde sol üst açı yetmiş derece. Alttaki kesişimde de sol üst açı yetmiş derece!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.6,
+     21.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Yöndeş açıların ölçüleri için ne söylenebilir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.4,
+     28.5
+    ],
+    "lines": [
+     [
+      "L",
+      "Ölçüleri eşittir! Paralel doğrularda yöndeş açılar birbirine eşittir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     9.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Paralel doğruların arasında, kesenin farklı taraflarında kalan açılara iç ters açılar denir. İç ters açılar da eşittir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.9,
+     14.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir iç ters açı yetmiş derece ise diğeri kaç derecedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.4,
+     21.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Diğeri de yetmiş derecedir, çünkü iç ters açılar birbirine eşit."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     7.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Aynı kesişimde yan yana duran iki açı bir doğru açı oluşturur. Toplamları yüz seksen derecedir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.1,
+     12.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Yetmiş derecelik açının yanındaki komşu açı kaç derecedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.8,
+     18.5
+    ],
+    "lines": [
+     [
+      "M",
+      "Yüz on derecedir! Yüz seksenden yetmişi çıkardık."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     6.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Paralel doğruların dışında, kesenin farklı taraflarında kalan açılara ne denir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.8,
+     13.0
+    ],
+    "lines": [
+     [
+      "L",
+      "Onlara dış ters açılar denir. Onlar da birbirine eşittir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.6,
+     17.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Tebrikler! Lazer labirentinin şifresi çözüldü."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.6,
+     21.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Kuantum, lazer noktasını kovalamayı bırak artık!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

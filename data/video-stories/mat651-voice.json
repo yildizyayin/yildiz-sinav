@@ -1,0 +1,247 @@
+{
+ "story": "mat651",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     4.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Ocak başı. Altı A, yarıyıl gezisi için karar verecek."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.0,
+     9.0
+    ],
+    "lines": [
+     [
+      "O",
+      "Nereye gideceğimizi tahminle değil, veriyle seçeceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.6,
+     13.7
+    ],
+    "lines": [
+     [
+      "L",
+      "Ben anket hazırlayıp arkadaşlarımla röportaj yapacağım!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     7.4
+    ],
+    "lines": [
+     [
+      "L",
+      "Sorumuz şu: Gezide nereye gitmek istersin? Bilim müzesi, orman kampı ya da gökyüzü gözlemevi?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.0,
+     15.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Toplanan cevaplar sıklık tablosunda gösterilir. Bilim müzesi on iki, orman kampı dokuz, gözlemevi altı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.2,
+     18.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Ankete toplam kaç öğrenci katıldı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.1,
+     25.7
+    ],
+    "lines": [
+     [
+      "M",
+      "Yirmi yedi öğrenci katıldı! On iki, dokuz ve altıyı topladık."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     7.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Veriyi sütun grafiğiyle gösterelim. Her sütunun boyu, o seçeneği seçenlerin sayısını gösterir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.1,
+     10.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Grafiğe göre en çok hangi yer seçildi?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.3,
+     16.3
+    ],
+    "lines": [
+     [
+      "B",
+      "Bilim müzesi seçildi! En uzun sütun onun."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     6.9
+    ],
+    "lines": [
+     [
+      "O",
+      "Gidilecek yer kategorik bir veridir. Bir de her öğrencinin kaç kitap okuduğunu sorduk."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.5,
+     9.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Hangisi nicel bir veridir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.1,
+     17.0
+    ],
+    "lines": [
+     [
+      "L",
+      "Okunan kitap sayısı nicel bir veridir, çünkü sayıyla ifade edilir."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     5.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Bilim müzesini seçenlerin sayısı, gözlemevini seçenlerin kaç katıdır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.0,
+     11.3
+    ],
+    "lines": [
+     [
+      "M",
+      "İki katıdır! On iki, altının iki katı ediyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.9,
+     15.5
+    ],
+    "lines": [
+     [
+      "O",
+      "Kararımız veriye dayalı: Gezimiz bilim müzesine!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.1,
+     19.4
+    ],
+    "lines": [
+     [
+      "B",
+      "Bu sefer hiçbir düğmeye dokunmayacağım, söz!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

@@ -1,0 +1,235 @@
+{
+ "story": "mat643",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     4.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Mayıs sonu. Altı A, okul bahçesine çiçek tarhı yapıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.2,
+     10.0
+    ],
+    "lines": [
+     [
+      "O",
+      "Dört tarhımız var. Her birinin kenarları dört metre ve bir metre."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.6,
+     13.4
+    ],
+    "lines": [
+     [
+      "L",
+      "Önce tarhların toplam alanını bulalım."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     3.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir tarhın alanı kaç metrekaredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.4,
+     7.9
+    ],
+    "lines": [
+     [
+      "M",
+      "Dört metrekaredir! Dört çarpı bir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.5,
+     12.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Dört tarhın toplam alanı da on altı metrekare eder."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     4.0
+    ],
+    "lines": [
+     [
+      "O",
+      "Bir paket tohum iki metrekarelik alana yetiyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.6,
+     7.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Dört tarh için kaç paket tohum gerekir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.9,
+     13.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Sekiz paket gerekir! On altıyı ikiye böldük."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     6.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir de köşeye üçgen şeklinde bir tarh yapalım. Tabanı üç, yüksekliği iki metre."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.0,
+     9.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Üçgen tarhın alanı kaç metrekaredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.0,
+     15.9
+    ],
+    "lines": [
+     [
+      "L",
+      "Üç metrekaredir! Üç çarpı iki altı, ikiye bölünce üç."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     7.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Tabanı altı, yüksekliği iki metre olan paralelkenar şeklindeki tarhın alanı kaç metrekaredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.8,
+     13.0
+    ],
+    "lines": [
+     [
+      "M",
+      "On iki metrekaredir! Taban çarpı yükseklik."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.6,
+     16.1
+    ],
+    "lines": [
+     [
+      "O",
+      "Bahçemiz baharda rengârenk olacak!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.7,
+     19.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Kuantum, tohumları kazmayı bırak!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

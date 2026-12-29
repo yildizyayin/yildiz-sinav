@@ -1,0 +1,259 @@
+{
+ "story": "mat617",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     5.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Aralık başı. Kartallar ile Şimşekler arasında büyük derbi geliyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.0,
+     11.8
+    ],
+    "lines": [
+     [
+      "M",
+      "Bilet fiyatı yüz yirmi lira. Okul kulübü üyelerine yüzde yirmi beş indirim var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     16.7
+    ],
+    "lines": [
+     [
+      "B",
+      "Yüzde yirmi beş indirim ne demek? Bilet kaç liraya düşer?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.3,
+     23.6
+    ],
+    "lines": [
+     [
+      "O",
+      "Yüzde yirmi beş, yüzde yirmi beş bölü yüz, yani dörtte birdir. Önce indirimi bulalım."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     4.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Yüz yirminin dörtte biri otuzdur. Yani indirim otuz lira."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.3,
+     9.4
+    ],
+    "lines": [
+     [
+      "L",
+      "Yüz yirmiden otuzu çıkarırsak geriye doksan lira kalır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.0,
+     12.6
+    ],
+    "lines": [
+     [
+      "N",
+      "İndirimli bilet fiyatı kaç liradır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.0,
+     19.2
+    ],
+    "lines": [
+     [
+      "M",
+      "Doksan lira! Bu da yüz yirminin yüzde yetmiş beşi ediyor."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     5.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Kartallar bu sezon kaleye kırk şut attı. Bunların on dördü gol oldu."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.1,
+     9.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Kartallar'ın şutlarının yüzde kaçı gol oldu?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.8,
+     17.5
+    ],
+    "lines": [
+     [
+      "L",
+      "Yüzde otuz beşi gol oldu! On dört bölü kırk, yüz üzerinden otuz beşe eşittir."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     8.7
+    ],
+    "lines": [
+     [
+      "O",
+      "Takım otobüsü için iki yüz kırk lira toplanacak. Kenan beşte birini, Bulut ise sıfır virgül yirmi beşini ödedi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.3,
+     12.1
+    ],
+    "lines": [
+     [
+      "N",
+      "Kenan ile Bulut toplam kaç lira ödedi?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.5,
+     19.9
+    ],
+    "lines": [
+     [
+      "B",
+      "Kenan kırk sekiz lira, ben de altmış lira ödedim. Toplam yüz sekiz lira!"
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     3.1
+    ],
+    "lines": [
+     [
+      "N",
+      "Hangisi yüzde elliye eşit değildir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.5,
+     11.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Yüzde beş bölü yüz, yüzde elliye eşit değildir. Yüzde elli, yarım demektir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.6,
+     14.8
+    ],
+    "lines": [
+     [
+      "B",
+      "Derbi günü tribünler tıklım tıklım dolacak!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.4,
+     18.8
+    ],
+    "lines": [
+     [
+      "L",
+      "Kuantum'a da bilet almamız gerekecek mi acaba?"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

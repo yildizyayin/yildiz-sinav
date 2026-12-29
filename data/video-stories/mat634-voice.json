@@ -1,0 +1,247 @@
+{
+ "story": "mat634",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     4.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Mart başı. Kartallar soyunma odasında taktik çalışıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.2,
+     10.1
+    ],
+    "lines": [
+     [
+      "M",
+      "Taktik tahtasına üçgen şeklinde bir pas çizdik: Bulut, Elif ve ben."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.7,
+     15.6
+    ],
+    "lines": [
+     [
+      "B",
+      "Üçgenin iki açısı altmış ve elli derece. Peki üçüncüsü kaç derece?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     4.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Üçgenin iç açılarının toplamı yüz seksen derecedir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.9,
+     7.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Üçgenin üçüncü açısı kaç derecedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.9,
+     13.5
+    ],
+    "lines": [
+     [
+      "L",
+      "Yetmiş derecedir! Yüz seksenden yüz onu çıkardık."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.4
+    ],
+    "lines": [
+     [
+      "O",
+      "Saha bir dikdörtgen. Dörtgenlerin iç açılarının toplamı üç yüz altmış derecedir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.0,
+     11.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Paralelkenarda komşu iki açının toplamı yüz seksen derecedir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.1,
+     18.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir paralelkenarın komşu açılarından biri yüz yirmi derece ise diğeri kaç derecedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.8,
+     24.7
+    ],
+    "lines": [
+     [
+      "M",
+      "Altmış derecedir! Yüz seksenden yüz yirmiyi çıkardık."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     10.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Korner noktasından kaleye uzanan pas yolu ve saha çizgileri bir yamuk oluşturuyor. Açılarından üçü doksan, doksan ve yüz yirmi derece."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.0,
+     13.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Yamuğun dördüncü açısı kaç derecedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.2,
+     20.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Altmış derecedir! Üç yüz altmıştan üç yüzü çıkardık."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     6.1
+    ],
+    "lines": [
+     [
+      "N",
+      "Eşkenar dörtgenin bir açısı kırk derece ise karşısındaki açı kaç derecedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.5,
+     12.5
+    ],
+    "lines": [
+     [
+      "L",
+      "Kırk derecedir, çünkü karşılıklı açılar birbirine eşit."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.1,
+     16.2
+    ],
+    "lines": [
+     [
+      "O",
+      "Açıları bilen takım, pası doğru yere atar!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.8,
+     19.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Derbi finali için hazırız!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

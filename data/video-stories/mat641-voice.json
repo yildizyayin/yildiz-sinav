@@ -1,0 +1,235 @@
+{
+ "story": "mat641",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     3.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Mayıs başı. Altı A, göl kenarında piknikte!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.3,
+     7.9
+    ],
+    "lines": [
+     [
+      "L",
+      "Piknik örtümüzün kenarları iki metre ve üç metre."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.5,
+     11.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Örtünün alanı kaç metrekare acaba?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     4.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Dikdörtgenin alanı, iki kenar uzunluğunun çarpımıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.0,
+     7.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Örtünün alanı kaç metrekaredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.7,
+     12.5
+    ],
+    "lines": [
+     [
+      "M",
+      "Altı metrekaredir! İki çarpı üç, altı."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     7.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir metre yüz santimetredir. Peki bir metrekare kaç santimetrekaredir? Yüz çarpı yüz, yani on bin."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.4,
+     11.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir metrekare kaç santimetrekaredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.4,
+     18.6
+    ],
+    "lines": [
+     [
+      "L",
+      "On bin santimetrekaredir! Uzunlukta yüz kat, alanda yüz çarpı yüz kat."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     5.4
+    ],
+    "lines": [
+     [
+      "O",
+      "Göl çevresindeki yürüyüş yolu üç kilometre. Kaç metre yürüyeceğiz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.0,
+     8.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Üç kilometre kaç metredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.6,
+     14.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Üç bin metredir! Bir kilometre bin metre ediyor."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     2.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Hangisi bir metrekareye eşittir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.3,
+     8.7
+    ],
+    "lines": [
+     [
+      "M",
+      "On bin santimetrekare bir metrekareye eşittir!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.3,
+     11.9
+    ],
+    "lines": [
+     [
+      "O",
+      "Hesaplar tamam, şimdi piknik zamanı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.5,
+     15.4
+    ],
+    "lines": [
+     [
+      "L",
+      "Kuantum örtünün tam ortasına kıvrıldı!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}
