@@ -1,0 +1,24 @@
+// PLATES: ["stadyum","saha"]
+// MAT.6.4.5 · Kartallar Yarışıyor 6: DERBİ FİNALİ (Haziran) — çemberin uzunluğu
+function scoreBug(t, a, b) { g.save(); g.fillStyle = 'rgba(15,23,42,.9)'; rr(40, 24, 330, 50, 12); g.fill(); g.fillStyle = '#dc2626'; rr(40, 24, 120, 50, 12); g.fill(); g.fillStyle = '#1d4ed8'; rr(250, 24, 120, 50, 12); g.fill(); g.restore();
+  txt('KARTAL', 100, 50, 20, '#fff', F.heavy); txt(`${a} - ${b}`, 205, 50, 28, '#fde68a', F.disp); txt('ŞİMŞEK', 310, 50, 20, '#fff', F.heavy); }
+function goalFx(t, t0) { const k = k01(t, t0 - 1.2, t0); if (t > t0 - 1.2 && t < t0 + .05) { const x = lerp(640, 1180, k), y = lerp(560, 430, k) - Math.sin(k * Math.PI) * 140; ball(x, y, 22 - k * 10, t * 12); }
+  if (t > t0) { flash(t, t0); const s = 1 + .25 * Math.sin((t - t0) * 9) * Math.max(0, 1 - (t - t0) / 1.5); g.save(); g.translate(640, 300); g.scale(s, s); txt('GOOOL!', 0, 0, 120, '#fde047', F.disp, 'center', 1 - k01(t, t0 + 2.4, t0 + 3)); g.restore(); confetti(t, t0, 640, 120, 220); fireworks(t, t0 + .2, 6); } }
+const STAD = (t) => plateOnly('stadyum', 1.04 + .03 * Math.sin(t * .3));
+function zoomGoal(t, t0) { const k = eOut(k01(t, t0 - 1.4, t0 - .2)), back = k01(t, t0 + 2.5, t0 + 3.5); const z = 1.04 + 1.3 * k * (1 - back); plateC('stadyum', z, lerp(640, 1150, k * (1 - back)), lerp(360, 440, k * (1 - back))); }
+function circlePanel(t, r, lab, ans) { darkPanel(330, 60, 620, 300); g.save(); g.strokeStyle = '#fff'; g.lineWidth = 6; g.beginPath(); g.arc(640, 210, 110, -Math.PI / 2, -Math.PI / 2 + 2 * Math.PI * Math.min(1, k01(t, .3, 2.3))); g.stroke(); g.strokeStyle = '#f472b6'; g.beginPath(); g.moveTo(640, 210); g.lineTo(750, 210); g.stroke(); g.restore(); txt(lab, 700, 190, 24, '#f9a8d4', F.heavy); if (ans) txt(ans, 640, 340, 28, '#4ade80', F.disp); }
+mk('s1', { bg: STAD, lay: 'saha', title: ['KARTALLAR YARIŞIYOR · FİNAL', 'DERBİ FİNALİ', 'Kartallar – Şimşekler'], sfx: [[0.2, 't6-stad', .7], [0.6, 'chant-kartallar', .5], [6.4, 't6-kal-tez', .6], [10.8, 'whistle', .5]],
+  pre: (t) => { if (t > 4.4) scoreBug(t, 0, 0); if (t < 3.9) nibiruCam(t); if (t > segT('s1', 2)[0]) circlePanel(t - segT('s1', 2)[0], 9, 'r = 9 m'); }, cast: { cheer: ['kenan', 'aras'] }, items: [] });
+mk('s2', { bg: STAD, lay: 'saha', sfx: [[0.2, 'tribun-fon', .35]], pre: (t) => { scoreBug(t, 0, 0); circlePanel(t + 3, 9, 'r = 9 m', t > segT('s2', 2)[0] ? '2 × 3 × 9 = 54 m' : 'Ç = 2 × π × r  (π ≈ 3)'); },
+  items: [{ s: 1, k: 'q', text: 'ORTA YUVARLAK KAÇ METRE?', y: 420 }, { s: 2, k: 'a', text: '54 m', y: 420 }] });
+const G1 = () => segT('s3', 2)[0] + .3;
+mk('s3', { bg: (t) => (t > G1() - 1.6 && t < G1() + 3.5) ? zoomGoal(t, G1()) : STAD(t), lay: 'saha', sfx: [[0.3, 'whistle', .6], [0.8, 'sy-top', .5], [1.2, 'crowd', .4], [3.0, 'chant-simsekler', .5], [G1() - 1.2, 'sy-top', .7], [G1(), 'goal', .8], [G1() + .1, 't6-stad', .9], [G1() + .3, 'firework', .6], [G1() + 1.2, 'chant-gol', .6], [G1() + 2.4, 'chant-kartallar', .5]],
+  pre: (t) => { scoreBug(t, t > G1() ? 1 : 0, t > 1.5 ? 1 : 0); goalFx(t, G1()); if (t > segT('s3', 3)[0]) circlePanel(t - segT('s3', 3)[0], 0, 'çap 20 cm', t > segT('s3', 4)[0] ? '20 × 3 = 60 cm' : 'Ç = π × çap'); },
+  cast: { cheer: ['kenan', 'aras'], jump: true }, items: [{ s: 3, k: 'q', text: 'TOPUN ÇEVRESİ KAÇ cm?', y: 420 }, { s: 4, k: 'a', text: '60 cm', y: 420 }] });
+const G2 = () => segT('s4', 2)[0] + .2;
+mk('s4', { bg: (t) => (t > G2() - 1.6 && t < G2() + 3.5) ? zoomGoal(t, G2()) : STAD(t), lay: 'saha', sfx: [[0.3, 't6-kal-tez', .6], [G2() - 1.2, 'sy-top', .7], [G2(), 'goal', .9], [G2() + .1, 't6-stad', 1], [G2() + .2, 'firework', .7], [G2() + .9, 'firework', .6], [G2() + 1.2, 'chant-gol', .7], [G2() + 2.2, 'sy-zafer', .6], [G2() + 3.0, 't6-alkis-tez', .6]],
+  pre: (t) => { scoreBug(t, t > G2() ? 2 : 1, 1); goalFx(t, G2()); if (t > G2() + 2.8) trophy(640, 380, .9 * eBack(k01(t, G2() + 2.8, G2() + 3.4)), t); if (t > segT('s4', 3)[0]) circlePanel(t - segT('s4', 3)[0], 0, 'çap 30 m', t > segT('s4', 4)[0] ? '30 × 3 = 90 m' : 'Ç = π × çap'); },
+  cast: { cheer: ['kenan', 'aras', 'elif', 'leyla'], jump: true }, items: [{ s: 2, k: 'chip', text: 'KARTALLAR ŞAMPİYON!', y: 110, col: '#ffd166', silent: true }, { s: 3, k: 'q', text: 'ÇEMBER KAÇ METRE?', y: 420 }, { s: 4, k: 'a', text: '90 m', y: 420 }] });
+mk('s5', { bg: STAD, lay: 'saha', last: true, sfx: [[0.2, 'tribun-fon', .35], [segT('s5', 2)[0], 't6-alkis', .5], [segT('s5', 2)[0] + .2, 'firework', .5]],
+  pre: (t) => { scoreBug(t, 2, 1); if (t < segT('s5', 2)[0]) circlePanel(t + 3, 0, 'r → 2r', t > segT('s5', 1)[0] ? 'UZUNLUK DA 2 KATI' : ''); else { trophy(640, 380, .9, t); fireworks(t, segT('s5', 2)[0], 8); confetti(t, segT('s5', 2)[0], 640, 80, 180); } },
+  cast: { cheer: ['kenan', 'aras'] }, items: [{ s: 0, k: 'q', text: 'YARIÇAP 2 KATI OLURSA?', y: 420, opts: ['Uzunluk 2 katı olur', 'Uzunluk değişmez', 'Uzunluk yarıya iner'], oy: 480, osize: 24 }, { s: 1, k: 'a', text: '2 KATINA ÇIKAR', y: 420 }] });
