@@ -7,7 +7,7 @@
 *{box-sizing:border-box}body{margin:0;background:#080e1c;color:#e9f1ff;font:15px system-ui,sans-serif}button{font:inherit;color:inherit;background:#17253c;border:1px solid #324461;border-radius:12px;padding:10px 14px;cursor:pointer}button:hover,button:focus-visible{border-color:#7ce6e4}button[aria-pressed=true],button.primary{background:#8be9d8;color:#092625;border-color:#8be9d8;font-weight:700}button:disabled{opacity:.55;cursor:not-allowed}header{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;gap:16px;border-bottom:1px solid #25334c}header h1{font-size:20px;margin:3px 0 0}header small{color:#91d9da;font-weight:700;letter-spacing:1.5px}main{max-width:1450px;margin:auto;padding:18px 24px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px}.bar{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.stage{height:clamp(330px,66vh,670px);position:relative;overflow:hidden;border:1px solid #34445f;border-radius:18px;background:radial-gradient(ellipse,#182743,#070c19 70%);touch-action:none}canvas#gl,canvas#sim{width:100%;height:100%;display:block;position:absolute;inset:0}#sim[hidden],#gl[hidden],video[hidden],#cursor[hidden],#fallback[hidden]{display:none}#cam{position:absolute;right:12px;top:12px;width:120px;max-width:30%;border:1px solid #8be9d8;border-radius:10px;transform:scaleX(-1);opacity:.85;pointer-events:none}#cursor{position:absolute;width:26px;height:26px;border:2px solid #a5ffef;border-radius:50%;box-shadow:0 0 0 4px #a5ffef30;pointer-events:none;transform:translate(-50%,-50%)}.stage-label{position:absolute;top:15px;left:16px;pointer-events:none;color:#b5c9e8;font-weight:650;text-shadow:0 1px 4px #000}.bottom{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.panel{border:1px solid #273954;border-radius:16px;padding:17px;background:#101a2b;margin-bottom:12px}.panel h2{font-size:22px;margin:0 0 7px}.panel h3{margin:0 0 10px;font-size:14px;color:#9bd9d9}.panel p{line-height:1.55;margin:8px 0;color:#c5d2e6}.panel ol{padding-left:19px;line-height:1.8;margin:7px 0}.muted{font-size:12px;color:#a3b5d0;line-height:1.55}.status{font-size:12px;color:#a5eadf;min-height:34px;margin:10px 0}.stat{font-size:26px;font-weight:800;color:#b3f9ea}.safety{color:#97abc9;font-size:12px}label{display:block;color:#c5d2e6;font-size:13px;margin:12px 0 4px}input[type=range]{width:100%;accent-color:#91e9d7}#fallback{position:absolute;inset:25%;display:grid;place-items:center;text-align:center;color:#d4e1ef} @media(max-width:720px){header{padding:12px;align-items:flex-start}header h1{font-size:17px}main{display:block;padding:10px}.stage{height:52vh;min-height:280px}.bar button,.bottom button{font-size:12px;padding:8px 10px}.panel{margin-top:12px}#cam{width:90px}}
 a{color:#a5eadf}.stage{background:radial-gradient(ellipse at 50% 35%,#20334f,#060a13 74%)}.panel{box-shadow:0 8px 30px #0003}.bar button[aria-pressed=true]{box-shadow:0 0 12px #8be9d83b}.stage-label{background:#0b1528b3;padding:6px 9px;border-radius:8px}.stage.entering{animation:entry .55s ease-out}@keyframes entry{0%{filter:brightness(.42)}100%{filter:brightness(1)}}@media(prefers-reduced-motion:reduce){.stage.entering{animation:none}}
 
-[hidden]{display:none!important}.mars-landing{animation:mars-arrive .9s ease-out}@keyframes mars-arrive{0%{filter:brightness(.22) saturate(.75);transform:scale(.985)}35%{filter:brightness(1.35) saturate(.82)}100%{filter:brightness(1);transform:scale(1)}}#marsAnnotations{position:absolute;inset:0;pointer-events:none}.mars-tag{position:absolute;right:14px;width:106px;z-index:4;color:#f4ddc6;background:#111a27e8;border:1px solid #8d6c50;padding:6px 8px;font-size:12px;font-weight:700;pointer-events:auto;text-align:left;border-radius:7px}.mars-tag[aria-pressed=true]{color:#1c1e21;background:#ecc69a;border-color:#ecc69a}.mars-leader{position:absolute;height:1px;transform-origin:0 50%;background:#efd2b9;pointer-events:none;opacity:.8}.mars-dot{position:absolute;width:7px;height:7px;border:1px solid #fff4e4;border-radius:50%;background:#e9b989;transform:translate(-50%,-50%);pointer-events:none}@media(max-width:600px){.mars-tag{right:6px;width:77px;font-size:10px;padding:5px}}#cursor.grabbing{background:#97f6e44d;border-color:#e7fff7}#marsReticle{position:absolute;left:50%;top:50%;width:10px;height:10px;border:1px solid #ffffff88;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}#marsStageControls{display:flex;gap:6px;align-items:center;margin-top:9px;flex-wrap:wrap}#marsStageControls button{padding:8px 11px}.mars-meter{height:7px;background:#24354b;border-radius:999px;overflow:hidden;margin:10px 0}.mars-meter>span{display:block;height:100%;width:0;background:#e7a46e;transition:width .22s}.mars-sample-label{font-weight:700;color:#ffd6a7}.mars-swatch{height:132px;border-radius:10px;border:1px solid #4d5462;background-image:url('mars-v4/materials.webp');background-size:300% 100%;background-position:0 center;margin:10px 0}.mars-layer-choices{display:flex;gap:5px;flex-wrap:wrap}.mars-layer-choices button{font-size:13px;padding:7px 9px;border-left:4px solid var(--layer)}.mars-layer-name{font-size:20px;font-weight:750;margin-top:12px}.mars-meta{display:grid;gap:6px;padding:9px 0;font-size:13px}.mars-meta span{display:block;color:#a3b5d0;font-size:11px}.mars-badge{font-size:11px;color:#e3b080}.mars-help{font-size:12px;color:#a3b5d0}.mars-panel-actions{display:flex;gap:6px;flex-wrap:wrap}.mars-panel-actions button{font-size:13px;padding:8px 10px}.mars-landing #sim{animation:mars-arrive .9s ease-out}@media(prefers-reduced-motion:reduce){.mars-landing,.mars-landing #sim{animation:none}}@media(max-width:720px){#marsStageControls button{font-size:12px}.mars-swatch{height:100px}}
+[hidden]{display:none!important}body.mars-immersive{overflow:hidden}body.mars-immersive header,body.mars-immersive aside{display:none}body.mars-immersive main{display:block;max-width:none;padding:8px;position:fixed;inset:0;z-index:30;background:#080e1c;overflow:auto}body.mars-immersive main>section>.bar{display:none}body.mars-immersive .stage{height:calc(100dvh - 128px);min-height:245px;border-radius:12px}body.mars-immersive .bottom{margin-top:5px}body.mars-immersive #status{margin:6px 0;min-height:20px}body.mars-immersive #marsStageControls{margin-top:5px}body.mars-immersive .bar button,body.mars-immersive .bottom button,body.mars-immersive #marsStageControls button{font-size:12px;padding:6px 9px}@media(max-width:600px){body.mars-immersive .stage{height:calc(100dvh - 192px)}}.mars-landing{animation:mars-arrive .9s ease-out}@keyframes mars-arrive{0%{filter:brightness(.22) saturate(.75);transform:scale(.985)}35%{filter:brightness(1.35) saturate(.82)}100%{filter:brightness(1);transform:scale(1)}}#marsAnnotations{position:absolute;inset:0;pointer-events:none}.mars-tag{position:absolute;right:14px;width:106px;z-index:4;color:#f4ddc6;background:#111a27e8;border:1px solid #8d6c50;padding:6px 8px;font-size:12px;font-weight:700;pointer-events:auto;text-align:left;border-radius:7px}.mars-tag[aria-pressed=true]{color:#1c1e21;background:#ecc69a;border-color:#ecc69a}.mars-leader{position:absolute;height:1px;transform-origin:0 50%;background:#efd2b9;pointer-events:none;opacity:.8}.mars-dot{position:absolute;width:7px;height:7px;border:1px solid #fff4e4;border-radius:50%;background:#e9b989;transform:translate(-50%,-50%);pointer-events:none}@media(max-width:600px){.mars-tag{right:6px;width:77px;font-size:10px;padding:5px}}#cursor.grabbing{background:#97f6e44d;border-color:#e7fff7}#marsReticle{position:absolute;left:50%;top:50%;width:10px;height:10px;border:1px solid #ffffff88;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}#marsStageControls{display:flex;gap:6px;align-items:center;margin-top:9px;flex-wrap:wrap}#marsStageControls button{padding:8px 11px}.mars-meter{height:7px;background:#24354b;border-radius:999px;overflow:hidden;margin:10px 0}.mars-meter>span{display:block;height:100%;width:0;background:#e7a46e;transition:width .22s}.mars-sample-label{font-weight:700;color:#ffd6a7}.mars-swatch{height:132px;border-radius:10px;border:1px solid #4d5462;background-image:url('mars-v4/materials.webp');background-size:300% 100%;background-position:0 center;margin:10px 0}.mars-layer-choices{display:flex;gap:5px;flex-wrap:wrap}.mars-layer-choices button{font-size:13px;padding:7px 9px;border-left:4px solid var(--layer)}.mars-layer-name{font-size:20px;font-weight:750;margin-top:12px}.mars-meta{display:grid;gap:6px;padding:9px 0;font-size:13px}.mars-meta span{display:block;color:#a3b5d0;font-size:11px}.mars-badge{font-size:11px;color:#e3b080}.mars-help{font-size:12px;color:#a3b5d0}.mars-panel-actions{display:flex;gap:6px;flex-wrap:wrap}.mars-panel-actions button{font-size:13px;padding:8px 10px}.mars-landing #sim{animation:mars-arrive .9s ease-out}@media(prefers-reduced-motion:reduce){.mars-landing,.mars-landing #sim{animation:none}}@media(max-width:720px){#marsStageControls button{font-size:12px}.mars-swatch{height:100px}}
 </style>
 </head>
 <body>
@@ -20,7 +20,7 @@ a{color:#a5eadf}.stage{background:radial-gradient(ellipse at 50% 35%,#20334f,#06
 <div id="fallback" hidden>Bu cihazda 3D açılamadı. Etkileşimli 2D model gösteriliyor.</div>
 <div class="stage-label" id="stageLabel"></div><video id="cam" autoplay playsinline muted hidden></video><div id="cursor" hidden></div><div id="marsReticle" hidden aria-hidden="true"></div><div id="marsAnnotations" hidden aria-label="Katman etiketleri"></div>
 </div>
-<div id="marsStageControls" hidden><button id="marsLeft" aria-label="Sola bak">← Sola bak</button><button id="marsWalk">Bir adım at</button><button id="marsRight" aria-label="Sağa bak">Sağa bak →</button><span class="mars-help">Astronot bakışı · temsili arazi</span><div class="mars-panel-actions"><button id="marsPick">Toprak al</button><button id="marsCrumble">Ufala</button><button id="marsDrop">Bırak</button></div></div><div class="bottom"><button id="orbit" aria-pressed="true">Yörüngeden bak</button><button id="interior" aria-pressed="false">İç katmanlar</button><button id="surface" aria-pressed="false">Ortama yaklaş</button><button id="rings" hidden>Satürn halkaları</button><button id="reset">Sıfırla</button><button id="minus" aria-label="Uzaklaştır">−</button><button id="plus" aria-label="Yakınlaştır">+</button></div>
+<div id="marsStageControls" hidden><button id="marsLeft" aria-label="Sola bak">← Sola bak</button><button id="marsWalk">Bir adım at</button><button id="marsBack" hidden>Geri adım</button><button id="marsRight" aria-label="Sağa bak">Sağa bak →</button><button id="marsWorld" aria-pressed="false">3B yürüyüş</button><button id="marsFullscreen" aria-pressed="false">Geniş ekran</button><button id="marsCamera" aria-pressed="false">El takibi</button><span class="mars-help" id="marsMiniSample" role="status">Örnek yok</span><span class="mars-help" id="marsWorldHelp" hidden>Üst alanda sürükle veya açık el ile bak · iki açık eli yukarıda tutarak ilerle.</span><span class="mars-help">Temsili Mars arazisi</span><div class="mars-panel-actions"><button id="marsPick">Toprak al</button><button id="marsCrumble">Ufala</button><button id="marsDrop">Bırak</button></div></div><div class="bottom"><button id="orbit" aria-pressed="true">Yörüngeden bak</button><button id="interior" aria-pressed="false">İç katmanlar</button><button id="surface" aria-pressed="false">Ortama yaklaş</button><button id="rings" hidden>Satürn halkaları</button><button id="reset">Sıfırla</button><button id="minus" aria-label="Uzaklaştır">−</button><button id="plus" aria-label="Yakınlaştır">+</button></div>
 <div id="status" class="status" role="status">Dokunarak veya fareyle de deney yapabilirsin.</div>
 </section>
 <aside><div class="panel" id="marsPanel" hidden>
@@ -210,7 +210,7 @@ if (typeof Image !== 'undefined') {
   function setText(el,t){if(el.textContent!==t)el.textContent=t}
   function updateSample(){
     if(!marsSurface())return;
-    const st=v4.sample>0?Math.round(v4.sample*100)+'% örnek avuçta': 'Örnek yok';
+    const st=v4.sample>0?Math.round(v4.sample*100)+'% örnek avuçta': 'Örnek yok';setText($('marsMiniSample'),st);
     setText($('marsSample'),st);$('marsProgress').style.width=Math.round(v4.sample*100)+'%';
     $('marsPick').disabled=v4.sample>0;$('marsCrumble').disabled=v4.sample<=0;$('marsDrop').disabled=v4.sample<=0;
     const instr=v4.sample>0?'Avucundaki regoliti baş ve işaret parmağınla ufala. İkinci elini yaklaştırabilir veya yeniden kıstırabilirsin.':'Elini zeminin alt bölümüne uzat, baş ve işaret parmağını birleştir, yukarı kaldır.';
@@ -342,7 +342,7 @@ if (typeof Image !== 'undefined') {
     const scale=1.08+v4.step*.035+(now-v4.arrival<850?Math.max(0,1-(now-v4.arrival)/850)*.12:0);
     let sw=im.naturalWidth/scale,sh=sw/aspect;if(sh>im.naturalHeight/scale){sh=im.naturalHeight/scale;sw=sh*aspect}
     const sx=clamp((im.naturalWidth-sw)/2+v4.pan*(im.naturalWidth-sw)*2,0,im.naturalWidth-sw),sy=clamp((im.naturalHeight-sh)*.62+motion*8,0,im.naturalHeight-sh);
-    ctx.drawImage(im,sx,sy,sw,sh,0,0,width,height);
+    if(world.enabled&&world.scene){renderMarsWorld(dt);ctx.clearRect(0,0,width,height)}else ctx.drawImage(im,sx,sy,sw,sh,0,0,width,height);
     // World-space dust is visible in front of the features, and deposited fragments drop toward the ground.
     for(const p of particles){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=dt*.11;p.vx*=Math.exp(-dt*1.1);p.life-=dt;if(p.life>0){const r=p.size*5.2,g=ctx.createRadialGradient(p.x*width,p.y*height,0,p.x*width,p.y*height,r);g.addColorStop(0,'rgba(198,125,75,'+clamp(p.life*.3,0,.42)+')');g.addColorStop(1,'rgba(198,125,75,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(p.x*width,p.y*height,r,0,7);ctx.fill()}}
     particles=particles.filter(p=>p.life>0&&p.y<1.2);
@@ -358,7 +358,7 @@ if (typeof Image !== 'undefined') {
     v4.dust=v4.dust.filter(p=>p.life>0&&p.y<1.10);
     const visor=ctx.createRadialGradient(width*.5,height*.48,unit*.32,width*.5,height*.5,Math.max(width,height)*.74);visor.addColorStop(0,'rgba(0,0,0,0)');visor.addColorStop(1,'rgba(19,12,15,.48)');ctx.fillStyle=visor;ctx.fillRect(0,0,width,height);
     activity*=Math.exp(-dt*.65);$('metric').textContent=String(particles.length+v4.dust.length);
-    if(v4.entryImage){const progress=clamp((now-v4.arrival)/950,0,1);if(progress<1){const p=progress*progress*(3-2*progress),z=1+p*1.10;ctx.save();ctx.globalAlpha=1-p;ctx.drawImage(v4.entryImage,width*(1-z)/2,height*(1-z)/2,width*z,height*z);ctx.restore()}else v4.entryImage=null;}
+    if(v4.entryImage&&!world.enabled){const progress=clamp((now-v4.arrival)/950,0,1);if(progress<1){const p=progress*progress*(3-2*progress),z=1+p*1.10;ctx.save();ctx.globalAlpha=1-p;ctx.drawImage(v4.entryImage,width*(1-z)/2,height*(1-z)/2,width*z,height*z);ctx.restore()}else v4.entryImage=null;}
 
   };
   // Adaptive hand smoothing and hysteresis. Stable hand identities by nearest position; pinch is deliberately latched.
@@ -426,6 +426,110 @@ if (typeof Image !== 'undefined') {
     }}
   };
   window.marsXR={state:()=>({sample:v4.sample,layer:v4.layer,dust:v4.dust.length,pose:v4.pose,hand:{...v4.hand}}),gesture:applyLandmarks};
+  // Geometry-based first-person Mars mode. Panorama remains an accessible visual alternative.
+  const world={scene:null,camera:null,ground:null,rock:null,enabled:false,request:false,x:0,z:7,tx:0,tz:7,yaw:0,tyaw:0,pitch:-.16,tpitch:-.16,steps:0,patches:[],pickupHits:0,lastLook:0,textureReady:false,debris:[],debrisMesh:null,immersive:false};
+  const worldButton=$('marsWorld'), fullButton=$('marsFullscreen');
+  function terrainHeight(x,z){
+    const d=Math.hypot(x,z+4),outer=clamp((d-11)/27,0,1);
+    return .16*Math.sin(x*.41)*Math.cos(z*.33)+.075*Math.sin(x*1.9+z*.6)+.045*Math.sin(z*2.7+x*.4)+outer*(1.25+2.3*Math.sin(x*.076+z*.041)*Math.sin(z*.092)-.55*Math.cos(x*.18-z*.1));
+  }
+  function buildMarsWorld(){
+    if(world.scene||!glOK)return Boolean(world.scene);
+    try{
+      const s=new THREE.Scene();s.background=new THREE.Color(0xdca288);s.fog=new THREE.FogExp2(0xd59a80,.024);
+      const c=new THREE.PerspectiveCamera(67,width/height,.055,180);
+      const hemi=new THREE.HemisphereLight(0xffeadf,0x947562,1.12);s.add(hemi);const sun=new THREE.DirectionalLight(0xffe1c3,1.24);sun.position.set(-18,23,-16);s.add(sun);
+      // A smooth sky dome, physically approximate dusty daylight.
+      const sky=new THREE.Mesh(new THREE.SphereGeometry(140,32,20),new THREE.ShaderMaterial({side:THREE.BackSide,depthWrite:false,uniforms:{},vertexShader:'varying vec3 vP;void main(){vP=position;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.0);}',fragmentShader:'varying vec3 vP;void main(){vec3 d=normalize(vP);float h=clamp(d.y,0.0,1.0);vec3 col=mix(vec3(.90,.66,.54),vec3(.63,.32,.23),pow(h,.67));float sun=pow(max(dot(d,normalize(vec3(-.6,.55,-.5))),0.0),350.0);gl_FragColor=vec4(col+vec3(.7,.45,.24)*sun,1.0);}'}));s.add(sky);
+      const geo=new THREE.PlaneGeometry(116,116,162,162);geo.rotateX(-Math.PI/2);const a=geo.attributes.position;for(let i=0;i<a.count;i++)a.setY(i,terrainHeight(a.getX(i),a.getZ(i)));geo.computeVertexNormals();
+      const tex=new THREE.TextureLoader().load('mars-v4/regolith.webp',t=>{t.encoding=THREE.sRGBEncoding;t.wrapS=t.wrapT=THREE.RepeatWrapping;t.repeat.set(32,32);t.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());t.needsUpdate=true;world.textureReady=true;},undefined,()=>{world.textureReady=false;});
+      tex.encoding=THREE.sRGBEncoding;tex.wrapS=tex.wrapT=THREE.RepeatWrapping;tex.repeat.set(32,32);
+      const ground=new THREE.Mesh(geo,new THREE.MeshStandardMaterial({color:0xe8d5c7,map:tex,bumpMap:tex,bumpScale:.055,roughness:.98,metalness:0}));s.add(ground);
+      // Many irregular rocks, one instanced draw call, with a separate low-cost soft contact-shadow mesh.
+      const rngRock=rng(30112),rockGeo=new THREE.IcosahedronGeometry(1,2);const rp=rockGeo.attributes.position;
+      for(let i=0;i<rp.count;i++){const x=rp.getX(i),y=rp.getY(i),z=rp.getZ(i);const q=.82+.17*Math.sin(x*7+y*4+z*6)+.10*Math.sin(z*13-x*9);rp.setXYZ(i,x*q,y*q,z*q)}rockGeo.computeVertexNormals();const rn=rockGeo.attributes.normal,avg=new Map();for(let i=0;i<rp.count;i++){const k=[rp.getX(i),rp.getY(i),rp.getZ(i)].map(x=>Math.round(x*10000)).join(',');const v=avg.get(k)||new THREE.Vector3();v.add(new THREE.Vector3(rn.getX(i),rn.getY(i),rn.getZ(i)));avg.set(k,v)}for(let i=0;i<rp.count;i++){const k=[rp.getX(i),rp.getY(i),rp.getZ(i)].map(x=>Math.round(x*10000)).join(',');const v=avg.get(k).clone().normalize();rn.setXYZ(i,v.x,v.y,v.z)}rn.needsUpdate=true;
+      const rockMat=new THREE.MeshStandardMaterial({color:0x998274,map:textureSlice(0),roughness:.93,bumpScale:.08,flatShading:false});
+      const count=440;const rocks=new THREE.InstancedMesh(rockGeo,rockMat,count),shadeCanvas=document.createElement('canvas');shadeCanvas.width=64;shadeCanvas.height=64;const sh=shadeCanvas.getContext('2d'),g=sh.createRadialGradient(32,32,2,32,32,32);g.addColorStop(0,'rgba(30,13,6,.50)');g.addColorStop(.5,'rgba(30,13,6,.24)');g.addColorStop(1,'rgba(30,13,6,0)');sh.fillStyle=g;sh.fillRect(0,0,64,64);
+      const shadowTex=new THREE.CanvasTexture(shadeCanvas);const shadowMat=new THREE.MeshBasicMaterial({map:shadowTex,transparent:true,depthWrite:false,opacity:.78,side:THREE.DoubleSide});const shadows=new THREE.InstancedMesh(new THREE.PlaneGeometry(2,2),shadowMat,count);const obj=new THREE.Object3D(),co=new THREE.Color();
+      for(let i=0;i<count;i++){let x=(rngRock()-.5)*103,z=(rngRock()-.5)*103;if(Math.hypot(x,z-world.z)<1.1)x+=3;const r=.065+Math.pow(rngRock(),5)*1.32,sy=.22+rngRock()*.57;
+        obj.position.set(x,terrainHeight(x,z)+r*sy*.33,z);obj.rotation.set(rngRock()*.4,rngRock()*Math.PI*2,rngRock()*.42);obj.scale.set(r*(.8+rngRock()*.6),r*sy,r*(.65+rngRock()*.8));obj.updateMatrix();rocks.setMatrixAt(i,obj.matrix);co.setHSL(.055+rngRock()*.045,.18+rngRock()*.29,.25+rngRock()*.26);rocks.setColorAt(i,co);
+        obj.position.set(x+r*.14,terrainHeight(x,z)+.028,z+r*.12);obj.rotation.set(-Math.PI/2,0,0);obj.scale.set(r*1.12,r*.74,1);obj.updateMatrix();shadows.setMatrixAt(i,obj.matrix);
+      }
+      rocks.instanceMatrix.needsUpdate=true;shadows.instanceMatrix.needsUpdate=true;s.add(shadows,rocks);
+      // Low silhouettes in distance provide parallax while walking, not a static photo.
+      const hillMat=new THREE.MeshStandardMaterial({map:tex,color:0xa97961,roughness:1});for(let i=0;i<13;i++){const theta=(i/13)*Math.PI*2,rr=47+rngRock()*7;const hill=new THREE.Mesh(new THREE.IcosahedronGeometry(1,2),hillMat);hill.position.set(Math.cos(theta)*rr,terrainHeight(Math.cos(theta)*rr,Math.sin(theta)*rr)-1,Math.sin(theta)*rr);hill.scale.set(6+rngRock()*9,1.7+rngRock()*4.1,5+rngRock()*8);hill.rotation.y=rngRock()*Math.PI;s.add(hill)}
+      const debrisMesh=new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1,0),new THREE.MeshStandardMaterial({color:0x9b6244,roughness:1}),96);debrisMesh.count=0;s.add(debrisMesh);
+      world.scene=s;world.camera=c;world.ground=ground;world.rock=rocks;world.debrisMesh=debrisMesh;world.sky=sky;return true;
+    }catch(error){console.warn('Mars 3D terrain fallback',error.message);return false}
+  }
+  function syncWorldButton(){
+    worldButton.setAttribute('aria-pressed',String(world.enabled));worldButton.textContent=world.enabled?'Sinematik görünüm':'3B yürüyüş';
+    worldButton.disabled=!glOK;
+    $('marsBack').hidden=!world.enabled;$('marsWorldHelp').hidden=!world.enabled;
+    $('marsStageControls').classList.toggle('world-mode',world.enabled);
+  }
+  function toggleMarsWorld(force){
+    if(!marsSurface())return;
+    const on=typeof force==='boolean'?force:!world.enabled;
+    world.enabled=on&&buildMarsWorld();world.request=world.enabled;if(glOK){renderer.setPixelRatio(Math.min(devicePixelRatio,world.enabled&&width<800?1.2:1.6));renderer.setSize(width,height,false);}$('gl').hidden=!world.enabled;$('sim').hidden=false;
+    if(world.enabled){$('stageLabel').textContent='MARS / 3B ARAZİ';$('status').textContent='Gerçek zamanlı 3B model: üst kısımda elini açık tutarak bakışını değiştir, ileri/geri düğmeleriyle yürü. Alt kısımdan örnek al.';}
+    else {$('stageLabel').textContent='MARS / YÜZEY KEŞFİ';$('status').textContent='Sinematik yüzey görünümü.'}
+    syncWorldButton();
+  }
+  worldButton.onclick=()=>toggleMarsWorld();
+  function resetWorldSession(){
+    world.x=world.tx=0;world.z=world.tz=7;world.yaw=world.tyaw=0;world.pitch=world.tpitch=-.16;world.steps=0;world.pickupHits=0;
+    for(const p of world.patches){world.scene?.remove(p);p.geometry.dispose();p.material.dispose()}world.patches=[];world.debris=[];if(world.debrisMesh)world.debrisMesh.count=0;
+  }
+  const priorSetMode=setMode;
+  setMode=function(m){const was=world.enabled;world.enabled=false;priorSetMode(m);if(marsSurface()){resetWorldSession();syncWorldButton();if(world.request&&was)toggleMarsWorld(true)}else{world.request=false;fullScreenMars(false)}};
+  const priorLeft=$('marsLeft').onclick,priorRight=$('marsRight').onclick,priorWalk=$('marsWalk').onclick;
+  function turnMars(delta){world.tyaw+=delta}
+  function walkMars(direction){
+    if(!world.enabled)return;const nextX=world.tx-Math.sin(world.tyaw)*direction*.9,nextZ=world.tz-Math.cos(world.tyaw)*direction*.9;
+    world.tx=clamp(nextX,-35,35);world.tz=clamp(nextZ,-35,35);world.steps++;v4.stride=1;setText($('status'),direction>0?'3B arazide ileri yürüdün.':'3B arazide geri adım attın.');
+  }
+  $('marsLeft').onclick=()=>world.enabled?turnMars(.24):priorLeft();
+  $('marsRight').onclick=()=>world.enabled?turnMars(-.24):priorRight();
+  $('marsWalk').onclick=()=>world.enabled?walkMars(1):priorWalk();
+  $('marsBack').onclick=()=>walkMars(-1);
+  // A deliberate world-point sample: ground raycast leaves a persistent disturbed patch and ballistic debris.
+  function worldDisturb(x,y){
+    if(!world.enabled||!world.ground||!world.camera)return;
+    const caster=new THREE.Raycaster();caster.setFromCamera(new THREE.Vector2(x*2-1,1-y*2),world.camera);const hit=caster.intersectObject(world.ground,false)[0];
+    if(!hit||hit.distance>13)return;const pos=hit.point,patch=new THREE.Mesh(new THREE.CircleGeometry(.15,22),new THREE.MeshBasicMaterial({color:0x69402a,transparent:true,opacity:.48,depthWrite:false,side:THREE.DoubleSide}));
+    patch.rotation.x=-Math.PI/2;patch.position.set(pos.x,pos.y+.035,pos.z);world.scene.add(patch);world.patches.push(patch);world.pickupHits++;
+    if(world.patches.length>24){const old=world.patches.shift();world.scene.remove(old);old.geometry.dispose();old.material.dispose()}
+    for(let i=0;i<45;i++){if(world.debris.length>=96)world.debris.shift();world.debris.push({x:pos.x+(random()-.5)*.2,y:pos.y+.05,z:pos.z+(random()-.5)*.2,vx:(random()-.5)*.7,vy:.22+random()*.9,vz:(random()-.5)*.7,size:.007+random()*.025})}
+  }
+  const priorPickSample=pickSample;
+  pickSample=function(x=.65,y=.76){if(v4.sample===0)worldDisturb(x,y);priorPickSample(x,y)};
+  $('marsPick').onclick=()=>pickSample(.68,.75);
+  function renderMarsWorld(dt){
+    if(!world.enabled||!world.scene)return;
+    const alpha=1-Math.exp(-dt*9),turn=1-Math.exp(-dt*12);world.x+=(world.tx-world.x)*alpha;world.z+=(world.tz-world.z)*alpha;world.yaw+=(world.tyaw-world.yaw)*turn;world.pitch+=(world.tpitch-world.pitch)*turn;
+    const bob=window.matchMedia('(prefers-reduced-motion: reduce)').matches?0:Math.sin(v4.stride*Math.PI*4)*v4.stride*.055;
+    const cam=world.camera;cam.position.set(world.x,terrainHeight(world.x,world.z)+1.67+bob,world.z);cam.rotation.order='YXZ';cam.rotation.set(world.pitch,world.yaw,0);cam.aspect=width/height;cam.updateProjectionMatrix();world.sky.position.copy(cam.position);
+    const tmp=new THREE.Object3D();for(const p of world.debris){p.x+=p.vx*dt;p.z+=p.vz*dt;p.y+=p.vy*dt;p.vy-=3.71*dt}
+    world.debris=world.debris.filter(p=>p.y>terrainHeight(p.x,p.z)+.008);world.debrisMesh.count=world.debris.length;world.debris.forEach((p,i)=>{tmp.position.set(p.x,p.y,p.z);tmp.scale.setScalar(p.size);tmp.rotation.set(i,i*.32,i*.56);tmp.updateMatrix();world.debrisMesh.setMatrixAt(i,tmp.matrix)});world.debrisMesh.instanceMatrix.needsUpdate=true;
+    renderer.render(world.scene,cam);
+  }
+  // Photo-based view remains available but the 3D mode draws geometry and a transparent first-person HUD.
+  let lookPointer=null;
+  stage.addEventListener('pointerdown',e=>{if(marsSurface()&&world.enabled&&e.target===sim&&point(e).y<.49&&!v4.sample){lookPointer={id:e.pointerId,x:e.clientX,y:e.clientY};v4.activePointer=null;v4.pinch=false}});
+  stage.addEventListener('pointermove',e=>{if(lookPointer?.id!==e.pointerId||!world.enabled)return;world.tyaw+=(e.clientX-lookPointer.x)*.004;world.tpitch=clamp(world.tpitch+(e.clientY-lookPointer.y)*.003,-.7,.24);lookPointer.x=e.clientX;lookPointer.y=e.clientY});
+  for(const ev of ['pointerup','pointercancel'])stage.addEventListener(ev,()=>{lookPointer=null});
+  const priorLandmarks=applyLandmarks;let walkHold=0,walkLatched=false;
+  applyLandmarks=function(l,now){priorLandmarks(l,now);if(world.enabled&&marsSurface()){const twoRaised=handStates.length===2&&handStates.every(h=>!h.pinch&&h.y<.36)&&!v4.sample;if(twoRaised){if(!walkHold)walkHold=now;if(now-walkHold>440&&!walkLatched){walkMars(1);walkLatched=true}}else{walkHold=0;walkLatched=false}}if(world.enabled&&marsSurface()&&l.length&&handStates.length===1&&!handStates[0].pinch&&!v4.sample&&handStates[0].y<.42){const h=handStates[0],x=h.x-.5,y=h.y-.25;if(Math.abs(x)>.13)world.tyaw+=clamp(x,-.4,.4)*.028;if(Math.abs(y)>.10)world.tpitch=clamp(world.tpitch+(y>0?-.004:.004),-.55,.2);}};
+  function fullScreenMars(on){
+    world.immersive=!!on&&marsSurface();document.body.classList.toggle('mars-immersive',world.immersive);fullButton.setAttribute('aria-pressed',String(world.immersive));fullButton.textContent=world.immersive?'Görünümü kapat':'Geniş ekran';if(!world.immersive)document.body.classList.remove('mars-immersive');resize();
+  }
+  fullButton.onclick=()=>fullScreenMars(!world.immersive);$('marsCamera').onclick=()=>stream||cameraStarting?stopCamera():startCamera();const prevFrame=frame;frame=function(now){prevFrame(now);if(marsSurface()){const b=$('marsCamera'),on=Boolean(stream||cameraStarting);setText(b,cameraStarting?'Kamera hazırlanıyor':on?'Kamerayı kapat':'El takibi');b.setAttribute('aria-pressed',String(on));}};
+  window.addEventListener('keydown',e=>{if(!marsSurface()||e.target.tagName==='INPUT'||e.target.tagName==='BUTTON')return;if(e.key==='Escape'&&world.immersive){fullScreenMars(false);return}if(!world.enabled)return;const keys={'ArrowUp':()=>walkMars(1),'ArrowDown':()=>walkMars(-1),'ArrowLeft':()=>turnMars(.18),'ArrowRight':()=>turnMars(-.18)};if(keys[e.key]){e.preventDefault();keys[e.key]()}});
+  const previousMarsState=window.marsXR.state;
+  window.marsXR.state=()=>({...previousMarsState(),world:world.enabled,position:[world.x,world.z],target:[world.tx,world.tz],yaw:world.yaw,steps:world.steps,pickupHits:world.pickupHits,textureReady:world.textureReady,immersive:world.immersive});
+  window.marsXR.gesture=applyLandmarks;
+
 }
 
 init3d();choose('earth');resize();requestAnimationFrame(frame);post({type:'ready'});
