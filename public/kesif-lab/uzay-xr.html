@@ -6,6 +6,8 @@
 <style>
 *{box-sizing:border-box}body{margin:0;background:#080e1c;color:#e9f1ff;font:15px system-ui,sans-serif}button{font:inherit;color:inherit;background:#17253c;border:1px solid #324461;border-radius:12px;padding:10px 14px;cursor:pointer}button:hover,button:focus-visible{border-color:#7ce6e4}button[aria-pressed=true],button.primary{background:#8be9d8;color:#092625;border-color:#8be9d8;font-weight:700}button:disabled{opacity:.55;cursor:not-allowed}header{display:flex;justify-content:space-between;align-items:center;padding:18px 24px;gap:16px;border-bottom:1px solid #25334c}header h1{font-size:20px;margin:3px 0 0}header small{color:#91d9da;font-weight:700;letter-spacing:1.5px}main{max-width:1450px;margin:auto;padding:18px 24px;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:14px}.bar{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:12px}.stage{height:clamp(330px,66vh,670px);position:relative;overflow:hidden;border:1px solid #34445f;border-radius:18px;background:radial-gradient(ellipse,#182743,#070c19 70%);touch-action:none}canvas#gl,canvas#sim{width:100%;height:100%;display:block;position:absolute;inset:0}#sim[hidden],#gl[hidden],video[hidden],#cursor[hidden],#fallback[hidden]{display:none}#cam{position:absolute;right:12px;top:12px;width:120px;max-width:30%;border:1px solid #8be9d8;border-radius:10px;transform:scaleX(-1);opacity:.85;pointer-events:none}#cursor{position:absolute;width:26px;height:26px;border:2px solid #a5ffef;border-radius:50%;box-shadow:0 0 0 4px #a5ffef30;pointer-events:none;transform:translate(-50%,-50%)}.stage-label{position:absolute;top:15px;left:16px;pointer-events:none;color:#b5c9e8;font-weight:650;text-shadow:0 1px 4px #000}.bottom{display:flex;gap:7px;flex-wrap:wrap;margin-top:12px}.panel{border:1px solid #273954;border-radius:16px;padding:17px;background:#101a2b;margin-bottom:12px}.panel h2{font-size:22px;margin:0 0 7px}.panel h3{margin:0 0 10px;font-size:14px;color:#9bd9d9}.panel p{line-height:1.55;margin:8px 0;color:#c5d2e6}.panel ol{padding-left:19px;line-height:1.8;margin:7px 0}.muted{font-size:12px;color:#a3b5d0;line-height:1.55}.status{font-size:12px;color:#a5eadf;min-height:34px;margin:10px 0}.stat{font-size:26px;font-weight:800;color:#b3f9ea}.safety{color:#97abc9;font-size:12px}label{display:block;color:#c5d2e6;font-size:13px;margin:12px 0 4px}input[type=range]{width:100%;accent-color:#91e9d7}#fallback{position:absolute;inset:25%;display:grid;place-items:center;text-align:center;color:#d4e1ef} @media(max-width:720px){header{padding:12px;align-items:flex-start}header h1{font-size:17px}main{display:block;padding:10px}.stage{height:52vh;min-height:280px}.bar button,.bottom button{font-size:12px;padding:8px 10px}.panel{margin-top:12px}#cam{width:90px}}
 a{color:#a5eadf}.stage{background:radial-gradient(ellipse at 50% 35%,#20334f,#060a13 74%)}.panel{box-shadow:0 8px 30px #0003}.bar button[aria-pressed=true]{box-shadow:0 0 12px #8be9d83b}.stage-label{background:#0b1528b3;padding:6px 9px;border-radius:8px}.stage.entering{animation:entry .55s ease-out}@keyframes entry{0%{filter:brightness(.42)}100%{filter:brightness(1)}}@media(prefers-reduced-motion:reduce){.stage.entering{animation:none}}
+
+[hidden]{display:none!important}.mars-landing{animation:mars-arrive .9s ease-out}@keyframes mars-arrive{0%{filter:brightness(.22) saturate(.75);transform:scale(.985)}35%{filter:brightness(1.35) saturate(.82)}100%{filter:brightness(1);transform:scale(1)}}#marsAnnotations{position:absolute;inset:0;pointer-events:none}.mars-tag{position:absolute;right:14px;width:106px;z-index:4;color:#f4ddc6;background:#111a27e8;border:1px solid #8d6c50;padding:6px 8px;font-size:12px;font-weight:700;pointer-events:auto;text-align:left;border-radius:7px}.mars-tag[aria-pressed=true]{color:#1c1e21;background:#ecc69a;border-color:#ecc69a}.mars-leader{position:absolute;height:1px;transform-origin:0 50%;background:#efd2b9;pointer-events:none;opacity:.8}.mars-dot{position:absolute;width:7px;height:7px;border:1px solid #fff4e4;border-radius:50%;background:#e9b989;transform:translate(-50%,-50%);pointer-events:none}@media(max-width:600px){.mars-tag{right:6px;width:77px;font-size:10px;padding:5px}}#cursor.grabbing{background:#97f6e44d;border-color:#e7fff7}#marsReticle{position:absolute;left:50%;top:50%;width:10px;height:10px;border:1px solid #ffffff88;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none}#marsStageControls{display:flex;gap:6px;align-items:center;margin-top:9px;flex-wrap:wrap}#marsStageControls button{padding:8px 11px}.mars-meter{height:7px;background:#24354b;border-radius:999px;overflow:hidden;margin:10px 0}.mars-meter>span{display:block;height:100%;width:0;background:#e7a46e;transition:width .22s}.mars-sample-label{font-weight:700;color:#ffd6a7}.mars-swatch{height:132px;border-radius:10px;border:1px solid #4d5462;background-image:url('mars-v4/materials.webp');background-size:300% 100%;background-position:0 center;margin:10px 0}.mars-layer-choices{display:flex;gap:5px;flex-wrap:wrap}.mars-layer-choices button{font-size:13px;padding:7px 9px;border-left:4px solid var(--layer)}.mars-layer-name{font-size:20px;font-weight:750;margin-top:12px}.mars-meta{display:grid;gap:6px;padding:9px 0;font-size:13px}.mars-meta span{display:block;color:#a3b5d0;font-size:11px}.mars-badge{font-size:11px;color:#e3b080}.mars-help{font-size:12px;color:#a3b5d0}.mars-panel-actions{display:flex;gap:6px;flex-wrap:wrap}.mars-panel-actions button{font-size:13px;padding:8px 10px}.mars-landing #sim{animation:mars-arrive .9s ease-out}@media(prefers-reduced-motion:reduce){.mars-landing,.mars-landing #sim{animation:none}}@media(max-width:720px){#marsStageControls button{font-size:12px}.mars-swatch{height:100px}}
 </style>
 </head>
 <body>
@@ -16,12 +18,14 @@ a{color:#a5eadf}.stage{background:radial-gradient(ellipse at 50% 35%,#20334f,#06
 <div class="stage" id="stage">
 <canvas id="gl" aria-label="Döndürülebilir 3D gök cismi"></canvas><canvas id="sim" hidden aria-label="Etkileşimli ortam simülasyonu"></canvas>
 <div id="fallback" hidden>Bu cihazda 3D açılamadı. Etkileşimli 2D model gösteriliyor.</div>
-<div class="stage-label" id="stageLabel"></div><video id="cam" autoplay playsinline muted hidden></video><div id="cursor" hidden></div>
+<div class="stage-label" id="stageLabel"></div><video id="cam" autoplay playsinline muted hidden></video><div id="cursor" hidden></div><div id="marsReticle" hidden aria-hidden="true"></div><div id="marsAnnotations" hidden aria-label="Katman etiketleri"></div>
 </div>
-<div class="bottom"><button id="orbit" aria-pressed="true">Yörüngeden bak</button><button id="interior" aria-pressed="false">İç katmanlar</button><button id="surface" aria-pressed="false">Ortama yaklaş</button><button id="rings" hidden>Satürn halkaları</button><button id="reset">Sıfırla</button><button id="minus" aria-label="Uzaklaştır">−</button><button id="plus" aria-label="Yakınlaştır">+</button></div>
+<div id="marsStageControls" hidden><button id="marsLeft" aria-label="Sola bak">← Sola bak</button><button id="marsWalk">Bir adım at</button><button id="marsRight" aria-label="Sağa bak">Sağa bak →</button><span class="mars-help">Astronot bakışı · temsili arazi</span><div class="mars-panel-actions"><button id="marsPick">Toprak al</button><button id="marsCrumble">Ufala</button><button id="marsDrop">Bırak</button></div></div><div class="bottom"><button id="orbit" aria-pressed="true">Yörüngeden bak</button><button id="interior" aria-pressed="false">İç katmanlar</button><button id="surface" aria-pressed="false">Ortama yaklaş</button><button id="rings" hidden>Satürn halkaları</button><button id="reset">Sıfırla</button><button id="minus" aria-label="Uzaklaştır">−</button><button id="plus" aria-label="Yakınlaştır">+</button></div>
 <div id="status" class="status" role="status">Dokunarak veya fareyle de deney yapabilirsin.</div>
 </section>
-<aside>
+<aside><div class="panel" id="marsPanel" hidden>
+<div id="marsControls" hidden><h3>REGOLİT DENEYİ</h3><p id="marsInstruction"></p><div class="mars-sample-label" id="marsSample"></div><div class="mars-meter"><span id="marsProgress"></span></div><p class="muted">Kamera yoksa ekrana dokun veya düğmeleri kullan. İşaret parmağını alçaktan yukarı taşı; avuçta örnek varken yeniden kıstır.</p><p class="muted">Mars’ta solunum için koruyucu giysi gerekir. Görseller eğitim amaçlı üretilmiş temsili manzaradır; gerçek konum görüntüsü değildir.</p></div>
+<div id="marsLayers" hidden><h3>MARS’IN İÇ YAPISI</h3><div id="marsLayerChoices" class="mars-layer-choices"></div><div class="mars-layer-name" id="marsLayerName"></div><div id="marsMaterialImage" class="mars-swatch" role="img"></div><div class="mars-meta"><div><span>İçerik</span><strong id="marsMaterial"></strong></div><div><span>Fiziksel hâl</span><strong id="marsState"></strong></div></div><p id="marsLayerDesc"></p><p class="muted" id="marsLayerDetail"></p><p class="muted">Katman dokuları temsili; ince kabuk görünürlük için abartılmıştır. <a href="https://science.nasa.gov/mars/facts/" target="_blank" rel="noopener">NASA: Mars bilgileri</a> · <a href="https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/m/mars_insight_landing_presskit.pdf" target="_blank" rel="noopener">NASA InSight</a></p></div></div>
 <div class="panel"><h3>GÖZLEM</h3><h2 id="name"></h2><p id="description"></p><div id="layers" class="muted"></div><div id="dataSource" class="muted">Gezegen haritaları: <a href="https://edu.solarsystemscope.com/textures/" target="_blank" rel="noopener noreferrer">Solar System Scope</a> · <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a></div></div>
 <div class="panel"><h3>NİBİRU HOCA</h3><p id="guideText"></p><button id="guideSpeak">Rehberi dinle</button><p class="muted" id="voiceStatus" role="status"></p></div><div class="panel"><h3>EL KONTROLÜ</h3><ol><li>Baş ve işaret parmağını birleştirip sürükle: döndür.</li><li>İki elle kıstır, arayı aç/kapat: yakınlaş.</li><li>Ortam deneyinde işaret parmağını hareket ettir.</li></ol><p class="safety">Kamera isteğe bağlıdır. Görüntü kaydedilmez veya gönderilmez; el modeli cihazda çalışır. Kamerayı kapatarak devam edebilirsin.</p></div>
 <div class="panel" id="taskPanel" hidden><h3>KEŞİF GÖREVİ</h3><p id="taskPrompt"></p><p class="muted" id="taskHint"></p><div class="bar" id="taskChoices"></div><p id="taskFeedback" role="status"></p><button id="taskFinish" hidden>Görevleri bitir</button></div><div class="panel" id="experiment"><h3>ORTAM DENEYİ</h3><p id="experimentText"></p><label for="intensity">Etkileşim gücü (model birimi)</label><input id="intensity" type="range" min="1" max="5" value="3"><p class="muted" id="metricLabel">Ortam hareketi</p><div class="stat" id="metric">0</div><p class="muted">Görsel, basitleştirilmiş eğitim simülasyonu. Gerçek ölçüm veya ölçek değildir.</p></div>
@@ -51,7 +55,7 @@ const stage=$('stage'), sim=$('sim'), ctx=sim.getContext('2d'), video=$('cam');
 function rng(seed){let x=seed>>>0;return()=>((x=(Math.imul(1664525,x)+1013904223)>>>0)/4294967296)}
 const random=rng(192);
 const maps=new Map();
-function requestMap(key){if(typeof Image==='undefined'||maps.has(key))return;const img=new Image();maps.set(key,{img,ready:false});img.onload=()=>{maps.get(key).ready=true;if(selected===key){fallbackKey='';if(glOK&&['orbit','interior'].includes(mode))makeModel();}};img.onerror=()=>{maps.get(key).failed=true};img.src='textures/'+key+(['earth','neptune','saturn','uranus','venus'].includes(key)?'.png':'.jpg');}
+function requestMap(key){if(typeof Image==='undefined'||maps.has(key))return;const img=new Image();maps.set(key,{img,ready:false});img.onload=()=>{maps.get(key).ready=true;if(selected===key){fallbackKey='';if(glOK&&['orbit','interior'].includes(mode))makeModel();}};img.onerror=()=>{maps.get(key).failed=true};img.src=key==='mars'?'mars-v4/mars-2k.jpg':'textures/'+key+(['earth','neptune','saturn','uranus','venus'].includes(key)?'.png':'.jpg');}
 const diameters={sun:109.2,mercury:.383,venus:.949,earth:1,mars:.532,jupiter:11.21,saturn:9.45,uranus:4.01,neptune:3.88};
 let orbitClock=0,ringGrains=[];
 function texture(key){
@@ -95,7 +99,7 @@ function setMode(m){mode=m;reset();if(typeof stopGuide==='function'&&typeof guid
 function choose(id){if(!data[id])return;selected=id;requestMap(id);$('rings').hidden=id!=='saturn';for(const el of $('planets').children)el.setAttribute('aria-pressed',String(el.dataset.id===id));const d=data[id];$('name').textContent=d.name;$('description').textContent=d.desc;$('experimentText').textContent=d.experiment;$('metricLabel').textContent=d.type==='water'?'Dalga etkinliği (göreli)':d.type==='dust'?'Havalanan model parçacıkları':'Akış hareketi (göreli)';setMode('orbit')}
 for(const id of planetOrder){const d=data[id];const b=document.createElement('button');b.textContent=d.name;b.dataset.id=id;b.onclick=()=>choose(id);$('planets').append(b)}
 for(const m of ['orbit','interior','surface','rings'])$(m).onclick=()=>setMode(m);$('systemView').onclick=()=>setMode('system');$('compareView').onclick=()=>setMode('compare');$('reset').onclick=reset;
-function adjustZoom(mult){zoom=clamp(zoom*mult,.65,2.8);if(mode==='orbit'&&zoom>=2.65){setMode('surface');if(typeof stage.animate==='function'&&!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches)stage.animate([{opacity:.35},{opacity:1}],{duration:550});$('status').textContent='Ortama yaklaştın. Elini hareket ettirerek deneyi başlat.';}}
+function adjustZoom(mult){zoom=clamp(zoom*mult,.65,2.8);if(mode==='orbit'&&zoom>=(selected==='mars'?2.12:2.65)){setMode('surface');if(typeof stage.animate==='function'&&!window.matchMedia?.('(prefers-reduced-motion: reduce)').matches)stage.animate([{opacity:.35},{opacity:1}],{duration:550});$('status').textContent='Ortama yaklaştın. Elini hareket ettirerek deneyi başlat.';}}
 $('plus').onclick=()=>adjustZoom(1.18);$('minus').onclick=()=>adjustZoom(1/1.18);
 function disturb(x,y,dx,dy){const d=data[selected].type,power=Number($('intensity').value),speed=Math.min(2,Math.hypot(dx,dy)*45+.15); activity=Math.min(100,activity+speed*power*2);
  if(d==='water'){if(ripples.length>=24)ripples.shift();ripples.push({x,y,r:0,a:Math.min(1,.3+speed*power*.12)});}
@@ -136,9 +140,9 @@ async function startCamera(){
  const {FilesetResolver,HandLandmarker}=await import(base+'/vision_bundle.mjs');
  const vision=await FilesetResolver.forVisionTasks(base+'/wasm');
  if(id!==epoch)return;
- const mdl=await HandLandmarker.createFromOptions(vision,{baseOptions:{modelAssetPath:base===localBase?base+'/hand_landmarker.task':'https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task'},runningMode:'VIDEO',numHands:2,minHandDetectionConfidence:.55,minHandPresenceConfidence:.55,minTrackingConfidence:.55});
+ const mdl=await HandLandmarker.createFromOptions(vision,{baseOptions:{modelAssetPath:base===localBase?base+'/hand_landmarker.task':'https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task'},runningMode:'VIDEO',numHands:2,minHandDetectionConfidence:.60,minHandPresenceConfidence:.60,minTrackingConfidence:.60});
  if(id!==epoch){mdl.close();return}handModel=mdl;
- const s=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:'user',width:{ideal:480},height:{ideal:360}}});
+ const s=await navigator.mediaDevices.getUserMedia({audio:false,video:{facingMode:'user',width:{ideal:640},height:{ideal:480},frameRate:{ideal:30,max:30}}});
  if(id!==epoch){s.getTracks().forEach(t=>t.stop());return}stream=s;video.srcObject=s;video.hidden=false;await video.play();
  if(id!==epoch)return;
  $('cameraBtn').textContent='El takibini kapat';$('status').textContent='Elini kameraya göster. Kıstırıp sürükle.';
@@ -169,7 +173,7 @@ function drawOverview(dt){
  if(mode==='rings'){const center=Math.min(width,height)*.13;const g=ctx.createRadialGradient(cx-center*.3,cy-center*.4,0,cx,cy,center);g.addColorStop(0,'#f6dbad');g.addColorStop(1,'#6a503f');ctx.fillStyle=g;ctx.beginPath();ctx.arc(cx,cy,center,0,Math.PI*2);ctx.fill();for(const p of ringGrains){p.a+=dt*(.28-p.r*.3);p.offset+=p.v*dt;p.v*=Math.exp(-dt*5);p.offset*=Math.exp(-dt*.6);const x=cx+Math.cos(p.a)*(p.r+p.offset)*width,y=cy+Math.sin(p.a)*(p.r+p.offset)*height*.38;ctx.fillStyle='#eedcb0b0';ctx.beginPath();ctx.arc(x,y,1.3,0,Math.PI*2);ctx.fill()}activity*=Math.exp(-dt*.6);$('metric').textContent=String(Math.round(activity));return}
  const rad=Math.min(width*.46,height*.82);ctx.fillStyle='#ffe9a1';ctx.beginPath();ctx.arc(cx,cy,17,0,Math.PI*2);ctx.fill();for(let i=1;i<planetOrder.length;i++){const key=planetOrder[i],r=rad*(.14+i*.1);ctx.strokeStyle='#a0b7d32f';ctx.lineWidth=1;ctx.beginPath();ctx.ellipse(cx,cy,r,r*.55,0,0,Math.PI*2);ctx.stroke();const a=orbitClock*(.24/(i*.38+.1))+i*.69,x=cx+Math.cos(a)*r,y=cy+Math.sin(a)*r*.55;ctx.fillStyle='#'+data[key].color.toString(16).padStart(6,'0');ctx.beginPath();ctx.arc(x,y,3+Math.sqrt(diameters[key])*2.1,0,Math.PI*2);ctx.fill();ctx.fillStyle='#c5daf0';ctx.font='11px system-ui';ctx.textAlign='center';ctx.fillText(data[key].name,x,y-12)}
 }
-function frame(now){const dt=Math.min(.05,(now-lastFrame)/1000);lastFrame=now;track(now);if(mode==='surface')drawSurface(dt);else if(['rings','system','compare'].includes(mode))drawOverview(dt);else if(glOK){group.rotation.set(rx,ry,0);group.scale.setScalar(zoom);renderer.render(scene,camera)}else drawFallback();requestAnimationFrame(frame)}
+function frame(now){const dt=Math.min(.05,(now-lastFrame)/1000);lastFrame=now;track(now);if(mode==='surface')drawSurface(dt);else if(['rings','system','compare'].includes(mode))drawOverview(dt);else if(glOK){const f=1-Math.exp(-dt*18);group.rotation.x+= (rx-group.rotation.x)*f;group.rotation.y+=(ry-group.rotation.y)*f;group.scale.setScalar(group.scale.x+(zoom-group.scale.x)*f);renderer.render(scene,camera)}else drawFallback();requestAnimationFrame(frame)}
 let guideAudio=null,guideUrl=null,voiceEpoch=0,voiceBusy=false;const guideEpochReady=true;
 function stopGuide(){voiceEpoch++;voiceBusy=false;if(guideAudio){guideAudio.pause();guideAudio=null}if(guideUrl){URL.revokeObjectURL(guideUrl);guideUrl=null}$('guideSpeak').textContent='Rehberi dinle'}
 async function speakGuide(){if(guideAudio||voiceBusy){stopGuide();return}const id=++voiceEpoch;voiceBusy=true;$('guideSpeak').textContent='Durdur';$('voiceStatus').textContent='Mevcut Nibiru sesi hazırlanıyor…';try{const response=await fetch('/api/nibiru/voice/speak',{method:'POST',credentials:'include',headers:{'content-type':'application/json'},body:JSON.stringify({text:$('guideText').textContent,mode:'STANDARD'})});if(!response.ok)throw Error('Nibiru sesi şu an kullanılamıyor.');const blob=await response.blob();if(id!==voiceEpoch)return;guideUrl=URL.createObjectURL(blob);guideAudio=new Audio(guideUrl);guideAudio.onended=()=>{stopGuide();$('voiceStatus').textContent=''};guideAudio.onerror=()=>{stopGuide();$('voiceStatus').textContent='Ses oynatılamadı.'};await guideAudio.play();$('voiceStatus').textContent='';}catch(e){if(id===voiceEpoch){stopGuide();$('voiceStatus').textContent='Ses kullanılamadı; yazılı rehber ile devam edebilirsin.'}}finally{if(id===voiceEpoch)voiceBusy=false}}
@@ -180,6 +184,250 @@ function post(message){if(window.parent!==window)window.parent.postMessage({src:
 function renderTasks(){const task=tasks.find(t=>!doneTasks.has(t.id));$('taskPanel').hidden=!tasks.length;$('taskChoices').replaceChildren();$('taskFinish').hidden=!tasks.length||Boolean(task);$('taskPrompt').textContent=task?task.prompt:'Tüm görevler tamamlandı.';$('taskHint').textContent=task?.hint||'';if(!task)return;for(const choice of task.options||[]){const b=document.createElement('button');b.textContent=choice.text;b.disabled=Boolean(pending);b.onclick=()=>{if(pending)return;pending={taskId:task.id,part:choice.id};$('taskFeedback').textContent='Kontrol ediliyor…';renderTasks();post({type:'pick',...pending})};$('taskChoices').append(b)}}
 window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==window.parent||e.data?.src!=='anunex')return;const d=e.data;if(d.type==='tasks'){tasks=Array.isArray(d.tasks)?d.tasks:[];doneTasks=new Set(Array.isArray(d.done)?d.done:[]);pending=null;renderTasks()}else if(d.type==='result'&&pending&&d.part===pending.part){if(d.done===true)doneTasks.add(pending.taskId);feedbackVoice(d.correct===true);$('taskFeedback').textContent=d.message||'';pending=null;renderTasks()}});
 $('taskFinish').onclick=()=>{if(tasks.length&&tasks.every(t=>doneTasks.has(t.id)))post({type:'all-done'})};
+// V4 Mars expedition: generated illustrative terrain and material samples; no camera image leaves device.
+if (typeof Image !== 'undefined') {
+  const v4 = {
+    terrain: new Image(), sprites: new Image(), materials: new Image(), ready: false,
+    sample: 0, pose: 'open', target: {x:.73,y:.76}, hand: {x:.73,y:.76},
+    other: null, pinch: false, held: false, lastPinch: false, lastCrumb: 0, ui: '',
+    dust: [], clods: [], pan: 0, targetPan: 0, step: 0, stride:0, arrival:0, layer: -1,
+    meshes: [], layerTex: [], activePointer: null, lastInteraction: 0,
+  };
+  for (const [id,src] of [['terrain','terrain.webp'],['sprites','astronaut.webp'],['materials','materials.webp']]) v4[id].src='mars-v4/'+src;
+  const info=[
+    {name:'Kabuk',short:'İnce dış katman',color:'#ce8f64',material:'Bazalt ve demir oksitli kaya',state:'Katı',desc:'Mars’ın dıştaki kayalık bölümü. Yüzeyde bazalt, kırılmış kaya parçaları ve demir oksitli toz yaygındır. Kızıl renk demirin oksitlenmesiyle ilişkilidir.',detail:'Yüzeydeki gevşek malzeme regolit olarak adlandırılır. Kabuk kalınlığı konuma göre değişir.',radius:1.38},
+    {name:'Manto',short:'Kalın kayalık iç bölge',color:'#a37148',material:'Silikat bakımından zengin mineraller',state:'Çoğunlukla katı',desc:'Kabuk ile çekirdek arasındaki geniş bölge; magnezyum ve demir içeren silikatlardan oluşur. Yüksek sıcaklık ve basınç altında çok uzun zaman ölçeklerinde şekil değiştirebilir.',detail:'Bazı derin bölgelerin kısmen erimiş olabileceği araştırılıyor. Bu doku doğrudan çekilmiş bir fotoğraf değildir.',radius:1.29},
+    {name:'Çekirdek',short:'Yoğun metalik merkez',color:'#d9b46c',material:'Demirce zengin metal alaşımı',state:'Büyük bölümü sıvı olduğu düşünülür',desc:'Gezegenin yoğun merkez bölgesi. Demirce zengin ve daha hafif elementler içerebilen alaşımdan oluşur. InSight sismik ölçümleri iç yapının anlaşılmasını sağladı.',detail:'Çekirdeğin ayrıntılı yapısı araştırılıyor; gösterilen metal dokusu temsili, parlaklığı ve renkleri gerçek iç görüntü değildir.',radius:.70},
+  ];
+  const annotations=[];
+  for(let i=0;i<3;i++){
+    const host=$('marsAnnotations'),line=document.createElement('div'),dot=document.createElement('div'),btn=document.createElement('button');line.className='mars-leader';dot.className='mars-dot';btn.className='mars-tag';btn.textContent=info[i].name;btn.setAttribute('aria-label','Kesitte '+info[i].name);btn.style.top=(24+i*24)+'%';btn.addEventListener('pointerdown',e=>e.stopPropagation());btn.onclick=()=>showLayer(i);host.append(line,dot,btn);annotations.push({line,dot,btn});
+  }
+  const marsSurface=()=>selected==='mars'&&mode==='surface';
+  const marsInside=()=>selected==='mars'&&mode==='interior';
+  const canImage=im=>im.complete&&im.naturalWidth>0;
+  const $p=$('marsPanel'), $s=$('marsControls'), $l=$('marsLayers');
+  function setText(el,t){if(el.textContent!==t)el.textContent=t}
+  function updateSample(){
+    if(!marsSurface())return;
+    const st=v4.sample>0?Math.round(v4.sample*100)+'% örnek avuçta': 'Örnek yok';
+    setText($('marsSample'),st);$('marsProgress').style.width=Math.round(v4.sample*100)+'%';
+    $('marsPick').disabled=v4.sample>0;$('marsCrumble').disabled=v4.sample<=0;$('marsDrop').disabled=v4.sample<=0;
+    const instr=v4.sample>0?'Avucundaki regoliti baş ve işaret parmağınla ufala. İkinci elini yaklaştırabilir veya yeniden kıstırabilirsin.':'Elini zeminin alt bölümüne uzat, baş ve işaret parmağını birleştir, yukarı kaldır.';
+    setText($('marsInstruction'),instr);
+  }
+  function showLayer(i){
+    if(!marsInside()||!info[i])return;
+    v4.layer=i;const d=info[i];$('marsLayerName').textContent=d.name;$('marsMaterial').textContent=d.material;$('marsState').textContent=d.state;$('marsLayerDesc').textContent=d.desc;$('marsLayerDetail').textContent=d.detail;
+    $('marsMaterialImage').style.backgroundPosition=(i*50)+'% center';$('marsMaterialImage').setAttribute('aria-label',d.material+' temsili yakın görünümü');
+    for(let j=0;j<annotations.length;j++)annotations[j].btn.setAttribute('aria-pressed',String(j===i));
+    for(const b of $('marsLayerChoices').children)b.setAttribute('aria-pressed',String(+b.dataset.layer===i));
+    for(const ob of v4.meshes){const m=ob.material;if(m.emissive){m.emissive.set(ob.userData.layer===i?0x8c471b:0x000000);m.emissiveIntensity=ob.userData.layer===i?.22:0;}}
+    $('guideText').textContent=d.name+'. '+d.desc+' '+d.detail;
+  }
+  info.forEach((d,i)=>{const b=document.createElement('button');b.dataset.layer=i;b.textContent=d.name;b.style.setProperty('--layer',d.color);b.onclick=()=>showLayer(i);$('marsLayerChoices').append(b)});
+  function textureSlice(i){
+    if(!canImage(v4.materials))return null;
+    const c=document.createElement('canvas');c.width=c.height=512;const a=c.getContext('2d'),im=v4.materials,w=im.naturalWidth/3;
+    a.drawImage(im,i*w,0,w,im.naturalHeight,0,0,512,512);
+    const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;t.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy());return t;
+  }
+  // An opened longitudinal wedge exposes physical shells and two actual cut planes.
+  function faceGeometry(inner,outer,phi){
+    const p=[],uv=[],idx=[];const n=96;
+    for(let i=0;i<=n;i++){const t=Math.PI*i/n;
+      for(const r of [inner,outer]){const x=-Math.cos(phi)*Math.sin(t)*r,y=Math.cos(t)*r,z=Math.sin(phi)*Math.sin(t)*r;p.push(x,y,z);uv.push(.5+Math.sin(t)*r/(2*outer),.5+y/(2*outer));}}
+    for(let i=0;i<n;i++){const a=i*2;idx.push(a,a+1,a+2,a+1,a+3,a+2)}
+    const g=new THREE.BufferGeometry();g.setAttribute('position',new THREE.Float32BufferAttribute(p,3));g.setAttribute('uv',new THREE.Float32BufferAttribute(uv,2));g.setIndex(idx);g.computeVertexNormals();return g;
+  }
+  const oldMake=makeModel;
+  makeModel=function(){
+    if(!marsInside()||!glOK){v4.meshes=[];oldMake();if(glOK&&selected==='mars'&&mode==='orbit'&&model){model.traverse(o=>{if(o.material?.map)o.material.map.anisotropy=Math.min(8,renderer.capabilities.getMaxAnisotropy())})}return}
+    disposeModel();model=new THREE.Group();group.add(model);v4.meshes=[];
+    const start=2.38,end=0.76,length=2*Math.PI-start+end;
+    for(let i=0;i<3;i++){
+      const outer=info[i].radius,inner=i<2?info[i+1].radius:.003;
+      const tex=textureSlice(i),color=[0xbe8258,0xa66b48,0xd7a45c][i];
+      const m=()=>new THREE.MeshStandardMaterial({map:textureSlice(i),color:tex?0xe5d7c3:color,roughness:i===2?.54:.91,metalness:i===2?.38:0,side:THREE.DoubleSide,emissive:0x000000});
+      if(tex)tex.dispose();
+      const outerMat=i===0?new THREE.MeshStandardMaterial({map:texture('mars'),roughness:.9,side:THREE.DoubleSide}):m();
+      const shell=new THREE.Mesh(new THREE.SphereGeometry(outer,96,56,start,length),outerMat);shell.userData.layer=i;model.add(shell);v4.meshes.push(shell);
+      for(const phi of [start,end]){const f=new THREE.Mesh(faceGeometry(inner,outer,phi),m());f.userData.layer=i;model.add(f);v4.meshes.push(f)}
+    }
+    showLayer(v4.layer<0?1:v4.layer);
+  };
+  v4.materials.addEventListener('load',()=>{if(marsInside())makeModel()});
+  const oldSet=setMode;
+  setMode=function(m){
+    const landing=selected==='mars'&&m==='surface'&&mode!=='surface';
+    v4.entryImage=null;if(landing&&mode==='orbit'&&glOK&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){try{renderer.render(scene,camera);const c=document.createElement('canvas');c.width=$('gl').width;c.height=$('gl').height;c.getContext('2d').drawImage($('gl'),0,0);v4.entryImage=c}catch{}}
+    oldSet(m);
+    $p.hidden=!marsSurface()&&!marsInside();$s.hidden=!marsSurface();$l.hidden=!marsInside();
+    $('marsStageControls').hidden=!marsSurface();$('marsReticle').hidden=!marsSurface();$('marsAnnotations').hidden=!marsInside()||!glOK;
+    if(marsSurface()){
+      v4.sample=0;v4.pose='open';v4.target={x:.73,y:.76};v4.hand={...v4.target};v4.dust=[];v4.clods=[];v4.pan=v4.targetPan=0;v4.stride=0;v4.step=0;v4.arrival=performance.now();v4.lastPinch=false;v4.lastCrumb=0;v4.other=null;
+      $('stageLabel').textContent='MARS  /  YÜZEY KEŞFİ';$('experimentText').textContent='Yerden regolit örneği al, avucunda tut, parçala ve tozun yerçekimi altında düşmesini gözlemle.';
+      $('guideText').textContent='Mars’ın kuru yüzeyindeki kaya ve toz parçalarına regolit denir. Demir oksitler kızıl görünümle ilişkilidir. Bir örnek al ve avucunda ufala.';
+      updateSample();
+      if(landing&&!window.matchMedia('(prefers-reduced-motion: reduce)').matches){stage.classList.remove('mars-landing');}
+    }else stage.classList.remove('mars-landing');
+    if(marsInside()){v4.layer=-1;rx=.10;ry=.42;showLayer(1);$('stageLabel').textContent='MARS  /  İÇ YAPI · TEMSİLİ KESİT';$('layers').textContent='Modelde ince kabuk görünür olması için büyütülmüştür.'}
+  };
+  const originalPick=$('surface').onclick;
+  $('surface').onclick=()=>setMode('surface');
+  for(const m of ['orbit','interior','rings'])$(m).onclick=()=>setMode(m);
+  const oldReset=reset;
+  $('reset').onclick=()=>{oldReset();if(marsSurface())setMode('surface');else if(marsInside()){rx=.10;ry=.42;showLayer(1)}};
+  function burst(x,y,power=1,crumb=false){
+    for(let i=0;i<Math.min(90,Math.round(28*power));i++){
+      if(v4.dust.length>380)v4.dust.shift();
+      v4.dust.push({x:x+(random()-.5)*.025,y:y+(random()-.5)*.015,vx:(random()-.5)*.24*power,vy:-(.015+random()*.18)*power,life:.9+random()*1.0,size:1+random()*5,crumb:crumb&&i%4===0});
+    }
+  }
+  function pickSample(x=.65,y=.76){
+    if(!marsSurface()||v4.sample>0)return;
+    v4.sample=1;v4.held=true;v4.pose='cup';v4.target={x:clamp(x,.15,.85),y:Math.min(.65,y)};v4.lastInteraction=performance.now();
+    burst(x,y,.8);updateSample();setText($('status'),'Regolit örneği aldın. Elini yukarı kaldır, sonra ufala.');
+  }
+  function crumble(power=.26){
+    if(!marsSurface()||v4.sample<=0)return;
+    v4.sample=Math.max(0,v4.sample-power);v4.pose='pinch';v4.lastCrumb=performance.now();
+    burst(v4.hand.x,v4.hand.y+.02,1.35,true);
+    if(v4.sample<=.01){v4.sample=0;v4.held=false;setText($('status'),'Örnek ufalandı. İnce toz ve küçük taş parçaları ayrıldı.');}else setText($('status'),'Küçük taşlar ve toz tanecikleri avucundan ayrılıyor…');
+    updateSample();
+  }
+  function dropSample(){
+    if(!marsSurface()||!v4.sample)return;burst(v4.hand.x,v4.hand.y,1.6,true);v4.sample=0;v4.held=false;v4.pose='open';updateSample();setText($('status'),'Örneği bıraktın.');
+  }
+  $('marsPick').onclick=()=>pickSample(.68,.75);$('marsCrumble').onclick=()=>crumble();$('marsDrop').onclick=dropSample;
+  $('marsLeft').onclick=()=>{v4.targetPan=clamp(v4.targetPan-.075,-.18,.18)};
+  $('marsRight').onclick=()=>{v4.targetPan=clamp(v4.targetPan+.075,-.18,.18)};
+  $('marsWalk').onclick=()=>{v4.step=Math.min(5,v4.step+1);v4.stride=1;setText($('status'),'Bir adım ilerledin.');};
+  // Tap/rub fallback as well as physical camera pinches. Pointer controls remain available.
+  stage.addEventListener('pointerdown',e=>{
+    if(marsSurface()&&e.target===sim){const p=point(e);v4.activePointer=e.pointerId;v4.target=p;v4.pinch=true;
+      if(v4.sample===0&&p.y>.52)pickSample(p.x,p.y);else if(v4.sample>0)crumble(.24);
+    }else if(marsInside())v4.activePointer={id:e.pointerId,x:e.clientX,y:e.clientY};
+  });
+  stage.addEventListener('pointermove',e=>{if(marsSurface()&&v4.activePointer===e.pointerId){const p=point(e);const prev=v4.target;v4.target=p;if(v4.sample>0&&performance.now()-v4.lastCrumb>180&&Math.hypot(p.x-prev.x,p.y-prev.y)>.055)crumble(.12);}});
+  stage.addEventListener('pointerup',e=>{if(marsSurface()){v4.pinch=false;v4.activePointer=null;v4.pose=v4.sample?'cup':'open'}else if(marsInside()&&v4.activePointer?.id===e.pointerId&&Math.hypot(e.clientX-v4.activePointer.x,e.clientY-v4.activePointer.y)<8&&glOK){const p=point(e),rc=new THREE.Raycaster();rc.setFromCamera(new THREE.Vector2(p.x*2-1,1-p.y*2),camera);const hit=rc.intersectObjects(v4.meshes,false)[0];if(hit)showLayer(hit.object.userData.layer);v4.activePointer=null;}});
+  const clearPointer=()=>{v4.pinch=false;v4.activePointer=null};
+  stage.addEventListener('pointercancel',clearPointer);
+  function sprite(index,x,y,w,h,flip=false,alpha=1){
+    if(!canImage(v4.sprites))return;ctx.save();ctx.globalAlpha=alpha;ctx.translate(x,y);if(flip)ctx.scale(-1,1);
+    ctx.drawImage(v4.sprites,(index%3)*512,Math.floor(index/3)*512,512,512,-w/2,-h/2,w,h);ctx.restore();
+  }
+  function sleeve(x,y,s,slant){
+    if(!canImage(v4.sprites))return;
+    const wristY=y+s*.33, bottom=height+10, sleeveWidth=s*.32;
+    if(wristY>=height)return;
+    const bx=clamp(x+slant*(bottom-wristY),s*.12,width-s*.12);
+    ctx.save();ctx.beginPath();ctx.moveTo(x-sleeveWidth*.46,wristY-6);ctx.lineTo(x+sleeveWidth*.46,wristY-6);ctx.lineTo(bx+sleeveWidth*.69,bottom);ctx.lineTo(bx-sleeveWidth*.69,bottom);ctx.closePath();ctx.clip();
+    const g=ctx.createLinearGradient(x-sleeveWidth/2,0,x+sleeveWidth/2,0);g.addColorStop(0,'#6c6053');g.addColorStop(.38,'#c3ad93');g.addColorStop(.65,'#a68c73');g.addColorStop(1,'#5a4c41');ctx.fillStyle=g;ctx.fillRect(x-sleeveWidth*2,wristY-7,sleeveWidth*4,bottom-wristY+10);
+    ctx.globalAlpha=.65;ctx.drawImage(v4.sprites,1185,425,135,65,x-sleeveWidth*.72,wristY-5,sleeveWidth*1.45,bottom-wristY+8);ctx.restore();
+  }
+  function drawClump(x,y,amount,scale){
+    if(amount<=0)return;ctx.save();ctx.translate(x,y);const n=Math.max(3,Math.round(22*amount)),rr=rng(921);
+    for(let i=0;i<n;i++){const a=rr()*Math.PI*2,r=Math.sqrt(rr())*scale*.81,px=Math.cos(a)*r,py=Math.sin(a)*r*.51;const size=(3+rr()*7)*Math.max(.6,scale/27);
+      ctx.save();ctx.translate(px,py);ctx.rotate(rr()*6);ctx.beginPath();ctx.moveTo(-size*.75,size*.22);ctx.lineTo(-size*.35,-size*.7);ctx.lineTo(size*.6,-size*.45);ctx.lineTo(size*.85,size*.25);ctx.lineTo(0,size*.65);ctx.closePath();const g=ctx.createLinearGradient(0,-size,0,size);g.addColorStop(0,'#ca9367');g.addColorStop(.45,'#8c5738');g.addColorStop(1,'#3d251b');ctx.fillStyle=g;ctx.fill();ctx.restore();
+    }ctx.restore();
+  }
+  const oldDraw=drawSurface;
+  drawSurface=function(dt){
+    if(!marsSurface()||!canImage(v4.terrain)){oldDraw(dt);return}
+    const now=performance.now(),a=1-Math.exp(-dt*13);v4.hand.x+=(v4.target.x-v4.hand.x)*a;v4.hand.y+=(v4.target.y-v4.hand.y)*a;
+    v4.pan+=(v4.targetPan-v4.pan)*(1-Math.exp(-dt*5));v4.stride=Math.max(0,v4.stride-dt*1.65);
+    const im=v4.terrain,aspect=width/height,ia=im.naturalWidth/im.naturalHeight;
+    const motion=window.matchMedia('(prefers-reduced-motion: reduce)').matches?0:Math.sin(v4.stride*Math.PI*2)*v4.stride;
+    const scale=1.08+v4.step*.035+(now-v4.arrival<850?Math.max(0,1-(now-v4.arrival)/850)*.12:0);
+    let sw=im.naturalWidth/scale,sh=sw/aspect;if(sh>im.naturalHeight/scale){sh=im.naturalHeight/scale;sw=sh*aspect}
+    const sx=clamp((im.naturalWidth-sw)/2+v4.pan*(im.naturalWidth-sw)*2,0,im.naturalWidth-sw),sy=clamp((im.naturalHeight-sh)*.62+motion*8,0,im.naturalHeight-sh);
+    ctx.drawImage(im,sx,sy,sw,sh,0,0,width,height);
+    // World-space dust is visible in front of the features, and deposited fragments drop toward the ground.
+    for(const p of particles){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=dt*.11;p.vx*=Math.exp(-dt*1.1);p.life-=dt;if(p.life>0){const r=p.size*5.2,g=ctx.createRadialGradient(p.x*width,p.y*height,0,p.x*width,p.y*height,r);g.addColorStop(0,'rgba(198,125,75,'+clamp(p.life*.3,0,.42)+')');g.addColorStop(1,'rgba(198,125,75,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(p.x*width,p.y*height,r,0,7);ctx.fill()}}
+    particles=particles.filter(p=>p.life>0&&p.y<1.2);
+    const unit=Math.min(width,height);
+    sprite(5,width*.5,height+unit*.035+motion*5,unit*.36,unit*.35,false,.99);
+    if(v4.other){sleeve(v4.other.x*width,v4.other.y*height+unit*.10,unit*.34,-.08);sprite(v4.other.pinch?1:4,v4.other.x*width,v4.other.y*height+unit*.10,unit*.34,unit*.34,!!v4.other.pinch,.99)}
+    const held=v4.sample>0;
+    if(!v4.other&&!stream){sleeve(width*.16,height*.86+motion*4,unit*.29,0.08);sprite(4,width*.16,height*.86+motion*4,unit*.29,unit*.29,false,.99);}
+    const h=v4.hand,x=h.x*width,y=h.y*height;const s=unit*(held?.39:.34),index=held?(now-v4.lastCrumb<280?1:2):v4.pinch?1:0;
+    sleeve(x,y+s*.18,s,-.05);sprite(index,x,y+s*.18,s,s);
+    if(held)drawClump(x-s*.045,y+s*.07,v4.sample,s*.17);
+    for(const p of v4.dust){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=dt*(p.crumb?.52:.19);p.vx*=Math.exp(-dt*.6);p.life-=dt;const xx=p.x*width,yy=p.y*height;if(p.crumb){ctx.fillStyle='rgba(105,65,39,'+clamp(p.life,0,.95)+')';ctx.beginPath();ctx.arc(xx,yy,p.size*.62,0,7);ctx.fill()}else{const r=p.size*5,g=ctx.createRadialGradient(xx,yy,0,xx,yy,r);g.addColorStop(0,'rgba(189,117,71,'+clamp(p.life*.14,0,.20)+')');g.addColorStop(1,'rgba(219,158,103,0)');ctx.fillStyle=g;ctx.beginPath();ctx.arc(xx,yy,r,0,7);ctx.fill()}}
+    v4.dust=v4.dust.filter(p=>p.life>0&&p.y<1.10);
+    const visor=ctx.createRadialGradient(width*.5,height*.48,unit*.32,width*.5,height*.5,Math.max(width,height)*.74);visor.addColorStop(0,'rgba(0,0,0,0)');visor.addColorStop(1,'rgba(19,12,15,.48)');ctx.fillStyle=visor;ctx.fillRect(0,0,width,height);
+    activity*=Math.exp(-dt*.65);$('metric').textContent=String(particles.length+v4.dust.length);
+    if(v4.entryImage){const progress=clamp((now-v4.arrival)/950,0,1);if(progress<1){const p=progress*progress*(3-2*progress),z=1+p*1.10;ctx.save();ctx.globalAlpha=1-p;ctx.drawImage(v4.entryImage,width*(1-z)/2,height*(1-z)/2,width*z,height*z);ctx.restore()}else v4.entryImage=null;}
+
+  };
+  // Adaptive hand smoothing and hysteresis. Stable hand identities by nearest position; pinch is deliberately latched.
+  let handStates=[],lostAt=0,lastTrackTime=0,dualDistance=null,dualArmed=false,previousControl=null,previousActive=false,interiorPinch=null;
+  const oldStop=stopCamera;
+  stopCamera=function(){oldStop();handStates=[];lostAt=0;dualDistance=null;dualArmed=false;previousControl=null;previousActive=false;v4.other=null;v4.pinch=false;v4.lastPinch=false};
+  $('cameraBtn').onclick=()=>stream||cameraStarting?stopCamera():startCamera();
+  function smoothHand(raw,prev,dt){
+    const distance=prev?Math.hypot(raw.x-prev.x,raw.y-prev.y):0;
+    const alpha=prev?1-Math.exp(-dt*(distance>.035?24:10)):1;
+    const x=prev?prev.x+(raw.x-prev.x)*alpha:raw.x,y=prev?prev.y+(raw.y-prev.y)*alpha:raw.y;
+    const pinch=prev?.pinch?raw.ratio<.45:raw.ratio<.27;
+    return{x,y,pinch,ratio:raw.ratio,palmX:raw.palmX,palmY:raw.palmY};
+  }
+  function applyLandmarks(landmarks,now){
+    // Pull motion from the real normalized image plane, with only a modest dead zone.
+    const dt=clamp((now-lastTrackTime)/1000,.016,.09);lastTrackTime=now;
+    if(!landmarks.length){if(!lostAt)lostAt=now;if(now-lostAt>140){handStates=[];dualDistance=null;dualArmed=false;previousControl=null;previousActive=false;v4.other=null;v4.pinch=false;v4.lastPinch=false;$('cursor').hidden=true;}return}
+    lostAt=0;
+    const raw=landmarks.map(l=>{const palm=Math.max(.035,Math.hypot(l[0].x-l[9].x,l[0].y-l[9].y));return{x:1-l[8].x,y:l[8].y,palmX:1-l[9].x,palmY:l[9].y,ratio:Math.hypot(l[4].x-l[8].x,l[4].y-l[8].y)/palm}});
+    if(raw.length===2&&handStates.length&&Math.hypot(raw[1].x-handStates[0].x,raw[1].y-handStates[0].y)<Math.hypot(raw[0].x-handStates[0].x,raw[0].y-handStates[0].y))raw.reverse();
+    const prev=handStates;handStates=raw.map((h,i)=>smoothHand(h,prev[i]&&Math.hypot(prev[i].x-h.x,prev[i].y-h.y)<.25?prev[i]:null,dt));
+    const h=handStates[0],g=handStates[1];$('cursor').hidden=false;$('cursor').style.left=h.x*width+'px';$('cursor').style.top=h.y*height+'px';$('cursor').classList.toggle('grabbing',h.pinch);
+    if(marsSurface()){
+      v4.target={x:clamp(h.x,.08,.92),y:clamp(h.y,.19,.89)};v4.pinch=h.pinch;v4.other=g?{x:clamp(g.x,.08,.92),y:clamp(g.y,.19,.89),pinch:g.pinch}:null;
+      if(h.pinch&&!v4.lastPinch){
+        if(!v4.sample&&h.y>.53)pickSample(h.x,h.y);
+        else if(v4.sample>0&&now-v4.lastCrumb>200)crumble(.25);
+      }
+      if(v4.sample>0&&g?.pinch&&h.pinch&&Math.hypot(h.x-g.x,h.y-g.y)<.25&&now-v4.lastCrumb>240)crumble(.16);
+      // A held sample can be released deliberately with open hands at the bottom.
+      if(!h.pinch&&v4.lastPinch&&h.y>.9&&v4.sample>0)dropSample();
+      if(!h.pinch&&previousControl&&Math.hypot(h.x-previousControl.x,h.y-previousControl.y)>.006&&h.y>.47)disturb(h.x,h.y,h.x-previousControl.x,h.y-previousControl.y);
+      v4.lastPinch=h.pinch;previousControl=h;previousActive=h.pinch;dualDistance=null;return;
+    }
+    if(g&&h.pinch&&g.pinch&&!['surface','rings'].includes(mode)){
+      const d=Math.hypot(h.x-g.x,h.y-g.y);
+      if(dualArmed&&dualDistance&&d>.06){const ratio=d/dualDistance;if(Math.abs(ratio-1)>.012)adjustZoom(clamp(ratio,.95,1.055))}
+      dualDistance=d;dualArmed=true;previousControl=null;previousActive=false;return;
+    }
+    if(dualArmed){dualArmed=false;dualDistance=null;previousControl=null;previousActive=false}
+    const active=['surface','rings'].includes(mode)||h.pinch;
+    if(previousControl&&active&&previousActive){const dx=clamp(h.x-previousControl.x,-.065,.065),dy=clamp(h.y-previousControl.y,-.065,.065);if(Math.hypot(dx,dy)>.0025)control(h.x,h.y,dx,dy)}
+    previousControl=h;previousActive=active;
+  }
+  track=function(now){
+    if(!stream||!handModel||video.readyState<2||now-lastDetect<34||video.currentTime===lastVideo)return;
+    lastDetect=now;lastVideo=video.currentTime;
+    try{applyLandmarks(handModel.detectForVideo(video,now).landmarks||[],now)}catch(e){stopCamera();$('status').textContent='El takibi durdu. Dokunmatik kontrol kullanılabilir.'}
+  };
+  // Higher temporal sampling, a slightly sharper camera and predictable pinch thresholds.
+  const originalStart=startCamera;
+  // Clear motion state on explicit view changes so no accidental drag continues across the cut.
+  for(const key of ['orbit','interior','surface','rings','reset','systemView','compareView'])$(key).addEventListener('click',()=>{previousControl=null;previousActive=false;dualDistance=null;dualArmed=false;});
+  // Minimal testing interface contains state only, never camera images or landmarks.
+  const baseFrame=frame;
+  frame=function(now){
+    baseFrame(now);
+    if(marsInside()&&glOK){const host=$('marsAnnotations');const rb=stage.getBoundingClientRect();const angles=[.95,1.33,1.85],radii=[1.345,1.04,.49];for(let i=0;i<3;i++){
+      const a=annotations[i],t=angles[i],r=radii[i],phi=2.38;const v=new THREE.Vector3(-Math.cos(phi)*Math.sin(t)*r,Math.cos(t)*r,Math.sin(phi)*Math.sin(t)*r);model.localToWorld(v);v.project(camera);const xx=(v.x+1)*width/2,yy=(1-v.y)*height/2;
+      const b=a.btn.getBoundingClientRect(),ex=b.left-rb.left,ey=b.top-rb.top+b.height/2,dx=ex-xx,dy=ey-yy;
+      const visible=xx>0&&xx<width&&yy>0&&yy<height&&dx>0;
+      a.line.hidden=a.dot.hidden=!visible;
+      if(visible){a.dot.style.left=xx+'px';a.dot.style.top=yy+'px';a.line.style.left=xx+'px';a.line.style.top=yy+'px';a.line.style.width=Math.hypot(dx,dy)+'px';a.line.style.transform='rotate('+Math.atan2(dy,dx)+'rad)'}
+    }}
+  };
+  window.marsXR={state:()=>({sample:v4.sample,layer:v4.layer,dust:v4.dust.length,pose:v4.pose,hand:{...v4.hand}}),gesture:applyLandmarks};
+}
+
 init3d();choose('earth');resize();requestAnimationFrame(frame);post({type:'ready'});
 </script>
 </body>
