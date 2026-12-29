@@ -1,0 +1,307 @@
+{
+ "story": "mat613",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     4.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Eylülün son haftası. Okulda kulüpler kuruluyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.6,
+     9.5
+    ],
+    "lines": [
+     [
+      "L",
+      "Panoya bakın! Bilim Kulübü on iki kişi, Satranç Kulübü on üç kişi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.1,
+     17.2
+    ],
+    "lines": [
+     [
+      "O",
+      "Her kulüp üyelerini eşit takımlara ayıracak. En az iki takım olacak, her takımda en az iki kişi."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     7.8
+    ],
+    "lines": [
+     [
+      "M",
+      "Bilim Kulübü kolay! İkişerli altı takım, üçerli dört takım, dörderli üç takım, altışarlı iki takım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.4,
+     15.1
+    ],
+    "lines": [
+     [
+      "O",
+      "On ikinin birden ve kendisinden başka bölenleri de var. Böyle sayılara bileşik sayı denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.7,
+     23.8
+    ],
+    "lines": [
+     [
+      "B",
+      "Satranç Kulübü on üç kişi. İkişer yaptık, biri arttı. Üçer yaptık, yine biri arttı. Dörder yaptık, yine arttı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.4,
+     27.5
+    ],
+    "lines": [
+     [
+      "L",
+      "On üç sadece bire ve kendisine bölünüyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     28.1,
+     34.8
+    ],
+    "lines": [
+     [
+      "O",
+      "İşte böyle sayılara asal sayı denir. Asal sayıların tam iki böleni vardır: bir ve kendisi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     35.4,
+     37.6
+    ],
+    "lines": [
+     [
+      "N",
+      "On üç asal sayı mıdır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     40.0,
+     42.8
+    ],
+    "lines": [
+     [
+      "L",
+      "Evet! Bölenleri yalnızca bir ve on üç."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Panodaki diğer kulüplere bakalım. Müzik dokuz, resim on beş, spor on bir kişi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.9,
+     9.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Şu sayılardan hangisi bileşik sayıdır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.1,
+     17.4
+    ],
+    "lines": [
+     [
+      "M",
+      "On beş! On beş, üç çarpı beş. Birden ve kendisinden başka bölenleri var."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     6.1
+    ],
+    "lines": [
+     [
+      "O",
+      "Şimdi bileşik sayıları asal parçalarına ayıralım. Buna çarpan ağacı diyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.7,
+     12.7
+    ],
+    "lines": [
+     [
+      "O",
+      "On iki, iki çarpı altı. Altı da iki çarpı üç. Dallar asal sayılara gelince biter."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.3,
+     16.2
+    ],
+    "lines": [
+     [
+      "N",
+      "On ikinin asal çarpanları hangileridir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.6,
+     22.6
+    ],
+    "lines": [
+     [
+      "B",
+      "İki ve üç! Yani on iki eşittir iki çarpı iki çarpı üç."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     5.7
+    ],
+    "lines": [
+     [
+      "L",
+      "Panoya yeni bir kâğıt asılmış: Uyku Kulübü, bir üye. Üyesi de Kuantum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.3,
+     8.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Peki bir, asal sayı mı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.1,
+     11.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir neden asal sayı değildir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.7,
+     20.4
+    ],
+    "lines": [
+     [
+      "O",
+      "Çünkü asal sayıların tam iki farklı böleni vardır. Birin ise tek böleni var, o da kendisi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.0,
+     24.1
+    ],
+    "lines": [
+     [
+      "M",
+      "Kuantum, senin kulübün de tek üyeli kaldı!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}
