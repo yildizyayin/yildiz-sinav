@@ -20,7 +20,7 @@ it('XR rejects premature finish and permits verified completion', async () => {
       INSERT INTO outcomes(id,curriculum_version_id,subject_id,grade_level,code,topic,title,official,active) VALUES('o_xr','cv8','sub_fen',8,'FB.8.9.9','Uzay','Model',1,1);
       INSERT INTO classes(id,institution_id,season_id,grade_level,section,name) VALUES('c8xr','school','season',8,'X','8/X');
       UPDATE student_enrollments SET class_id='c8xr' WHERE student_id='s1';
-      INSERT INTO teacher_assignments(id,user_id,institution_id,class_id,subject_id,assignment_type) VALUES('taxr','teacher','school','c8xr','sub_fen','SUBJECT');`);
+      INSERT INTO teacher_assignments(id,user_id,institution_id,season_id,class_id,subject_id,assignment_type) VALUES('taxr','teacher','school','season','c8xr','sub_fen','SUBJECT');`);
     t.db.prepare(`INSERT INTO live_books(id,outcome_id,grade_level,title,summary,book_json,rights,status) VALUES('labxr','o_xr',8,'Uzay','Özet',?,'OWNED','REVIEW')`).run(JSON.stringify(file.book));
     expect((await t.request('/api/live-books/labxr/approve','POST',{},'admin')).response.status).toBe(200);
     const due = new Date(Date.now()+7*864e5).toISOString().slice(0,10);
