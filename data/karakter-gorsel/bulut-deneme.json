@@ -1,0 +1,30 @@
+{
+  "note": "Deneme (sahip, 29 Aralık 2026): Bulut için karakter sayfası, ifadeler ve eller, yürüme ve koşu kareleri. Bulut sahibin gerçek çocuğudur; yalnızca çizgi film karakteri olarak çizilir.",
+  "style": "Art style: exactly the style of the professor character sheet reference — clean dark ink outlines, soft cel shading, warm natural colors, friendly children's animation look, natural body proportions, detailed hands with five fingers. Pure plain white background. No text, no letters, no logos, no brand marks, no ground shadow.",
+  "jobs": [
+    {
+      "id": "sayfa",
+      "refs": ["ref/nibiru-sayfa.png", "ref/bulut-mevcut.png"],
+      "aspect": "16:9",
+      "prompt": "Create a character turnaround sheet for an 11-year-old boy named Bulut, based on the second reference image: brown bowl-cut hair with a fringe, light skin, rosy cheeks, brown eyes, red hoodie with white drawstrings and a navy blue front pocket, blue jeans, white sneakers. Draw him in the art style of the first reference image (the professor sheet). Four full-body views side by side with equal height: front, three-quarter, side profile facing right, back. Relaxed standing pose, arms down, friendly smile."
+    },
+    {
+      "id": "ifadeler",
+      "refs": ["@sayfa"],
+      "aspect": "16:9",
+      "prompt": "Expression and hand sheet for the same boy as in the reference image, same design and style. Top two rows: eight head-and-shoulders close-ups of him, all facing front, same size: happy smile, big laugh with open mouth, surprised, thinking with a finger on his chin, sad, determined, joyful shout (celebrating a goal), wink. Bottom row: six hand poses of his hands with red hoodie cuffs: pointing finger, thumbs up, open hand waving, fist, open palm explaining, two fingers victory sign."
+    },
+    {
+      "id": "yuru",
+      "refs": ["@sayfa"],
+      "aspect": "21:9",
+      "prompt": "Walk cycle sprite sheet of the same boy as in the reference image, same design and style. Side view facing right, full body. Eight frames in one horizontal row, evenly spaced, every frame the same size, his feet on the same horizontal ground line in every frame. Natural walking: legs alternate, arms swing opposite to the legs, slight up-and-down body motion. Identical face, hair and clothes in all frames."
+    },
+    {
+      "id": "kos",
+      "refs": ["@sayfa"],
+      "aspect": "21:9",
+      "prompt": "Running cycle sprite sheet of the same boy as in the reference image, same design and style. Side view facing right, full body, running fast like a football player. Eight frames in one horizontal row, evenly spaced, every frame the same size, the same ground line in every frame. Arms bent and pumping, knees high, one frame with both feet off the ground. Identical face, hair and clothes in all frames."
+    }
+  ]
+}
