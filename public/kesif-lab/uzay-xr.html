@@ -14,7 +14,7 @@
 <div class="bar" id="planets" aria-label="Gök cismi"></div>
 <div class="stage" id="stage">
 <canvas id="gl" aria-label="Döndürülebilir 3D gök cismi"></canvas><canvas id="sim" hidden aria-label="Etkileşimli ortam simülasyonu"></canvas>
-<div id="fallback" hidden>3D bu cihazda çalışmıyor. Ortam deneyini seçerek devam edebilirsin.</div>
+<div id="fallback" hidden>Bu cihazda 3D açılamadı. Etkileşimli 2D model gösteriliyor.</div>
 <div class="stage-label" id="stageLabel"></div><video id="cam" autoplay playsinline muted hidden></video><div id="cursor" hidden></div>
 </div>
 <div class="bottom"><button id="orbit" aria-pressed="true">Yörüngeden bak</button><button id="interior" aria-pressed="false">İç katmanlar</button><button id="surface" aria-pressed="false">Ortama yaklaş</button><button id="reset">Sıfırla</button><button id="minus" aria-label="Uzaklaştır">−</button><button id="plus" aria-label="Yakınlaştır">+</button></div>
@@ -23,7 +23,7 @@
 <aside>
 <div class="panel"><h3>GÖZLEM</h3><h2 id="name"></h2><p id="description"></p><div id="layers" class="muted"></div></div>
 <div class="panel"><h3>EL KONTROLÜ</h3><ol><li>Baş ve işaret parmağını birleştirip sürükle: döndür.</li><li>İki elle kıstır, arayı aç/kapat: yakınlaş.</li><li>Ortam deneyinde işaret parmağını hareket ettir.</li></ol><p class="safety">Kamera isteğe bağlıdır. Görüntü kaydedilmez veya gönderilmez; el modeli cihazda çalışır. Kamerayı kapatarak devam edebilirsin.</p></div>
-<div class="panel" id="experiment"><h3>ORTAM DENEYİ</h3><p id="experimentText"></p><label for="intensity">Etkileşim gücü (model birimi)</label><input id="intensity" type="range" min="1" max="5" value="3"><p class="muted" id="metricLabel">Ortam hareketi</p><div class="stat" id="metric">0</div><p class="muted">Görsel, basitleştirilmiş eğitim simülasyonu. Gerçek ölçüm veya ölçek değildir.</p></div>
+<div class="panel" id="taskPanel" hidden><h3>KEŞİF GÖREVİ</h3><p id="taskPrompt"></p><p class="muted" id="taskHint"></p><div class="bar" id="taskChoices"></div><p id="taskFeedback" role="status"></p><button id="taskFinish" hidden>Görevleri bitir</button></div><div class="panel" id="experiment"><h3>ORTAM DENEYİ</h3><p id="experimentText"></p><label for="intensity">Etkileşim gücü (model birimi)</label><input id="intensity" type="range" min="1" max="5" value="3"><p class="muted" id="metricLabel">Ortam hareketi</p><div class="stat" id="metric">0</div><p class="muted">Görsel, basitleştirilmiş eğitim simülasyonu. Gerçek ölçüm veya ölçek değildir.</p></div>
 </aside>
 </main>
 <script src="vendor/three.min.js"></script>
@@ -31,12 +31,17 @@
 'use strict';
 const $=id=>document.getElementById(id);
 const data={
+ mercury:{name:'Merkür',color:0x9c9184,desc:'Güneş’e en yakın kayalık gezegen. Yoğun çarpma kraterleri vardır.',layers:['Kabuk','Manto','Büyük metal çekirdek'],colors:[0xa69b90,0x8a7565,0xd5ae79],experiment:'Temsili yüzeyde çarpma izleri oluştur. Hareketin göktaşı etkisini temsil eder.',type:'dust'},
+ venus:{name:'Venüs',color:0xd8b17c,desc:'Kayalık gezegen; kalın, sıcak karbondioksit atmosferine sahiptir.',layers:['Kabuk','Manto','Çekirdek'],colors:[0xbba17d,0xb16a36,0xe3af77],experiment:'Temsili bulut katmanlarında atmosfer akışlarını gözlemle.',type:'gas'},
  earth:{name:'Dünya',color:0x2879b9,desc:'Sıvı suyun bulunduğu kayalık gezegen. Okyanuslarda dalga hareketini gözlemle.',layers:['Kabuk','Manto','Dış çekirdek','İç çekirdek'],colors:[0x375b8b,0xc16b39,0xf19c42,0xffdf91],experiment:'Sanal su yüzeyinde elini gezdir. Oluşan dalgaların yayılıp sönmesini izle.',type:'water'},
  mars:{name:'Mars',color:0xb75e38,desc:'İnce atmosfere sahip kayalık gezegen. İnce toz rüzgârla taşınabilir.',layers:['Kabuk','Manto','Çekirdek'],colors:[0xc27d4e,0x96503c,0xe9b36b],experiment:'Kumlu zeminde elini gezdirerek sanal toz parçacıklarını kaldır. Bu etkileşim rüzgârı temsil eder.',type:'dust'},
  sun:{name:'Güneş',color:0xffa52c,desc:'Güneş bir yıldızdır. Görünür fotosfer katı bir yüzey değildir; madde plazma hâlindedir.',layers:['Fotosfer (görünür katman)','Konveksiyon bölgesi','Işınım bölgesi','Çekirdek'],colors:[0xff982f,0xf97721,0xffce60,0xfff6a6],experiment:'Elinle temsili plazma akımını yönlendir. Bu bir manyetik alan simülasyonu değildir.',type:'plasma'},
  jupiter:{name:'Jüpiter',color:0xc5a280,desc:'Katı yüzeyi olmayan gaz devi. Bulut bantları ve büyük fırtınalar atmosferinde oluşur.',layers:['Bulutlar ve atmosfer','Moleküler hidrojen','Metalik hidrojen','Yoğun merkez bölgesi'],colors:[0xd1b08d,0xae7852,0x936665,0xd5a181],experiment:'Atmosferdeki temsili gaz akışını yönlendirip girdaplar oluştur.',type:'gas'},
+ uranus:{name:'Uranüs',color:0x8ecdd4,desc:'Buz devi. Katı bir yüzeyi yoktur; atmosferinde metan da bulunur.',layers:['Atmosfer','Su, amonyak ve metan bakımından zengin iç bölge','Yoğun merkez'],colors:[0x8acbd8,0x639aaa,0xb4c9c9],experiment:'Temsili atmosfer akışlarını incele.',type:'gas'},
+ neptune:{name:'Neptün',color:0x497add,desc:'Buz devi. Atmosferinde güçlü rüzgârlar görülebilir.',layers:['Atmosfer','Su, amonyak ve metan bakımından zengin iç bölge','Yoğun merkez'],colors:[0x5382d8,0x374f9d,0x9ba9bc],experiment:'Temsili atmosferde girdap ve rüzgâr etkilerini gözlemle.',type:'gas'},
  saturn:{name:'Satürn',color:0xd7bd91,desc:'Gaz devi. Halkaları büyük ölçüde buz ve kaya parçacıklarından oluşur.',layers:['Atmosfer','Moleküler hidrojen','Metalik hidrojen','Yoğun merkez bölgesi'],colors:[0xddc293,0xba9d6e,0x90755e,0xe3b990],experiment:'Sanal atmosfer akışını incele. Halkaları yörünge görünümünde döndürerek gözlemle.',type:'gas'}
 };
+const planetOrder=['sun','mercury','venus','earth','mars','jupiter','saturn','uranus','neptune'];
 let selected='earth', mode='orbit', zoom=1, rx=0.12, ry=0, renderer,scene,camera,group,model,glOK=false, width=1,height=1;
 let stream=null,handModel=null,cameraStarting=false,epoch=0,lastVideo=-1,lastDetect=0,handPrev=null,pinchPrev=null,twoPrev=null;
 let particles=[],ripples=[],activity=0,lastFrame=performance.now(),drag=null;
@@ -46,19 +51,19 @@ function rng(seed){let x=seed>>>0;return()=>((x=(Math.imul(1664525,x)+1013904223
 const random=rng(192);
 function texture(key){
  const c=document.createElement('canvas');c.width=512;c.height=256;const a=c.getContext('2d');const r=rng(key.charCodeAt(0)*31);
- const cx=c.width,cy=c.height; a.fillStyle=key==='earth'?'#185c96':key==='mars'?'#ae5739':key==='sun'?'#f78b19':'#bda07e';a.fillRect(0,0,cx,cy);
+ const cx=c.width,cy=c.height; a.fillStyle=key==='earth'?'#185c96':key==='mars'?'#ae5739':key==='sun'?'#f78b19':key==='mercury'?'#90877e':key==='venus'?'#d2a672':key==='uranus'?'#83bcca':key==='neptune'?'#4f71c2':'#bda07e';a.fillRect(0,0,cx,cy);
  if(key==='earth'){
  // schematic continent outlines, intentionally not a geographical data source
  const shapes=[[[.03,.27],[.12,.17],[.2,.2],[.25,.31],[.19,.43],[.25,.53],[.17,.47],[.12,.36]],[[.25,.49],[.35,.53],[.4,.65],[.33,.85],[.27,.72]],[[.42,.26],[.48,.21],[.54,.29],[.56,.40],[.51,.47],[.59,.56],[.54,.73],[.46,.59],[.43,.39]],[[.51,.26],[.68,.17],[.85,.24],[.94,.39],[.83,.49],[.72,.43],[.68,.57],[.61,.46],[.56,.35]],[[.76,.65],[.88,.63],[.92,.77],[.8,.77]],[[.28,.09],[.36,.08],[.37,.2],[.31,.25]]];
  for(const sh of shapes){a.beginPath();sh.forEach(([x,y],i)=>i?a.lineTo(x*cx,y*cy):a.moveTo(x*cx,y*cy));a.closePath();a.fillStyle='#66884b';a.fill();a.save();a.clip();for(let i=0;i<260;i++){a.fillStyle=i%2?'#a8a36c44':'#264c2e44';a.beginPath();a.ellipse(r()*cx,r()*cy,r()*18+2,r()*9+1,0,0,Math.PI*2);a.fill()}a.restore()}
  a.fillStyle='#e6eff2';a.fillRect(0,0,cx,10);a.fillRect(0,cy-12,cx,12);
- } else if(key==='jupiter'||key==='saturn'){
- for(let i=0;i<24;i++){a.fillStyle=['#ddc2a0','#996c51','#efd9b7','#b78b67','#6d5148'][i%5];a.globalAlpha=.65;a.beginPath();const y=i*cy/24;a.moveTo(0,y);for(let x=0;x<=cx;x+=8)a.lineTo(x,y+Math.sin(x/70+i)*4);a.lineTo(cx,y+cy/24+7);a.lineTo(0,y+cy/24+7);a.fill()}a.globalAlpha=1;if(key==='jupiter'){a.fillStyle='#a94e37';a.beginPath();a.ellipse(cx*.68,cy*.65,36,13,0,0,7);a.fill()}
+ } else if(['jupiter','saturn','venus','uranus','neptune'].includes(key)){
+ for(let i=0;i<24;i++){a.fillStyle=(['uranus','neptune'].includes(key)?['#96d7e2','#4f85b8','#b1d8e2','#5d93c1','#4e6eaa']:['#ddc2a0','#996c51','#efd9b7','#b78b67','#6d5148'])[i%5];a.globalAlpha=.65;a.beginPath();const y=i*cy/24;a.moveTo(0,y);for(let x=0;x<=cx;x+=8)a.lineTo(x,y+Math.sin(x/70+i)*4);a.lineTo(cx,y+cy/24+7);a.lineTo(0,y+cy/24+7);a.fill()}a.globalAlpha=1;if(key==='jupiter'){a.fillStyle='#a94e37';a.beginPath();a.ellipse(cx*.68,cy*.65,36,13,0,0,7);a.fill()}
  }else{
  for(let i=0;i<1800;i++){a.fillStyle=key==='sun'?(i%2?'#ffe07666':'#8b360d55'):(i%2?'#e3a66d44':'#69362355');a.beginPath();a.ellipse(r()*cx,r()*cy,1+r()*17,1+r()*6,r()*6,0,7);a.fill()}
  }
  for(let i=0;i<9000;i++){a.fillStyle=i%2?'#ffffff09':'#00000010';a.fillRect(r()*cx,r()*cy,1+r()*3,1+r()*2)}
- const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;return t;
+ if(!glOK)return c;const t=new THREE.CanvasTexture(c);t.encoding=THREE.sRGBEncoding;return t;
 }
 function init3d(){
  try{renderer=new THREE.WebGLRenderer({canvas:$('gl'),antialias:true,alpha:false,powerPreference:'low-power'});renderer.setPixelRatio(Math.min(devicePixelRatio,1.6));renderer.setClearColor(0x080e1c);renderer.outputEncoding=THREE.sRGBEncoding;
@@ -79,11 +84,11 @@ function makeModel(){if(!glOK)return;disposeModel();model=new THREE.Group();grou
 function resize(){const b=stage.getBoundingClientRect();width=Math.max(1,b.width);height=Math.max(1,b.height);const d=Math.min(devicePixelRatio,1.6);sim.width=Math.round(width*d);sim.height=Math.round(height*d);ctx.setTransform(d,0,0,d,0,0);if(glOK){renderer.setSize(width,height,false);camera.aspect=width/height;camera.updateProjectionMatrix()}}
 new ResizeObserver(resize).observe(stage);
 function reset(){zoom=1;rx=.12;ry=0;particles=[];ripples=[];activity=0;handPrev=null;pinchPrev=null;twoPrev=null;drag=null;if(data[selected].type==='gas'||data[selected].type==='plasma'){for(let i=0;i<320;i++)particles.push({x:random(),y:random(),vx:0,vy:0,life:1,size:1+random()*4,base:true})}}
-function setMode(m){mode=m;reset();$('sim').hidden=m!=='surface';$('gl').hidden=m==='surface'||!glOK;$('fallback').hidden=glOK||m==='surface';for(const id of ['orbit','interior','surface'])$(id).setAttribute('aria-pressed',String(m===id));$('stageLabel').textContent=m==='interior'?'İç katmanlar · şematik kesit':m==='surface'?'Etkileşimli ortam · model':'3D görünüm · şematik';$('layers').textContent=m==='interior'?data[selected].layers.join(' → '):'';if(m!=='surface')makeModel();}
+function setMode(m){mode=m;reset();$('sim').hidden=m!=='surface'&&glOK;$('gl').hidden=m==='surface'||!glOK;$('fallback').hidden=true;for(const id of ['orbit','interior','surface'])$(id).setAttribute('aria-pressed',String(m===id));$('stageLabel').textContent=m==='interior'?'İç katmanlar · şematik kesit':m==='surface'?'Etkileşimli ortam · model':'3D görünüm · şematik';$('layers').textContent=m==='interior'?data[selected].layers.join(' → '):'';if(m!=='surface')makeModel();if(m==='surface')$('stageLabel').textContent='Ortam deneyine indin · temsili fizik';else if(!glOK)$('stageLabel').textContent+=' · 2D alternatif';}
 function choose(id){selected=id;for(const el of $('planets').children)el.setAttribute('aria-pressed',String(el.dataset.id===id));const d=data[id];$('name').textContent=d.name;$('description').textContent=d.desc;$('experimentText').textContent=d.experiment;$('metricLabel').textContent=d.type==='water'?'Dalga etkinliği (göreli)':d.type==='dust'?'Havalanan model parçacıkları':'Akış hareketi (göreli)';setMode('orbit')}
-for(const [id,d] of Object.entries(data)){const b=document.createElement('button');b.textContent=d.name;b.dataset.id=id;b.onclick=()=>choose(id);$('planets').append(b)}
+for(const id of planetOrder){const d=data[id];const b=document.createElement('button');b.textContent=d.name;b.dataset.id=id;b.onclick=()=>choose(id);$('planets').append(b)}
 for(const m of ['orbit','interior','surface'])$(m).onclick=()=>setMode(m);$('reset').onclick=reset;
-function adjustZoom(mult){zoom=clamp(zoom*mult,.65,2.3)}
+function adjustZoom(mult){zoom=clamp(zoom*mult,.65,2.8);if(mode==='orbit'&&zoom>=2.65){setMode('surface');$('status').textContent='Ortama yaklaştın. Elini hareket ettirerek deneyi başlat.';}}
 $('plus').onclick=()=>adjustZoom(1.18);$('minus').onclick=()=>adjustZoom(1/1.18);
 function disturb(x,y,dx,dy){const d=data[selected].type,power=Number($('intensity').value),speed=Math.min(2,Math.hypot(dx,dy)*45+.15); activity=Math.min(100,activity+speed*power*2);
  if(d==='water'){if(ripples.length>=24)ripples.shift();ripples.push({x,y,r:0,a:Math.min(1,.3+speed*power*.12)});}
@@ -113,7 +118,7 @@ function drawSurface(dt){
  activity*=Math.exp(-dt*.65);$('metric').textContent=d==='dust'?String(particles.length):String(Math.round(activity));
 }
 async function startCamera(){
- if(cameraStarting||stream)return;cameraStarting=true;const id=++epoch;$('cameraBtn').disabled=true;$('status').textContent='El takip modeli hazırlanıyor…';
+ if(cameraStarting||stream)return;cameraStarting=true;const id=++epoch;$('cameraBtn').textContent='El takibini iptal et';$('status').textContent='El takip modeli hazırlanıyor…';
  try{
  if(!navigator.mediaDevices?.getUserMedia)throw Error('Kamera için HTTPS ve izin gerekiyor.');
  // Prototype: third-party downloads are model/code only; no video frames are sent.
@@ -131,7 +136,7 @@ async function startCamera(){
  finally{if(id===epoch){cameraStarting=false;$('cameraBtn').disabled=false}}
 }
 function stopCamera(){epoch++;cameraStarting=false;if(stream)stream.getTracks().forEach(t=>t.stop());stream=null;video.srcObject=null;video.hidden=true;try{handModel?.close()}catch{}handModel=null;handPrev=null;pinchPrev=null;twoPrev=null;lastVideo=-1;$('cursor').hidden=true;$('cameraBtn').textContent='El takibini aç';$('cameraBtn').disabled=false;$('status').textContent='Kamera kapalı. Dokunarak devam edebilirsin.'}
-$('cameraBtn').onclick=()=>stream?stopCamera():startCamera();window.addEventListener('pagehide',stopCamera);document.addEventListener('visibilitychange',()=>{if(document.hidden&&(stream||cameraStarting))stopCamera()});
+$('cameraBtn').onclick=()=>stream||cameraStarting?stopCamera():startCamera();window.addEventListener('pagehide',stopCamera);document.addEventListener('visibilitychange',()=>{if(document.hidden&&(stream||cameraStarting))stopCamera()});
 function track(now){
  if(!stream||!handModel||video.readyState<2||now-lastDetect<65||video.currentTime===lastVideo)return;lastDetect=now;lastVideo=video.currentTime;
  try{const hands=handModel.detectForVideo(video,now).landmarks||[];if(!hands.length){handPrev=pinchPrev=twoPrev=null;$('cursor').hidden=true;return}
@@ -143,8 +148,15 @@ function track(now){
  handPrev=h;pinchPrev=active;
  }catch(e){stopCamera();$('status').textContent='El takibi durdu. Dokunmatik kontrol kullanılabilir.'}
 }
-function frame(now){const dt=Math.min(.05,(now-lastFrame)/1000);lastFrame=now;track(now);if(mode==='surface')drawSurface(dt);else if(glOK){group.rotation.set(rx,ry,0);group.scale.setScalar(zoom);renderer.render(scene,camera)}requestAnimationFrame(frame)}
-init3d();choose('earth');resize();requestAnimationFrame(frame);
+let fallbackTexture=null,fallbackKey='';
+function drawFallback(){const d=data[selected];ctx.fillStyle='#080e1c';ctx.fillRect(0,0,width,height);const radius=Math.min(width,height)*.29*zoom,cx=width/2,cy=height/2;ctx.save();ctx.beginPath();ctx.arc(cx,cy,radius,0,Math.PI*2);ctx.clip();if(mode==='interior'){d.colors.forEach((col,i)=>{ctx.fillStyle='#'+col.toString(16).padStart(6,'0');ctx.beginPath();ctx.arc(cx,cy,radius*(1-i/(d.colors.length+.35)),0,Math.PI*2);ctx.fill()})}else{if(fallbackKey!==selected){fallbackKey=selected;fallbackTexture=texture(selected)}const shift=((ry*radius)%(radius*2)+radius*2)%(radius*2);ctx.drawImage(fallbackTexture,cx-radius+shift,cy-radius,radius*2,radius*2);ctx.drawImage(fallbackTexture,cx-radius+shift-radius*2,cy-radius,radius*2,radius*2);const shade=ctx.createRadialGradient(cx-radius*.35,cy-radius*.35,radius*.1,cx,cy,radius);shade.addColorStop(0,'#ffffff24');shade.addColorStop(1,'#00000099');ctx.fillStyle=shade;ctx.fillRect(cx-radius,cy-radius,radius*2,radius*2)}ctx.restore();if(selected==='saturn'&&mode==='orbit'){ctx.strokeStyle='#d8c4a2';ctx.lineWidth=7;ctx.beginPath();ctx.ellipse(cx,cy,radius*1.75,radius*.38,-.25,0,Math.PI*2);ctx.stroke()}}
+function frame(now){const dt=Math.min(.05,(now-lastFrame)/1000);lastFrame=now;track(now);if(mode==='surface')drawSurface(dt);else if(glOK){group.rotation.set(rx,ry,0);group.scale.setScalar(zoom);renderer.render(scene,camera)}else drawFallback();requestAnimationFrame(frame)}
+let tasks=[],doneTasks=new Set(),pending=null;
+function post(message){if(window.parent!==window)window.parent.postMessage({src:'kesif-lab',...message},location.origin)}
+function renderTasks(){const task=tasks.find(t=>!doneTasks.has(t.id));$('taskPanel').hidden=!tasks.length;$('taskChoices').replaceChildren();$('taskFinish').hidden=!tasks.length||Boolean(task);$('taskPrompt').textContent=task?task.prompt:'Tüm görevler tamamlandı.';$('taskHint').textContent=task?.hint||'';if(!task)return;for(const choice of task.options||[]){const b=document.createElement('button');b.textContent=choice.text;b.disabled=Boolean(pending);b.onclick=()=>{if(pending)return;pending={taskId:task.id,part:choice.id};$('taskFeedback').textContent='Kontrol ediliyor…';renderTasks();post({type:'pick',...pending})};$('taskChoices').append(b)}}
+window.addEventListener('message',e=>{if(e.origin!==location.origin||e.source!==window.parent||e.data?.src!=='anunex')return;const d=e.data;if(d.type==='tasks'){tasks=Array.isArray(d.tasks)?d.tasks:[];doneTasks=new Set(Array.isArray(d.done)?d.done:[]);pending=null;renderTasks()}else if(d.type==='result'&&pending&&d.part===pending.part){if(d.done===true)doneTasks.add(pending.taskId);$('taskFeedback').textContent=d.message||'';pending=null;renderTasks()}});
+$('taskFinish').onclick=()=>{if(tasks.length&&tasks.every(t=>doneTasks.has(t.id)))post({type:'all-done'})};
+init3d();choose('earth');resize();requestAnimationFrame(frame);post({type:'ready'});
 </script>
 </body>
 </html>
