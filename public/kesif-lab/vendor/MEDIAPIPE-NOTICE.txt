@@ -1,0 +1,1 @@
+MediaPipe Tasks Vision 0.10.14, Google LLC / MediaPipe Authors. Official npm package @mediapipe/tasks-vision, Apache-2.0. Model source: Google MediaPipe hand landmarker float16 v1. See https://github.com/google-ai-edge/mediapipe and https://ai.google.dev/edge/mediapipe/solutions/vision/hand_landmarker. Upstream source and package notices apply; no changes to runtime binaries.

@@ -21,7 +21,11 @@
     "seed:generate": "node scripts/generate-demo-seed.mjs && node scripts/generate-demo-college-showcase.mjs && node scripts/generate-standard-role-seed.mjs && node scripts/generate-demo-exam-catalog.mjs && node scripts/make-demo-seeds-idempotent.mjs",
     "seed:privacy:generate": "node scripts/generate-privacy-security-fixture.mjs",
     "seed:local": "npm run seed:generate && wrangler d1 execute yildiz-sinav-db --local --file=tmp/demo-seed.idempotent.sql && wrangler d1 execute yildiz-sinav-db --local --file=tmp/demo-college-showcase.idempotent.sql && wrangler d1 execute yildiz-sinav-db --local --file=tmp/standard-role-seed.idempotent.sql && wrangler d1 execute yildiz-sinav-db --local --file=tmp/demo-exam-catalog.idempotent.sql && wrangler d1 execute yildiz-sinav-db --local --file=tmp/demo-camera-fixture.idempotent.sql && wrangler d1 execute yildiz-sinav-db --local --file=tmp/demo-standard-fixture.idempotent.sql",
-    "seed:remote": "npm run seed:generate && wrangler d1 execute yildiz-sinav-db --remote --file=tmp/demo-seed.idempotent.sql && wrangler d1 execute yildiz-sinav-db --remote --file=tmp/demo-college-showcase.idempotent.sql && wrangler d1 execute yildiz-sinav-db --remote --file=tmp/standard-role-seed.idempotent.sql && wrangler d1 execute yildiz-sinav-db --remote --file=tmp/demo-exam-catalog.idempotent.sql && wrangler d1 execute yildiz-sinav-db --remote --file=tmp/demo-camera-fixture.idempotent.sql && wrangler d1 execute yildiz-sinav-db --remote --file=tmp/demo-standard-fixture.idempotent.sql"
+    "seed:remote": "npm run seed:generate && wrangler d1 execute yildiz-sinav-db --remote --file=tmp/demo-seed.idempotent.sql && wrangler d1 execute yildiz-sinav-db --remote --file=tmp/demo-college-showcase.idempotent.sql && wrangler d1 execute yildiz-sinav-db --remote --file=tmp/standard-role-seed.idempotent.sql && wrangler d1 execute yildiz-sinav-db --remote --file=tmp/demo-exam-catalog.idempotent.sql && wrangler d1 execute yildiz-sinav-db --remote --file=tmp/demo-camera-fixture.idempotent.sql && wrangler d1 execute yildiz-sinav-db --remote --file=tmp/demo-standard-fixture.idempotent.sql",
+    "predev": "node scripts/prepare-uzay-xr-assets.mjs --optional",
+    "prebuild": "node scripts/prepare-uzay-xr-assets.mjs --optional",
+    "test:uzay-xr": "node scripts/test-uzay-xr.cjs",
+    "prepare:uzay-xr": "node scripts/prepare-uzay-xr-assets.mjs"
   },
   "dependencies": {
     "@pdf-lib/fontkit": "^1.1.1",

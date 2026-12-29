@@ -27,4 +27,7 @@ run("choose('earth');adjustZoom(3)");assert.equal(run('mode'),'surface');
 handlers.message({origin:'https://fake.test',source:parent,data:{src:'anunex',type:'tasks',tasks:[{id:'x'}]}});assert.equal(run('tasks.length'),0);
 handlers.message({origin:'https://example.test',source:parent,data:{src:'anunex',type:'tasks',tasks:[{id:'t',prompt:'Soru',options:[{id:'a',text:'A'}]}],done:[]}});
 assert.equal(run('tasks.length'),1);el.taskChoices.children[0].onclick();assert.equal(messages.at(-1).type,'pick');handlers.message({origin:'https://example.test',source:parent,data:{src:'anunex',type:'result',part:'a',done:true,message:'Doğru'}});assert.equal(run("doneTasks.has('t')"),true);el.taskFinish.onclick();assert.equal(messages.at(-1).type,'all-done');
+run("choose('saturn');setMode('rings');control(.72,.50,.04,.02);drawOverview(.05)");assert.equal(run('ringGrains.length'),650);assert(run('activity')>0);
+run("setMode('system');drawOverview(.05)");assert.equal(run('mode'),'system');
+run("setMode('compare');drawOverview(.05)");assert.equal(run('diameters.earth'),1);
 console.log('PASS: 2D fallback, all surface simulation states, layers, zoom bounds, reset, camera cleanup state');
