@@ -87,7 +87,7 @@
     "lines": [
      [
       "M",
-      "Dört metrekaredir! Dört çarpı bir."
+      "Bir tarhın alanı dört metrekaredir, çünkü dört metre ile bir metreyi çarptık."
      ]
     ]
    },
@@ -175,7 +175,7 @@
     "lines": [
      [
       "L",
-      "Üç metrekaredir! Üç çarpı iki altı, ikiye bölünce üç."
+      "Üçgen tarhın alanı üç metrekaredir. Üç ile ikiyi çarpınca altı eder, ikiye bölünce de üç kalır."
      ]
     ]
    }
