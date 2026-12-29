@@ -1,0 +1,198 @@
+{
+  "id": "lab-fb612-uzay-xr",
+  "outcomeCode": "FB.6.1.2",
+  "gradeLevel": 6,
+  "title": "Keşif Lab: Uzay XR",
+  "summary": "Güneş ve sekiz gezegeni model üzerinde incele, su ve atmosfer deneylerini keşfet; beş değerlendirme görevini tamamla.",
+  "rights": "OWNED",
+  "onay": {
+    "durum": "REVIEW",
+    "not": "Gerçek cihaz ve müfredat incelemesinden sonra ANUNEX editörü onaylar."
+  },
+  "book": {
+    "cover": {
+      "title": "Uzay XR",
+      "subtitle": "Keşif Lab · 6. sınıf",
+      "art": "/kesif-lab/uzay-xr-kapak.svg"
+    },
+    "lab": {
+      "scene": "/kesif-lab/uzay-xr.html"
+    },
+    "pages": [
+      {
+        "id": "intro",
+        "text": "Güneş ve sekiz gezegeni seçerek döndür, yakınlaş ve iç katmanları incele. Görsel model gerçek boyut ve uzaklıkları temsil etmez."
+      },
+      {
+        "id": "page-g1",
+        "text": "Güneş sisteminin merkezindeki gök cismini seç.",
+        "task": {
+          "id": "g1",
+          "kind": "CHOICE",
+          "prompt": "Güneş sisteminin merkezindeki gök cismini seç.",
+          "hint": "Gezegenler onun çevresinde dolanır.",
+          "options": [
+            {
+              "id": "sun",
+              "text": "Güneş"
+            },
+            {
+              "id": "earth",
+              "text": "Dünya"
+            },
+            {
+              "id": "jupiter",
+              "text": "Jüpiter"
+            }
+          ],
+          "key": {
+            "correct": [
+              "sun"
+            ],
+            "messages": {
+              "sun": "Doğru! Güneş, sistemin merkezindeki yıldızdır.",
+              "earth": "Tekrar dene. Gezegenler onun çevresinde dolanır.",
+              "jupiter": "Tekrar dene. Gezegenler onun çevresinde dolanır."
+            }
+          }
+        }
+      },
+      {
+        "id": "page-g2",
+        "text": "Sıvı su dalgalarını incelediğin kayalık gezegen hangisi?",
+        "task": {
+          "id": "g2",
+          "kind": "CHOICE",
+          "prompt": "Sıvı su dalgalarını incelediğin kayalık gezegen hangisi?",
+          "hint": "Yaşadığımız gezegen.",
+          "options": [
+            {
+              "id": "mars",
+              "text": "Mars"
+            },
+            {
+              "id": "earth",
+              "text": "Dünya"
+            },
+            {
+              "id": "saturn",
+              "text": "Satürn"
+            }
+          ],
+          "key": {
+            "correct": [
+              "earth"
+            ],
+            "messages": {
+              "mars": "Tekrar dene. Yaşadığımız gezegen.",
+              "earth": "Doğru! Dünya'nın okyanuslarında sıvı su bulunur.",
+              "saturn": "Tekrar dene. Yaşadığımız gezegen."
+            }
+          }
+        }
+      },
+      {
+        "id": "page-g3",
+        "text": "Toz fırtınalarıyla bilinen kırmızı gezegeni seç.",
+        "task": {
+          "id": "g3",
+          "kind": "CHOICE",
+          "prompt": "Toz fırtınalarıyla bilinen kırmızı gezegeni seç.",
+          "hint": "Yüzeyinde demir oksit içeren toz bulunur.",
+          "options": [
+            {
+              "id": "venus",
+              "text": "Venüs"
+            },
+            {
+              "id": "mars",
+              "text": "Mars"
+            },
+            {
+              "id": "neptune",
+              "text": "Neptün"
+            }
+          ],
+          "key": {
+            "correct": [
+              "mars"
+            ],
+            "messages": {
+              "venus": "Tekrar dene. Yüzeyinde demir oksit içeren toz bulunur.",
+              "mars": "Doğru! Mars'ın yüzeyindeki ince toz rüzgârla taşınabilir.",
+              "neptune": "Tekrar dene. Yüzeyinde demir oksit içeren toz bulunur."
+            }
+          }
+        }
+      },
+      {
+        "id": "page-g4",
+        "text": "Hangi gök cismi gaz devidir ve belirgin halkaları vardır?",
+        "task": {
+          "id": "g4",
+          "kind": "CHOICE",
+          "prompt": "Hangi gök cismi gaz devidir ve belirgin halkaları vardır?",
+          "hint": "Halkalar ağırlıklı olarak buz parçacıkları içerir.",
+          "options": [
+            {
+              "id": "mercury",
+              "text": "Merkür"
+            },
+            {
+              "id": "saturn",
+              "text": "Satürn"
+            },
+            {
+              "id": "earth",
+              "text": "Dünya"
+            }
+          ],
+          "key": {
+            "correct": [
+              "saturn"
+            ],
+            "messages": {
+              "mercury": "Tekrar dene. Halkalar ağırlıklı olarak buz parçacıkları içerir.",
+              "saturn": "Doğru! Satürn gaz devidir; belirgin halkaları buz ve kaya parçacıklarından oluşur.",
+              "earth": "Tekrar dene. Halkalar ağırlıklı olarak buz parçacıkları içerir."
+            }
+          }
+        }
+      },
+      {
+        "id": "page-g5",
+        "text": "Bu modelde gezegenlerin ekranda aynı boyda görünmesi ne anlama gelir?",
+        "task": {
+          "id": "g5",
+          "kind": "CHOICE",
+          "prompt": "Bu modelde gezegenlerin ekranda aynı boyda görünmesi ne anlama gelir?",
+          "hint": "Gözlem için ayrı ayrı büyütülmüşlerdir.",
+          "options": [
+            {
+              "id": "same",
+              "text": "Gerçekte aynı büyüklükteler"
+            },
+            {
+              "id": "scale",
+              "text": "Görsel ölçek temsilîdir"
+            },
+            {
+              "id": "distance",
+              "text": "Güneş'e aynı uzaklıktalar"
+            }
+          ],
+          "key": {
+            "correct": [
+              "scale"
+            ],
+            "messages": {
+              "same": "Tekrar dene. Gözlem için ayrı ayrı büyütülmüşlerdir.",
+              "scale": "Doğru! Modelin görsel ölçeği temsilîdir; gerçek çaplar ve uzaklıklar farklıdır.",
+              "distance": "Tekrar dene. Gözlem için ayrı ayrı büyütülmüşlerdir."
+            }
+          }
+        }
+      }
+    ]
+  }
+}

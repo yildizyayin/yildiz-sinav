@@ -1,0 +1,33 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const html=fs.readFileSync(__dirname+'/../public/kesif-lab/uzay-xr.html','utf8');
+const source=html.match(/<script>\n([\s\S]*)<\/script>/)[1];
+const el={};function element(){return {children:[],style:{},dataset:{},hidden:false,attributes:{},value:'3',append(x){this.children.push(x)},replaceChildren(){this.children=[]},setAttribute(k,v){this.attributes[k]=v},getContext(){return ctx},getBoundingClientRect(){return{width:800,height:500,left:0,top:0}},addEventListener(){},setPointerCapture(){}}}
+const ctx=new Proxy({createRadialGradient(){return {addColorStop(){}}},createLinearGradient(){return {addColorStop(){}}}}, {get(t,p){return t[p]??(()=>{})}});
+const document={getElementById(id){return el[id]??=element()},createElement:element,addEventListener(){}};
+const parent={postMessage(m){messages.push(m)}};const messages=[];const handlers={};const c=vm.createContext({document,location:{origin:'https://example.test'},window:{parent,addEventListener(n,f){handlers[n]=f}},performance:{now:()=>100},ResizeObserver:class{observe(){}},requestAnimationFrame(){},devicePixelRatio:1,console:{warn(){}},THREE:{WebGLRenderer:class{constructor(){throw Error('no GL')}}}});
+vm.runInContext(source,c);
+function run(x){return vm.runInContext(x,c)}
+assert.equal(run('selected'),'earth');
+assert.equal(run('glOK'),false);
+assert.equal(run('$("fallback").hidden'),true);assert.equal(run('$("sim").hidden'),false);assert.equal(run("planetOrder.length"),9);run("drawFallback()");
+run("setMode('surface');disturb(.5,.5,.02,.03);drawSurface(.01)");
+assert(run('ripples.length')>0);assert(+el.metric.textContent>0);
+run("choose('mars');setMode('surface');disturb(.4,.5,.03,.02);drawSurface(.01)");
+assert(run('particles.length')>0);assert(+el.metric.textContent>0);
+run("choose('jupiter');setMode('surface');disturb(.4,.5,.03,.02);drawSurface(.01)");
+assert(run('particles.some(p=>Math.abs(p.vx)>0)'));assert(+el.metric.textContent>0);
+run("choose('sun');setMode('surface');disturb(.4,.5,.03,.02);drawSurface(.01)");
+assert(run('particles.some(p=>Math.abs(p.vx)>0)'));
+run("choose('saturn');setMode('interior')");
+assert(el.layers.textContent.includes('Metalik hidrojen'));
+run('adjustZoom(50)');assert.equal(run('zoom'),2.8);
+run('reset()');assert.equal(run('zoom'),1);
+run('stopCamera()');assert.equal(run('stream'),null);
+run("choose('earth');adjustZoom(3)");assert.equal(run('mode'),'surface');
+handlers.message({origin:'https://fake.test',source:parent,data:{src:'anunex',type:'tasks',tasks:[{id:'x'}]}});assert.equal(run('tasks.length'),0);
+handlers.message({origin:'https://example.test',source:parent,data:{src:'anunex',type:'tasks',tasks:[{id:'t',prompt:'Soru',options:[{id:'a',text:'A'}]}],done:[]}});
+assert.equal(run('tasks.length'),1);el.taskChoices.children[0].onclick();assert.equal(messages.at(-1).type,'pick');handlers.message({origin:'https://example.test',source:parent,data:{src:'anunex',type:'result',part:'a',done:true,message:'Doğru'}});assert.equal(run("doneTasks.has('t')"),true);el.taskFinish.onclick();assert.equal(messages.at(-1).type,'all-done');
+run("choose('saturn');setMode('rings');control(.72,.50,.04,.02);drawOverview(.05)");assert.equal(run('ringGrains.length'),650);assert(run('activity')>0);
+run("setMode('system');drawOverview(.05)");assert.equal(run('mode'),'system');
+run("setMode('compare');drawOverview(.05)");assert.equal(run('diameters.earth'),1);
+console.log('PASS: 2D fallback, all surface simulation states, layers, zoom bounds, reset, camera cleanup state');

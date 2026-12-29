@@ -1,0 +1,25 @@
+const {chromium}=require('playwright');
+const fs=require('fs'), path=require('path'), http=require('http'),assert=require('assert');
+const root=path.resolve(process.env.XR_WEB_ROOT||path.join(__dirname,'../public/kesif-lab'));
+const types={'.html':'text/html','.js':'text/javascript','.mjs':'text/javascript','.wasm':'application/wasm','.jpg':'image/jpeg','.png':'image/png','.json':'application/json','.task':'application/octet-stream'};
+const server=http.createServer((req,res)=>{const file=path.resolve(root,'.'+new URL(req.url,'http://localhost').pathname);if(!file.startsWith(root+path.sep)||!fs.existsSync(file)||!fs.statSync(file).isFile()){res.writeHead(404).end();return}res.setHeader('Content-Type',types[path.extname(file)]||'application/octet-stream');fs.createReadStream(file).pipe(res)});
+(async()=>{await new Promise(r=>server.listen(0,'127.0.0.1',r));let browser;try{
+ browser=await chromium.launch({headless:true,...(process.env.XR_CHROMIUM_PATH?{executablePath:process.env.XR_CHROMIUM_PATH}:{}),args:['--no-sandbox','--disable-dev-shm-usage','--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--use-fake-device-for-media-stream','--use-fake-ui-for-media-stream']});
+ const ctx=await browser.newContext({viewport:{width:900,height:750},permissions:['camera']});const page=await ctx.newPage();let errors=[];page.on('pageerror',e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:'+server.address().port+'/uzay-xr.html');
+ await page.waitForFunction(()=>maps.get('earth')?.ready===true);
+ console.log('WebGL ready',await page.evaluate(()=>glOK));assert(await page.evaluate(()=>glOK));
+ 
+ await page.getByRole('button',{name:'Güneş sistemi',exact:true}).click();await page.waitForTimeout(200);assert.equal(await page.evaluate(()=>mode),'system');
+ await page.getByRole('button',{name:'Boyut karşılaştırması',exact:true}).click();await page.waitForTimeout(100);assert.equal(await page.evaluate(()=>mode),'compare');
+ await page.getByRole('button',{name:'Dünya',exact:true}).click();await page.getByRole('button',{name:'İç katmanlar'}).click();await page.waitForTimeout(200);
+ await page.getByRole('button',{name:'Ortama yaklaş'}).click();
+ await page.locator('#stage').scrollIntoViewIfNeeded();let box=await page.locator('#stage').boundingBox();console.log('surface stage',box,await page.evaluate(()=>mode));await page.mouse.move(box.x+box.width*.35,box.y+box.height*.5);await page.mouse.down();await page.mouse.move(box.x+box.width*.65,box.y+box.height*.55,{steps:5});await page.mouse.up();console.log('water',await page.evaluate(()=>({ripples:ripples.length,activity})));assert(await page.evaluate(()=>ripples.length>0));
+ await page.getByRole('button',{name:'Mars',exact:true}).click();await page.waitForFunction(()=>maps.get('mars')?.ready===true);await page.getByRole('button',{name:'Ortama yaklaş'}).click();await page.locator('#stage').scrollIntoViewIfNeeded();box=await page.locator('#stage').boundingBox();await page.mouse.move(box.x+box.width*.35,box.y+box.height*.5);await page.mouse.down();await page.mouse.move(box.x+box.width*.65,box.y+box.height*.55,{steps:5});await page.mouse.up();console.log('dust',await page.evaluate(()=>particles.length));assert(await page.evaluate(()=>particles.length>0));
+ await page.getByRole('button',{name:'Satürn',exact:true}).click();await page.getByRole('button',{name:'Satürn halkaları'}).click();assert.equal(await page.evaluate(()=>mode),'rings');await page.waitForTimeout(150);
+ console.log('Surfaces and ring tests passed');await page.getByRole('button',{name:'El takibini aç'}).click();await page.waitForFunction(()=>stream!==null&&handModel!==null||(!cameraStarting&&!stream),{},{timeout:45000});console.log('Camera status',await page.locator('#status').innerText());assert(await page.evaluate(()=>stream!==null&&handModel!==null));await page.waitForTimeout(700);
+ // Synthetic landmarks test gesture mapping; actual camera model was initialized above.
+ await page.evaluate(()=>{const saved=handModel;const previous=mode;setMode('orbit'); const hand=(x,y)=>{const l=Array.from({length:21},()=>({x,y,z:0}));l[0]={x,y:y+.2};l[9]={x,y};l[4]={x:x+.01,y};l[8]={x,y};return l};let fake=[[hand(.5,.5)],[hand(.4,.5)]];handModel={detectForVideo:()=>({landmarks:fake.shift()||[]})};lastVideo=-1;lastDetect=-100;track(performance.now()+100);lastVideo=-1;lastDetect=-100;track(performance.now()+200);if(Math.abs(ry)<.01)throw Error('Single-hand gesture must turn model');handModel=saved;setMode(previous)});await page.getByRole('button',{name:'El takibini kapat'}).click();assert(await page.evaluate(()=>stream===null&&handModel===null));
+ await page.setViewportSize({width:390,height:844});await page.getByRole('button',{name:'Dünya',exact:true}).click();await page.waitForTimeout(200);assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
+ console.log('page errors',errors);assert.deepEqual(errors,[]);console.log('PASS browser: maps, WebGL, cutaway, environment input, rings, camera model init/stop, mobile viewport');
+ }finally{await browser?.close();server.close()}})().catch(e=>{console.error(e);process.exitCode=1});
