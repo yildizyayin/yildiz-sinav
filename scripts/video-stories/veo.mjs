@@ -6,10 +6,12 @@ const [, , specPath, outDir] = process.argv;
 const key = process.env.GEMINI_API_KEY; if (!key) { console.log('GEMINI_API_KEY yok.'); process.exit(3); }
 const spec = JSON.parse(readFileSync(specPath, 'utf8')); mkdirSync(outDir, { recursive: true });
 const API = 'https://generativelanguage.googleapis.com/v1beta', H = { 'Content-Type': 'application/json', 'x-goog-api-key': key };
-const list = await (await fetch(`${API}/models?pageSize=200`, { headers: H })).json();
-const veo = (list.models || []).map((m) => m.name.replace('models/', '')).filter((n) => /veo/i.test(n));
+const names = []; let tok = '';
+do { const l = await (await fetch(`${API}/models?pageSize=200${tok ? '&pageToken=' + tok : ''}`, { headers: H })).json(); (l.models || []).forEach((m) => names.push(m.name.replace('models/', ''))); tok = l.nextPageToken || ''; } while (tok);
+console.log('Model sayısı:', names.length);
+const veo = names.filter((n) => /veo/i.test(n));
 console.log('Veo modelleri:', veo.join(', ') || '(yok)');
-const want = spec.model || veo.filter((n) => /fast/.test(n) && !/lite/.test(n)).sort().reverse()[0];
+const want = spec.model || veo.filter((n) => /fast/.test(n) && !/lite/.test(n)).sort().reverse()[0] || 'veo-3.1-fast-generate-preview';
 if (!want) { console.log('Uygun Veo Fast modeli yok.'); process.exit(4); }
 console.log('Model:', want);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
