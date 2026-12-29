@@ -118,19 +118,19 @@
    {
     "at": [
      18.2,
-     24.2
+     25.4
     ],
     "lines": [
      [
       "O",
-      "Bir virgül iki beş; bir tam, onda iki ve yüzde beş. Yani bir tam yüzde yirmi beş."
+      "Bir virgül iki beşte bir tam, onda iki ve yüzde beş var. Yani bu sayı bir tam yüzde yirmi beştir."
      ]
     ]
    },
    {
     "at": [
-     24.8,
-     29.4
+     26.0,
+     30.6
     ],
     "lines": [
      [
@@ -141,13 +141,13 @@
    },
    {
     "at": [
-     31.8,
-     34.0
+     33.0,
+     37.2
     ],
     "lines": [
      [
       "L",
-      "Onda iki! Sıfır virgül iki."
+      "İki rakamı onda birler basamağında, yani değeri onda iki!"
      ]
     ]
    }
@@ -192,12 +192,12 @@
    {
     "at": [
      17.5,
-     21.4
+     22.5
     ],
     "lines": [
      [
       "M",
-      "İki virgül otuz yedi! İki bütün, onda üç, yüzde yedi."
+      "Bu sayı iki virgül otuz yedi! İki bütün, onda üç ve yüzde yedi var."
      ]
     ]
    }
@@ -218,19 +218,19 @@
    {
     "at": [
      6.1,
-     12.8
+     14.6
     ],
     "lines": [
      [
       "N",
-      "Sıfır virgül beş, onda beş. Sıfır virgül elli, yüzde elli. Onda beş, yüzde elliye eşittir."
+      "Sıfır virgül beş, onda beş demektir. Sıfır virgül elli ise yüzde ellidir. Onda beş ile yüzde elli aynı değerdedir."
      ]
     ]
    },
    {
     "at": [
-     13.4,
-     17.2
+     15.2,
+     19.0
     ],
     "lines": [
      [
@@ -241,8 +241,8 @@
    },
    {
     "at": [
-     19.6,
-     21.8
+     21.4,
+     23.6
     ],
     "lines": [
      [
