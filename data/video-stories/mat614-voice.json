@@ -1,0 +1,271 @@
+{
+ "story": "mat614",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     4.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Ekimin ilk haftası. Kartallar, Ortaokullar Ligi'ne katıldı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.5,
+     11.2
+    ],
+    "lines": [
+     [
+      "B",
+      "Sahayı Şimşekler takımıyla paylaşıyoruz. Biz üç günde bir antrenman yapıyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.8,
+     16.3
+    ],
+    "lines": [
+     [
+      "M",
+      "Şimşekler de dört günde bir. Aynı gün gelirsek saha karışır!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.9,
+     21.4
+    ],
+    "lines": [
+     [
+      "O",
+      "O zaman takvime bakalım. İki takım ilk kez hangi gün çakışır?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     7.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Kartallar üç günde bir: üç, altı, dokuz, on iki. Şimşekler dört günde bir: dört, sekiz, on iki."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.1,
+     10.4
+    ],
+    "lines": [
+     [
+      "L",
+      "On ikinci gün ikisi de sahada!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.0,
+     16.7
+    ],
+    "lines": [
+     [
+      "N",
+      "On iki, üçün ve dördün ortak katıdır. İlk ortak kata en küçük ortak kat denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.3,
+     20.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Çakışmalar hangi günlerde tekrar eder?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.6,
+     26.6
+    ],
+    "lines": [
+     [
+      "M",
+      "On iki, yirmi dört, otuz altı! Hepsi on ikinin katları."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     5.3
+    ],
+    "lines": [
+     [
+      "O",
+      "Bir sorun daha var. Elimizde on sekiz top ve yirmi dört koni var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.9,
+     13.5
+    ],
+    "lines": [
+     [
+      "O",
+      "Bunları eşit gruplara ayırıp her gruba aynı sayıda top ve koni vereceğiz. En çok kaç grup yapabiliriz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.1,
+     24.1
+    ],
+    "lines": [
+     [
+      "N",
+      "On sekizin bölenleri: bir, iki, üç, altı, dokuz, on sekiz. Yirmi dördün bölenleri: bir, iki, üç, dört, altı, sekiz, on iki, yirmi dört."
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.7,
+     28.7
+    ],
+    "lines": [
+     [
+      "N",
+      "On sekiz ile yirmi dördün en büyük ortak böleni kaçtır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     31.1,
+     35.3
+    ],
+    "lines": [
+     [
+      "L",
+      "Altı! Altı grup olur. Her gruba üç top, dört koni düşer."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     7.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Kartallar iki günde bir, Şimşekler beş günde bir çalışsaydı ilk çakışma kaçıncı gün olurdu?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.6,
+     13.4
+    ],
+    "lines": [
+     [
+      "B",
+      "Onuncu gün! İkinin ve beşin en küçük ortak katı on."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     3.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Hangisi on iki ile on sekizin ortak bölenidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.3,
+     8.7
+    ],
+    "lines": [
+     [
+      "O",
+      "Altı! İkisini de kalansız böler."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.3,
+     13.7
+    ],
+    "lines": [
+     [
+      "B",
+      "Takvim hazır! Kuantum, sen de sahaya ayda bir gel, tamam mı?"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

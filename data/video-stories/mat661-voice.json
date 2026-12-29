@@ -1,0 +1,259 @@
+{
+ "story": "mat661",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     4.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Ekimin ikinci haftası. Kartallar penaltı antrenmanında!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.2,
+     7.4
+    ],
+    "lines": [
+     [
+      "B",
+      "Ben her penaltıyı atarım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.0,
+     14.0
+    ],
+    "lines": [
+     [
+      "M",
+      "Tahmin etmek için önce gözlem yapalım. Bulut yirmi penaltı atsın, Elif not alsın."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     3.1
+    ],
+    "lines": [
+     [
+      "L",
+      "Yirmi atışta on beş gol, beş kaçan."
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.7,
+     10.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Gözleme dayalı olasılık, olayın kaç kez gerçekleştiğinin toplam deneme sayısına oranıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.9,
+     14.7
+    ],
+    "lines": [
+     [
+      "N",
+      "Gözleme göre Bulut'un gol atma olasılığı hangisidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.1,
+     19.7
+    ],
+    "lines": [
+     [
+      "B",
+      "On beş bölü yirmi, yani dörtte üç!"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     3.8
+    ],
+    "lines": [
+     [
+      "M",
+      "Peki bir sonraki atışın gol olacağı kesin mi?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.4,
+     10.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Hayır. Olasılık kesinlik değil, tahmindir. Deneme sayısı arttıkça tahmin güçlenir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.1,
+     14.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Bulut yüz penaltı atarsa yaklaşık kaç gol bekleriz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.3,
+     20.0
+    ],
+    "lines": [
+     [
+      "L",
+      "Yetmiş beş civarı! Yüzün dörtte üçü."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     4.5
+    ],
+    "lines": [
+     [
+      "M",
+      "Ben de kaleye geçtim. Yirmi atışın sekizini kurtardım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.1,
+     9.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Gözleme göre Kenan'ın kurtarış olasılığı hangisidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.4,
+     13.8
+    ],
+    "lines": [
+     [
+      "O",
+      "Sekiz bölü yirmi, yani beşte iki."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     6.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Elif beş atış gözlemledi ve beşi de gol oldu. Bulut her penaltıyı atar demek doğru mu?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.3,
+     13.4
+    ],
+    "lines": [
+     [
+      "L",
+      "Doğru değil! Beş atış çok az, daha fazla gözlem gerekir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.0,
+     16.2
+    ],
+    "lines": [
+     [
+      "B",
+      "Tamam, yarın yüz penaltı daha!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.8,
+     20.5
+    ],
+    "lines": [
+     [
+      "M",
+      "Kuantum da topun peşinde, o da antrenmana katıldı!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

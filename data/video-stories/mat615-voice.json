@@ -1,0 +1,307 @@
+{
+ "story": "mat615",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     3.1
+    ],
+    "lines": [
+     [
+      "N",
+      "Ekim sonu. Altı A, bilim müzesinde!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.7,
+     6.8
+    ],
+    "lines": [
+     [
+      "O",
+      "Dokunmak yasak çocuklar, sadece bakıyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.4,
+     10.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Şu parlak düğme ne işe yarıyor acaba?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.7,
+     13.1
+    ],
+    "lines": [
+     [
+      "L",
+      "Bulut! Her yer bloklara dönüştü!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Yapı blokları evrenine hoş geldiniz! Çıkmak için kapıların şifresini çözmelisiniz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.2,
+     10.9
+    ],
+    "lines": [
+     [
+      "M",
+      "Kapıda bir ölçü yazıyor: bir virgül iki beş metre."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.5,
+     17.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Virgülden sonraki ilk basamak onda birler, ikinci basamak yüzde birler basamağıdır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.2,
+     24.2
+    ],
+    "lines": [
+     [
+      "O",
+      "Bir virgül iki beş; bir tam, onda iki ve yüzde beş. Yani bir tam yüzde yirmi beş."
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.8,
+     29.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir virgül iki beşte, iki rakamının basamak değeri hangisidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     31.8,
+     34.0
+    ],
+    "lines": [
+     [
+      "L",
+      "Onda iki! Sıfır virgül iki."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.1
+    ],
+    "lines": [
+     [
+      "N",
+      "İkinci kapı. Büyük kutu bir bütün, çubuk onda bir, küçük blok yüzde birdir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.7,
+     10.7
+    ],
+    "lines": [
+     [
+      "B",
+      "Elimde iki büyük kutu, üç çubuk ve yedi küçük blok var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.3,
+     15.1
+    ],
+    "lines": [
+     [
+      "N",
+      "Bulut'un blokları hangi ondalık gösterimle yazılır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.5,
+     21.4
+    ],
+    "lines": [
+     [
+      "M",
+      "İki virgül otuz yedi! İki bütün, onda üç, yüzde yedi."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     5.5
+    ],
+    "lines": [
+     [
+      "O",
+      "Üçüncü kapı soruyor: sıfır virgül beş ile sıfır virgül elli aynı mı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.1,
+     12.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Sıfır virgül beş, onda beş. Sıfır virgül elli, yüzde elli. Onda beş, yüzde elliye eşittir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.4,
+     17.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Hangisi sıfır virgül yedi ile aynı değeri gösterir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.6,
+     21.8
+    ],
+    "lines": [
+     [
+      "L",
+      "Yüzde yetmiş! Kapı açıldı!"
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     5.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Son kapı. Sıfır virgül otuz beşte, beş rakamı hangi basamaktadır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.7,
+     9.9
+    ],
+    "lines": [
+     [
+      "M",
+      "Yüzde birler basamağında!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.5,
+     14.4
+    ],
+    "lines": [
+     [
+      "O",
+      "Müzeye döndük! Bulut, düğmeye bir daha dokunmak yok."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.0,
+     18.2
+    ],
+    "lines": [
+     [
+      "B",
+      "Söz veriyorum! Ama galiba Kuantum dokundu..."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

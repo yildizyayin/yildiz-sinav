@@ -1,0 +1,283 @@
+{
+ "story": "mat616",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     6.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Yirmi dört Kasım, Öğretmenler Günü! Altı A, öğretmenler odasına pasta getirdi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.9,
+     10.3
+    ],
+    "lines": [
+     [
+      "L",
+      "Üç pasta getirdik, odada da dört öğretmen var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.9,
+     16.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Üç pastayı dört kişiye nasıl eşit böleriz? Kimseye tam pasta düşmüyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.7,
+     21.9
+    ],
+    "lines": [
+     [
+      "O",
+      "Haydi deneyelim. Bir pastayı dört kişiye bölersek her birine ne düşer?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     2.7
+    ],
+    "lines": [
+     [
+      "M",
+      "Dörtte bir!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.3,
+     9.5
+    ],
+    "lines": [
+     [
+      "N",
+      "İki pastayı dört kişiye bölersek her biri iki tane dörtte bir, yani dörtte iki alır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.1,
+     12.3
+    ],
+    "lines": [
+     [
+      "L",
+      "Üç pastada da dörtte üç!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.9,
+     21.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir desen var: a tane bütünü b kişiye paylaştırınca her biri a bölü b alır. Bölme işlemi kesirle gösterilebilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.8,
+     26.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Üç pasta dört öğretmene eşit paylaştırılırsa her biri ne kadar alır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     29.3,
+     31.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Dörtte üç! Üç bölü dört."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     3.7
+    ],
+    "lines": [
+     [
+      "O",
+      "Bir de börek var. Beş börek, iki öğretmene."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.3,
+     9.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Beş börek iki kişiye eşit paylaştırılırsa her biri kaç börek alır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.6,
+     15.8
+    ],
+    "lines": [
+     [
+      "M",
+      "Beş bölü iki! İki tam bir bölü iki, yani iki buçuk börek."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     6.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Kesir çizgisi aslında bir bölme işaretidir. Yedi bölü sekiz, yedinin sekize bölümüdür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.5,
+     10.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Hangi bölme işlemi beşte iki kesrini gösterir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.3,
+     15.5
+    ],
+    "lines": [
+     [
+      "L",
+      "İki bölü beş!"
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     5.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Altı pasta üç öğretmene eşit paylaştırılırsa her biri kaç pasta alır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.0,
+     10.5
+    ],
+    "lines": [
+     [
+      "B",
+      "İki tam pasta! Altı bölü üç, iki."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.1,
+     14.2
+    ],
+    "lines": [
+     [
+      "O",
+      "Teşekkürler altı A, çok güzel bir sürpriz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.8,
+     17.3
+    ],
+    "lines": [
+     [
+      "M",
+      "Kuantum! O pasta öğretmenler için!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}
