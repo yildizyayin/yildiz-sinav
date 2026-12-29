@@ -1,0 +1,30 @@
+{
+  "note": "İkinci deneme (sahip, 29 Aralık 2026): Bulut'un kimliği sahibin '6-A'da Bir Gün' model sayfasından. Bulut sahibin gerçek çocuğudur; yalnızca çizgi film karakteri olarak çizilir.",
+  "style": "Keep exactly the character design and art style of the reference image of the boy: same face, same head shape, same hairstyle and hair color (dark brown, thick, shaggy hair that covers the ears and reaches the jaw, separated pointed bangs on the forehead), same big dark eyes, small nose, same red hoodie with white drawstrings and navy front pocket, same dark blue jeans, same white sneakers. Clean dark outlines, soft cel shading, children's 2D animation look, detailed hands with five fingers. Pure plain white background. No text, no letters, no logos, no ground shadow.",
+  "jobs": [
+    {
+      "id": "sayfa",
+      "refs": ["ref/bulut-model.png"],
+      "aspect": "16:9",
+      "prompt": "Character turnaround sheet of this boy, Bulut, 11 years old. Four full-body views side by side with equal height: front, three-quarter, side profile facing right, back. Relaxed standing pose, arms down, friendly smile. The hair must look the same as in the reference from every angle."
+    },
+    {
+      "id": "ifadeler",
+      "refs": ["ref/bulut-model.png", "@sayfa"],
+      "aspect": "16:9",
+      "prompt": "Expression and hand sheet of this same boy. Top two rows: eight head-and-shoulders close-ups facing front, same size: happy smile, big laugh with open mouth, surprised, thinking with a finger on his chin, sad, determined, joyful shout celebrating a goal, wink. Bottom row: six of his hands with red hoodie cuffs: pointing finger, thumbs up, open hand waving, fist, open palm explaining, victory sign."
+    },
+    {
+      "id": "yuru4",
+      "refs": ["ref/bulut-model.png", "@sayfa"],
+      "aspect": "21:9",
+      "prompt": "Four walk-cycle key poses of this same boy, side view facing right, full body, in one row, evenly spaced, same size, feet on the same ground line. Pose 1 CONTACT: right leg stretched forward with the heel touching the ground, left leg stretched back on its toes, left arm swung forward, right arm swung back. Pose 2 DOWN: right foot flat with the knee bent, body lowest, left foot lifting behind. Pose 3 PASSING: standing on the straight right leg, left knee bent and the left foot passing beside the right leg, arms close to the body. Pose 4 UP: on the toes of the right foot, body highest, left leg swinging forward. The legs and arms must clearly differ between the four poses."
+    },
+    {
+      "id": "kos4",
+      "refs": ["ref/bulut-model.png", "@sayfa"],
+      "aspect": "21:9",
+      "prompt": "Four running-cycle key poses of this same boy running fast like a football player, side view facing right, full body, in one row, evenly spaced, same size, same ground line. Pose 1 CONTACT: right foot lands in front, left leg extended behind, left arm bent forward, right arm bent back. Pose 2 DOWN: right knee bent taking the weight, body low and leaning forward. Pose 3 PUSH: pushing off from the right toes, left knee driving high forward, arms pumping. Pose 4 FLIGHT: both feet off the ground, legs split wide, body leaning forward. The four poses must be clearly different."
+    }
+  ]
+}
