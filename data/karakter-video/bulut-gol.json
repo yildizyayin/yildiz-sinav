@@ -1,0 +1,13 @@
+{
+  "note": "Veo denemesi (sahip, 29 Aralık 2026: 1 dolar onayı). Bulut sahibin gerçek çocuğudur; yalnızca çizgi film karakteri olarak çizilir. Tek deneme, Veo Fast, 8 sn, 720p.",
+  "jobs": [
+    {
+      "id": "calim-gol",
+      "image": "ref/baslangic.jpg",
+      "seconds": 8,
+      "resolution": "720p",
+      "prompt": "2D children's cartoon animation in exactly the art style of the image, smooth fluid motion. The boy with number 10 in the red and navy striped kit dribbles the ball fast to the right across the night stadium pitch. A defender in a light blue kit with number 5 slides in from the right; the boy does a quick step-over and hops over the sliding defender, keeps the ball, and strikes it powerfully; the ball flies into the top corner of the goal on the right past a diving goalkeeper in an orange shirt. The boy jumps and celebrates with both fists up. The camera tracks him sideways. Keep the boy's face, dark brown shaggy hair and kit exactly as in the image. Crowd cheering, ball kick sounds. All players are 11-year-old kids.",
+      "negative": "text, letters, logos, brand marks, realistic photo, 3D render, extra limbs, distorted face, adults"
+    }
+  ]
+}
