@@ -11,7 +11,8 @@ def build():
     src = open('/home/claude/yildiz-sinav/scripts/video-stories/tur-sitkom6-render.html').read()
     a = src.index('const EPNO = 6;'); b = src.index('window.S = S;')
     SG = {'d': P['d'], **P['segs']}
-    html = src[:a] + f'const EPNO = 600;\nwindow.PLATES = {json.dumps(plates)};\nconst SG = {json.dumps(SG)};\n' + open('kit.js').read() + '\n' + ep + '\n' + src[b:]
+    html = src[:a] + f'const EPNO = 600;\nwindow.PLATES = {json.dumps(plates)};\nconst SG = {json.dumps(SG)};\n' + open('fix_faces.js').read() + '\n' + open('kit.js').read() + '\n' + ep + '\n' + src[b:]
+    import sys as _s; _s.path.insert(0, '/home/claude/seri/m6x'); from patch_html import patch; html = patch(html)
     open(f'{key}.html', 'w').write(html.replace('</script>', 'window.ready = Promise.all([window.ready, platesReady]).then(() => true);\n</script>', 1))
 build()
 if mode == 'stills':

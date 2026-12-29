@@ -26,13 +26,17 @@ function clean(file) {
   const out = path.join(CLEAN, path.basename(file)); fs.writeFileSync(out, Buffer.concat([h, data])); return out;
 }
 
+// Nibiru Hoca dudak senkronu: Rhubarb Lip Sync (fonetik tanıyıcı, Türkçe sesle çalışır), sonuç wav yanında önbelleğe alınır
+const RHUBARB = '/home/claude/tools/rh/Rhubarb-Lip-Sync-1.13.0-Linux/rhubarb';
+function lipOf(file) { const c = file + '.lip.json'; if (!fs.existsSync(c)) { const r = require('child_process').spawnSync(RHUBARB, ['-r', 'phonetic', '-f', 'json', '-q', '-o', c, file]); if (r.status !== 0) throw new Error('rhubarb ' + file); }
+  return JSON.parse(fs.readFileSync(c, 'utf8')).mouthCues.map((m) => [m.start, m.end, m.value]); }
 function plan(sid) {
   const segs = spec.scenes[sid], d = ORIG[sid];
   const anchors = [], lines = []; let A = segs[0].at[0];
   segs.forEach((seg, i) => {
     const [a, b] = seg.at; if (i > 0) A = anchors[i - 1].B + (a - segs[i - 1].at[1]);
     let t = A + LEAD;
-    seg.lines.forEach(([who, text], j) => { const file = clean(path.join(wavDir, `${sid}-${i}-${j}.wav`)); const len = dur(file); lines.push({ who, text, file, a: t, b: t + len, caption: seg.caption !== false }); t += len + GAP; });
+    seg.lines.forEach(([who, text], j) => { const file = clean(path.join(wavDir, `${sid}-${i}-${j}.wav`)); const len = dur(file); lines.push({ who, text, file, a: t, b: t + len, caption: seg.caption !== false, lip: who === 'N' && fs.existsSync(RHUBARB) ? lipOf(file) : null }); t += len + GAP; });
     const B = Math.max(t - GAP + TAILPAD, A + .55 * (b - a));
     anchors.push({ a, b, A, B });
   });
@@ -75,12 +79,12 @@ function plan(sid) {
     const done = new Promise((r) => ff.on('close', r));
     for (let i = 0; i < n; i++) {
       const T = i / FPS; const cap = P.lines.find((l) => T >= l.a - .05 && T <= l.b + .2) || null;
-      const url = await p.evaluate(([sid, t, cap, T]) => window.frameV(sid, t, cap, T), [sid, P.toPicture(T), cap && { who: cap.who, text: cap.text, a: cap.a, b: cap.b, caption: cap.caption }, T]);
+      const url = await p.evaluate(([sid, t, cap, T]) => window.frameV(sid, t, cap, T), [sid, P.toPicture(T), cap && { who: cap.who, text: cap.text, a: cap.a, b: cap.b, caption: cap.caption, lip: cap.lip }, T]);
       if (!ff.stdin.write(Buffer.from(url.split(',')[1], 'base64'))) await new Promise((r) => ff.stdin.once('drain', r));
     }
     ff.stdin.end(); await done;
     const posterT = Math.min(P.D - .5, P.toNew(3)); const cap0 = P.lines.find((l) => posterT >= l.a && posterT <= l.b) || null;
-    const poster = await p.evaluate(([sid, t, cap, T]) => window.frameV(sid, t, cap, T), [sid, P.toPicture(posterT), cap0 && { who: cap0.who, text: cap0.text, a: cap0.a, b: cap0.b, caption: cap0.caption }, posterT]);
+    const poster = await p.evaluate(([sid, t, cap, T]) => window.frameV(sid, t, cap, T), [sid, P.toPicture(posterT), cap0 && { who: cap0.who, text: cap0.text, a: cap0.a, b: cap0.b, caption: cap0.caption, lip: cap0.lip }, posterT]);
     fs.writeFileSync(path.join(outDir, `${sid}.jpg`), Buffer.from(poster.split(',')[1], 'base64'));
     console.log('sahne', sid, P.D.toFixed(1), 'sn');
   }
