@@ -209,6 +209,13 @@ export async function handleLiveBooks(request: Request, env: Env): Promise<Respo
       }
       return json({ ok: true, correct: g.correct, message: g.message, found: prev.found.length, need, done: prev.done });
     }
+    if (b.lab?.scene === '/kesif-lab/uzay-xr.html') {
+      const current = parse(r.answers_json, {}) as Record<string, any>;
+      const needed = b.pages.filter((p) => GRADED(p.task));
+      if (!needed.length || needed.some((p) => current[p.task!.id]?.done !== true)) {
+        return fail(409, 'LAB_TASKS_INCOMPLETE', 'Önce bütün keşif görevlerini tamamla.');
+      }
+    }
     await env.DB.prepare(`UPDATE live_book_runs SET status='FINISHED',finished_at=COALESCE(finished_at,CURRENT_TIMESTAMP) WHERE id=?`).bind(r.id).run();
     const evidence = await recordEvidence(env, { ...r }, book, b);
     const answers = parse(r.answers_json, {}) as Record<string, any>;
