@@ -1,9 +1,9 @@
 {
  "story": "mat634",
  "voices": {
-  "N": {
-   "name": "Nibiru Hoca",
-   "voice": "Charon",
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
    "style": ""
   },
   "M": {
@@ -11,9 +11,29 @@
    "voice": "Achird",
    "style": ""
   },
-  "B": {
-   "name": "Bulut",
-   "voice": "Fenrir",
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "C": {
+   "name": "Can",
+   "voice": "Umbriel",
    "style": ""
   },
   "L": {
@@ -21,9 +41,14 @@
    "voice": "Sulafat",
    "style": ""
   },
-  "O": {
-   "name": "Leyla Öğretmen",
-   "voice": "Vindemiatrix",
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
    "style": ""
   }
  },
@@ -32,36 +57,36 @@
    {
     "at": [
      0.5,
-     4.6
+     5.7
     ],
     "lines": [
      [
-      "N",
-      "Mart başı. Kartallar soyunma odasında taktik çalışıyor!"
+      "E",
+      "Ve karşınızda yarı final! Kartallar ile Yeşil Timsahlar karşı karşıya."
      ]
     ]
    },
    {
     "at": [
-     5.2,
-     10.1
+     6.3,
+     9.8
     ],
     "lines": [
      [
       "M",
-      "Taktik tahtasına üçgen şeklinde bir pas çizdik: Bulut, Elif ve ben."
+      "Üçgen dizilişle başlıyoruz: Bulut, Mete ve ben."
      ]
     ]
    },
    {
     "at": [
-     10.7,
-     15.6
+     10.4,
+     13.0
     ],
     "lines": [
      [
-      "B",
-      "Üçgenin iki açısı altmış ve elli derece. Peki üçüncüsü kaç derece?"
+      "K",
+      "Kayıttayız! Taktik tahtası kamerada."
      ]
     ]
    }
@@ -70,19 +95,19 @@
    {
     "at": [
      0.5,
-     4.3
+     5.9
     ],
     "lines": [
      [
-      "N",
-      "Üçgenin iç açılarının toplamı yüz seksen derecedir."
+      "M",
+      "Üçgenimizde Bulut'un köşesi altmış derece, Mete'nin köşesi yetmiş derece."
      ]
     ]
    },
    {
     "at": [
-     4.9,
-     7.5
+     6.5,
+     9.1
     ],
     "lines": [
      [
@@ -93,13 +118,13 @@
    },
    {
     "at": [
-     9.9,
-     13.5
+     11.5,
+     18.0
     ],
     "lines": [
      [
-      "L",
-      "Yetmiş derecedir! Yüz seksenden yüz onu çıkardık."
+      "A",
+      "Üçgenin iç açıları toplamı yüz seksen derece. Yüz seksenden yüz otuz çıkar, elli derece."
      ]
     ]
    }
@@ -108,48 +133,48 @@
    {
     "at": [
      0.5,
-     6.4
+     3.5
     ],
     "lines": [
      [
-      "O",
-      "Saha bir dikdörtgen. Dörtgenlerin iç açılarının toplamı üç yüz altmış derecedir."
+      "E",
+      "İlk yarı bitti. Timsahlar bir sıfır önde!"
      ]
     ]
    },
    {
     "at": [
-     7.0,
+     4.1,
      11.5
     ],
     "lines": [
      [
-      "N",
-      "Paralelkenarda komşu iki açının toplamı yüz seksen derecedir."
+      "K",
+      "Bir saniye, geri saralım. Timsahlar paralelkenar biçiminde dizilmiş. Bir köşedeki açı yüz on derece."
      ]
     ]
    },
    {
     "at": [
      12.1,
-     18.4
+     17.3
     ],
     "lines": [
      [
       "N",
-      "Bir paralelkenarın komşu açılarından biri yüz yirmi derece ise diğeri kaç derecedir?"
+      "Paralelkenarın bir açısı yüz on derece ise komşu açısı kaç derecedir?"
      ]
     ]
    },
    {
     "at": [
-     20.8,
-     24.7
+     19.7,
+     23.3
     ],
     "lines": [
      [
-      "M",
-      "Altmış derecedir! Yüz seksenden yüz yirmiyi çıkardık."
+      "T",
+      "Komşu açıların toplamı yüz seksen. Yetmiş derece."
      ]
     ]
    }
@@ -158,36 +183,36 @@
    {
     "at": [
      0.5,
-     10.4
+     5.0
     ],
     "lines": [
      [
-      "N",
-      "Korner noktasından kaleye uzanan pas yolu ve saha çizgileri bir yamuk oluşturuyor. Açılarından üçü doksan, doksan ve yüz yirmi derece."
+      "M",
+      "İkinci yarıda kare dizilişe geçiyoruz: Ali, Can, Mete ve ben."
      ]
     ]
    },
    {
     "at": [
-     11.0,
-     13.8
+     5.6,
+     9.1
     ],
     "lines": [
      [
       "N",
-      "Yamuğun dördüncü açısı kaç derecedir?"
+      "Bir dörtgenin iç açıları toplamı kaç derecedir?"
      ]
     ]
    },
    {
     "at": [
-     16.2,
-     20.0
+     11.5,
+     15.5
     ],
     "lines": [
      [
-      "B",
-      "Altmış derecedir! Üç yüz altmıştan üç yüzü çıkardık."
+      "C",
+      "Üç yüz altmış derece. Karenin her açısı doksan derece."
      ]
     ]
    }
@@ -196,52 +221,63 @@
    {
     "at": [
      0.5,
-     6.1
-    ],
-    "lines": [
-     [
-      "N",
-      "Eşkenar dörtgenin bir açısı kırk derece ise karşısındaki açı kaç derecedir?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     8.5,
-     12.5
+     5.8
     ],
     "lines": [
      [
       "L",
-      "Kırk derecedir, çünkü karşılıklı açılar birbirine eşit."
+      "Tribünden bakınca pas yolu eşkenar dörtgen gibi. Dar açısı kırk derece."
      ]
     ]
    },
    {
     "at": [
-     13.1,
-     16.2
+     6.4,
+     11.5
     ],
     "lines": [
      [
-      "O",
-      "Açıları bilen takım, pası doğru yere atar!"
+      "N",
+      "Eşkenar dörtgenin bir açısı kırk derece ise geniş açısı kaç derecedir?"
      ]
     ]
    },
    {
     "at": [
-     16.8,
-     19.0
+     13.9,
+     17.7
     ],
     "lines": [
      [
-      "M",
-      "Derbi finali için hazırız!"
+      "Z",
+      "Yüz kırk derece. Komşu açıların toplamı yüz seksen."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.3,
+     26.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Bulut topu aldı, çalım, Kenan'a pas... gol! Bir bir! Son dakika, Bulut yine geliyor... ve gol! Kartallar finalde!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     27.3,
+     30.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Finalde Şimşekler'i bekliyoruz Mert!"
      ]
     ]
    }
   ]
- },
- "clips": {}
+ }
 }

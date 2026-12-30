@@ -6,24 +6,19 @@
    "voice": "Charon",
    "style": ""
   },
-  "L": {
-   "name": "Elif",
-   "voice": "Sulafat",
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
    "style": ""
   },
-  "M": {
-   "name": "Kenan",
-   "voice": "Achird",
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
    "style": ""
   },
   "B": {
    "name": "Bulut",
    "voice": "Fenrir",
-   "style": ""
-  },
-  "O": {
-   "name": "Leyla Öğretmen",
-   "voice": "Vindemiatrix",
    "style": ""
   }
  },
@@ -32,36 +27,24 @@
    {
     "at": [
      0.5,
-     4.1
+     5.2
     ],
     "lines": [
      [
       "N",
-      "Haziran başı. Bugün size pi makinemi tanıtıyorum!"
+      "Pi makinem hazır! Her yuvarlak şeyin çevresini ve çapını ölçer."
      ]
     ]
    },
    {
     "at": [
-     4.7,
+     5.8,
      8.8
     ],
     "lines": [
      [
-      "L",
-      "Makine farklı tekerleklerin çevresini bir iple ölçüyor."
-     ]
-    ]
-   },
-   {
-    "at": [
-     9.4,
-     15.4
-    ],
-    "lines": [
-     [
-      "M",
-      "Çapı on santimetre olan tekerleğin çevresi otuz bir virgül dört santimetre çıktı."
+      "K",
+      "Kayıttayız! Ölçülecek ilk şey: bir tabak."
      ]
     ]
    }
@@ -70,48 +53,36 @@
    {
     "at": [
      0.5,
-     7.0
+     7.8
     ],
     "lines": [
      [
       "N",
-      "Şimdi çevreyi çapa bölelim. Otuz bir virgül dördü ona bölünce üç virgül on dört çıkıyor."
+      "Tabağın çapı yirmi santimetre, çevresi altmış iki virgül sekiz santimetre. Çevreyi çapa bölüyoruz."
      ]
     ]
    },
    {
     "at": [
-     7.6,
-     14.5
-    ],
-    "lines": [
-     [
-      "B",
-      "Çapı yirmi santimetre olanın çevresi altmış iki virgül sekiz. Bölünce yine üç virgül on dört!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     15.1,
-     18.8
+     8.4,
+     11.6
     ],
     "lines": [
      [
       "N",
-      "Her çemberde çevrenin çapa bölümü yaklaşık kaçtır?"
+      "Tabakta çevrenin çapa oranı yaklaşık kaçtır?"
      ]
     ]
    },
    {
     "at": [
-     21.2,
-     25.4
+     14.0,
+     16.2
     ],
     "lines": [
      [
-      "L",
-      "Yaklaşık üç virgül on dörttür! Bu sayıya pi sayısı denir."
+      "E",
+      "Yaklaşık üç virgül on dört."
      ]
     ]
    }
@@ -120,36 +91,36 @@
    {
     "at": [
      0.5,
-     4.8
+     6.2
     ],
     "lines": [
      [
-      "N",
-      "Çemberin uzunluğu, çap ile pi sayısının çarpımına eşittir."
+      "B",
+      "Bisiklet tekerleğinin çapı elli santimetre, çevresi yüz elli yedi santimetre."
      ]
     ]
    },
    {
     "at": [
-     5.4,
-     10.6
+     6.8,
+     9.6
     ],
     "lines": [
      [
       "N",
-      "Çapı iki santimetre olan çemberin uzunluğu yaklaşık kaç santimetredir?"
+      "Tekerlekte çevrenin çapa oranı kaçtır?"
      ]
     ]
    },
    {
     "at": [
-     13.0,
-     17.9
+     12.0,
+     14.2
     ],
     "lines": [
      [
-      "M",
-      "Çemberin uzunluğu altı virgül yirmi sekiz santimetredir, çünkü iki ile üç virgül on dördü çarptık."
+      "B",
+      "Yine üç virgül on dört!"
      ]
     ]
    }
@@ -158,36 +129,36 @@
    {
     "at": [
      0.5,
-     5.1
-    ],
-    "lines": [
-     [
-      "O",
-      "Yarıçap, çapın yarısıdır. Yarıçapı biliyorsak çapı da buluruz."
-     ]
-    ]
-   },
-   {
-    "at": [
-     5.7,
-     10.2
+     4.4
     ],
     "lines": [
      [
       "N",
-      "Yarıçapı beş santimetre olan çemberin çapı kaç santimetredir?"
+      "Bu sabit sayıya pi denir. Yaklaşık üç virgül on dört."
      ]
     ]
    },
    {
     "at": [
-     12.6,
-     15.1
+     5.0,
+     10.1
     ],
     "lines": [
      [
-      "B",
-      "On santimetredir! Beşin iki katı."
+      "N",
+      "Bütün çemberlerde çevre uzunluğunun çapa oranı için hangisi doğrudur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.5,
+     14.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Hep aynı sayı: pi."
      ]
     ]
    }
@@ -196,52 +167,51 @@
    {
     "at": [
      0.5,
-     5.5
+     4.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Makineye çapı on santimetre olan bir halka koydum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.8,
+     12.6
     ],
     "lines": [
      [
       "N",
-      "Çemberin uzunluğu ile çapı arasındaki ilişki için hangisi doğrudur?"
+      "Çapı on santimetre olan çemberin uzunluğu yaklaşık kaç santimetredir? Pi yerine üç virgül on dört alınız."
      ]
     ]
    },
    {
     "at": [
-     7.9,
-     11.8
+     15.0,
+     19.4
     ],
     "lines": [
      [
-      "L",
-      "Çap büyüdükçe çemberin uzunluğu da aynı oranda büyür!"
+      "E",
+      "On çarpı üç virgül on dört, otuz bir virgül dört santimetre."
      ]
     ]
    },
    {
     "at": [
-     12.4,
-     15.8
+     20.0,
+     23.7
     ],
     "lines": [
      [
-      "N",
-      "Pi makinem her tekerlekte aynı sonucu buluyor!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     16.4,
-     19.1
-    ],
-    "lines": [
-     [
-      "M",
-      "Kuantum da tekerleğin içinde koşuyor!"
+      "K",
+      "Makine Kuantum'un topunu da ölçtü. Sonuç yine pi!"
      ]
     ]
    }
   ]
- },
- "clips": {}
+ }
 }

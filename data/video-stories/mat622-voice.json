@@ -1,6 +1,21 @@
 {
  "story": "mat622",
  "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
   "N": {
    "name": "Nibiru Hoca",
    "voice": "Charon",
@@ -11,19 +26,19 @@
    "voice": "Sulafat",
    "style": ""
   },
-  "B": {
-   "name": "Bulut",
-   "voice": "Fenrir",
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
    "style": ""
   },
   "M": {
    "name": "Kenan",
    "voice": "Achird",
-   "style": ""
-  },
-  "O": {
-   "name": "Leyla Öğretmen",
-   "voice": "Vindemiatrix",
    "style": ""
   }
  },
@@ -32,36 +47,36 @@
    {
     "at": [
      0.5,
-     3.2
+     6.4
     ],
     "lines": [
      [
-      "N",
-      "Nisan. Altı A, göl kenarında kampta!"
+      "O",
+      "Bahar gezisi için bir yer seçeceğiz: bilim merkezi, hayvanat bahçesi ya da müze."
      ]
     ]
    },
    {
     "at": [
-     3.8,
-     8.4
+     7.0,
+     9.7
     ],
     "lines": [
      [
-      "L",
-      "Ateş böcekleri bir örüntüyle yanıp sönüyor: bir, üç, beş, yedi."
+      "E",
+      "Anketi ANUNEX TV'de ben duyuruyorum!"
      ]
     ]
    },
    {
     "at": [
-     9.0,
-     11.2
+     10.3,
+     14.2
     ],
     "lines": [
      [
-      "B",
-      "Her seferinde iki artıyor!"
+      "K",
+      "Ben de oyları kaydedip grafiğe dökeceğim. Kayıttayız!"
      ]
     ]
    }
@@ -70,36 +85,48 @@
    {
     "at": [
      0.5,
-     6.8
+     4.1
     ],
     "lines": [
      [
-      "N",
-      "Sayı örüntülerinde terimler bir kurala göre ilerler. Bu örüntünün kuralı iki eklemek."
+      "E",
+      "Anket sorumuz: Gezide hangi yere gitmek istersin?"
      ]
     ]
    },
    {
     "at": [
-     7.4,
-     10.1
+     4.7,
+     9.6
     ],
     "lines": [
      [
-      "N",
-      "Örüntünün bir sonraki terimi kaçtır?"
+      "O",
+      "Cevaplar sayı değil, yer adı. Böyle verilere kategorik veri denir."
      ]
     ]
    },
    {
     "at": [
-     12.5,
-     14.7
+     10.2,
+     13.3
     ],
     "lines": [
      [
-      "M",
-      "Dokuzdur! Yediye iki ekledik."
+      "N",
+      "Aşağıdakilerden hangisi kategorik veridir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.7,
+     20.5
+    ],
+    "lines": [
+     [
+      "L",
+      "En sevilen gezi yeri. Boy ve öğrenci sayısı ise sayıyla ölçülür."
      ]
     ]
    }
@@ -108,36 +135,36 @@
    {
     "at": [
      0.5,
-     8.9
+     6.1
     ],
     "lines": [
      [
-      "O",
-      "Çadır kazıklarıyla üçgenler yapıyoruz. Bir üçgen için üç, iki üçgen için beş, üç üçgen için yedi kazık gerekiyor."
+      "K",
+      "Sonuçlar geldi: bilim merkezi on dört, hayvanat bahçesi dokuz, müze beş oy."
      ]
     ]
    },
    {
     "at": [
-     9.5,
-     12.0
+     6.7,
+     9.0
     ],
     "lines": [
      [
       "N",
-      "Dört üçgen için kaç kazık gerekir?"
+      "Ankete kaç öğrenci katılmıştır?"
      ]
     ]
    },
    {
     "at": [
-     14.4,
-     18.4
+     11.4,
+     15.1
     ],
     "lines": [
      [
-      "L",
-      "Dokuz kazık gerekir! Her yeni üçgen iki kazık ekliyor."
+      "A",
+      "On dört, dokuz ve beş. Toplam yirmi sekiz öğrenci."
      ]
     ]
    }
@@ -146,36 +173,48 @@
    {
     "at": [
      0.5,
+     4.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Sütun grafiği ekranda. Bilim merkezinin sütunu en uzun."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.2,
      7.4
     ],
     "lines": [
      [
-      "N",
-      "Kuralı bulursak istediğimiz adımı hesaplayabiliriz. Üçgen sayısının iki katına bir ekliyoruz."
+      "E",
+      "Müzenin sütunu ise en kısa."
      ]
     ]
    },
    {
     "at": [
      8.0,
-     10.4
+     12.6
     ],
     "lines": [
      [
       "N",
-      "On üçgen için kaç kazık gerekir?"
+      "Bilim merkezini seçenler, müzeyi seçenlerden kaç kişi fazladır?"
      ]
     ]
    },
    {
     "at": [
-     12.8,
-     16.3
+     15.0,
+     17.9
     ],
     "lines": [
      [
-      "B",
-      "Yirmi bir kazık gerekir! On çarpı iki, artı bir."
+      "T",
+      "On dörtten beş çıkar, dokuz kişi fazla."
      ]
     ]
    }
@@ -184,52 +223,63 @@
    {
     "at": [
      0.5,
-     4.5
-    ],
-    "lines": [
-     [
-      "N",
-      "Üç, altı, on iki, yirmi dört örüntüsünün kuralı nedir?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     6.9,
-     10.8
-    ],
-    "lines": [
-     [
-      "M",
-      "İkiyle çarpmaktır! Her terim bir öncekinin iki katı."
-     ]
-    ]
-   },
-   {
-    "at": [
-     11.4,
-     14.7
+     2.7
     ],
     "lines": [
      [
       "O",
-      "Örüntüleri buldunuz, şimdi kamp ateşi zamanı!"
+      "Kararı veriye göre verelim."
      ]
     ]
    },
    {
     "at": [
-     15.3,
-     18.7
+     3.3,
+     6.6
     ],
     "lines": [
      [
-      "L",
-      "Kuantum da ateş böceklerini saymaya çalışıyor!"
+      "N",
+      "Anket sonucuna göre gezi nereye yapılmalıdır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.0,
+     11.6
+    ],
+    "lines": [
+     [
+      "M",
+      "Bilim merkezine. En çok oyu o aldı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.2,
+     15.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Karar verildi! Bahar gezisi bilim merkezine."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.1,
+     21.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Kuantum da oy vermek istiyor. Üzgünüm Kuantum, kediler ankete katılamaz!"
      ]
     ]
    }
   ]
- },
- "clips": {}
+ }
 }

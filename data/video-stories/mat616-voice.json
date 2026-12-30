@@ -1,6 +1,21 @@
 {
  "story": "mat616",
  "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
   "N": {
    "name": "Nibiru Hoca",
    "voice": "Charon",
@@ -11,14 +26,19 @@
    "voice": "Sulafat",
    "style": ""
   },
-  "B": {
-   "name": "Bulut",
-   "voice": "Fenrir",
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
    "style": ""
   },
-  "O": {
-   "name": "Leyla Öğretmen",
-   "voice": "Vindemiatrix",
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
    "style": ""
   },
   "M": {
@@ -32,62 +52,12 @@
    {
     "at": [
      0.5,
-     6.3
-    ],
-    "lines": [
-     [
-      "N",
-      "Yirmi dört Kasım, Öğretmenler Günü! Altı A, öğretmenler odasına pasta getirdi."
-     ]
-    ]
-   },
-   {
-    "at": [
-     6.9,
-     10.3
-    ],
-    "lines": [
-     [
-      "L",
-      "Üç pasta getirdik, odada da dört öğretmen var."
-     ]
-    ]
-   },
-   {
-    "at": [
-     10.9,
-     16.1
-    ],
-    "lines": [
-     [
-      "B",
-      "Üç pastayı dört kişiye nasıl eşit böleriz? Kimseye tam pasta düşmüyor!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     16.7,
-     21.9
-    ],
-    "lines": [
-     [
-      "O",
-      "Haydi deneyelim. Bir pastayı dört kişiye bölersek her birine ne düşer?"
-     ]
-    ]
-   }
-  ],
-  "s2": [
-   {
-    "at": [
-     0.5,
      3.8
     ],
     "lines": [
      [
-      "M",
-      "Her öğretmene bir pastanın dörtte biri düşer!"
+      "E",
+      "Ve karşınızda şehir müzesi! 6-A bugün gezide."
      ]
     ]
    },
@@ -98,56 +68,82 @@
     ],
     "lines": [
      [
-      "N",
-      "İki pastayı dört kişiye bölersek her biri iki tane dörtte bir, yani dörtte iki alır."
+      "K",
+      "Kayıttayız! Şu vitrine bakın: eski bir madalya, çapı iki virgül kırk beş santimetre."
      ]
     ]
    },
    {
     "at": [
      11.3,
-     13.5
+     16.7
     ],
     "lines": [
      [
-      "L",
-      "Üç pastada da dörtte üç!"
+      "K",
+      "Yanındaki blok parlıyor... Bir saniye, sadece kamerayı yaklaştırıyorum..."
      ]
     ]
-   },
+   }
+  ],
+  "s2": [
    {
     "at": [
-     14.1,
-     22.4
-    ],
-    "lines": [
-     [
-      "N",
-      "Bir desen var: a tane bütünü b kişiye paylaştırınca her biri a bölü b alır. Bölme işlemi kesirle gösterilebilir."
-     ]
-    ]
-   },
-   {
-    "at": [
-     23.0,
-     28.0
-    ],
-    "lines": [
-     [
-      "N",
-      "Üç pasta dört öğretmene eşit paylaştırılırsa her biri ne kadar alır?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     30.4,
-     34.3
+     0.5,
+     3.4
     ],
     "lines": [
      [
       "B",
-      "Her öğretmen dörtte üç pasta alır, yani üç bölü dört!"
+      "Neredeyiz? Her şey bloklardan yapılmış!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.0,
+     11.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Yapı blokları evrenine hoş geldiniz! Büyük blok bir bütün. Onu on eşit dilime bölersek her dilim onda bir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     16.9
+    ],
+    "lines": [
+     [
+      "L",
+      "Bir dilimi de on küçük küpe bölersek her küp yüzde bir olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.5,
+     21.8
+    ],
+    "lines": [
+     [
+      "N",
+      "İki virgül kırk beşte dört rakamının basamak değeri nedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.2,
+     28.8
+    ],
+    "lines": [
+     [
+      "E",
+      "Onda dört. Virgülden sonraki ilk basamak onda birler basamağı."
      ]
     ]
    }
@@ -156,36 +152,48 @@
    {
     "at": [
      0.5,
-     3.7
+     4.9
     ],
     "lines": [
      [
-      "O",
-      "Bir de börek var. Beş börek, iki öğretmene."
+      "T",
+      "Eve dönmek için bir virgül üç metrelik köprü kurmamız gerek."
      ]
     ]
    },
    {
     "at": [
-     4.3,
+     5.5,
      9.2
     ],
     "lines": [
      [
-      "N",
-      "Beş börek iki kişiye eşit paylaştırılırsa her biri kaç börek alır?"
+      "K",
+      "Bir bütün blok ve üç tane onda bir dilim koyalım."
      ]
     ]
    },
    {
     "at": [
-     11.6,
-     16.1
+     9.8,
+     12.3
     ],
     "lines": [
      [
-      "M",
-      "Her biri beş bölü iki börek alır. Bu da iki buçuk börek eder!"
+      "N",
+      "Bir virgül üç hangi kesre eşittir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.7,
+     17.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Onda on üç. Bir tam ve onda üç."
      ]
     ]
    }
@@ -194,36 +202,36 @@
    {
     "at": [
      0.5,
-     6.9
+     6.5
     ],
     "lines": [
      [
-      "N",
-      "Kesir çizgisi aslında bir bölme işaretidir. Yedi bölü sekiz, yedinin sekize bölümüdür."
+      "Z",
+      "Kapıda iki düğme var: sıfır virgül beş ve sıfır virgül elli. Hangisine basacağız?"
      ]
     ]
    },
    {
     "at": [
-     7.5,
-     10.9
+     7.1,
+     11.6
     ],
     "lines": [
      [
       "N",
-      "Hangi bölme işlemi beşte iki kesrini gösterir?"
+      "Sıfır virgül beş ile sıfır virgül elli için hangisi doğrudur?"
      ]
     ]
    },
    {
     "at": [
-     13.3,
-     16.8
+     14.0,
+     19.0
     ],
     "lines": [
      [
-      "L",
-      "Beşte iki kesri, iki bölü beş işlemini gösterir!"
+      "M",
+      "İkisi eşit. Onda beş, yüzde elliye eşittir. İkisine birden basalım!"
      ]
     ]
    }
@@ -232,52 +240,63 @@
    {
     "at": [
      0.5,
-     5.6
+     3.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Müze çıkışındayız. Herkes geri döndü!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.8,
+     9.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Bilet fiyatı on iki virgül yetmiş beş lira yazıyor. Kamera her şeyi kaydetmiş."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.2,
+     15.1
     ],
     "lines": [
      [
       "N",
-      "Altı pasta üç öğretmene eşit paylaştırılırsa her biri kaç pasta alır?"
+      "On iki virgül yetmiş beş sayısında yedi rakamı hangi basamaktadır?"
      ]
     ]
    },
    {
     "at": [
-     8.0,
-     10.5
+     17.5,
+     20.6
     ],
     "lines": [
      [
-      "B",
-      "İki tam pasta! Altı bölü üç, iki."
+      "L",
+      "Onda birler basamağında. Değeri onda yedi."
      ]
     ]
    },
    {
     "at": [
-     11.1,
-     14.2
+     21.2,
+     26.1
     ],
     "lines": [
      [
-      "O",
-      "Teşekkürler altı A, çok güzel bir sürpriz!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     14.8,
-     17.3
-    ],
-    "lines": [
-     [
-      "M",
-      "Kuantum! O pasta öğretmenler için!"
+      "K",
+      "O vitrindeki bloğa bir daha dokunmuyorum. Kuantum, sen de dokunma!"
      ]
     ]
    }
   ]
- },
- "clips": {}
+ }
 }

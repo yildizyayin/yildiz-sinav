@@ -1,29 +1,44 @@
 {
  "story": "mat618",
  "voices": {
-  "N": {
-   "name": "Nibiru Hoca",
-   "voice": "Charon",
-   "style": ""
-  },
-  "L": {
-   "name": "Elif",
-   "voice": "Sulafat",
-   "style": ""
-  },
-  "B": {
-   "name": "Bulut",
-   "voice": "Fenrir",
-   "style": ""
-  },
-  "O": {
-   "name": "Leyla Öğretmen",
-   "voice": "Vindemiatrix",
+  "R": {
+   "name": "Mert",
+   "voice": "Sadachbia",
    "style": ""
   },
   "M": {
    "name": "Kenan",
    "voice": "Achird",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
    "style": ""
   }
  },
@@ -32,48 +47,36 @@
    {
     "at": [
      0.5,
-     4.7
+     7.9
     ],
     "lines": [
      [
-      "N",
-      "Aralık ortası. Altı A, doğa gezisinde define avına çıktı!"
+      "R",
+      "Selam Şimşek ailesi! Derbi biletleri kantinde. Bilet alan herkese meyve suyunda yüzde yirmi indirim!"
      ]
     ]
    },
    {
     "at": [
-     5.3,
-     9.2
+     8.5,
+     11.2
     ],
     "lines": [
      [
-      "L",
-      "Haritada yazıyor: köprüden sonra iki bin metre yürü."
+      "M",
+      "Bizim tribün de boş kalmayacak Mert."
      ]
     ]
    },
    {
     "at": [
-     9.8,
-     12.1
+     11.8,
+     16.1
     ],
     "lines": [
      [
-      "B",
-      "İki bin metre çok mu uzak acaba?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     12.7,
-     17.1
-    ],
-    "lines": [
-     [
-      "O",
-      "Metreyi kilometreye çevirelim. Bin metre, bir kilometredir."
+      "K",
+      "Kayıttayız! Bu derbinin sayılarını tek tek analiz edeceğim."
      ]
     ]
    }
@@ -82,36 +85,36 @@
    {
     "at": [
      0.5,
-     2.8
+     5.3
     ],
     "lines": [
      [
-      "N",
-      "İki bin metre kaç kilometredir?"
+      "E",
+      "Tribün iki yüz kişilik. Biletlerin yüzde altmışı şimdiden alındı."
      ]
     ]
    },
    {
     "at": [
-     5.2,
-     9.3
+     5.9,
+     9.1
     ],
     "lines": [
      [
-      "M",
-      "İki kilometredir! Çünkü bin metre bir kilometre ediyor."
+      "N",
+      "İki yüz biletin yüzde altmışı kaç bilettir?"
      ]
     ]
    },
    {
     "at": [
-     9.9,
-     17.6
+     11.5,
+     17.1
     ],
     "lines": [
      [
-      "N",
-      "Uzunluk birimleri onar onar büyür: milimetre, santimetre, desimetre ve metre. Kilometre ise bin metredir."
+      "A",
+      "Yüzde on, yirmi bilet eder. Yüzde altmış, altı kere yirmi: yüz yirmi bilet."
      ]
     ]
    }
@@ -120,36 +123,36 @@
    {
     "at": [
      0.5,
-     4.9
+     3.9
     ],
     "lines": [
      [
-      "L",
-      "İkinci ipucu: büyük ağacın dibinden yüz elli santimetre kaz."
+      "T",
+      "Meyve suyu kırk lira. Yüzde yirmi indirim var."
      ]
     ]
    },
    {
     "at": [
-     5.5,
-     8.0
+     4.5,
+     10.6
     ],
     "lines": [
      [
       "N",
-      "Yüz elli santimetre kaç metredir?"
+      "Kırk liralık meyve suyuna yüzde yirmi indirim yapılırsa yeni fiyatı kaç lira olur?"
      ]
     ]
    },
    {
     "at": [
-     10.4,
-     15.1
+     13.0,
+     17.7
     ],
     "lines": [
      [
-      "B",
-      "Bir virgül beş metredir! Çünkü yüz santimetre bir metre ediyor."
+      "T",
+      "Kırkın yüzde yirmisi sekiz. Kırktan sekiz çıkarsa otuz iki lira."
      ]
     ]
    }
@@ -158,36 +161,48 @@
    {
     "at": [
      0.5,
-     8.0
+     7.2
     ],
     "lines": [
      [
-      "O",
-      "Define sandığının uzunluğu altı yüz milimetre. Çantamız ise elli santimetre. Sandık çantaya sığar mı?"
+      "K",
+      "Bir saniye, geri saralım. Kenan on şutun altısını kaleye attı. Bulut yirmi şutun on üçünü."
      ]
     ]
    },
    {
     "at": [
-     8.6,
-     11.3
+     7.8,
+     12.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Onda altı, yüzde altmış eder. Yirmide on üç ise yüzde altmış beş."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.2,
+     16.6
     ],
     "lines": [
      [
       "N",
-      "Altı yüz milimetre kaç santimetredir?"
+      "Hangi oyuncunun isabet yüzdesi daha yüksektir?"
      ]
     ]
    },
    {
     "at": [
-     13.7,
-     19.5
+     19.0,
+     22.7
     ],
     "lines": [
      [
       "M",
-      "Altmış santimetredir! Çanta elli santimetre olduğu için sandık çantaya sığmaz."
+      "Bulut'un. Yüzde altmış beş, yüzde altmıştan büyük."
      ]
     ]
    }
@@ -196,52 +211,63 @@
    {
     "at": [
      0.5,
-     2.7
+     5.8
+    ],
+    "lines": [
+     [
+      "E",
+      "Tribündeki iki yüz kişinin sıfır virgül yirmi beşi Şimşekler tarafında."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     9.0
     ],
     "lines": [
      [
       "N",
-      "Hangisi en uzundur?"
+      "Şimşekler tarafında kaç kişi vardır?"
      ]
     ]
    },
    {
     "at": [
-     5.1,
-     10.2
+     11.4,
+     16.9
     ],
     "lines": [
      [
       "L",
-      "Bir virgül iki kilometre en uzunudur, çünkü bin iki yüz metre ediyor!"
+      "Sıfır virgül yirmi beş, dörtte bir demek. İki yüzün dörtte biri elli kişi."
      ]
     ]
    },
    {
     "at": [
-     10.8,
-     14.2
+     17.5,
+     20.5
     ],
     "lines": [
      [
-      "B",
-      "Sandık açıldı! İçinden hikâye kitapları çıktı!"
+      "R",
+      "Elli kişiyiz ama en çok biz bağırıyoruz!"
      ]
     ]
    },
    {
     "at": [
-     14.8,
-     17.6
+     21.1,
+     24.5
     ],
     "lines": [
      [
-      "M",
-      "Kuantum da sandığın içine girdi bile!"
+      "E",
+      "Derbi cumartesi! ANUNEX Spor'da canlı yayında."
      ]
     ]
    }
   ]
- },
- "clips": {}
+ }
 }

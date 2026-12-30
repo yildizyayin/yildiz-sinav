@@ -1,0 +1,268 @@
+{
+ "story": "mat635",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     6.1
+    ],
+    "lines": [
+     [
+      "N",
+      "Gizemli kutu makinem hazır! Kutunun içinde kaç bilye var, terazi söyleyecek."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.7,
+     8.9
+    ],
+    "lines": [
+     [
+      "A",
+      "Hesap benden, hocam!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.5,
+     11.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıttayız!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Terazinin bir kefesinde kutu ve üç bilye, öbür kefesinde on bilye var. Terazi dengede."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.5,
+     10.8
+    ],
+    "lines": [
+     [
+      "N",
+      "İki kefeden aynı şeyi alırsak denge bozulmaz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.4,
+     13.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Kutuda kaç bilye vardır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.0,
+     20.1
+    ],
+    "lines": [
+     [
+      "A",
+      "İki kefeden üçer bilye alalım. Kutu, yedi bilyeye eşit."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Kantinden bildiriyorum: İki özdeş paket simit ve dört simit, yirmi simite denk."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.0,
+     9.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir pakette kaç simit vardır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.6,
+     17.2
+    ],
+    "lines": [
+     [
+      "M",
+      "İki taraftan dört simit çıkaralım. İki paket on altı, bir paket sekiz simit."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     4.1
+    ],
+    "lines": [
+     [
+      "O",
+      "Tahtaya yazıyorum: Bir sayının üç katı on beştir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.7,
+     6.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu sayı kaçtır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.3,
+     11.5
+    ],
+    "lines": [
+     [
+      "L",
+      "Beş. Üç çarpı beş, on beş."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     6.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Son deneme: Bir kefede iki kutu ve beş bilye, öbür kefede bir kutu ve dokuz bilye."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.2,
+     9.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir kutuda kaç bilye vardır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.8,
+     18.9
+    ],
+    "lines": [
+     [
+      "A",
+      "İki kefeden birer kutu alalım. Bir kutu ve beş bilye, dokuz bilyeye eşit. Kutuda dört bilye var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.5,
+     23.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Kutuyu açıyorum... Dört bilye ve bir kedi tüyü!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.6,
+     26.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Kuantum yine laboratuvara girmiş!"
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,19 +1,9 @@
 {
  "story": "mat617",
  "voices": {
-  "N": {
-   "name": "Nibiru Hoca",
-   "voice": "Charon",
-   "style": ""
-  },
-  "M": {
-   "name": "Kenan",
-   "voice": "Achird",
-   "style": ""
-  },
-  "B": {
-   "name": "Bulut",
-   "voice": "Fenrir",
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
    "style": ""
   },
   "O": {
@@ -21,9 +11,39 @@
    "voice": "Vindemiatrix",
    "style": ""
   },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "C": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
   "L": {
    "name": "Elif",
    "voice": "Sulafat",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
    "style": ""
   }
  },
@@ -32,48 +52,36 @@
    {
     "at": [
      0.5,
-     5.4
+     6.1
     ],
     "lines": [
      [
-      "N",
-      "Aralık başı. Kartallar ile Şimşekler arasında büyük derbi geliyor!"
+      "E",
+      "Ve karşınızda yirmi dokuz Ekim hazırlıkları! 6-A şenlik masalarını kuruyor."
      ]
     ]
    },
    {
     "at": [
-     6.0,
-     11.8
-    ],
-    "lines": [
-     [
-      "M",
-      "Bilet fiyatı yüz yirmi lira. Okul kulübü üyelerine yüzde yirmi beş indirim var."
-     ]
-    ]
-   },
-   {
-    "at": [
-     12.4,
-     16.7
-    ],
-    "lines": [
-     [
-      "B",
-      "Yüzde yirmi beş indirim ne demek? Bilet kaç liraya düşer?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     17.3,
-     23.6
+     6.7,
+     11.5
     ],
     "lines": [
      [
       "O",
-      "Yüzde yirmi beş, yüzde yirmi beş bölü yüz, yani dörtte birdir. Önce indirimi bulalım."
+      "Kantinden üç tepsi börek geldi. Dört masaya eşit paylaştıracağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.1,
+     16.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıttayız! Bakalım her masaya ne kadar börek düşecek."
      ]
     ]
    }
@@ -82,48 +90,60 @@
    {
     "at": [
      0.5,
-     4.7
+     6.1
+    ],
+    "lines": [
+     [
+      "C",
+      "Her tepsiyi dört parçaya bölelim. Her masaya her tepsiden bir parça verelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.7,
+     12.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir saniye, geri saralım. Üç tepsi, dört masa. Her masaya üç tane çeyrek."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.7,
+     17.8
+    ],
+    "lines": [
+     [
+      "O",
+      "Üç bölü dört, dörtte üç demektir. Bölme işlemini kesirle yazabiliriz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     23.9
     ],
     "lines": [
      [
       "N",
-      "Yüz yirminin dörtte biri otuzdur. Yani indirim otuz lira."
+      "Üç tepsi börek dört masaya eşit paylaştırılırsa bir masaya ne kadar düşer?"
      ]
     ]
    },
    {
     "at": [
-     5.3,
-     9.4
+     26.3,
+     28.5
     ],
     "lines": [
      [
-      "L",
-      "Yüz yirmiden otuzu çıkarırsak geriye doksan lira kalır."
-     ]
-    ]
-   },
-   {
-    "at": [
-     10.0,
-     12.6
-    ],
-    "lines": [
-     [
-      "N",
-      "İndirimli bilet fiyatı kaç liradır?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     15.0,
-     19.2
-    ],
-    "lines": [
-     [
-      "M",
-      "Doksan lira! Bu da yüz yirminin yüzde yetmiş beşi ediyor."
+      "C",
+      "Dörtte üç tepsi!"
      ]
     ]
    }
@@ -132,36 +152,36 @@
    {
     "at": [
      0.5,
-     5.5
+     4.9
     ],
     "lines": [
      [
-      "N",
-      "Kartallar bu sezon kaleye kırk şut attı. Bunların on dördü gol oldu."
+      "Z",
+      "Sınıfta iki pasta var, onları da beş masaya paylaştıracağız."
      ]
     ]
    },
    {
     "at": [
-     6.1,
-     9.4
+     5.5,
+     10.6
     ],
     "lines": [
      [
       "N",
-      "Kartallar'ın şutlarının yüzde kaçı gol oldu?"
+      "İki pasta beş masaya eşit paylaştırılırsa bir masaya ne kadar düşer?"
      ]
     ]
    },
    {
     "at": [
-     11.8,
-     17.5
+     13.0,
+     15.2
     ],
     "lines": [
      [
       "L",
-      "Yüzde otuz beşi gol oldu! On dört bölü kırk, yüz üzerinden otuz beşe eşittir."
+      "Beşte iki pasta. İki bölü beş."
      ]
     ]
    }
@@ -170,36 +190,48 @@
    {
     "at": [
      0.5,
-     8.7
+     7.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Tahtaya yazıyorum: bir pasta iki masaya, ikide bir. Üç tepsi dört masaya, dörtte üç. Kural hep aynı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.5,
+     12.6
     ],
     "lines": [
      [
       "O",
-      "Takım otobüsü için iki yüz kırk lira toplanacak. Kenan beşte birini, Bulut ise sıfır virgül yirmi beşini ödedi."
+      "Paylaştırılan miktar paya, kişi sayısı paydaya yazılır."
      ]
     ]
    },
    {
     "at": [
-     9.3,
-     12.1
+     13.2,
+     15.8
     ],
     "lines": [
      [
       "N",
-      "Kenan ile Bulut toplam kaç lira ödedi?"
+      "Beş bölü sekiz hangi kesre eşittir?"
      ]
     ]
    },
    {
     "at": [
-     14.5,
-     19.9
+     18.2,
+     20.4
     ],
     "lines": [
      [
-      "B",
-      "Kenan kırk sekiz lira, ben de altmış lira ödedim. Toplam yüz sekiz lira!"
+      "A",
+      "Sekizde beş."
      ]
     ]
    }
@@ -208,52 +240,63 @@
    {
     "at": [
      0.5,
-     3.1
+     4.8
+    ],
+    "lines": [
+     [
+      "T",
+      "Bir de yedi şişe limonata var. İki masaya paylaştıracağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.4,
+     11.1
     ],
     "lines": [
      [
       "N",
-      "Hangisi yüzde elliye eşit değildir?"
+      "Yedi şişe limonata iki masaya eşit paylaştırılırsa bir masaya kaç şişe düşer?"
      ]
     ]
    },
    {
     "at": [
-     5.5,
-     11.0
+     13.5,
+     15.8
     ],
     "lines": [
      [
-      "M",
-      "Yüzde beş bölü yüz, yüzde elliye eşit değildir. Yüzde elli, yarım demektir."
+      "T",
+      "İkide yedi, yani üç buçuk şişe."
      ]
     ]
    },
    {
     "at": [
-     11.6,
-     14.8
+     16.4,
+     20.0
     ],
     "lines": [
      [
-      "B",
-      "Derbi günü tribünler tıklım tıklım dolacak!"
+      "E",
+      "Masalar hazır! Cumhuriyetimizin yaşı kutlu olsun!"
      ]
     ]
    },
    {
     "at": [
-     15.4,
-     18.8
+     20.6,
+     24.9
     ],
     "lines": [
      [
-      "L",
-      "Kuantum'a da bilet almamız gerekecek mi acaba?"
+      "K",
+      "Kuantum masanın altında bekliyor. Ona börek yok, mama var!"
      ]
     ]
    }
   ]
- },
- "clips": {}
+ }
 }

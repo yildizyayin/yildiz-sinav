@@ -1,0 +1,100 @@
+{
+ "story": "nehir-deneme",
+ "voices": {
+  "A": {
+   "name": "Nehir (Aoede)",
+   "voice": "Aoede",
+   "style": ""
+  },
+  "L": {
+   "name": "Nehir (Laomedeia)",
+   "voice": "Laomedeia",
+   "style": ""
+  },
+  "U": {
+   "name": "Nehir (Autonoe)",
+   "voice": "Autonoe",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     3.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Ritim bende Zeynep!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.5,
+     7.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Benim ısınma serim: üç, altı, on iki, yirmi dört."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     3.0
+    ],
+    "lines": [
+     [
+      "L",
+      "Ritim bende Zeynep!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.5,
+     7.0
+    ],
+    "lines": [
+     [
+      "L",
+      "Benim ısınma serim: üç, altı, on iki, yirmi dört."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     3.0
+    ],
+    "lines": [
+     [
+      "U",
+      "Ritim bende Zeynep!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.5,
+     7.0
+    ],
+    "lines": [
+     [
+      "U",
+      "Benim ısınma serim: üç, altı, on iki, yirmi dört."
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -1,29 +1,34 @@
 {
  "story": "mat615",
  "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
   "N": {
    "name": "Nibiru Hoca",
    "voice": "Charon",
    "style": ""
   },
-  "O": {
-   "name": "Leyla Öğretmen",
-   "voice": "Vindemiatrix",
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
    "style": ""
   },
   "B": {
    "name": "Bulut",
    "voice": "Fenrir",
-   "style": ""
-  },
-  "L": {
-   "name": "Elif",
-   "voice": "Sulafat",
-   "style": ""
-  },
-  "M": {
-   "name": "Kenan",
-   "voice": "Achird",
    "style": ""
   }
  },
@@ -32,48 +37,36 @@
    {
     "at": [
      0.5,
-     3.1
+     5.8
     ],
     "lines": [
      [
-      "N",
-      "Ekim sonu. Altı A, bilim müzesinde!"
+      "E",
+      "Ve karşınızda penaltı antrenmanı! Kalede Ali, penaltı noktasında Bulut."
      ]
     ]
    },
    {
     "at": [
-     3.7,
-     6.8
+     6.4,
+     8.6
     ],
     "lines": [
      [
-      "O",
-      "Dokunmak yasak çocuklar, sadece bakıyoruz."
+      "A",
+      "Bugün kaleyi kimse geçemez."
      ]
     ]
    },
    {
     "at": [
-     7.4,
-     10.1
+     9.2,
+     12.9
     ],
     "lines": [
      [
-      "B",
-      "Şu parlak düğme ne işe yarıyor acaba?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     10.7,
-     13.1
-    ],
-    "lines": [
-     [
-      "L",
-      "Bulut! Her yer bloklara dönüştü!"
+      "K",
+      "Kayıttayız! Her atışı kale arkasından kaydediyorum."
      ]
     ]
    }
@@ -86,68 +79,44 @@
     ],
     "lines": [
      [
-      "N",
-      "Yapı blokları evrenine hoş geldiniz! Çıkmak için kapıların şifresini çözmelisiniz."
+      "K",
+      "Bir saniye, geri saralım. Bulut yirmi atış yaptı. On beşi gol, beşini Ali kurtardı."
      ]
     ]
    },
    {
     "at": [
      7.2,
-     10.9
+     14.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Gözleme dayalı olasılık şöyle tahmin edilir: olayın kaç kez olduğu, toplam deneme sayısına bölünür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.2,
+     20.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Bulut'un bir penaltıyı gole çevirme olasılığı en çok hangisine yakındır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.9,
+     26.0
     ],
     "lines": [
      [
       "M",
-      "Kapıda bir ölçü yazıyor: bir virgül iki beş metre."
-     ]
-    ]
-   },
-   {
-    "at": [
-     11.5,
-     17.6
-    ],
-    "lines": [
-     [
-      "N",
-      "Virgülden sonraki ilk basamak onda birler, ikinci basamak yüzde birler basamağıdır."
-     ]
-    ]
-   },
-   {
-    "at": [
-     18.2,
-     25.4
-    ],
-    "lines": [
-     [
-      "O",
-      "Bir virgül iki beşte bir tam, onda iki ve yüzde beş var. Yani bu sayı bir tam yüzde yirmi beştir."
-     ]
-    ]
-   },
-   {
-    "at": [
-     26.0,
-     30.6
-    ],
-    "lines": [
-     [
-      "N",
-      "Bir virgül iki beşte, iki rakamının basamak değeri hangisidir?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     33.0,
-     37.2
-    ],
-    "lines": [
-     [
-      "L",
-      "İki rakamı onda birler basamağında, yani değeri onda iki!"
+      "Yirmide on beş. Sadeleştirince dörtte üç."
      ]
     ]
    }
@@ -156,48 +125,48 @@
    {
     "at": [
      0.5,
-     6.1
+     4.1
+    ],
+    "lines": [
+     [
+      "A",
+      "Ben hangi köşeye atlamalıyım? Kaan, videoya bak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.7,
+     9.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Yirmi atışın onu sağ köşeye, altısı sol köşeye, dördü ortaya gitti."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.2,
+     13.6
     ],
     "lines": [
      [
       "N",
-      "İkinci kapı. Büyük kutu bir bütün, çubuk onda bir, küçük blok yüzde birdir."
+      "Bulut'un sağ köşeye atma olasılığı hangisidir?"
      ]
     ]
    },
    {
     "at": [
-     6.7,
-     10.7
+     16.0,
+     20.9
     ],
     "lines": [
      [
-      "B",
-      "Elimde iki büyük kutu, üç çubuk ve yedi küçük blok var."
-     ]
-    ]
-   },
-   {
-    "at": [
-     11.3,
-     15.1
-    ],
-    "lines": [
-     [
-      "N",
-      "Bulut'un blokları hangi ondalık gösterimle yazılır?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     17.5,
-     22.5
-    ],
-    "lines": [
-     [
-      "M",
-      "Bu sayı iki virgül otuz yedi! İki bütün, onda üç ve yüzde yedi var."
+      "A",
+      "Yirmide on, yani yarı yarıya. Bir sonraki atışta sağa atlayacağım!"
      ]
     ]
    }
@@ -206,48 +175,48 @@
    {
     "at": [
      0.5,
-     5.5
+     6.2
     ],
     "lines": [
      [
-      "O",
-      "Üçüncü kapı soruyor: sıfır virgül beş ile sıfır virgül elli aynı mı?"
+      "E",
+      "Tribünden bildiriyorum: Şimdi penaltı noktasında Kenan. On atıştan dördü gol."
      ]
     ]
    },
    {
     "at": [
-     6.1,
-     14.6
+     6.8,
+     11.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Kenan'ın tahmini olasılığı onda dört. Bulut'unki dörtte üç."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.8,
+     17.3
     ],
     "lines": [
      [
       "N",
-      "Sıfır virgül beş, onda beş demektir. Sıfır virgül elli ise yüzde ellidir. Onda beş ile yüzde elli aynı değerdedir."
+      "Bu gözlemlere göre hangisinin gol atma olasılığı daha yüksek tahmin edilir?"
      ]
     ]
    },
    {
     "at": [
-     15.2,
-     19.0
+     19.7,
+     25.9
     ],
     "lines": [
      [
-      "N",
-      "Hangisi sıfır virgül yedi ile aynı değeri gösterir?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     21.4,
-     23.6
-    ],
-    "lines": [
-     [
-      "L",
-      "Yüzde yetmiş! Kapı açıldı!"
+      "M",
+      "Bulut'un. Dörtte üç, onda dörtten büyük. Ben kaptanlığa devam, penaltılar Bulut'ta!"
      ]
     ]
    }
@@ -256,52 +225,75 @@
    {
     "at": [
      0.5,
-     5.3
+     4.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Yarın kırk atış daha kaydedersek tahminimiz değişir mi?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.2,
+     8.8
     ],
     "lines": [
      [
       "N",
-      "Son kapı. Sıfır virgül otuz beşte, beş rakamı hangi basamaktadır?"
+      "Atış sayısı arttıkça tahmin için ne söylenebilir?"
      ]
     ]
    },
    {
     "at": [
-     7.7,
-     9.9
+     11.2,
+     16.0
     ],
     "lines": [
      [
-      "M",
-      "Yüzde birler basamağında!"
+      "E",
+      "Deneme sayısı arttıkça gözleme dayalı tahmin daha güvenilir olur."
      ]
     ]
    },
    {
     "at": [
-     10.5,
-     14.4
+     16.6,
+     21.1
     ],
     "lines": [
      [
-      "O",
-      "Müzeye döndük! Bulut, düğmeye bir daha dokunmak yok."
+      "E",
+      "Son atış! Bulut koşuyor, vurdu... Ali sağa uçtu ve kurtardı!"
      ]
     ]
    },
    {
     "at": [
-     15.0,
-     18.2
+     21.7,
+     24.3
+    ],
+    "lines": [
+     [
+      "A",
+      "Veriler sağ dedi, ben sağa atladım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.9,
+     28.7
     ],
     "lines": [
      [
       "B",
-      "Söz veriyorum! Ama galiba Kuantum dokundu..."
+      "Tamam Ali, yarın sola atacağım. Kaan, onu da kaydet!"
      ]
     ]
    }
   ]
- },
- "clips": {}
+ }
 }

@@ -1,14 +1,19 @@
 {
  "story": "mat642",
  "voices": {
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
   "N": {
    "name": "Nibiru Hoca",
    "voice": "Charon",
-   "style": ""
-  },
-  "B": {
-   "name": "Bulut",
-   "voice": "Fenrir",
    "style": ""
   }
  },
@@ -17,36 +22,24 @@
    {
     "at": [
      0.5,
-     3.5
+     5.3
     ],
     "lines": [
      [
-      "N",
-      "Mayıs ortası. Bulut evde ders çalışıyor."
+      "K",
+      "Kayıttayız! Evden canlı yayındayım. Ödevim: paralelkenarın alanı."
      ]
     ]
    },
    {
     "at": [
-     4.1,
-     8.5
+     5.9,
+     8.7
     ],
     "lines": [
      [
-      "B",
-      "Ödevim paralelkenarın alanı. Ama formülü hiç hatırlamıyorum!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     9.1,
-     14.5
-    ],
-    "lines": [
-     [
-      "N",
-      "Formülü ezberlemek yerine birlikte bulalım. Bir makas ve bir kâğıt yeter."
+      "E",
+      "Görüntülü bağlandım, ben de buradayım!"
      ]
     ]
    }
@@ -55,48 +48,60 @@
    {
     "at": [
      0.5,
-     7.6
-    ],
-    "lines": [
-     [
-      "B",
-      "Paralelkenarın bir köşesinden dik bir çizgi çektim, oluşan üçgeni kesip öbür tarafa yapıştırdım."
-     ]
-    ]
-   },
-   {
-    "at": [
-     8.2,
-     12.7
+     7.5
     ],
     "lines": [
      [
       "N",
-      "Bak, paralelkenar dikdörtgene dönüştü ve alanı hiç değişmedi."
+      "Merhaba gençler! Kâğıttan bir paralelkenar kesin. Bir ucundaki üçgeni kesip öbür yana taşıyın."
      ]
     ]
    },
    {
     "at": [
-     13.3,
-     19.8
+     8.1,
+     10.3
+    ],
+    "lines": [
+     [
+      "K",
+      "Taşıdım... Dikdörtgen oldu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.9,
+     14.3
     ],
     "lines": [
      [
       "N",
-      "Tabanı altı, yüksekliği dört santimetre olan paralelkenarın alanı kaç santimetrekaredir?"
+      "Paralelkenarın alanı, taban çarpı yüksekliktir."
      ]
     ]
    },
    {
     "at": [
-     22.2,
-     26.1
+     14.9,
+     22.3
     ],
     "lines": [
      [
-      "B",
-      "Yirmi dört santimetrekaredir! Taban çarpı yükseklik."
+      "N",
+      "Tabanı sekiz santimetre, yüksekliği beş santimetre olan paralelkenarın alanı kaç santimetrekaredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.7,
+     27.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Sekiz çarpı beş, kırk santimetrekare."
      ]
     ]
    }
@@ -105,36 +110,48 @@
    {
     "at": [
      0.5,
-     5.2
+     5.1
     ],
     "lines": [
      [
-      "N",
-      "Şimdi paralelkenarı köşegeninden ikiye kes. İki eş üçgen oluştu."
+      "K",
+      "Mutfaktayım. Kare tostu köşeden köşeye kestim, iki üçgen oldu."
      ]
     ]
    },
    {
     "at": [
-     5.8,
-     10.0
+     5.7,
+     10.1
     ],
     "lines": [
      [
       "N",
-      "Bir üçgenin alanı, paralelkenarın alanının ne kadarıdır?"
+      "Üçgen, aynı taban ve yükseklikteki paralelkenarın yarısıdır."
      ]
     ]
    },
    {
     "at": [
-     12.4,
-     16.9
+     10.7,
+     17.6
     ],
     "lines": [
      [
-      "B",
-      "Yarısıdır! Yani üçgenin alanı taban çarpı yükseklik bölü iki."
+      "N",
+      "Tabanı altı santimetre, yüksekliği dört santimetre olan üçgenin alanı kaç santimetrekaredir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.0,
+     24.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Altı çarpı dört yirmi dört, yarısı on iki santimetrekare."
      ]
     ]
    }
@@ -143,36 +160,36 @@
    {
     "at": [
      0.5,
-     6.4
+     7.5
     ],
     "lines": [
      [
-      "N",
-      "Tabanı on, yüksekliği altı santimetre olan üçgenin alanı kaç santimetrekaredir?"
+      "K",
+      "Çatı katındaki pencere paralelkenar biçiminde. Tabanı on desimetre, yüksekliği altı desimetre."
      ]
     ]
    },
    {
     "at": [
-     8.8,
-     13.6
+     8.1,
+     10.9
     ],
     "lines": [
      [
-      "B",
-      "Bunun cevabı otuz santimetrekaredir. On ile altıyı çarpınca altmış eder, onu da ikiye bölünce otuz buluruz."
+      "N",
+      "Pencerenin alanı kaç desimetrekaredir?"
      ]
     ]
    },
    {
     "at": [
-     14.2,
-     18.8
+     13.3,
+     15.9
     ],
     "lines": [
      [
-      "N",
-      "Harika! Dikdörtgenden yola çıkıp iki formülü de kendin buldun."
+      "K",
+      "On çarpı altı, altmış desimetrekare."
      ]
     ]
    }
@@ -181,40 +198,51 @@
    {
     "at": [
      0.5,
-     7.0
+     2.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Kaan, yüksekliği nasıl çizdin?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.3,
+     7.9
     ],
     "lines": [
      [
       "N",
-      "Tabanı sekiz, yüksekliği beş santimetre olan paralelkenarın alanı kaç santimetrekaredir?"
+      "Paralelkenarda yükseklik çizilirken hangi koşul sağlanmalıdır?"
      ]
     ]
    },
    {
     "at": [
-     9.4,
-     12.4
+     10.3,
+     14.5
     ],
     "lines": [
      [
-      "B",
-      "Kırk santimetrekaredir! Ödevim de bitti."
+      "K",
+      "Gönyeyle tabana dik çizdim. Yükseklik tabana dik olmalı."
      ]
     ]
    },
    {
     "at": [
-     13.0,
-     16.2
+     15.1,
+     20.5
     ],
     "lines": [
      [
-      "B",
-      "Kuantum! Kestiğim üçgenleri lütfen dağıtma!"
+      "K",
+      "Ödev bitti, yayın da bitiyor... Bir dakika, tostun öbür yarısını kim yedi?"
      ]
     ]
    }
   ]
- },
- "clips": {}
+ }
 }

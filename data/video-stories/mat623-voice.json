@@ -1,14 +1,24 @@
 {
  "story": "mat623",
  "voices": {
+  "R": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
   "N": {
    "name": "Nibiru Hoca",
    "voice": "Charon",
-   "style": ""
-  },
-  "M": {
-   "name": "Kenan",
-   "voice": "Achird",
    "style": ""
   },
   "B": {
@@ -16,14 +26,14 @@
    "voice": "Fenrir",
    "style": ""
   },
-  "L": {
-   "name": "Elif",
-   "voice": "Sulafat",
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
    "style": ""
   },
-  "O": {
-   "name": "Leyla Öğretmen",
-   "voice": "Vindemiatrix",
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
    "style": ""
   }
  },
@@ -32,36 +42,24 @@
    {
     "at": [
      0.5,
-     4.4
+     8.5
     ],
     "lines": [
      [
-      "N",
-      "Nisan sonu. Okul spor salonunda teknoloji fuarı var!"
+      "R",
+      "Selam Şimşek ailesi! Sezonun gol grafiği: Şimşekler on iki, Kartallar on bir. Bakın, sütunumuz iki kat uzun!"
      ]
     ]
    },
    {
     "at": [
-     5.0,
-     8.4
+     9.1,
+     13.1
     ],
     "lines": [
      [
-      "M",
-      "Bizim robotumuz her komutta beş adım ilerliyor."
-     ]
-    ]
-   },
-   {
-    "at": [
-     9.0,
-     14.1
-    ],
-    "lines": [
-     [
-      "B",
-      "Algoritmamız şu: Başla, komut sayısını beşle çarp, adım sayısını yaz!"
+      "K",
+      "Bir saniye, geri saralım. Bu grafikte bir terslik var."
      ]
     ]
    }
@@ -70,36 +68,48 @@
    {
     "at": [
      0.5,
-     6.6
+     5.1
     ],
     "lines": [
      [
-      "N",
-      "Komut sayısını n ile gösterirsek adım sayısı beş n olur. Buna cebirsel ifade denir."
+      "K",
+      "Mert'in grafiğinde dikey eksen sıfırdan değil, ondan başlıyor."
      ]
     ]
    },
    {
     "at": [
-     7.2,
+     5.7,
      10.4
     ],
     "lines": [
      [
-      "N",
-      "Robot sekiz komut alırsa kaç adım ilerler?"
+      "E",
+      "Eksen ondan başlayınca on iki, on birin iki katı gibi görünüyor."
      ]
     ]
    },
    {
     "at": [
-     12.8,
-     15.8
+     11.0,
+     14.2
     ],
     "lines": [
      [
-      "L",
-      "Kırk adım ilerler! Beş çarpı sekiz, kırk."
+      "N",
+      "Mert'in grafiğindeki yanıltıcı durum nedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.6,
+     21.8
+    ],
+    "lines": [
+     [
+      "B",
+      "Dikey eksen sıfırdan başlamıyor. Sütunlar olduğundan farklı görünüyor."
      ]
     ]
    }
@@ -108,36 +118,36 @@
    {
     "at": [
      0.5,
-     6.4
+     6.7
     ],
     "lines": [
      [
-      "O",
-      "Robot başlangıçta üç adım önde başlıyor. Toplam adım sayısı beş n artı üç olur."
+      "K",
+      "Grafiği sıfırdan başlatarak yeniden çiziyorum. Bakın, sütunlar neredeyse aynı boyda."
      ]
     ]
    },
    {
     "at": [
-     7.0,
-     9.8
+     7.3,
+     11.7
     ],
     "lines": [
      [
       "N",
-      "n dört olduğunda beş n artı üç kaçtır?"
+      "Şimşekler'in golleri Kartallar'ın gollerinden kaç fazladır?"
      ]
     ]
    },
    {
     "at": [
-     12.2,
-     16.4
+     14.1,
+     16.3
     ],
     "lines": [
      [
       "M",
-      "Yirmi üçtür! Beş çarpı dört yirmi, üç ekleyince yirmi üç."
+      "Sadece bir gol fazla."
      ]
     ]
    }
@@ -146,36 +156,48 @@
    {
     "at": [
      0.5,
-     6.3
+     5.4
     ],
     "lines": [
      [
-      "N",
-      "Algoritmayı adım adım izleyelim: Giriş sayısını iki ile çarp, sonra yedi ekle."
+      "R",
+      "Ama yine de daha çok gol attık. Demek ki Şimşekler daha iyi takım!"
      ]
     ]
    },
    {
     "at": [
-     6.9,
-     9.1
+     6.0,
+     9.9
     ],
     "lines": [
      [
-      "N",
-      "Giriş altı ise çıkış kaçtır?"
+      "A",
+      "Bir dakika Mert. Siz beş maç oynadınız, biz dört maç."
      ]
     ]
    },
    {
     "at": [
-     11.5,
-     15.9
+     10.5,
+     15.3
     ],
     "lines": [
      [
-      "B",
-      "On dokuzdur! Altı çarpı iki on iki, yedi ekleyince on dokuz."
+      "N",
+      "Mert'in \"Şimşekler daha iyi takım\" yorumu için hangisi doğrudur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.7,
+     23.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Maç sayıları farklı olduğu için yorum eksik. Sadece toplam gola bakmak yetmez."
      ]
     ]
    }
@@ -184,52 +206,63 @@
    {
     "at": [
      0.5,
-     5.1
+     4.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Adil bir grafik için Mert ile ortak video çekiyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.0,
+     8.3
     ],
     "lines": [
      [
       "N",
-      "Bir sayının üç katının dört fazlası hangi ifadeyle gösterilir?"
+      "Doğru bir sütun grafiği için ne yapılmalıdır?"
      ]
     ]
    },
    {
     "at": [
-     7.5,
-     10.2
+     10.7,
+     14.2
     ],
     "lines": [
      [
-      "L",
-      "Üç n artı dört ifadesiyle gösterilir!"
+      "R",
+      "Eksen sıfırdan başlamalı. Tamam, kabul ediyorum!"
      ]
     ]
    },
    {
     "at": [
-     10.8,
-     14.0
+     14.8,
+     19.7
     ],
     "lines": [
      [
-      "O",
-      "Robotunuz fuarın en beğenilen projesi oldu!"
+      "R",
+      "Selam Şimşek ailesi, bugün yanımda Kaan var. Konumuz: adil grafik!"
      ]
     ]
    },
    {
     "at": [
-     14.6,
-     16.9
+     20.3,
+     24.3
     ],
     "lines": [
      [
-      "M",
-      "Kuantum robotun peşine takıldı!"
+      "K",
+      "Ve Kaan Analiz ile Mert'in Vlogu ilk kez aynı yayında!"
      ]
     ]
    }
   ]
- },
- "clips": {}
+ }
 }

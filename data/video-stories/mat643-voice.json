@@ -1,14 +1,9 @@
 {
  "story": "mat643",
  "voices": {
-  "N": {
-   "name": "Nibiru Hoca",
-   "voice": "Charon",
-   "style": ""
-  },
-  "O": {
-   "name": "Leyla Öğretmen",
-   "voice": "Vindemiatrix",
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
    "style": ""
   },
   "L": {
@@ -16,14 +11,34 @@
    "voice": "Sulafat",
    "style": ""
   },
-  "M": {
-   "name": "Kenan",
-   "voice": "Achird",
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
    "style": ""
   },
   "B": {
    "name": "Bulut",
    "voice": "Fenrir",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
    "style": ""
   }
  },
@@ -32,36 +47,36 @@
    {
     "at": [
      0.5,
-     4.6
+     4.0
     ],
     "lines": [
      [
-      "N",
-      "Mayıs sonu. Altı A, okul bahçesine çiçek tarhı yapıyor!"
+      "E",
+      "Ve karşınızda bahçe kulübü! Kulüp başkanı Elif."
      ]
     ]
    },
    {
     "at": [
-     5.2,
-     10.0
-    ],
-    "lines": [
-     [
-      "O",
-      "Dört tarhımız var. Her birinin kenarları dört metre ve bir metre."
-     ]
-    ]
-   },
-   {
-    "at": [
-     10.6,
-     13.4
+     4.6,
+     9.0
     ],
     "lines": [
      [
       "L",
-      "Önce tarhların toplam alanını bulalım."
+      "Bu yıl üç tarh yapacağız: dikdörtgen, üçgen ve paralelkenar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.6,
+     11.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıttayız!"
      ]
     ]
    }
@@ -70,36 +85,36 @@
    {
     "at": [
      0.5,
-     3.0
+     4.9
     ],
     "lines": [
      [
-      "N",
-      "Bir tarhın alanı kaç metrekaredir?"
+      "L",
+      "Dikdörtgen tarhın uzunluğu altı metre, genişliği iki metre."
      ]
     ]
    },
    {
     "at": [
-     5.4,
-     7.9
+     5.5,
+     8.5
     ],
     "lines": [
      [
-      "M",
-      "Bir tarhın alanı dört metrekaredir, çünkü dört metre ile bir metreyi çarptık."
+      "N",
+      "Dikdörtgen tarhın alanı kaç metrekaredir?"
      ]
     ]
    },
    {
     "at": [
-     8.5,
-     12.3
+     10.9,
+     13.4
     ],
     "lines": [
      [
-      "N",
-      "Dört tarhın toplam alanı da on altı metrekare eder."
+      "B",
+      "Altı çarpı iki, on iki metrekare."
      ]
     ]
    }
@@ -108,36 +123,36 @@
    {
     "at": [
      0.5,
-     4.0
+     3.9
     ],
     "lines": [
      [
-      "O",
-      "Bir paket tohum iki metrekarelik alana yetiyor."
+      "L",
+      "Seradayız. Her metrekareye beş fide dikiyoruz."
      ]
     ]
    },
    {
     "at": [
-     4.6,
-     7.5
+     4.5,
+     7.7
     ],
     "lines": [
      [
       "N",
-      "Dört tarh için kaç paket tohum gerekir?"
+      "On iki metrekarelik tarha kaç fide gerekir?"
      ]
     ]
    },
    {
     "at": [
-     9.9,
-     13.1
+     10.1,
+     12.3
     ],
     "lines": [
      [
-      "B",
-      "Sekiz paket gerekir! On altıyı ikiye böldük."
+      "Z",
+      "On iki çarpı beş, altmış fide."
      ]
     ]
    }
@@ -146,19 +161,19 @@
    {
     "at": [
      0.5,
-     6.4
+     4.4
     ],
     "lines": [
      [
-      "N",
-      "Bir de köşeye üçgen şeklinde bir tarh yapalım. Tabanı üç, yüksekliği iki metre."
+      "L",
+      "Üçgen tarhın tabanı dört metre, yüksekliği üç metre."
      ]
     ]
    },
    {
     "at": [
-     7.0,
-     9.6
+     5.0,
+     7.6
     ],
     "lines": [
      [
@@ -169,13 +184,13 @@
    },
    {
     "at": [
-     12.0,
-     15.9
+     10.0,
+     13.3
     ],
     "lines": [
      [
-      "L",
-      "Üçgen tarhın alanı üç metrekaredir. Üç ile ikiyi çarpınca altı eder, ikiye bölünce de üç kalır."
+      "A",
+      "Dört çarpı üç on iki, yarısı altı metrekare."
      ]
     ]
    }
@@ -184,52 +199,63 @@
    {
     "at": [
      0.5,
-     7.4
+     6.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Paralelkenar tarhın tabanı beş metre, yüksekliği iki metre. Alanı on metrekare."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.0,
+     9.9
     ],
     "lines": [
      [
       "N",
-      "Tabanı altı, yüksekliği iki metre olan paralelkenar şeklindeki tarhın alanı kaç metrekaredir?"
+      "Üç tarhın toplam alanı kaç metrekaredir?"
      ]
     ]
    },
    {
     "at": [
-     9.8,
-     13.0
+     12.3,
+     15.9
     ],
     "lines": [
      [
       "M",
-      "On iki metrekaredir! Taban çarpı yükseklik."
+      "On iki, altı ve on. Toplam yirmi sekiz metrekare."
      ]
     ]
    },
    {
     "at": [
-     13.6,
-     16.1
+     16.5,
+     19.9
     ],
     "lines": [
      [
-      "O",
-      "Bahçemiz baharda rengârenk olacak!"
+      "L",
+      "Çiçekler açınca ANUNEX TV'de yayın yapacağız!"
      ]
     ]
    },
    {
     "at": [
-     16.7,
-     19.1
+     20.5,
+     25.1
     ],
     "lines": [
      [
-      "B",
-      "Kuantum, tohumları kazmayı bırak!"
+      "K",
+      "Şimdiden bir izleyicimiz var: Kuantum tarhın kenarında uyuyor!"
      ]
     ]
    }
   ]
- },
- "clips": {}
+ }
 }

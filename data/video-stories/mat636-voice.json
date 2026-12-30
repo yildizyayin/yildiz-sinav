@@ -1,0 +1,290 @@
+{
+ "story": "mat636",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "H": {
+   "name": "Nehir",
+   "voice": "Aoede",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "M": {
+   "name": "Kenan",
+   "voice": "Achird",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     5.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Ve karşınızda ip atlama finali! 6-A'dan Zeynep, 6-B'den Nehir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.7,
+     7.9
+    ],
+    "lines": [
+     [
+      "Z",
+      "Bugün rekor kıracağım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.5,
+     10.7
+    ],
+    "lines": [
+     [
+      "H",
+      "Ritim bende Zeynep!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     8.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir saniye, geri saralım. Zeynep birinci dakika yirmi, ikinci dakika yirmi beş, üçüncü dakika otuz atlama yaptı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.4,
+     11.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Her dakika beş atlama fazla!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.2,
+     16.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu örüntüye göre dördüncü dakikada kaç atlama yapar?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.4,
+     21.0
+    ],
+    "lines": [
+     [
+      "T",
+      "Otuz beş. Her terime beş ekleniyor."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     4.1
+    ],
+    "lines": [
+     [
+      "H",
+      "Benim ısınma serim: üç, altı, on iki, yirmi dört."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.7,
+     7.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu örüntüde sonraki terim kaçtır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.6,
+     12.9
+    ],
+    "lines": [
+     [
+      "L",
+      "Kırk sekiz. Her terim bir öncekinin iki katı."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     8.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Tribünde çubuklarla örüntü yapıyoruz: birinci adımda dört, ikinci adımda yedi, üçüncü adımda on çubuk."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.7,
+     11.9
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu örüntüde beşinci adımda kaç çubuk vardır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.3,
+     19.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Her adımda üç çubuk ekleniyor. Dördüncü adım on üç, beşinci adım on altı."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     5.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Zeynep'in kuralı: dakika sayısının beş katının on beş fazlası."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.7,
+     9.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu kurala göre altıncı dakikada kaç atlama yapar?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.7,
+     15.2
+    ],
+    "lines": [
+     [
+      "M",
+      "Altının beş katı otuz, on beş fazlası kırk beş."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.8,
+     21.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Ve final bitti! Zeynep ile Nehir aynı sayıda atladı. İkisi de birinci!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.6,
+     23.8
+    ],
+    "lines": [
+     [
+      "Z",
+      "Seneye rövanş, Nehir!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.4,
+     26.6
+    ],
+    "lines": [
+     [
+      "H",
+      "Anlaştık. Ritim yine bende!"
+     ]
+    ]
+   }
+  ]
+ }
+}

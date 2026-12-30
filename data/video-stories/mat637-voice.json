@@ -1,0 +1,256 @@
+{
+ "story": "mat637",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "C": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     3.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Ve karşınızda okul teknoloji fuarı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.7,
+     6.5
+    ],
+    "lines": [
+     [
+      "D",
+      "Adım robotum her komutta üç adım atar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.1,
+     9.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıttayız! Fuarı canlı yayınlıyorum."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     4.0
+    ],
+    "lines": [
+     [
+      "D",
+      "Komut sayısına n diyelim. Robot üç n adım atar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.6,
+     7.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Robot yedi komutta kaç adım atar?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.4,
+     11.6
+    ],
+    "lines": [
+     [
+      "C",
+      "Üç çarpı yedi, yirmi bir adım."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     5.8
+    ],
+    "lines": [
+     [
+      "D",
+      "Robot başlangıçta iki adım önde duruyor. Yani toplam adım üç n artı iki."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.4,
+     10.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Üç n artı iki ifadesinde n beş ise sonuç kaçtır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     15.5
+    ],
+    "lines": [
+     [
+      "A",
+      "Üç çarpı beş on beş, iki eklersek on yedi."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     5.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Ekranda yeni bir algoritma var: Bir sayı seç, iki ile çarp, dört ekle."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.3,
+     10.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Bu algoritmayı gösteren cebirsel ifade hangisidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     14.6
+    ],
+    "lines": [
+     [
+      "D",
+      "İki n artı dört."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     4.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Sahnedeyiz! Robot bu algoritmayla on numaralı komuta hazır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.5,
+     10.1
+    ],
+    "lines": [
+     [
+      "N",
+      "İki n artı dört ifadesinde n yerine on yazılırsa sonuç kaçtır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.5,
+     15.8
+    ],
+    "lines": [
+     [
+      "T",
+      "İki çarpı on yirmi, dört eklersek yirmi dört."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.4,
+     20.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Robot yirmi dört adımda sahneyi geçti! Kuantum da peşinde!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.3,
+     23.6
+    ],
+    "lines": [
+     [
+      "D",
+      "Kuantum, robotu yakalayamazsın!"
+     ]
+    ]
+   }
+  ]
+ }
+}

@@ -6,14 +6,19 @@
    "voice": "Charon",
    "style": ""
   },
-  "M": {
-   "name": "Kenan",
-   "voice": "Achird",
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
    "style": ""
   },
-  "L": {
-   "name": "Elif",
-   "voice": "Sulafat",
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
    "style": ""
   },
   "B": {
@@ -27,36 +32,36 @@
    {
     "at": [
      0.5,
-     4.1
+     6.3
     ],
     "lines": [
      [
       "N",
-      "Şubat sonu. Yeni icadım: makaslı katlanır köprü!"
+      "Okul bahçesindeki derenin küçük köprüsü yıkıldı. Katlanır bir köprü yapacağız!"
      ]
     ]
    },
    {
     "at": [
-     4.7,
-     9.1
+     6.9,
+     11.1
     ],
     "lines": [
      [
-      "M",
-      "Köprünün çubukları çapraz bağlanmış, tam ortadan birleşiyor."
+      "D",
+      "Robot kolum hazır. İki çubuğu ortalarından birleştirelim."
      ]
     ]
    },
    {
     "at": [
-     9.7,
-     16.1
+     11.7,
+     15.0
     ],
     "lines": [
      [
-      "L",
-      "Çubuklar birbirini tam ortadan kesiyor. Buna köşegenlerin birbirini ortalaması deniyor."
+      "K",
+      "Kayıttayız! Nibiru Hoca ile Defne iş başında."
      ]
     ]
    }
@@ -65,48 +70,48 @@
    {
     "at": [
      0.5,
-     5.2
+     6.1
+    ],
+    "lines": [
+     [
+      "D",
+      "Farklı boyda iki çubuğu ortalarından birleştirdim. Uçlarını iple bağlıyorum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.7,
+     10.9
     ],
     "lines": [
      [
       "N",
-      "Köşegenleri birbirini ortalayan her dörtgen bir paralelkenardır."
+      "Köşegenleri birbirini ortalayan dörtgen paralelkenardır."
      ]
     ]
    },
    {
     "at": [
-     5.8,
-     11.0
-    ],
-    "lines": [
-     [
-      "B",
-      "Çubukları açıp kapatınca şekil değişiyor ama hep paralelkenar kalıyor!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     11.6,
-     15.4
+     11.5,
+     16.5
     ],
     "lines": [
      [
       "N",
-      "Köşegenleri birbirini ortalayan dörtgen hangisidir?"
+      "Köşegenleri birbirini ortalayan ama eşit olmayan dörtgen hangisidir?"
      ]
     ]
    },
    {
     "at": [
-     17.8,
-     23.4
+     18.9,
+     21.1
     ],
     "lines": [
      [
-      "M",
-      "Paralelkenardır! Köşegenler birbirini ortalıyorsa o dörtgen paralelkenardır."
+      "E",
+      "Paralelkenar."
      ]
     ]
    }
@@ -115,36 +120,36 @@
    {
     "at": [
      0.5,
-     6.9
+     3.5
     ],
     "lines": [
      [
-      "N",
-      "Köşegenler hem birbirini ortalıyor hem de eşit uzunlukta ise dörtgen bir dikdörtgendir."
+      "D",
+      "Şimdi eşit boyda iki çubuk kullanıyorum."
      ]
     ]
    },
    {
     "at": [
-     7.5,
-     13.0
+     4.1,
+     9.5
     ],
     "lines": [
      [
       "N",
-      "Köşegenleri birbirini ortalayan ve eşit uzunlukta olan dörtgen hangisidir?"
+      "Köşegenleri eşit uzunlukta olan ve birbirini ortalayan dörtgen hangisidir?"
      ]
     ]
    },
    {
     "at": [
-     15.4,
-     19.8
+     11.9,
+     14.5
     ],
     "lines": [
      [
-      "L",
-      "Dikdörtgendir! Köprü dikdörtgen olunca tam dengede duruyor."
+      "K",
+      "Dikdörtgen! Köşeleri dik açı oldu."
      ]
     ]
    }
@@ -153,36 +158,36 @@
    {
     "at": [
      0.5,
-     8.2
+     4.4
     ],
     "lines": [
      [
-      "N",
-      "Köşegenler birbirini ortalayıp dik kesişiyorsa dörtgen eşkenar dörtgendir. Hem eşit hem dik ise karedir."
+      "D",
+      "Dere kıyısındayız. Çubukları birbirine dik tutuyorum."
      ]
     ]
    },
    {
     "at": [
-     8.8,
+     5.0,
+     9.1
+    ],
+    "lines": [
+     [
+      "N",
+      "Köşegenleri birbirini dik ortalayan dörtgen hangisidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.5,
      14.6
     ],
     "lines": [
      [
-      "N",
-      "Köşegenleri birbirini dik ortalayan ve eşit uzunlukta olan dörtgen hangisidir?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     17.0,
-     20.0
-    ],
-    "lines": [
-     [
-      "B",
-      "Karedir! Köşegenleri hem eşit hem de dik."
+      "D",
+      "Eşkenar dörtgen. Dört kenarı da eşit oldu."
      ]
     ]
    }
@@ -191,52 +196,63 @@
    {
     "at": [
      0.5,
-     7.6
+     3.4
     ],
     "lines": [
      [
       "N",
-      "Bir dörtgenin köşegenleri birbirini ortalıyor ve dik kesişiyor ama eşit değil. Bu dörtgen nedir?"
+      "Son adım: eşit çubuklar, birbirine dik."
      ]
     ]
    },
    {
     "at": [
-     10.0,
-     13.8
-    ],
-    "lines": [
-     [
-      "M",
-      "Eşkenar dörtgendir! Köşegenleri dik ama eşit değil."
-     ]
-    ]
-   },
-   {
-    "at": [
-     14.4,
-     17.0
+     4.0,
+     9.0
     ],
     "lines": [
      [
       "N",
-      "Köprü hazır! Haydi karşıya geçelim."
+      "Köşegenleri eşit olan ve birbirini dik ortalayan dörtgen hangisidir?"
      ]
     ]
    },
    {
     "at": [
-     17.6,
+     11.4,
+     13.6
+    ],
+    "lines": [
+     [
+      "B",
+      "Kare!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.2,
+     17.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Köprü açılıyor... Ve ilk geçen Kuantum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.7,
      20.0
     ],
     "lines": [
      [
-      "L",
-      "Kuantum köprüden ilk geçen oldu!"
+      "D",
+      "Kuantum onayladı, köprü sağlam!"
      ]
     ]
    }
   ]
- },
- "clips": {}
+ }
 }

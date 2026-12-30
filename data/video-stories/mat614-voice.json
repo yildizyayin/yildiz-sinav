@@ -1,14 +1,14 @@
 {
  "story": "mat614",
  "voices": {
-  "N": {
-   "name": "Nibiru Hoca",
-   "voice": "Charon",
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
    "style": ""
   },
-  "B": {
-   "name": "Bulut",
-   "voice": "Fenrir",
+  "R": {
+   "name": "Mert",
+   "voice": "Sadachbia",
    "style": ""
   },
   "M": {
@@ -16,9 +16,29 @@
    "voice": "Achird",
    "style": ""
   },
-  "O": {
-   "name": "Leyla Öğretmen",
-   "voice": "Vindemiatrix",
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
    "style": ""
   },
   "L": {
@@ -32,48 +52,48 @@
    {
     "at": [
      0.5,
-     4.9
+     6.0
     ],
     "lines": [
      [
-      "N",
-      "Ekimin ilk haftası. Kartallar, Ortaokullar Ligi'ne katıldı!"
+      "E",
+      "Ve karşınızda okul sahası! Kartallar ile Şimşekler aynı anda sahaya geldi."
      ]
     ]
    },
    {
     "at": [
-     5.5,
-     11.2
+     6.6,
+     9.4
     ],
     "lines": [
      [
-      "B",
-      "Sahayı Şimşekler takımıyla paylaşıyoruz. Biz üç günde bir antrenman yapıyoruz."
+      "R",
+      "Selam Şimşek ailesi! Saha bugün bizim."
      ]
     ]
    },
    {
     "at": [
-     11.8,
-     16.3
+     10.0,
+     12.9
     ],
     "lines": [
      [
       "M",
-      "Şimşekler de dört günde bir. Aynı gün gelirsek saha karışır!"
+      "Takvime bak Mert. Bugün Kartallar günü."
      ]
     ]
    },
    {
     "at": [
-     16.9,
-     21.4
+     13.5,
+     18.4
     ],
     "lines": [
      [
-      "O",
-      "O zaman takvime bakalım. İki takım ilk kez hangi gün çakışır?"
+      "K",
+      "Kayıttayız! Bu tartışmayı kayda alıyorum, birazdan analiz edeceğiz."
      ]
     ]
    }
@@ -82,60 +102,60 @@
    {
     "at": [
      0.5,
-     7.5
-    ],
-    "lines": [
-     [
-      "N",
-      "Kartallar üç günde bir: üç, altı, dokuz, on iki. Şimşekler dört günde bir: dört, sekiz, on iki."
-     ]
-    ]
-   },
-   {
-    "at": [
-     8.1,
-     10.4
-    ],
-    "lines": [
-     [
-      "L",
-      "On ikinci gün ikisi de sahada!"
-     ]
-    ]
-   },
-   {
-    "at": [
-     11.0,
-     16.7
-    ],
-    "lines": [
-     [
-      "N",
-      "On iki, üçün ve dördün ortak katıdır. İlk ortak kata en küçük ortak kat denir."
-     ]
-    ]
-   },
-   {
-    "at": [
-     17.3,
-     20.2
-    ],
-    "lines": [
-     [
-      "N",
-      "Çakışmalar hangi günlerde tekrar eder?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     22.6,
-     26.6
+     5.0
     ],
     "lines": [
      [
       "M",
-      "On iki, yirmi dört, otuz altı! Hepsi on ikinin katları."
+      "Biz üç günde bir çalışıyoruz: üçüncü, altıncı, dokuzuncu gün."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.6,
+     9.9
+    ],
+    "lines": [
+     [
+      "R",
+      "Biz de dört günde bir: dördüncü, sekizinci, on ikinci gün."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.5,
+     17.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir saniye, geri saralım. İki listede aynı gün var mı? Üçün katları turuncu, dördün katları mavi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.3,
+     22.0
+    ],
+    "lines": [
+     [
+      "N",
+      "İki takım sahaya ilk kez hangi gün birlikte gelir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.4,
+     31.0
+    ],
+    "lines": [
+     [
+      "A",
+      "On ikinci gün. On iki hem üçün hem dördün katı. Üç ile dördün en küçük ortak katı on iki."
      ]
     ]
    }
@@ -144,60 +164,48 @@
    {
     "at": [
      0.5,
-     5.3
+     4.8
     ],
     "lines": [
      [
-      "O",
-      "Bir sorun daha var. Elimizde on sekiz top ve yirmi dört koni var."
+      "B",
+      "Saha kenarında on sekiz turuncu, yirmi dört mavi huni var."
      ]
     ]
    },
    {
     "at": [
-     5.9,
-     13.5
+     5.4,
+     12.8
     ],
     "lines": [
      [
-      "O",
-      "Bunları eşit gruplara ayırıp her gruba aynı sayıda top ve koni vereceğiz. En çok kaç grup yapabiliriz?"
+      "E",
+      "Hunileri gruplara ayıracaklar. Her grupta aynı renk olacak, bütün gruplarda huni sayısı eşit olacak."
      ]
     ]
    },
    {
     "at": [
-     14.1,
-     24.1
+     13.4,
+     16.1
     ],
     "lines": [
      [
       "N",
-      "On sekizin bölenleri: bir, iki, üç, altı, dokuz, on sekiz. Yirmi dördün bölenleri: bir, iki, üç, dört, altı, sekiz, on iki, yirmi dört."
+      "Bir grupta en çok kaç huni olabilir?"
      ]
     ]
    },
    {
     "at": [
-     24.7,
-     28.7
+     18.5,
+     24.7
     ],
     "lines": [
      [
-      "N",
-      "On sekiz ile yirmi dördün en büyük ortak böleni kaçtır?"
-     ]
-    ]
-   },
-   {
-    "at": [
-     31.1,
-     35.3
-    ],
-    "lines": [
-     [
-      "L",
-      "Altı! Altı grup olur. Her gruba üç top, dört koni düşer."
+      "T",
+      "Altı. Altı hem on sekizi hem yirmi dördü tam böler. Ortak bölenlerin en büyüğü altı."
      ]
     ]
    }
@@ -206,24 +214,48 @@
    {
     "at": [
      0.5,
-     7.2
+     4.9
     ],
     "lines": [
      [
-      "N",
-      "Kartallar iki günde bir, Şimşekler beş günde bir çalışsaydı ilk çakışma kaçıncı gün olurdu?"
+      "K",
+      "Takvimin tamamı ekranda: yirmi dört günlük antrenman planı."
      ]
     ]
    },
    {
     "at": [
-     9.6,
-     13.4
+     5.5,
+     10.6
     ],
     "lines": [
      [
-      "B",
-      "Onuncu gün! İkinin ve beşin en küçük ortak katı on."
+      "M",
+      "Aynı güne düştüğümüzde kavga etmeyelim. O günler karışık maç yapalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.2,
+     15.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Yirmi dört gün içinde iki takım kaç kez aynı güne düşer?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.7,
+     22.6
+    ],
+    "lines": [
+     [
+      "L",
+      "İki kez. On ikinci ve yirmi dördüncü gün. İkisi de on ikinin katı."
      ]
     ]
    }
@@ -232,40 +264,75 @@
    {
     "at": [
      0.5,
-     3.9
+     5.0
+    ],
+    "lines": [
+     [
+      "R",
+      "Anlaştık kaptan. Sonraki karışık maç hangi güne denk geliyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.6,
+     9.7
     ],
     "lines": [
      [
       "N",
-      "Hangisi on iki ile on sekizin ortak bölenidir?"
+      "Yirmi dördüncü günden sonraki ilk ortak gün hangisidir?"
      ]
     ]
    },
    {
     "at": [
-     6.3,
-     8.7
+     12.1,
+     15.6
     ],
     "lines": [
      [
-      "O",
-      "Altı! İkisini de kalansız böler."
+      "A",
+      "Otuz altıncı gün. On ikiye on iki daha eklenir."
      ]
     ]
    },
    {
     "at": [
-     9.3,
-     13.7
+     16.2,
+     21.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Ve karışık maç başladı! Bulut topu aldı, bir çalım, iki çalım... ve gol!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.1,
+     24.3
+    ],
+    "lines": [
+     [
+      "R",
+      "Bu çalım vloguma girer!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.9,
+     28.6
     ],
     "lines": [
      [
       "B",
-      "Takvim hazır! Kuantum, sen de sahaya ayda bir gel, tamam mı?"
+      "Rövanş otuz altıncı günde Mert. Kaan, takvime yaz!"
      ]
     ]
    }
   ]
- },
- "clips": {}
+ }
 }
