@@ -12,7 +12,7 @@
   "tarih": "2026-12-17",
   "not": "kazanıma ekle bence"
  },
- "note": "Sınıf, öğretmen, öğrenci, defter ve tahta resimleri ANUNEX için Google Gemini ile üretildi; defterdeki çizimler, canlandırma, müzik ve efektler ANUNEX'in. Karakterler uydurmadır. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "note": "Sınıf, öğretmen, öğrenci, defter ve tahta resimleri ANUNEX için Google Gemini ile üretildi; defterdeki çizimler, canlandırma, müzik ve efektler ANUNEX'in. Karakterler uydurmadır. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
  "graph": {
   "start": "s1",
   "scenes": {
@@ -20,12 +20,12 @@
     "title": "Defterdeki Kovalamaca",
     "media": "/video-hikaye/dk931/s1.mp4",
     "poster": "/video-hikaye/dk931/s1.jpg",
-    "duration": 87.0,
+    "duration": 97.0,
     "cues": [
      {
       "id": "c1",
-      "at": 64.45,
-      "rewindTo": 52.0,
+      "at": 69.85,
+      "rewindTo": 57.4,
       "kind": "CHOICE",
       "prompt": "Kenarları 3, 5 ve 9 cm olan bir üçgen çizilebilir mi?",
       "public": {
@@ -48,8 +48,8 @@
      },
      {
       "id": "c2",
-      "at": 85.8,
-      "rewindTo": 80.6,
+      "at": 91.2,
+      "rewindTo": 86.0,
       "kind": "NUMBER",
       "prompt": "İki kenarı 4 cm ve 7 cm olan bir üçgenin üçüncü kenarı en fazla kaç tam santimetre olabilir? Sonucu yaz.",
       "public": {
