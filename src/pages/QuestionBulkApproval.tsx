@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { AlertTriangle, CheckCircle2, ListChecks, RotateCcw, XCircle } from 'lucide-react';
 import { api } from '../api';
+import { ContentPackageImport } from '../components/ContentPackageImport';
 import './question-bulk-approval.css';
 
 /**
@@ -76,6 +77,7 @@ export function QuestionBulkApproval() {
   const [message, setMessage] = useState('');
   const [failures, setFailures] = useState<Array<{ id: string; code?: string; message?: string }>>([]);
   const [loading, setLoading] = useState(false);
+  const [showReject, setShowReject] = useState(false);
 
   const loadQueue = async () => {
     const r: any = await api('/api/question-bank-standard/review-queue');
@@ -184,16 +186,25 @@ export function QuestionBulkApproval() {
   return <div className="bulk-approval">
     <header className="bulk-approval-head">
       <div><span className="eyebrow">Soru havuzu</span><h1><ListChecks size={22} /> Toplu soru onayı</h1>
-        <p className="muted">{totalWaiting} soru {outcomes.length} kazanımda onay bekliyor{unlinked ? ` · ${unlinked} soru henüz kazanıma bağlı değil` : ''}. Bir kazanım seçin, soruları gözden geçirin, beğenmediklerinizin işaretini kaldırın ve kalanları tek seferde onaylayın.</p></div>
-      <div className="bulk-approval-all">
-        <span className="attest">Görsel paketi: eksik görselleri ve <code>gorsel-paketi.json</code> dosyasını birlikte seçin. Görsel yalnız onay bekleyen sorulara eklenir.</span>
-        <label className="primary-like"><input type="file" multiple accept="image/png,image/jpeg,application/json" disabled={!!busy} onChange={e => void uploadPack(e.target.files)} /> {busy === 'PACK' ? 'Yükleniyor…' : 'Görsel paketi yükle'}</label>
-        {packMsg && <span className="muted small">{packMsg}</span>}
-      </div>
-      {totalWaiting > 0 && <div className="bulk-approval-all">
-        <label className="attest"><input type="checkbox" checked={allAttest} onChange={e => setAllAttest(e.target.checked)} disabled={!!busy} /> Listedeki ({grade ? `${grade}. sınıf` : 'tüm sınıflar'}) bekleyen soruların tamamını tek tek incelemeden kendi kararımla onaylıyorum. Kısıtlı telifli ve kapıdan geçmeyen sorular onaylanmaz.</label>
-        <button type="button" className="primary" disabled={!allAttest || !!busy || !shown.length} onClick={() => void approveAll()}><CheckCircle2 size={16} /> {busy === 'ALL' ? (allProgress || 'Onaylanıyor…') : `Bekleyen tümünü onayla (${shown.reduce((n, o) => n + o.waiting, 0)})`}</button>
-      </div>}
+        <p className="muted">{totalWaiting} soru {outcomes.length} kazanımda onay bekliyor{unlinked ? ` · ${unlinked} soru henüz kazanıma bağlı değil` : ''}.</p></div>
+      {/* owner (30 Dec 2026): "toplu onay ekranı daha anlaşılır olsun" — three plain steps; the rarer tools are folded */}
+      <ol className="bulk-steps">
+        <li><b>1</b> Soru paketini yükleyin</li>
+        <li><b>2</b> Soldan bir kazanım seçip soruları gözden geçirin</li>
+        <li><b>3</b> Seçilenleri onaylayın; istemediklerinizi düzeltmeye gönderin ya da silin</li>
+      </ol>
+      <ContentPackageImport open onDone={async (m) => { setMessage(m); await loadQueue().catch(() => undefined); }} />
+      <details className="bulk-tools"><summary>Diğer araçlar: eksik görsel ekleme ve bekleyen tümünü onaylama</summary>
+        <div className="bulk-approval-all">
+          <span className="attest">Görsel paketi: eksik görselleri ve <code>gorsel-paketi.json</code> dosyasını birlikte seçin. Görsel yalnız onay bekleyen sorulara eklenir.</span>
+          <label className="primary-like"><input type="file" multiple accept="image/png,image/jpeg,application/json" disabled={!!busy} onChange={e => void uploadPack(e.target.files)} /> {busy === 'PACK' ? 'Yükleniyor…' : 'Görsel paketi yükle'}</label>
+          {packMsg && <span className="muted small">{packMsg}</span>}
+        </div>
+        {totalWaiting > 0 && <div className="bulk-approval-all">
+          <label className="attest"><input type="checkbox" checked={allAttest} onChange={e => setAllAttest(e.target.checked)} disabled={!!busy} /> Listedeki ({grade ? `${grade}. sınıf` : 'tüm sınıflar'}) bekleyen soruların tamamını tek tek incelemeden kendi kararımla onaylıyorum. Kısıtlı telifli ve kapıdan geçmeyen sorular onaylanmaz.</label>
+          <button type="button" className="primary" disabled={!allAttest || !!busy || !shown.length} onClick={() => void approveAll()}><CheckCircle2 size={16} /> {busy === 'ALL' ? (allProgress || 'Onaylanıyor…') : `Bekleyen tümünü onayla (${shown.reduce((n, o) => n + o.waiting, 0)})`}</button>
+        </div>}
+      </details>
     </header>
     <div className="bulk-approval-body">
       <aside className="bulk-approval-outcomes" aria-label="Kazanımlar">
@@ -235,8 +246,12 @@ export function QuestionBulkApproval() {
       <label className="attest"><input type="checkbox" checked={attest} onChange={e => setAttest(e.target.checked)} /> Seçili soruları gözden geçirdim: cevap ve çözüm, kazanım uyumu, dil ve sınıf düzeyi, özgünlük ve kullanım hakkı.</label>
       <button type="button" className="primary" disabled={!attest || !chosen.length || !!busy} onClick={() => void run('APPROVED', chosen)}><CheckCircle2 size={16} /> {busy === 'APPROVED' ? 'Onaylanıyor…' : `Seçilen ${chosen.length} soruyu onayla`}</button>
       <button type="button" disabled={!rest.length || !!busy} onClick={() => void run('DRAFT', rest)}><RotateCcw size={16} /> {busy === 'DRAFT' ? 'Gönderiliyor…' : `Seçilmeyen ${rest.length} soruyu düzeltmeye gönder`}</button>
-      <input className="note" value={note} onChange={e => setNote(e.target.value)} placeholder="Ret notu (ret için gerekli)" aria-label="Ret notu" />
-      <button type="button" className="danger" disabled={!chosen.length || note.trim().length < 5 || !!busy} onClick={() => void run('REJECTED', chosen)}><XCircle size={16} /> {busy === 'REJECTED' ? 'Reddediliyor…' : 'Seçilenleri reddet'}</button>
+      {!showReject && <button type="button" className="danger" disabled={!chosen.length || !!busy} onClick={() => setShowReject(true)}><XCircle size={16} /> Seçilenleri sil (reddet)</button>}
+      {showReject && <>
+        <input className="note" value={note} onChange={e => setNote(e.target.value)} placeholder="Neden siliyorsunuz? (en az 5 harf)" aria-label="Ret notu" autoFocus />
+        <button type="button" className="danger" disabled={!chosen.length || note.trim().length < 5 || !!busy} onClick={() => void run('REJECTED', chosen).then(() => setShowReject(false))}><XCircle size={16} /> {busy === 'REJECTED' ? 'Siliniyor…' : `${chosen.length} soruyu sil`}</button>
+        <button type="button" disabled={!!busy} onClick={() => { setShowReject(false); setNote(''); }}>Vazgeç</button>
+      </>}
     </footer>}
   </div>;
 }
