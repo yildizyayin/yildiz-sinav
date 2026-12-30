@@ -21,6 +21,11 @@ describe('video takvim kilidi', () => {
     }
   });
 
+  it('covers 5. and 6. sınıf matematik, fen and Türkçe', () => {
+    for (const [g, pre] of [[5, 'MAT.5.'], [6, 'MAT.6.'], [5, 'FB.5.'], [6, 'FB.6.'], [5, 'T.'], [6, 'T.']] as const)
+      expect(cal.entries.filter((e: any) => e.grade === g && e.code.startsWith(pre)).length, `${g} ${pre}`).toBeGreaterThan(10);
+  });
+
   it('uses the Türkiye date', () => {
     expect(todayTR(Date.parse('2027-02-07T21:30:00Z'))).toBe('2027-02-08');
     expect(todayTR(Date.parse('2027-02-07T20:59:00Z'))).toBe('2027-02-07');
@@ -33,7 +38,7 @@ describe('video takvim kilidi', () => {
   });
 
   it('never locks an outcome without a date, or another grade', () => {
-    expect(notYet('MAT.5.1.1', 5, Date.parse('2026-09-01T00:00:00Z'))).toBeNull();
+    expect(notYet('MAT.9.9.9', 5, Date.parse('2026-09-01T00:00:00Z'))).toBeNull();
     expect(notYet('MAT.6.3.1', 7, Date.parse('2026-09-01T00:00:00Z'))).toBeNull();
   });
 });
