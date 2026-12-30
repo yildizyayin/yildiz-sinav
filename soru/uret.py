@@ -274,7 +274,7 @@ add(C, 'Görseldeki kartlardan hangisinin üzerindeki sayı bileşik sayıdır?'
 C = 'MAT.6.1.4'
 for a, b, ans, wrong, n, df in [(4, 6, 12, [24, 10, 18], 24, 2), (6, 8, 24, [48, 14, 16], 36, 3), (5, 6, 30, [60, 11, 25], 45, 3)]:
     add(C, f'Kartallar sahaya {a} günde bir, Şimşekler {b} günde bir çıkıyor. Görseldeki takvimde iki takımın ilk antrenman günleri işaretlenmiştir. İki takım sahaya ilk kez ayın kaçıncı günü birlikte çıkar?',
-        ans, wrong, f'Kartallar {ek(a,'in')} katı olan günlerde, Şimşekler {ek(b,'in')} katı olan günlerde sahaya çıkar. İki listedeki ilk ortak gün {a} ile {b} sayılarının en küçük ortak katıdır: {ans}. {ek(wrong[0],'de')} ortak kattır ama ilk ortak gün değildir.', df, d_takvim(a, b, n), f'Saha takvimi: Kartallar {a} günde bir, Şimşekler {b} günde bir')
+        ans, wrong, f'Kartallar {ek(a,'in')} katı olan günlerde, Şimşekler {ek(b,'in')} katı olan günlerde sahaya çıkar. İki listedeki ilk ortak gün {a} ile {b} sayılarının en küçük ortak katıdır: {ans}. {wrong[0]} {'da' if ek(wrong[0],'e').endswith('a') else 'de'} ortak kattır ama ilk ortak gün değildir.', df, d_takvim(a, b, n), f'Saha takvimi: Kartallar {a} günde bir, Şimşekler {b} günde bir')
 add(C, 'Saha kenarında görseldeki gibi turuncu ve mavi huniler var. Huniler, her grupta tek renk olacak ve bütün gruplarda eşit sayıda huni bulunacak şekilde gruplanacak. Hiç huni artmayacağına göre bir grupta en çok kaç huni olabilir?',
     6, [3, 2, 12], '18 ve 24 sayılarının ortak bölenleri 1, 2, 3 ve 6’dır. Bir gruptaki huni sayısı en çok 6 olabilir. 12, 18’i bölmediği için olamaz.', 3, d_huni(18, 24), '18 turuncu ve 24 mavi huni')
 for a, b, ans, wrong, df in [(24, 36, 12, [6, 4, 72], 3), (30, 45, 15, [5, 3, 90], 3)]:
