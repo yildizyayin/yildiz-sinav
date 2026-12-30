@@ -11,7 +11,7 @@
     "tarih": "2026-12-07",
     "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
   },
-  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Gerçek gözlem görüntüsü değildir; temsilî öğretim animasyonudur.",
+  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Gerçek gözlem görüntüsü değildir; temsilî öğretim animasyonudur. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
   "graph": {
     "start": "s1",
     "scenes": {
@@ -19,12 +19,12 @@
         "title": "Gözlem kulübü",
         "media": "/video-hikaye/fb511/s1.mp4",
         "poster": "/video-hikaye/fb511/s1.jpg",
-        "duration": 31.1,
+        "duration": 36.5,
         "cues": [
           {
             "id": "c1",
-            "at": 27.5,
-            "rewindTo": 10.5,
+            "at": 32.9,
+            "rewindTo": 15.9,
             "kind": "CHOICE",
             "prompt": "Güneş’i incelemenin güvenli yolu hangisi?",
             "public": {
@@ -295,7 +295,7 @@
         "title": "Neler öğrendik?",
         "media": "/video-hikaye/fb511/s5.mp4",
         "poster": "/video-hikaye/fb511/s5.jpg",
-        "duration": 27.5,
+        "duration": 32.0,
         "cues": [],
         "end": true
       }

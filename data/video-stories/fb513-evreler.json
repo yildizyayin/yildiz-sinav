@@ -11,7 +11,7 @@
     "tarih": "2026-12-07",
     "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
   },
-  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim animasyonudur; ölçekler gösterim amaçlıdır.",
+  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim animasyonudur; ölçekler gösterim amaçlıdır. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
   "graph": {
     "start": "s1",
     "scenes": {
@@ -19,7 +19,7 @@
         "title": "Ay şekil mi değiştiriyor?",
         "media": "/video-hikaye/fb513/s1.mp4",
         "poster": "/video-hikaye/fb513/s1.jpg",
-        "duration": 18.4,
+        "duration": 23.9,
         "cues": [],
         "decision": {
           "id": "d1",
@@ -192,7 +192,7 @@
         "title": "Neler öğrendik?",
         "media": "/video-hikaye/fb513/s4.mp4",
         "poster": "/video-hikaye/fb513/s4.jpg",
-        "duration": 28,
+        "duration": 32.6,
         "cues": [],
         "end": true
       }

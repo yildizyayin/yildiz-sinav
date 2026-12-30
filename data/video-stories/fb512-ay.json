@@ -11,7 +11,7 @@
     "tarih": "2026-12-07",
     "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
   },
-  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim animasyonudur; ölçekler gerçek değildir.",
+  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim animasyonudur; ölçekler gerçek değildir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
   "graph": {
     "start": "s1",
     "scenes": {
@@ -19,12 +19,12 @@
         "title": "Gece gözlemi",
         "media": "/video-hikaye/fb512/s1.mp4",
         "poster": "/video-hikaye/fb512/s1.jpg",
-        "duration": 23.1,
+        "duration": 28.5,
         "cues": [
           {
             "id": "c1",
-            "at": 14.8,
-            "rewindTo": 0,
+            "at": 20.2,
+            "rewindTo": 5.4,
             "kind": "LETTERS",
             "prompt": "Ay, Dünya’nın tek doğal neyidir? Harflerden kelimeyi kur.",
             "public": {
@@ -298,7 +298,7 @@
         "title": "Neler öğrendik?",
         "media": "/video-hikaye/fb512/s5.mp4",
         "poster": "/video-hikaye/fb512/s5.jpg",
-        "duration": 30.8,
+        "duration": 35.4,
         "cues": [],
         "end": true
       }
