@@ -11,7 +11,7 @@
     "tarih": "2026-12-07",
     "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
   },
-  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Ekrandaki videolar ve kaynaklar temsilîdir.",
+  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Ekrandaki videolar ve kaynaklar temsilîdir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
   "graph": {
     "start": "s1",
     "scenes": {
@@ -19,12 +19,12 @@
         "title": "Ödev zamanı",
         "media": "/video-hikaye/td51/s1.mp4",
         "poster": "/video-hikaye/td51/s1.jpg",
-        "duration": 30,
+        "duration": 35.4,
         "cues": [
           {
             "id": "c1",
-            "at": 17.7,
-            "rewindTo": 10.2,
+            "at": 23.1,
+            "rewindTo": 15.6,
             "kind": "LETTERS",
             "prompt": "Dinlediğimiz ya da izlediğimiz video, ses kaydı ya da belgesele ne denir? Harflerden kelimeyi kur.",
             "public": {
@@ -313,7 +313,7 @@
         "title": "Neler öğrendik?",
         "media": "/video-hikaye/td51/s5.mp4",
         "poster": "/video-hikaye/td51/s5.jpg",
-        "duration": 23,
+        "duration": 27.5,
         "end": true,
         "cues": []
       }

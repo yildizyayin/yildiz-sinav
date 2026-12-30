@@ -12,7 +12,7 @@
   "tarih": "2026-12-25",
   "not": "türkçeleride bitirelim"
  },
- "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan, dede ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan, dede ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
  "graph": {
   "start": "s1",
   "scenes": {
@@ -20,12 +20,12 @@
     "title": "Aynı Maç, İki Anlatım",
     "media": "/video-hikaye/tur-sitkom11/s1.mp4",
     "poster": "/video-hikaye/tur-sitkom11/s1.jpg",
-    "duration": 77.02,
+    "duration": 87.0,
     "cues": [
      {
       "id": "c1",
-      "at": 42.78,
-      "rewindTo": 17.8,
+      "at": 48.18,
+      "rewindTo": 23.2,
       "kind": "CHOICE",
       "prompt": "Bulut ile Defne'nin anlatımları arasındaki fark nedir?",
       "public": {
@@ -56,8 +56,8 @@
      },
      {
       "id": "c2",
-      "at": 65.61,
-      "rewindTo": 43.0,
+      "at": 71.01,
+      "rewindTo": 48.4,
       "kind": "CHOICE",
       "prompt": "Kenan maçı anlatsaydı anlatım neden farklı olurdu?",
       "public": {

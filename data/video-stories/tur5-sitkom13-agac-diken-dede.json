@@ -12,7 +12,7 @@
   "tarih": "2026-12-25",
   "not": "türkçeleride bitirelim"
  },
- "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan, dede ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan, dede ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
  "graph": {
   "start": "s1",
   "scenes": {
@@ -20,12 +20,12 @@
     "title": "Ağaç Diken Dede",
     "media": "/video-hikaye/tur-sitkom13/s1.mp4",
     "poster": "/video-hikaye/tur-sitkom13/s1.jpg",
-    "duration": 78.25,
+    "duration": 88.2,
     "cues": [
      {
       "id": "c1",
-      "at": 47.93,
-      "rewindTo": 22.9,
+      "at": 53.33,
+      "rewindTo": 28.3,
       "kind": "CHOICE",
       "prompt": "Dede bu sözüyle ne anlatmak istiyor?",
       "public": {
@@ -56,8 +56,8 @@
      },
      {
       "id": "c2",
-      "at": 62.7,
-      "rewindTo": 48.1,
+      "at": 68.1,
+      "rewindTo": 53.5,
       "kind": "CHOICE",
       "prompt": "Defne yorumunu neye dayandırdı?",
       "public": {
