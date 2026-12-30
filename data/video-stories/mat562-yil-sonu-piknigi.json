@@ -12,7 +12,7 @@
   "tarih": "2026-12-24",
   "not": "bu 7 videoyu planla ve hazırla hepsini birden yap"
  },
- "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
  "graph": {
   "start": "s1",
   "scenes": {
@@ -20,7 +20,7 @@
     "title": "Yıl Sonu Pikniği",
     "media": "/video-hikaye/mat562/s1.mp4",
     "poster": "/video-hikaye/mat562/s1.jpg",
-    "duration": 110.4,
+    "duration": 120.5,
     "end": true,
     "cues": [
      {
@@ -48,8 +48,8 @@
       },
       "show": "Elma suyu",
       "explain": "Elma suyu daha çok: 7 > 3.",
-      "at": 42.96,
-      "rewindTo": 29.0
+      "at": 48.36,
+      "rewindTo": 34.4
      },
      {
       "id": "c2",
@@ -76,8 +76,8 @@
       },
       "show": "Az olası",
       "explain": "3 ayran var: az olası ama imkânsız değil.",
-      "at": 53.39,
-      "rewindTo": 39.4
+      "at": 58.79,
+      "rewindTo": 44.8
      },
      {
       "id": "c3",
@@ -104,8 +104,8 @@
       },
       "show": "Az olası",
       "explain": "Gökyüzü açık: yağmur az olası.",
-      "at": 72.71,
-      "rewindTo": 58.7
+      "at": 78.11,
+      "rewindTo": 64.1
      },
      {
       "id": "c4",
@@ -132,8 +132,8 @@
       },
       "show": "Sepete 5 ayran eklemek",
       "explain": "Ayran 8 olur; 8 > 7.",
-      "at": 93.23,
-      "rewindTo": 79.2
+      "at": 98.63,
+      "rewindTo": 84.6
      }
     ]
    }

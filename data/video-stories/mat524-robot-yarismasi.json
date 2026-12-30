@@ -12,7 +12,7 @@
   "tarih": "2026-12-24",
   "not": "kalan işleri sırayla yap"
  },
- "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Nibiru Hoca, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Nibiru Hoca, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
  "graph": {
   "start": "s1",
   "scenes": {
@@ -20,13 +20,13 @@
     "title": "Robot Yarışması",
     "media": "/video-hikaye/mat524/s1.mp4",
     "poster": "/video-hikaye/mat524/s1.jpg",
-    "duration": 110.7,
+    "duration": 120.8,
     "end": true,
     "cues": [
      {
       "id": "c1",
-      "at": 32.6,
-      "rewindTo": 23.5,
+      "at": 38.0,
+      "rewindTo": 28.9,
       "kind": "NUMBER",
       "prompt": "Robotun algoritması: sayıyı al, 2 ile çarp, sonra 5 ekle. Kutuda 7 yazıyor. Robot hangi sayıyı söyler?",
       "public": {
@@ -43,8 +43,8 @@
      },
      {
       "id": "c2",
-      "at": 49.4,
-      "rewindTo": 35.5,
+      "at": 54.8,
+      "rewindTo": 40.9,
       "kind": "CHOICE",
       "prompt": "Ali adımların yerini değiştirince robot 19 yerine 24 dedi. Bunun nedeni nedir?",
       "public": {
@@ -75,8 +75,8 @@
      },
      {
       "id": "c3",
-      "at": 64.2,
-      "rewindTo": 55.5,
+      "at": 69.6,
+      "rewindTo": 60.9,
       "kind": "NUMBER",
       "prompt": "18'den 3'ü sıfıra ulaşana kadar çıkardık. Kaç kez çıkardık?",
       "public": {
@@ -93,8 +93,8 @@
      },
      {
       "id": "c4",
-      "at": 86.7,
-      "rewindTo": 79.6,
+      "at": 92.1,
+      "rewindTo": 85.0,
       "kind": "NUMBER",
       "prompt": "Bir sayıyı al, 3 ile çarp, 4 çıkar. Sonuç 23 ise başta hangi sayı vardı?",
       "public": {

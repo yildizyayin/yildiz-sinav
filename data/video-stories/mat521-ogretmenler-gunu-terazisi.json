@@ -12,7 +12,7 @@
   "tarih": "2026-12-23",
   "not": "tamamdır"
  },
- "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Elif, Defne, Mete, Ali, Can, Zeynep, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Elif, Defne, Mete, Ali, Can, Zeynep, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
  "graph": {
   "start": "s1",
   "scenes": {
@@ -20,13 +20,13 @@
     "title": "Öğretmenler Günü Terazisi",
     "media": "/video-hikaye/mat521/s1.mp4",
     "poster": "/video-hikaye/mat521/s1.jpg",
-    "duration": 143.5,
+    "duration": 153.5,
     "end": true,
     "cues": [
      {
       "id": "c1",
-      "at": 43.0,
-      "rewindTo": 30.0,
+      "at": 48.4,
+      "rewindTo": 35.4,
       "kind": "CHOICE",
       "prompt": "Ali sol kefeye bir paket ekledi ve terazinin dengesi bozuldu. Denge nasıl yeniden kurulur?",
       "public": {
@@ -57,8 +57,8 @@
      },
      {
       "id": "c2",
-      "at": 81.8,
-      "rewindTo": 74.0,
+      "at": 87.2,
+      "rewindTo": 79.4,
       "kind": "NUMBER",
       "prompt": "Sağ kefeden bir paket alındı ve terazi sola yattı. Dengeyi yeniden kurmak için sol kefeden kaç paket almalıyız?",
       "public": {
@@ -75,8 +75,8 @@
      },
      {
       "id": "c3",
-      "at": 102.2,
-      "rewindTo": 92.0,
+      "at": 107.6,
+      "rewindTo": 97.4,
       "kind": "CHOICE",
       "prompt": "Sol kefeye önce 3 sonra 5 kurabiye, sağ kefeye önce 5 sonra 3 kurabiye koyuyoruz. Terazi ne olur?",
       "public": {
@@ -107,8 +107,8 @@
      },
      {
       "id": "c4",
-      "at": 119.0,
-      "rewindTo": 113.0,
+      "at": 124.4,
+      "rewindTo": 118.4,
       "kind": "CHOICE",
       "prompt": "İki kutuda da 12'şer kurabiye var. İki kutudan da 4'er kurabiye alırsak ne olur?",
       "public": {

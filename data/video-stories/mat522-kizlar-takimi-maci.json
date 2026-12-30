@@ -12,7 +12,7 @@
   "tarih": "2026-12-23",
   "not": "tamamdır bu güzel olmuş"
  },
- "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Zeynep, Defne, Elif, Bulut, Kenan, Ali, Mete, Can ve sınıf arkadaşları), Ela, Kaan, Mert, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Zeynep, Defne, Elif, Bulut, Kenan, Ali, Mete, Can ve sınıf arkadaşları), Ela, Kaan, Mert, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
  "graph": {
   "start": "s1",
   "scenes": {
@@ -20,13 +20,13 @@
     "title": "Kızlar Takımı Maçı",
     "media": "/video-hikaye/mat522/s1.mp4",
     "poster": "/video-hikaye/mat522/s1.jpg",
-    "duration": 126.8,
+    "duration": 136.8,
     "end": true,
     "cues": [
      {
       "id": "c1",
-      "at": 64.4,
-      "rewindTo": 59.5,
+      "at": 69.8,
+      "rewindTo": 64.9,
       "kind": "CHOICE",
       "prompt": "Kızlar Takımının puanı: 3 + 2 × 4. Bu işlemin sonucu kaçtır?",
       "public": {
@@ -57,8 +57,8 @@
      },
      {
       "id": "c2",
-      "at": 92.8,
-      "rewindTo": 86.0,
+      "at": 98.2,
+      "rewindTo": 91.4,
       "kind": "NUMBER",
       "prompt": "(3 + 2) × 4 işleminin sonucu kaçtır?",
       "public": {
@@ -75,8 +75,8 @@
      },
      {
       "id": "c3",
-      "at": 100.9,
-      "rewindTo": 93.5,
+      "at": 106.3,
+      "rewindTo": 98.9,
       "kind": "NUMBER",
       "prompt": "12 − 6 ÷ 2 işleminin sonucu kaçtır?",
       "public": {
@@ -93,8 +93,8 @@
      },
      {
       "id": "c4",
-      "at": 126.3,
-      "rewindTo": 120.0,
+      "at": 131.7,
+      "rewindTo": 125.4,
       "kind": "NUMBER",
       "prompt": "Kartallar 1 gol attı ama maçı kazanamadı. Puanları 0 + 2 × 1 işlemiyle bulunur. Kaç puan aldılar?",
       "public": {
