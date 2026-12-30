@@ -12,7 +12,7 @@
   "tarih": "2026-12-24",
   "not": "devam edelim. kalanları yapalım"
  },
- "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
  "graph": {
   "start": "s1",
   "scenes": {
@@ -20,13 +20,13 @@
     "title": "Çokgenler Evreni",
     "media": "/video-hikaye/mat535/s1.mp4",
     "poster": "/video-hikaye/mat535/s1.jpg",
-    "duration": 199.0,
+    "duration": 209.0,
     "end": true,
     "cues": [
      {
       "id": "c1",
-      "at": 89.98,
-      "rewindTo": 70,
+      "at": 95.38,
+      "rewindTo": 75.4,
       "kind": "CHOICE",
       "prompt": "Köprünün ilk taşı için doğru bloğu seç: hangisi çokgen?",
       "public": {
@@ -53,8 +53,8 @@
      },
      {
       "id": "c2",
-      "at": 116.97,
-      "rewindTo": 100,
+      "at": 122.37,
+      "rewindTo": 105.4,
       "kind": "CHOICE",
       "prompt": "İkinci taş! Hangisi çokgen?",
       "public": {
@@ -81,8 +81,8 @@
      },
      {
       "id": "c3",
-      "at": 126.72,
-      "rewindTo": 118,
+      "at": 132.12,
+      "rewindTo": 123.4,
       "kind": "NUMBER",
       "prompt": "Üçüncü taş bir altıgen. Kaç kenarı var?",
       "public": {
@@ -99,8 +99,8 @@
      },
      {
       "id": "c4",
-      "at": 137.59,
-      "rewindTo": 128,
+      "at": 142.99,
+      "rewindTo": 133.4,
       "kind": "NUMBER",
       "prompt": "Bir çokgen en az kaç kenarlı olabilir?",
       "public": {

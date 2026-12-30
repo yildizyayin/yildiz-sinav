@@ -12,7 +12,7 @@
   "tarih": "2026-12-24",
   "not": "devam edelim. kalanları yapalım"
  },
- "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
  "graph": {
   "start": "s1",
   "scenes": {
@@ -20,13 +20,13 @@
     "title": "Pergelle Üçgen",
     "media": "/video-hikaye/mat537/s1.mp4",
     "poster": "/video-hikaye/mat537/s1.jpg",
-    "duration": 108.9,
+    "duration": 118.9,
     "end": true,
     "cues": [
      {
       "id": "c1",
-      "at": 51.08,
-      "rewindTo": 33,
+      "at": 56.48,
+      "rewindTo": 38.4,
       "kind": "CHOICE",
       "prompt": "AC ve BC kenarları da 6 cm çıktı. Bunun nedeni nedir?",
       "public": {
@@ -53,8 +53,8 @@
      },
      {
       "id": "c2",
-      "at": 65.19,
-      "rewindTo": 52,
+      "at": 70.59,
+      "rewindTo": 57.4,
       "kind": "CHOICE",
       "prompt": "Üç kenarı da eşit olan bu üçgene ne denir?",
       "public": {
@@ -81,8 +81,8 @@
      },
      {
       "id": "c3",
-      "at": 76.16,
-      "rewindTo": 66,
+      "at": 81.56,
+      "rewindTo": 71.4,
       "kind": "CHOICE",
       "prompt": "Yarıçaplar 4 cm, AB yine 6 cm. Bu sefer hangi kenarlar eşit oldu?",
       "public": {
@@ -109,8 +109,8 @@
      },
      {
       "id": "c4",
-      "at": 108.29,
-      "rewindTo": 77,
+      "at": 113.69,
+      "rewindTo": 82.4,
       "kind": "NUMBER",
       "prompt": "Yarıçapları 5 cm olan iki çemberle üçgen çizdik. AC + BC kaç cm olur?",
       "public": {

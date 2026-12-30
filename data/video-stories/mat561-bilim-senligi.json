@@ -12,7 +12,7 @@
   "tarih": "2026-12-24",
   "not": "bu 7 videoyu planla ve hazırla hepsini birden yap"
  },
- "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
  "graph": {
   "start": "s1",
   "scenes": {
@@ -20,7 +20,7 @@
     "title": "Bilim Şenliği",
     "media": "/video-hikaye/mat561/s1.mp4",
     "poster": "/video-hikaye/mat561/s1.jpg",
-    "duration": 116.1,
+    "duration": 126.2,
     "end": true,
     "cues": [
      {
@@ -38,8 +38,8 @@
       },
       "show": "0",
       "explain": "Kavanozda mavi yok: imkânsız, olasılık 0.",
-      "at": 52.39,
-      "rewindTo": 38.4
+      "at": 57.79,
+      "rewindTo": 43.8
      },
      {
       "id": "c2",
@@ -56,8 +56,8 @@
       },
       "show": "1",
       "explain": "Hepsi kırmızı: kesin, olasılık 1.",
-      "at": 69.8,
-      "rewindTo": 55.8
+      "at": 75.2,
+      "rewindTo": 61.2
      },
      {
       "id": "c3",
@@ -84,8 +84,8 @@
       },
       "show": "Tam ortada (½)",
       "explain": "Yazı ve tura eşit olası: ½.",
-      "at": 86.46,
-      "rewindTo": 72.5
+      "at": 91.86,
+      "rewindTo": 77.9
      },
      {
       "id": "c4",
@@ -112,8 +112,8 @@
       },
       "show": "Kesin",
       "explain": "Kesin olay: olasılığı 1.",
-      "at": 103.45,
-      "rewindTo": 89.5
+      "at": 108.85,
+      "rewindTo": 94.9
      }
     ]
    }
