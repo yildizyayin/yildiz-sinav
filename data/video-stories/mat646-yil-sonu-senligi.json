@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat646_yil_sonu_senligi",
+ "outcomeCode": "MAT.6.4.6",
+ "gradeLevel": 6,
+ "tarz": "SINIF_MACERASI",
+ "title": "6-A: Yıl Sonu Şenliği",
+ "summary": "Yıl sonu şenliğinde ANUNEX TV dönme dolaptan yayın yapar. Kabinler arasındaki merkez açılar ve gördükleri yaylar ilişkilendirilir; 7. sınıfa veda edilir.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-30",
+  "not": "senaryolar onaylandı; \"bu şekilde bitirelim videoları ama maç videolarını ayır\""
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Kaan, Ela, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Arka plan görselleri ANUNEX için üretildi. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Başında ve sonunda ANUNEX TV tanıtımı vardır. Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Yıl Sonu Şenliği",
+    "media": "/video-hikaye/mat646/s1.mp4",
+    "poster": "/video-hikaye/mat646/s1.jpg",
+    "duration": 113.2,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "İki komşu kabin arasındaki merkez açı kaç derecedir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "30°"
+        },
+        {
+         "key": "B",
+         "text": "12°"
+        },
+        {
+         "key": "C",
+         "text": "36°"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "30°",
+      "explain": "Tam tur üç yüz altmış derece. On ikiye bölersek otuz derece.",
+      "at": 32.86,
+      "rewindTo": 18.9
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "Altmış derecelik merkez açının gördüğü yay kaç metredir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "4 m"
+        },
+        {
+         "key": "B",
+         "text": "6 m"
+        },
+        {
+         "key": "C",
+         "text": "2 m"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "4 m",
+      "explain": "Dört metre.",
+      "at": 54.72,
+      "rewindTo": 40.7
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "Merkez açı yüz seksen derece ise gördüğü yay çemberin ne kadarıdır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Tamamı"
+        },
+        {
+         "key": "B",
+         "text": "Yarısı"
+        },
+        {
+         "key": "C",
+         "text": "Çeyreği"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Yarısı",
+      "explain": "Çemberin yarısı. Yüz seksen, üç yüz altmışın yarısı.",
+      "at": 70.8,
+      "rewindTo": 56.8
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "Doksan derecelik merkez açının gördüğü yay çemberin kaçta kaçıdır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "1/3"
+        },
+        {
+         "key": "B",
+         "text": "1/4"
+        },
+        {
+         "key": "C",
+         "text": "1/2"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "1/4",
+      "explain": "Çemberin dörtte biri. Çünkü doksan, üç yüz altmışın dörtte biri eder.",
+      "at": 88.52,
+      "rewindTo": 74.5
+     }
+    ]
+   }
+  }
+ }
+}

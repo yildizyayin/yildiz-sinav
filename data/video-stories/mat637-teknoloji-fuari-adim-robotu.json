@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat637_teknoloji_fuari_adim_robotu",
+ "outcomeCode": "MAT.6.2.3",
+ "gradeLevel": 6,
+ "tarz": "SINIF_MACERASI",
+ "title": "6-A: Teknoloji Fuarı: Adım Robotu",
+ "summary": "Okul teknoloji fuarında Defne’nin adım robotu sahneye çıkar. Komut sayısına bağlı adımlar cebirsel ifadelerle ve algoritmalarla yazılır.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-30",
+  "not": "senaryolar onaylandı; \"bu şekilde bitirelim videoları ama maç videolarını ayır\""
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Kaan, Ela, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Arka plan görselleri ANUNEX için üretildi. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Başında ve sonunda ANUNEX TV tanıtımı vardır. Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Teknoloji Fuarı: Adım Robotu",
+    "media": "/video-hikaye/mat637/s1.mp4",
+    "poster": "/video-hikaye/mat637/s1.jpg",
+    "duration": 99.6,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "Robot yedi komutta kaç adım atar?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "37"
+        },
+        {
+         "key": "B",
+         "text": "21"
+        },
+        {
+         "key": "C",
+         "text": "10"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "21",
+      "explain": "Üç çarpı yedi, yirmi bir adım.",
+      "at": 27.21,
+      "rewindTo": 13.2
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "Üç n artı iki ifadesinde n beş ise sonuç kaçtır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "17"
+        },
+        {
+         "key": "B",
+         "text": "10"
+        },
+        {
+         "key": "C",
+         "text": "15"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "17",
+      "explain": "Üç çarpı beş on beş, iki eklersek on yedi.",
+      "at": 44.19,
+      "rewindTo": 30.2
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "Bu algoritmayı gösteren cebirsel ifade hangisidir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "4n + 2"
+        },
+        {
+         "key": "B",
+         "text": "n + 6"
+        },
+        {
+         "key": "C",
+         "text": "2n + 4"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "2n + 4",
+      "explain": "İki n artı dört.",
+      "at": 62.17,
+      "rewindTo": 48.2
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "İki n artı dört ifadesinde n yerine on yazılırsa sonuç kaçtır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "24"
+        },
+        {
+         "key": "B",
+         "text": "14"
+        },
+        {
+         "key": "C",
+         "text": "40"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "24",
+      "explain": "İki çarpı on yirmi, dört eklersek yirmi dört.",
+      "at": 80.07,
+      "rewindTo": 66.1
+     }
+    ]
+   }
+  }
+ }
+}

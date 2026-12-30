@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat631_lazer_labirenti",
+ "outcomeCode": "MAT.6.3.1",
+ "gradeLevel": 6,
+ "tarz": "SINIF_MACERASI",
+ "title": "6-A: Lazer Labirenti",
+ "summary": "Nibiru Hoca’nın lazer labirentine Kaan girer, Ela dışarıdan yönlendirir. Paralel lazerler ve keseni yöndeş, iç ters ve dış ters açılarla çözülür.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-30",
+  "not": "senaryolar onaylandı; \"bu şekilde bitirelim videoları ama maç videolarını ayır\""
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Kaan, Ela, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Arka plan görselleri ANUNEX için üretildi. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Başında ve sonunda ANUNEX TV tanıtımı vardır. Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Lazer Labirenti",
+    "media": "/video-hikaye/mat631/s1.mp4",
+    "poster": "/video-hikaye/mat631/s1.jpg",
+    "duration": 124.5,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "Alt kesişimde sol üstteki açı kaç derecedir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "30°"
+        },
+        {
+         "key": "B",
+         "text": "60°"
+        },
+        {
+         "key": "C",
+         "text": "120°"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "60°",
+      "explain": "Altmış derece. Üstteki açının yöndeşi.",
+      "at": 44.28,
+      "rewindTo": 30.3
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "Bu iki açı hangi açı çiftidir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "İç ters açılar"
+        },
+        {
+         "key": "B",
+         "text": "Dış ters açılar"
+        },
+        {
+         "key": "C",
+         "text": "Yöndeş açılar"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Dış ters açılar",
+      "explain": "Dış ters açılar. Onlar da birbirine eşit.",
+      "at": 67.81,
+      "rewindTo": 53.8
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "Altmış derecelik açının yanındaki açı kaç derecedir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "90°"
+        },
+        {
+         "key": "B",
+         "text": "120°"
+        },
+        {
+         "key": "C",
+         "text": "60°"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "120°",
+      "explain": "İkisi birlikte doğru açı yapıyor, yüz seksen derece. Yüz seksenden altmış çıkar, yüz yirmi!",
+      "at": 84.93,
+      "rewindTo": 70.9
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "Bu açının iç ters açısı kaç derecedir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "70°"
+        },
+        {
+         "key": "B",
+         "text": "110°"
+        },
+        {
+         "key": "C",
+         "text": "20°"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "70°",
+      "explain": "Yetmiş derece. İç ters açılar eşittir.",
+      "at": 105.08,
+      "rewindTo": 91.1
+     }
+    ]
+   }
+  }
+ }
+}

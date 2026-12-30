@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat622_okul_gezisi_anketi",
+ "outcomeCode": "MAT.6.5.1",
+ "gradeLevel": 6,
+ "tarz": "SINIF_MACERASI",
+ "title": "6-A: Okul Gezisi Anketi",
+ "summary": "Bahar gezisi için Ela anket duyurur, Kaan oyları grafiğe döker. 6-A kategorik veriyi tanır, sütun grafiğini okur ve kararı veriye göre verir.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-30",
+  "not": "senaryolar onaylandı; \"bu şekilde bitirelim videoları ama maç videolarını ayır\""
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Kaan, Ela, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Arka plan görselleri ANUNEX için üretildi. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Başında ve sonunda ANUNEX TV tanıtımı vardır. Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Okul Gezisi Anketi",
+    "media": "/video-hikaye/mat622/s1.mp4",
+    "poster": "/video-hikaye/mat622/s1.jpg",
+    "duration": 118.8,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "Aşağıdakilerden hangisi kategorik veridir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "En sevilen gezi yeri"
+        },
+        {
+         "key": "B",
+         "text": "Sınıftaki öğrenci sayısı"
+        },
+        {
+         "key": "C",
+         "text": "Öğrencinin boyu"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "En sevilen gezi yeri",
+      "explain": "En sevilen gezi yeri. Boy ve öğrenci sayısı ise sayıyla ölçülür.",
+      "at": 39.19,
+      "rewindTo": 25.2
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "Ankete kaç öğrenci katılmıştır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "14"
+        },
+        {
+         "key": "B",
+         "text": "28"
+        },
+        {
+         "key": "C",
+         "text": "23"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "28",
+      "explain": "On dört, dokuz ve beş. Toplam yirmi sekiz öğrenci.",
+      "at": 58.97,
+      "rewindTo": 45.0
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "Bilim merkezini seçenler, müzeyi seçenlerden kaç kişi fazladır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "19"
+        },
+        {
+         "key": "B",
+         "text": "9"
+        },
+        {
+         "key": "C",
+         "text": "5"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "9",
+      "explain": "On dörtten beş çıkar, dokuz kişi fazla.",
+      "at": 82.51,
+      "rewindTo": 68.5
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "Anket sonucuna göre gezi nereye yapılmalıdır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Müze"
+        },
+        {
+         "key": "B",
+         "text": "Hayvanat bahçesi"
+        },
+        {
+         "key": "C",
+         "text": "Bilim merkezi"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Bilim merkezi",
+      "explain": "Bilim merkezine. En çok oyu o aldı.",
+      "at": 96.97,
+      "rewindTo": 83.0
+     }
+    ]
+   }
+  }
+ }
+}
