@@ -11,7 +11,7 @@
     "tarih": "2026-12-07",
     "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
   },
-  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim animasyonudur; ölçekler gösterim amaçlıdır.",
+  "note": "ANUNEX’in kendi hazırladığı animasyon; ortaokul kadrosu: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim animasyonudur; ölçekler gösterim amaçlıdır. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
   "graph": {
     "start": "s1",
     "scenes": {
@@ -19,7 +19,7 @@
         "title": "Model zamanı",
         "media": "/video-hikaye/fb514/s1.mp4",
         "poster": "/video-hikaye/fb514/s1.jpg",
-        "duration": 18.7,
+        "duration": 24.2,
         "cues": [],
         "decision": {
           "id": "d1",
@@ -201,7 +201,7 @@
         "title": "Neler öğrendik?",
         "media": "/video-hikaye/fb514/s4.mp4",
         "poster": "/video-hikaye/fb514/s4.jpg",
-        "duration": 28.8,
+        "duration": 33.4,
         "cues": [],
         "end": true
       }
