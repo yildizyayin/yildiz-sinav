@@ -11,7 +11,7 @@ import { fileIndex, mediaPaths, mimeOf, outcomeFromJson, packageName, requestBod
 type Row = { o: PkgOutcome; preview?: any; error?: string; state?: 'waiting' | 'working' | 'done' };
 const TOPIC: Record<string, string> = { EXISTS: 'yüklü', READY: 'hazır', NEEDS_MEDIA: 'yüklenecek', NONE: 'yok', INVALID: 'hatalı' };
 
-export function ContentPackageImport({ onDone }: { onDone: (message: string) => Promise<void> | void }) {
+export function ContentPackageImport({ onDone, open = false }: { onDone: (message: string) => Promise<void> | void; open?: boolean }) {
   const [rows, setRows] = useState<Row[]>([]);
   const [files, setFiles] = useState<Map<string, any>>(new Map());
   const [pkg, setPkg] = useState('');
@@ -20,6 +20,9 @@ export function ContentPackageImport({ onDone }: { onDone: (message: string) => 
   const [error, setError] = useState('');
   const [progress, setProgress] = useState('');
   const patch = (k: number, v: Partial<Row>) => setRows((r) => r.map((x, i) => (i === k ? { ...x, ...v } : x)));
+  // owner (30 Dec 2026): "bekleyenleri yükle, sil gibi bir şey olmalıydı" — a picked outcome can be dropped before upload
+  const drop = (k: number) => setRows((r) => r.filter((_, i) => i !== k));
+  const clear = () => { setRows([]); setFiles(new Map()); setError(''); setProgress(''); };
 
   const load = async (outs: PkgOutcome[], index: Map<string, any>) => {
     if (!outs.length) throw new Error('Pakette Kazanimlar/<KOD>/Sorular.json bulunamadı. ANUNEX paket ZIP’ini ya da ZIP’ten çıkarılmış klasörü seçin.');
@@ -94,12 +97,17 @@ export function ContentPackageImport({ onDone }: { onDone: (message: string) => 
     setBusy(false);
   };
   const totals = useMemo(() => rows.reduce((t, r) => ({ q: t.q + r.o.questions.length, v: t.v + r.o.questions.filter((q) => q.video).length + (r.o.topic ? 1 : 0), i: t.i + r.o.questions.filter((q) => q.image).length }), { q: 0, v: 0, i: 0 }), [rows]);
-  const previewed = rows.length > 0 && rows.every((r) => r.preview || r.error);
 
-  return <details className="panel" style={{ marginBottom: 12 }}>
-    <summary style={{ cursor: 'pointer', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 8 }}><FolderUp size={16} /> İçerik paketi aktar (soru + görsel + konu videosu)</summary>
+  return <details className="panel" style={{ marginBottom: 12 }} open={open || undefined}>
+    <summary style={{ cursor: 'pointer', fontWeight: 700, display: 'flex', alignItems: 'center', gap: 8 }}><FolderUp size={16} /> Soru paketi yükle (ZIP: soru + görsel + konu videosu)</summary>
     <div style={{ display: 'grid', gap: 10, marginTop: 10 }}>
-      <p className="muted" style={{ margin: 0 }}>Paket ZIP dosyalarını doğrudan seçin (iki parça varsa ikisini birlikte). Sorular incelemeye girer; her dosya sunucuda özetiyle doğrulanır. Yarıda kalırsa yeniden başlatın, kaldığı yerden devam eder.</p>
+      <ol className="muted" style={{ margin: 0, paddingLeft: 18, display: 'grid', gap: 2 }}>
+        <li><strong>ZIP dosyasını seçin</strong> (birden fazla parça varsa hepsini birlikte).</li>
+        <li>Listede istemediğiniz kazanım varsa <strong>Kaldır</strong>’a basın.</li>
+        <li><strong>Telif durumunu</strong> seçin.</li>
+        <li><strong>Dosyaları yükle ve incelemeye al</strong>’a basın. Sorular onayınızı bekler; onaylamadan hiçbiri öğrenciye görünmez.</li>
+      </ol>
+      <small className="muted">Her dosya sunucuda özetiyle doğrulanır. Yarıda kalırsa yeniden başlatın, kaldığı yerden devam eder.</small>
       <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
         <label className="secondary" style={{ cursor: 'pointer', order: 2 }}>ya da çıkarılmış klasörü seç
           <input type="file" multiple style={{ display: 'none' }} disabled={busy} {...({ webkitdirectory: '', directory: '' } as any)} onChange={(e) => void pick(e.target.files)} />
@@ -118,20 +126,22 @@ export function ContentPackageImport({ onDone }: { onDone: (message: string) => 
         </div>
         <p style={{ margin: 0 }}><strong>{rows.length} kazanım · {totals.q} soru · {totals.i} görsel · {totals.v} video</strong> bulundu.</p>
         <div style={{ overflowX: 'auto' }}><table className="table" style={{ minWidth: 640 }}>
-          <thead><tr><th>Kazanım</th><th>Soru</th><th>Eklenecek</th><th>Dosya bekliyor</th><th>Zaten var</th><th>Bekletilen / hatalı</th><th>Konu videosu</th></tr></thead>
-          <tbody>{rows.map((r) => { const s = r.preview?.summary; return <tr key={r.o.code} className={r.state === 'working' ? 'active' : ''}>
+          <thead><tr><th>Kazanım</th><th>Soru</th><th>Eklenecek</th><th>Dosya bekliyor</th><th>Zaten var</th><th>Bekletilen / hatalı</th><th>Konu videosu</th><th></th></tr></thead>
+          <tbody>{rows.map((r, k) => { const s = r.preview?.summary; return <tr key={r.o.code} className={r.state === 'working' ? 'active' : ''}>
             <td><strong>{r.o.code}</strong>{r.preview?.outcome && <><br /><small>{r.preview.outcome.title}</small></>}{(r.error || r.preview?.outcomeError) && <><br /><small className="error-text">{r.error || r.preview.outcomeError}</small></>}</td>
             <td>{r.o.questions.length}</td><td>{s ? s.ready + s.needsMedia : '—'}</td><td>{r.preview?.need ? r.preview.need.length : '—'}</td><td>{s ? s.exists + s.duplicate : '—'}</td>
             <td>{s ? `${s.held} / ${s.invalid}` : '—'}{r.preview?.items?.some((i: any) => i.errors?.length) && <details><summary>ayrıntı</summary><ul>{r.preview.items.filter((i: any) => i.errors?.length).slice(0, 10).map((i: any) => <li key={i.id}>{i.id}: {i.errors.join(' ')}</li>)}</ul></details>}</td>
             <td>{r.preview ? TOPIC[r.preview.topic?.status] || '—' : '—'}</td>
+            <td>{r.state === 'done' ? <small className="muted">tamam</small> : <button type="button" className="secondary" disabled={busy} onClick={() => drop(k)} aria-label={`${r.o.code} kazanımını listeden kaldır`}>Kaldır</button>}</td>
           </tr>; })}</tbody>
         </table></div>
         
         <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
-          <button className="secondary" disabled={busy || !rights} onClick={() => void preview()}>{busy && !progress ? 'Kontrol ediliyor…' : 'Ön raporu hazırla'}</button>
-          <button className="primary" disabled={busy || !rights || !previewed} onClick={() => void run()}>Dosyaları yükle ve incelemeye al</button>
+          <button className="primary" disabled={busy || !rights} onClick={() => void run()}>Dosyaları yükle ve incelemeye al</button>
+          <button className="secondary" disabled={busy || !rights} onClick={() => void preview()}>{busy && !progress ? 'Kontrol ediliyor…' : 'Ön raporu hazırla (isteğe bağlı)'}</button>
+          <button className="secondary" disabled={busy} onClick={clear}>Listeyi temizle</button>
         </div>
-        {!rights && <small className="muted">Telif durumunu seçmeden ön rapor hazırlanmaz.</small>}
+        {!rights && <small className="muted">Telif durumunu seçmeden yükleme yapılmaz.</small>}
       </>}
     </div>
   </details>;
