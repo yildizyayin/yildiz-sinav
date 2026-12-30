@@ -1,0 +1,135 @@
+{
+ "note": "Akademik takvim kilidi (sahip, 30 Aralık 2026): kazanımın videosu öğrenciye ancak bu tarihte açılır; öğretmen veya kurum erken açabilir. Sorular kilitlenmez. Tarihler MEB 2026-2027 yıllık planlarından alınır; bir tema içindeki kazanımlar temanın başladığı hafta açılır. Listede olmayan kazanım kilitlenmez. approx=true olan tarihler yaklaşıktır (tema Aralık'ta başladı; kesin hafta MEB planından teyit edilecek).",
+ "academicYear": "2026-2027",
+ "sources": {
+  "MAT.6": "MEB ortaokul matematik 2026-2027 yıllık planı (tema başlangıç haftaları)"
+ },
+ "pending": [
+  "5. sınıf bütün dersler",
+  "6. sınıf Türkçe, Fen Bilimleri, Sosyal Bilgiler, Din Kültürü, İngilizce"
+ ],
+ "entries": [
+  {
+   "grade": 6,
+   "code": "MAT.6.1.1",
+   "startsOn": "2026-09-14"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.1.2",
+   "startsOn": "2026-09-14"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.1.3",
+   "startsOn": "2026-09-14"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.1.4",
+   "startsOn": "2026-09-14"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.6.1",
+   "startsOn": "2026-10-05"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.1.5",
+   "startsOn": "2026-10-19"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.1.6",
+   "startsOn": "2026-10-19"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.1.7",
+   "startsOn": "2026-10-19"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.1.8",
+   "startsOn": "2026-10-19"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.5.1",
+   "startsOn": "2026-12-21",
+   "approx": true
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.5.2",
+   "startsOn": "2026-12-21",
+   "approx": true
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.3.1",
+   "startsOn": "2027-02-08"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.3.2",
+   "startsOn": "2027-02-08"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.3.3",
+   "startsOn": "2027-02-08"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.3.4",
+   "startsOn": "2027-02-08"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.2.1",
+   "startsOn": "2027-03-15"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.2.2",
+   "startsOn": "2027-03-15"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.2.3",
+   "startsOn": "2027-03-15"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.4.1",
+   "startsOn": "2027-05-03"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.4.2",
+   "startsOn": "2027-05-03"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.4.3",
+   "startsOn": "2027-05-03"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.4.4",
+   "startsOn": "2027-05-03"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.4.5",
+   "startsOn": "2027-05-03"
+  },
+  {
+   "grade": 6,
+   "code": "MAT.6.4.6",
+   "startsOn": "2027-05-03"
+  }
+ ]
+}

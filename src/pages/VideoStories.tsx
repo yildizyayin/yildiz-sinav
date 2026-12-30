@@ -25,6 +25,7 @@ export function VideoStories() {
   useEffect(() => { const code = params.get('outcome'); if (code && stories) { const hit = stories.find((x) => x.status === 'APPROVED' && x.outcome?.code === code); if (hit) setAssign(hit.id); } }, [params, stories]);
   const [error, setError] = useState('');
   const [styles, setStyles] = useState(false);
+  const [early, setEarly] = useState('');   // akademik takvim: the story whose early-open panel is open
   useEffect(() => { api<any>('/api/video-stories').then((r) => setStories(r.stories || [])).catch((e) => setError(e?.message || 'Yüklenemedi.')); }, []);
   const lib = useLibraryFilter(stories, (x: any) => ({ grade: x.gradeLevel, subject: x.subject, text: `${x.title} ${x.outcome?.code} ${x.outcome?.title} ${x.styleLabel || ''}` }), 'video-hikayeler');
   return <div className="page" style={{ display: 'grid', gap: 16 }}>
@@ -42,13 +43,15 @@ export function VideoStories() {
       : <div style={{ display: 'grid', gap: 14, gridTemplateColumns: 'repeat(auto-fill,minmax(300px,1fr))' }}>{lib.shown.map((s: any) => <article key={s.id} className="panel" style={{ display: 'grid', gap: 10, padding: 0, overflow: 'hidden' }}>
         {s.poster && <img src={s.poster} alt="" style={{ width: '100%', aspectRatio: '16/9', objectFit: 'cover', display: 'block' }} />}
         <div style={{ display: 'grid', gap: 8, padding: '0 16px 16px' }}>
-          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}><strong style={{ fontSize: 18 }}>{s.title}</strong>{s.status !== 'APPROVED' && <span className="status warn">İnceleme bekliyor</span>}</div>
+          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}><strong style={{ fontSize: 18 }}>{s.title}</strong>{s.status !== 'APPROVED' && <span className="status warn">İnceleme bekliyor</span>}{s.calendar?.locked && <span className="status warn" title="Akademik takvim: öğrenciler bu tarihte görür">🔒 {trDate(s.calendar.startsOn)} tarihinde açılır</span>}</div>
           <span className="muted">{s.gradeLevel}. sınıf{s.subject ? ` · ${s.subject}` : ''} · {s.outcome.code} · {s.styleLabel} · {s.minutes} dk · {s.questions} soru</span>
           <span style={{ fontSize: 14 }}>{s.outcome.title}</span>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}><Link className="primary" to={`/hikaye/${encodeURIComponent(s.id)}`}>{s.status === 'APPROVED' ? 'İzle' : 'İzle ve onayla'}</Link>
             {teacher && s.status === 'APPROVED' && <button type="button" className="primary" onClick={() => setAssign(s.id)}>Ödev ver</button>}
+            {teacher && s.status === 'APPROVED' && s.calendar?.locked && <button type="button" className="secondary" onClick={() => setEarly(early === s.id ? '' : s.id)}>{early === s.id ? 'Kapat' : 'Erken aç'}</button>}
             {s.status === 'APPROVED' && <button type="button" className="secondary" onClick={() => setOpen(open === s.id ? '' : s.id)}>{open === s.id ? 'Raporu kapat' : 'Sınıf raporu'}</button>}
             {editor && <button type="button" className="secondary" onClick={() => setLinks(links === s.id ? '' : s.id)}>{links === s.id ? 'Bağlantıları kapat' : 'Kazanım bağlantıları'}</button>}</div>
+          {early === s.id && <EarlyOpen id={s.id} onDone={(c) => setStories((all) => (all || []).map((x) => x.id === s.id ? { ...x, calendar: c } : x))} />}
         </div>
       </article>)}</div>}
     {links && stories?.some((s) => s.id === links) && <section className="panel" aria-labelledby="vs-links" style={{ display: 'grid', gap: 12 }}>
@@ -59,6 +62,28 @@ export function VideoStories() {
       <h2 id="vs-report" style={{ margin: 0 }}>Sınıf raporu · {stories.find((s) => s.id === open)!.title}</h2>
       <p className="muted" style={{ margin: 0 }}>Öğrencilerin ilk izleyişindeki seçimleri ve ilk denemede doğru cevap oranı. İsim gösterilmez.</p>
       <Report id={open} /></section>}
+  </div>;
+}
+
+const trDate = (d: string) => { const [y, m, g] = d.split('-').map(Number); return new Date(y, m - 1, g).toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' }); };
+
+/** Akademik takvim (owner, 30 Dec 2026): a video opens to students in its outcome's week; the class's teacher or the school may open it earlier. */
+function EarlyOpen({ id, onDone }: { id: string; onDone: (calendar: any) => void }) {
+  const [d, setD] = useState<any>(null); const [cls, setCls] = useState(''); const [busy, setBusy] = useState(false); const [msg, setMsg] = useState(''); const [error, setError] = useState('');
+  const { user } = useAuth(); const manager = user?.role === 'INSTITUTION_MANAGER';
+  useEffect(() => { api<any>(`/api/video-stories/${encodeURIComponent(id)}/takvim`).then((r) => { setD(r); setCls(r.classes?.[0]?.id || (manager ? 'ALL' : '')); }).catch((e) => setError(e?.message || 'Yüklenemedi.')); }, [id, manager]);
+  const go = async () => { setBusy(true); setError(''); setMsg(''); try { const r = await api<any>(`/api/video-stories/${encodeURIComponent(id)}/takvim`, { method: 'POST', body: JSON.stringify({ classId: cls === 'ALL' ? null : cls }) }); onDone(r.calendar); setD((x: any) => ({ ...x, calendar: r.calendar })); setMsg('Açıldı. Öğrenciler videoyu şimdi görebilir.'); } catch (e: any) { setError(e?.message || 'Açılamadı.'); } finally { setBusy(false); } };
+  if (error) return <div className="alert error" role="alert">{error}</div>;
+  if (!d) return <p className="muted">Yükleniyor…</p>;
+  const opened = d.calendar?.openedFor || [];
+  return <div style={{ display: 'grid', gap: 8, borderTop: '1px solid var(--line, #e5e7eb)', paddingTop: 10 }}>
+    <span style={{ fontSize: 14 }}>Öğrenciler bu videoyu takvime göre <strong>{d.calendar ? trDate(d.calendar.startsOn) : '-'}</strong> tarihinde görür. Daha önce açmak için sınıf seçin.</span>
+    {opened.length > 0 && <span className="muted" style={{ fontSize: 14 }}>Erken açılanlar: {opened.map((o: any) => o.name).join(', ')}</span>}
+    {!(d.classes || []).length && !manager ? <span className="muted" style={{ fontSize: 14 }}>Bu sınıf düzeyinde size atanmış sınıf yok.</span>
+      : <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap', alignItems: 'center' }}>
+        <label style={{ display: 'flex', gap: 6, alignItems: 'center' }}>Sınıf <select value={cls} onChange={(e) => setCls(e.target.value)}>{manager && <option value="ALL">Bütün okul</option>}{(d.classes || []).map((c: any) => <option key={c.id} value={c.id}>{c.name}</option>)}</select></label>
+        <button type="button" className="primary" disabled={busy || !cls} onClick={go}>{busy ? 'Açılıyor…' : 'Şimdi aç'}</button></div>}
+    {msg && <div className="alert" role="status">{msg}</div>}
   </div>;
 }
 
