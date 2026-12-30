@@ -15,6 +15,7 @@ def ek(n, kind):
     if kind == 'er': s = ('ş' if end_vowel else '') + a2 + 'r'
     if kind == 'li': s = 'l' + i4
     if kind == 'dir': s = ('t' if hard else 'd') + i4 + 'r'
+    if kind == 'i': s = ('y' if end_vowel else '') + i4
     if kind == 'de': s = ('t' if hard else 'd') + a2
     if kind == 'e': s = ('y' if end_vowel else '') + a2
     return f'{n}’{s}'
