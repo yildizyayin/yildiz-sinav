@@ -11,7 +11,7 @@
     "tarih": "2026-12-07",
     "not": "video hikayeleri bitirmem gerekiyor … sen direkt canlıya al onay beklemeden"
   },
-  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+  "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; kadro: Nibiru Hoca, Ela, Kaan ve kedi Kuantum. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
   "graph": {
     "start": "s1",
     "scenes": {
@@ -19,7 +19,7 @@
         "title": "Göletteki Değişim",
         "media": "/video-hikaye/fb634/s1.mp4",
         "poster": "/video-hikaye/fb634/s1.jpg",
-        "duration": 19.3,
+        "duration": 24.7,
         "cues": [],
         "decision": {
           "id": "d1",
@@ -216,7 +216,7 @@
         "title": "Neler öğrendik?",
         "media": "/video-hikaye/fb634/s4.mp4",
         "poster": "/video-hikaye/fb634/s4.jpg",
-        "duration": 27.2,
+        "duration": 31.8,
         "cues": [],
         "end": true
       }
