@@ -12,7 +12,7 @@
   "tarih": "2026-12-25",
   "not": "türkçeleride bitirelim"
  },
- "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan, dede ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan, Kaan, dede ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
  "graph": {
   "start": "s1",
   "scenes": {
@@ -20,12 +20,12 @@
     "title": "Başlıktan Tahmin",
     "media": "/video-hikaye/tur-sitkom8/s1.mp4",
     "poster": "/video-hikaye/tur-sitkom8/s1.jpg",
-    "duration": 90.99,
+    "duration": 101.0,
     "cues": [
      {
       "id": "c1",
-      "at": 51.94,
-      "rewindTo": 26.9,
+      "at": 57.34,
+      "rewindTo": 32.3,
       "kind": "CHOICE",
       "prompt": "Dinlemeden önce tahmin yaparken hangisinden yararlanamayız?",
       "public": {
@@ -56,8 +56,8 @@
      },
      {
       "id": "c2",
-      "at": 77.86,
-      "rewindTo": 52.1,
+      "at": 83.26,
+      "rewindTo": 57.5,
       "kind": "CHOICE",
       "prompt": "Hangi öğrencinin tahmini yanlış çıktı?",
       "public": {

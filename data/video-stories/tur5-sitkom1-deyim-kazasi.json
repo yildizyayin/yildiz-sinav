@@ -12,7 +12,7 @@
   "tarih": "2026-12-21",
   "not": "evet güzel olmuş"
  },
- "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (Türkçe sitkomu). Leyla Öğretmen, 5-A öğrencileri, Bulut, Kenan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
  "graph": {
   "start": "s1",
   "scenes": {
@@ -20,12 +20,12 @@
     "title": "Deyim Kazası",
     "media": "/video-hikaye/tur-sitkom1/s1.mp4",
     "poster": "/video-hikaye/tur-sitkom1/s1.jpg",
-    "duration": 145.7,
+    "duration": 155.7,
     "cues": [
      {
       "id": "c1",
-      "at": 106.0,
-      "rewindTo": 61.8,
+      "at": 111.4,
+      "rewindTo": 67.2,
       "kind": "CHOICE",
       "prompt": "Mete \"Can'ın ağzı kulaklarına vardı\" dedi. Bu deyim ne anlama gelir?",
       "public": {
@@ -56,8 +56,8 @@
      },
      {
       "id": "c2",
-      "at": 145.3,
-      "rewindTo": 106.2,
+      "at": 150.7,
+      "rewindTo": 111.6,
       "kind": "CHOICE",
       "prompt": "Hangi cümlede bir deyim kullanılmıştır?",
       "public": {
