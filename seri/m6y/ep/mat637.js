@@ -1,0 +1,12 @@
+// PLATES: ["fuar"]
+// MAT.6.2.3 · Teknoloji Fuarı: Adım Robotu — yeni kadro; genep.py ile üretildi
+mk('s1', { bg: ["fuar", 1.02, 640, 360], lay: (t) => crew([["ela", 110, 0.58, {"look": [1, -0.2]}], ["defne", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["kaan", 240, 0.58, {"look": [1, -0.2]}]]), post: overlays, title: ["6. SINIF MATEMATİK · 18. BÖLÜM", "TEKNOLOJİ FUARI: ADIM ROBOTU", "Cebirsel ifadeler ve algoritmalar"],
+  items: [{ s: [4.3, 99], k: 'panel', title: "TEKNOLOJİ FUARI", lines: ["Adım robotu", "1 komut = 3 adım"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }] });
+mk('s2', { bg: ["fuar", 1.02, 640, 360], lay: (t) => crew([["defne", 110, 0.58, {"look": [1, -0.2]}], ["can", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "KOMUT SAYISI: n", lines: ["Adım sayısı: 3n"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["37", "21", "10"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 21", y: 345, size: 30 }] });
+mk('s3', { bg: ["fuar", 1.02, 640, 360], lay: (t) => crew([["defne", 110, 0.58, {"look": [1, -0.2]}], ["ali", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "BAŞLANGIÇ: 2 ADIM ÖNDE", lines: ["Adım sayısı: 3n + 2"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["17", "10", "15"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 17", y: 345, size: 30 }] });
+mk('s4', { bg: ["fuar", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["defne", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "ALGORİTMA", lines: ["Bir sayı seç", "2 ile çarp", "4 ekle"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["4n + 2", "n + 6", "2n + 4"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 2n + 4", y: 345, size: 30 }] });
+mk('s5', { bg: ["fuar", 1.02, 640, 360], lay: (t) => crew([["ela", 110, 0.58, {"look": [1, -0.2]}], ["mete", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["defne", 240, 0.58, {"look": [1, -0.2]}]]), post: overlays, pre: (t) => { if (t > SG.s5[SG.s5.length - 1][0]) kuantum(640, 600, .5, t); }, last: true,
+  items: [{ s: [0.2, 99], k: 'panel', title: "SAHNE", lines: ["n = 10"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["24", "14", "40"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 24", y: 345, size: 30 }] });

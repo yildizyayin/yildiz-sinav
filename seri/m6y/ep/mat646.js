@@ -1,0 +1,12 @@
+// PLATES: ["donme_dolap"]
+// MAT.6.4.6 · Yıl Sonu Şenliği — yeni kadro; genep.py ile üretildi
+mk('s1', { bg: ["donme_dolap", 1.02, 640, 360], lay: (t) => crew([["ela", 110, 0.58, {"look": [1, -0.2]}], ["kaan", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays, title: ["6. SINIF MATEMATİK · 24. BÖLÜM", "YIL SONU ŞENLİĞİ", "Merkez açı ve yay"],
+  items: [] });
+mk('s2', { bg: ["donme_dolap", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["ali", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "DÖNME DOLAP", lines: ["12 kabin, eşit aralıklı", "Tam tur: 360°"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 2, k: 'q', opts: ["30°", "12°", "36°"], oy: 345, osize: 24 }, { s: 3, k: 'a', text: "✓ 30°", y: 345, size: 30 }] });
+mk('s3', { bg: ["donme_dolap", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["zeynep", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "YAY", lines: ["Komşu kabinler arası yay: 2 m", "Açı 2 katı → yay 2 katı"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 2, k: 'q', opts: ["4 m", "6 m", "2 m"], oy: 345, osize: 24 }, { s: 3, k: 'a', text: "✓ 4 m", y: 345, size: 30 }] });
+mk('s4', { bg: ["donme_dolap", 1.02, 640, 360], lay: (t) => crew([["elif", 110, 0.58, {"look": [1, -0.2]}], ["mete", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "ŞENLİK SAHNESİ", lines: ["Yarım çember", "Merkez açı: 180°"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["Tamamı", "Yarısı", "Çeyreği"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ Yarısı", y: 345, size: 30 }] });
+mk('s5', { bg: ["donme_dolap", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["kenan", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["ela", 240, 0.58, {"look": [1, -0.2]}], ["aras", 1040, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays, pre: (t) => { if (t > SG.s5[SG.s5.length - 1][0]) kuantum(640, 600, .5, t); }, last: true,
+  items: [{ s: [0.2, 99], k: 'panel', title: "ÇEYREK TUR", lines: ["Merkez açı: 90°"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["1/3", "1/4", "1/2"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 1/4", y: 345, size: 30 }] });

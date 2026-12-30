@@ -1,0 +1,12 @@
+// PLATES: ["bahce_sabah", "kutuphane", "sehir"]
+// MAT.6.3.2 · Paralel Sokaklar Gizemi — yeni kadro; genep.py ile üretildi
+mk('s1', { bg: ["bahce_sabah", 1.02, 640, 360], lay: (t) => crew([["ela", 110, 0.58, {"look": [1, -0.2]}], ["kaan", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays, title: ["6. SINIF MATEMATİK · 13. BÖLÜM", "PARALEL SOKAKLAR GİZEMİ", "Paralel doğrular ve dörtgenler"],
+  items: [{ s: [4.3, 99], k: 'panel', title: "SON DAKİKA", lines: ["Kuantum kayboldu!"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }] });
+mk('s2', { bg: ["sehir", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["ali", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["elif", 240, 0.58, {"look": [1, -0.2]}]]), post: overlays,
+  items: [{ s: 3, k: 'q', opts: ["Kare", "Paralelkenar", "Yamuk"], oy: 345, osize: 24 }, { s: 4, k: 'a', text: "✓ Yamuk", y: 345, size: 30 }] });
+mk('s3', { bg: ["sehir", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["kenan", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "UÇAN KAMERA", lines: ["İki cadde de paralel", "Karşılıklı kenarlar ikişer ikişer paralel"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["Yamuk", "Üçgen", "Paralelkenar"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ Paralelkenar", y: 345, size: 30 }] });
+mk('s4', { bg: ["kutuphane", 1.02, 640, 360], lay: (t) => crew([["ela", 110, 0.58, {"look": [1, -0.2]}], ["mete", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "ŞEHİR HARİTASI", lines: ["Paralelkenar blok", "Bir kenar: 80 m"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["160 m", "40 m", "80 m"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 80 m", y: 345, size: 30 }] });
+mk('s5', { bg: ["kutuphane", 1.02, 640, 360], lay: (t) => crew([["aras", 110, 0.58, {"look": [1, -0.2]}], ["kaan", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["ela", 240, 0.58, {"look": [1, -0.2]}]]), post: overlays, pre: (t) => { if (t > SG.s5[SG.s5.length - 1][0]) kuantum(640, 600, .5, t); }, last: true,
+  items: [{ s: [0.2, 99], k: 'panel', title: "KUANTUM NEREDE?", lines: ["Yamuk mu, paralelkenar mı?"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["1", "2", "0"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 1", y: 345, size: 30 }] });

@@ -1,0 +1,12 @@
+// PLATES: ["orman", "piknik"]
+// MAT.6.4.1 · Göl Kenarında Piknik — yeni kadro; genep.py ile üretildi
+mk('s1', { bg: ["piknik", 1.02, 640, 360], lay: (t) => crew([["ela", 110, 0.58, {"look": [1, -0.2]}], ["leyla", 1170, 0.64, {"dir": -1, "look": [-1, -0.2]}], ["kaan", 240, 0.58, {"look": [1, -0.2]}]]), post: overlays, title: ["6. SINIF MATEMATİK · 19. BÖLÜM", "GÖL KENARINDA PİKNİK", "Uzunluk ve alan birimleri"],
+  items: [{ s: [4.3, 99], k: 'panel', title: "PİKNİK ÖRTÜSÜ", lines: ["Kare", "Bir kenarı 1 m"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }] });
+mk('s2', { bg: ["piknik", 1.02, 640, 360], lay: (t) => crew([["elif", 110, 0.58, {"look": [1, -0.2]}], ["leyla", 1170, 0.64, {"dir": -1, "look": [-1, -0.2]}], ["kenan", 240, 0.58, {"look": [1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "1 m = 10 dm", lines: ["Kenar 10 katı → alan 10 × 10 katı"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 2, k: 'q', opts: ["10 dm²", "100 dm²", "1000 dm²"], oy: 345, osize: 24 }, { s: 3, k: 'a', text: "✓ 100 dm²", y: 345, size: 30 }] });
+mk('s3', { bg: ["piknik", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["ali", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "1 m = 100 cm", lines: ["1 m² = ? cm²"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["1000 cm²", "100 cm²", "10 000 cm²"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 10 000 cm²", y: 345, size: 30 }] });
+mk('s4', { bg: ["orman", 1.02, 640, 360], lay: (t) => crew([["mete", 110, 0.58, {"look": [1, -0.2]}], ["zeynep", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "YÜRÜYÜŞ YOLU", lines: ["3 m² çim"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["30 dm²", "300 dm²", "3000 dm²"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 300 dm²", y: 345, size: 30 }] });
+mk('s5', { bg: ["piknik", 1.02, 640, 360], lay: (t) => crew([["aras", 110, 0.58, {"look": [1, -0.2]}], ["elif", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["ela", 240, 0.58, {"look": [1, -0.2]}], ["kaan", 1040, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays, last: true,
+  items: [{ s: [0.2, 99], k: 'panel', title: "KUMDAKİ İKİ ALAN", lines: ["500 dm²", "2 m²"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["2 m²", "Eşittir", "500 dm²"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 500 dm²", y: 345, size: 30 }] });

@@ -1,0 +1,12 @@
+// PLATES: ["bahce_sabah", "sinif"]
+// MAT.6.4.3 · Çiçek Tarhları — yeni kadro; genep.py ile üretildi
+mk('s1', { bg: ["bahce_sabah", 1.02, 640, 360], lay: (t) => crew([["ela", 110, 0.58, {"look": [1, -0.2]}], ["elif", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["kaan", 240, 0.58, {"look": [1, -0.2]}]]), post: overlays, title: ["6. SINIF MATEMATİK · 21. BÖLÜM", "ÇİÇEK TARHLARI", "Alan problemleri"],
+  items: [{ s: [4.3, 99], k: 'panel', title: "BAHÇE KULÜBÜ", lines: ["3 tarh: dikdörtgen, üçgen, paralelkenar"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }] });
+mk('s2', { bg: ["bahce_sabah", 1.02, 640, 360], lay: (t) => crew([["elif", 110, 0.58, {"look": [1, -0.2]}], ["aras", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "DİKDÖRTGEN TARH", lines: ["6 m × 2 m"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["8 m²", "16 m²", "12 m²"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 12 m²", y: 345, size: 30 }] });
+mk('s3', { bg: ["bahce_sabah", 1.02, 640, 360], lay: (t) => crew([["elif", 110, 0.58, {"look": [1, -0.2]}], ["zeynep", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "SERA", lines: ["1 m² → 5 fide", "12 m² → ?"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["12", "60", "17"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 60", y: 345, size: 30 }] });
+mk('s4', { bg: ["bahce_sabah", 1.02, 640, 360], lay: (t) => crew([["elif", 110, 0.58, {"look": [1, -0.2]}], ["ali", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "ÜÇGEN TARH", lines: ["Taban 4 m · Yükseklik 3 m"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["6 m²", "7 m²", "12 m²"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 6 m²", y: 345, size: 30 }] });
+mk('s5', { bg: ["sinif", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["kenan", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["elif", 240, 0.58, {"look": [1, -0.2]}]]), post: overlays, pre: (t) => { if (t > SG.s5[SG.s5.length - 1][0]) kuantum(640, 600, .5, t); }, last: true,
+  items: [{ s: [0.2, 99], k: 'panel', title: "TOPLAM ALAN", lines: ["Dikdörtgen: 12 m²", "Üçgen: 6 m²", "Paralelkenar: 10 m²"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["18 m²", "28 m²", "22 m²"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 28 m²", y: 345, size: 30 }] });

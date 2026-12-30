@@ -1,0 +1,12 @@
+// PLATES: ["bloklar", "muze"]
+// MAT.6.1.5 · Müzede Bir Gün — yeni kadro; genep.py ile üretildi
+mk('s1', { bg: ["muze", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["ela", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays, title: ["6. SINIF MATEMATİK · 6. BÖLÜM", "MÜZEDE BİR GÜN", "Ondalık gösterim ve basamak değeri"],
+  items: [] });
+mk('s2', { bg: ["bloklar", 1.02, 640, 360], lay: (t) => crew([["aras", 110, 0.58, {"look": [1, -0.2]}], ["elif", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["ela", 240, 0.58, {"look": [1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "YAPI BLOKLARI", lines: ["1 bütün = 10 dilim", "1 dilim = 1/10 = 0,1", "1 küçük küp = 1/100 = 0,01"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 3, k: 'q', opts: ["4", "4/100 (0,04)", "4/10 (0,4)"], oy: 345, osize: 24 }, { s: 4, k: 'a', text: "✓ 4/10 (0,4)", y: 345, size: 30 }] });
+mk('s3', { bg: ["bloklar", 1.02, 640, 360], lay: (t) => crew([["mete", 110, 0.58, {"look": [1, -0.2]}], ["kaan", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["ali", 240, 0.58, {"look": [1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "KÖPRÜ: 1,3 METRE", lines: ["1 bütün + 3 dilim"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 2, k: 'q', opts: ["13/100", "13/10", "1/3"], oy: 345, osize: 24 }, { s: 3, k: 'a', text: "✓ 13/10", y: 345, size: 30 }] });
+mk('s4', { bg: ["bloklar", 1.02, 640, 360], lay: (t) => crew([["zeynep", 110, 0.58, {"look": [1, -0.2]}], ["kenan", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "KAPI DÜĞMELERİ", lines: ["0,5", "0,50"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["0,5 büyüktür", "0,50 büyüktür", "Eşittir"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ Eşittir", y: 345, size: 30 }] });
+mk('s5', { bg: ["muze", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["ela", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["elif", 240, 0.58, {"look": [1, -0.2]}]]), post: overlays, pre: (t) => { if (t > SG.s5[SG.s5.length - 1][0]) kuantum(640, 600, .5, t); }, last: true,
+  items: [{ s: [0.2, 99], k: 'panel', title: "BİLET", lines: ["12,75 TL"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 2, k: 'q', opts: ["Birler", "Yüzde birler", "Onda birler"], oy: 345, osize: 24 }, { s: 3, k: 'a', text: "✓ Onda birler", y: 345, size: 30 }] });

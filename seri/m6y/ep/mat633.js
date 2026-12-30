@@ -1,0 +1,12 @@
+// PLATES: ["lab", "orman"]
+// MAT.6.3.3 · Katlanır Köprü — yeni kadro; genep.py ile üretildi
+mk('s1', { bg: ["lab", 1.02, 640, 360], lay: (t) => crew([["defne", 110, 0.58, {"look": [1, -0.2]}], ["kaan", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays, title: ["6. SINIF MATEMATİK · 14. BÖLÜM", "KATLANIR KÖPRÜ", "Köşegenler ve dörtgenler"],
+  items: [{ s: [4.3, 99], k: 'panel', title: "KATLANIR KÖPRÜ", lines: ["İki çubuk", "Ortalarından birleşiyor"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }] });
+mk('s2', { bg: ["lab", 1.02, 640, 360], lay: (t) => crew([["defne", 110, 0.58, {"look": [1, -0.2]}], ["ela", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "1. DENEME", lines: ["Farklı boy çubuklar", "Birbirini ortalıyor"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 2, k: 'q', opts: ["Paralelkenar", "Yamuk", "Kare"], oy: 345, osize: 24 }, { s: 3, k: 'a', text: "✓ Paralelkenar", y: 345, size: 30 }] });
+mk('s3', { bg: ["lab", 1.02, 640, 360], lay: (t) => crew([["defne", 110, 0.58, {"look": [1, -0.2]}], ["kaan", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "2. DENEME", lines: ["Eşit boy çubuklar", "Birbirini ortalıyor"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["Yamuk", "Dikdörtgen", "Eşkenar dörtgen"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ Dikdörtgen", y: 345, size: 30 }] });
+mk('s4', { bg: ["orman", 1.02, 640, 360], lay: (t) => crew([["defne", 110, 0.58, {"look": [1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "3. DENEME", lines: ["Çubuklar birbirine dik", "Birbirini ortalıyor"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["Yamuk", "Dikdörtgen", "Eşkenar dörtgen"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ Eşkenar dörtgen", y: 345, size: 30 }] });
+mk('s5', { bg: ["orman", 1.02, 640, 360], lay: (t) => crew([["aras", 110, 0.58, {"look": [1, -0.2]}], ["ela", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["defne", 240, 0.58, {"look": [1, -0.2]}]]), post: overlays, pre: (t) => { if (t > SG.s5[SG.s5.length - 1][0]) kuantum(640, 600, .5, t); }, last: true,
+  items: [{ s: [0.2, 99], k: 'panel', title: "SON ADIM", lines: ["Eşit çubuklar", "Birbirine dik"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["Paralelkenar", "Kare", "Yamuk"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ Kare", y: 345, size: 30 }] });

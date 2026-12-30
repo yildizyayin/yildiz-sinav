@@ -11,3 +11,9 @@ function recUI(t) { if (who() !== 'K') return; const T = window.TNOW || 0; g.sav
 // Ela'nın yayını: konuşurken alt bant
 function liveUI(t) { if (who() !== 'E') return; g.save(); g.fillStyle = '#dc2626'; rr(40, 34, 110, 36, 8); g.fill(); txt('CANLI', 95, 53, 20, '#fff', F.heavy); g.fillStyle = 'rgba(15,23,42,.85)'; rr(156, 34, 230, 36, 8); g.fill(); txt('ANUNEX TV · ANUNEX SPOR', 271, 53, 15, '#fde68a', F.heavy); g.restore(); }
 function overlays(t) { recUI(t); liveUI(t); }
+// Nehir (6-B ip atlama kaptanı): Zeynep çiziminden farklı renk ve saçla
+PAL.nehir = { skin: '#e8b48f', skinD: '#c98f6a', hair: '#7c2d12', hairL: '#9a3412', top: '#0891b2', topD: '#0e7490', eye: '#2a1a0a' };
+OUTFIT.nehir = { style: 'hoodie', c1: '#06b6d4', c2: '#0e7490', bottom: 'pants', b: '#334155', shoe: '#f8fafc' };
+WHOKEY.nehir = 'H';
+// Nehir'in saçı Zeynep'inki gibi at kuyruğu; renkleri kendine ait
+{ const _student = student; student = function (k, ...a) { if (k !== 'nehir') return _student(k, ...a); const P = PAL.zeynep, O = OUTFIT.zeynep; PAL.zeynep = PAL.nehir; OUTFIT.zeynep = OUTFIT.nehir; try { return _student('zeynep', ...a); } finally { PAL.zeynep = P; OUTFIT.zeynep = O; } }; }

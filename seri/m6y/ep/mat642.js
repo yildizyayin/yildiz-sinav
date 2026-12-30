@@ -1,0 +1,12 @@
+// PLATES: ["calisma_odasi", "ogretmenler"]
+// MAT.6.4.2 · Evde Ders — yeni kadro; genep.py ile üretildi
+mk('s1', { bg: ["calisma_odasi", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["ela", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays, title: ["6. SINIF MATEMATİK · 20. BÖLÜM", "EVDE DERS", "Paralelkenar ve üçgenin alanı"],
+  items: [{ s: [4.3, 99], k: 'panel', title: "ÖDEV", lines: ["Paralelkenarın alanı"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }] });
+mk('s2', { bg: ["calisma_odasi", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "KES · TAŞI", lines: ["Paralelkenar → dikdörtgen", "Alan = taban × yükseklik", "Taban 8 cm · Yükseklik 5 cm"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 3, k: 'q', opts: ["13 cm²", "40 cm²", "26 cm²"], oy: 345, osize: 24 }, { s: 4, k: 'a', text: "✓ 40 cm²", y: 345, size: 30 }] });
+mk('s3', { bg: ["ogretmenler", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["ela", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "KARE TOST", lines: ["Köşeden köşeye kes → 2 üçgen", "Taban 6 cm · Yükseklik 4 cm"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 2, k: 'q', opts: ["10 cm²", "12 cm²", "24 cm²"], oy: 345, osize: 24 }, { s: 3, k: 'a', text: "✓ 12 cm²", y: 345, size: 30 }] });
+mk('s4', { bg: ["calisma_odasi", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "ÇATI PENCERESİ", lines: ["Paralelkenar", "Taban 10 dm · Yükseklik 6 dm"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["16 dm²", "30 dm²", "60 dm²"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 60 dm²", y: 345, size: 30 }] });
+mk('s5', { bg: ["calisma_odasi", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["ela", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays, last: true,
+  items: [{ s: [0.2, 99], k: 'panel', title: "YÜKSEKLİK", lines: ["Nasıl çizilir?"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["Kenara eşit olmalı", "Tabana paralel olmalı", "Tabana dik olmalı"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ Tabana dik olmalı", y: 345, size: 30 }] });

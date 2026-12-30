@@ -1,0 +1,12 @@
+// PLATES: ["bahce_sabah", "fuar_bos"]
+// MAT.6.2.2 · İp Atlama Turnuvası — yeni kadro; genep.py ile üretildi
+mk('s1', { bg: ["fuar_bos", 1.02, 640, 360], lay: (t) => crew([["ela", 110, 0.58, {"look": [1, -0.2]}], ["zeynep", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["nehir", 240, 0.58, {"look": [1, -0.2]}]]), post: overlays, title: ["6. SINIF MATEMATİK · 17. BÖLÜM", "İP ATLAMA TURNUVASI", "Sayı ve şekil örüntüleri"],
+  items: [{ s: [4.3, 99], k: 'panel', title: "İP ATLAMA FİNALİ", lines: ["6-A: Zeynep", "6-B: Nehir"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }] });
+mk('s2', { bg: ["fuar_bos", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["ela", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["mete", 240, 0.58, {"look": [1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "SKOR TABELASI · ZEYNEP", lines: ["1. dakika: 20", "2. dakika: 25", "3. dakika: 30"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 2, k: 'q', opts: ["31", "35", "40"], oy: 345, osize: 24 }, { s: 3, k: 'a', text: "✓ 35", y: 345, size: 30 }] });
+mk('s3', { bg: ["bahce_sabah", 1.02, 640, 360], lay: (t) => crew([["nehir", 110, 0.58, {"look": [1, -0.2]}], ["elif", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "NEHİR’İN ISINMA SERİSİ", lines: ["3 · 6 · 12 · 24 · ?"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["36", "30", "48"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 48", y: 345, size: 30 }] });
+mk('s4', { bg: ["fuar_bos", 1.02, 640, 360], lay: (t) => crew([["kaan", 110, 0.58, {"look": [1, -0.2]}], ["ali", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays,
+  items: [{ s: [0.2, 99], k: 'panel', title: "ÇUBUK ÖRÜNTÜSÜ", lines: ["1. adım: 4", "2. adım: 7", "3. adım: 10"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["16", "13", "15"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 16", y: 345, size: 30 }] });
+mk('s5', { bg: ["fuar_bos", 1.02, 640, 360], lay: (t) => crew([["ela", 110, 0.58, {"look": [1, -0.2]}], ["kenan", 1170, 0.58, {"dir": -1, "look": [-1, -0.2]}], ["zeynep", 240, 0.58, {"look": [1, -0.2]}], ["nehir", 1040, 0.58, {"dir": -1, "look": [-1, -0.2]}]]), post: overlays, last: true,
+  items: [{ s: [0.2, 99], k: 'panel', title: "ZEYNEP’İN KURALI", lines: ["Dakika × 5 + 15"], py: 30, ph: 360, ls: 34, lh: 64, stag: .35 }, { s: 1, k: 'q', opts: ["30", "45", "35"], oy: 345, osize: 24 }, { s: 2, k: 'a', text: "✓ 45", y: 345, size: 30 }] });
