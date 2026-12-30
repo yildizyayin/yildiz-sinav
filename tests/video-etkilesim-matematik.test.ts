@@ -13,5 +13,5 @@ for (const f of ['mat512-deplasman-butcesi', 'mat513-fener-alayi', 'mat514-ip-at
 }
 it('Öğretmenler Günü teaser is told only once, right before the Öğretmenler Günü episode', () => {
   const fener = JSON.parse(readFileSync(new URL('../data/video-stories/mat513-fener-alayi.json', import.meta.url), 'utf8'));
-  expect(fener.graph.scenes.s1.duration).toBeLessThan(136);
+  expect(fener.graph.scenes.s1.duration).toBeLessThan(146);   // owner, 30 Dec 2026: +ANUNEX TV giriş ve çıkışı
 });
