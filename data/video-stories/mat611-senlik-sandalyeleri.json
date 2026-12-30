@@ -12,7 +12,7 @@
   "tarih": "2026-12-28",
   "not": "onaylıyorum..."
  },
- "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Okul bahçesi sahneleri ANUNEX'in Blender çalışmasıdır (Poly Haven CC0 modeller ve dokular). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Defne, Elif, Mete, Can, Ali, Bulut, Kenan, Zeynep ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca, Mert, Ela, Kaan ve kedi Kuantum uydurma karakterlerdir. Müzikler ANUNEX bestesidir (GeneralUser GS enstrüman sesleriyle). Okul bahçesi sahneleri ANUNEX'in Blender çalışmasıdır (Poly Haven CC0 modeller ve dokular). Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir. Başında ve sonunda ANUNEX TV tanıtımı vardır.",
  "graph": {
   "start": "s1",
   "scenes": {
@@ -20,7 +20,7 @@
     "title": "Şenlik Sandalyeleri",
     "media": "/video-hikaye/mat611/s1.mp4",
     "poster": "/video-hikaye/mat611/s1.jpg",
-    "duration": 165.4,
+    "duration": 175.5,
     "end": true,
     "cues": [
      {
@@ -38,8 +38,8 @@
       },
       "show": "4",
       "explain": "6 × 4 = 24; 4 ve 6, 24'ün çarpanlarıdır.",
-      "at": 66.81,
-      "rewindTo": 52.8
+      "at": 72.21,
+      "rewindTo": 58.2
      },
      {
       "id": "c2",
@@ -66,8 +66,8 @@
       },
       "show": "24 sandalye 5'erli dizilince sandalye arta kaldığı için",
       "explain": "24 ÷ 5 = 4, kalan 4. Kalansız bölmeyen sayı çarpan değildir.",
-      "at": 86.56,
-      "rewindTo": 72.6
+      "at": 91.96,
+      "rewindTo": 78.0
      },
      {
       "id": "c3",
@@ -84,8 +84,8 @@
       },
       "show": "21",
       "explain": "3'ün katları: 3, 6, 9, 12, 15, 18, 21. 7 × 3 = 21.",
-      "at": 131.58,
-      "rewindTo": 117.6
+      "at": 136.98,
+      "rewindTo": 123.0
      },
      {
       "id": "c4",
@@ -112,8 +112,8 @@
       },
       "show": "8 eşit sıra",
       "explain": "36 ÷ 8 = 4, kalan 4. 8, 36'nın çarpanı değildir.",
-      "at": 149.07,
-      "rewindTo": 135.1
+      "at": 154.47,
+      "rewindTo": 140.5
      }
     ]
    }
