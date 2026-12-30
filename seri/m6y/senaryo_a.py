@@ -174,7 +174,7 @@ EP['mat632'] = dict(code='MAT.6.3.2', no=13, title='Paralel Sokaklar Gizemi', we
         ('T', 'Seksen metre. Paralelkenarda karşılıklı kenarlar eşittir.')],
  's5': [('B', 'Sokakları tek tek dolaştık, Kuantum hâlâ yok.'),
         ('N', 'Yamukta kaç çift paralel kenar vardır?', Q),
-        ('B', 'Bir çift.'),
+        ('B', 'Bir çift. Yamukta yalnızca bir çift kenar paralel.'),
         ('K', 'Uçan kamerada bir kuyruk var... Kuantum kütüphanenin çatısında!'),
         ('E', 'Gizem çözüldü! Kuantum ders çalışıyormuş.')]})
 EP['mat633'] = dict(code='MAT.6.3.3', no=14, title='Katlanır Köprü', week='22 – 28 Şubat',
