@@ -7,6 +7,7 @@ import { forGradeSql, handleVideoStoryOutcomes, storyOutcomeFor } from './video-
 import { studentMayOpenStory } from './fen-flow';
 import { handleStyleReport, STYLE_LABELS } from './content-styles';
 import { teacherScope } from './teacher-scope';
+import { calendarInfo, calendarOpen, notYet, openEarly, openableClasses } from './video-calendar';
 
 /**
  * Videolu Hikâye (owner, 1 Dec 2026: "video izlerken sistem bir anda videonun içerisinde öğrenciye şık sunacak, boşluk
@@ -109,11 +110,12 @@ const decisionOf = (g: StoryGraph, id: string) => Object.values(g.scenes).map((s
 
 async function studentGrade(env: Env, user: AuthUser) {
   if (user.role !== 'STUDENT' || !user.student_id) return null;
-  return one<any>(env.DB.prepare(`SELECT e.institution_id,e.season_id,e.grade_level,s.academic_year FROM student_enrollments e JOIN institution_seasons s ON s.id=e.season_id
+  return one<any>(env.DB.prepare(`SELECT e.institution_id,e.class_id,e.season_id,e.grade_level,s.academic_year FROM student_enrollments e JOIN institution_seasons s ON s.id=e.season_id
     WHERE e.student_id=? AND e.status='ACTIVE' ORDER BY s.status='ACTIVE' DESC LIMIT 1`).bind(user.student_id));
 }
 
 const LOCKED = 'LOCKED' as const;
+const NOT_YET = 'NOT_YET' as const;   // akademik takvim: the outcome's week has not come yet
 async function storyFor(env: Env, user: AuthUser, id: string): Promise<any> {
   const s = await one<any>(env.DB.prepare(`SELECT v.*,o.code outcome_code,o.title outcome_title FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id WHERE v.id=?`).bind(id));
   if (!s) return null;
@@ -123,6 +125,7 @@ async function storyFor(env: Env, user: AuthUser, id: string): Promise<any> {
     const e = await studentGrade(env, user); const oid = e ? await storyOutcomeFor(env, s, e.academic_year, Number(e.grade_level)) : null;
     if (!oid) return null;
     if (!(await studentMayOpenStory(env, user.student_id!, s.id, oid))) return LOCKED;
+    if (!(await calendarOpen(env, user.student_id!, s.id, s.outcome_code, Number(e!.grade_level), e))) return NOT_YET;
   }
   else if (!STAFF.includes(user.role)) return null;
   return s;
@@ -143,12 +146,16 @@ async function listStories(env: Env, user: AuthUser) {
     for (const r of rows) { const oid = await storyOutcomeFor(env, r, e.academic_year, Number(e.grade_level));
       if (oid && !(await studentMayOpenStory(env, user.student_id!, r.id, oid))) continue;   // fen: only inside a Nibiru study
       const o = oid && oid !== r.outcome_id ? await one<any>(env.DB.prepare(`SELECT code,title FROM outcomes WHERE id=?`).bind(oid)) : null;
+      if (!(await calendarOpen(env, user.student_id!, r.id, o?.code || r.outcome_code, Number(e.grade_level), e))) continue;   // akademik takvim
       out.push(card({ ...r, ...(o ? { outcome_code: o.code, outcome_title: o.title } : {}), grade_level: e.grade_level })); }
     return out.sort(byOutcomeOrder);
   }
   const statuses = user.role === 'SUPER_ADMIN' ? `('REVIEW','APPROVED')` : `('APPROVED')`;
   const sc = await teacherScope(env, user, 'v.grade_level', 'o.subject_id');
-  return (await all<any>(env.DB.prepare(`SELECT v.*,o.code outcome_code,o.title outcome_title,sj.name subject_name FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id LEFT JOIN subjects sj ON sj.id=o.subject_id WHERE v.status IN ${statuses}${sc ? ` AND ${sc.sql}` : ''} ORDER BY v.grade_level,o.code`).bind(...(sc ? sc.args : [])))).map(card).sort(byOutcomeOrder);
+  const rows = await all<any>(env.DB.prepare(`SELECT v.*,o.code outcome_code,o.title outcome_title,sj.name subject_name FROM video_stories v JOIN outcomes o ON o.id=v.outcome_id LEFT JOIN subjects sj ON sj.id=o.subject_id WHERE v.status IN ${statuses}${sc ? ` AND ${sc.sql}` : ''} ORDER BY v.grade_level,o.code`).bind(...(sc ? sc.args : [])));
+  const out = [];
+  for (const r of rows) out.push({ ...card(r), calendar: await calendarInfo(env, user, r) });   // akademik takvim: opening date + early openings
+  return out.sort(byOutcomeOrder);
 }
 
 /** A finished viewing → one Öğrenme Evreni play of the outcome (first tries), XP once. Only students; only once. */
@@ -251,13 +258,20 @@ export async function handleVideoStories(request: Request, env: Env): Promise<Re
   // owner, 14 Dec 2026: which style of story or book students reached the outcome after (platform editor)
   if (p === '/api/video-stories/tarz-raporu' && m === 'GET') return handleStyleReport(request, env, user);
 
-  const x = p.match(/^\/api\/video-stories\/([a-z0-9_-]{3,80})(?:\/(runs|report|approve|outcomes))?$/);
+  const x = p.match(/^\/api\/video-stories\/([a-z0-9_-]{3,80})(?:\/(runs|report|approve|outcomes|takvim))?$/);
   if (!x) return fail(404, 'NOT_FOUND', 'Yol bulunamadı.');
   const story = await storyFor(env, user, x[1]);
   if (story === LOCKED) return fail(403, 'STORY_LOCKED', 'Bu hikâye Nibiru çalışmanla ya da öğretmeninin verdiği ödevle açılır.');
+  if (story === NOT_YET) return fail(403, 'STORY_NOT_YET', 'Bu hikâye, konusu derste işlendiği hafta açılır.');
   if (!story) return fail(404, 'STORY_NOT_FOUND', 'Hikâye bulunamadı ya da henüz onaylanmadı.');
   const g = parse(story.graph_json) as StoryGraph;
   if (!x[2] && m === 'GET') return json({ ok: true, story: { ...card(story), note: parse(story.graph_json)?.note || null, graph: publicGraph(g), canApprove: user.role === 'SUPER_ADMIN' && story.status !== 'APPROVED' } });
+  // akademik takvim: GET → opening date, early openings and the classes this user may open; POST {classId|null} → open early
+  if (x[2] === 'takvim') {
+    if (!STAFF.includes(user.role)) return fail(403, 'FORBIDDEN', 'Bu bölüm öğretmenler içindir.');
+    if (m === 'GET') return json({ ok: true, calendar: await calendarInfo(env, user, story), classes: await openableClasses(env, user, Number(story.grade_level)), notYet: !!notYet(story.outcome_code, story.grade_level) });
+    if (m === 'POST') { const r = await openEarly(env, user, story, typeof body?.classId === 'string' && body.classId ? body.classId : null); return r.ok ? json({ ok: true, calendar: await calendarInfo(env, user, story) }) : fail(r.status, r.code, r.message); }
+  }
   if (x[2] === 'outcomes') return handleVideoStoryOutcomes(new Request(request.url, { method: m, headers: request.headers, body: m === 'POST' ? JSON.stringify(body) : undefined }), env, user, story);
   if (x[2] === 'runs' && m === 'POST') {
     const e = await studentGrade(env, user);
