@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat644_pi_makinesi",
+ "outcomeCode": "MAT.6.4.4",
+ "gradeLevel": 6,
+ "tarz": "SINIF_MACERASI",
+ "title": "6-A: Pi Makinesi",
+ "summary": "Nibiru Hoca’nın pi makinesi tabak, tekerlek ve halkaları ölçer. Her çemberde çevrenin çapa oranının hep aynı sayı olduğu keşfedilir.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-30",
+  "not": "senaryolar onaylandı; \"bu şekilde bitirelim videoları ama maç videolarını ayır\""
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Kaan, Ela, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Arka plan görselleri ANUNEX için üretildi. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Başında ve sonunda ANUNEX TV tanıtımı vardır. Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Pi Makinesi",
+    "media": "/video-hikaye/mat644/s1.mp4",
+    "poster": "/video-hikaye/mat644/s1.jpg",
+    "duration": 94.8,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "Tabakta çevrenin çapa oranı yaklaşık kaçtır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "3,14"
+        },
+        {
+         "key": "B",
+         "text": "40"
+        },
+        {
+         "key": "C",
+         "text": "2"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "3,14",
+      "explain": "Yaklaşık üç virgül on dört.",
+      "at": 28.4,
+      "rewindTo": 14.4
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "Tekerlekte çevrenin çapa oranı kaçtır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "107"
+        },
+        {
+         "key": "B",
+         "text": "3,14"
+        },
+        {
+         "key": "C",
+         "text": "3,5"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "3,14",
+      "explain": "Yine üç virgül on dört!",
+      "at": 43.97,
+      "rewindTo": 30.0
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "Bütün çemberlerde çevre uzunluğunun çapa oranı için hangisi doğrudur?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Büyük çemberde daha büyüktür"
+        },
+        {
+         "key": "B",
+         "text": "Küçük çemberde daha büyüktür"
+        },
+        {
+         "key": "C",
+         "text": "Hep aynı sayıdır (π)"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Hep aynı sayıdır (π)",
+      "explain": "Hep aynı sayı: pi.",
+      "at": 59.66,
+      "rewindTo": 45.7
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "Çapı on santimetre olan çemberin uzunluğu yaklaşık kaç santimetredir? Pi yerine üç virgül on dört alınız.",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "314 cm"
+        },
+        {
+         "key": "B",
+         "text": "31,4 cm"
+        },
+        {
+         "key": "C",
+         "text": "13,14 cm"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "31,4 cm",
+      "explain": "On çarpı üç virgül on dört, otuz bir virgül dört santimetre.",
+      "at": 77.87,
+      "rewindTo": 63.9
+     }
+    ]
+   }
+  }
+ }
+}

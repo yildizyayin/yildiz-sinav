@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat641_gol_kenarinda_piknik",
+ "outcomeCode": "MAT.6.4.1",
+ "gradeLevel": 6,
+ "tarz": "SINIF_MACERASI",
+ "title": "6-A: Göl Kenarında Piknik",
+ "summary": "Göl kenarındaki pikniğe giden 6-A, piknik örtüsü ve çim alanlarıyla uzunluk ve alan birimleri arasındaki ilişkiyi kurar.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-30",
+  "not": "senaryolar onaylandı; \"bu şekilde bitirelim videoları ama maç videolarını ayır\""
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Kaan, Ela, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Arka plan görselleri ANUNEX için üretildi. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Başında ve sonunda ANUNEX TV tanıtımı vardır. Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Göl Kenarında Piknik",
+    "media": "/video-hikaye/mat641/s1.mp4",
+    "poster": "/video-hikaye/mat641/s1.jpg",
+    "duration": 102.3,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "Bir metrekare kaç desimetrekaredir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "10 dm²"
+        },
+        {
+         "key": "B",
+         "text": "100 dm²"
+        },
+        {
+         "key": "C",
+         "text": "1000 dm²"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "100 dm²",
+      "explain": "Yüz desimetrekare.",
+      "at": 36.31,
+      "rewindTo": 22.3
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "Bir metrekare kaç santimetrekaredir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "1000 cm²"
+        },
+        {
+         "key": "B",
+         "text": "100 cm²"
+        },
+        {
+         "key": "C",
+         "text": "10 000 cm²"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "10 000 cm²",
+      "explain": "Yüz çarpı yüz, on bin santimetrekare.",
+      "at": 49.66,
+      "rewindTo": 35.7
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "Üç metrekare kaç desimetrekaredir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "30 dm²"
+        },
+        {
+         "key": "B",
+         "text": "300 dm²"
+        },
+        {
+         "key": "C",
+         "text": "3000 dm²"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "300 dm²",
+      "explain": "Üç yüz desimetrekare.",
+      "at": 64.11,
+      "rewindTo": 50.1
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "Beş yüz desimetrekare ile iki metrekareden hangisi daha büyüktür?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "2 m²"
+        },
+        {
+         "key": "B",
+         "text": "Eşittir"
+        },
+        {
+         "key": "C",
+         "text": "500 dm²"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "500 dm²",
+      "explain": "İki metrekare, iki yüz desimetrekare eder. Beş yüz desimetrekare daha büyük.",
+      "at": 80.81,
+      "rewindTo": 66.8
+     }
+    ]
+   }
+  }
+ }
+}

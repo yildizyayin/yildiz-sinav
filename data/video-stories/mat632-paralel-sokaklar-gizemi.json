@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat632_paralel_sokaklar_gizemi",
+ "outcomeCode": "MAT.6.3.2",
+ "gradeLevel": 6,
+ "tarz": "SINIF_MACERASI",
+ "title": "6-A: Paralel Sokaklar Gizemi",
+ "summary": "Okulun kedisi Kuantum kaybolur. Kaan’ın uçan kamerasından paralel sokaklara bakan 6-A, yamuk ve paralelkenarın özelliklerini kullanarak Kuantum’u bulur.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-30",
+  "not": "senaryolar onaylandı; \"bu şekilde bitirelim videoları ama maç videolarını ayır\""
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Kaan, Ela, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Arka plan görselleri ANUNEX için üretildi. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Başında ve sonunda ANUNEX TV tanıtımı vardır. Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Paralel Sokaklar Gizemi",
+    "media": "/video-hikaye/mat632/s1.mp4",
+    "poster": "/video-hikaye/mat632/s1.jpg",
+    "duration": 108.4,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "Kesenler birbirine paralel değilse oluşan dörtgen hangisidir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Kare"
+        },
+        {
+         "key": "B",
+         "text": "Paralelkenar"
+        },
+        {
+         "key": "C",
+         "text": "Yamuk"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Yamuk",
+      "explain": "Yamuk. Yalnızca bir çift kenarı paralel.",
+      "at": 37.02,
+      "rewindTo": 23.0
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "Karşılıklı kenarları ikişer ikişer paralel olan dörtgen hangisidir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Yamuk"
+        },
+        {
+         "key": "B",
+         "text": "Üçgen"
+        },
+        {
+         "key": "C",
+         "text": "Paralelkenar"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Paralelkenar",
+      "explain": "Paralelkenar.",
+      "at": 55.75,
+      "rewindTo": 41.8
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "Karşısındaki kenar kaç metredir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "160 m"
+        },
+        {
+         "key": "B",
+         "text": "40 m"
+        },
+        {
+         "key": "C",
+         "text": "80 m"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "80 m",
+      "explain": "Seksen metre. Paralelkenarda karşılıklı kenarlar eşittir.",
+      "at": 70.55,
+      "rewindTo": 56.6
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "Yamukta kaç çift paralel kenar vardır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "1"
+        },
+        {
+         "key": "B",
+         "text": "2"
+        },
+        {
+         "key": "C",
+         "text": "0"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "1",
+      "explain": "Bir çift. Yamukta yalnızca bir çift kenar paralel.",
+      "at": 87.53,
+      "rewindTo": 73.5
+     }
+    ]
+   }
+  }
+ }
+}

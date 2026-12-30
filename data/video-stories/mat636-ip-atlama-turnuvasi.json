@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat636_ip_atlama_turnuvasi",
+ "outcomeCode": "MAT.6.2.2",
+ "gradeLevel": 6,
+ "tarz": "SINIF_MACERASI",
+ "title": "6-A: İp Atlama Turnuvası",
+ "summary": "İp atlama finalinde Zeynep ile Nehir karşılaşır. Atlayış sayıları ve çubuk dizileri sayı ve şekil örüntüleri olarak yorumlanır.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-30",
+  "not": "senaryolar onaylandı; \"bu şekilde bitirelim videoları ama maç videolarını ayır\""
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Kaan, Ela, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Arka plan görselleri ANUNEX için üretildi. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Başında ve sonunda ANUNEX TV tanıtımı vardır. Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "İp Atlama Turnuvası",
+    "media": "/video-hikaye/mat636/s1.mp4",
+    "poster": "/video-hikaye/mat636/s1.jpg",
+    "duration": 118.5,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "Bu örüntüye göre dördüncü dakikada kaç atlama yapar?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "31"
+        },
+        {
+         "key": "B",
+         "text": "35"
+        },
+        {
+         "key": "C",
+         "text": "40"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "35",
+      "explain": "Otuz beş. Her terime beş ekleniyor.",
+      "at": 35.84,
+      "rewindTo": 21.8
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "Bu örüntüde sonraki terim kaçtır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "36"
+        },
+        {
+         "key": "B",
+         "text": "30"
+        },
+        {
+         "key": "C",
+         "text": "48"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "48",
+      "explain": "Kırk sekiz. Her terim bir öncekinin iki katı.",
+      "at": 54.29,
+      "rewindTo": 40.3
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "Bu örüntüde beşinci adımda kaç çubuk vardır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "16"
+        },
+        {
+         "key": "B",
+         "text": "13"
+        },
+        {
+         "key": "C",
+         "text": "15"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "16",
+      "explain": "Her adımda üç çubuk ekleniyor. Dördüncü adım on üç, beşinci adım on altı.",
+      "at": 74.91,
+      "rewindTo": 60.9
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "Bu kurala göre altıncı dakikada kaç atlama yapar?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "30"
+        },
+        {
+         "key": "B",
+         "text": "45"
+        },
+        {
+         "key": "C",
+         "text": "35"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "45",
+      "explain": "Altının beş katı otuz, on beş fazlası kırk beş.",
+      "at": 95.04,
+      "rewindTo": 81.0
+     }
+    ]
+   }
+  }
+ }
+}

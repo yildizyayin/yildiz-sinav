@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat621_ormanda_define_avi",
+ "outcomeCode": "MAT.6.1.8",
+ "gradeLevel": 6,
+ "tarz": "SINIF_MACERASI",
+ "title": "6-A: Ormanda Define Avı",
+ "summary": "Doğa gezisinde Kaan’ın canlı yayınında bir define haritası çıkar. İpuçları kilometre, metre ve santimetreyle verilir; doğru birimi seçen defineyi bulur.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-30",
+  "not": "senaryolar onaylandı; \"bu şekilde bitirelim videoları ama maç videolarını ayır\""
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Kaan, Ela, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Arka plan görselleri ANUNEX için üretildi. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Başında ve sonunda ANUNEX TV tanıtımı vardır. Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Ormanda Define Avı",
+    "media": "/video-hikaye/mat621/s1.mp4",
+    "poster": "/video-hikaye/mat621/s1.jpg",
+    "duration": 126.8,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "Bir virgül iki kilometre kaç metredir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "120 m"
+        },
+        {
+         "key": "B",
+         "text": "1200 m"
+        },
+        {
+         "key": "C",
+         "text": "12 m"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "1200 m",
+      "explain": "Bir kilometre bin metre. Bir virgül iki kilometre bin iki yüz metre.",
+      "at": 35.5,
+      "rewindTo": 21.5
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "Üç yüz elli santimetre kaç metredir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "35 m"
+        },
+        {
+         "key": "B",
+         "text": "3,5 m"
+        },
+        {
+         "key": "C",
+         "text": "0,35 m"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "3,5 m",
+      "explain": "Yüz santimetre bir metre. Üç yüz elli santimetre üç virgül beş metre. İpi üç buçuk kez sereriz.",
+      "at": 59.62,
+      "rewindTo": 45.6
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "Küçük bir anahtarın uzunluğunu ölçmek için en uygun birim hangisidir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Santimetre"
+        },
+        {
+         "key": "B",
+         "text": "Kilometre"
+        },
+        {
+         "key": "C",
+         "text": "Metre"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Santimetre",
+      "explain": "Santimetre. Anahtar avucumun içine sığıyor. Tam altı santimetre!",
+      "at": 86.24,
+      "rewindTo": 72.2
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "Toplam kaç kilometre yürüdüler?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "20 km"
+        },
+        {
+         "key": "B",
+         "text": "2 km"
+        },
+        {
+         "key": "C",
+         "text": "0,2 km"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "2 km",
+      "explain": "İki bin metre, yani iki kilometre!",
+      "at": 105.68,
+      "rewindTo": 91.7
+     }
+    ]
+   }
+  }
+ }
+}

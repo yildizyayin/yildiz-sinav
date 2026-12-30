@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat616_muzede_bir_gun",
+ "outcomeCode": "MAT.6.1.5",
+ "gradeLevel": 6,
+ "tarz": "SINIF_MACERASI",
+ "title": "6-A: Müzede Bir Gün",
+ "summary": "Müze gezisinde Kaan’ın kamerası parlayan bir bloğa yaklaşır ve sınıf yapı blokları evrenine geçer. Geri dönmek için ondalık gösterimleri kesirlerle ve basamak değerleriyle çözerler.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-30",
+  "not": "senaryolar onaylandı; \"bu şekilde bitirelim videoları ama maç videolarını ayır\""
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Kaan, Ela, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Arka plan görselleri ANUNEX için üretildi. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Başında ve sonunda ANUNEX TV tanıtımı vardır. Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Müzede Bir Gün",
+    "media": "/video-hikaye/mat616/s1.mp4",
+    "poster": "/video-hikaye/mat616/s1.jpg",
+    "duration": 128.0,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "İki virgül kırk beşte dört rakamının basamak değeri nedir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "4"
+        },
+        {
+         "key": "B",
+         "text": "4/100 (0,04)"
+        },
+        {
+         "key": "C",
+         "text": "4/10 (0,4)"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "4/10 (0,4)",
+      "explain": "Onda dört. Virgülden sonraki ilk basamak onda birler basamağı.",
+      "at": 46.71,
+      "rewindTo": 32.7
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "Bir virgül üç hangi kesre eşittir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "13/100"
+        },
+        {
+         "key": "B",
+         "text": "13/10"
+        },
+        {
+         "key": "C",
+         "text": "1/3"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "13/10",
+      "explain": "Onda on üç. Bir tam ve onda üç.",
+      "at": 68.19,
+      "rewindTo": 54.2
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "Sıfır virgül beş ile sıfır virgül elli için hangisi doğrudur?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "0,5 büyüktür"
+        },
+        {
+         "key": "B",
+         "text": "0,50 büyüktür"
+        },
+        {
+         "key": "C",
+         "text": "Eşittir"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Eşittir",
+      "explain": "İkisi eşit. Onda beş, yüzde elliye eşittir. İkisine birden basalım!",
+      "at": 87.03,
+      "rewindTo": 73.0
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "On iki virgül yetmiş beş sayısında yedi rakamı hangi basamaktadır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Birler"
+        },
+        {
+         "key": "B",
+         "text": "Yüzde birler"
+        },
+        {
+         "key": "C",
+         "text": "Onda birler"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Onda birler",
+      "explain": "Onda birler basamağında. Değeri onda yedi.",
+      "at": 111.32,
+      "rewindTo": 97.3
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat613_kulup_secimi",
+ "outcomeCode": "MAT.6.1.3",
+ "gradeLevel": 6,
+ "tarz": "SINIF_MACERASI",
+ "title": "6-A: Kulüp Seçimi",
+ "summary": "Kulüp haftasında Kaan canlı yayın açar, Ela panoyu sunar. 6-A üyeleri eşit takımlara ayırmaya çalışırken asal ve bileşik sayıları, çarpan ağacını keşfeder.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-30",
+  "not": "senaryolar onaylandı; \"bu şekilde bitirelim videoları ama maç videolarını ayır\""
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Kaan, Ela, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Arka plan görselleri ANUNEX için üretildi. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Başında ve sonunda ANUNEX TV tanıtımı vardır. Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Kulüp Seçimi",
+    "media": "/video-hikaye/mat613/s1.mp4",
+    "poster": "/video-hikaye/mat613/s1.jpg",
+    "duration": 152.8,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "On üç asal sayı mıdır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Hayır"
+        },
+        {
+         "key": "B",
+         "text": "Bilinemez"
+        },
+        {
+         "key": "C",
+         "text": "Evet"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Evet",
+      "explain": "Evet. Bölenleri yalnızca bir ve on üç.",
+      "at": 62.34,
+      "rewindTo": 48.3
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "Şu sayılardan hangisi bileşik sayıdır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "7"
+        },
+        {
+         "key": "B",
+         "text": "15"
+        },
+        {
+         "key": "C",
+         "text": "11"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "15",
+      "explain": "On beş. Üç çarpı beş. Resim Kulübü beşerli üç takım olur.",
+      "at": 84.26,
+      "rewindTo": 70.3
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "On ikinin asal çarpanları hangileridir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "2 ve 3"
+        },
+        {
+         "key": "B",
+         "text": "2 ve 6"
+        },
+        {
+         "key": "C",
+         "text": "3 ve 4"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "2 ve 3",
+      "explain": "İki ve üç. Yani on iki eşittir iki çarpı iki çarpı üç.",
+      "at": 110.56,
+      "rewindTo": 96.6
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "Bir neden asal sayı değildir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Bütün sayıları böler"
+        },
+        {
+         "key": "B",
+         "text": "Tek böleni vardır"
+        },
+        {
+         "key": "C",
+         "text": "Çift sayıdır"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Tek böleni vardır",
+      "explain": "Asal sayıların tam iki farklı böleni vardır. Birin ise tek böleni var, o da kendisi.",
+      "at": 132.32,
+      "rewindTo": 118.3
+     }
+    ]
+   }
+  }
+ }
+}

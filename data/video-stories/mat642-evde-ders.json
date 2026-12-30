@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat642_evde_ders",
+ "outcomeCode": "MAT.6.4.2",
+ "gradeLevel": 6,
+ "tarz": "SINIF_MACERASI",
+ "title": "6-A: Evde Ders",
+ "summary": "Kaan ödevini evden canlı yayında çözer; Nibiru Hoca ekrandan kes-taşı yöntemini gösterir. Paralelkenarın ve üçgenin alanı dikdörtgenden çıkarılır.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-30",
+  "not": "senaryolar onaylandı; \"bu şekilde bitirelim videoları ama maç videolarını ayır\""
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Kaan, Ela, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Arka plan görselleri ANUNEX için üretildi. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Başında ve sonunda ANUNEX TV tanıtımı vardır. Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Evde Ders",
+    "media": "/video-hikaye/mat642/s1.mp4",
+    "poster": "/video-hikaye/mat642/s1.jpg",
+    "duration": 113.0,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "Tabanı sekiz santimetre, yüksekliği beş santimetre olan paralelkenarın alanı kaç santimetrekaredir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "13 cm²"
+        },
+        {
+         "key": "B",
+         "text": "40 cm²"
+        },
+        {
+         "key": "C",
+         "text": "26 cm²"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "40 cm²",
+      "explain": "Sekiz çarpı beş, kırk santimetrekare.",
+      "at": 38.62,
+      "rewindTo": 24.6
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "Tabanı altı santimetre, yüksekliği dört santimetre olan üçgenin alanı kaç santimetrekaredir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "10 cm²"
+        },
+        {
+         "key": "B",
+         "text": "12 cm²"
+        },
+        {
+         "key": "C",
+         "text": "24 cm²"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "12 cm²",
+      "explain": "Altı çarpı dört yirmi dört, yarısı on iki santimetrekare.",
+      "at": 61.7,
+      "rewindTo": 47.7
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "Pencerenin alanı kaç desimetrekaredir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "16 dm²"
+        },
+        {
+         "key": "B",
+         "text": "30 dm²"
+        },
+        {
+         "key": "C",
+         "text": "60 dm²"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "60 dm²",
+      "explain": "On çarpı altı, altmış desimetrekare.",
+      "at": 80.12,
+      "rewindTo": 66.1
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "Paralelkenarda yükseklik çizilirken hangi koşul sağlanmalıdır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Kenara eşit olmalı"
+        },
+        {
+         "key": "B",
+         "text": "Tabana paralel olmalı"
+        },
+        {
+         "key": "C",
+         "text": "Tabana dik olmalı"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Tabana dik olmalı",
+      "explain": "Gönyeyle tabana dik çizdim. Yükseklik tabana dik olmalı.",
+      "at": 94.38,
+      "rewindTo": 80.4
+     }
+    ]
+   }
+  }
+ }
+}

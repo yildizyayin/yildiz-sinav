@@ -1,0 +1,142 @@
+{
+ "id": "vstory_mat643_cicek_tarhlari",
+ "outcomeCode": "MAT.6.4.3",
+ "gradeLevel": 6,
+ "tarz": "SINIF_MACERASI",
+ "title": "6-A: Çiçek Tarhları",
+ "summary": "Bahçe kulübü üç çiçek tarhı yapar. Dikdörtgen, üçgen ve paralelkenar tarhların alanları ve gereken fide sayısı hesaplanır.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-30",
+  "not": "senaryolar onaylandı; \"bu şekilde bitirelim videoları ama maç videolarını ayır\""
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon; öğrenciler (Kaan, Ela, Bulut, Kenan ve sınıf arkadaşları), Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir. Arka plan görselleri ANUNEX için üretildi. Müzikler ANUNEX bestesidir. Seslendirme yapay zekâ sesidir (Gemini). Başında ve sonunda ANUNEX TV tanıtımı vardır. Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Çiçek Tarhları",
+    "media": "/video-hikaye/mat643/s1.mp4",
+    "poster": "/video-hikaye/mat643/s1.jpg",
+    "duration": 98.2,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "kind": "CHOICE",
+      "prompt": "Dikdörtgen tarhın alanı kaç metrekaredir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "8 m²"
+        },
+        {
+         "key": "B",
+         "text": "16 m²"
+        },
+        {
+         "key": "C",
+         "text": "12 m²"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "12 m²",
+      "explain": "Altı çarpı iki, on iki metrekare.",
+      "at": 29.51,
+      "rewindTo": 15.5
+     },
+     {
+      "id": "c2",
+      "kind": "CHOICE",
+      "prompt": "On iki metrekarelik tarha kaç fide gerekir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "12"
+        },
+        {
+         "key": "B",
+         "text": "60"
+        },
+        {
+         "key": "C",
+         "text": "17"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "60",
+      "explain": "On iki çarpı beş, altmış fide.",
+      "at": 43.95,
+      "rewindTo": 29.9
+     },
+     {
+      "id": "c3",
+      "kind": "CHOICE",
+      "prompt": "Üçgen tarhın alanı kaç metrekaredir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "6 m²"
+        },
+        {
+         "key": "B",
+         "text": "7 m²"
+        },
+        {
+         "key": "C",
+         "text": "12 m²"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "6 m²",
+      "explain": "Dört çarpı üç on iki, yarısı altı metrekare.",
+      "at": 59.6,
+      "rewindTo": 45.6
+     },
+     {
+      "id": "c4",
+      "kind": "CHOICE",
+      "prompt": "Üç tarhın toplam alanı kaç metrekaredir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "18 m²"
+        },
+        {
+         "key": "B",
+         "text": "28 m²"
+        },
+        {
+         "key": "C",
+         "text": "22 m²"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "28 m²",
+      "explain": "On iki, altı ve on. Toplam yirmi sekiz metrekare.",
+      "at": 77.01,
+      "rewindTo": 63.0
+     }
+    ]
+   }
+  }
+ }
+}
