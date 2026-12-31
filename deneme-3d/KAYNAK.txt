@@ -1,0 +1,1 @@
+cpp-3d-styles (MIT, Peter Gostev) #592 Chibi anime örneğinden uyarlandı. studio/atelier/nib/lens.hpp dosyaları orijinal depodan.
