@@ -163,7 +163,7 @@ add(C, '10 m’ye 6 m boyutlarındaki dikdörtgen bahçenin içinden, görseldek
 add(C, 'Tabanı 8 m, yüksekliği 6 m olan üçgen tarh ile kısa kenarı 4 m olan dikdörtgen tarhın alanları eşittir. Dikdörtgen tarhın uzun kenarı kaç metredir?', '6 m', ['12 m', '24 m', '8 m'],
     'Üçgenin alanı (8 × 6) ÷ 2 = 24 m². Dikdörtgen: 4 × ? = 24, uzun kenar 6 m.', 5, d_metin('Eşit alanlar', [('Üçgen: taban 8 m, yükseklik 6 m', GREEN), ('Dikdörtgen: kısa kenar 4 m', BLUE), ('Alanlar eşit → uzun kenar?', ORANGE)]), 'Üçgen ve dikdörtgen tarh bilgileri')
 add(C, 'Alanı 40 m² olan paralelkenar biçimli bir tarh, bir köşegeni boyunca iki üçgen tarha ayrılıyor. Üçgen tarhlardan birinin alanı kaç m²’dir?', '20 m²', ['40 m²', '10 m²', '80 m²'],
-    'Köşegen paralelkenarı eş iki üçgene ayırır. Her biri 40 ÷ 2 = 20 m².', 3, d_para('Köşegenle bölünmüş tarh', 0, 0, 'par', None, None, ((640, 250), 'Alan = 40 m²'), True), 'Paralelkenar tarh, alan 40 metrekare')
+    'Köşegen paralelkenarı eş iki üçgene ayırır. Her biri 40 ÷ 2 = 20 m².', 3, d_para('Köşegenle bölünmüş tarh', 0, 0, 'par', None, None, ((500, 520), 'Tarhın alanı = 40 m²'), True), 'Paralelkenar tarh, alan 40 metrekare')
 assert len(Q[C]) == 8
 
 # ---------- MAT.6.4.4 (8) π sayısı ----------
