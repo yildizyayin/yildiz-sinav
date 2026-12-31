@@ -151,24 +151,24 @@
    {
     "at": [
      0.5,
-     3.5
+     5.5
     ],
     "lines": [
      [
       "B",
-      "Koridordaki herkesin ağzını bantlayalım!"
+      "Koridordakilere bağırıp sussunlar diyelim, hem de çok yüksek sesle!"
      ]
     ]
    },
    {
     "at": [
-     4.1,
-     11.0
+     6.1,
+     13.1
     ],
     "lines": [
      [
       "E",
-      "Bulut, bu ne uygulanabilir ne de doğru. Çözüm herkese saygılı olmalı. Başka bir yol düşünelim."
+      "Bulut, bağırmak daha çok gürültü yapar, üstelik kimseye saygılı değil. Başka bir yol düşünelim."
      ]
     ]
    }
