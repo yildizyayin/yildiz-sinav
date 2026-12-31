@@ -1,0 +1,254 @@
+{
+ "story": "tur6-15",
+ "voices": {
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "H": {
+   "name": "Nehir",
+   "voice": "Aoede",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     8.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıttayız! Bugün bir uzay belgeselini inceleyeceğiz. Geçen yılki Ay’da zıplamak videosunu hatırlıyor musunuz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.2,
+     18.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Belgeselde anlatıcı düşüncelerini nasıl açıklıyor? Tanımlama mı, örnek mi, karşılaştırma mı, sayı mı? Birlikte işaretleyeceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.3,
+     23.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Ben de uzay kaskımı getirdim. Kartondan ama olsun."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.9
+    ],
+    "lines": [
+     [
+      "H",
+      "Uydu, bir gezegenin çevresinde dolanan gök cismidir. Ay, Dünya’nın tek doğal uydusudur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.5,
+     12.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir saniye, durduralım. Anlatıcı burada uydunun ne olduğunu söyledi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.2,
+     20.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Anlatıcı “Uydu, bir gezegenin çevresinde dolanan gök cismidir.” derken hangi yolu kullanmıştır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.6,
+     26.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Tanımlama. Bir kavramın ne olduğunu açıklıyor."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     8.9
+    ],
+    "lines": [
+     [
+      "H",
+      "Ay’da hava yoktur. Bu yüzden ses yayılmaz. Örneğin Ay’da yanınızdaki arkadaşınız bağırsa bile sesini duyamazsınız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.5,
+     14.8
+    ],
+    "lines": [
+     [
+      "B",
+      "Ay’da bağırmak bedava ama kimse duymuyor. Teneffüs için harika bir yer!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.4,
+     21.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Anlatıcı “Örneğin yanınızdaki arkadaşınız bağırsa bile…” derken hangi yolu kullanmıştır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.3,
+     28.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Örnekleme. Düşünceyi somut bir örnekle açıklıyor."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     8.3
+    ],
+    "lines": [
+     [
+      "H",
+      "Ay, Dünya’dan yaklaşık dört kat küçüktür. Dünya’ya uzaklığı yaklaşık üç yüz seksen dört bin kilometredir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.9,
+     16.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Burada hem karşılaştırma hem sayı var. Dünya ile Ay karşılaştırılıyor, bir de uzaklık sayıyla veriliyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.2,
+     23.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Anlatıcı uzaklığı “üç yüz seksen dört bin kilometre” diye verirken hangi yolu kullanmıştır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     26.3,
+     32.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Sayısal veri. Bilgiyi sayılarla destekliyor, böylece daha inandırıcı oluyor."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     7.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir belgesel düşüncelerini tanımlama, örnekleme, karşılaştırma ve sayısal veriyle geliştirir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.0,
+     15.2
+    ],
+    "lines": [
+     [
+      "B",
+      "Ben de bir örnek vereyim: Kuantum, Ay’dan dört kat daha tembel bir kedidir. Bu bir karşılaştırma!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.8,
+     21.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Sayısal veri de ekleyelim: Kuantum günde on altı saat uyuyor. Kayıt kapanıyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

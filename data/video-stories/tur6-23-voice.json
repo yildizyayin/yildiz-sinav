@@ -1,0 +1,252 @@
+{
+ "story": "tur6-23",
+ "voices": {
+  "S": {
+   "name": "Reklam sesi",
+   "voice": "Sadaltager",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     8.1
+    ],
+    "lines": [
+     [
+      "S",
+      "Süper Kalem! Bu kalemle yazan herkes sınavlardan yüz alır! Hem de hiç çalışmadan! Hemen kantinden alın!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.7,
+     13.2
+    ],
+    "lines": [
+     [
+      "A",
+      "Hiç çalışmadan yüz mü? Bu kalem benim hayatımı değiştirecek!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.2,
+     20.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Ali, bir saniye. Geçen yılki kantin reklamını hatırlıyor musun?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.1
+    ],
+    "lines": [
+     [
+      "A",
+      "Aldım! Süper Kalem elimde. Şimdi matematik sınavına hazırım, hiç çalışmadım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.7,
+     10.7
+    ],
+    "lines": [
+     [
+      "B",
+      "Ali, kalemin üstünde yazmayı unutma diye bir not var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.3,
+     15.2
+    ],
+    "lines": [
+     [
+      "A",
+      "Ne demek yazmayı unutma? Kalem kendisi yazmayacak mı?"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     7.3
+    ],
+    "lines": [
+     [
+      "E",
+      "Reklamı birlikte dinleyelim. Bu kalemle yazan herkes yüz alır, hem de hiç çalışmadan, diyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.9,
+     11.3
+    ],
+    "lines": [
+     [
+      "E",
+      "Bu reklamdaki iddia için hangisi söylenebilir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.7,
+     19.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Kanıtsız ve abartılı bir iddia. Bir kalemin sınav notunu belirlemesi mümkün değil."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     6.8
+    ],
+    "lines": [
+     [
+      "A",
+      "Sınav bitti. Kalem çok güzel yazdı ama cevapları ben bilmediğim için kâğıt boş kaldı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.4,
+     17.3
+    ],
+    "lines": [
+     [
+      "L",
+      "Ali, reklam sadece satmak için abartıyor. Bir reklamı dinlerken kanıt var mı diye sormalıyız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.9,
+     21.1
+    ],
+    "lines": [
+     [
+      "A",
+      "Kalemin suçu yok. Ben kaleme fazla güvendim."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     5.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir reklamı eleştirerek dinlerken kendimize hangi soruyu sormalıyız?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.9,
+     11.4
+    ],
+    "lines": [
+     [
+      "L",
+      "Bu iddianın kanıtı var mı? Gerçekten mümkün mü?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.0,
+     18.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Eleştirel dinlemek, her duyduğumuza hemen inanmamak demek. Önce düşün, sonra karar ver."
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.1,
+     25.6
+    ],
+    "lines": [
+     [
+      "A",
+      "Bundan sonra kalemle değil, çalışarak yüz alacağım. Ama kalemi atmıyorum, güzel yazıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     28.6,
+     33.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıt kapanıyor! Kuantum da Süper Mama reklamına inanmadı. Akıllı kedi."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

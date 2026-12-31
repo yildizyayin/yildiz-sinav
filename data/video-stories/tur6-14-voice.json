@@ -1,0 +1,254 @@
+{
+ "story": "tur6-14",
+ "voices": {
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "Y": {
+   "name": "Yazar Melis Ergin",
+   "voice": "Gacrux",
+   "style": ""
+  },
+  "X": {
+   "name": "Yazar Tolga Sarp",
+   "voice": "Orus",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     9.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıttayız! Bugün iki yazarın aynı konudaki söyleşisini yan yana analiz edeceğiz. Geçen yılki iki anlatımı hatırlıyor musunuz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.4,
+     17.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Konu: Çocuklar neden kitap okumalı? Önce Melis Ergin’i, sonra Tolga Sarp’ı dinleyeceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.6,
+     22.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Ben de ortak ve farklı noktaları yazmak için bir tablo çizdim."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     7.7
+    ],
+    "lines": [
+     [
+      "Y",
+      "Kitap okumak hayal gücümüzü geliştirir. Ben çocukken masal kitaplarıyla başka dünyalara giderdim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.3,
+     15.8
+    ],
+    "lines": [
+     [
+      "X",
+      "Kitap okumak hayal gücünü büyütür. Bir de kelime hazinemizi zenginleştirir, yeni kelimeler öğreniriz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.4,
+     20.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir saniye, durduralım. İki yazarın ortak düşüncesi nedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.1,
+     27.8
+    ],
+    "lines": [
+     [
+      "E",
+      "Kitap okumanın hayal gücünü geliştirdiği. İkisi de bunu söyledi."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.0
+    ],
+    "lines": [
+     [
+      "Y",
+      "Ben her akşam yatmadan önce okumayı öneririm. Sessiz bir saat en iyisidir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.6,
+     12.1
+    ],
+    "lines": [
+     [
+      "X",
+      "Bence saat önemli değil. Otobüste, parkta, nerede vakit bulursanız okuyun."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.7,
+     16.3
+    ],
+    "lines": [
+     [
+      "K",
+      "İki yazar okuma zamanı konusunda nasıl düşünüyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.7,
+     25.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Farklı düşünüyorlar. Melis Ergin akşamı öneriyor, Tolga Sarp her zaman okunabilir diyor."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     5.3
+    ],
+    "lines": [
+     [
+      "X",
+      "Ayrıca kelime hazinesi gelişen çocuk kendini daha iyi ifade eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.9,
+     11.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Tolga Sarp bir şey daha ekledi. Bu düşünce Melis Ergin’in konuşmasında var mıydı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.5,
+     16.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Hangi düşünceyi yalnızca Tolga Sarp dile getirmiştir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.8,
+     23.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Kelime hazinesinin gelişmesi. Melis Ergin bundan hiç söz etmedi."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     5.2
+    ],
+    "lines": [
+     [
+      "K",
+      "İki konuşmayı karşılaştırınca ortak ve farklı noktaları gördük."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.8,
+     12.3
+    ],
+    "lines": [
+     [
+      "E",
+      "Tablomuz hazır: Ortak nokta hayal gücü. Farklı noktalar okuma zamanı ve kelime hazinesi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.9,
+     19.3
+    ],
+    "lines": [
+     [
+      "K",
+      "Kuantum da bir kitabın üstünde uyuyor. Okumuyor ama kitapları seviyor. Kayıt kapanıyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

@@ -1,0 +1,264 @@
+{
+ "story": "tur6-06",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     7.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Okul radyosunda yeni köşemiz başlıyor: Deyim Köşesi! Geçen yılki deyim kazasını unutmadık, değil mi?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.5,
+     13.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Ben bu köşenin muhabiriyim. Deyimleri sokakta canlandıracağım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.7,
+     17.6
+    ],
+    "lines": [
+     [
+      "E",
+      "İlk deyimimiz göz atmak. Kaan, haydi göster bakalım."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     4.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıttayız! Göz atmak... Atıyorum! Hop, gözümü sepete attım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.9,
+     12.3
+    ],
+    "lines": [
+     [
+      "A",
+      "Kaan, gözünü sepete atamazsın. Gözün yerinde duruyor zaten!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.9,
+     19.9
+    ],
+    "lines": [
+     [
+      "L",
+      "Göz atmak, bir şeye kısaca bakmak demek. Mesela gazeteye göz atmak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.5,
+     25.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Yani gözlerimi bir yere fırlatmıyorum, sadece hızlıca bakıyorum."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     7.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Göz atmak, kelimelerin gerçek anlamıyla değil, mecaz anlamıyla kullanılıyor. Deyimler böyledir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.1,
+     13.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Dinleyicilerimize soralım: Göz atmak deyimi hangi anlamda kullanılır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.6,
+     19.8
+    ],
+    "lines": [
+     [
+      "A",
+      "Kısaca bakmak! Ben de sınavdan önce notlarıma göz attım."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     4.7
+    ],
+    "lines": [
+     [
+      "E",
+      "İkinci deyimimiz el ele vermek. Kaan, bu kez dikkatli ol."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.3,
+     10.4
+    ],
+    "lines": [
+     [
+      "K",
+      "El ele vermek... Ali, elini ver! Bak, el ele verdik, şimdi ne olacak?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.4,
+     18.8
+    ],
+    "lines": [
+     [
+      "B",
+      "Hiçbir şey olmayacak. Sadece el ele tutuşmuş iki kişi koridorda duruyor."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     8.6
+    ],
+    "lines": [
+     [
+      "O",
+      "El ele vermek, bir işi birlikte yapmak, yardımlaşmak demektir. Sınıfı birlikte toplarsak el ele vermiş oluruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.2,
+     14.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Son soru: Hangi cümlede el ele vermek deyimi doğru kullanılmıştır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.5,
+     21.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Sınıf el ele verip okul bahçesini temizledi. İşte doğru kullanım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.0,
+     27.6
+    ],
+    "lines": [
+     [
+      "A",
+      "Ben de sınıfı toplamak için el ele vermeye hazırım. Ama önce bir göz atayım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     30.2,
+     34.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıt kapanıyor! Kuantum da süpürgeye göz attı, sonra kaçtı."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

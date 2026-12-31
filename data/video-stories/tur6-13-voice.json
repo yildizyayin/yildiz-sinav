@@ -1,0 +1,288 @@
+{
+ "story": "tur6-13",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "R": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     7.8
+    ],
+    "lines": [
+     [
+      "E",
+      "Yıldızlar Yarışıyor’da bugün Ses Avcıları Ligi var! Geçen yılki ses avcılarını hatırlıyor musunuz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.4,
+     16.3
+    ],
+    "lines": [
+     [
+      "E",
+      "Kural şu: Duyduğunuz sesleri doğru gruba koyacaksınız. Doğa sesleri bir yana, insan yapımı sesler bir yana."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.9,
+     20.6
+    ],
+    "lines": [
+     [
+      "R",
+      "Hızımızla meşhuruz. Ses biter bitmez cevap bizden!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     4.9
+    ],
+    "lines": [
+     [
+      "E",
+      "İlk üç ses geliyor: kuş cıvıltısı, okul zili ve yağmur sesi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.5,
+     9.9
+    ],
+    "lines": [
+     [
+      "R",
+      "Hepsi doğa sesi! Kuş doğada, zil okulda ama okul da doğada!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.5,
+     18.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Mert, çok hızlıydın ama dikkatli değildin. Birinci soru: Bu seslerden hangisi insan yapımı bir sestir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.5,
+     25.1
+    ],
+    "lines": [
+     [
+      "L",
+      "Okul zili. Zili insanlar yaptı. Kuş ve yağmur doğanın sesleri."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     5.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Şimdi bilgi sınıflandıracağız. Nibiru Hoca’dan dört bilgi geliyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.0,
+     13.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Rüzgâr ağaçları hışırdatır. Dalgalar kıyıya vurur. Tren raylarda gıcırdar. Matkap duvarı deler."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.6,
+     18.6
+    ],
+    "lines": [
+     [
+      "E",
+      "İkinci soru: Bu dört sesi hangi ölçüte göre iki gruba ayırabiliriz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.0,
+     26.5
+    ],
+    "lines": [
+     [
+      "A",
+      "Sesin kaynağına göre. Rüzgâr ve dalga doğadan, tren ve matkap insan yapımı."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     5.4
+    ],
+    "lines": [
+     [
+      "D",
+      "Biz bu sefer acele etmeyeceğiz. Önce dinleyip sonra gruplayacağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.0,
+     13.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Üçüncü soru: Kedi miyavlaması, köpek havlaması ve korna sesi duydunuz. Hangisi bu grubun dışında kalır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.0,
+     20.3
+    ],
+    "lines": [
+     [
+      "R",
+      "Korna. Kedi ve köpek hayvan sesi, korna ise bir araç sesi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.9,
+     25.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Doğru! 6-B puan aldı. Bakın, dikkatli olunca hız da işe yarıyor."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     6.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Son soru! Sesleri ya da bilgileri sınıflandırmak dinleyiciye ne kazandırır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.0,
+     16.1
+    ],
+    "lines": [
+     [
+      "L",
+      "Benzer olanları bir araya getirip daha düzenli anlamayı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.7,
+     21.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Ses Avcıları Ligi’nin kazananı 6-A! Tebrikler Elif ve Ali!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.1,
+     28.1
+    ],
+    "lines": [
+     [
+      "R",
+      "Seneye hem hızlı hem dikkatli geleceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     28.7,
+     34.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Ben de evdeki sesleri gruplayacağım. Kuantum’un horlaması hangi gruba girer acaba?"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

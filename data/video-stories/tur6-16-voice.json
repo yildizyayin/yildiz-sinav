@@ -1,0 +1,247 @@
+{
+ "story": "tur6-16",
+ "voices": {
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "R": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     7.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıttayız! Yeni videom sadece on iki kez izlendi. On ikisini de ben izledim. Neden kimse izlemiyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.5,
+     15.4
+    ],
+    "lines": [
+     [
+      "A",
+      "Hadi birlikte izleyelim. Belki ben on üçüncü olurum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.0,
+     24.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Geçen yılki tanıtım videosu dersini hatırlıyorum. Ama bu video bambaşka bir sorun."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     4.4
+    ],
+    "lines": [
+     [
+      "A",
+      "Kaan, müzik çok yüksek. Ne dediğini hiç duyamıyorum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.0,
+     9.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Müzik güzel ama, değil mi? Konuşmam biraz arkada kalıyor sadece."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.3,
+     17.5
+    ],
+    "lines": [
+     [
+      "A",
+      "Bir de kış kampını anlatıyorsun ama ekranda yaz tatili fotoğrafları var. Ben denize mi gidiyorum?"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     8.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir videoda konuşma, müzik, görüntü ve yazı birlikte çalışmalı. Kaan’ın videosunda müzik konuşmayı bastırıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.2,
+     12.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Kaan’ın videosundaki en büyük sorun hangisidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.1,
+     20.8
+    ],
+    "lines": [
+     [
+      "L",
+      "Müzik konuşmayı bastırıyor. Bir de görüntüler anlatılan konuyla ilgili değil."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     6.4
+    ],
+    "lines": [
+     [
+      "R",
+      "Selam Şimşek ailesi! Benim vlogumda müzik konuşurken kısılıyor, altyazı da var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.0,
+     12.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Mert, itiraf ediyorum, senin vlogun benimkinden iyi. Ama sadece bu konuda."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.0,
+     22.0
+    ],
+    "lines": [
+     [
+      "R",
+      "Altyazı sayesinde sesi kapalı izleyenler de anlıyor. Görüntüler de anlattığım şeyi gösteriyor."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     3.8
+    ],
+    "lines": [
+     [
+      "E",
+      "Kaan videosunu düzeltmek için ne yapmalıdır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.2,
+     11.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Müziği kısacağım, altyazı ekleyeceğim, konuyla ilgili görüntüler koyacağım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.3,
+     17.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Yeni video yayında! Bakın, izlenme sayısı artıyor: on üç, on dört, yirmi!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.3,
+     21.3
+    ],
+    "lines": [
+     [
+      "A",
+      "On üçüncü izleyici benim. Söz vermiştim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.3,
+     29.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıt kapanıyor! Kuantum altyazılı videoyu çok sevdi, ekrana pati attı."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

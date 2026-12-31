@@ -1,0 +1,247 @@
+{
+ "story": "tur6-10",
+ "voices": {
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     6.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıttayız! Sabah kaydı. Bakın, koridorda sıra sıra ıslak ayak izleri var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.6,
+     11.6
+    ],
+    "lines": [
+     [
+      "A",
+      "Ayak izleri mi? Okula ıslak bir canavar girdi! Hepimiz tehlikedeyiz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.2,
+     20.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Sakin ol Ali. Kaydı okul radyosunda Ela ile birlikte dinleyelim."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     5.2
+    ],
+    "lines": [
+     [
+      "B",
+      "Günaydın! Ayakkabılarım vıcık vıcık oldu. Şemsiyemi de unuttum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.8,
+     8.4
+    ],
+    "lines": [
+     [
+      "A",
+      "Bulut, canavar seni de mi kovaladı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.0,
+     14.7
+    ],
+    "lines": [
+     [
+      "B",
+      "Hangi canavar? Ben sadece su birikintisine bastım."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     8.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Kayıtta neler duyuyoruz? Dışarıdan pıtır pıtır bir ses, kapıda silkelenen şemsiyeler, ıslak ayakkabılar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.8,
+     12.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Bu ipuçlarına göre bu sabah okulda ne olmuş olabilir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.1,
+     21.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Yağmur yağmış! Pıtırtı yağmur sesi, şemsiyeler ve ıslak ayakkabılar bunu gösteriyor."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     5.6
+    ],
+    "lines": [
+     [
+      "A",
+      "Peki ya Elif? Elif’in ayakkabıları kupkuru. O canavarı yenmiş olmalı!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.2,
+     14.5
+    ],
+    "lines": [
+     [
+      "L",
+      "Ben çizmelerimi giydim, okulda da terliğe geçtim. Çizmelerim kapının yanında duruyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.1,
+     21.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir saniye, geri saralım. Kayıtta Elif’in elinde bir poşet var, içinde terlik görünüyor."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     4.8
+    ],
+    "lines": [
+     [
+      "E",
+      "Kayıttaki ipuçlarına göre Elif’in ayakkabıları neden kuru?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.2,
+     13.3
+    ],
+    "lines": [
+     [
+      "K",
+      "Yağmurda çizme giymiş, okulda da terliğe geçmiş. Poşetteki terlik bunu gösteriyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.9,
+     18.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Söylenmeyeni ipuçlarından çıkardık. Buna çıkarım yapmak diyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.2,
+     24.8
+    ],
+    "lines": [
+     [
+      "A",
+      "Canavar yokmuş yani. Ama ben yine de yarın çizme giyeceğim. Canavara karşı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     27.8,
+     33.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıt kapanıyor! Kuantum’un patileri de ıslak, o da su birikintisine basmış."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

@@ -1,0 +1,348 @@
+{
+ "story": "tur6-17",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "H": {
+   "name": "Nehir",
+   "voice": "Aoede",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     9.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Okul radyosunda radyo tiyatrosu saati! Bugünkü hikâye: Ağaç Diken Çocuk. Geçen yılki ağaç diken dedeyi hatırlıyor musunuz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.1,
+     19.5
+    ],
+    "lines": [
+     [
+      "H",
+      "Deniz adında bir çocuk her sabah okula giderken boş arsanın önünden geçerdi. Bir gün arsaya bir fidan dikti ve her gün suladı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.1,
+     27.8
+    ],
+    "lines": [
+     [
+      "H",
+      "Arkadaşları ona güldü. Bu arsa hep boş kalacak, dediler. Deniz cevap vermedi, sadece sulamaya devam etti."
+     ]
+    ]
+   },
+   {
+    "at": [
+     28.4,
+     35.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Deniz’in arkadaşları gülünce cevap vermeyip sulamaya devam etmesi onun hakkında neyi gösterir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     37.8,
+     42.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Kararlı ve sabırlı olduğunu. Başkaları ne derse desin vazgeçmiyor."
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0.5,
+     4.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Bence Deniz sulamaya devam eder. Çünkü kararlı bir çocuk."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.3,
+     12.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Davranışlarından yola çıkarak güzel bir yorum yaptın. Hikâyenin bu kısmı sana göre böyle sürüyor."
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0.5,
+     3.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Bence Deniz kızar ve fidanı söker."
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.6,
+     12.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Ali, Deniz hiç kızmadı, cevap bile vermedi. Davranışları onun sabırlı olduğunu gösteriyor. Yorumumuzu buna göre yapalım."
+     ]
+    ]
+   }
+  ],
+  "s2c": [
+   {
+    "at": [
+     0.5,
+     4.4
+    ],
+    "lines": [
+     [
+      "B",
+      "Bence Deniz arkadaşlarıyla tartışır, kim haklı diye."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.0,
+     13.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Bulut, Deniz sessizce sulamaya devam etti. Tartışan biri gibi davranmıyor. Yorumumuzu davranışlarına dayandıralım."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     7.5
+    ],
+    "lines": [
+     [
+      "H",
+      "Aylar geçti. Fidan büyüdü ve ilk çiçeklerini açtı. Bir sabah Deniz arsada iki fidan daha gördü."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.1,
+     14.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Tam da en heyecanlı yerinde elektrik kesildi! Hikâyenin sonunu biz yorumlayacağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.8,
+     17.8
+    ],
+    "lines": [
+     [
+      "K",
+      "İki fidan daha... Onları kim dikti acaba?"
+     ]
+    ]
+   }
+  ],
+  "s4a": [
+   {
+    "at": [
+     0.5,
+     7.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Ona gülen arkadaşları dikti! Deniz’in sabrını görünce onlar da ağaç dikmeye karar verdi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.6,
+     13.5
+    ],
+    "lines": [
+     [
+      "H",
+      "Arsada bir küçük koru oluştu. Deniz ve arkadaşları her sabah birlikte suladılar."
+     ]
+    ]
+   }
+  ],
+  "s4b": [
+   {
+    "at": [
+     0.5,
+     3.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Fidanlar kendi kendine çıktı, sihirli arsa!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.3,
+     11.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Hikâyede sihirden hiç söz edilmedi. Karakterlerin davranışlarından yola çıkalım. Kim değişmiş olabilir?"
+     ]
+    ]
+   }
+  ],
+  "s4c": [
+   {
+    "at": [
+     0.5,
+     4.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Deniz geceleri gizlice gelip kendi dikti, unuttu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.7,
+     11.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Deniz sabah iki fidanı görüp şaşırıyor. Kendi dikseydi şaşırmazdı. İpuçlarına bakalım."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     7.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Elektrik geldi! Gerçek sonu dinleyelim: İki fidanı, bir zamanlar ona gülen arkadaşları dikmişti."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.2,
+     13.8
+    ],
+    "lines": [
+     [
+      "E",
+      "Arkadaşlarının sonunda fidan dikmesi bu hikâyenin hangi mesajını destekler?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.2,
+     20.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Sabırlı ve kararlı davranışlar başkalarına da örnek olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.0,
+     27.8
+    ],
+    "lines": [
+     [
+      "A",
+      "Ben de okulun bahçesine bir fidan dikeceğim. Bana gülerseniz cevap vermeyeceğim, söyleyeyim."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "d1": [
+   "E",
+   "Deniz’in davranışlarına göre hikâye nasıl devam eder?"
+  ],
+  "d2": [
+   "E",
+   "Arsadaki iki yeni fidanı kim dikmiş olabilir?"
+  ]
+ }
+}

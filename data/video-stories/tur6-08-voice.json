@@ -1,0 +1,249 @@
+{
+ "story": "tur6-08",
+ "voices": {
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "H": {
+   "name": "Nehir",
+   "voice": "Aoede",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     9.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıttayız! Cumhuriyet Bayramı haftasından herkese merhaba. Geçen yıl başlıktan tahmin oyununu oynamıştık, hatırlıyor musunuz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.4,
+     17.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Bugün bir belgeseli izlemeden önce sadece başlığına ve kapağına bakıp içeriğini tahmin edeceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.1,
+     21.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Ben de tahminlerimi yazmak için defterimi getirdim."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Belgeselin adı: Denizin Altındaki Orman. Durun, deniz altında orman mı olur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.7,
+     13.3
+    ],
+    "lines": [
+     [
+      "E",
+      "Başlıkta hem deniz hem orman var. Belki denizin dibinde ağaç gibi uzayan bitkiler vardır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.9,
+     18.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Sadece başlığa göre bu belgesel en çok neyi anlatıyor olabilir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.0,
+     26.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Deniz altında yaşayan bitkileri. Başlık bize konunun ipucunu veriyor."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     8.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Şimdi kapağa yakından bakalım. Uzun, yeşil şeritler yukarı doğru uzanıyor, aralarında balıklar yüzüyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.7,
+     15.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Balıklar şeritlerin arasında saklanıyor gibi. Belki bu bitkiler balıklara ev oluyordur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.8,
+     19.3
+    ],
+    "lines": [
+     [
+      "K",
+      "Kapaktaki görsele göre hangi tahmin en uygundur?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.7,
+     28.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Uzun deniz bitkileri balıklara yuva oluyor. Görseldeki ayrıntılar bunu düşündürüyor."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     9.5
+    ],
+    "lines": [
+     [
+      "H",
+      "Bazı deniz yosunları otuz metreye kadar uzar. Bu uzun yosunlar birlikte bir orman oluşturur ve yüzlerce canlıya yuva olur."
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.1,
+     15.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir saniye, durduralım. Tahminlerimizi belgeselle karşılaştıralım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.6,
+     20.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Belgeseli izledikten sonra tahminlerimiz için hangisi söylenebilir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.0,
+     30.3
+    ],
+    "lines": [
+     [
+      "E",
+      "Tahminimiz doğru çıktı. Ama bitkilerin yosun olduğunu ve otuz metre uzadığını belgeselden öğrendik."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     6.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Başlık ve kapak bize ipucu verdi. Tahmin yaptık, sonra izleyip kontrol ettik."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.8,
+     11.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Tahmin yapmak dikkatimizi açtı. Belgeseli daha meraklı izledik."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.1,
+     18.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Kuantum da kapağa bakıp tahmin yaptı: Bu belgeselde bol balık var. Kayıt kapanıyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

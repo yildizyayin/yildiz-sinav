@@ -1,0 +1,247 @@
+{
+ "story": "tur6-18",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     7.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Okul radyosundan haber bülteni! Yarın okulumuzda sabah dokuzdan öğlene kadar su kesintisi olacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.3,
+     16.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Kesintinin nedeni, okulun eski su borularının yenileriyle değiştirilmesi. Bu yüzden lavabolardan su akmayacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.0,
+     21.6
+    ],
+    "lines": [
+     [
+      "A",
+      "Ne? Su kesilecek mi? Kim yaptı bunu? Lavabolar mı kesti suyu?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     5.5
+    ],
+    "lines": [
+     [
+      "A",
+      "Arkadaşlar, büyük haber! Lavabolar bozulduğu için borular değişiyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.1,
+     11.4
+    ],
+    "lines": [
+     [
+      "L",
+      "Ali, tam tersi. Borular değiştirileceği için lavabolardan su akmayacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.0,
+     17.8
+    ],
+    "lines": [
+     [
+      "A",
+      "Lavabo, boru, su... Hepsi aynı aileden zaten. Hangisi önce geldi, fark eder mi?"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Haberi yeniden dinleyelim. Bir olayın neden olduğunu ve sonucunu ayırmak çok önemli."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.3,
+     10.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Haberde su kesintisinin nedeni nedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.5,
+     16.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Eski su borularının yenileriyle değiştirilmesi. Neden bu."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     7.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir de sonuçlara bakalım. Lavabolardan su akmayacak. Bir de kantin o saatlerde çay yapamayacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.1,
+     12.7
+    ],
+    "lines": [
+     [
+      "B",
+      "Kantin çay yapamazsa ben de yapamam. Benim gücüm çaydan gelir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.3,
+     20.4
+    ],
+    "lines": [
+     [
+      "A",
+      "Bulut, sen çay içmiyorsun ki. Sen sadece kantinin önünde duruyorsun."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     4.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Haberde su kesintisinin sonucu olarak hangisi söylenmiştir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.3,
+     11.1
+    ],
+    "lines": [
+     [
+      "L",
+      "Lavabolardan su akmayacak ve kantin çay yapamayacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.7,
+     19.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Neden, olaya yol açandır. Sonuç, olayın ardından gelendir. Haberleri böyle dinleyince yanlış aktarmayız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.0,
+     27.1
+    ],
+    "lines": [
+     [
+      "A",
+      "Anladım. Ben de yarın suyumu evden getireceğim. Neden: su kesintisi. Sonuç: çantam ağırlaşacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     30.1,
+     35.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıt kapanıyor! Kuantum su kabını şimdiden doldurdu. O da haberi dinlemiş."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

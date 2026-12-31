@@ -1,0 +1,237 @@
+{
+ "story": "tur6-20",
+ "voices": {
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     9.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıttayız! Felaket! Bahar şenliği vlogumun parçaları karıştı. Geçen yılki kayıp defter gibi, her şey birbirine girdi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.8,
+     14.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Elimde üç parça var. Birlikte dinleyip doğru sıraya koyacağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.0,
+     19.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Ben de parçalara bir, iki, üç diye etiket hazırladım."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Birinci parça: Şenlik bitti, herkes yorgun ama mutlu. Gelecek yıl yine buradayız!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.1,
+     14.0
+    ],
+    "lines": [
+     [
+      "K",
+      "İkinci parça: Merhaba arkadaşlar! Bugün okulumuzun bahar şenliğindeyiz. Sizi de gezdireceğim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.6,
+     17.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Hangi parça vlogun giriş bölümüdür?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.6,
+     24.9
+    ],
+    "lines": [
+     [
+      "E",
+      "İkinci parça. Merhaba diyor, nerede olduğunu ve ne yapacağını anlatıyor."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     9.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Üçüncü parça: Önce resim standına gittik, sonra halat çekme yarışını izledik. Ali halatı bıraktı, herkes yere düştü!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.7,
+     14.2
+    ],
+    "lines": [
+     [
+      "A",
+      "Halatı bırakmadım, halat beni bıraktı. Kayıtlara öyle geçsin."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.8,
+     17.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Üçüncü parça vlogun hangi bölümüdür?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.9,
+     26.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Gelişme bölümü. Olaylar sırayla anlatılıyor, şenlikte neler yaşandığını öğreniyoruz."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     5.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Şimdi birinci parçaya bakalım: Şenlik bitti, herkes yorgun ama mutlu."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.2,
+     8.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Parçaların doğru sırası hangisidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.2,
+     16.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Önce giriş, sonra gelişme, en son sonuç. İkinci, üçüncü, birinci parça."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     7.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Vlogu yeniden kurguladım. Giriş merak uyandırıyor, gelişme olayları anlatıyor, sonuç toparlıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.2,
+     13.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir metnin bölümlerini tanırsak karışık parçaları bile sıraya koyabiliriz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.3,
+     20.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Kuantum da vlogun sonunda göründü. Halatın üstünde uyuyordu. Kayıt kapanıyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

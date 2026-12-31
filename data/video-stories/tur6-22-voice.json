@@ -1,0 +1,293 @@
+{
+ "story": "tur6-22",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "R": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
+  },
+  "T": {
+   "name": "Mete",
+   "voice": "Iapetus",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "C": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     8.3
+    ],
+    "lines": [
+     [
+      "E",
+      "Yıldızlar Yarışıyor bu kez teknoloji fuarında! Geçen yıl nasıl dinlediğimizi konuşmuştuk. Bu yıl jüriyiz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.9,
+     14.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Üç sunum dinleyeceğiz. Ölçütlerimiz: anlaşılırlık, süreye uyma ve kanıt kullanma."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.5,
+     20.2
+    ],
+    "lines": [
+     [
+      "R",
+      "Jürilik bana çok yakışır. Ben her şeye on veririm, çok cömerdim."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     8.6
+    ],
+    "lines": [
+     [
+      "T",
+      "Benim projem güneşle çalışan lamba. Gündüz güneşten enerji depolar, gece ışık verir. Denemede altı saat yandı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.2,
+     14.8
+    ],
+    "lines": [
+     [
+      "E",
+      "Mete iki dakikalık sürede bitirdi, açık anlattı ve deneme sonucunu söyledi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.4,
+     20.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Birinci soru: Mete’nin sunumu “kanıt kullanma” ölçütünü karşılıyor mu?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.0,
+     28.8
+    ],
+    "lines": [
+     [
+      "L",
+      "Evet. Lambanın denemede altı saat yandığını söyleyerek düşüncesini destekledi."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     7.0
+    ],
+    "lines": [
+     [
+      "C",
+      "Benim projem akıllı saksı. Çok güzel, çok harika, herkes bayılacak, inanılmaz bir şey..."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.6,
+     12.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Can, süren doldu. Ama saksının ne yaptığını hâlâ söylemedin."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.7,
+     16.6
+    ],
+    "lines": [
+     [
+      "E",
+      "İkinci soru: Can’ın sunumu hangi ölçütü karşılamıyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.0,
+     25.2
+    ],
+    "lines": [
+     [
+      "D",
+      "Anlaşılırlık ve süreye uyma. Projesinin ne işe yaradığını anlatmadan süreyi bitirdi."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     7.3
+    ],
+    "lines": [
+     [
+      "Z",
+      "Benim projem yağmur suyu toplayan çatı. Çatıdan inen su bir depoda birikir ve bahçeyi sular."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.9,
+     12.5
+    ],
+    "lines": [
+     [
+      "R",
+      "Güzel ama kanıt yok gibi. Kaç litre su toplandığını söylemedi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.1,
+     17.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Üçüncü soru: Zeynep sunumunu güçlendirmek için ne eklemelidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.1,
+     25.4
+    ],
+    "lines": [
+     [
+      "Z",
+      "Bir haftada kaç litre su toplandığını ölçüp söylemeliyim. Haklısın Mert."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     5.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Son soru! Bir sunumu değerlendirirken jüri neye dayanmalıdır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.4,
+     12.1
+    ],
+    "lines": [
+     [
+      "D",
+      "Önceden belirlenmiş ölçütlere. Sunumu kim yaptığına göre değil."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.7,
+     19.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Ve jürilik yarışmasının kazananı ölçütlere en iyi bağlı kalan 6-B! Tebrikler Mert ve Defne!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.5,
+     27.3
+    ],
+    "lines": [
+     [
+      "R",
+      "Gördünüz mü? Herkese on vermedim, ölçütlere baktım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     27.9,
+     32.4
+    ],
+    "lines": [
+     [
+      "C",
+      "Gelecek yıl saksımın ne yaptığını en başta söyleyeceğim. Söz!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

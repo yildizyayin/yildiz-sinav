@@ -1,0 +1,350 @@
+{
+ "story": "tur6-07",
+ "voices": {
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "H": {
+   "name": "Nehir",
+   "voice": "Aoede",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     9.6
+    ],
+    "lines": [
+     [
+      "N",
+      "Laboratuvarıma hoş geldiniz! Bugün dinleme deneyi yapacağız. Geçen yıl nasıl dinlediğimizi konuşmuştuk, hatırlıyor musunuz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.2,
+     18.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Kaan bir kayıt dinleyecek. Dinlerken ne yaptığını kendisi değerlendirecek. Buna öz değerlendirme diyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.6,
+     23.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Kulaklığım hazır. Ama telefonum durmadan titriyor, bildirimler geliyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.4,
+     31.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Dinlemeye başlamadan önce kendine hangi soruyu sorarsan dinlemeni daha iyi değerlendirirsin?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     33.7,
+     38.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Bu kaydı neden dinliyorum, amacım ne? Önce amacımı belirlemeliyim."
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0.5,
+     3.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Bildirimleri kapattım. Şimdi sadece kayıt var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.5,
+     10.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Harika! Dikkatini dağıtan şeyi fark ettin ve önlem aldın. Deney ekranı yeşil yanıyor."
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0.5,
+     6.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Bildirimlere bakarken kaydın yarısı geçti. Şimdi hiçbir şey hatırlamıyorum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.7,
+     14.5
+    ],
+    "lines": [
+     [
+      "N",
+      "Ekran kırmızı yandı. Dikkatin dağıldığında bunu fark etmek ve önlem almak gerekir. Bildirimleri kapatalım."
+     ]
+    ]
+   }
+  ],
+  "s2c": [
+   {
+    "at": [
+     0.5,
+     6.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Sesi sonuna kadar açtım, bildirimleri bastırırım diye düşündüm. Ama kulaklarım çınladı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.5,
+     14.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Sesi açmak dikkati toplamaz. Asıl sorun bildirimler. Onları kapatıp yeniden başlayalım."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.6
+    ],
+    "lines": [
+     [
+      "H",
+      "Arılar çiçeklerden nektar toplar. Kovana dönünce bunu bal yapmak için kullanırlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.2,
+     12.7
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir saniye... Bir yeri kaçırdım galiba. Arılar kovana dönünce ne yapıyordu?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.3,
+     17.8
+    ],
+    "lines": [
+     [
+      "N",
+      "Bir yeri kaçırdığını fark etmen çok iyi. Şimdi seçim zamanı."
+     ]
+    ]
+   }
+  ],
+  "s4a": [
+   {
+    "at": [
+     0.5,
+     8.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Kaydı biraz geri sardım ve kaçırdığım yeri yeniden dinledim. Nektarı bal yapmak için kullanıyorlarmış."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.7,
+     13.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Doğru strateji! Kaçırdığını fark ettin ve geri dönüp dinledin."
+     ]
+    ]
+   }
+  ],
+  "s4b": [
+   {
+    "at": [
+     0.5,
+     4.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Kaçırdığım yeri tahmin edip yazdım: Arılar kovanda uyuyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.4,
+     12.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Tahmin bazen yanıltır. Arılar kovanda bal yapıyor. Emin değilsen geri sarıp dinlemelisin."
+     ]
+    ]
+   }
+  ],
+  "s4c": [
+   {
+    "at": [
+     0.5,
+     6.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Kaçırdığım yeri boş verdim, devam ettim. Ama sonra soruların yarısını cevaplayamadım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.4,
+     13.0
+    ],
+    "lines": [
+     [
+      "N",
+      "Önemli bir yeri kaçırınca geri dönmek gerekir. Haydi, geri sarıp dinleyelim."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     4.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Deney bitti. Şimdi Kaan dinleme karnesini dolduracak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.0,
+     13.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Amacımı belirledim, bildirimleri kapattım, kaçırdığım yeri geri sarıp dinledim. Ama başta dikkatim dağılmıştı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.8,
+     18.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Kaan bir sonraki dinlemede hangi davranışını geliştirmelidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.7,
+     26.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Dinlemeye başlamadan bildirimleri kapatmayı. Böylece baştan dikkatim dağılmaz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     27.1,
+     34.3
+    ],
+    "lines": [
+     [
+      "N",
+      "Kendi dinlemeni değerlendirmek, daha iyi dinlemenin ilk adımıdır. Kuantum bile kulaklarını dikti!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "d1": [
+   "N",
+   "Telefonun titriyor, bildirimler geliyor. Kaan dinlemeye başlamadan ne yapmalı?"
+  ],
+  "d2": [
+   "N",
+   "Kaan bir yeri kaçırdı. Ne yapmalı?"
+  ]
+ }
+}

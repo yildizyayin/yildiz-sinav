@@ -1,0 +1,365 @@
+{
+ "story": "tur6-24",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "C": {
+   "name": "Can",
+   "voice": "Umbriel",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     4.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Okul radyosuna bir şikâyet mesajı geldi. Dinleyelim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.0,
+     17.3
+    ],
+    "lines": [
+     [
+      "C",
+      "Merhaba, ben Can. Teneffüste kütüphanede ders çalışmak istiyorum ama çok gürültü var. Koridordan gelen sesler içeri doluyor, bazı arkadaşlar da yüksek sesle konuşuyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.9,
+     21.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Can’ın mesajında dile getirilen asıl sorun nedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.0,
+     28.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Kütüphanede ders çalışılamayacak kadar gürültü olması."
+     ]
+    ]
+   },
+   {
+    "at": [
+     28.6,
+     36.3
+    ],
+    "lines": [
+     [
+      "E",
+      "Sorunun iki nedeni var: koridordan gelen sesler ve yüksek sesle konuşanlar. Önce birinciye çözüm bulalım."
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0.5,
+     6.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Kütüphanenin kapısını kapalı tutalım ve kapıya “Lütfen kapıyı kapatın” yazısı asalım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.4,
+     14.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Güzel çözüm! Sorunun nedenine yönelik ve uygulanabilir. Koridor sesi artık içeri girmiyor."
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0.5,
+     5.2
+    ],
+    "lines": [
+     [
+      "A",
+      "Kütüphaneyi tamamen kapatalım, kimse girmesin. Gürültü de olmaz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.8,
+     12.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Ali, gürültü biter ama Can da çalışamaz. Çözüm, sorunu çözerken yeni bir sorun yaratmamalı."
+     ]
+    ]
+   }
+  ],
+  "s2c": [
+   {
+    "at": [
+     0.5,
+     3.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Koridordaki herkesin ağzını bantlayalım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.1,
+     11.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Bulut, bu ne uygulanabilir ne de doğru. Çözüm herkese saygılı olmalı. Başka bir yol düşünelim."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Kapı kapalı, koridor sesi kesildi. Ama içeride hâlâ yüksek sesle konuşanlar var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.0,
+     13.3
+    ],
+    "lines": [
+     [
+      "C",
+      "Arkadaşlarım konuşmak istiyor, ben de çalışmak istiyorum. İkimiz de haklıyız aslında."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.9,
+     16.4
+    ],
+    "lines": [
+     [
+      "E",
+      "İkinci soruna çözüm seçme zamanı."
+     ]
+    ]
+   }
+  ],
+  "s4a": [
+   {
+    "at": [
+     0.5,
+     8.0
+    ],
+    "lines": [
+     [
+      "L",
+      "Kütüphanenin bir köşesini sessiz çalışma alanı yapalım. Konuşmak isteyenler diğer köşede fısıldaşsın."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.6,
+     16.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Harika! Herkesin ihtiyacını gözeten bir çözüm. Can rahatça çalışıyor, arkadaşları da sohbet edebiliyor."
+     ]
+    ]
+   }
+  ],
+  "s4b": [
+   {
+    "at": [
+     0.5,
+     2.9
+    ],
+    "lines": [
+     [
+      "A",
+      "Konuşanları kütüphaneden atalım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     3.5,
+     10.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Ali, onlar da kütüphaneyi kullanmak istiyor. Herkesin ihtiyacını gözeten bir çözüm bulalım."
+     ]
+    ]
+   }
+  ],
+  "s4c": [
+   {
+    "at": [
+     0.5,
+     3.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Can kulaklarını tıkasın, sorun çözülsün."
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.1,
+     10.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Sorunun yükünü sadece Can’a bırakmak adil değil. Hepimizin katıldığı bir çözüm arayalım."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     4.9
+    ],
+    "lines": [
+     [
+      "C",
+      "Teşekkürler 6-A! Artık kütüphanede rahatça çalışabiliyorum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.5,
+     10.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir sorunu dinledik, nedenlerini bulduk ve uygulanabilir çözümler seçtik."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.5,
+     14.9
+    ],
+    "lines": [
+     [
+      "E",
+      "İyi bir çözüm önerisinde hangisi bulunmalıdır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.3,
+     22.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Sorunun nedenine yönelik, uygulanabilir ve herkese saygılı olmalı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.8,
+     29.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Ben de sessiz köşenin bekçisi olacağım. Ama bekçi olarak sessizce bekleyeceğim, söz."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "d1": [
+   "E",
+   "Koridordan gelen gürültü için hangi çözüm en uygun?"
+  ],
+  "d2": [
+   "E",
+   "İçerideki yüksek sesle konuşma için hangi çözüm en uygun?"
+  ]
+ }
+}

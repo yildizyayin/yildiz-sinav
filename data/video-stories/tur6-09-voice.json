@@ -1,0 +1,247 @@
+{
+ "story": "tur6-09",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     7.3
+    ],
+    "lines": [
+     [
+      "E",
+      "Kulüp haftası başladı ama bir sorun var. Afişlerin yazıları basılmamış, sadece resimler var!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.9,
+     15.1
+    ],
+    "lines": [
+     [
+      "A",
+      "Hiç sorun değil. Ben resimlere bakıp her şeyi anlarım. Geçen yıl tanıtım videosunu ben çözmüştüm."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.7,
+     20.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıttayız! Ali afiş dedektifi oldu. Bakalım neler çıkacak."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     5.5
+    ],
+    "lines": [
+     [
+      "A",
+      "Birinci afiş: Bir at ve kareli bir tahta. Bu kesin at binme kulübü!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.1,
+     13.1
+    ],
+    "lines": [
+     [
+      "L",
+      "Ali, at kareli tahtanın üstünde duruyor. Yanında da kale ve şah var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.7,
+     17.5
+    ],
+    "lines": [
+     [
+      "A",
+      "Atlar kalede yaşıyor, demek ki bu bir tarih kulübü!"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Görsellere dikkatle bakalım. Kareli tahta, at, kale ve şah birlikte neyi anlatıyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.2,
+     12.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Birinci afişteki görsellere göre bu afiş hangi kulübü duyuruyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.4,
+     17.6
+    ],
+    "lines": [
+     [
+      "L",
+      "Satranç kulübünü. Bu taşlar satranç taşları."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     5.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Tamam, ikinci afiş benim. Bir fırça, renk paleti ve boş bir tuval var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.3,
+     10.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Boyacı kulübü mü? Okulun duvarlarını mı boyayacağız?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.7,
+     16.4
+    ],
+    "lines": [
+     [
+      "A",
+      "Yok yok, fırça var, demek ki diş fırçalama kulübü!"
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     6.9
+    ],
+    "lines": [
+     [
+      "E",
+      "İkinci afişte fırça, renk paleti ve tuval birlikte duruyor. Bu üç görsel ne anlatıyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.3,
+     13.6
+    ],
+    "lines": [
+     [
+      "L",
+      "Resim kulübünü. Paletteki renkler ve tuval bunu gösteriyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.2,
+     19.8
+    ],
+    "lines": [
+     [
+      "E",
+      "Görseller de konuşur. Ayrıntılara birlikte bakınca afişin mesajını anlarız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.4,
+     25.4
+    ],
+    "lines": [
+     [
+      "A",
+      "O zaman ben resim kulübüne yazılıyorum. İlk resmim de bir at olacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     28.4,
+     33.5
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıt kapanıyor! Kuantum satranç tahtasının üstünde uyuyor, şah mat!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

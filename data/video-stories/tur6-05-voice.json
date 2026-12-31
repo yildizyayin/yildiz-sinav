@@ -1,0 +1,283 @@
+{
+ "story": "tur6-05",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  },
+  "R": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     8.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Yıldızlar Yarışıyor’a hoş geldiniz! Geçen yıl anahtar kelime avını hatırlıyor musunuz? Av yeniden başlıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.0,
+     15.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Bugün 6-A’da Bulut ve Elif, 6-B’de Mert ve Defne yarışıyor. Elif önce kısa bir sunum yapacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.5,
+     20.4
+    ],
+    "lines": [
+     [
+      "B",
+      "Ben zile basmaya hazırım. Parmaklarımı ısıttım bile!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.7
+    ],
+    "lines": [
+     [
+      "L",
+      "Kelebekler yumurtadan tırtıl olarak çıkar. Tırtıl bol bol yaprak yer ve hızla büyür."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.3,
+     12.0
+    ],
+    "lines": [
+     [
+      "B",
+      "Biiip! Kelebekler! Biiip! Yumurta! Biiip! Yaprak! Biiip! Hızla!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.6,
+     20.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Bulut, her kelimeye basarsan zil bozulacak. Birinci soru: Bu iki cümlenin anahtar kelimeleri hangileridir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.8,
+     27.1
+    ],
+    "lines": [
+     [
+      "D",
+      "Tırtıl, yaprak ve büyümek. Cümlelerin asıl bilgisi bunlar."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     7.3
+    ],
+    "lines": [
+     [
+      "L",
+      "Tırtıl bir süre sonra kendini bir kozanın içine kapatır. Kozanın içinde yavaş yavaş değişir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.9,
+     12.5
+    ],
+    "lines": [
+     [
+      "R",
+      "Biz bu sefer acele etmeyeceğiz. Önce dinleyip sonra yazacağız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.1,
+     17.9
+    ],
+    "lines": [
+     [
+      "E",
+      "İkinci soru: Bu bölümde anahtar kelime olmayan sözcük hangisidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.3,
+     25.4
+    ],
+    "lines": [
+     [
+      "B",
+      "Bir süre. Çıkarınca anlam bozulmuyor, demek ki anahtar kelime değil."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     6.4
+    ],
+    "lines": [
+     [
+      "L",
+      "Sonunda kozadan renkli kanatlı bir kelebek çıkar. Bu değişime başkalaşım denir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.0,
+     13.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Üçüncü soru: Elif’in sunumundaki anahtar kelimelere göre sunuma en uygun başlık hangisidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.1,
+     22.3
+    ],
+    "lines": [
+     [
+      "B",
+      "Kelebeğin Başkalaşımı! Yumurta, tırtıl, koza, kelebek. Hepsi bir değişimi anlatıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.9,
+     26.4
+    ],
+    "lines": [
+     [
+      "R",
+      "Tamam, bu turu siz aldınız. Ama son soru bizim!"
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     6.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Puanlar eşit! Son soru: Anahtar kelimeleri bulmak dinleyiciye en çok ne kazandırır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.5,
+     16.1
+    ],
+    "lines": [
+     [
+      "D",
+      "Konuyu ve ana fikri kısa yoldan anlamayı sağlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.7,
+     20.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Doğru! Son soruyla 6-B kazandı! Tebrikler Mert ve Defne!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.0,
+     27.9
+    ],
+    "lines": [
+     [
+      "R",
+      "Selam Şimşek ailesi, kupa nihayet bizde!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     28.5,
+     32.4
+    ],
+    "lines": [
+     [
+      "B",
+      "Ben de zile en çok basan yarışmacı ödülünü istiyorum."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

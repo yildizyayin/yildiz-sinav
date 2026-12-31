@@ -1,0 +1,247 @@
+{
+ "story": "tur6-19",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "Z": {
+   "name": "Zeynep",
+   "voice": "Kore",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     8.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Bugün radyo tiyatrosu kaydediyoruz! Geçen yılki kütüphanede kayıp kitap hikâyesini hatırlıyor musunuz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.7,
+     14.3
+    ],
+    "lines": [
+     [
+      "K",
+      "Ben ses efektlerinden sorumluyum. Kapı, zil, kâğıt hışırtısı... Hepsi bende."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.9,
+     20.1
+    ],
+    "lines": [
+     [
+      "A",
+      "Ben de oyuncuyum. Kahraman rolünü istiyorum, kötü adam olursam ağlarım."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     6.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Sahne bir. Sabah. Okul zili çalıyor. Kapı açılıyor ve Zeynep sınıfa giriyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.7,
+     10.0
+    ],
+    "lines": [
+     [
+      "Z",
+      "Günaydın! Kimse yok mu? Herkes nereye gitti?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.6,
+     16.6
+    ],
+    "lines": [
+     [
+      "A",
+      "Kaan, zil yerine yanlışlıkla kedi sesine bastın! Sabah sabah sınıfta kedi mi var?"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     7.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Efektleri ve sözleri dinleyelim. Zil, kapı, Zeynep’in sesi... Hikâyenin unsurlarını buluyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.1,
+     11.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Bu sahnede hikâyenin yeri ve zamanı nedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.6,
+     18.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Yer okul, sınıf. Zaman sabah. Zil sesi ve günaydın sözü bunu gösteriyor."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     5.1
+    ],
+    "lines": [
+     [
+      "Z",
+      "Masamda bir not var. Kütüphaneye gel, sürprizini bul, yazıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.7,
+     10.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Ben şimdi giriyorum! Sürpriz benim! Doğum günün kutlu olsun Zeynep!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.3,
+     17.6
+    ],
+    "lines": [
+     [
+      "Z",
+      "Ali, benim doğum günüm ağustosta. Ama yine de teşekkürler."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     3.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Bu radyo tiyatrosunda yaşanan olay nedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.9,
+     11.9
+    ],
+    "lines": [
+     [
+      "L",
+      "Zeynep masasında bir not buluyor ve sürprizi bulmak için kütüphaneye çağrılıyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.5,
+     18.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Kişi, yer, zaman ve olay. Radyo tiyatrosunda bunları sözlerden ve efektlerden çıkardık."
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.5,
+     25.5
+    ],
+    "lines": [
+     [
+      "A",
+      "Bir dahaki sefere kötü adam olabilirim. Yeter ki doğum günlerini karıştırmayayım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     28.5,
+     34.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıt kapanıyor! Gerçek kedi sesi bu sefer Kuantum’dan geldi, efekt değil."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

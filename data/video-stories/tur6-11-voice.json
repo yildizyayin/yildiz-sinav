@@ -1,0 +1,365 @@
+{
+ "story": "tur6-11",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     6.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Leyla Öğretmen sınıfa bir sesli mesaj bıraktı. Ama mesajda her şey açıkça söylenmiyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.5,
+     18.4
+    ],
+    "lines": [
+     [
+      "O",
+      "Sevgili 6-A, cuma günü sınıfta olmayacağız. Rahat ayakkabılarınızı giyin, yanınıza defter ve kalem alın. Orada dokunabileceğiniz deney masaları var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.0,
+     23.3
+    ],
+    "lines": [
+     [
+      "K",
+      "Mesajda nereye gideceğimiz söylenmiyor. Ama ipuçları var."
+     ]
+    ]
+   },
+   {
+    "at": [
+     23.9,
+     29.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Mesajda cuma günü sınıfta olmayacağımız söyleniyor. Bundan ne çıkarabiliriz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     31.9,
+     34.7
+    ],
+    "lines": [
+     [
+      "L",
+      "Bir yere gideceğiz. Yani bir gezi var!"
+     ]
+    ]
+   }
+  ],
+  "s2a": [
+   {
+    "at": [
+     0.5,
+     5.7
+    ],
+    "lines": [
+     [
+      "L",
+      "Deney masaları, dokunabileceğimiz şeyler... Bilim merkezine gidiyoruz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     6.3,
+     14.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Bütün ipuçlarını birleştirdin. Rahat ayakkabı çok yürüyeceğimizi, deney masaları da bilim merkezini gösteriyor."
+     ]
+    ]
+   }
+  ],
+  "s2b": [
+   {
+    "at": [
+     0.5,
+     4.1
+    ],
+    "lines": [
+     [
+      "A",
+      "Rahat ayakkabı dedi, demek ki maraton koşacağız!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.7,
+     11.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Ali, sadece bir ipucuna baktın. Deney masalarını unuttun. Bütün ipuçlarını birlikte düşünelim."
+     ]
+    ]
+   }
+  ],
+  "s2c": [
+   {
+    "at": [
+     0.5,
+     3.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Defter ve kalem dedi, demek ki sınav var!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.1,
+     10.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Bulut, sınıfta olmayacağız dedi. Sınav olsa sınıfta olurduk. İpuçlarını birlikte düşünelim."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.8
+    ],
+    "lines": [
+     [
+      "O",
+      "Bir ipucu daha. Öğle yemeğini yanınızda getirin, döndüğümüzde hava kararmış olabilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.4,
+     11.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Hava kararmış olabilir mi? Çok uzun sürecek galiba."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.8,
+     14.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Seçim zamanı. Bu ipucundan ne çıkarıyoruz?"
+     ]
+    ]
+   }
+  ],
+  "s4a": [
+   {
+    "at": [
+     0.5,
+     7.6
+    ],
+    "lines": [
+     [
+      "L",
+      "Gezi bütün gün sürecek ve okuldan uzak bir yere gidiyoruz. Yemek ve dönüş saati bunu gösteriyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.2,
+     12.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Çok güzel bir çıkarım! Söylenmeyeni söylenenlerden bulduk."
+     ]
+    ]
+   }
+  ],
+  "s4b": [
+   {
+    "at": [
+     0.5,
+     4.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Hava kararınca kamp yapacağız, çadır almalıyız!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.6,
+     10.3
+    ],
+    "lines": [
+     [
+      "E",
+      "Döndüğümüzde dedi, yani geri döneceğiz. Kamp yok. Gezi uzun sürecek, o kadar."
+     ]
+    ]
+   }
+  ],
+  "s4c": [
+   {
+    "at": [
+     0.5,
+     5.2
+    ],
+    "lines": [
+     [
+      "B",
+      "Öğle yemeği getirin dedi, demek ki okulun yemekhanesi kapanıyor!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.8,
+     11.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Yemekhaneden hiç söz etmedi. Yemeği gezide yiyeceğimiz için getiriyoruz."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     6.8
+    ],
+    "lines": [
+     [
+      "O",
+      "Hepinize tebrikler! Cuma günü bütün gün sürecek bir bilim merkezi gezisine gidiyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.4,
+     12.6
+    ],
+    "lines": [
+     [
+      "E",
+      "Leyla Öğretmen her şeyi açıkça söylemeseydi bile ipuçlarından anladık."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.2,
+     17.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Leyla Öğretmen’in mesajında açıkça söylenmeyen hangisidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.9,
+     25.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Gezinin bilim merkezine olduğu. Bunu deney masaları ipucundan çıkardık."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.7,
+     30.2
+    ],
+    "lines": [
+     [
+      "A",
+      "Ben yine de rahat ayakkabımı giyeceğim. Maraton olmasa bile."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {
+  "d1": [
+   "E",
+   "Bütün ipuçlarına göre nereye gidiyoruz?"
+  ],
+  "d2": [
+   "E",
+   "Öğle yemeği ve kararan hava ipucundan ne çıkarıyoruz?"
+  ]
+ }
+}

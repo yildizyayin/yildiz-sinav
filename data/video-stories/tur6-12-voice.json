@@ -1,0 +1,264 @@
+{
+ "story": "tur6-12",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "U": {
+   "name": "Hasan Amca",
+   "voice": "Enceladus",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     7.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Okul radyosunda bugün çok özel bir konuğumuz var. Okulumuzda otuz yıl çalışan Hasan Amca!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.7,
+     15.0
+    ],
+    "lines": [
+     [
+      "U",
+      "Merhaba çocuklar. Bu okulun her köşesini bilirim. Otuz yıl önce de buradaydım, şimdi de buradayım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.6,
+     19.4
+    ],
+    "lines": [
+     [
+      "A",
+      "Otuz yıl mı? O zaman siz dinozorları da gördünüz mü?"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     7.2
+    ],
+    "lines": [
+     [
+      "U",
+      "Dinozor görmedim ama sobalı sınıflar gördüm. Kışın sabah erkenden gelip sobaları yakardım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.8,
+     14.2
+    ],
+    "lines": [
+     [
+      "U",
+      "Şimdi sınıflar kaloriferle ısınıyor. Ama sınıflar yine sıcacık, öğrenciler yine neşeli."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.8,
+     20.5
+    ],
+    "lines": [
+     [
+      "E",
+      "Hasan Amca’nın anlattıklarına göre okulun eski ve yeni hâlinde değişen nedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.9,
+     27.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Isınma şekli. Önce sobayla ısınıyormuş, şimdi kaloriferle."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     6.8
+    ],
+    "lines": [
+     [
+      "U",
+      "Eskiden bahçede tek bir çınar ağacı vardı. Teneffüste herkes onun gölgesinde oynardı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.4,
+     12.1
+    ],
+    "lines": [
+     [
+      "B",
+      "O çınar hâlâ bahçede! Ben de teneffüste onun altında oturuyorum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.7,
+     16.7
+    ],
+    "lines": [
+     [
+      "A",
+      "Demek ki çınar ağacı da otuz yıldır teneffüse çıkıyor."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     7.4
+    ],
+    "lines": [
+     [
+      "U",
+      "Eskiden zil elle çalınırdı, ben çalardım. Şimdi zil kendi kendine çalıyor ama sesi hâlâ aynı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.0,
+     13.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Hasan Amca’ya göre okulun eski ve yeni hâlinde değişmeyen, benzer olan nedir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.1,
+     20.2
+    ],
+    "lines": [
+     [
+      "L",
+      "Bahçedeki çınar ağacı ve zilin sesi. İkisi de hâlâ aynı."
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.8,
+     26.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir anlatımın içinde benzerlikleri ve farkları bulduk. Buna karşılaştırma diyoruz."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     4.5
+    ],
+    "lines": [
+     [
+      "U",
+      "Çocuklar, okul değişir ama okulun neşesi hiç değişmez."
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.1,
+     10.1
+    ],
+    "lines": [
+     [
+      "A",
+      "Hasan Amca, zili bir kere de ben çalabilir miyim? Elle, eskisi gibi."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.7,
+     18.6
+    ],
+    "lines": [
+     [
+      "U",
+      "Olur Ali, ama sadece teneffüs için. Ders zilini sana bırakırsam hiç ders olmaz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.2,
+     27.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıt kapanıyor! Kuantum çınarın altında uyuyor. O da eski bir öğrenci sanki."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}
