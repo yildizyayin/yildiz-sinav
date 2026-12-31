@@ -1,0 +1,288 @@
+{
+ "story": "tur6-04",
+ "voices": {
+  "O": {
+   "name": "Leyla Öğretmen",
+   "voice": "Vindemiatrix",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     10.9
+    ],
+    "lines": [
+     [
+      "O",
+      "Sevgili öğrenciler, bu cuma saat onda kütüphanede çocuk kitapları yazarı Selin Aydın ile söyleşi yapılacaktır. Altıncı sınıflar katılacaktır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.5,
+     14.8
+    ],
+    "lines": [
+     [
+      "A",
+      "Cuma, salon, yazar... Tamam, hepsini duydum!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.4,
+     20.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Ali, emin misin? Anonsun yarısında ayakkabı bağcığınla güreşiyordun."
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.0,
+     26.2
+    ],
+    "lines": [
+     [
+      "A",
+      "Kaan, ben dinleme şampiyonuyum. Geçen yılki okul haberlerini hatırla!"
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     7.9
+    ],
+    "lines": [
+     [
+      "A",
+      "Arkadaşlar, büyük haber! Pazartesi spor salonuna ünlü bir sporcu gelecek. Hepimiz eşofman giyeceğiz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.5,
+     11.8
+    ],
+    "lines": [
+     [
+      "B",
+      "Ben eşofmanımı şimdiden giydim bile, hazırım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     12.4,
+     16.9
+    ],
+    "lines": [
+     [
+      "L",
+      "Bir dakika. Ben kütüphanede bir söyleşi olacağını duymuştum."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.5,
+     21.9
+    ],
+    "lines": [
+     [
+      "A",
+      "Kütüphane, spor salonu... İkisinin de kapısı var. Aynı şey!"
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     9.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Bilgiler karıştı. Anonsu radyo arşivinden bir kez daha dinleyelim ve dört soruyu soralım: kim, ne, nerede, ne zaman?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.7,
+     16.4
+    ],
+    "lines": [
+     [
+      "O",
+      "Bu cuma saat onda kütüphanede çocuk kitapları yazarı Selin Aydın ile söyleşi yapılacaktır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.0,
+     21.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Önce bir soru: Anonsa göre söyleşi nerede ve ne zaman yapılacak?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.1,
+     30.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Yani nerede sorusunun cevabı kütüphane, ne zaman sorusunun cevabı cuma saat on."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     4.1
+    ],
+    "lines": [
+     [
+      "A",
+      "Peki ya ünlü sporcu ne olacak? O da gelmiyor mu?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     4.7,
+     8.0
+    ],
+    "lines": [
+     [
+      "L",
+      "Sporcu yok Ali. Okula gelecek kişi bir yazar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.6,
+     14.4
+    ],
+    "lines": [
+     [
+      "E",
+      "Şimdi de kim ve ne sorularına bakalım. Anonsa göre kim gelecek ve ne yapılacak?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.8,
+     20.9
+    ],
+    "lines": [
+     [
+      "A",
+      "Yazar... söyleşi... Demek ki eşofmana hiç gerek yokmuş."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     9.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Bir anonsu dinlerken dört soruyu aklımızda tutuyoruz: kim, ne, nerede, ne zaman. Böylece bilgiyi yanlış aktarmıyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.8,
+     15.1
+    ],
+    "lines": [
+     [
+      "B",
+      "Ben yine de hazırlıklıyım. Söyleşi uzun sürerse ısınma hareketi yaparım."
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.7,
+     21.9
+    ],
+    "lines": [
+     [
+      "A",
+      "Arkadaşlar, yeni anons var! Yarın... Bir dakika, bu sefer sonuna kadar dinleyeceğim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     22.5,
+     26.6
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıt kapanıyor! Kuantum anonsun tamamını dinledi bile."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

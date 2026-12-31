@@ -1,0 +1,317 @@
+{
+ "story": "tur6-02",
+ "voices": {
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  },
+  "R": {
+   "name": "Mert",
+   "voice": "Sadachbia",
+   "style": ""
+  },
+  "A": {
+   "name": "Ali",
+   "voice": "Algieba",
+   "style": ""
+  },
+  "N": {
+   "name": "Nibiru Hoca",
+   "voice": "Charon",
+   "style": ""
+  },
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "L": {
+   "name": "Elif",
+   "voice": "Sulafat",
+   "style": ""
+  },
+  "D": {
+   "name": "Defne",
+   "voice": "Despina",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     8.1
+    ],
+    "lines": [
+     [
+      "E",
+      "Ve karşınızda Yıldızlar Yarışıyor! Geçen yılki not tutma yarışını hatırlıyor musunuz? Bugün rövanş var!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.7,
+     13.5
+    ],
+    "lines": [
+     [
+      "R",
+      "Selam Şimşek ailesi! Bu yıl kupa kesinlikle 6-B takımının olacak."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.1,
+     17.6
+    ],
+    "lines": [
+     [
+      "A",
+      "Bu yıl çok hazırım. Kalemimi tam üç kere açtım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.2,
+     26.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Kural basit: Nibiru Hoca bir söyleşi yapacak, siz dinleyip not tutacaksınız. Sorular notlarınızdan gelecek."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     9.2
+    ],
+    "lines": [
+     [
+      "N",
+      "Bugün yağmur suyunu toplamayı anlatacağım. Çatıdaki oluklar suyu bir depoya taşır. Bu su bahçeyi sularken kullanılır."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.8,
+     17.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıttayız! Bakın, Ali her kelimeyi yazmaya çalışıyor. Elif ise birkaç kelime yazıp oklar çiziyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.6,
+     23.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Birinci soru: Söyleşiyi dinlerken hangi not tutma yöntemi daha etkilidir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.4,
+     30.5
+    ],
+    "lines": [
+     [
+      "L",
+      "Ben sadece önemli kelimeleri yazdım: yağmur suyu, oluk, depo, bahçe."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     4.4
+    ],
+    "lines": [
+     [
+      "A",
+      "Durun bir dakika! Ben daha ilk cümlenin yarısındayım!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.0,
+     12.4
+    ],
+    "lines": [
+     [
+      "N",
+      "Depodaki su ayrıca tuvalet rezervuarında da kullanılabilir. Böylece şebeke suyundan tasarruf edilir."
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.0,
+     17.9
+    ],
+    "lines": [
+     [
+      "E",
+      "İkinci soru: Nibiru Hoca’ya göre depodaki su nerelerde kullanılır?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     20.3,
+     24.5
+    ],
+    "lines": [
+     [
+      "D",
+      "Biz yemek pişirmede yazmıştık. Dinlerken yanlış duymuşuz!"
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     6.4
+    ],
+    "lines": [
+     [
+      "L",
+      "Ali, kısaltma kullan. Su yerine sadece s harfini yaz, depo yerine bir kutu çiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.0,
+     11.0
+    ],
+    "lines": [
+     [
+      "A",
+      "Kutuyu çizdim. Şimdi de kutunun içine bir kedi çizdim."
+     ]
+    ]
+   },
+   {
+    "at": [
+     11.6,
+     18.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir saniye, geri saralım. Elif’in notlarında oklar var: yağmur, oluk, depo, bahçe. Sıra çok belli."
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.4,
+     25.0
+    ],
+    "lines": [
+     [
+      "E",
+      "Üçüncü soru: Elif notlarında olayların sırasını göstermek için ne kullandı?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     27.4,
+     31.5
+    ],
+    "lines": [
+     [
+      "R",
+      "Biz de ok çizeceğiz. Ama bizim oklarımız çok daha hızlı!"
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     6.8
+    ],
+    "lines": [
+     [
+      "E",
+      "Son soru belirleyecek. Bir söyleşiyi dinlerken bir yeri kaçırırsanız ne yapmalısınız?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.2,
+     14.3
+    ],
+    "lines": [
+     [
+      "L",
+      "Boşluk bırakıp dinlemeye devam ederiz. Söyleşinin sonunda da sorarız."
+     ]
+    ]
+   },
+   {
+    "at": [
+     14.9,
+     18.9
+    ],
+    "lines": [
+     [
+      "E",
+      "Doğru! 6-A kazandı, kırka yirmi! Rövanş 6-A takımının!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.5,
+     24.1
+    ],
+    "lines": [
+     [
+      "R",
+      "Seneye yine rövanş yapacağız. Ama önce ok çizmeyi öğreneceğiz!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.7,
+     29.5
+    ],
+    "lines": [
+     [
+      "A",
+      "Ben de bugün çok şey öğrendim. Mesela kutunun içine kedi çizmeyi."
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}

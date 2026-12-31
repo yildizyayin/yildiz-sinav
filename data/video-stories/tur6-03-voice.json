@@ -1,0 +1,278 @@
+{
+ "story": "tur6-03",
+ "voices": {
+  "K": {
+   "name": "Kaan",
+   "voice": "Puck",
+   "style": ""
+  },
+  "B": {
+   "name": "Bulut",
+   "voice": "Fenrir",
+   "style": ""
+  },
+  "H": {
+   "name": "Nehir",
+   "voice": "Aoede",
+   "style": ""
+  },
+  "E": {
+   "name": "Ela",
+   "voice": "Leda",
+   "style": ""
+  }
+ },
+ "scenes": {
+  "s1": [
+   {
+    "at": [
+     0.5,
+     9.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Kayıttayız! Kaan Analiz’e hoş geldiniz. Geçen yıl Dedemin Sandığı’nda eski kelimelerin anlamını bulmuştuk, hatırlıyor musunuz?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     10.4,
+     16.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Bugün yeni bir oyun oynayacağız: Sözlüğe bakmak yasak! Anlamı cümleden tahmin edeceğiz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     17.5,
+     22.6
+    ],
+    "lines": [
+     [
+      "B",
+      "Sözlük yasaksa ben ne yapacağım? Ben sözlüğü yastık diye getirmiştim."
+     ]
+    ]
+   }
+  ],
+  "s2": [
+   {
+    "at": [
+     0.5,
+     9.0
+    ],
+    "lines": [
+     [
+      "H",
+      "Sonbahar gelince leylekler sıcak ülkelere göç eder. Binlerce kilometre uçarlar ve baharda yuvalarına geri dönerler."
+     ]
+    ]
+   },
+   {
+    "at": [
+     9.6,
+     18.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Bir saniye, durduralım. Göç kelimesinin etrafına bakalım: sonbahar gelince, sıcak ülkelere, baharda geri dönerler."
+     ]
+    ]
+   },
+   {
+    "at": [
+     18.7,
+     21.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Bu cümleye göre göç etmek ne anlama gelir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.2,
+     30.2
+    ],
+    "lines": [
+     [
+      "E",
+      "Sonbaharda gidip baharda dönüyorlarsa, mevsime göre yer değiştiriyorlar demektir."
+     ]
+    ]
+   }
+  ],
+  "s3": [
+   {
+    "at": [
+     0.5,
+     7.3
+    ],
+    "lines": [
+     [
+      "H",
+      "Leylekler yolda denizin kenarındaki sığ sulara iner. Kıyıda küçük balık ve kurbağa avlarlar."
+     ]
+    ]
+   },
+   {
+    "at": [
+     7.9,
+     12.5
+    ],
+    "lines": [
+     [
+      "B",
+      "Kıyı mı? Kıyma gibi bir şey mi bu? Leylekler köfte mi yapıyor?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     13.1,
+     19.1
+    ],
+    "lines": [
+     [
+      "K",
+      "Bulut, cümleye bak. Önce denizin kenarındaki sığ sular diyor, sonra kıyıda diyor."
+     ]
+    ]
+   },
+   {
+    "at": [
+     19.7,
+     22.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Bu bağlama göre kıyı ne demektir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     24.6,
+     27.3
+    ],
+    "lines": [
+     [
+      "B",
+      "Tamam, anladım. Köfte yok, kenar var."
+     ]
+    ]
+   }
+  ],
+  "s4": [
+   {
+    "at": [
+     0.5,
+     7.8
+    ],
+    "lines": [
+     [
+      "H",
+      "Akşam olunca sürü, büyük bir göletin yanında konaklar. Geceyi orada geçirip sabah yola devam eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     8.4,
+     15.4
+    ],
+    "lines": [
+     [
+      "K",
+      "Son kelimemiz konaklamak. İpucu cümlenin devamında: geceyi orada geçirip sabah yola devam eder."
+     ]
+    ]
+   },
+   {
+    "at": [
+     16.0,
+     19.2
+    ],
+    "lines": [
+     [
+      "K",
+      "Bu cümleye göre konaklamak ne anlama gelir?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     21.6,
+     27.7
+    ],
+    "lines": [
+     [
+      "E",
+      "Sabah yola devam ettiklerine göre orada kalmıyorlar, sadece bir gece dinleniyorlar."
+     ]
+    ]
+   }
+  ],
+  "s5": [
+   {
+    "at": [
+     0.5,
+     4.9
+    ],
+    "lines": [
+     [
+      "K",
+      "Şimdi sözlüğü açabiliriz. Bulut, yastığı bana uzatır mısın?"
+     ]
+    ]
+   },
+   {
+    "at": [
+     5.5,
+     14.9
+    ],
+    "lines": [
+     [
+      "B",
+      "Göç: bir yerden başka bir yere gitme. Kıyı: kara ile suyun birleştiği yer. Konaklamak: geceyi bir yerde geçirmek. Üçü de tuttu!"
+     ]
+    ]
+   },
+   {
+    "at": [
+     15.5,
+     25.0
+    ],
+    "lines": [
+     [
+      "K",
+      "Bilmediğimiz bir kelimeyi duyunca önce cümlenin geri kalanına bakıyoruz, sonra tahmin ediyoruz, en son sözlükle kontrol ediyoruz."
+     ]
+    ]
+   },
+   {
+    "at": [
+     25.6,
+     31.8
+    ],
+    "lines": [
+     [
+      "K",
+      "Kuantum da bu gece Bulut’un sözlük yastığında konaklayacak galiba. Kayıt kapanıyor!"
+     ]
+    ]
+   }
+  ]
+ },
+ "clips": {}
+}
