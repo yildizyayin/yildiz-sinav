@@ -1,0 +1,142 @@
+{
+ "id": "vstory_tur6_yarisma02_not_tutma_rovansi",
+ "outcomeCode": "T.D.6.2",
+ "gradeLevel": 6,
+ "tarz": "MAC_ANLATIMI",
+ "title": "Yıldızlar Yarışıyor 2: Not Tutma Rövanşı",
+ "summary": "Geçen yılki not tutma yarışmasının rövanşı: 6-A ile 6-B Nibiru Hoca’nın yağmur suyu söyleşisini dinleyip not tutar. Her kelimeyi yazmaya çalışan Ali geride kalır; anahtar kelime, kısaltma ve oklarla not alan Elif takımını kazandırır.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-31",
+  "not": "tamamdır sen bunlarıda ekle"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (6. sınıf Türkçe). Ela, Kaan, Ali, Elif, Bulut, Mert, Defne, Nehir, Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir; belgesel ve yazar Selin Aydın da uydurmadır. Arka plan görselleri ANUNEX için üretildi (bir kısmı MIT lisanslı açık kaynak bir 3B çizim aracıyla). ANUNEX TV giriş ve çıkışı ile müzik ve efektlerin bir kısmı ANUNEX’in kendi sentezidir; seyirci gülmesi ve alkış sesleri Pixabay İçerik Lisansı ile kullanılmıştır. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Not Tutma Rövanşı",
+    "media": "/video-hikaye/tur6-02/s1.mp4",
+    "poster": "/video-hikaye/tur6-02/s1.jpg",
+    "duration": 160.8,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 56.16,
+      "rewindTo": 42.2,
+      "kind": "CHOICE",
+      "prompt": "Birinci soru: Söyleşiyi dinlerken hangi not tutma yöntemi daha etkilidir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Anahtar kelimeleri ve kısa ifadeleri yazmak"
+        },
+        {
+         "key": "B",
+         "text": "Hiç not almadan sadece dinlemek"
+        },
+        {
+         "key": "C",
+         "text": "Söylenen her kelimeyi yazmaya çalışmak"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Anahtar kelimeleri ve kısa ifadeleri yazmak",
+      "explain": "Ben sadece önemli kelimeleri yazdım: yağmur suyu, oluk, depo, bahçe."
+     },
+     {
+      "id": "c2",
+      "at": 82.72,
+      "rewindTo": 68.7,
+      "kind": "CHOICE",
+      "prompt": "İkinci soru: Nibiru Hoca’ya göre depodaki su nerelerde kullanılır?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Yemek pişirmede ve içme suyu olarak"
+        },
+        {
+         "key": "B",
+         "text": "Bahçe sulamada ve tuvalet rezervuarında"
+        },
+        {
+         "key": "C",
+         "text": "Havuz doldurmada ve araç yıkamada"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Bahçe sulamada ve tuvalet rezervuarında",
+      "explain": "Biz yemek pişirmede yazmıştık. Dinlerken yanlış duymuşuz!"
+     },
+     {
+      "id": "c3",
+      "at": 116.71,
+      "rewindTo": 102.7,
+      "kind": "CHOICE",
+      "prompt": "Üçüncü soru: Elif notlarında olayların sırasını göstermek için ne kullandı?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Uzun paragraflar"
+        },
+        {
+         "key": "B",
+         "text": "Renkli resimler"
+        },
+        {
+         "key": "C",
+         "text": "Oklarla sıralama"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Oklarla sıralama",
+      "explain": "Biz de ok çizeceğiz. Ama bizim oklarımız çok daha hızlı!"
+     },
+     {
+      "id": "c4",
+      "at": 130.82,
+      "rewindTo": 116.8,
+      "kind": "CHOICE",
+      "prompt": "Son soru belirleyecek. Bir söyleşiyi dinlerken bir yeri kaçırırsanız ne yapmalısınız?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Boşluk bırakıp dinlemeye devam etmek, sonra sormak"
+        },
+        {
+         "key": "B",
+         "text": "Kaçırdığı yeri uydurup yazmak"
+        },
+        {
+         "key": "C",
+         "text": "Yazmayı bırakıp söyleşiyi durdurmasını istemek"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Boşluk bırakıp dinlemeye devam etmek, sonra sormak",
+      "explain": "Boşluk bırakıp dinlemeye devam ederiz. Söyleşinin sonunda da sorarız."
+     }
+    ]
+   }
+  }
+ }
+}
