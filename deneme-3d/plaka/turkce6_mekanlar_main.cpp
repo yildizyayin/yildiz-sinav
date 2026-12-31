@@ -1,10 +1,12 @@
 #include "atelier.hpp"
-int SEASON=0; // 0 ilkbahar 1 yaz 2 sonbahar 3 kış 4 akşam
+int SEASON=0; int SKYMODE=0; // 0 ilkbahar 1 yaz 2 sonbahar 3 kış 4 akşam
 const V skin=rgb(0xffc79b),rose=rgb(0xf76c7d),shell=rgb(0xffebe1),ink=rgb(0x351c43),plum=rgb(0x6a3472),
  hair=rgb(0x4d388b),crown=rgb(0x8462d5),coral=rgb(0xe44e41),butter=rgb(0xffc939),leaf=rgb(0x86c929),
  mint=rgb(0x3cbe8a),glove=rgb(0x4265a6),brown=rgb(0x955039),cream=rgb(0xfff1c9),skyblue=rgb(0x79dbdb);
 V Stage::background(float x,float y){
  V r=norm(cam.axes*V{x-rw*.5f,rh*.5f-y,-cam.focal});
+ if(SKYMODE==1) return mix(V{4,6,14},V{14,18,40},s(-.11f,.32f,r.y));
+ if(SKYMODE==2) return mix(V{20,90,130},V{6,40,80},s(-.11f,.5f,r.y));
  V lo[5]={V{300,262,214},V{290,270,240},V{300,240,190},V{235,240,250},V{330,190,140}};
  V hi[5]={V{132,190,255},V{90,170,255},V{150,175,220},V{170,185,210},V{120,110,190}};
  return mix(lo[SEASON],hi[SEASON],s(-.11f,.32f,r.y));
@@ -27,7 +29,8 @@ V Stage::material(int m,V p,V n,V v,V c,V uv,int x,int y,float z){
  }
  if(m==PANE||m==DECOR){
     V q=c*(.856f+.123f*n.y+.067f*noise(p*2.41f));
-    return mix(q,rgb(0xffcfbb),.527f*s(.4f,12,z-focus));
+    if(SKYMODE==1) return mix(q,rgb(0x8a8a8a),.25f*s(.4f,40,z-focus));
+    return mix(q,SKYMODE==2?rgb(0x2a7fa8):rgb(0xffcfbb),.527f*s(.4f,12,z-focus));
  }
  float k=shade(p,n);
  if(m==SET){
@@ -231,16 +234,37 @@ void pond(Stage&d){ // belgesel: akşam gölet
  for(int i=0;i<60;i++){ float a=rnd(i*7)*6.28f; V q={6.6f*cosf(a),0,-3.f+2.7f*sinf(a)}; if(q.z>-1.f&&fabsf(q.x)<4)continue; d.bar(PANE,q,q+V{0,.7f+.5f*rnd(i),0},.025f,rgb(0x3f6212),4); }
  tree(d,{-6.5f,0,-6.f},3.f,3); tree(d,{6.8f,0,-6.5f},3.4f,4);
 }
+
+void kelp(Stage&d){ // belgesel: deniz altındaki orman
+ d.box(PANE,{0,-.1f,-30},{60,.1f,36},rgb(0xd9c28a));
+ for(int i=0;i<70;i++){ float x=-9.f+18.f*rnd(i*31), z=-2.f-14.f*rnd(i*17); float h=3.f+4.f*rnd(i*7); V b={x,0,z};
+   for(int k=0;k<12;k++){ float u=k/11.f; V q=b+V{.35f*sinf(u*3.f+i),h*u,.2f*cosf(u*2.f+i)}; d.ell(PANE,q,{.12f,.28f,.05f},mix(rgb(0x2f7d32),rgb(0x9ccc65),u*.6f+.2f*rnd(i)),rz(.3f*sinf(u*4+i)),8); } }
+ for(int i=0;i<24;i++){ V p={-6.f+12.f*rnd(i*13),1.f+3.f*rnd(i*5),-3.f-6.f*rnd(i*3)}; V c=i%3?rgb(0xff8f00):rgb(0xfdd835);
+   d.ell(PANE,p,{.22f,.11f,.08f},c,{},10); d.ell(PANE,p+V{-.24f,0,0},{.08f,.09f,.02f},c,{},6); }
+ for(int i=0;i<30;i++) d.ell(PANE,{-8.f+16.f*rnd(i*41),.05f,-1.f-10.f*rnd(i*9)},{.3f,.15f,.3f},rgb(0x8d6e63),{},10);
+}
+void moon(Stage&d,bool earth){
+ d.box(PANE,{0,-.1f,-114},{300,.1f,120},rgb(0x9e9e9e));
+ for(int i=0;i<26;i++){ V c={-10.f+20.f*rnd(i*23),0,-2.f-20.f*rnd(i*11)}; float r=.4f+1.4f*rnd(i*5);
+   d.ell(PANE,c+Y*.01f,{r,.02f,r*.8f},rgb(0x6d6d6d),{},20); d.ell(PANE,c,{r*1.15f,.12f,r*.95f},rgb(0xb0b0b0),{},20); d.ell(PANE,c+Y*.02f,{r*.95f,.11f,r*.78f},rgb(0x757575),{},20); }
+ for(int i=0;i<40;i++) d.ell(PANE,{-10.f+20.f*rnd(i*71),.05f,-1.f-15.f*rnd(i*19)},gray(.08f+.15f*rnd(i)),rgb(0x8a8a8a),{},8);
+ for(int i=0;i<120;i++){ V p={-40.f+80.f*rnd(i*97),6.f+14.f*rnd(i*53),-38.f}; d.ell(PANE,p,gray(.05f+.05f*rnd(i)),rgb(0xffffff),{},6); }
+ if(earth){ V e={5.f,7.5f,-30.f}; d.ell(PANE,e,gray(2.6f),rgb(0x1e88e5),{},28); for(int k=0;k<7;k++) d.ell(PANE,e+V{2.f*bipolar(k*3),2.f*bipolar(k*7),2.2f},{.9f,.5f,.3f},rgb(0x43a047),{},12); for(int k=0;k<6;k++) d.ell(PANE,e+V{2.f*bipolar(k*11),2.f*bipolar(k*13),2.5f},{.8f,.2f,.2f},rgb(0xffffff),{},10); }
+ // ayak izleri
+ for(int k=0;k<8;k++) d.ell(PANE,{-1.5f+.4f*k,.015f,1.f-.6f*k},{.09f,.01f,.16f},rgb(0x5f5f5f),{},10);
+}
 void Stage::run(int fi){
  frame=fi;verts.clear();faces.clear();
- int SC=fi/5; SEASON=fi%5;
+ int SC=fi/5; SEASON=fi%5; SKYMODE= SC>=9?1:(SC==8?2:0);
  if(SC==3) view(V{0,1.7f,7.f},{0,1.6f,-6.f},8.5f,V{0,1.2f,-2.f},6.f);
  else if(SC>=5) view(V{0,1.6f,8.2f},{0,1.8f,-4.f},13.f,V{0,1.2f,-1.f},6.f);
  else view(V{0,1.7f,8.2f},{0,1.5f,-2.5f},12.f,V{0,1.2f,-1.f},6.f);
  sun(SC==7?V{-.7f,.45f,-.6f}:SEASON==4?V{.8f,.35f,.6f}:V{-.5f,1,.7f},{0,1.161f,-2},SC>=5?30.f:12.f);keep=.85f;softness=.25f;aoStrength=.5f;
  grain=1.0f;vignette=.2f;exposure=SEASON==4?.9f:1.05f;bloom=SEASON==4?.06f:.03f;
+ fogAmount=.48f; fogColour=rgb(0xbcc3ab); zenith=rgb(0x4c716e); horizon=rgb(0xe7ca79); if(SC>=9){ fogAmount=0; zenith=rgb(0x9aa0aa); horizon=rgb(0xa0a0a0); } if(SC==8){ fogColour=rgb(0x1e5f8a); fogAmount=.6f; }
  if(SC==0)classroom(*this); else if(SC==1)library(*this); else if(SC==2)livingroom(*this);
- else if(SC==3)corridor(*this); else if(SC==4)kaanRoom(*this); else if(SC==5)migration(*this); else if(SC==6)shore(*this); else pond(*this);
+ else if(SC==3)corridor(*this); else if(SC==4)kaanRoom(*this); else if(SC==5)migration(*this); else if(SC==6)shore(*this); else if(SC==7)pond(*this);
+ else if(SC==8)kelp(*this); else if(SC==9)moon(*this,false); else moon(*this,true);
  raster<true>();raster<false>();resolve();print();
 }
 int main(int argc,char**argv){
