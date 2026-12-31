@@ -1,0 +1,86 @@
+{
+ "id": "vstory_tur6_sitkom04_karisik_anons",
+ "outcomeCode": "T.D.6.5",
+ "gradeLevel": 6,
+ "tarz": "DIZI",
+ "title": "6-A’da Bir Gün 4: Karışık Anons",
+ "summary": "Ali okul anonsunu yarım dinleyip sınıfa yanlış aktarır: kütüphanedeki yazar söyleşisi pazartesi spor salonuna gelecek bir sporcuya dönüşür. Ela anonsu yeniden dinletir; sınıf kim, ne, nerede, ne zaman sorularıyla doğru bilgiyi bulur.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-31",
+  "not": "tamamdır sen bunlarıda ekle"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (6. sınıf Türkçe). Ela, Kaan, Ali, Elif, Bulut, Mert, Defne, Nehir, Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir; belgesel ve yazar Selin Aydın da uydurmadır. Arka plan görselleri ANUNEX için üretildi (bir kısmı MIT lisanslı açık kaynak bir 3B çizim aracıyla). ANUNEX TV giriş ve çıkışı ile müzik ve efektlerin bir kısmı ANUNEX’in kendi sentezidir; seyirci gülmesi ve alkış sesleri Pixabay İçerik Lisansı ile kullanılmıştır. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Karışık Anons",
+    "media": "/video-hikaye/tur6-04/s1.mp4",
+    "poster": "/video-hikaye/tur6-04/s1.jpg",
+    "duration": 162.4,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 86.24,
+      "rewindTo": 72.2,
+      "kind": "CHOICE",
+      "prompt": "Önce bir soru: Anonsa göre söyleşi nerede ve ne zaman yapılacak?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Kütüphanede, pazartesi öğleden sonra"
+        },
+        {
+         "key": "B",
+         "text": "Kütüphanede, cuma saat onda"
+        },
+        {
+         "key": "C",
+         "text": "Spor salonunda, pazartesi saat onda"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Kütüphanede, cuma saat onda",
+      "explain": "Yani nerede sorusunun cevabı kütüphane, ne zaman sorusunun cevabı cuma saat on."
+     },
+     {
+      "id": "c2",
+      "at": 110.87,
+      "rewindTo": 96.9,
+      "kind": "CHOICE",
+      "prompt": "Şimdi de kim ve ne sorularına bakalım. Anonsa göre kim gelecek ve ne yapılacak?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Okul müdürü gelecek, toplantı yapılacak"
+        },
+        {
+         "key": "B",
+         "text": "Çocuk kitapları yazarı gelecek, söyleşi yapılacak"
+        },
+        {
+         "key": "C",
+         "text": "Ünlü bir sporcu gelecek, maç yapılacak"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Çocuk kitapları yazarı gelecek, söyleşi yapılacak",
+      "explain": "Yazar... söyleşi... Demek ki eşofmana hiç gerek yokmuş."
+     }
+    ]
+   }
+  }
+ }
+}

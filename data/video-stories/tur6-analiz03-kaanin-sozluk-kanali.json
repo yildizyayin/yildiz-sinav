@@ -1,0 +1,114 @@
+{
+ "id": "vstory_tur6_analiz03_kaanin_sozluk_kanali",
+ "outcomeCode": "T.D.6.4",
+ "gradeLevel": 6,
+ "tarz": "CANLI_YAYIN",
+ "title": "Kaan Analiz 3: Kaan’ın Sözlük Kanalı",
+ "summary": "Kaan leyleklerin göçünü anlatan bir belgeseli durdura durdura izler. Göç, kıyı ve konaklamak kelimelerinin anlamını sözlüğe bakmadan cümlenin gelişinden tahmin eder, sonunda sözlükle karşılaştırır.",
+ "rights": "OWNED",
+ "onay": {
+  "durum": "APPROVED",
+  "kim": "Sahip",
+  "tarih": "2026-12-31",
+  "not": "tamamdır sen bunlarıda ekle"
+ },
+ "note": "ANUNEX’in kendi hazırladığı çizim ve animasyon (6. sınıf Türkçe). Ela, Kaan, Ali, Elif, Bulut, Mert, Defne, Nehir, Leyla Öğretmen, Nibiru Hoca ve kedi Kuantum uydurma karakterlerdir; belgesel ve yazar Selin Aydın da uydurmadır. Arka plan görselleri ANUNEX için üretildi (bir kısmı MIT lisanslı açık kaynak bir 3B çizim aracıyla). ANUNEX TV giriş ve çıkışı ile müzik ve efektlerin bir kısmı ANUNEX’in kendi sentezidir; seyirci gülmesi ve alkış sesleri Pixabay İçerik Lisansı ile kullanılmıştır. Seslendirme yapay zekâ sesidir (Gemini). Temsilî öğretim içeriğidir.",
+ "graph": {
+  "start": "s1",
+  "scenes": {
+   "s1": {
+    "title": "Kaan’ın Sözlük Kanalı",
+    "media": "/video-hikaye/tur6-03/s1.mp4",
+    "poster": "/video-hikaye/tur6-03/s1.jpg",
+    "duration": 148.1,
+    "end": true,
+    "cues": [
+     {
+      "id": "c1",
+      "at": 48.59,
+      "rewindTo": 34.6,
+      "kind": "CHOICE",
+      "prompt": "Bu cümleye göre göç etmek ne anlama gelir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Mevsime göre bir yerden başka bir yere toplu olarak gitmek"
+        },
+        {
+         "key": "B",
+         "text": "Yuvada uzun süre uyumak"
+        },
+        {
+         "key": "C",
+         "text": "Yiyecek aramak için ağaçlara tırmanmak"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "A"
+      },
+      "show": "Mevsime göre bir yerden başka bir yere toplu olarak gitmek",
+      "explain": "Sonbaharda gidip baharda dönüyorlarsa, mevsime göre yer değiştiriyorlar demektir."
+     },
+     {
+      "id": "c2",
+      "at": 78.83,
+      "rewindTo": 64.8,
+      "kind": "CHOICE",
+      "prompt": "Bu bağlama göre kıyı ne demektir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Kuşların yuva yaptığı ağaç"
+        },
+        {
+         "key": "B",
+         "text": "Denizin, gölün ya da nehrin kara ile birleştiği kenar"
+        },
+        {
+         "key": "C",
+         "text": "Denizin en derin yeri"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "B"
+      },
+      "show": "Denizin, gölün ya da nehrin kara ile birleştiği kenar",
+      "explain": "Tamam, anladım. Köfte yok, kenar var."
+     },
+     {
+      "id": "c3",
+      "at": 104.27,
+      "rewindTo": 90.3,
+      "kind": "CHOICE",
+      "prompt": "Bu cümleye göre konaklamak ne anlama gelir?",
+      "public": {
+       "options": [
+        {
+         "key": "A",
+         "text": "Bir yere kalıcı olarak yerleşmek"
+        },
+        {
+         "key": "B",
+         "text": "Hızla uçup bir yeri geçmek"
+        },
+        {
+         "key": "C",
+         "text": "Yolculuk sırasında bir yerde geceyi geçirmek, dinlenmek"
+        }
+       ]
+      },
+      "answer": {
+       "correct": "C"
+      },
+      "show": "Yolculuk sırasında bir yerde geceyi geçirmek, dinlenmek",
+      "explain": "Sabah yola devam ettiklerine göre orada kalmıyorlar, sadece bir gece dinleniyorlar."
+     }
+    ]
+   }
+  }
+ }
+}
